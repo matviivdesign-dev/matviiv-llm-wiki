@@ -9,8 +9,8 @@
 - [x] бриф
 - [x] веб-дослідження
 - [ ] інтерв'ю — чекає на відповіді Богдана (питання нижче)
-- [ ] факти з коду (ADAPTIVE.md, скіл adaptive-design, dev-grid)
-- [ ] чернетка (en)
+- [x] факти з коду (ADAPTIVE.md, скіл adaptive-design, dev-grid) — зняті прямо в чернетку, окремого code-research немає
+- [x] чернетка (en) v1 — `articles/ai-responsive-design/draft.md`, без інтерв'ю; 7 місць [INTERVIEW], 1 [CODE], 1 [VERIFY]
 - [ ] редактура
 - [ ] фінал; українська версія — окремо
 
