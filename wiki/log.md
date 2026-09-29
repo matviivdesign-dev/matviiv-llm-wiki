@@ -13,6 +13,24 @@ Append-only. Формат: `## [YYYY-MM-DD] ingest|query|lint | Назва`
 перейменовано costkeeper → costter (зі слів Богдана; артефакти ще під старою
 назвою). Оновлено index.md (Projects) і me.md (Активні проекти).
 
+## [2026-08-05] ingest | one-page — ТЗ головної сторінки і прототип
+
+Створено wiki/projects/one-page/ (хаб + розбір прототипу). Джерела в
+raw/projects/one-page/: бриф Media Library зі скриншотом (2026-07-26), ТЗ головної з
+16 референсами (знято 2026-08-03), прототип на 12 секцій (знято 2026-08-05) — обидва
+з HTML-снапшотами. Ключове з розбору: у прототипі немає жодного зображення, а його
+власна палітра (#111111 + сині #3A55E7/#0099FF) — рівно те, що ТЗ забороняє.
+Зафіксовано рішення Богдана тримати проєкт у персональній wiki, не в ddd.
+Оновлено index.md (Projects).
+
+## [2026-08-06] query | Ефект партіклів — знайдено [[footer-logo-particle-interaction]] (patterns): повний розбір United Carriers, canvas-реалізація
+
+## [2026-08-06] lint | footer-logo-particle-interaction: v1.1 — звірено з живим бандлом United Carriers, виправлено фізику (позиційна пружина, targetEase, кік 150), форму (кола) і механіку появи
+
+## [2026-09-07] ingest | Pattern: ComfyUI — продукт-шоти на брендовому фоні (Fluxo tools)
+
+Локальний пайплайн ComfyUI/FLUX (M2 Max, MPS; репо `~/projects/AI image`, стан коду до 2026-09-07): одна команда = один готовий кадр — сірий предмет на #FFC426 без тіні, зерно лише на предметі, авто-очистка галюцинованих написів/лого. Архітектура «один двигун, багато пресетів» (`engine.py` + `presets/*.json`, `gen.py` вбудовує UI-workflow у PNG, кастом-нода `FluxoTextMask` для OCR у графі). Граф: FLUX → OCR→LaMa → BiRefNet → GrowMask(-2) → contrast → noise → RGB→YUV(сірий) → композит #FFC426. Пастки: знебарвлення останнім, LaMa strength 230 не 255, маска з сирого кадру, uv замість pip, фікс типів звʼязків в експортері. ControlNet Union Pro 2.0 + depth/pose (comfyui_controlnet_aux) проти структурних багів — тести пройшли. Рішення Богдана: тримати в персональній wiki, не в ddd. Сторінка [[fluxo-comfyui-product-shots]] (patterns); оновлено index. Джерело — дев-сесія і стан коду, raw немає.
+
 ## [2026-09-12] ingest | Проєкт matviiv.design + конвеєр SEO-контенту + стаття №1
 
 Брейншторм із Богданом про агентів для SEO-статей. Рішення: просуваємо matviiv.design (не ddd), статті англійською, головний режим — веб-дослідження, зверху обов'язково 5 питань Богдану і/або факти з коду; клієнтів не називаємо, цифри лише з первинних джерел. Зроблено скіл `~/.claude/skills/seo-content` і агент `seo-researcher-web`; пробний прогін по темі «AI і адаптивність» дав придатне досьє (ключ `AI responsive design 2026`, три прогалини під підхід Богдана, сім чужих цифр без джерела). Джерела перенесено з репо сайту у `raw/projects/matviiv-design/seo/ai-responsive-design/` (brief, web-research). Створено [[matviiv-design]], [[seo-content-pipeline]], [[ai-responsive-design]]; оновлено index, me. Решта агентів (code, drive, stories, writer, editor) — TBD, після відповідей на інтерв'ю.
