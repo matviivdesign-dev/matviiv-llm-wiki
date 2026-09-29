@@ -20,6 +20,15 @@ _Порожньо._
 - [[seo-content-pipeline]] — matviiv.design: конвеєр SEO-статей — скіл seo-content, агенти seo-researcher-*/writer/editor, рішення по мові, кластерах, джерелах
 - [[ai-responsive-design]] — matviiv.design: стаття №1 «AI і адаптивність» — ключ `AI responsive design 2026`, прогалини видачі, структура, питання інтерв'ю
 
+- [[matviiv-video]] — власний відеохостинг замість Vimeo (Next.js 16 + Cloudflare R2 + Workers AI, прод на Vercel): посилання з доступами, HLS, транскрипт/самері, коментарі, мультиакаунти, адмін-дешборд
+- [[matviiv-video-features]] — matviiv-video: повний перелік функцій по модулях
+- [[matviiv-video-architecture]] — matviiv-video: стек, дані в R2, авторизація, Cap-сумісний API, конвеєри Instant/AI/HLS
+- [[matviiv-recorder]] — десктопна програма запису екрана: відкритий AGPL-форк Cap, ребрендинг, збірка, підпис і нотаризація
+- [[matviiv-video-infrastructure]] — matviiv-video: Cloudflare, Vercel, домени, змінні, вартість, перевірені домени під назву
+- [[matviiv-video-decisions]] — matviiv-video: ключові рішення з причинами й відкинутими альтернативами
+- [[matviiv-video-gotchas]] — matviiv-video: технічні пастки (S3 checksum, Vercel symlink, Next 16, Cap-протокол, нотаризація)
+- [[matviiv-video-open-issues]] — matviiv-video: що лишилось (DNS, CORS, Roll ключів, нотаризація, HEVC) і ідеї
+
 ## Analysis
 
 Технічний аналіз зовнішніх проєктів.

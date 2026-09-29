@@ -1,0 +1,73 @@
+# matviiv-video — технічні пастки
+
+Хаб: [[matviiv-video]]. Те, на чому спотикались під час побудови, і як обійшли —
+перевикористовується в інших проєктах з S3/R2, Next 16, Tauri і нотаризацією.
+
+## S3 / R2
+
+- **AWS SDK v3 і presigned PUT → 400.** Нові версії SDK за замовчуванням додають у
+  presigned URL `x-amz-checksum-crc32` від порожнього тіла. Лікування:
+  `new S3Client({ requestChecksumCalculation: "WHEN_REQUIRED", responseChecksumValidation: "WHEN_REQUIRED" })`.
+- **CORS для multipart з браузера**: обов'язково `ExposeHeaders: ["ETag"]`, інакше
+  браузер не бачить ETag частин.
+- **Content-MD5 у presigned частинах**: коли клієнт шле `Content-MD5`, треба підписати
+  його (`ContentMD5` у команді + `signableHeaders`).
+- **Локальний S3 для тестів**: MinIO більше не роздає бінарники (410); SeaweedFS
+  (`weed server -s3`) працює, але на заповненому на 99% диску том не стартує — потрібен
+  `-volume.minFreeSpace`.
+- **Спільний bucket для local і prod** — будь-яка «міграція при першому запуску» з
+  локального dev пише в прод-дані. Так тестовий пароль мало не став паролем власника
+  на проді. Правило: нічого, що залежить від env, не матеріалізувати в спільне сховище.
+
+## Next.js 16 / React 19
+
+- `middleware.ts` → `proxy.ts`; `params`/`searchParams` — Promise; route types
+  (`PageProps<"/…">`, `RouteContext`) потребують `next typegen`.
+- React Compiler lint: не можна `Date.now()` у рендері, не можна мутувати значення з
+  хуків (seek відео — через ref у провайдері контексту), не можна читати ref у рендері
+  (`useEffectEvent`).
+- Розширення браузера (Cap) дописують атрибути в `<html>` → hydration warning;
+  `suppressHydrationWarning` на `<html>`.
+- `after()` для довгих задач після відповіді + `maxDuration` на сегменті, з якого
+  викликається server action.
+
+## Vercel
+
+- **Symlink у пакеті функції → «invalid deployment package»**: Turbopack для
+  `serverExternalPackages` створює symlink у `.next/node_modules`. Лікування: не
+  імпортувати `ffmpeg-static`, знаходити бінарник за шляхом, у
+  `outputFileTracingIncludes` вказати реальний шлях у `node_modules/.pnpm/…`.
+- `.vercelignore` з `.env*`, щоб CLI-деплой не вивантажував локальні ключі.
+
+## Відео
+
+- Chrome у фоновій вкладці не декодує відео — зчитування тривалості/кадру в браузері
+  з таймаутом і паралельно із завантаженням.
+- HLS зі сторонніми URL: переписувати треба і рядки сегментів, і `URI="…"` у тегах
+  `EXT-X-MAP`/`EXT-X-MEDIA`.
+- Фіксований бітрейт для 4K запису екрана роздуває файл у ~10 разів (0.59 → ~6 ГБ);
+  CRF + maxrate від бітрейту джерела — HLS ≈ 2× оригіналу.
+- Склеювання fMP4-сегментів у MP4 без /tmp: ffmpeg з HLS-плейлистом на presigned URL →
+  `-movflags frag_keyframe+empty_moov` → stdout → multipart upload.
+
+## AI
+
+- gpt-oss-120b плутав секунди (`[3600]`) і ставив усі розділи в перші 20 хв годинного
+  запису. Лікування: таймкоди `h:mm:ss`, тривалість у промпті, повтор якщо розділи не
+  доходять до половини. Бюджет `max_tokens` більший — модель витрачає частину на
+  reasoning.
+
+## Cap / Tauri / нотаризація
+
+- Cap-протокол: `verification.artifact` лежить усередині `verification`; для
+  сегментів — SHA-256 фінального `manifest.json`; відповідь має відлунювати artifact.
+- Поле кастомного сервера в Cap — «Cap Server URL» у розділі «Self-host» внизу General.
+- `vite-plugin-top-level-await` + `@swc/core` 1.16 → «missing field `type`»; для WebView
+  macOS 12.3+ плагін не потрібен (`build.target: "safari15"`).
+- Tauri не підписує `bundle.resources` → нотаризація Invalid на
+  `libonnxruntime.dylib`. Підписувати в `beforeBundleCommand`.
+- Непідписаний DMG, скачаний браузером, macOS називає «damaged»; підписаний
+  ненотаризований — «не вдалося перевірити» з Open Anyway.
+- Перша нотаризація нового акаунта може висіти годинами «In Progress».
+- App-specific password Apple показує один раз — якщо не скопіював, лише видалити й
+  створити новий.

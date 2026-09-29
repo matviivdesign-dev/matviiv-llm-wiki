@@ -1,0 +1,84 @@
+# matviiv-video — архітектура
+
+Хаб: [[matviiv-video]]. Репо: `~/projects/matviiv-video`.
+
+## Стек
+
+- Next.js 16.3 (App Router, Turbopack, Server Actions, `proxy.ts` замість middleware),
+  React 19.2, TypeScript, Tailwind v4, pnpm.
+- `@aws-sdk/client-s3` + `s3-request-presigner` + `lib-storage` для R2, `jose` для JWT,
+  `hls.js`, `nanoid`, `ffmpeg-static` (бінарник для серверних функцій).
+- Без бази даних: усі метадані — JSON-файли в R2.
+- Хостинг — Vercel (Fluid Compute), функції з `maxDuration = 800` там, де запускається AI.
+
+## Дані в R2 (bucket `matviiv-video`)
+
+```
+videos/{id}/meta.json        метадані відео (власник, назва, статуси, посилання, перегляди)
+videos/{id}/original.{ext}   оригінал / склеєний MP4 з Instant-запису
+videos/{id}/thumb.jpg        прев'ю
+videos/{id}/hls/…            HLS: для Instant — сегменти fMP4 + плейлисти; для transcode — 3 якості
+videos/{id}/ai.json          транскрипт, самері, key points, розділи
+videos/{id}/comments.json    коментарі й реакції
+videos/{id}/views.json       журнал переглядів (до 500 записів)
+videos/{id}/desktop/…        інші файли від програми запису
+shares/{token}.json          індекс: токен/slug посилання → id відео
+users/users.json             користувачі (власник має id "owner")
+users/invites.json           запрошення
+users/{id}/…                 аватар, папки, сповіщення учасника
+account/avatar.jpg, folders.json, notifications.json — власника (історичні місця)
+account/api-tokens.json      токени десктопної програми (лише SHA-256), з userId
+settings/platform.json       налаштування Admin → Settings
+releases/latest.json + releases/{ver}/…dmg   збірки Matviiv Recorder
+```
+
+Відео без `ownerId` (створені до мультиакаунтів) належать власнику.
+
+## Авторизація
+
+- Сесія — JWT (HS256, `SESSION_SECRET`) у cookie `mv_session`, 30 днів, `{uid}`; старі
+  сесії `{role:"admin"}` читаються як власник.
+- Вхід: email + пароль (scrypt). Власник, доки не змінив пароль у застосунку, входить з
+  `ADMIN_PASSWORD` свого середовища (local і prod мають різні паролі при спільному R2).
+- `requireUser` / `requireOwner` у кожній сторінці й серверній дії; `proxy.ts` — лише
+  оптимістичний редирект на `/login`.
+- Відео чужого користувача читається як «not found»; стрім без токена посилання — лише
+  власнику відео.
+- Паролі посилань: cookie `mv_unlock_{token}` з версією пароля, SameSite=None (щоб
+  працювало в embed).
+- Десктопна програма: bearer-токен `mvr_…` (36 символів), виданий через
+  `/api/desktop/session/request`, прив'язаний до користувача.
+
+## Відтворення
+
+- Файли йдуть з R2 напряму за presigned URL (6 год), трафік через Vercel не проходить.
+- HLS-плейлисти віддає `/api/stream/{videoId}/…m3u8?s={token}`: перевіряє доступ і
+  переписує URI сегментів (включно з `EXT-X-MAP` / `EXT-X-MEDIA`) на presigned URL.
+
+## Конвеєри
+
+- **Браузерне завантаження**: server actions `startUpload` → `signParts` →
+  `completeUpload` (+ `after()` для AI) → прев'ю PUT.
+- **Cap-сумісний API для програми** (~12 маршрутів): `/api/desktop/session/request`,
+  `plan` (завжди `upgraded:true`), `organizations`, `user/profile`,
+  `org-custom-domain`, `video/create`, `video/progress`, `video/delete`;
+  `/api/upload/multipart/{initiate,presign-part,complete}`, `upload/signed`,
+  `upload/signed/batch`, `upload/recording-complete`; `/api/changelog/*`.
+  Підтримано `Content-MD5` у presigned частинах (Cap вмикає MD5 для кастомного сервера).
+- **Instant mode**: сегменти `segments/{video,audio}/init.mp4|segment_NNN.m4s` →
+  `hls/`; фінальний `manifest.json` → сервер звіряє SHA-256 з `verification.artifact`,
+  пише `master/video/audio.m3u8`, відповідає `verified`; у `after()` ffmpeg склеює
+  сегменти в fMP4 `original.mp4` (стрім у R2 без /tmp), робить прев'ю, запускає AI.
+- **AI** (`lib/ai.ts`): ffmpeg з presigned URL → mono 16 kHz mp3 шматки по 10 хв →
+  Whisper (vad_filter) → gpt-oss-120b з таймкодами `h:mm:ss`, повтор якщо розділи не
+  доходять до половини запису.
+- **Transcode** (`scripts/video.mjs`, локально на Mac): `pnpm transcode <id|--pending>`,
+  `pnpm upload <file>`; драбина якості джерело/1080/720, CRF 23 з maxrate від бітрейту
+  джерела.
+
+## Паралельна робота
+
+Частину коду (Library з пошуком і сортуванням, Folders, Notifications, Trash, журнал
+переглядів з містом/пристроєм, редизайн бічної панелі й токенів кольору) написала інша
+сесія Claude в тому ж репо одночасно з цією. Конфліктів не було, але обидві сесії
+правили `sidebar.tsx`, `actions.ts`, `store.ts`.
