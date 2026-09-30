@@ -58,8 +58,16 @@
 - Збірка з `APPLE_SIGNING_IDENTITY`, Hardened Runtime.
 - Нотаризація №1 — Invalid: непідписаний `libonnxruntime.dylib` у ресурсах. Виправлено
   підписом у `apps/desktop/scripts/prodBeforeBundle.js`.
-- Нотаризація №2 (`814c3835-b16d-4545-ae40-d892840ab83e`) — «In Progress» 3+ год на
-  кінець сесії. Після Accepted: `xcrun stapler staple`, перевірка `spctl`, заміна DMG.
+- Нотаризація №2 (`814c3835-b16d-4545-ae40-d892840ab83e`), подана 2026-09-29 18:20 UTC
+  (21:20 Київ). Станом на 2026-09-30 12:30 UTC — досі «In Progress» (~18 год), помилок
+  Apple не повертав.
+- Перевірка акаунта 2026-09-30 (developer.apple.com/account, скрін Богдана): банерів
+  немає; Apple Developer Program License Agreement видана 2026-08-18, прийнята
+  2026-09-13; Apple Developer Agreement прийнята 2026-09-12. Тобто акаунт розробника
+  новий (~2,5 тижні), а це перша подача — найімовірніша причина затримки
+  (додаткова перевірка нового акаунта; неперевірено, офіційно Apple не пояснює).
+- Після Accepted: `xcrun stapler staple`, перевірка `spctl`, заміна DMG. Файл на
+  `/download` почне проходити Gatekeeper онлайн і без stapling.
 
 ## Поширення
 
