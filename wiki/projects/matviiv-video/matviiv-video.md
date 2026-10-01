@@ -6,9 +6,24 @@
 адмін-дешбордом і власною десктопною програмою запису екрана **Matviiv Recorder**
 (відкритий форк Cap).
 
-Джерело: `raw/projects/matviiv-video/2026-09-29-build-session.md` (сесія 2026-09-29 → 30).
+Джерела: `raw/projects/matviiv-video/2026-09-29-build-session.md` (сесія 2026-09-29 → 30),
+`raw/projects/matviiv-video/2026-10-01-design-v5-session.md` (дизайн v5, релізи, GitHub, база).
 
-## Статус (2026-09-30)
+## Статус (2026-10-01, вечір)
+
+- **Інтерфейс переведено на дизайн v5** (Claude Design «Matviiv Video v5»): робочий
+  простір, сторінка відео й публічна сторінка, аналітика, сповіщення, завантаження з
+  панелями, вікно share, меню акаунта. Деталі — [[matviiv-video-features]].
+- **Код на GitHub**: приватний `matviivdesign-dev/matviiv-video`, гілка за замовчуванням
+  `design-v5` (останній коміт `8f1cbf9`). Репо підключено до Vercel, але продакшн-гілка
+  там `main` зі стартовим шаблоном — небезпечно, див. [[matviiv-video-open-issues]].
+- **Matviiv Recorder 0.1.0** — нотаризований, квиток вшито; з'явилась Intel-збірка.
+  Обидві на `/download`. Див. [[matviiv-recorder]].
+- **Наступний великий крок — база даних** для команд і доступу до окремих відео:
+  Supabase (особистий акаунт Богдана, окремий проєкт), Supabase Auth. Проєкт ще не
+  створено. Див. [[matviiv-video-decisions]].
+
+## Статус на 2026-09-30 (історія)
 
 - **Платформа працює на проді**: https://matviiv-video.vercel.app (Vercel Pro, команда
   `matviivdesign`). Власний домен `video.matviiv.design` підключено у Vercel, але DNS ще

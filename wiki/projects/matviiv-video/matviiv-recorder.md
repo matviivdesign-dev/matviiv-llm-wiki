@@ -68,11 +68,30 @@
   (додаткова перевірка нового акаунта; неперевірено, офіційно Apple не пояснює).
 - Після Accepted: `xcrun stapler staple`, перевірка `spctl`, заміна DMG. Файл на
   `/download` почне проходити Gatekeeper онлайн і без stapling.
+- **2026-10-01**: перевірка опублікованого `…apple-silicon.dmg` — підпис Developer ID,
+  Gatekeeper «Notarized Developer ID», але квиток **не вшито**. Claude вшив
+  (`stapler staple`) і перезалив у R2 тим самим шляхом; оригінал лишено як
+  `…apple-silicon.dmg.unstapled`. Офіційного App Review для `.dmg` поза App Store немає —
+  лише ця автоматична нотаризація (питання Богдана «apple перегляне мою програму?»).
+- **Профілі notarytool**: 2026-10-01 Claude перевірив лише профіль `matviiv`, не знайшов
+  і помилково вирішив, що облікові дані не збережені (а профіль `matviiv-notary` був).
+  Богдан створив ще один, `matviiv` (той самий Apple ID розробника); тепер у Keychain
+  два профілі на один акаунт.
 
 ## Поширення
 
 - DMG у R2 `releases/0.1.0/Matviiv-Recorder-0.1.0-apple-silicon.dmg`,
   `releases/latest.json`, сторінка `/download`.
+- **Intel (2026-10-01)**: `releases/0.1.0/Matviiv-Recorder-0.1.0-intel.dmg` (167 МБ, усі
+  чотири бінарники x86_64), зібрано локально на Apple Silicon з того самого коду, що й
+  0.1.0 arm (робоче дерево не мінялося після 2026-09-29 21:20). Нотаризація
+  `3228292f-…` — Accepted за кілька хвилин, квиток вшито. У `latest.json` додано
+  `mac-intel`; попередня версія — `releases/latest.before-intel.json`.
+- Як збирали Intel: `RUST_TARGET_TRIPLE=x86_64-apple-darwin`, `setup.js` під x86_64
+  (нативні залежності в спільній `target/native-deps`, тож arm64-копії відкладались і
+  поверталися), сайдкари, GPUI (toolchain 1.95.0 доставився сам), `tauri build --target
+  x86_64-apple-darwin --config src-tauri/tauri.prod.conf.json`. Скрипти — у scratchpad
+  сесії, у репо не потрапили. Intel-бібліотеки лишились у `target/*.x86_64`.
 - Перша бета (`0.1.0-beta.1`) була непідписана → у Богдана на скачаному DMG macOS
   показала «Matviiv Recorder is damaged». Замінено підписаною 0.1.0.
 
@@ -82,4 +101,6 @@
   не підключений; точки підключення — експорт (`crates/export/src/mp4.rs`), Instant
   (`segmented_stream.rs`), Studio raw (`enc-avfoundation/src/mp4.rs`).
 - Публічний репо `matviivdesign-dev/matviiv-recorder` (посилання вже вшите в програму).
-- Оновлювач Tauri з власним ключем і `latest.json` на платформі; Intel-збірка; Windows.
+- Оновлювач Tauri з власним ключем і `latest.json` на платформі; Windows.
+- Локальний репо: 118 незакомічених змін від 2026-09-29, `origin` — апстрім Cap
+  (`CapSoftware/Cap`), не GitHub Богдана (стан на 2026-10-01).

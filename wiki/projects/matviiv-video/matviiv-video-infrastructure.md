@@ -23,6 +23,22 @@
   `R2_BUCKET`, `CLOUDFLARE_API_TOKEN`, `ADMIN_EMAIL`, `ADMIN_PASSWORD` (згенерований
   окремо для проду), `SESSION_SECRET`. Локально — `.env.local` (з тестовим паролем).
 - Деплой: `vercel deploy --prod --scope matviivdesign` з локальної папки (не з git).
+- **2026-10-01**: репо підключено до Vercel через GitHub (`matviivdesign-dev/matviiv-video`,
+  приватний). Продакшн-гілка у Vercel — `main` (там лише стартовий шаблон Next.js), уся
+  робота — у `design-v5`. Остання збірка-preview у Vercel (`matviiv-video-3q6ra66bk`)
+  завершилась помилкою — не розбиралась.
+
+## GitHub (з 2026-10-01)
+
+- `matviivdesign-dev/matviiv-video`, приватний; гілки `design-v5` (за замовчуванням),
+  `main`, `platform`.
+
+## Supabase (план, 2026-10-01)
+
+- Особистий акаунт Богдана, окремий проєкт `matviiv-video`, регіон Frankfurt
+  (eu-central-1) — ще не створено. Supabase CLI на Mac залогінений в «ddd agency» (не
+  та організація). У Claude Code для цієї папки додано Supabase MCP — потребує
+  перезапуску й входу.
 
 ## Домен matviiv.design
 
