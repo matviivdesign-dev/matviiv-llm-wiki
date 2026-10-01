@@ -148,3 +148,31 @@
   («A timestamp was expected but was not found») — допомагає повтор `codesign`.
 - Крос-збірка під Intel: `cap-muxer` не лінкується з arm64 FFmpeg — спершу `setup.js` з
   `RUST_TARGET_TRIPLE`, щоб скачати x86_64 native-deps.
+
+## Supabase / швидкість (2026-10-01, ніч)
+
+Джерело: `raw/projects/matviiv-video/2026-10-01-supabase-session.md`.
+
+- **Supabase Free — 2 активні проєкти**; третій створюється лише після паузи одного.
+- **Secret key не видається через MCP**, а CLI залогінений в іншу організацію (403). Шлях:
+  personal access token у `.env.local` → Management API `GET /v1/projects/{ref}/api-keys?reveal=true`.
+- **Шаблони листів на Free** не змінюються без власного SMTP (400 від Management API).
+- **Вбудована пошта Supabase** шле лише учасникам організації й ~2 листи/год — для відкритої
+  реєстрації потрібен SMTP або вимкнене підтвердження.
+- **Константи з `"use client"`-модуля** на сервері стають клієнтськими посиланнями:
+  `...NEW_PASSWORD` у серверній сторінці → «is not iterable» при prerender. Виносити в звичайний модуль.
+- **Регіон функцій Vercel за замовчуванням — iad1.** З базою у Франкфурті кожен запит ~95 мс
+  через Атлантику; `vercel.json` → `regions: ["fra1"]` дав ×2–3.
+- **Підписані URL R2 щоразу нові** → браузер не кешує картинки. Датувати підпис початком
+  години (`signingDate`) і додавати годину до терміну; для картинок `ResponseCacheControl`.
+- **Next 16: динамічні сторінки не кешуються в браузері** (`staleTimes.dynamic` = 0) —
+  `experimental.staleTimes` + `prefetch` на головних посиланнях.
+- **Таймлайн годинного 4K** будується ~30 с — робити у фоні після завантаження, не при відкритті Studio.
+- **Вкладку Chrome може перехопити інше розширення** (менеджер паролів після заповнення
+  пароля) — усі дії Claude in Chrome падають з «Cannot access a chrome-extension:// URL of
+  different extension». Перевіряти сторінки запитами з cookie сесії.
+- **Паралельні сесії в одному репо**: перед злиттям/комітом — `git status`; не `checkout`
+  поверх чужих незакомічених змін; `git branch -f main <гілка>` пересуває `main` без
+  перемикання; комітити лише свої файли.
+- **`rustc` не в PATH** оболонки Claude — для збірки рекордера додавати `~/.cargo/bin`.
+

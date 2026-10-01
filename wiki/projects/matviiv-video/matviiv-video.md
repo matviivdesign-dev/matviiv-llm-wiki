@@ -9,9 +9,24 @@
 Джерела: `raw/projects/matviiv-video/2026-09-29-build-session.md` (сесія 2026-09-29 → 30),
 `raw/projects/matviiv-video/2026-09-30-editor-and-redesign-session.md` (редактор за текстом, перший
 дизайн v5, 2026-09-30 → 10-01),
-`raw/projects/matviiv-video/2026-10-01-design-v5-session.md` (дизайн v5, релізи, GitHub, база).
+`raw/projects/matviiv-video/2026-10-01-design-v5-session.md` (дизайн v5, релізи, GitHub, база),
+`raw/projects/matviiv-video/2026-10-01-supabase-session.md` (прод, Supabase, реєстрація, швидкість, Recorder 0.1.1).
 
-## Статус (2026-10-01, вечір)
+## Статус (2026-10-01, ніч)
+
+- **Дизайн v5 і Supabase на проді** (https://matviiv-video.vercel.app, гілка `main`).
+- **Відкрита реєстрація** (`/signup`), **акаунти ізольовані**: ніхто не бачить чужих відео —
+  і в застосунку, і на рівні бази (RLS). Запрошення прибрано. Деталі —
+  [[matviiv-video-architecture]], рішення — [[matviiv-video-decisions]].
+- Метадані переїхали з JSON у R2 до **Supabase** (проєкт `matviiv-video`, Франкфурт); файли
+  відео — як і раніше в R2. Дані перенесено.
+- Підтвердження email **вимкнено тимчасово** — немає SMTP (Resend відкладено).
+- Функції Vercel перенесено в **fra1** + кеші: сторінки адмінки 250–320 мс замість 0,5–1 с.
+- **Matviiv Recorder 0.1.1** — лише режим Instant, без апселів Cap; форк закомічено локально.
+  Див. [[matviiv-recorder]].
+- Відкрите — [[matviiv-video-open-issues]].
+
+## Статус (2026-10-01, вечір; історія)
 
 - **Інтерфейс переведено на дизайн v5** (Claude Design «Matviiv Video v5»): робочий
   простір, сторінка відео й публічна сторінка, аналітика, сповіщення, завантаження з

@@ -21,8 +21,12 @@
   не налаштований (див. [[matviiv-video-open-issues]]).
 - Змінні (production): `R2_ACCOUNT_ID`, `R2_ACCESS_KEY_ID`, `R2_SECRET_ACCESS_KEY`,
   `R2_BUCKET`, `CLOUDFLARE_API_TOKEN`, `ADMIN_EMAIL`, `ADMIN_PASSWORD` (згенерований
-  окремо для проду), `SESSION_SECRET`. Локально — `.env.local` (з тестовим паролем).
-- Деплой: `vercel deploy --prod --scope matviivdesign` з локальної папки (не з git).
+  окремо для проду; з 2026-10-01 потрібен лише для першого входу власника в Supabase),
+  `SESSION_SECRET` (тепер лише для cookie запаролених посилань); з 2026-10-01 —
+  `NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY`, `SUPABASE_SECRET_KEY`.
+- Регіон функцій — **fra1** (`vercel.json`, з 2026-10-01); до того — iad1 (Вашингтон).
+- Локально — `.env.local` (з тестовим паролем).
+- Деплой: ~~`vercel deploy --prod` з локальної папки~~ — з 2026-10-01 push у `main` на GitHub.
 - **2026-10-01**: репо підключено до Vercel через GitHub (`matviivdesign-dev/matviiv-video`,
   приватний). Продакшн-гілка у Vercel — `main` (там лише стартовий шаблон Next.js), уся
   робота — у `design-v5`. Остання збірка-preview у Vercel (`matviiv-video-3q6ra66bk`)
@@ -30,15 +34,23 @@
 
 ## GitHub (з 2026-10-01)
 
-- `matviivdesign-dev/matviiv-video`, приватний; гілки `design-v5` (за замовчуванням),
-  `main`, `platform`.
+- `matviivdesign-dev/matviiv-video`, приватний; гілки `main` (прод), `supabase` (робоча,
+  збігається з `main`), `design-v5` (досі за замовчуванням), `platform`.
 
-## Supabase (план, 2026-10-01)
+## Supabase (з 2026-10-01)
 
-- Особистий акаунт Богдана, окремий проєкт `matviiv-video`, регіон Frankfurt
-  (eu-central-1) — ще не створено. Supabase CLI на Mac залогінений в «ddd agency» (не
-  та організація). У Claude Code для цієї папки додано Supabase MCP — потребує
-  перезапуску й входу.
+- Організація `matviivdesign` (особистий акаунт), тариф **Free** (2 активні проєкти).
+  Проєкт **matviiv-video**, ref `hxekslpmauqwvpstqbop`, eu-central-1. Щоб звільнити місце,
+  **`mentorex` поставлено на паузу**; `utility-tracker` теж на паузі; активні — `matviiv.money`
+  і `matviiv-video`.
+- Auth: Site URL `https://matviiv-video.vercel.app` (змінити на `video.matviiv.design`, коли
+  запрацює DNS), Redirect URLs — vercel.app, video.matviiv.design, localhost:3000; пароль ≥ 8;
+  **підтвердження email вимкнено** (`mailer_autoconfirm`) до підключення SMTP. Шаблони листів
+  на Free змінюються лише з власним SMTP.
+- Ключі: publishable (`NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY`), secret (`SUPABASE_SECRET_KEY`,
+  лише сервер). Personal access token `SUPABASE_ACCESS_TOKEN` у `.env.local` — тимчасовий,
+  для Management API (налаштування Auth, SMTP); після SMTP видалити.
+- Supabase CLI на Mac залогінений в «ddd agency» — до цього проєкту доступу не має (403).
 
 ## Домен matviiv.design
 

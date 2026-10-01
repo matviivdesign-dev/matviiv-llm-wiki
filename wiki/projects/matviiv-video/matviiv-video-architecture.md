@@ -8,8 +8,28 @@
   React 19.2, TypeScript, Tailwind v4, pnpm.
 - `@aws-sdk/client-s3` + `s3-request-presigner` + `lib-storage` для R2, `jose` для JWT,
   `hls.js`, `nanoid`, `ffmpeg-static` (бінарник для серверних функцій).
-- Без бази даних: усі метадані — JSON-файли в R2.
-- Хостинг — Vercel (Fluid Compute), функції з `maxDuration = 800` там, де запускається AI.
+- ~~Без бази даних: усі метадані — JSON-файли в R2.~~ З 2026-10-01 (ніч) метадані й акаунти —
+  у **Supabase** (Postgres + Auth), файли відео й AI-дані (`ai.json`, `edits.json`, таймлайн) — у R2.
+  Розділ «База даних (Supabase)» нижче.
+- Хостинг — Vercel (Fluid Compute), функції з `maxDuration = 800` там, де запускається AI;
+  з 2026-10-01 регіон функцій **fra1** (`vercel.json`), поруч із Supabase.
+
+## База даних (Supabase, з 2026-10-01)
+
+Джерело: `raw/projects/matviiv-video/2026-10-01-supabase-session.md`.
+
+- Проєкт `matviiv-video` (ref `hxekslpmauqwvpstqbop`, eu-central-1), організація `matviivdesign`, Free.
+- Таблиці: `profiles`, `videos`, `shares`, `share_viewers`, `view_events`, `feedback`,
+  `notifications`, `folders`, `api_tokens`, `platform_settings`.
+- RLS на всіх таблицях — кожен бачить лише своє; у профілі сам користувач змінює лише ім'я
+  й аватар. Новий користувач Auth → тригер створює профіль із лімітом з `platform_settings`.
+- Унікальні перегляди — `record_view()` (атомарно, лише сервер).
+- Код: `lib/supabase/server.ts` — `db()` (secret key, обходить RLS; кожен запит фільтрує за
+  власником) і `authClient()` (сесія користувача); сигнатури `lib/store|account|feedback|…`
+  збережені з часів R2. `pnpm migrate:supabase` — перенесення з R2.
+- Блок «Дані в R2» нижче — історичний для метаданих: `meta.json`, `comments.json`,
+  `views.json`, `users/*`, `account/*`, `settings/*`, `shares/*`, `notifications.json`,
+  `folders.json` у R2 лишились, але застосунок їх більше не читає.
 
 ## Дані в R2 (bucket `matviiv-video`)
 
@@ -38,6 +58,13 @@ releases/latest.json + releases/{ver}/…dmg   збірки Matviiv Recorder
 Відео без `ownerId` (створені до мультиакаунтів) належать власнику.
 
 ## Авторизація
+
+З 2026-10-01 (ніч): **Supabase Auth** — email + пароль, відкрита реєстрація `/signup`, `/forgot`,
+`/reset`, `/auth/confirm`; `proxy.ts` оновлює сесію Supabase для всіх сторінок (крім
+`/api/upload`, `/api/stream`). Власник платформи — `profiles.role = owner`. Перший вхід
+власника з `ADMIN_PASSWORD` переносить пароль у Supabase. Розблокування запаролених
+посилань (`mv_unlock_*`, `SESSION_SECRET`) і bearer-токени рекордера лишились. Нижче — як
+було до того.
 
 - Сесія — JWT (HS256, `SESSION_SECRET`) у cookie `mv_session`, 30 днів, `{uid}`; старі
   сесії `{role:"admin"}` читаються як власник.

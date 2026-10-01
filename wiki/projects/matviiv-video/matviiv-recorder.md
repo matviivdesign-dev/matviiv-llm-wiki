@@ -95,6 +95,21 @@
 - Перша бета (`0.1.0-beta.1`) була непідписана → у Богдана на скачаному DMG macOS
   показала «Matviiv Recorder is damaged». Замінено підписаною 0.1.0.
 
+## 0.1.1 (2026-10-01, ніч)
+
+Джерело: `raw/projects/matviiv-video/2026-10-01-supabase-session.md`.
+
+- Зміни (зроблені іншою сесією, закомічені цією): лише режим **Instant** (Studio і Screenshot
+  вимкнено), прибрано апсели Cap Pro, бейдж плану, changelog, «Plan & license»; кнопка
+  акаунта → `/admin` (а платформа ще й редиректить `/dashboard` → `/admin` для старих збірок);
+  рядки «Cap» → «Matviiv Recorder»; сторінка «you're signed in» у стилі платформи.
+- Форк **закомічено** локально: гілка `matviiv` (`b7ef70f` ребрендинг, `9e8bdde` версія,
+  `d9e97e8` lockfile); `origin` — досі апстрім Cap, push не робили.
+- Apple Silicon — нотаризовано (Accepted), квиток вшито, залито в R2. Intel — збиралась на
+  момент запису. `/download` ще віддає 0.1.0.
+- Збірка з оболонки Claude: додати `~/.cargo/bin` у PATH; підпис dylib може впасти на
+  `timestamp.apple.com` — повторювати.
+
 ## Далі
 
 - HEVC: у Cap є `crates/enc-ffmpeg/src/video/hevc.rs` з `hevc_videotoolbox`, на macOS
@@ -102,5 +117,5 @@
   (`segmented_stream.rs`), Studio raw (`enc-avfoundation/src/mp4.rs`).
 - Публічний репо `matviivdesign-dev/matviiv-recorder` (посилання вже вшите в програму).
 - Оновлювач Tauri з власним ключем і `latest.json` на платформі; Windows.
-- Локальний репо: 118 незакомічених змін від 2026-09-29, `origin` — апстрім Cap
-  (`CapSoftware/Cap`), не GitHub Богдана (стан на 2026-10-01).
+- ~~Локальний репо: 118 незакомічених змін~~ — з 2026-10-01 закомічено в гілку `matviiv`;
+  `origin` — досі апстрім Cap (`CapSoftware/Cap`), власного GitHub-репо немає.

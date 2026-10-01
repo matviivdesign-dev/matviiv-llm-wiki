@@ -20,16 +20,16 @@ _Порожньо._
 - [[seo-content-pipeline]] — matviiv.design: конвеєр SEO-статей — скіл seo-content, агенти seo-researcher-*/writer/editor, рішення по мові, кластерах, джерелах
 - [[ai-responsive-design]] — matviiv.design: стаття №1 «AI і адаптивність» — ключ `AI responsive design 2026`, прогалини видачі, структура, питання інтерв'ю
 
-- [[matviiv-video]] — власний відеохостинг замість Vimeo (Next.js 16 + Cloudflare R2 + Workers AI, прод на Vercel): посилання з доступами, HLS, транскрипт/самері, коментарі, мультиакаунти, адмін-дешборд; з 2026-10-01 — дизайн v5, GitHub, наступне — Supabase
+- [[matviiv-video]] — власний відеохостинг замість Vimeo (Next.js 16 + R2 + Supabase + Workers AI, прод на Vercel fra1): посилання з доступами, HLS, транскрипт/самері, коментарі, відкрита реєстрація з ізольованими акаунтами, адмін-дешборд, дизайн v5
 - [[matviiv-video-features]] — matviiv-video: повний перелік функцій по модулях
 - [[matviiv-video-editor]] — matviiv-video: редактор за текстом (Studio) — віртуальні вирізи, таймлайн, паузи й вагання за хвилею, експорт файлу
 - [[matviiv-video-design-v5]] — matviiv-video: редизайн робочого простору за макетом Claude Design (гілка `design-v5`)
-- [[matviiv-video-architecture]] — matviiv-video: стек, дані в R2, авторизація, Cap-сумісний API, конвеєри Instant/AI/HLS
-- [[matviiv-recorder]] — десктопна програма запису екрана: відкритий AGPL-форк Cap, ребрендинг, збірка, підпис і нотаризація
+- [[matviiv-video-architecture]] — matviiv-video: стек, база Supabase (RLS) + файли в R2, Supabase Auth, Cap-сумісний API, конвеєри Instant/AI/HLS
+- [[matviiv-recorder]] — десктопна програма запису екрана: відкритий AGPL-форк Cap, ребрендинг, збірка, підпис і нотаризація; 0.1.1 — лише Instant
 - [[matviiv-video-infrastructure]] — matviiv-video: Cloudflare, Vercel, домени, змінні, вартість, перевірені домени під назву
 - [[matviiv-video-decisions]] — matviiv-video: ключові рішення з причинами й відкинутими альтернативами
 - [[matviiv-video-gotchas]] — matviiv-video: технічні пастки (S3 checksum, Vercel symlink, Next 16, Cap-протокол, нотаризація)
-- [[matviiv-video-open-issues]] — matviiv-video: що лишилось (прод-гілка Vercel, Supabase, DNS, CORS, Roll ключів, HEVC) і ідеї
+- [[matviiv-video-open-issues]] — matviiv-video: що лишилось (перший вхід у Supabase, Resend/SMTP, Google-вхід, DNS, CORS, Roll ключів, HEVC) і ідеї
 
 ## Analysis
 
