@@ -10,7 +10,8 @@
 `raw/projects/matviiv-video/2026-09-30-editor-and-redesign-session.md` (редактор за текстом, перший
 дизайн v5, 2026-09-30 → 10-01),
 `raw/projects/matviiv-video/2026-10-01-design-v5-session.md` (дизайн v5, релізи, GitHub, база),
-`raw/projects/matviiv-video/2026-10-01-supabase-session.md` (прод, Supabase, реєстрація, швидкість, Recorder 0.1.1).
+`raw/projects/matviiv-video/2026-10-01-supabase-session.md` (прод, Supabase, реєстрація, швидкість, Recorder 0.1.1),
+`raw/projects/matviiv-video/2026-10-01-auth-timeline-session.md` (вхід/реєстрація за макетом «Matviiv Auth», таймлайн, режими рекордера, адмін-акаунт).
 
 ## Статус (2026-10-01, ніч)
 
@@ -22,6 +23,11 @@
   відео — як і раніше в R2. Дані перенесено.
 - Підтвердження email **вимкнено тимчасово** — немає SMTP (Resend відкладено).
 - Функції Vercel перенесено в **fra1** + кеші: сторінки адмінки 250–320 мс замість 0,5–1 с.
+- **Вхід і реєстрація** — картка за макетом Claude Design «Matviiv Auth» (на проді).
+- **Адмін — окремий акаунт** `matviiv.design+admin@gmail.com`; основний акаунт Богдана —
+  звичайний учасник (2026-10-01). Вхід в адмін-акаунт ще не перевірено.
+- **Ліцензія AGPL рекордера не виконана**: DMG роздається, коду зміненої версії ніде нема
+  (див. [[matviiv-recorder]]).
 - **Matviiv Recorder 0.1.1** — лише режим Instant, без апселів Cap; форк закомічено локально.
   Див. [[matviiv-recorder]].
 - Відкрите — [[matviiv-video-open-issues]].
