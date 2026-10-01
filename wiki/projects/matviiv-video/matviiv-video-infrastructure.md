@@ -25,6 +25,8 @@
   `SESSION_SECRET` (тепер лише для cookie запаролених посилань); з 2026-10-01 —
   `NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY`, `SUPABASE_SECRET_KEY`.
 - Регіон функцій — **fra1** (`vercel.json`, з 2026-10-01); до того — iad1 (Вашингтон).
+- **2026-10-02**: додано `SITE_URL=https://matviiv-video.vercel.app`; **`ADMIN_PASSWORD` видалено**
+  (обхідний вхід прибрано з коду). Прод — збірка `fffkp9jxb`.
 - Локально — `.env.local` (з тестовим паролем).
 - Деплой: ~~`vercel deploy --prod` з локальної папки~~ — з 2026-10-01 push у `main` на GitHub.
 - **2026-10-01**: репо підключено до Vercel через GitHub (`matviivdesign-dev/matviiv-video`,
@@ -51,6 +53,9 @@
   лише сервер). Personal access token `SUPABASE_ACCESS_TOKEN` у `.env.local` — тимчасовий,
   для Management API (налаштування Auth, SMTP); після SMTP видалити.
 - Supabase CLI на Mac залогінений в «ddd agency» — до цього проєкту доступу не має (403).
+- **2026-10-02**: міграція `security_hardening` (права браузерних ролей, `hit_rate_limit`,
+  `api_tokens.expires_at`); усі міграції — у репо `supabase/migrations/`. HIBP (злиті паролі)
+  недоступний на Free (402).
 
 ## Домен matviiv.design
 

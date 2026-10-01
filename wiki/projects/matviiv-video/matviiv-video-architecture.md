@@ -132,3 +132,20 @@ Recorded/Uploaded, унікальні перегляди, сповіщення, 
 панель замість сайдбару, нова бібліотека й студія; `sidebar.tsx` другої сесії видалено.
 Від другої сесії в коді лишились `X-Robots-Tag`, `opengraph-image`, журнал переглядів,
 кошик, папки, `untimed`-коментарі, плеєр, `Reactions`, скелетони (стан на 2026-10-01).
+
+## Безпека (з 2026-10-02)
+
+Джерело: `raw/projects/matviiv-video/2026-10-02-security-session.md`. Повністю — [[matviiv-video-security]].
+
+- Браузерні ролі Supabase без прав на таблиці; сервер — secret key + перевірка власника;
+  `saveVideo` оновлює лише рядок того ж власника.
+- `lib/ratelimit.ts` — `allow(key, max, windowSec, cost)` поверх `public.hit_rate_limit()`
+  (таблиця `private.rate_limits`, фіксоване вікно; при збої пропускає); `keyed()` — HMAC для
+  ключів з IP/email; `clientIp()`.
+- `lib/recovery.ts` — cookie `mv_recovery` (15 хв) після листа скидання; без нього `/reset` недоступний.
+- `lib/site.ts` — `siteUrl()` (`SITE_URL`) для посилань у листах, спільний `safeNext`.
+- `probeDuration()` у `lib/ai.ts` — реальна тривалість через ffmpeg для бюджету AI й ліміту експорту.
+- Вхід рекордера: GET `/api/desktop/session/request` — сторінка підтвердження, POST (same-origin) —
+  токен; `authorized()` приймає лише bearer-токен.
+- Заголовки в `next.config.ts`: CSP (R2 для медіа), `frame-ancestors 'none'` скрізь, крім `/embed/*`.
+- Міграції бази — `supabase/migrations/`.

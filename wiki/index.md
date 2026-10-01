@@ -28,6 +28,7 @@ _Порожньо._
 - [[matviiv-recorder]] — десктопна програма запису екрана: відкритий AGPL-форк Cap, ребрендинг, збірка, підпис і нотаризація; 0.1.1 — лише Instant; AGPL поки не виконано (коду форку ніде нема)
 - [[matviiv-video-infrastructure]] — matviiv-video: Cloudflare, Vercel, домени, змінні, вартість, перевірені домени під назву
 - [[matviiv-video-decisions]] — matviiv-video: ключові рішення з причинами й відкинутими альтернативами
+- [[matviiv-video-security]] — matviiv-video: модель доступу, захисти після аудиту 2026-10-02, залишкові ризики
 - [[matviiv-video-gotchas]] — matviiv-video: технічні пастки (S3 checksum, Vercel symlink, Next 16, Cap-протокол, нотаризація)
 - [[matviiv-video-open-issues]] — matviiv-video: що лишилось (перший вхід у Supabase, Resend/SMTP, Google-вхід, DNS, CORS, Roll ключів, HEVC) і ідеї
 

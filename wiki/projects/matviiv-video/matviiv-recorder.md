@@ -113,6 +113,12 @@
   `d9e97e8` lockfile); `origin` — досі апстрім Cap, push не робили.
 - Apple Silicon — нотаризовано (Accepted), квиток вшито, залито в R2. Intel — збиралась на
   момент запису. `/download` ще віддає 0.1.0.
+- **Опубліковано 2026-10-02** (`raw/projects/matviiv-video/2026-10-02-security-session.md`): Intel нотаризовано (`f85d89b9…`,
+  Accepted, усі 4 бінарники x86_64), обидва DMG у `releases/0.1.1/`, `latest.json` → 0.1.1
+  (попередній — `releases/latest.0.1.0.json`). `/download` показує 0.1.1.
+- **Вхід у програму змінився** (безпека): після «Sign in» відкривається сторінка
+  «Connect Matviiv Recorder?» — токен видається лише після «Connect». Токени діють 180 днів і
+  відкликаються при зміні пароля. Встановленій програмі треба увійти заново.
 - Збірка з оболонки Claude: додати `~/.cargo/bin` у PATH; підпис dylib може впасти на
   `timestamp.apple.com` — повторювати.
 

@@ -183,3 +183,26 @@
   перемикання; комітити лише свої файли.
 - **`rustc` не в PATH** оболонки Claude — для збірки рекордера додавати `~/.cargo/bin`.
 
+## Безпека й реліз (2026-10-02)
+
+Джерело: `raw/projects/matviiv-video/2026-10-02-security-session.md`.
+
+- **`Object.assign(model, clientObject)` у server action** = масове присвоєння: Server Actions —
+  публічні POST, типи TypeScript під час виконання нічого не захищають. Брати з клієнта лише
+  потрібні поля й перевіряти їх.
+- **RLS «рядок мій» не захищає посилань усередині рядка**: свій рядок `videos` міг вказувати на
+  чужий файл у R2. Якщо браузер не пише в базу — просто забрати права ролей.
+- **Стандартні права Supabase** для `anon`/`authenticated` — повні (включно з TRUNCATE); при
+  роботі лише через сервер — `revoke all` + default privileges.
+- **Supabase rate limits за IP марні, якщо Auth викликає сервер** — усі запити з IP Vercel.
+- **`play()` у прихованій вкладці Claude in Chrome зависає** (CDP timeout 45 с), гідратація йде
+  частково — для перевірки CSP і відтворення брати headless Chrome через CDP (`--remote-debugging-port`).
+  `--virtual-time-budget` на сторінці з відео не завершується.
+- **CSP `https://*.r2.cloudflarestorage.com`** покриває й `bucket.account.r2.cloudflarestorage.com`.
+- **`form-action` блокує редирект після POST** на інший origin — для входу рекордера потрібен
+  `http://127.0.0.1:*`.
+- **`trap … EXIT` з відносними шляхами** спрацьовує з поточної папки на момент виходу — після
+  `cd` повернення файлів не знайшло; писати абсолютні шляхи.
+- **Згенерувати посилання скидання без пошти**: `auth.admin.generateLink({ type: "recovery" })`
+  → `hashed_token` → `/auth/confirm?token_hash=…&type=recovery`.
+- **HIBP у Supabase** — лише Pro (402 від Management API).
