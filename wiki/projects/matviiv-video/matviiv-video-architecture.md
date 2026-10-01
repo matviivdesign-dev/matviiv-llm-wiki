@@ -18,7 +18,10 @@ videos/{id}/meta.json        метадані відео (власник, наз
 videos/{id}/original.{ext}   оригінал / склеєний MP4 з Instant-запису
 videos/{id}/thumb.jpg        прев'ю
 videos/{id}/hls/…            HLS: для Instant — сегменти fMP4 + плейлисти; для transcode — 3 якості
-videos/{id}/ai.json          транскрипт, самері, key points, розділи
+videos/{id}/ai.json          транскрипт (з часом кожного слова), самері, key points, розділи
+videos/{id}/edits.json       правки редактора: вирізи, вирізані слова/паузи/звуки, ручні підрізання
+videos/{id}/timeline.json|jpg  піки хвилі (25/с) і спрайт кадрів для таймлайну (кеш)
+videos/{id}/edited.mp4       експорт змонтованого відео (meta.render — статус і для яких правок)
 videos/{id}/comments.json    коментарі й реакції
 videos/{id}/views.json       журнал переглядів (до 500 записів)
 videos/{id}/desktop/…        інші файли від програми запису
@@ -69,12 +72,25 @@ releases/latest.json + releases/{ver}/…dmg   збірки Matviiv Recorder
   `hls/`; фінальний `manifest.json` → сервер звіряє SHA-256 з `verification.artifact`,
   пише `master/video/audio.m3u8`, відповідає `verified`; у `after()` ffmpeg склеює
   сегменти в fMP4 `original.mp4` (стрім у R2 без /tmp), робить прев'ю, запускає AI.
-- **AI** (`lib/ai.ts`): ffmpeg з presigned URL → mono 16 kHz mp3 шматки по 10 хв →
+- **AI** (`lib/ai.ts`; з 2026-09-30 — FLAC шматки по 3 хв, `initial_prompt` з вагальними
+  словами, до 12 повторів FLAC/WAV; там же `suggestCuts` і `describe` для редактора).
+  Історично: ffmpeg з presigned URL → mono 16 kHz mp3 шматки по 10 хв →
   Whisper (vad_filter) → gpt-oss-120b з таймкодами `h:mm:ss`, повтор якщо розділи не
   доходять до половини запису.
 - **Transcode** (`scripts/video.mjs`, локально на Mac): `pnpm transcode <id|--pending>`,
   `pnpm upload <file>`; драбина якості джерело/1080/720, CRF 23 з maxrate від бітрейту
   джерела.
+
+## Редактор (2026-09-30)
+
+- Сервер: `lib/edits.ts` (правки), `lib/timeline.ts` (кадри й хвиля ffmpeg),
+  `lib/audio-regions.ts` (паузи й «звуки без слів» за хвилею), `lib/timemap.ts` (час
+  оригіналу ↔ змонтований), `lib/render.ts` (експорт trim+concat, фейди, enhance;
+  `viewerEdit`/`viewerTranscript` — що бачать глядачі).
+- Клієнт: `edit-state.tsx` (стан, автозбереження, undo), `timeline.tsx`, `cuts.tsx`
+  (перестрибування вирізів у плеєрі), у v5 — `ws/studio*.tsx`.
+- `pnpm render <id> [--no-enhance]` у `scripts/video.mjs` — експорт довгих відео на Mac.
+- Деталі — [[matviiv-video-editor]].
 
 ## Паралельна робота
 

@@ -22,6 +22,8 @@ _Порожньо._
 
 - [[matviiv-video]] — власний відеохостинг замість Vimeo (Next.js 16 + Cloudflare R2 + Workers AI, прод на Vercel): посилання з доступами, HLS, транскрипт/самері, коментарі, мультиакаунти, адмін-дешборд; з 2026-10-01 — дизайн v5, GitHub, наступне — Supabase
 - [[matviiv-video-features]] — matviiv-video: повний перелік функцій по модулях
+- [[matviiv-video-editor]] — matviiv-video: редактор за текстом (Studio) — віртуальні вирізи, таймлайн, паузи й вагання за хвилею, експорт файлу
+- [[matviiv-video-design-v5]] — matviiv-video: редизайн робочого простору за макетом Claude Design (гілка `design-v5`)
 - [[matviiv-video-architecture]] — matviiv-video: стек, дані в R2, авторизація, Cap-сумісний API, конвеєри Instant/AI/HLS
 - [[matviiv-recorder]] — десктопна програма запису екрана: відкритий AGPL-форк Cap, ребрендинг, збірка, підпис і нотаризація
 - [[matviiv-video-infrastructure]] — matviiv-video: Cloudflare, Vercel, домени, змінні, вартість, перевірені домени під назву

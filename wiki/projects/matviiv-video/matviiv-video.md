@@ -7,6 +7,8 @@
 (відкритий форк Cap).
 
 Джерела: `raw/projects/matviiv-video/2026-09-29-build-session.md` (сесія 2026-09-29 → 30),
+`raw/projects/matviiv-video/2026-09-30-editor-and-redesign-session.md` (редактор за текстом, перший
+дизайн v5, 2026-09-30 → 10-01),
 `raw/projects/matviiv-video/2026-10-01-design-v5-session.md` (дизайн v5, релізи, GitHub, база).
 
 ## Статус (2026-10-01, вечір)
@@ -50,6 +52,8 @@
 ## Сторінки проєкту
 
 - [[matviiv-video-features]] — усі функції по модулях
+- [[matviiv-video-editor]] — редактор за текстом (Studio): вирізи, таймлайн, експорт файлу
+- [[matviiv-video-design-v5]] — редизайн робочого простору за макетом Claude Design
 - [[matviiv-video-architecture]] — стек, дані в R2, авторизація, API, конвеєри відео й AI
 - [[matviiv-recorder]] — десктопна програма: форк Cap, ліцензія, збірка, підпис
 - [[matviiv-video-infrastructure]] — Cloudflare, Vercel, домени, змінні, вартість
