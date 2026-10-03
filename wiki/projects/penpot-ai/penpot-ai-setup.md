@@ -1,0 +1,58 @@
+# penpot-ai — розгортання й запуск
+
+Частина [[penpot-ai]]. Джерело: `raw/projects/penpot-ai/2026-10-03-build-session.md`.
+
+## Що стоїть
+
+- **Penpot 2.18**, офіційний `docker-compose.yaml` у `~/penpot`, проєкт compose `penpot`.
+- Docker працює в **Colima**: 4 CPU, 6 ГБ RAM, диск 40 ГБ (було 2 ГБ RAM і 20 ГБ диска).
+- Сервіси: frontend, backend, admin-console, mcp, exporter, postgres 15, valkey 8.1, mailcatcher.
+- Адреси: Penpot — http://localhost:9001, вхідні листи (mailcatcher) — http://localhost:1080.
+- Прапорці (`PENPOT_FLAGS`): `disable-email-verification enable-smtp enable-prepl-server
+  disable-secure-session-cookies enable-mcp enable-admin-console`.
+- `PENPOT_SECRET_KEY` замінено на власний (значення в compose-файлі).
+- Акаунти зберігаються в локальному Postgres — усе тільки на цьому Mac.
+
+## Що додано для AI-чату
+
+- У `docker-compose.yaml` контейнер frontend монтує:
+  - `./plugins/ai-chat` → `/var/www/app/plugins/ai-chat` (готова збірка, лише читання);
+  - `./nginx/ai-chat-inject.conf` → `/etc/nginx/overrides/server.d/ai-chat-inject.conf`.
+- `nginx/ai-chat-inject.conf`: `sub_filter` вставляє
+  `<script src="/plugins/ai-chat/inject.js" defer>` перед `</head>` кожної сторінки;
+  `/plugins/ai-chat/` віддається з `Cache-Control: no-cache` (нова збірка видна після оновлення
+  сторінки).
+- Міст для підписки — launchd-агент `design.matviiv.penpot-ai-bridge`
+  (`~/Library/LaunchAgents/design.matviiv.penpot-ai-bridge.plist`), стартує при вході в систему,
+  слухає `127.0.0.1:9002`, лог `~/Library/Logs/penpot-ai-bridge.log`. Робоча папка чатів —
+  `~/.penpot-ai-chat/`.
+- Міст запускається Node із Herd (nvm). Якщо Herd оновить чи перенесе Node — міст перестане
+  стартувати, треба виправити шлях у plist.
+- Тестовий акаунт для headless-перевірок: `ai-chat-test@example.test`, пароль лише в
+  `~/penpot/.test-account`.
+
+## Команди
+
+- Після перезавантаження Mac: `colima start`, потім у `~/penpot`: `docker compose -p penpot up -d`.
+- Збірка чату: у `~/penpot/plugins/ai-chat-src` — `npm install && node build.mjs` (пише в
+  `../ai-chat/`).
+- Перезапуск моста: `launchctl kickstart -k gui/$(id -u)/design.matviiv.penpot-ai-bridge`.
+- Вимкнути автозапуск моста: `launchctl bootout gui/$(id -u)/design.matviiv.penpot-ai-bridge`
+  і видалити plist.
+- Міст вручну: `node bridge/server.mjs`.
+
+## MCP Penpot для Claude Code (альтернатива чату)
+
+У Penpot є свій MCP-сервер (контейнер `mcp`, режим для кількох людей увімкнений). Підключення:
+аватар → Your account → Integrations → MCP Server → Generate MCP key → `claude mcp add --transport
+http --scope user penpot "<посилання>"`, потім у файлі ☰ → MCP Server → Connect. Поки Penpot на
+localhost, підключитися може лише Claude на цьому Mac. Чи Богдан це підключив — TBD.
+
+## Сервер для команди ~10 дизайнерів (оцінка Claude, неперевірено)
+
+- Потрібно: 4 ядра, 8 ГБ, 80–160 ГБ диска.
+- Hetzner ~€15–20/міс; DigitalOcean / Vultr ~$45–50; AWS / Google Cloud ~$60–80.
+- Плюс бекапи (~20% ціни сервера), домен/піддомен, сервіс пошти.
+- Налаштування ~пів дня (HTTPS, пошта, бекапи), далі 1–2 год на місяць.
+- На сервері режим «підписка Claude Code» працюватиме тільки там, де в дизайнера запущений свій
+  міст і залогінений `claude`; інакше — власний API-ключ.
