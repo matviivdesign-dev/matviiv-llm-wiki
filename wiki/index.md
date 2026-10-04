@@ -20,6 +20,18 @@ _Порожньо._
 - [[seo-content-pipeline]] — matviiv.design: конвеєр SEO-статей — скіл seo-content, агенти seo-researcher-*/writer/editor, рішення по мові, кластерах, джерелах
 - [[ai-responsive-design]] — matviiv.design: стаття №1 «AI і адаптивність» — ключ `AI responsive design 2026`, прогалини видачі, структура, питання інтерв'ю
 
+- [[matviiv-video]] — власний відеохостинг замість Vimeo (Next.js 16 + R2 + Supabase + Workers AI, прод на Vercel fra1): посилання з доступами, HLS, транскрипт/самері, коментарі, відкрита реєстрація з ізольованими акаунтами, адмін-дешборд в окремому акаунті, вхід за макетом «Matviiv Auth», дизайн v5
+- [[matviiv-video-features]] — matviiv-video: повний перелік функцій по модулях
+- [[matviiv-video-editor]] — matviiv-video: редактор за текстом (Studio) — віртуальні вирізи, таймлайн, паузи й вагання за хвилею, експорт файлу
+- [[matviiv-video-design-v5]] — matviiv-video: редизайн робочого простору за макетом Claude Design (гілка `design-v5`)
+- [[matviiv-video-architecture]] — matviiv-video: стек, база Supabase (RLS) + файли в R2, Supabase Auth, Cap-сумісний API, конвеєри Instant/AI/HLS
+- [[matviiv-recorder]] — десктопна програма запису екрана: відкритий AGPL-форк Cap, ребрендинг, збірка, підпис і нотаризація; 0.1.1 — лише Instant; AGPL поки не виконано (коду форку ніде нема)
+- [[matviiv-video-infrastructure]] — matviiv-video: Cloudflare, Vercel, домени, змінні, вартість, перевірені домени під назву
+- [[matviiv-video-decisions]] — matviiv-video: ключові рішення з причинами й відкинутими альтернативами
+- [[matviiv-video-security]] — matviiv-video: модель доступу, захисти після аудиту 2026-10-02, залишкові ризики
+- [[matviiv-video-gotchas]] — matviiv-video: технічні пастки (S3 checksum, Vercel symlink, Next 16, Cap-протокол, нотаризація)
+- [[matviiv-video-open-issues]] — matviiv-video: що лишилось (перший вхід у Supabase, Resend/SMTP, Google-вхід, DNS, CORS, Roll ключів, HEVC) і ідеї
+
 ## Analysis
 
 Технічний аналіз зовнішніх проєктів.
