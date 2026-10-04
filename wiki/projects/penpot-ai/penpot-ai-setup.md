@@ -1,13 +1,18 @@
 # penpot-ai — розгортання й запуск
 
-Частина [[penpot-ai]]. Джерело: `raw/projects/penpot-ai/2026-10-03-build-session.md`.
+Частина [[penpot-ai]]. Джерела: `raw/projects/penpot-ai/2026-10-03-build-session.md`,
+`raw/projects/penpot-ai/2026-10-04-audit-stickies-dashboard-session.md`.
 
 ## Що стоїть
 
 - **Penpot 2.18**, офіційний `docker-compose.yaml` у `~/penpot`, проєкт compose `penpot`.
 - Docker працює в **Colima**: 4 CPU, 6 ГБ RAM, диск 40 ГБ (було 2 ГБ RAM і 20 ГБ диска).
-- Сервіси: frontend, backend, admin-console, mcp, exporter, postgres 15, valkey 8.1, mailcatcher.
+- Сервіси: frontend, backend, admin-console, mcp, exporter, postgres 15, valkey 8.1, mailcatcher і
+  наш `penpot-ai-store` (з 2026-10-04, див. нижче).
 - Адреси: Penpot — http://localhost:9001, вхідні листи (mailcatcher) — http://localhost:1080.
+  З 2026-10-04 обидва порти прив'язані до `127.0.0.1`: до цього їх було видно з будь-якого
+  пристрою в тій самій Wi-Fi, а реєстрація відкрита без підтвердження пошти.
+- Логи контейнерів обмежені: 3 файли по 10 МБ на сервіс (`x-logging` у compose).
 - Прапорці (`PENPOT_FLAGS`): `disable-email-verification enable-smtp enable-prepl-server
   disable-secure-session-cookies enable-mcp enable-admin-console`.
 - `PENPOT_SECRET_KEY` замінено на власний (значення в compose-файлі).
@@ -17,11 +22,16 @@
 
 - У `docker-compose.yaml` контейнер frontend монтує:
   - `./plugins/ai-chat` → `/var/www/app/plugins/ai-chat` (готова збірка, лише читання);
-  - `./nginx/ai-chat-inject.conf` → `/etc/nginx/overrides/server.d/ai-chat-inject.conf`.
+  - `./nginx/ai-chat-inject.conf` → `/etc/nginx/overrides/server.d/ai-chat-inject.conf`;
+  - `./nginx/ai-chat-map.conf` → `/etc/nginx/overrides/http.d/ai-chat-map.conf`.
 - `nginx/ai-chat-inject.conf`: `sub_filter` вставляє
-  `<script src="/plugins/ai-chat/inject.js" defer>` перед `</head>` кожної сторінки;
-  `/plugins/ai-chat/` віддається з `Cache-Control: no-cache` (нова збірка видна після оновлення
-  сторінки).
+  `<script src="/plugins/ai-chat/inject.js" defer>` перед `</head>` лише сторінки застосунку
+  (`index.html`, вибір — `map` в `ai-chat-map.conf`; з 2026-10-04, раніше — кожної HTML-сторінки);
+  `/plugins/ai-chat/` віддається з `Cache-Control: no-cache` і з заголовками безпеки Penpot.
+- **`penpot-ai-store`** (з 2026-10-04): маленький Node-сервер без залежностей (`ai-store/server.mjs`,
+  образ `node:22-alpine`, том `penpot_ai_store`), nginx віддає його як `/ai-store/`. Тримає те, чого
+  Penpot не зберігає: останні відкриті файли кожної людини (Recent у дашборді). Людину впізнає за
+  сесією Penpot (cookie → `get-profile`).
 - Міст для підписки — launchd-агент `design.matviiv.penpot-ai-bridge`
   (`~/Library/LaunchAgents/design.matviiv.penpot-ai-bridge.plist`), стартує при вході в систему,
   слухає `127.0.0.1:9002`, лог `~/Library/Logs/penpot-ai-bridge.log`. Робоча папка чатів —
@@ -40,6 +50,8 @@
 - Вимкнути автозапуск моста: `launchctl bootout gui/$(id -u)/design.matviiv.penpot-ai-bridge`
   і видалити plist.
 - Міст вручну: `node bridge/server.mjs`.
+- Після зміни `nginx/*.conf` через git: `docker compose -p penpot restart penpot-frontend` — інакше
+  контейнер втрачає конфіг (див. [[penpot-ai-gotchas]]).
 
 ## MCP Penpot для Claude Code (альтернатива чату)
 

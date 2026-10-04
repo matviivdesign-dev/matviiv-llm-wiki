@@ -1,6 +1,7 @@
 # penpot-ai — архітектура
 
-Частина [[penpot-ai]]. Джерело: `raw/projects/penpot-ai/2026-10-03-build-session.md`.
+Частина [[penpot-ai]]. Джерела: `raw/projects/penpot-ai/2026-10-03-build-session.md`,
+`raw/projects/penpot-ai/2026-10-04-audit-stickies-dashboard-session.md`.
 Код: `~/penpot/plugins/ai-chat-src` (≈5000 рядків JS), збірка в `~/penpot/plugins/ai-chat`.
 
 ## Загальна схема
@@ -60,7 +61,11 @@ Penpot (браузер, localhost:9001)
   --setting-sources local --strict-mcp-config --allowedTools mcp__penpot__*
   --system-prompt-file … --effort … --resume …` — без доступу до файлів і терміналу, лише
   інструменти Penpot.
-- Зміна режиму чи моделі перезапускає `claude` з `--resume`, розмова не губиться.
+- Зміна режиму чи моделі перезапускає `claude` з `--resume`, розмова не губиться (новий процес —
+  після того, як старий завершився).
+- З 2026-10-04: кожне повідомлення — хід з `turnId`; усе, що міст шле назад, несе id свого ходу, панель
+  ігнорує чуже. Втрачений транскрипт → нова сесія + `session_lost`. Критика має ліміт і скасовується
+  разом зі Stop.
 - Варіанти запускаються без збереження сесії (`persist=false`); критик — окремий одноразовий
   виклик (`runOnce`).
 - Чати живуть у `~/.penpot-ai-chat/chats`, тож транскрипти Claude Code — у
@@ -166,6 +171,22 @@ Penpot (браузер, localhost:9001)
   (більший сплеск вішав Penpot), тайм-аут 20 с; превʼю перевидаються лише для змінених дошок
   (відбиток вмісту), кеш у двигуні; спершу видимі.
 - Показ — повноекранний оверлей (`presenter`), ← → / Esc.
+
+## Дашборд і сховище (2026-10-04)
+
+- `src/dashboard.js` (імпортується в кінці `engine.js`): пункт Recent, перейменування в All Projects
+  (підміна перекладу), розділ PROJECTS з папками, сторінка Recent — маршрут Penpot
+  `#/dashboard/recent?…&ai-view=recent`, намальована в області вмісту дашборду. Стежить за викликами
+  API Penpot (`fetch` на `/api/main/methods/*-project`), щоб нові проєкти з'являлись одразу.
+- `ai-store/server.mjs` — сервіс `penpot-ai-store` (compose), nginx `/ai-store/`: `GET /recent`,
+  `POST /recent`, `POST /recent/import`; людина — з cookie сесії через `get-profile`; дані — JSON у томі.
+
+## Стікери на дошках (2026-10-04)
+
+- У `src/board-app.jsx`: стікер = група «тіло + прозорий бокс тексту»; `tidyStickies` тримає форму;
+  шар `#sticky-layer` (canvas над сценою Excalidraw, під виділенням) малює тінь, автора, підказку, а в
+  темній темі — стікер і текст справжніми кольорами; елементи над стікером вирізаються з шару
+  (`exportToCanvas` як маска).
 
 ## Файли
 

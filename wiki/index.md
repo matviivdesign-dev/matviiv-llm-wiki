@@ -32,14 +32,14 @@ _Порожньо._
 - [[matviiv-video-gotchas]] — matviiv-video: технічні пастки (S3 checksum, Vercel symlink, Next 16, Cap-протокол, нотаризація)
 - [[matviiv-video-open-issues]] — matviiv-video: що лишилось (перший вхід у Supabase, Resend/SMTP, Google-вхід, DNS, CORS, Roll ключів, HEVC) і ідеї
 
-- [[penpot-ai]] — локальний Penpot 2.18 (Docker/Colima) з вбудованим AI-чатом у стилі Pencil (підписка Claude Code через міст або API-ключ, режими ⚡, варіанти ⊞, нотатки, браузер, Slides) і UI під Pencil/Figma: картки поверх полотна, шапки як у Figma, масштаб-капсула, лінійки як у Figma, History у вкладках, полотно #101315; код у приватному `matviivdesign-dev/penpot-ai`
-- [[penpot-ai-setup]] — penpot-ai: Docker/Colima, compose, nginx-інжект, launchd-міст, команди; оцінка сервера для ~10 дизайнерів
+- [[penpot-ai]] — локальний Penpot 2.18 (Docker/Colima) з вбудованим AI-чатом у стилі Pencil (підписка Claude Code через міст або API-ключ, режими ⚡, варіанти ⊞, нотатки, браузер, Slides) і UI під Pencil/Figma: картки поверх полотна, шапки як у Figma, масштаб-капсула, лінійки як у Figma, History у вкладках, полотно #101315; код у приватному `matviivdesign-dev/penpot-ai`; 2026-10-04: аудит багів, стікери як у FigJam на дошках, дашборд як у Figma (Recent, проєкти папками)
+- [[penpot-ai-setup]] — penpot-ai: Docker/Colima, compose (порти лише на цьому Mac, сервіс `penpot-ai-store`), nginx-інжект, launchd-міст, команди; оцінка сервера для ~10 дизайнерів
 - [[penpot-ai-architecture]] — penpot-ai: вбудовування через nginx + `ɵcontext`, SES-пісочниця, два провайдери, міст `claude -p` + MCP, віддалений Chromium; розкладка «геометрію Penpot не чіпаємо» (картки в сітці, шим висот, полотно під картками)
 - [[penpot-ai-features]] — penpot-ai: повний перелік функцій чату й переробленого інтерфейсу
 - [[penpot-ai-decisions]] — penpot-ai: рішення (вбудовування замість плагіна, два провайдери, віддалений браузер, картки в сітці замість плаваючих панелей, лінійки як у Figma, History у вкладках)
 - [[penpot-ai-gotchas]] — penpot-ai: пастки й виправлення (Colima, кирилиця й шорткати, експорти, обрізані меню, `100vh` у панелях, координати лінійок і скролбара на різних масштабах, drag під панель)
-- [[penpot-ai-testing]] — penpot-ai: 36 headless-тестів (зокрема на намальованих кадрах) і що реально перевірено
-- [[penpot-ai-open-issues]] — penpot-ai: ризики (глибока залежність від DOM Penpot), відомі обмеження UI, неперевірене, ідеї якості, сервер для команди
+- [[penpot-ai-testing]] — penpot-ai: headless-тести на спільному `lib.mjs` (падають на помилках, прибирають за собою, `run-all`), зокрема стікери й дашборд; що реально перевірено, зокрема аудит багів
+- [[penpot-ai-open-issues]] — penpot-ai: ризики (глибока залежність від DOM Penpot), що лишилось після аудиту, обмеження стікерів і дашборду, відомі обмеження UI, неперевірене, ідеї якості, сервер для команди
 - [[penpot-ai-figma-import]] — penpot-ai: перенос з Figma реальний через офіційний плагін Penpot Exporter (v0.25); що переноситься добре/частково/ні, порядок, токени, що може додати AI-чат; сумісність з 2.18 не перевірена
 
 ## Analysis

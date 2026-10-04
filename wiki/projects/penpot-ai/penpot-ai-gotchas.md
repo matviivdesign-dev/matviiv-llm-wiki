@@ -1,6 +1,7 @@
 # penpot-ai — пастки
 
-Частина [[penpot-ai]]. Джерело: `raw/projects/penpot-ai/2026-10-03-build-session.md`.
+Частина [[penpot-ai]]. Джерела: `raw/projects/penpot-ai/2026-10-03-build-session.md`,
+`raw/projects/penpot-ai/2026-10-04-audit-stickies-dashboard-session.md`.
 Формат: симптом → причина → виправлення.
 
 ## Docker і Colima
@@ -198,3 +199,31 @@
 
 - **smoke падав після переробки UI** → `#minimize` прихований у пристикованому стані, чат прихований
   на вкладці Layers → `addInitScript` вимикає вкладку Agent і згортає ліву панель.
+
+## Аудит, дошки, дашборд (2026-10-04)
+
+Джерело — `raw/projects/penpot-ai/2026-10-04-audit-stickies-dashboard-session.md`.
+
+- **`claude -p` і Stop:** після interrupt Claude однаково надсилає `result` перерваного ходу — без
+  номера ходу він закривав наступний. Тепер кожне повідомлення має turn id.
+- **`--resume` неіснуючої сесії** → «No conversation found», `result` без `init`, exit 1; раніше чат
+  ламався назавжди, тепер міст починає нову сесію.
+- **Claude API, preserved thinking:** редагувати ранні ходи (наприклад, видаляти старі скриншоти) не
+  можна — на нових акаунтах 400. Скриншоти стискаються до 2000 px одразу, старі результати чистить
+  сервер, для старих thinking — `drop_block`.
+- **Excalidraw:** текст у контейнері лише 5 px від краю (константа) — стікер = група з двох
+  прямокутників; темна тема — CSS-фільтр на canvas, яскраво-жовтий крізь нього недосяжний.
+- **Inter для дошки** — через проксі Google Fonts самого Penpot (`/internal/gfonts/…`), під іменем
+  «Helvetica» у фреймі.
+- **API Penpot:** фронтенд ходить на `/api/main/methods/<cmd>`; `get-projects` повертає й проєкти з
+  кошика (`deletedAt`); схема `update-profile-props` закрита — свої ключі 400.
+- **nginx у Docker:** конфіги змонтовані окремими файлами; git замінює файл (новий inode) — і
+  контейнер його «губить», доки frontend не перезапустити (nginx живе зі старим у пам'яті, тож
+  `nginx -s reload` зламав би).
+- **Кілька сесій в одному `~/penpot`:** робота в git worktree; у worktree — справжній `npm ci`, не
+  symlink на node_modules (інакше інші хеші збірки); злиття — лише коли робоче дерево `main` не має
+  чужих незакомічених змін у тих самих файлах.
+- **Панелі стартують раніше за стилі Penpot:** стрілку-курсор з його CSS доводиться вставляти з
+  повторами.
+- **Тести:** скриншоти за замовчуванням писались у теку з кодом і перезаписали закомічені картинки
+  README; headless Chromium блокує ws до 127.0.0.1 з іншого origin (`ERR_BLOCKED_BY_LOCAL_NETWORK_ACCESS_CHECKS`).
