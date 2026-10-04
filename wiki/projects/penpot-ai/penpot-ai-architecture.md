@@ -1,14 +1,16 @@
 # penpot-ai — архітектура
 
 Частина [[penpot-ai]]. Джерела: `raw/projects/penpot-ai/2026-10-03-build-session.md`,
-`raw/projects/penpot-ai/2026-10-04-audit-stickies-dashboard-session.md`.
+`raw/projects/penpot-ai/2026-10-04-audit-stickies-dashboard-session.md`,
+`raw/projects/penpot-ai/2026-10-04-load-perf-fonts-wasm-session.md`.
 Код: `~/penpot/plugins/ai-chat-src` (≈5000 рядків JS), збірка в `~/penpot/plugins/ai-chat`.
 
 ## Загальна схема
 
 ```
 Penpot (браузер, localhost:9001)
- └─ inject.js (вставляє nginx)          ← src/engine.js
+ ├─ boot.js (блокуючий, у <head>)       ← src/boot.js: колір сторінки й скелетон до першого кадру
+ └─ inject.js (вставляє nginx, defer)   ← src/engine.js (+ smooth-zoom, fonts-page, css-tighten)
      ├─ CSS-переробка інтерфейсу Penpot
      ├─ пісочниця: виконує код моделі через API плагінів Penpot
      ├─ iframe чату (panel.html + ui.js)
@@ -21,7 +23,8 @@ Penpot (браузер, localhost:9001)
 ## Вбудовування в інтерфейс
 
 - nginx `sub_filter` додає `inject.js` у `index.html` Penpot — нічого не треба встановлювати,
-  чат є в кожному файлі.
+  чат є в кожному файлі. З 2026-10-04 (`nginx/ai-chat-map.conf`, лише для `index.html`) — два скрипти
+  в кінці `<head>`: блокуючий `boot.js` і `inject.js` з `defer` (виконується до модулів Penpot).
 - `inject.js` бере привілейований контекст API плагінів Penpot (`ɵcontext`, id `0000…`) — той
   самий API, яким користуються плагіни, але без вікна плагіна й без запиту дозволів.
 - Код, який пише модель, виконується в **SES `Compartment`** (`harden`): доступу до сторінки,
@@ -188,6 +191,57 @@ Penpot (браузер, localhost:9001)
   темній темі — стікер і текст справжніми кольорами; елементи над стікером вирізаються з шару
   (`exportToCanvas` як маска).
 
+## Завантаження (2026-10-04)
+
+- `boot.js` до першого кадру ставить колір сторінки, а на адресі файлу малює скелетон: картки,
+  панель інструментів, капсулу масштабу — з рамок `localStorage["ai-chat-boot"]` (`{k, r:[x,y,w,h], rad,
+  bg, bd}`, розмір вікна, тема, чат пристикований чи ні), підігнаних під поточне вікно. API —
+  `globalThis.aiBoot = { show, hide, shown }`.
+- Engine зберігає рамки у вільний час і лише після зміни розкладки; прибирає скелетон через два кадри
+  після того, як робочий простір намальований, «одягнений» (наші частини + назва проєкту в шапці) і
+  ліва панель готова. Запобіжники: 1,5 с чекання панелі, 15 с максимум.
+- Чат (`mount()`) стартує одразу на маршруті файлу, без `ɵcontext`; параметри `theme`, `docked`, `file`
+  в адресі iframe; показується, коли панель надіслала `ready` (запасний час 3 с). Маршрут — за
+  `hashchange`, вихід з файлу прибирає наші частини в тому ж кадрі.
+- `ui.js` — ES-модуль із розбиттям на `chunks/`: SDK і довідка API вантажаться при першому
+  використанні або у вільний час; системному промпту досить імен типів (`api_type_names.json`).
+- Slides: iframe створюється прихованим у вільний час; відкриття — прямий виклик
+  `frame.contentWindow.aiSlides.open(list)`; превʼю в IndexedDB `ai-chat-slides`.
+
+## Швидкодія (2026-10-04)
+
+- Slides слухає події Penpot через `ɵcontext.addListener("contentsave" | "pagechange" |
+  "selectionchange")` (не `on`), відбитки дошок рахує по одній у вільний час; спершу показує мініатюри
+  Penpot (RPC `get-file-object-thumbnails`), поки експортуються точні превʼю.
+- Натискання на полотно: iframe отримують `.ai-drag-through` (pointer-events: none) одразу, панелі —
+  після руху на 4 px; клас ставиться на ці елементи, а не на `<html>`.
+- Вкладки позначаються `data-ai-tabs="left|right|history"` (`markTabBars`) — CSS без `:has()`.
+- `css-tighten.js`: зі стилів Penpot (`main.css`/`ui.css`) збирає імена класів `main_ui_*` і
+  переписує в `#ai-engine-css` кожне `[class*="X"]`, яке підходить рівно одному класу, на `.клас`
+  (браузер шукає за індексом класів, а не підрядком). Лише цей стиль.
+- Скролбар біля краю читає Penpot у `requestAnimationFrame`; чат малює потокову відповідь раз на кадр.
+
+## Плавний зум (2026-10-04)
+
+- `src/smooth-zoom.js`: MutationObserver стежить лише за `viewBox` SVG фігур. Коли масштаб змінився,
+  ставить CSS-трансформ на SVG фігур (у px) і на групи SVG керування (у світових одиницях), крім
+  лінійок, скролбарів і груп з власним атрибутом `transform`; анімує ~0,2 с (клавіші 240 мс, колесо
+  180 мс), масштаб по логарифму. Масштаб — з `ɵcontext.viewport.zoom`, ширина — з ResizeObserver.
+- Колесо: одиночний крок анімується з опорою під курсором; потік кроків (< 90 мс) — без анімації.
+- На гілці `render-wasm` на `<canvas>` вимикається.
+
+## Сторінка Fonts (2026-10-04)
+
+- `src/fonts-page.js`: власна сітка й сторінка шрифту поверх прихованого списку Penpot. Дані — RPC
+  `get-font-variants`, шрифти — FontFace з `/assets/by-id/<id>`; видалення — `delete-font-variant` /
+  `delete-font`. Категорія (mono/serif/display/sans) вимірюється з завантаженого шрифту й
+  кешується в localStorage.
+- Групування: ключ — перше слово назви сімейства (два, якщо перше ≤ 3 символів).
+- Автозавантаження: натискає `[data-testid="upload-all"]` Penpot один раз на партію (через 500 мс
+  після того, як черга перестала рости; знову — лише коли черга спорожніла).
+- Перейменування «Libraries» → «UI Libraries»: engine мутує об'єкт модуля `translation.en.js` до
+  того, як його прочитає Penpot.
+
 ## Файли
 
 - `src/engine.js` → `inject.js` — усе, що поверх Penpot (CSS, пісочниця, варіанти, курсори,
@@ -195,4 +249,6 @@ Penpot (браузер, localhost:9001)
 - `src/ui.js`, `src/panel.html`, `src/style.css` — чат і обидва провайдери.
 - `src/prompt.js` — системний промпт і промпт критика; `src/chats.js` — історія.
 - `src/browser.{html,js,css}`, `src/slides.{html,js,css}`.
+- `src/boot.js` → `boot.js` (скелетон); `src/smooth-zoom.js`, `src/fonts-page.js`, `src/css-tighten.js`,
+  `src/dashboard.js` — імпортуються в `engine.js`.
 - `bridge/server.mjs`, `bridge/browser.mjs`; `build.mjs`; `README.md`; `test/*.mjs`.

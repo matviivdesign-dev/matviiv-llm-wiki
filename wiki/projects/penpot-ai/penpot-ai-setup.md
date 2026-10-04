@@ -1,7 +1,8 @@
 # penpot-ai — розгортання й запуск
 
 Частина [[penpot-ai]]. Джерела: `raw/projects/penpot-ai/2026-10-03-build-session.md`,
-`raw/projects/penpot-ai/2026-10-04-audit-stickies-dashboard-session.md`.
+`raw/projects/penpot-ai/2026-10-04-audit-stickies-dashboard-session.md`,
+`raw/projects/penpot-ai/2026-10-04-load-perf-fonts-wasm-session.md`.
 
 ## Що стоїть
 
@@ -27,6 +28,7 @@
 - `nginx/ai-chat-inject.conf`: `sub_filter` вставляє
   `<script src="/plugins/ai-chat/inject.js" defer>` перед `</head>` лише сторінки застосунку
   (`index.html`, вибір — `map` в `ai-chat-map.conf`; з 2026-10-04, раніше — кожної HTML-сторінки);
+  з вечора 2026-10-04 перед ним ще блокуючий `<script src="/plugins/ai-chat/boot.js">` (скелетон);
   `/plugins/ai-chat/` віддається з `Cache-Control: no-cache` і з заголовками безпеки Penpot.
 - **`penpot-ai-store`** (з 2026-10-04): маленький Node-сервер без залежностей (`ai-store/server.mjs`,
   образ `node:22-alpine`, том `penpot_ai_store`), nginx віддає його як `/ai-store/`. Тримає те, чого
@@ -52,6 +54,11 @@
 - Міст вручну: `node bridge/server.mjs`.
 - Після зміни `nginx/*.conf` через git: `docker compose -p penpot restart penpot-frontend` — інакше
   контейнер втрачає конфіг (див. [[penpot-ai-gotchas]]).
+- **Копія Penpot з WebGL-рендерером** (гілка `render-wasm`, з 2026-10-04): у worktree
+  `~/penpot-render-wasm` — `scripts/frontend-wasm.sh` піднімає контейнер `penpot-frontend-wasm` на
+  http://127.0.0.1:9021 (збірка з гілки, той самий backend і база; вхід окремий від 9001). Файл
+  відкривати з `&wasm=true` в адресі. Станом на вечір 2026-10-04 контейнер працює — вимикати чи ні,
+  чекає відповіді Богдана.
 
 ## MCP Penpot для Claude Code (альтернатива чату)
 
