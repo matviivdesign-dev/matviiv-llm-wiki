@@ -150,3 +150,7 @@ raw/projects/one-page/: бриф Media Library зі скриншотом (2026-0
 ## [2026-10-04] ingest | penpot-ai — документація в репозиторій проєкту
 
 Богдан на «пуш» вказав репо `git@github.com:matviivdesign-dev/penpot-ai.git`. Особиста wiki не має віддаленого репо (знайдено лише порожній `Obsidian-sync` і робочий `ddd-agency/ddd-llm-wiki`), тож усю wiki туди не пушили: у репо проєкту покладено копію 8 сторінок `wiki/projects/penpot-ai/` (вікі-лінки → відносні) і обидва записи сесій у `docs/`, плюс кореневий README. Коміт `78e63f3`, запушено в `main`. Оновлено [[penpot-ai]].
+
+## [2026-10-04] ingest | wiki — приватний репозиторій на GitHub
+
+Богдан: «моє вікі залий на мій приватний акаунт git». Створено приватний `matviivdesign-dev/matviiv-llm-wiki` (особистий акаунт, не `ddd-agency`), `origin`; залито всі 4 гілки (`main`, `ingest/matviiv-design`, `ingest/matviiv-video`, `ingest/penpot-ai`), основна — `main`. Перед заливкою перевірено: 97 файлів, ключів/токенів не знайдено. Гілки ingest у `main` не злиті — це робиться лише за командою Богдана.
