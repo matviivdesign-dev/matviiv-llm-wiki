@@ -10,8 +10,30 @@ _Порожньо._
 
 ## Projects
 
-- [[costter]] — особистий фінансовий застосунок (ex-costkeeper): календар-трекер грошей з Monobank-синком, кредитною механікою й аналітикою; прод на costkeeper.app, йде цикл редизайну
+- [[costter]] — фінансовий SaaS-застосунок (ex-costkeeper): календар-трекер грошей з Monobank-синком, кредитною механікою й аналітикою; прод на costkeeper.app, йде цикл редизайну
 - [[costter-features]] — costter: детальний перелік можливостей по модулях (трекер, рахунки/кредити, аналітика, Monobank, сповіщення, інструменти, платформи)
+- [[costter-ai-integration]] — costter: варіанти підключення AI для фінансового аналізу (API vs self-hosted vs WebLLM), економіка, рекомендації
+- [[one-page]] — Onepage GmbH: дизайн для платформи-конструктора сайтів; дві задачі — редизайн Media Library і головна сторінка
+- [[one-page-prototype]] — one-page: розбір прототипу головної (12 секцій, копірайт, слоти під візуали, палітра-пастка)
+
+- [[matviiv-design]] — особистий сайт-портфоліо (Next.js 16, en/uk, система п'яти анкорів, акцент-шейдер); у розробці, стартує SEO-контент
+- [[seo-content-pipeline]] — matviiv.design: конвеєр SEO-статей — скіл seo-content, агенти seo-researcher-*/writer/editor, рішення по мові, кластерах, джерелах
+- [[ai-responsive-design]] — matviiv.design: стаття №1 «AI і адаптивність» — ключ `AI responsive design 2026`, прогалини видачі, структура, питання інтерв'ю
+
+## Analysis
+
+Технічний аналіз зовнішніх проєктів.
+
+- [[era-residence]] — premium real estate сайт на Webflow (Estepona, Spain): GSAP, Lenis, Barba.js, 93 w-embed, кастомний слайдер
+- [[sondaven]] — ultra-premium resort hotel сайт з WebGL 3D-сценами (Яремче, Україна): Slater.app, 185 w-embed, 120-фреймова hero-анімація, день/ніч автоматика
+
+## Patterns
+
+Колекція технічних рішень для перевикористання.
+
+- [[webgl-video-compositing-pixelation]] — "живі картини": композитинг зображень і відео з pixelation-ефектом через власний WebGL-рендерер (з Son Daven)
+- [[footer-logo-particle-interaction]] — інтерактивний логотип з партіклів, які реагують на мишу (з United Carriers)
+- [[fluxo-comfyui-product-shots]] — продукт-шоти в ComfyUI/FLUX: сірий предмет на #FFC426 без тіні, авто-очистка тексту (OCR+LaMa), engine+presets, ControlNet depth/pose (ingest 2026-09-07)
 
 ## People
 
