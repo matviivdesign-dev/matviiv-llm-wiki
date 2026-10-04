@@ -32,13 +32,13 @@ _Порожньо._
 - [[matviiv-video-gotchas]] — matviiv-video: технічні пастки (S3 checksum, Vercel symlink, Next 16, Cap-протокол, нотаризація)
 - [[matviiv-video-open-issues]] — matviiv-video: що лишилось (перший вхід у Supabase, Resend/SMTP, Google-вхід, DNS, CORS, Roll ключів, HEVC) і ідеї
 
-- [[penpot-ai]] — локальний Penpot 2.18 (Docker/Colima) з вбудованим AI-чатом у стилі Pencil (підписка Claude Code через міст або API-ключ, режими ⚡, варіанти ⊞, нотатки, браузер, Slides) і UI під Pencil/Figma: картки поверх полотна, лінійки як у Figma, History у вкладках; код у приватному `matviivdesign-dev/penpot-ai`
+- [[penpot-ai]] — локальний Penpot 2.18 (Docker/Colima) з вбудованим AI-чатом у стилі Pencil (підписка Claude Code через міст або API-ключ, режими ⚡, варіанти ⊞, нотатки, браузер, Slides) і UI під Pencil/Figma: картки поверх полотна, шапки як у Figma, масштаб-капсула, лінійки як у Figma, History у вкладках, полотно #101315; код у приватному `matviivdesign-dev/penpot-ai`
 - [[penpot-ai-setup]] — penpot-ai: Docker/Colima, compose, nginx-інжект, launchd-міст, команди; оцінка сервера для ~10 дизайнерів
 - [[penpot-ai-architecture]] — penpot-ai: вбудовування через nginx + `ɵcontext`, SES-пісочниця, два провайдери, міст `claude -p` + MCP, віддалений Chromium; розкладка «геометрію Penpot не чіпаємо» (картки в сітці, шим висот, полотно під картками)
 - [[penpot-ai-features]] — penpot-ai: повний перелік функцій чату й переробленого інтерфейсу
 - [[penpot-ai-decisions]] — penpot-ai: рішення (вбудовування замість плагіна, два провайдери, віддалений браузер, картки в сітці замість плаваючих панелей, лінійки як у Figma, History у вкладках)
 - [[penpot-ai-gotchas]] — penpot-ai: пастки й виправлення (Colima, кирилиця й шорткати, експорти, обрізані меню, `100vh` у панелях, координати лінійок і скролбара на різних масштабах, drag під панель)
-- [[penpot-ai-testing]] — penpot-ai: 27 headless-тестів і що реально перевірено
+- [[penpot-ai-testing]] — penpot-ai: 36 headless-тестів (зокрема на намальованих кадрах) і що реально перевірено
 - [[penpot-ai-open-issues]] — penpot-ai: ризики (глибока залежність від DOM Penpot), відомі обмеження UI, неперевірене, ідеї якості, сервер для команди
 
 ## Analysis

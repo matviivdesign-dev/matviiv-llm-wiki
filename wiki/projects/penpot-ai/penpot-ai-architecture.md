@@ -129,14 +129,32 @@ Penpot (браузер, localhost:9001)
   іконки через `mask`, плоскі кнопки, плашка `.ai-tab-indicator` (фабрика `makeTabIndicator`), FLIP
   для вкладок, неперервність при заміні рядка Penpot, `hold` на час багатокрокових перемикань.
   History/Actions і Design/Prototype/Inspect вставляються як власні кнопки, що керують Penpot.
+- **Шапки.** Обидві картки шапок по 60 px (рядок сітки зліва `60px + 8px`, справа `height: 60px`),
+  тож вкладки зліва й справа на одному рівні; шим висот віднімає ще `60 − 45.5 + 16` px. Зліва:
+  `project-tree` у `column-reverse` (файл над проєктом), вставлена кнопка `.ai-file-menu` (⌄) клікає
+  сховану ⋮ Penpot; головне меню — під шапкою, підменю — праворуч від виміряної ширини меню
+  (`--ai-submenu-left`, їхні `pos-N` зсунуті на `translate`); проєкт веде на
+  `#/dashboard/files?team-id&project-id` (`get-file` → `projectId`). Кнопка лівої панелі —
+  `.in-header`, коли панель відкрита.
+- **Масштаб.** `right_header__zoom-section` винесено `position: fixed` у правий нижній кут полотна
+  (`zoomPill`), додано кнопки «−»/«+», що надсилають keydown/keypress/keyup («−», «+»).
+- **Розділювачі.** Розділи `sidebar_options__element-options` і `menus_interactions__wrapper`
+  після першого: `margin-inline: -0.75rem; padding-inline: 0.75rem; border-top`, `max-width: none`.
+- **Колір полотна.** `--ai-canvas-bg` пам'ятається в localStorage (`ai-chat-canvas-bg:<file>`,
+  `…:last`), ставиться при старті скрипта, далі — з фону render-SVG (MutationObserver);
+  `defaultCanvasColour()` один раз на сторінку замінює #E8E9EA на #101315.
+- **Перебудови Penpot.** При зміні сторінки Penpot замінює весь `workspace-content`; спостерігач
+  на секції `workspace` і на панелі інструментів повертає наші кнопки в тому ж кадрі.
+- **Курсор при перетягуванні ручки** фіксується (`html.ai-cursor-lock`, `--ai-locked-cursor`).
+- Нижня палітра Penpot (`palette-wrapper`) — `display: none`.
 - **Панель інструментів** — вертикальна капсула в полотні, 8 px від картки (або від лінійки);
   при зміні лінійок — короткий transition. Стрілки ⌄ під групами відкривають варіанти через
   ArrowDown на кнопці групи.
 - Компактний UI: `html{font-size:14px}`; inline-ширини сегментованих кнопок × 14/16; `viewBox` для
   іконок.
 - Власні вкладки Agent і Slides — iframe поверх панелі вкладок (`OWN_TABS`), на 1 px усередині лінії.
-- Ширина правої панелі — власна ручка (256–496 px з рамкою, `ai-chat-right-width-v2`), лівої —
-  смужка Penpot.
+- Ширина правої панелі фіксована (збережене `ai-chat-right-width-v2` або 288 px), розширюється лише
+  під шапку; ручку прибрано 2026-10-04. Ліву змінює смужка Penpot.
 - Усе поверх Penpot перераховується в тому ж кадрі (`syncNow()` з ResizeObserver); під час зміни
   ширини `html.ai-resizing` вимикає pointer-events iframe і переходи.
 
