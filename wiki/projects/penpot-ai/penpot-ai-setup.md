@@ -3,7 +3,8 @@
 Частина [[penpot-ai]]. Джерела: `raw/projects/penpot-ai/2026-10-03-build-session.md`,
 `raw/projects/penpot-ai/2026-10-04-audit-stickies-dashboard-session.md`,
 `raw/projects/penpot-ai/2026-10-04-load-perf-fonts-wasm-session.md`,
-`raw/projects/penpot-ai/2026-10-05-webgl-default-own-renderer-session.md`.
+`raw/projects/penpot-ai/2026-10-05-webgl-default-own-renderer-session.md`,
+`raw/projects/penpot-ai/2026-10-05-webgl-audit-session.md`.
 
 ## Що стоїть
 
@@ -34,7 +35,10 @@
   `/plugins/ai-chat/` віддається з `Cache-Control: no-cache` і з заголовками безпеки Penpot.
 - З 2026-10-04 nginx має окремий `location = /js/render-wasm.js`: віддає наш `wasm-hook.js` (з
   `no-cache`), а файл Penpot — на запит з `&real=1` (`map $arg_real` в `ai-chat-map.conf`). З 2026-10-05
-  у `plugins/ai-chat/render-wasm/` лежить наша збірка рендера — [[penpot-ai-renderer]].
+  у `plugins/ai-chat/render-wasm/` лежить наша збірка рендера — [[penpot-ai-renderer]]. З аудиту
+  2026-10-05 той самий `location` віддає рідний файл Penpot, якщо нашої обгортки нема (`try_files …
+  /js/render-wasm.js =404`); на живому Penpot це запрацює після наступного перезапуску
+  frontend-контейнера.
 - **`penpot-ai-store`** (з 2026-10-04): маленький Node-сервер без залежностей (`ai-store/server.mjs`,
   образ `node:22-alpine`, том `penpot_ai_store`), nginx віддає його як `/ai-store/`. Тримає те, чого
   Penpot не зберігає: останні відкриті файли кожної людини (Recent у дашборді). Людину впізнає за
