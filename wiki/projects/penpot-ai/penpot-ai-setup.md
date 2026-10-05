@@ -2,7 +2,8 @@
 
 Частина [[penpot-ai]]. Джерела: `raw/projects/penpot-ai/2026-10-03-build-session.md`,
 `raw/projects/penpot-ai/2026-10-04-audit-stickies-dashboard-session.md`,
-`raw/projects/penpot-ai/2026-10-04-load-perf-fonts-wasm-session.md`.
+`raw/projects/penpot-ai/2026-10-04-load-perf-fonts-wasm-session.md`,
+`raw/projects/penpot-ai/2026-10-05-webgl-default-own-renderer-session.md`.
 
 ## Що стоїть
 
@@ -15,7 +16,8 @@
   пристрою в тій самій Wi-Fi, а реєстрація відкрита без підтвердження пошти.
 - Логи контейнерів обмежені: 3 файли по 10 МБ на сервіс (`x-logging` у compose).
 - Прапорці (`PENPOT_FLAGS`): `disable-email-verification enable-smtp enable-prepl-server
-  disable-secure-session-cookies enable-mcp enable-admin-console`.
+  disable-secure-session-cookies enable-mcp enable-admin-console`; у frontend з 2026-10-04 ще
+  `disable-render-wasm-info` (без напису «WebGL rendering» на полотні).
 - `PENPOT_SECRET_KEY` замінено на власний (значення в compose-файлі).
 - Акаунти зберігаються в локальному Postgres — усе тільки на цьому Mac.
 
@@ -30,6 +32,9 @@
   (`index.html`, вибір — `map` в `ai-chat-map.conf`; з 2026-10-04, раніше — кожної HTML-сторінки);
   з вечора 2026-10-04 перед ним ще блокуючий `<script src="/plugins/ai-chat/boot.js">` (скелетон);
   `/plugins/ai-chat/` віддається з `Cache-Control: no-cache` і з заголовками безпеки Penpot.
+- З 2026-10-04 nginx має окремий `location = /js/render-wasm.js`: віддає наш `wasm-hook.js` (з
+  `no-cache`), а файл Penpot — на запит з `&real=1` (`map $arg_real` в `ai-chat-map.conf`). З 2026-10-05
+  у `plugins/ai-chat/render-wasm/` лежить наша збірка рендера — [[penpot-ai-renderer]].
 - **`penpot-ai-store`** (з 2026-10-04): маленький Node-сервер без залежностей (`ai-store/server.mjs`,
   образ `node:22-alpine`, том `penpot_ai_store`), nginx віддає його як `/ai-store/`. Тримає те, чого
   Penpot не зберігає: останні відкриті файли кожної людини (Recent у дашборді). Людину впізнає за
@@ -57,8 +62,13 @@
 - **Копія Penpot з WebGL-рендерером** (гілка `render-wasm`, з 2026-10-04): у worktree
   `~/penpot-render-wasm` — `scripts/frontend-wasm.sh` піднімає контейнер `penpot-frontend-wasm` на
   http://127.0.0.1:9021 (збірка з гілки, той самий backend і база; вхід окремий від 9001). Файл
-  відкривати з `&wasm=true` в адресі. Станом на вечір 2026-10-04 контейнер працює — вимикати чи ні,
-  чекає відповіді Богдана.
+  відкривати з `&wasm=true` в адресі. З 2026-10-05 це лише місце для перевірки збірки перед викладкою:
+  `scripts/frontend-wasm.sh` піднімає, `scripts/frontend-wasm.sh stop` зупиняє; міст для нього —
+  `AI_CHAT_BRIDGE_PORT=9022 AI_CHAT_ORIGINS=http://127.0.0.1:9021 node bridge/server.mjs`. Після тестів
+  2026-10-05 обидва зупинено.
+- **Збірка рендера**: у `~/penpot/plugins/ai-chat-src` — `render-wasm/build.sh` (перший раз ставить
+  Rust, Emscripten і код Penpot у `~/.cache/penpot-render-wasm`, ~3 ГБ; далі ~1 хв), потім
+  `node build.mjs`.
 
 ## MCP Penpot для Claude Code (альтернатива чату)
 

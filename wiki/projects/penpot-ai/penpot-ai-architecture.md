@@ -2,7 +2,8 @@
 
 Частина [[penpot-ai]]. Джерела: `raw/projects/penpot-ai/2026-10-03-build-session.md`,
 `raw/projects/penpot-ai/2026-10-04-audit-stickies-dashboard-session.md`,
-`raw/projects/penpot-ai/2026-10-04-load-perf-fonts-wasm-session.md`.
+`raw/projects/penpot-ai/2026-10-04-load-perf-fonts-wasm-session.md`,
+`raw/projects/penpot-ai/2026-10-05-webgl-default-own-renderer-session.md`.
 Код: `~/penpot/plugins/ai-chat-src` (≈5000 рядків JS), збірка в `~/penpot/plugins/ai-chat`.
 
 ## Загальна схема
@@ -228,7 +229,9 @@ Penpot (браузер, localhost:9001)
   лінійок, скролбарів і груп з власним атрибутом `transform`; анімує ~0,2 с (клавіші 240 мс, колесо
   180 мс), масштаб по логарифму. Масштаб — з `ɵcontext.viewport.zoom`, ширина — з ResizeObserver.
 - Колесо: одиночний крок анімується з опорою під курсором; потік кроків (< 90 мс) — без анімації.
-- На гілці `render-wasm` на `<canvas>` вимикається.
+- На WebGL-полотні (основне з 2026-10-04) анімація йде інакше: проміжні вигляди малює сам рендер зі
+  свого кешу плиток, а SVG керування (виділення, назви дошок) отримує той самий CSS-трансформ —
+  [[penpot-ai-renderer]].
 
 ## Сторінка Fonts (2026-10-04)
 
@@ -242,6 +245,17 @@ Penpot (браузер, localhost:9001)
 - Перейменування «Libraries» → «UI Libraries»: engine мутує об'єкт модуля `translation.en.js` до
   того, як його прочитає Penpot.
 
+## WebGL-полотно (2026-10-04 → 05)
+
+- Полотно малює WebGL-рендерер Penpot (`render-wasm`), з 2026-10-05 — наша збірка його коду. nginx
+  віддає на адресі `/js/render-wasm.js` наш `wasm-hook.js`; він вантажить модуль і передає екземпляр у
+  `webgl.js`, який обгортає функції рендера: зсув вигляду (canvas на все вікно), утримання рендера на
+  час анімації зуму, наші лінійки (`webgl-rulers.js`), превʼю дошок на відеокарті, захист від бага
+  Penpot із буфером, свіжі індексні буфери.
+- `renderer-default.js` перехоплює перший запит профілю й ставить `renderer: wasm` тому, хто ще не
+  обирав.
+- Подробиці, таблиця змін у рендері й виміри — [[penpot-ai-renderer]].
+
 ## Файли
 
 - `src/engine.js` → `inject.js` — усе, що поверх Penpot (CSS, пісочниця, варіанти, курсори,
@@ -251,4 +265,8 @@ Penpot (браузер, localhost:9001)
 - `src/browser.{html,js,css}`, `src/slides.{html,js,css}`.
 - `src/boot.js` → `boot.js` (скелетон); `src/smooth-zoom.js`, `src/fonts-page.js`, `src/css-tighten.js`,
   `src/dashboard.js` — імпортуються в `engine.js`.
+- `src/webgl.js`, `src/webgl-rulers.js`, `src/renderer-default.js` (в `engine.js`); `src/wasm-hook.js` →
+  `wasm-hook.js` (окремий файл).
+- `render-wasm/` — патч до коду Penpot (`penpot-2.18.1.patch`), `build.sh`, README; готова збірка —
+  `plugins/ai-chat/render-wasm/`.
 - `bridge/server.mjs`, `bridge/browser.mjs`; `build.mjs`; `README.md`; `test/*.mjs`.
