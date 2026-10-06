@@ -4,8 +4,9 @@
 `raw/projects/penpot-ai/2026-10-04-audit-stickies-dashboard-session.md`,
 `raw/projects/penpot-ai/2026-10-04-load-perf-fonts-wasm-session.md`,
 `raw/projects/penpot-ai/2026-10-05-webgl-default-own-renderer-session.md`,
-`raw/projects/penpot-ai/2026-10-05-webgl-audit-session.md`.
-Код: `~/penpot/plugins/ai-chat-src` (≈5000 рядків JS), збірка в `~/penpot/plugins/ai-chat`.
+`raw/projects/penpot-ai/2026-10-05-webgl-audit-session.md`,
+`raw/projects/penpot-ai/2026-10-07-animate-keyframes-variables-tests-engine-session.md`.
+Код: `~/penpot/plugins/ai-chat-src` (≈5000 рядків JS на 2026-10-03; на 2026-10-06 — понад 19 000), збірка в `~/penpot/plugins/ai-chat`.
 
 ## Загальна схема
 
@@ -270,10 +271,58 @@ Penpot (браузер, localhost:9001)
   растеризатора, для WebGL-шляху — ще й у повідомленні воркеру Penpot.
 - Подробиці, таблиця змін у рендері й виміри — [[penpot-ai-renderer]].
 
+## engine.js на модулі (2026-10-06)
+
+Джерело: `raw/projects/penpot-ai/2026-10-07-animate-keyframes-variables-tests-engine-session.md`, розділ 9.
+
+- `src/engine.js` (64 рядки) — лише перелік модулів у порядку запуску; код — у `src/engine/*.js`, 33
+  файли: `base`, `chrome` (CSS поверх Penpot), `labels`, `shortcuts`, `compact-ui`, `canvas`,
+  `rulers`, `sidebar-toggles`, `right-width`, `left-tabs`, `zoom-pill`, `file-header`, `right-tabs`,
+  `slides`, `tooltips`, `sandbox`, `context`, `variants`, `cursors`, `notes`, `tool-chevrons`,
+  `browser-pane`, `rulers-watch`, `one-cursor`, `canvas-colour`, `panel-heights`, `drag-through`,
+  `edge-scrollbar`, `layout`, `panel`, `tick`, `skeleton`, `start`.
+- Правила: модуль бере сусідів лише через `import { … } from "../engine.js"` (тоді порядок виконання
+  задає тільки список у `engine.js`, хоч модулі й посилаються один на одного колами); те, що потрібне
+  іншому модулю, отримує `export`; змінну `let` пише лише її власний модуль, інші викликають функцію;
+  нова частина UI — новий файл і рядок у `engine.js`, зазвичай ще рядок у `tick()` і в `unmount()`.
+- `check-names.mjs` (його першим запускає `node build.mjs`): кожне ім'я в `src/` оголошене,
+  імпортоване й експортоване там, звідки його беруть. Збирач пропускає і забутий імпорт, і ім'я, якого
+  ніхто не експортує.
+- Різав скрипт; у незмінованій збірці код, що виконується при завантаженні, збігся рядок у рядок
+  (1 798 рядків).
+
+## Власна збірка фронтенда Penpot і мітка версії (2026-10-05 → 06)
+
+Джерело: `raw/projects/penpot-ai/2026-10-07-animate-keyframes-variables-tests-engine-session.md`, розділи 7, 11, 13.
+
+- `plugins/ai-chat-src/penpot-frontend/`: ClojureScript-застосунок Penpot 2.18.1 + наш патч
+  (`penpot-2.18.1.patch`), `build.sh` (потрібні Java і Clojure CLI; джерела й залежності — у
+  `~/.cache/penpot-frontend`, ~2 хвилини на збірку; `build.sh diff` записує зміни назад у патч).
+  Готова збірка лежить у git у `plugins/ai-chat/penpot-frontend/`.
+- nginx віддає `/js/…` і `/css/main.css` з неї, якщо вона є; інакше — файли Penpot.
+- Патч: Variables (колекції й режими на токенах Penpot, панель-таблиця, вкладка замість Tokens,
+  режими на дошках, прив'язка змінних до полів), F для інструмента фрейму, прокрутка таблиці змінних.
+- **Мітка версії**: збірка має мітку `ours-` + мітка Penpot; nginx вписує той самий префікс у
+  `index.html` (мітка, яку читає застосунок, і всі адреси з `?version=`), поки збірка є. Так жодна
+  адреса не збігається з тим, що браузер закешував з офіційної збірки (Penpot кешує свої файли на
+  тиждень). Застосунок Penpot сам перезавантажує сторінку, поки мітка в JS не збігається з міткою в
+  `index.html`, тому обидві мають бути однакові.
+
+## Режим Animate (2026-10-05 → 07)
+
+Дані у файлі Penpot (`aianim/blocks`, `aianim/keys`, `aianim/scene`), код у `src/animate.js` і
+`src/animate/`, панелі — iframe з `src/animate-pane.jsx`; показ через рендер WebGL. Докладно —
+[[penpot-ai-animate]].
+
 ## Файли
 
 - `src/engine.js` → `inject.js` — усе, що поверх Penpot (CSS, пісочниця, варіанти, курсори,
-  нотатки, панелі, вкладки, Slides, браузерна панель, синхронізація розкладки).
+  нотатки, панелі, вкладки, Slides, браузерна панель, синхронізація розкладки). З 2026-10-06 сам код —
+  у `src/engine/*.js`, `engine.js` лише перелічує модулі.
+- `src/animate.js`, `src/animate/{model,store,player,stage,export}.js`, `src/animate-pane.jsx`,
+  `src/animate.css` — режим Animate.
+- `penpot-frontend/` — патч і збирання фронтенда Penpot; `check-names.mjs` — перевірка імен перед
+  збіркою.
 - `src/ui.js`, `src/panel.html`, `src/style.css` — чат і обидва провайдери.
 - `src/prompt.js` — системний промпт і промпт критика; `src/chats.js` — історія.
 - `src/browser.{html,js,css}`, `src/slides.{html,js,css}`.
