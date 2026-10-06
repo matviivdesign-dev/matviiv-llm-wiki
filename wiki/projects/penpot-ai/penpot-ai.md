@@ -13,7 +13,8 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
 `raw/projects/penpot-ai/2026-10-04-load-perf-fonts-wasm-session.md` (завантаження без спалахів, шрифти, плавний зум, швидкодія, WebGL; 2026-10-04 день → вечір),
 `raw/projects/penpot-ai/2026-10-05-webgl-default-own-renderer-session.md` (WebGL основним, полотно на все вікно, власна збірка рендера Penpot; 2026-10-04 вечір → 05 ніч),
 `raw/projects/penpot-ai/2026-10-05-renderer-repo-docs.md` (знімок документації рендера й повідомлень комітів з репо),
-`raw/projects/penpot-ai/2026-10-05-webgl-audit-session.md` (глибокий аудит WebGL-полотна й рендера, 2026-10-05 день).
+`raw/projects/penpot-ai/2026-10-05-webgl-audit-session.md` (глибокий аудит WebGL-полотна й рендера, 2026-10-05 день),
+`raw/projects/penpot-ai/2026-10-06-selling-research.md` (чи можна продавати, 2026-10-06).
 
 ## Навіщо
 
@@ -146,6 +147,7 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
 - [[penpot-ai-testing]] — тести й що реально перевірено
 - [[penpot-ai-open-issues]] — що лишилось і ідеї
 - [[penpot-ai-figma-import]] — перенесення макетів і дизайн-систем з Figma (дослідження 2026-10-04)
+- [[penpot-ai-selling]] — чи можна продавати: MPL-2.0 дозволяє, але своя назва, відкриті патчі Penpot, Claude за правилами Anthropic (дослідження 2026-10-06)
 - [[penpot-ai-renderer]] — WebGL-полотно: як ми стоїмо між Penpot і рендером, що змінює наша збірка, виміри, як перезібрати
 
 ## Наступний крок

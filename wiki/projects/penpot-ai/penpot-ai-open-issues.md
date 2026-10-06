@@ -4,7 +4,8 @@
 `raw/projects/penpot-ai/2026-10-04-ui-polish-session.md`, `raw/projects/penpot-ai/2026-10-04-audit-stickies-dashboard-session.md`,
 `raw/projects/penpot-ai/2026-10-04-load-perf-fonts-wasm-session.md`,
 `raw/projects/penpot-ai/2026-10-05-webgl-default-own-renderer-session.md`,
-`raw/projects/penpot-ai/2026-10-05-webgl-audit-session.md`.
+`raw/projects/penpot-ai/2026-10-05-webgl-audit-session.md`,
+`raw/projects/penpot-ai/2026-10-06-selling-research.md`.
 
 ## Ризики
 
@@ -148,3 +149,11 @@
   Exporter; губляться прототипи, режими змінних на фрейм, властивості компонентів. Сумісність із
   Penpot 2.18 не перевірена — пробний перенос невеликого файлу TBD. Деталі —
   [[penpot-ai-figma-import]].
+
+## Продаж (2026-10-06)
+
+- Богдан спитав, чи може продавати свій Penpot. Можна (MPL-2.0), але зараз продукт до продажу не
+  готовий: назва з «penpot» (марка Kaleidos), змінені файли Penpot (два патчі) не опубліковані,
+  нема LICENSE/NOTICE/THIRD-PARTY-NOTICES, ключ API у браузері, режим «підписка» — сіра зона за
+  правилами Anthropic. Що продавати (хостинг / пакет / встановлення й підтримка) і нова назва — TBD.
+  Деталі — [[penpot-ai-selling]].
