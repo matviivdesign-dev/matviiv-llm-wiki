@@ -15,7 +15,8 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
 `raw/projects/penpot-ai/2026-10-05-renderer-repo-docs.md` (знімок документації рендера й повідомлень комітів з репо),
 `raw/projects/penpot-ai/2026-10-05-webgl-audit-session.md` (глибокий аудит WebGL-полотна й рендера, 2026-10-05 день),
 `raw/projects/penpot-ai/2026-10-06-selling-research.md` (чи можна продавати, 2026-10-06),
-`raw/projects/penpot-ai/2026-10-07-animate-keyframes-variables-tests-engine-session.md` (режим Animate з ключовими кадрами, злиття Variables, стабільні тести, `engine.js` на модулі, кеш браузера; 2026-10-05 вечір → 07 ніч).
+`raw/projects/penpot-ai/2026-10-07-animate-keyframes-variables-tests-engine-session.md` (режим Animate з ключовими кадрами, злиття Variables, стабільні тести, `engine.js` на модулі, кеш браузера; 2026-10-05 вечір → 07 ніч),
+`raw/projects/penpot-ai/2026-10-07-pen3d-research-plan-session.md` (open-source 3D-редактори як Spline, план Pen 3D; 2026-10-07).
 
 ## Навіщо
 
@@ -23,6 +24,14 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
   або API-ключ («опціонально через api і не через api»).
 - Розглядає Penpot на власному сервері для команди ~10 дизайнерів (відповідь про ціну —
   [[penpot-ai-setup]]). Рішення про сервер не прийнято — TBD.
+
+## Статус (2026-10-07, день: Pen 3D — план)
+
+- **Pen 3D**: 3D-редактор як Spline окремим типом файлу, як Figma Slides поруч із Figma Design; мета —
+  робити й генерувати 3D-сцени для вебсайтів. План із 7 кроків узгоджено, почато крок 1 (тип файлу) —
+  [[penpot-ai-pen3d]].
+- Дослідження: повного open-source аналога Spline немає; Pen 3D складається з three.js і бібліотек
+  під MIT/Apache — [[penpot-ai-3d-research]].
 
 ## Статус (2026-10-07, ніч: Animate, Variables, стабільні тести, engine.js на модулі)
 

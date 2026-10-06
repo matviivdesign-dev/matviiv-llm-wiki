@@ -5,7 +5,8 @@
 `raw/projects/penpot-ai/2026-10-04-load-perf-fonts-wasm-session.md`,
 `raw/projects/penpot-ai/2026-10-05-webgl-default-own-renderer-session.md`,
 `raw/projects/penpot-ai/2026-10-05-webgl-audit-session.md`,
-`raw/projects/penpot-ai/2026-10-07-animate-keyframes-variables-tests-engine-session.md`.
+`raw/projects/penpot-ai/2026-10-07-animate-keyframes-variables-tests-engine-session.md`,
+`raw/projects/penpot-ai/2026-10-07-pen3d-research-plan-session.md`.
 Дата рішень — 2026-10-03, якщо біля заголовка не вказано іншу.
 
 ## Чат вбудований в інтерфейс, а не плагін
@@ -272,3 +273,21 @@ Esc або натиск поза сценою. Раніше будь-який н
 
 Богдан написав «верни так як було щоб відкривалась панель зі всіма токенами», але причина була в
 кеші браузера: він не бачив Variables узагалі. Після виправлення кешу нова вкладка лишилась.
+
+## Pen 3D — окремий тип файлу (2026-10-07)
+
+Богдан хоче 3D-редактор як Spline усередині penpot-ai. Шлях до рішення: Claude спершу радив окремий
+застосунок (мета — сцени для сайтів на Next.js), Богдан уточнив «це прсто окремий модуль у penpot», а
+потім — «як у фігмі є фігма файл фігма слайдc так само я би хотів pen 3в». Рішення: **окремий тип
+файлу** з позначкою у файлі, за зразком сторінок-дошок на Excalidraw (`aichat/pageType = board`):
+Penpot зберігає й синхронізує сцену, оболонка й чат спільні. Відкинуто: окремий застосунок (втратив
+би дашборд, чат і сховище Penpot), 3D-шар у дизайн-файлі як основа (лишається кроком 7 — вставка).
+Деталі — [[penpot-ai-pen3d]].
+
+## Pen 3D на three.js без React Three Fiber (2026-10-07)
+
+R3F 9 вимагає React 19, а плагін на React 18; R3F 8.x (React 18) востаннє оновлювався 2025-02-19.
+three.js має власні стрілки переміщення й керування камерою; потрібні бібліотеки (three-mesh-bvh,
+camera-controls, manifold, troika) від React не залежать. Панелі — React 18, як в Animate. Чужі
+редактори (Three.js Editor, PlayCanvas Editor, Zephyr3D — усі MIT) — лише джерело логіки;
+AGPL-код (Triplex, studio Theatre.js) не брати — [[penpot-ai-3d-research]].
