@@ -5,7 +5,8 @@
 `raw/projects/penpot-ai/2026-10-04-load-perf-fonts-wasm-session.md`,
 `raw/projects/penpot-ai/2026-10-05-webgl-default-own-renderer-session.md`,
 `raw/projects/penpot-ai/2026-10-05-webgl-audit-session.md`,
-`raw/projects/penpot-ai/2026-10-07-animate-keyframes-variables-tests-engine-session.md`.
+`raw/projects/penpot-ai/2026-10-07-animate-keyframes-variables-tests-engine-session.md`,
+`raw/projects/penpot-ai/2026-10-07-pen3d-step1-session.md`.
 Код: `~/penpot/plugins/ai-chat-src` (≈5000 рядків JS на 2026-10-03; на 2026-10-06 — понад 19 000), збірка в `~/penpot/plugins/ai-chat`.
 
 ## Загальна схема
@@ -313,6 +314,13 @@ Penpot (браузер, localhost:9001)
 Дані у файлі Penpot (`aianim/blocks`, `aianim/keys`, `aianim/scene`), код у `src/animate.js` і
 `src/animate/`, панелі — iframe з `src/animate-pane.jsx`; показ через рендер WebGL. Докладно —
 [[penpot-ai-animate]].
+
+## Pen 3D (2026-10-07)
+
+Тип файлу `aichat/fileType = 3d` у даних плагіна самого файлу; у 3D-файлі iframe `pen3d.html`
+(three.js) рівно над полотном, як дошка на Excalidraw; індекс 3D-файлів для карток дашборда — в
+`ai-store` (`GET/POST /file-types`, доступ перевіряється через `get-file-summary`). Код: `src/pen3d.js`,
+`src/pen3d/{types,dashboard}.js`, `src/pen3d-app.js`. Докладно — [[penpot-ai-pen3d]].
 
 ## Файли
 
