@@ -34,7 +34,8 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
 `raw/projects/penpot-ai/2026-10-07-relume-sitemap-research.md` (як працює sitemap у Relume: модель даних, генерація, ручне редагування, розкладка),
 `raw/projects/penpot-ai/2026-10-07-sitemap-session.md` і `raw/projects/penpot-ai/2026-10-07-sitemap-merge.md` (Sitemap-сторінки з логікою Relume; доробки після злиття),
 `raw/projects/penpot-ai/2026-10-07-people-pill-session.md` (люди у файлі на окремій плашці),
-`raw/projects/penpot-ai/2026-10-07-people-figma-session.md` (люди як у Figma, кнопка правої панелі в її шапці).
+`raw/projects/penpot-ai/2026-10-07-people-figma-session.md` (люди як у Figma, кнопка правої панелі в її шапці),
+`raw/projects/penpot-ai/2026-10-07-icons-undo-z-session.md` (іконка кнопок панелей, без undo/redo на дошці, Z на sitemap).
 
 ## Навіщо
 
@@ -42,6 +43,14 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
   або API-ключ («опціонально через api і не через api»).
 - Розглядає Penpot на власному сервері для команди ~10 дизайнерів (відповідь про ціну —
   [[penpot-ai-setup]]). Рішення про сервер не прийнято — TBD.
+
+## Статус (2026-10-07, ніч: іконка кнопок панелей, без undo/redo на дошці, Z на sitemap)
+
+Джерело: `raw/projects/penpot-ai/2026-10-07-icons-undo-z-session.md`. На живому, `main` `110160b`, `2531838`, `0f2dcc6` + збірка `cf659d0`; push не робився.
+
+- Іконка кнопок панелей більше не стиснута (була 16 px замість 18 і розмивалась на 1x); на дошці нема кнопок ↶ ↷;
+  на sitemap — Z (клік, ⌥, рамка), і плавне масштабування мапи тримає свою точку, а не дзеркальну
+  ([[penpot-ai-sitemap]], [[penpot-ai-features]]).
 
 ## Статус (2026-10-07, ніч: люди як у Figma, кнопка панелі в шапці)
 

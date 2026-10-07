@@ -68,3 +68,6 @@
   дошці).
 - Claude бачить мапу в контексті (`pageType: "sitemap"`) і має `sitemap.get / set / addPage / updatePage /
   removePage / addSection / updateSection / removeSection / moveSection`.
+- Z (2026-10-07, ніч, `0f2dcc6`): тримати Z і клікнути — ×1,3 навколо точки, з ⌥ — віддалити, Z і рамка — до рамки;
+  `site.js` пересилає Z, ⌥, ± і ⇧0–2 у вікно, коли клавіатура в сторінки Penpot. Тоді ж виправлено знак у плавному
+  масштабуванні: воно тримало дзеркальну точку (`raw/projects/penpot-ai/2026-10-07-icons-undo-z-session.md`).
