@@ -23,7 +23,8 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
 `raw/projects/penpot-ai/2026-10-07-pen3d-no-slides-session.md` (без Slides у 3D; повний прогін тестів),
 `raw/projects/penpot-ai/2026-10-07-pen3d-previews-edit-session.md` (прев'ю на картках, ручне редагування, вада Ctrl+Z Penpot),
 `raw/projects/penpot-ai/2026-10-07-pen3d-polish-and-colours-session.md` (сцена на все вікно, Objects/Scenes; колір полотна #19191c, кнопка чату, поле кольору з #rrggbbaa, блимання полотна),
-`raw/projects/penpot-ai/2026-10-07-pen3d-layers-session.md` і `raw/projects/penpot-ai/2026-10-07-pen3d-layers-merge.md` (3D-сцени як шари в дизайн-файлах, вікно налаштувань сцени; злиття).
+`raw/projects/penpot-ai/2026-10-07-pen3d-layers-session.md` і `raw/projects/penpot-ai/2026-10-07-pen3d-layers-merge.md` (3D-сцени як шари в дизайн-файлах, вікно налаштувань сцени; злиття),
+`raw/projects/penpot-ai/2026-10-07-pen3d-picker-size-session.md` (картка вибору 3D-сцен, знімок шару як сцена, розмір сцени).
 
 ## Навіщо
 
@@ -48,7 +49,12 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
 
 ## Статус (2026-10-07, вечір: 3D-сцени в макеті)
 
-Сесія `23`; на живому, `~/penpot` `main` `dd3a1a2`; push не робився.
+Сесія `23`; на живому, `~/penpot` `main` `dd3a1a2` → `9e741c3`; push не робився.
+
+- Пізніше того ж вечора: «3D» відкриває картку **3D scenes** (пошук, прев'ю кожної сцени, перетягування на
+  полотно); знімок шару — як сцена (прозорий лише для сцени з самих об'єктів, скло без дірок); **розмір сцени**
+  (1920 × 1080 тощо: рамка у вікні, знімки, шар у макеті в цьому розмірі) — [[penpot-ai-pen3d]]. Знайдено:
+  WebGL-рендер Penpot повертає `resize(720, 480)` як 719,99998 × 480,00002 — [[penpot-ai-gotchas]].
 
 - **3D-сцени як шари в дизайн-файлах**, як Spline у Figma — [[penpot-ai-pen3d]]: кнопка «3D» → 3D-файл →
   сцена → шар-знімок, пов'язаний зі сценою (перезнімається при зміні розміру, ракурсу, фону, сцени);

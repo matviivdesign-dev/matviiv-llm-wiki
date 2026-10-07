@@ -368,3 +368,7 @@ Edit / Preview піднято над вікнами біля панелі інс
 Сесія `4e`. Богдан: «перед тим зафіксуй все у wiki» (перед роботою над якістю рендера 3D). Нове джерело: `raw/projects/penpot-ai/2026-10-07-afternoon-ui-polish-session.md` —
 усі прохання дня з цитатами і що зроблено (коміти `68abfb2` … `43c2bf0`). Оновлено [[penpot-ai]] (статус і наступний
 крок), [[penpot-ai-open-issues]], index.
+
+## [2026-10-07] ingest | penpot-ai — вибір 3D-сцен, знімок шару, розмір сцени
+
+Сесія `23`. Богдан: «не зручно вибирати сцени», «і первю погане»; через `4e` — «розміри сцени? тут можемо задати. наприклад 1920 на 1080 щоб потім в дизайн вставити». `3daeed3` (картка 3D scenes, знімок як сцена, скло без дірок), `9e741c3` (Size) у `main`, на живому: pen3d-layers 39, pen3d-edit 38. Знайдено: WebGL-рендер Penpot повертає resize як 719,99998. Джерело: `raw/projects/penpot-ai/2026-10-07-pen3d-picker-size-session.md`. Оновлено [[penpot-ai-pen3d]], [[penpot-ai]], [[penpot-ai-features]], [[penpot-ai-testing]], [[penpot-ai-decisions]], [[penpot-ai-gotchas]], [[penpot-ai-open-issues]], index.
