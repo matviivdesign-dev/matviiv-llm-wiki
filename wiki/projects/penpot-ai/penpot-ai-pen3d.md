@@ -3,7 +3,8 @@
 Частина [[penpot-ai]]. Джерела: `raw/projects/penpot-ai/2026-10-07-pen3d-research-plan-session.md`,
 `raw/projects/penpot-ai/2026-10-07-pen3d-step1-session.md`,
 `raw/projects/penpot-ai/2026-10-07-pen3d-new-file-menus-session.md`,
-`raw/projects/penpot-ai/2026-10-07-pen3d-ai-session.md`.
+`raw/projects/penpot-ai/2026-10-07-pen3d-ai-session.md`,
+`raw/projects/penpot-ai/2026-10-07-pen3d-no-slides-session.md`.
 Дослідження аналогів і бібліотек — [[penpot-ai-3d-research]]; рішення — [[penpot-ai-decisions]].
 
 ## Що це
@@ -25,6 +26,8 @@
   `scene3d`, `fileType: "3d"` у контексті, знімок сцени через `export_shape`, розділ про 3D у промпті,
   3D-вітання. Це ядро кроку 2 і крок 3 плану, без ручного редагування. `pen3d-ai.mjs` — 22/22 на живому,
   зі справжнім запитом до Claude.
+- 2026-10-07: у 3D-файлі немає вкладки Slides (Богдан: «slider в 3д не має бути . для чого?»):
+  сторінки — сцени, а не дошки; відкрита Slides → чат (`eb06ca0`).
 
 ## Як зроблено (крок 1)
 
