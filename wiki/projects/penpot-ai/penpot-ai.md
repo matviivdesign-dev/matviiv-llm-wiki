@@ -32,7 +32,8 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
 `raw/projects/penpot-ai/2026-10-07-flow-step1-session.md` (Flow-файли, ітерація 1: Prompt → Image на ComfyUI),
 `raw/projects/penpot-ai/2026-10-07-nodes-step2-session.md` (Nodes, ітерація 2: File, Edit, Remove background, Upscale, запуск ланцюжка),
 `raw/projects/penpot-ai/2026-10-07-relume-sitemap-research.md` (як працює sitemap у Relume: модель даних, генерація, ручне редагування, розкладка),
-`raw/projects/penpot-ai/2026-10-07-sitemap-session.md` і `raw/projects/penpot-ai/2026-10-07-sitemap-merge.md` (Sitemap-сторінки з логікою Relume; доробки після злиття).
+`raw/projects/penpot-ai/2026-10-07-sitemap-session.md` і `raw/projects/penpot-ai/2026-10-07-sitemap-merge.md` (Sitemap-сторінки з логікою Relume; доробки після злиття),
+`raw/projects/penpot-ai/2026-10-07-people-pill-session.md` (люди у файлі на окремій плашці).
 
 ## Навіщо
 
@@ -40,6 +41,14 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
   або API-ключ («опціонально через api і не через api»).
 - Розглядає Penpot на власному сервері для команди ~10 дизайнерів (відповідь про ціну —
   [[penpot-ai-setup]]). Рішення про сервер не прийнято — TBD.
+
+## Статус (2026-10-07, ніч: люди на окремій плашці)
+
+Джерело: `raw/projects/penpot-ai/2026-10-07-people-pill-session.md`. На живому, `main` `c505921` + збірка `92cbfdd`; push не робився.
+
+- Аватарки людей у файлі — на окремій плашці на полотні, ліворуч від круглої кнопки правої панелі, у вигляді
+  капсули масштабу; «+N» розгортає всіх у тій самій плашці; шапка правої панелі — самі іконки
+  ([[penpot-ai-features]]). `popups.mjs` з дев'ятьма людьми 15/15 на живому.
 
 ## Статус (2026-10-07, ніч: Sitemap-сторінки)
 
