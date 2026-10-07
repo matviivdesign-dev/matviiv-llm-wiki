@@ -464,3 +464,8 @@ Edit / Preview піднято над вікнами біля панелі інс
 Сесія `4e`. Богдан: «коміт пуш і фіксуй все у wiki все що ми зробили». Джерело: `raw/projects/penpot-ai/2026-10-07-night-hover-sitemap-image-chat-session.md`. Оновлено [[penpot-ai]] (статус,
 наступний крок), [[penpot-ai-sitemap]], [[penpot-ai-features]], [[penpot-ai-gotchas]], [[penpot-ai-open-issues]],
 [[penpot-ai-decisions]], [[penpot-ai-testing]], index. `~/penpot` `main` і wiki запушено.
+
+## [2026-10-07] query | penpot-ai — вартість утримання платформи
+
+Богдан: «Рлзрахуй вартість утримання всіх платформи скільки буде коштувати сервер». Розрахунок (сервер, Claude,
+генерація картинок, команди 1 / 10 / 50) — у [[penpot-ai-setup]], розділ «Вартість утримання платформи».
