@@ -16,6 +16,26 @@
 | **Claude за правилами Anthropic** | Стороннім продуктам заборонено давати вхід Claude.ai чи пускати запити через Pro/Max-підписку за користувачів; використання не можна перепродавати | Основний режим — API-ключ. Свій ключ — тільки на сервері. «Підписка» — лише коли кожен сам входить у свій незмінений Claude Code |
 | **Повідомлення про ліцензії** | MPL п. 3.4; MIT вимагає зберігати текст ліцензії | Файл THIRD-PARTY-NOTICES (MIT-пакети, Mediabunny — MPL-2.0), шапки Penpot не прибирати |
 
+## Одна підписка Claude на сервері для всіх — ні (перевірено 2026-10-07, ніч)
+
+Богдан: «І чи можемо на сервері активувати акаунт по підписці клода щоб в середині можна було користуватись».
+Офіційна сторінка Claude Code «Legal and compliance» (code.claude.com/docs/en/legal-and-compliance) на 2026-10-07:
+
+- Вхід підпискою (OAuth) — лише для власника підписки й «звичайного використання»; «Advertised usage limits for
+  Pro and Max plans assume ordinary, individual usage». Anthropic не дозволяє «route requests through Free, Pro,
+  or Max plan credentials on behalf of their users» і збирати / зберігати їхні токени; може блокувати без попередження.
+- Якщо продукт запускає Claude Code для людей: незмінений бінарник, Commercial Terms, і «Each end user must
+  authenticate with their own Anthropic API key, Claude subscription plan credentials…» — платити за них чи
+  перепродавати не можна.
+- Дозволено: свій API-ключ на сервері «for use by the customer's own authorized users», якщо платить власник ключа
+  й не перепродає; і щоб кожен входив **своєю** підпискою в незмінений Claude Code, «including where a platform
+  hosts Claude Code».
+
+Отже для команди: (1) API-ключ організації на сервері — ключ треба перенести з браузера на сервер (проксі);
+(2) кожен дизайнер — своє місце в Claude Team ($25 Standard / $125 Premium за місце на місяць, від 5 місць;
+неперевірено, де саме є Claude Code) і вхід сам: свій міст на комп'ютері або свій Claude Code на сервері через
+вхід Anthropic (окремий процес і тека налаштувань на людину; не зроблено).
+
 ## Що можна лишити закритим
 
 - Власний код — чат, переробку інтерфейсу (`engine/`), Animate, Slides, дошки, міст. Це нові файли,
