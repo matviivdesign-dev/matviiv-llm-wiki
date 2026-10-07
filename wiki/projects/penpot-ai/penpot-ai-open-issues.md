@@ -6,7 +6,8 @@
 `raw/projects/penpot-ai/2026-10-05-webgl-default-own-renderer-session.md`,
 `raw/projects/penpot-ai/2026-10-05-webgl-audit-session.md`,
 `raw/projects/penpot-ai/2026-10-06-selling-research.md`,
-`raw/projects/penpot-ai/2026-10-07-animate-keyframes-variables-tests-engine-session.md`.
+`raw/projects/penpot-ai/2026-10-07-animate-keyframes-variables-tests-engine-session.md`,
+`raw/projects/penpot-ai/2026-10-07-animate-marquee-toolbar-windows-perf-scale-session.md`.
 
 ## Ризики
 
@@ -131,6 +132,19 @@
 - Лишилось ~5 мс на крок щипка від нашого CSS на великих файлах.
 - Чому `css-tighten` на всіх стилях ламав перетягування на дошці — не з'ясовано.
 - Нестабільний тест виділення на дошці — у сесії 5a.
+
+## Масштаб (2026-10-07)
+
+- Запис файлу Penpot на кожну зміну на сторінці 4 521 фігури — 55–70 мс (його конвеєр змін), наша
+  частина 12–14 мс. Зменшити можна лише патчем фронтенда Penpot (власна збірка є) — не робилось.
+- Відкриття режиму Animate на такій сторінці 3,0 с: наші 0,36 с, решта — перемальовування Penpot
+  (задача ~0,8 с) і примусовий layout після зміни класу на `<html>`.
+- Кадр рендера з 400 рухомими шарами — 45 fps в одному проході по виду; з одним — 58. Межа
+  рендера, не наша.
+- Тік движка в режимі Animate на великій сторінці ≈ 30 мс кожні 500 мс (`noteUi`, `observeLayout`,
+  `dressPenpot`): далі — робити тік лише на зміни, а не за таймером.
+- Блимання при зміні значень: вилікувано з виміром; підтвердження Богдана на його файлі ще немає
+  (як і для курсора часу).
 
 ## Не відтворено (2026-10-04)
 
