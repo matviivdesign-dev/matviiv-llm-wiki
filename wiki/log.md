@@ -410,3 +410,7 @@ Edit / Preview піднято над вікнами біля панелі інс
 ## [2026-10-07] query | penpot-ai — Flow → Nodes; на чому генерується
 
 З розмови. Богдан: «флоу не дуже хорош назва» → з Pipeline / Nodes / Generator / Studio обрав «Nodes - давай» → `f032f6f` у `main` (Nodes file, Untitled Nodes, сторінки Nodes N; у коді й даних лишилось flow); на живому `flow.mjs` 22/22 без генерації. Питання «на яких моделях», «на локальних вірно?», «лише нода тексту і нода результату?» — одна модель FLUX.2 Klein 4B локально в ComfyUI; два вузли, Image — генератор і результат разом. Оновлено [[penpot-ai-flow]], [[penpot-ai]], index.
+
+## [2026-10-07] ingest | penpot-ai — Nodes, ітерація 2: File, Edit, Remove background, Upscale, ланцюжок
+
+Богдан: «які дальше ноди нам би варто було б добавити?» → «зроби наступну ітерацію»; посеред роботи — скриншот вузла File з Weavy: «ось як має виглядти модуль імпорт». Зроблено чотири вузли (усе в ComfyUI на Mac), запуск ланцюжка з ключами результатів, вигляд вузлів за скриншотом; `3e8e3fd` у `main`, ai-store перезапущено; `flow.mjs` 42/42, `pen3d` 38, `smoke` 21 на живому. Джерело: `raw/projects/penpot-ai/2026-10-07-nodes-step2-session.md`. Оновлено [[penpot-ai-flow]], [[penpot-ai]], [[penpot-ai-testing]], index.

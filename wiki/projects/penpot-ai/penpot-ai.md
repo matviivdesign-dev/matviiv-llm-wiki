@@ -29,7 +29,8 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
 `raw/projects/penpot-ai/2026-10-07-board-zoom-session.md` (масштаб на дошці як на дизайн-сторінці; щільніша сітка точок),
 `raw/projects/penpot-ai/2026-10-07-board-view-memory-session.md` (дошка пам'ятає свій вид),
 `raw/projects/penpot-ai/2026-10-07-flow-research.md` (open source для нодового редактора картинок: бібліотеки, бекенди, Weave),
-`raw/projects/penpot-ai/2026-10-07-flow-step1-session.md` (Flow-файли, ітерація 1: Prompt → Image на ComfyUI).
+`raw/projects/penpot-ai/2026-10-07-flow-step1-session.md` (Flow-файли, ітерація 1: Prompt → Image на ComfyUI),
+`raw/projects/penpot-ai/2026-10-07-nodes-step2-session.md` (Nodes, ітерація 2: File, Edit, Remove background, Upscale, запуск ланцюжка).
 
 ## Навіщо
 
@@ -37,6 +38,14 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
   або API-ключ («опціонально через api і не через api»).
 - Розглядає Penpot на власному сервері для команди ~10 дизайнерів (відповідь про ціну —
   [[penpot-ai-setup]]). Рішення про сервер не прийнято — TBD.
+
+## Статус (2026-10-07, вечір: Nodes, ітерація 2)
+
+Джерело: `raw/projects/penpot-ai/2026-10-07-nodes-step2-session.md`. На живому, `main` `3e8e3fd`; push не робився.
+
+- Шість вузлів у Nodes-файлах: Prompt, **File**, Image, **Edit**, **Remove background**, **Upscale** — усе локально
+  в ComfyUI на Mac; Run запускає ланцюжок перед вузлом (лише те, що не має свіжої картинки). Вузли — за
+  скриншотом Weavy від Богдана. `flow.mjs` 42/42 на живому ([[penpot-ai-flow]]).
 
 ## Статус (2026-10-07, вечір: Flow-файли)
 
