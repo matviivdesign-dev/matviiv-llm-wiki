@@ -239,8 +239,10 @@ Duplicate / Delete, глобальний Navbar на двох сторінках
 
 Джерело: `raw/projects/penpot-ai/2026-10-07-people-pill-session.md`. `popups.mjs` (8 інших сесій, «+7») перевіряє
 плашку: `position: fixed`, за 4 px ліворуч від кнопки правої панелі, на рівні з нею, 36 px, усі аватарки всередині;
-`preview-mode.mjs` — що в Preview її нема. `panel-bounds.mjs` на `main` падає 18/21 від відступів 8/4 (`4e`
-поправить тест).
+`preview-mode.mjs` — що в Preview її нема. `panel-bounds.mjs` на `main` падав 18/21 від відступів 8/4 (`4e`
+поправила тест, 21/21). Пізніше: `popups.mjs` міряє плашку від картки шапки, кнопку правої панелі в шапці й список
+усіх (9, ти перший); `boot.mjs` рахує плашку людей серед карток (19 і 16 перевірок,
+`raw/projects/penpot-ai/2026-10-07-people-figma-session.md`).
 
 ## Що не перевірено
 

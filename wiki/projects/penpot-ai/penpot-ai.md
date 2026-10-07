@@ -33,7 +33,8 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
 `raw/projects/penpot-ai/2026-10-07-nodes-step2-session.md` (Nodes, ітерація 2: File, Edit, Remove background, Upscale, запуск ланцюжка),
 `raw/projects/penpot-ai/2026-10-07-relume-sitemap-research.md` (як працює sitemap у Relume: модель даних, генерація, ручне редагування, розкладка),
 `raw/projects/penpot-ai/2026-10-07-sitemap-session.md` і `raw/projects/penpot-ai/2026-10-07-sitemap-merge.md` (Sitemap-сторінки з логікою Relume; доробки після злиття),
-`raw/projects/penpot-ai/2026-10-07-people-pill-session.md` (люди у файлі на окремій плашці).
+`raw/projects/penpot-ai/2026-10-07-people-pill-session.md` (люди у файлі на окремій плашці),
+`raw/projects/penpot-ai/2026-10-07-people-figma-session.md` (люди як у Figma, кнопка правої панелі в її шапці).
 
 ## Навіщо
 
@@ -41,6 +42,13 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
   або API-ключ («опціонально через api і не через api»).
 - Розглядає Penpot на власному сервері для команди ~10 дизайнерів (відповідь про ціну —
   [[penpot-ai-setup]]). Рішення про сервер не прийнято — TBD.
+
+## Статус (2026-10-07, ніч: люди як у Figma, кнопка панелі в шапці)
+
+Джерело: `raw/projects/penpot-ai/2026-10-07-people-figma-session.md`. На живому, `main` `4f51cb3` + збірка `1abed7f`; push не робився.
+
+- Стрілка після аватарок відкриває список усіх у файлі з іменами, ти перший «(You)»; кругла кнопка правої панелі
+  тепер у її шапці, ліворуч ([[penpot-ai-features]]). `popups.mjs` 19/19 на живому.
 
 ## Статус (2026-10-07, ніч: люди на окремій плашці)
 
