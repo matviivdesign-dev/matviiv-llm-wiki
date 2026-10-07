@@ -377,3 +377,7 @@ Edit / Preview піднято над вікнами біля панелі інс
 
 Сесія `4e`. Богдан: «як можна добитись щоб 3D максимально якісне було», «роби». Джерело: `raw/projects/penpot-ai/2026-10-07-pen3d-render-quality-session.md`. Зроблено й злито в
 `main` (`c876788`, `808d0fd`). Оновлено [[penpot-ai]], [[penpot-ai-open-issues]], [[penpot-ai-gotchas]], index.
+
+## [2026-10-07] ingest | penpot-ai — 3D-шар живий у режимі перегляду
+
+Сесія `23`. Богдан: «а ми можемо зробити що коли ми переходи в режим превю щоб 3д сцена була жива» → `637a99f` (+ збірка `a65af94`) у `main`: у перегляді (▶) сцена грає в групі шару в SVG, камера за мишею, кліки проходять; на живому pen3d-view 9, smoke 21. Джерело: `raw/projects/penpot-ai/2026-10-07-pen3d-view-live-session.md`. Оновлено [[penpot-ai-pen3d]], [[penpot-ai]], [[penpot-ai-features]], [[penpot-ai-testing]], [[penpot-ai-architecture]], [[penpot-ai-gotchas]], index.

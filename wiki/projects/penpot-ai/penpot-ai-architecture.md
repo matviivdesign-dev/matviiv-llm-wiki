@@ -423,3 +423,11 @@ Pen 3D — напряму. Виділення на полотні — `--color-a
   `components/color_input.cljs` з `on-change-alpha`, `color_row.cljs`, `colorpicker/color_inputs.cljs`).
 - Зміна фону полотна на WebGL — `webgl.js` обгортає `_set_canvas_background`: наступний `_render` з
   `SYNC_TILES` ([[penpot-ai-renderer]]).
+
+## Живий 3D-шар у режимі перегляду (2026-10-07)
+
+Джерело: `raw/projects/penpot-ai/2026-10-07-pen3d-view-live-session.md`. `src/pen3d/viewer.js`: на `#/view` дані файлу (`get-file`) дають 3D-шари сторінки; у групу
+`g#shape-<id>` перегляду (не в смузі мініатюр) після `g#fills-<id>` іде `<foreignObject>` (x, y, розмір і `transform`
+рисунка) з `pen3d.html?mode=live`; `pointer-events: none`; картинка — `opacity: 0`, коли сцену намальовано.
+`window.pen3d.pointer(x, y)` (−1…1 над шаром) — камера повертається навколо цілі до 7° / 4°, плавно. MutationObserver —
+лише в режимі перегляду.
