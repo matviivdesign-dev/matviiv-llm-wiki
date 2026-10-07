@@ -273,3 +273,7 @@ Penpot не працював — Colima була зупинена; запуще�
 `raw/projects/penpot-ai/2026-10-07-neutral-theme-session.md`. Оновлено [[penpot-ai]], [[penpot-ai-features]], [[penpot-ai-architecture]], [[penpot-ai-decisions]],
 [[penpot-ai-gotchas]], [[penpot-ai-open-issues]], index. Код: `~/penpot` `main` `2809d77` на живому.
 Push — лише за командою.
+
+## [2026-10-07] ingest | penpot-ai — Pen 3D: ручне редагування на живому
+
+Сесія `23`. Сесія `4e` відповіла «go» → `main` перемотано на `33d0e99`, зібрано; на живому: pen3d-edit 25, pen3d 36, smoke 21, notes 17, dashboard 17, board-select 12, sticky 43; pen3d-ai один раз втратив сцену після перезавантаження, дев'ять наступних прогонів — ні (причину не знайдено, тест посилено: `d7c1135`). Поверх — нейтральна тема сесії `4e` (`faed1f1`, `2809d77`, рамка вибору 3D у синьому); після неї pen3d-edit 25, pen3d-ai 23. Оновлено [[penpot-ai-pen3d]], [[penpot-ai-open-issues]].
