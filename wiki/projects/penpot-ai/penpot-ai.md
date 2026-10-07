@@ -27,7 +27,9 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
 `raw/projects/penpot-ai/2026-10-07-pen3d-picker-size-session.md` (картка вибору 3D-сцен, знімок шару як сцена, розмір сцени),
 `raw/projects/penpot-ai/2026-10-07-pen3d-view-live-session.md` (3D-шар живий у режимі перегляду),
 `raw/projects/penpot-ai/2026-10-07-board-zoom-session.md` (масштаб на дошці як на дизайн-сторінці; щільніша сітка точок),
-`raw/projects/penpot-ai/2026-10-07-board-view-memory-session.md` (дошка пам'ятає свій вид).
+`raw/projects/penpot-ai/2026-10-07-board-view-memory-session.md` (дошка пам'ятає свій вид),
+`raw/projects/penpot-ai/2026-10-07-flow-research.md` (open source для нодового редактора картинок: бібліотеки, бекенди, Weave),
+`raw/projects/penpot-ai/2026-10-07-flow-step1-session.md` (Flow-файли, ітерація 1: Prompt → Image на ComfyUI).
 
 ## Навіщо
 
@@ -35,6 +37,16 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
   або API-ключ («опціонально через api і не через api»).
 - Розглядає Penpot на власному сервері для команди ~10 дизайнерів (відповідь про ціну —
   [[penpot-ai-setup]]). Рішення про сервер не прийнято — TBD.
+
+## Статус (2026-10-07, вечір: Flow-файли)
+
+Джерело: `raw/projects/penpot-ai/2026-10-07-flow-step1-session.md`. На живому, `main` `0ea5f6b`; push не робився.
+
+- Новий тип файлу **Flow** («+ New File» → Flow file): ноди на полотні, як у Weavy / Figma Weave. Ітерація 1 —
+  **Prompt → Image**, картинку робить FLUX.2 Klein 4B на ComfyUI цього Mac через ai-store (~30 с на 1024²);
+  редактор — React Flow (MIT). Тест `flow.mjs` 27/27 на живому ([[penpot-ai-flow]]).
+- Дослідження open source: редактор React Flow, логіку виконання брати з Rivet (MIT), ComfyUI/chaiNNer — GPL;
+  для продукту — бекенд fal.ai через серверний проксі ([[penpot-ai-flow]]).
 
 ## Статус (2026-10-07, день → вечір: відступи, зум дошок, пробіл, рядки таймлайна, Edit / Preview, 3D)
 
