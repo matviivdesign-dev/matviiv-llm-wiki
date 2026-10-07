@@ -1,7 +1,8 @@
 # penpot-ai — Pen 3D
 
 Частина [[penpot-ai]]. Джерела: `raw/projects/penpot-ai/2026-10-07-pen3d-research-plan-session.md`,
-`raw/projects/penpot-ai/2026-10-07-pen3d-step1-session.md`.
+`raw/projects/penpot-ai/2026-10-07-pen3d-step1-session.md`,
+`raw/projects/penpot-ai/2026-10-07-pen3d-new-file-menus-session.md`.
 Дослідження аналогів і бібліотек — [[penpot-ai-3d-research]]; рішення — [[penpot-ai-decisions]].
 
 ## Що це
@@ -15,6 +16,9 @@
 - 2026-10-07: **крок 1 зроблено й викладено на живий Penpot** (`main` `fc198ef`): «+ New File» → Design
   file / 3D file, позначка у файлі, порожнє 3D-вікно на three.js над полотном, сцени в Pages, куб на
   картках дашборда. Тест `pen3d.mjs` — 26/26 на живому. Далі — крок 2 (редактор).
+- 2026-10-07: Богдан не знайшов, де створити 3D-файл («а де 3д?»): «+» у рядках All Projects робив
+  дизайн-файл. Тепер меню є всюди, де «+ New File», плюс «+ New File» на All Projects і «+» біля
+  PROJECTS у бічній панелі (`98d4eb0`); `pen3d.mjs` — 33/33 на живому.
 
 ## Як зроблено (крок 1)
 
@@ -24,7 +28,10 @@
   сторінки — сцени («+» у Pages робить «Scene N», іконка куба).
 - `src/pen3d-app.js` — three.js 0.186.1: сітка підлоги, світло, камера обертається, зсувається й
   наближається мишею; малює лише коли щось змінилось; фон — колір сторінки Penpot.
-- `src/pen3d/dashboard.js` — меню «+ New File»; новий 3D-файл «Untitled 3D» отримує позначку у файл
+- `src/pen3d/dashboard.js` — меню Design file / 3D file на всіх «+ New File»: на сторінці проєкту й Drafts,
+  у «+» кожного рядка All Projects (проєкт за назвою) і в нашій «+ New File» поруч із «+ New project» на
+  All Projects (файл у Drafts) (2026-10-07, `98d4eb0`); біля PROJECTS у бічній панелі — «+» для нового
+  проєкту, як рідна кнопка Penpot. Меню «+ New File»; новий 3D-файл «Untitled 3D» отримує позначку у файл
   при першому відкритті (на дашборді немає контексту плагіна).
 - Індекс 3D-файлів для карток — `ai-store` (`/file-types`), бо списки файлів дашборда даних плагіна не
   несуть; записати може лише той, кому Penpot відкриває файл.

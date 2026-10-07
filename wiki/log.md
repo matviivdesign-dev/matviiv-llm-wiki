@@ -247,3 +247,7 @@ Penpot не працював — Colima була зупинена; запуще�
 [[penpot-ai-architecture]], [[penpot-ai-decisions]], [[penpot-ai-gotchas]], [[penpot-ai-testing]],
 [[penpot-ai-open-issues]], index. Код: `~/penpot` `main` з комітами `a8fb1a9`, `afbefb6`, `bd1262a`,
 `172c9c6`, `fd4c4e6` (масштаб; див. джерело, розділ 5). Push — лише за командою.
+
+## [2026-10-07] ingest | penpot-ai — Pen 3D: меню нового файлу на All Projects, «+» біля Projects
+
+Сесія `23`. Богдан: «а де 3д?» → «запусти локально» → «як створити зд файл?» → «зроби ось тут new file з вибором що створити а ньий преокт кнопка має бути коли находишся в all project або ось тут + створюєг новий проект» (скриншоти All Projects і бічної панелі). Перевірено: з його браузера 3D-файл не створювався; у Chrome розширення в Penpot не виконано вхід — відкрито окреме вікно з тестовим акаунтом на новому 3D-файлі. Причина: «+» у рядках All Projects робив дизайн-файл. Зроблено (`98d4eb0`, тест `6b35e57`): меню Design file / 3D file у «+» рядків All Projects і в нашій «+ New File» поруч із «+ New project», «+» біля PROJECTS для нового проєкту. Тести на живому: pen3d 33, dashboard 17, dashboard-nav 31, dashboard-loading 7, sidebar-long-names 2. Новий raw `2026-10-07-pen3d-new-file-menus-session.md`; оновлено [[penpot-ai-pen3d]], [[penpot-ai-testing]], [[penpot-ai-gotchas]], index.
