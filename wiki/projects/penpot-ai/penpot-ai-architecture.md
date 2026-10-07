@@ -316,6 +316,18 @@ Penpot (браузер, localhost:9001)
 `tools` — вікно біля панелі інструментів, з 2026-10-07); показ через рендер WebGL. Докладно —
 [[penpot-ai-animate]].
 
+## Кольори інтерфейсу (2026-10-07)
+
+Джерело: `raw/projects/penpot-ai/2026-10-07-neutral-theme-session.md`. `src/theme/palette.js` — одне джерело (`DARK`, `LIGHT`). Сторінка: `engine/theme.js`
+ставить `<style id="ai-theme-css">` зі змінними Penpot `--color-…` на `body.default` /
+`body.light` (тема в Penpot — клас на `<body>`, `app/util/theme.cljs`); семантичні токени Penpot
+(`design-tokens.scss`) виводяться з них самі, один токен перевизначено окремо (ховер основної
+кнопки). Панелі: `build.mjs` пише `theme.css` з тієї ж палітри на бази плагінного стилю
+(`--db-*`, `--da-*`, `--df-*`, `--lb-*`…), підключено після `penpot-plugin-styles.css`. Наш CSS
+несе ті самі значення як запасні; `boot.js` (скелет), Excalidraw на дошках, нотатки, лінійки,
+Pen 3D — напряму. Виділення на полотні — `--color-accent-tertiary` (`selection.cljs`), в обох
+темах синє.
+
 ## Швидкодія на великих файлах (2026-10-07)
 
 Джерело: `raw/projects/penpot-ai/2026-10-07-animate-marquee-toolbar-windows-perf-scale-session.md`, розділ 5. Правило: кожна операція коштує пропорційно тому, що на екрані або що
