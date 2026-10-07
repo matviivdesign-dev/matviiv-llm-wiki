@@ -35,7 +35,8 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
 `raw/projects/penpot-ai/2026-10-07-sitemap-session.md` і `raw/projects/penpot-ai/2026-10-07-sitemap-merge.md` (Sitemap-сторінки з логікою Relume; доробки після злиття),
 `raw/projects/penpot-ai/2026-10-07-people-pill-session.md` (люди у файлі на окремій плашці),
 `raw/projects/penpot-ai/2026-10-07-people-figma-session.md` (люди як у Figma, кнопка правої панелі в її шапці),
-`raw/projects/penpot-ai/2026-10-07-icons-undo-z-session.md` (іконка кнопок панелей, без undo/redo на дошці, Z на sitemap).
+`raw/projects/penpot-ai/2026-10-07-icons-undo-z-session.md` (іконка кнопок панелей, без undo/redo на дошці, Z на sitemap),
+`raw/projects/penpot-ai/2026-10-07-library-badge-board-export-session.md` (значок бібліотеки під кнопкою панелі, експорт дошки кнопкою).
 
 ## Навіщо
 
@@ -43,6 +44,13 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
   або API-ключ («опціонально через api і не через api»).
 - Розглядає Penpot на власному сервері для команди ~10 дизайнерів (відповідь про ціну —
   [[penpot-ai-setup]]). Рішення про сервер не прийнято — TBD.
+
+## Статус (2026-10-07, ніч: значок бібліотеки, експорт дошки кнопкою)
+
+Джерело: `raw/projects/penpot-ai/2026-10-07-library-badge-board-export-session.md`. На живому, `main` `39baacb`, `1788d87` + збірка `95801a2`; push не робився.
+
+- «Треш» на лівій кнопці — це значок Penpot «спільна бібліотека» під нею (лише у файлах-бібліотеках); значок
+  відступає вліво. На дошці нема меню ☰, Export image — кнопка на панелі інструментів дошки ([[penpot-ai-features]]).
 
 ## Статус (2026-10-07, ніч: іконка кнопок панелей, без undo/redo на дошці, Z на sitemap)
 
