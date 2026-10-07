@@ -26,7 +26,8 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
 `raw/projects/penpot-ai/2026-10-07-pen3d-layers-session.md` і `raw/projects/penpot-ai/2026-10-07-pen3d-layers-merge.md` (3D-сцени як шари в дизайн-файлах, вікно налаштувань сцени; злиття),
 `raw/projects/penpot-ai/2026-10-07-pen3d-picker-size-session.md` (картка вибору 3D-сцен, знімок шару як сцена, розмір сцени),
 `raw/projects/penpot-ai/2026-10-07-pen3d-view-live-session.md` (3D-шар живий у режимі перегляду),
-`raw/projects/penpot-ai/2026-10-07-board-zoom-session.md` (масштаб на дошці як на дизайн-сторінці; щільніша сітка точок).
+`raw/projects/penpot-ai/2026-10-07-board-zoom-session.md` (масштаб на дошці як на дизайн-сторінці; щільніша сітка точок),
+`raw/projects/penpot-ai/2026-10-07-board-view-memory-session.md` (дошка пам'ятає свій вид).
 
 ## Навіщо
 
@@ -60,7 +61,8 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
   (1920 × 1080 тощо: рамка у вікні, знімки, шар у макеті в цьому розмірі) — [[penpot-ai-pen3d]]. Знайдено:
   WebGL-рендер Penpot повертає `resize(720, 480)` як 719,99998 × 480,00002 — [[penpot-ai-gotchas]].
 - Дошки: щільніша сітка точок (16 замість 24); **масштаб на дошці через ту саму капсулу Penpot, що на дизайн-сторінці**
-  (меню, ⇧1/⇧2 як у Penpot), капсулу Excalidraw прибрано (`706c577`) — [[penpot-ai-features]].
+  (меню, ⇧1/⇧2 як у Penpot), капсулу Excalidraw прибрано (`706c577`); дошка пам'ятає свій вид, поки файл відкритий,
+  як дизайн-сторінка (`e29fd7d`) — [[penpot-ai-features]].
 - Ще пізніше: у **режимі перегляду (▶)** 3D-шар живий — сцена грає, камера йде за мишею, текст над ним
   лишається зверху (`637a99f`, тест `pen3d-view.mjs` 9).
 
