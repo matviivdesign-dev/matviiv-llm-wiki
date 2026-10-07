@@ -406,3 +406,7 @@ Edit / Preview піднято над вікнами біля панелі інс
 ## [2026-10-07] ingest | penpot-ai — Flow-файли, ітерація 1 (Prompt → Image) і дослідження open source
 
 Богдан після розмови про Weavy: «ми можемо у пенподі реалізувати подібну логіку… як окремо ми створюємо 3D-сцену, так само… сцену нодів для створення зображень… максимально просту логіку на першу ітерацію. Також дослідити… open source». Зроблено тип файлу Flow: React Flow над полотном, вузли Prompt і Image, запуск FLUX.2 Klein 4B на локальному ComfyUI через ai-store; `0ea5f6b` у `main`, ai-store перезапущено; `flow.mjs` 27/27 на живому. Джерела: `raw/projects/penpot-ai/2026-10-07-flow-step1-session.md`, `raw/projects/penpot-ai/2026-10-07-flow-research.md`. Створено [[penpot-ai-flow]]; оновлено [[penpot-ai]], [[penpot-ai-testing]], index.
+
+## [2026-10-07] query | penpot-ai — Flow → Nodes; на чому генерується
+
+З розмови. Богдан: «флоу не дуже хорош назва» → з Pipeline / Nodes / Generator / Studio обрав «Nodes - давай» → `f032f6f` у `main` (Nodes file, Untitled Nodes, сторінки Nodes N; у коді й даних лишилось flow); на живому `flow.mjs` 22/22 без генерації. Питання «на яких моделях», «на локальних вірно?», «лише нода тексту і нода результату?» — одна модель FLUX.2 Klein 4B локально в ComfyUI; два вузли, Image — генератор і результат разом. Оновлено [[penpot-ai-flow]], [[penpot-ai]], index.

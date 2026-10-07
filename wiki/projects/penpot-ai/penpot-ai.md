@@ -42,7 +42,7 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
 
 Джерело: `raw/projects/penpot-ai/2026-10-07-flow-step1-session.md`. На живому, `main` `0ea5f6b`; push не робився.
 
-- Новий тип файлу **Flow** («+ New File» → Flow file): ноди на полотні, як у Weavy / Figma Weave. Ітерація 1 —
+- Новий тип файлу **Nodes** («+ New File» → Nodes file; спершу звався Flow, перейменовано `f032f6f`): ноди на полотні, як у Weavy / Figma Weave. Ітерація 1 —
   **Prompt → Image**, картинку робить FLUX.2 Klein 4B на ComfyUI цього Mac через ai-store (~30 с на 1024²);
   редактор — React Flow (MIT). Тест `flow.mjs` 27/27 на живому ([[penpot-ai-flow]]).
 - Дослідження open source: редактор React Flow, логіку виконання брати з Rivet (MIT), ComfyUI/chaiNNer — GPL;
