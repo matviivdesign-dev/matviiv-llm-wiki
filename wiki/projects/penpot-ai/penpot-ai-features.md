@@ -301,6 +301,20 @@
   проходять.
 - **Розмір сцени** (Scene settings → Size): рамка у вікні, погляд Claude, прев'ю, 3D-шар у цьому розмірі.
 
+## Sitemap-сторінки, як у Relume (2026-10-07, ніч)
+
+Джерело: `raw/projects/penpot-ai/2026-10-07-sitemap-session.md`. Докладно — [[penpot-ai-sitemap]].
+
+- «+» у Pages → **Sitemap page**: на сторінці не малюють, а збирають структуру сайту — смуга проєкту, Home і
+  сторінки деревом, на кожній секції (назва й опис), групи сторінок, глобальні Navbar / Footer.
+- Логіка Relume Site Builder: клавіші в секціях (Enter / Backspace / ↑ ↓ / ⌘↵, ⌘C/X/V/D), перетягування секцій і
+  сторінок (Alt — копія), «+» біля сторінок і під ними, меню з Ask AI ▸ і Change color ▸, Set as home page
+  («Old Home»), Duplicate без підсторінок, Delete з ними.
+- Права панель: бриф проєкту з «Try example», кількість сторінок, мова, «Generate sitemap»; промпт сторінки й
+  «Generate page»; слова, колір і глобальність секції. Генерує Claude у чаті (Navbar першою, Footer останньою,
+  Home → сторінка → дочірня).
+- Масштаб — капсула й числа Penpot, як на дошці й дизайн-сторінці.
+
 ## Кольори й чат (2026-10-07, вечір)
 
 Джерело: `raw/projects/penpot-ai/2026-10-07-pen3d-polish-and-colours-session.md`.

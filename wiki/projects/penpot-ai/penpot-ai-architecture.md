@@ -393,6 +393,25 @@ Pen 3D — напряму. Виділення на полотні — `--color-a
 - Код: `src/pen3d.js`, `src/pen3d/{model,store,api,editor,types,dashboard,layers,layer-ui,layer-api}.js`,
   `src/pen3d-app.js` (режими edit / shot / embed), `src/pen3d.html`. Докладно — [[penpot-ai-pen3d]].
 
+## Sitemap-сторінки (2026-10-07)
+
+Джерело: `raw/projects/penpot-ai/2026-10-07-sitemap-session.md`. Докладно — [[penpot-ai-sitemap]].
+
+- Тип сторінки `aichat/pageType = sitemap` (як дошки, `board.js` знає три типи). Дані — на прихованій фігурі
+  «Sitemap data» (`aisite`: `project`; `page:<id>` — сторінка з її секціями по порядку), запис — один крок
+  undo (`oneStep` з `pen3d/store.js`); глобальна секція — у `project.globals`, сторінки показують її за id.
+- Вікно — iframe `site.html` (React, `site-app.jsx`) поверх полотна (`#ai-site-frame`), пише й читає через
+  `parent.aiSite` (той самий origin); `site.js` раз на секунду віддає йому дані сторінки (Ctrl+Z, колеги,
+  код Claude, панель). Ctrl+Z у вікні — синтетичний натиск Penpot з `keyCode`.
+- Права панель — `src/site/panel.js` (`#ai-site-panel` над вкладкою Design, рідна панель Penpot схована).
+- Запити до Claude — `src/site/ask.js` (текст), `engine/site-ask.js` → повідомлення `runPrompt` у чат
+  (`ui.js`: вставляє текст і надсилає; поки йде відповідь — відмова з повідомленням). Claude — глобальний
+  `sitemap` у пісочниці (`src/site/api.js`), `pageType`/`sitemap` у `context.js`, розділ у `prompt.js`.
+- **Спільний масштаб наших полотен** — `src/canvas-zoom.js` (винесено з `board.js`): реєстр полотен
+  (`zoomTarget`), число в капсулі, перехоплення її меню, класи `html.ai-own-zoom` / `html.ai-own-canvas`
+  (`hand.js`, `minimap.js`, `webgl.js` дивляться на `ai-own-canvas`, а не на `ai-board`); −/+ капсули
+  (`engine/zoom-pill.js`) кличуть відкрите полотно.
+
 ## Файли
 
 - `src/engine.js` → `inject.js` — усе, що поверх Penpot (CSS, пісочниця, варіанти, курсори,
@@ -400,6 +419,8 @@ Pen 3D — напряму. Виділення на полотні — `--color-a
   у `src/engine/*.js`, `engine.js` лише перелічує модулі.
 - `src/animate.js`, `src/animate/{model,store,player,stage,export}.js`, `src/animate-pane.jsx`,
   `src/animate.css` — режим Animate.
+- `src/site.js`, `src/site/{model,store,api,ask,panel}.js`, `src/site-app.jsx`, `src/site.{html,css}`,
+  `src/canvas-zoom.js` — Sitemap-сторінки.
 - `penpot-frontend/` — патч і збирання фронтенда Penpot; `check-names.mjs` — перевірка імен перед
   збіркою.
 - `src/ui.js`, `src/panel.html`, `src/style.css` — чат і обидва провайдери.

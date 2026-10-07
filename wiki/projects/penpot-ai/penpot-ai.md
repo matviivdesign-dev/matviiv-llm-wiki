@@ -30,7 +30,9 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
 `raw/projects/penpot-ai/2026-10-07-board-view-memory-session.md` (дошка пам'ятає свій вид),
 `raw/projects/penpot-ai/2026-10-07-flow-research.md` (open source для нодового редактора картинок: бібліотеки, бекенди, Weave),
 `raw/projects/penpot-ai/2026-10-07-flow-step1-session.md` (Flow-файли, ітерація 1: Prompt → Image на ComfyUI),
-`raw/projects/penpot-ai/2026-10-07-nodes-step2-session.md` (Nodes, ітерація 2: File, Edit, Remove background, Upscale, запуск ланцюжка).
+`raw/projects/penpot-ai/2026-10-07-nodes-step2-session.md` (Nodes, ітерація 2: File, Edit, Remove background, Upscale, запуск ланцюжка),
+`raw/projects/penpot-ai/2026-10-07-relume-sitemap-research.md` (як працює sitemap у Relume: модель даних, генерація, ручне редагування, розкладка),
+`raw/projects/penpot-ai/2026-10-07-sitemap-session.md` і `raw/projects/penpot-ai/2026-10-07-sitemap-merge.md` (Sitemap-сторінки з логікою Relume; доробки після злиття).
 
 ## Навіщо
 
@@ -38,6 +40,18 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
   або API-ключ («опціонально через api і не через api»).
 - Розглядає Penpot на власному сервері для команди ~10 дизайнерів (відповідь про ціну —
   [[penpot-ai-setup]]). Рішення про сервер не прийнято — TBD.
+
+## Статус (2026-10-07, ніч: Sitemap-сторінки)
+
+Джерела: `raw/projects/penpot-ai/2026-10-07-sitemap-session.md`, `…-sitemap-merge.md`. На живому, `main` `e36a5a4`, доробки
+`62ea900`, `059031d`, збірки `9650591`, `8691ce7`; push не робився.
+
+- Третій тип сторінки в дизайн-файлі — **Sitemap page** («+» у Pages): мапа сайту з логікою Relume Site Builder —
+  сторінки деревом, секції з назвою й описом, глобальні Navbar / Footer, клавіші, перетягування й меню як там;
+  бриф і «Generate sitemap» / «Generate page» у правій панелі, генерує Claude через чат інструментом `sitemap`
+  ([[penpot-ai-sitemap]]). `sitemap.mjs` 26/26 на живому. Богдан ще не пробував.
+- Масштаб наших полотен (дошка, мапа) — один спільний модуль `canvas-zoom.js`.
+- Чого з Relume немає: кілька мап на сторінці, коментарі, вайрфрейми, експорт CSV/Excel, імпорт з адреси сайту.
 
 ## Статус (2026-10-07, вечір: Nodes, ітерація 2)
 
@@ -310,6 +324,7 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
 - [[penpot-ai-selling]] — чи можна продавати: MPL-2.0 дозволяє, але своя назва, відкриті патчі Penpot, Claude за правилами Anthropic (дослідження 2026-10-06)
 - [[penpot-ai-animate]] — режим Animate: анімації з меню й ключові кадри як в After Effects, таймлайн, вхід усередину блоків, сцена зі скролом, експорт відео, що вміє Claude, обмеження
 - [[penpot-ai-renderer]] — WebGL-полотно: як ми стоїмо між Penpot і рендером, що змінює наша збірка, виміри, як перезібрати
+- [[penpot-ai-sitemap]] — Sitemap-сторінки: мапа сайту з логікою Relume (сторінки деревом, секції, глобальні Navbar / Footer, генерація Claude), чого з Relume немає
 
 ## Наступний крок
 
