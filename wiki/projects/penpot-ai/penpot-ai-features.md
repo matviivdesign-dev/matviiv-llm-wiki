@@ -328,7 +328,9 @@
 - На дошці нема меню ☰; Export image — кнопка внизу панелі інструментів дошки (⇧⌘E), Богдан: «бургер меню експорт
   перенеси просто функцією у панель інструментів». Reset the canvas пішов з меню.
 - У файлі-бібліотеці значок Penpot (книжка) стоїть ліворуч від кнопки лівої панелі, а не під нею
-  (`raw/projects/penpot-ai/2026-10-07-library-badge-board-export-session.md`).
+  (`raw/projects/penpot-ai/2026-10-07-library-badge-board-export-session.md`); потім перемальований у стилі кнопок
+  шапки (дві книжки й похилена, лінія 1,2 px) з підказкою «Shared library — the team's other files can use its
+  components and styles» (`raw/projects/penpot-ai/2026-10-07-library-badge-redraw-session.md`).
 
 ## Люди на окремій плашці (2026-10-07, ніч)
 

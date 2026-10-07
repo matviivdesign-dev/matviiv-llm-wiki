@@ -36,7 +36,8 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
 `raw/projects/penpot-ai/2026-10-07-people-pill-session.md` (люди у файлі на окремій плашці),
 `raw/projects/penpot-ai/2026-10-07-people-figma-session.md` (люди як у Figma, кнопка правої панелі в її шапці),
 `raw/projects/penpot-ai/2026-10-07-icons-undo-z-session.md` (іконка кнопок панелей, без undo/redo на дошці, Z на sitemap),
-`raw/projects/penpot-ai/2026-10-07-library-badge-board-export-session.md` (значок бібліотеки під кнопкою панелі, експорт дошки кнопкою).
+`raw/projects/penpot-ai/2026-10-07-library-badge-board-export-session.md` (значок бібліотеки під кнопкою панелі, експорт дошки кнопкою),
+`raw/projects/penpot-ai/2026-10-07-library-badge-redraw-session.md` (значок бібліотеки перемальовано, з підказкою).
 
 ## Навіщо
 
@@ -50,7 +51,8 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
 Джерело: `raw/projects/penpot-ai/2026-10-07-library-badge-board-export-session.md`. На живому, `main` `39baacb`, `1788d87` + збірка `95801a2`; push не робився.
 
 - «Треш» на лівій кнопці — це значок Penpot «спільна бібліотека» під нею (лише у файлах-бібліотеках); значок
-  відступає вліво. На дошці нема меню ☰, Export image — кнопка на панелі інструментів дошки ([[penpot-ai-features]]).
+  відступає вліво. Потім, на прохання Богдана, перемальований (книжки на сітці 18 px, як кнопка) і з підказкою
+  «Shared library…» (`d3b56de`, `raw/projects/penpot-ai/2026-10-07-library-badge-redraw-session.md`). На дошці нема меню ☰, Export image — кнопка на панелі інструментів дошки ([[penpot-ai-features]]).
 
 ## Статус (2026-10-07, ніч: іконка кнопок панелей, без undo/redo на дошці, Z на sitemap)
 
