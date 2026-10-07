@@ -458,3 +458,9 @@ Edit / Preview піднято над вікнами біля панелі інс
 ## [2026-10-07] ingest | penpot-ai — вада стрілки кнопки дашборду (виправила 4e)
 
 Богдан позначив ⌄ кнопки дашборду як ваду; сесія `4e` виправила (`ee9d080` + збірка `812b805`): стиль Penpot для SVG логотипа (`min-height: 2rem`, `fill`) розтягував і заливав нашу стрілку. Тест `home-menu.mjs` тепер міряє SVG (9/9). Джерело: `raw/projects/penpot-ai/2026-10-07-home-chevron-fix-note.md`. Оновлено [[penpot-ai-gotchas]].
+
+## [2026-10-07] ingest | penpot-ai — ніч: ховер, виділення в чаті, Sitemap, редагування зображень, «+» у чаті
+
+Сесія `4e`. Богдан: «коміт пуш і фіксуй все у wiki все що ми зробили». Джерело: `raw/projects/penpot-ai/2026-10-07-night-hover-sitemap-image-chat-session.md`. Оновлено [[penpot-ai]] (статус,
+наступний крок), [[penpot-ai-sitemap]], [[penpot-ai-features]], [[penpot-ai-gotchas]], [[penpot-ai-open-issues]],
+[[penpot-ai-decisions]], [[penpot-ai-testing]], index. `~/penpot` `main` і wiki запушено.

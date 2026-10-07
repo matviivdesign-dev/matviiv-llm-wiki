@@ -273,3 +273,11 @@ Z + клік навколо точки без вибору сторінки, ⌥
 `launch` вимикає перевірки локальної мережі Chromium: підставлені тестом файли браузер вважає «з інтернету», і
 вони втрачали доступ до мосту `127.0.0.1:9002` (помилки WebSocket у тестах, падіння smoke). Регресію гілки
 зручно ганяти на копії збірки (`cp -R`), щоб перезбірка під час прогону не змінила файли посеред тесту.
+
+## Нові тести (2026-10-07, ніч, сесія 4e)
+
+Джерело: `raw/projects/penpot-ai/2026-10-07-night-hover-sitemap-image-chat-session.md`. `canvas-hover` 8 (обидва рендерери), `focus-chip` 8, `preview-mode` 12 (обидва рендерери; з виділенням),
+`sitemap-add-panel` 15, `sitemap-spaces` 13, `sitemap-tools` 12, `sitemap-context` 11 (фікстури `test/fixtures/`:
+PDF, Word, Markdown, PNG), `image-edit` 11, `chat-context-menu` 10, `bar-tips` 4, `fill-row-click` 4, `tool-groups` 15
+(наведення нічого не відкриває), `home-menu` 9 (розмір і заливка стрілки), `panel-bounds` 21 (рамка картки по боках).
+Стейджинг сесії 4e — 9051 / 9052 (9041 — сесії 14).
