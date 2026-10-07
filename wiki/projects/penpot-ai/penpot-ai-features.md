@@ -330,7 +330,14 @@
 - У файлі-бібліотеці значок Penpot (книжка) стоїть ліворуч від кнопки лівої панелі, а не під нею
   (`raw/projects/penpot-ai/2026-10-07-library-badge-board-export-session.md`); потім перемальований у стилі кнопок
   шапки (дві книжки й похилена, лінія 1,2 px) з підказкою «Shared library — the team's other files can use its
-  components and styles» (`raw/projects/penpot-ai/2026-10-07-library-badge-redraw-session.md`).
+  components and styles» (`raw/projects/penpot-ai/2026-10-07-library-badge-redraw-session.md`). Перемальований
+  значок Богдан відкинув («стало ще гірше іконку поверни як була просто зміни формат»): книжка Penpot як була, у
+  плашці «Library» після назви проєкту, підказка лишилась
+  (`raw/projects/penpot-ai/2026-10-07-library-chip-home-menu-session.md`).
+- Кнопка дашборду в шапці файлу (сітка) з ⌄: меню, як у Spline — Go to dashboard, New design / 3D / Nodes file (у
+  проєкті файлу, одразу відкривається), Duplicate file (копія «… (copy)», відкривається; тип 3D / Nodes зберігає).
+  Богдан: «добав ось тут стрілку в низ і коли клікаєш має відкритись випадаючий ось такий список … створити нові
+  файли».
 
 ## Люди на окремій плашці (2026-10-07, ніч)
 

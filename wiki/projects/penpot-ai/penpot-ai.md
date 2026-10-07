@@ -37,7 +37,8 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
 `raw/projects/penpot-ai/2026-10-07-people-figma-session.md` (люди як у Figma, кнопка правої панелі в її шапці),
 `raw/projects/penpot-ai/2026-10-07-icons-undo-z-session.md` (іконка кнопок панелей, без undo/redo на дошці, Z на sitemap),
 `raw/projects/penpot-ai/2026-10-07-library-badge-board-export-session.md` (значок бібліотеки під кнопкою панелі, експорт дошки кнопкою),
-`raw/projects/penpot-ai/2026-10-07-library-badge-redraw-session.md` (значок бібліотеки перемальовано, з підказкою).
+`raw/projects/penpot-ai/2026-10-07-library-badge-redraw-session.md` (значок бібліотеки перемальовано, з підказкою),
+`raw/projects/penpot-ai/2026-10-07-library-chip-home-menu-session.md` (значок бібліотеки як плашка «Library»; меню кнопки дашборду).
 
 ## Навіщо
 
@@ -45,6 +46,14 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
   або API-ключ («опціонально через api і не через api»).
 - Розглядає Penpot на власному сервері для команди ~10 дизайнерів (відповідь про ціну —
   [[penpot-ai-setup]]). Рішення про сервер не прийнято — TBD.
+
+## Статус (2026-10-07, ніч: плашка «Library», меню кнопки дашборду)
+
+Джерело: `raw/projects/penpot-ai/2026-10-07-library-chip-home-menu-session.md`. На живому, `main` `12dfb6c`, `837fe20` + збірка `5724645`; push не робився.
+
+- Значок бібліотеки — книжка Penpot як була, але плашкою «Library» після назви проєкту (перемальований значок
+  Богдан відкинув: «стало ще гірше»). Кнопка дашборду з ⌄ відкриває меню, як у Spline: Go to dashboard, нові
+  Design / 3D / Nodes файли, Duplicate file ([[penpot-ai-features]]). `home-menu.mjs` 8/8 на живому.
 
 ## Статус (2026-10-07, ніч: значок бібліотеки, експорт дошки кнопкою)
 
