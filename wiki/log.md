@@ -381,3 +381,7 @@ Edit / Preview піднято над вікнами біля панелі інс
 ## [2026-10-07] ingest | penpot-ai — 3D-шар живий у режимі перегляду
 
 Сесія `23`. Богдан: «а ми можемо зробити що коли ми переходи в режим превю щоб 3д сцена була жива» → `637a99f` (+ збірка `a65af94`) у `main`: у перегляді (▶) сцена грає в групі шару в SVG, камера за мишею, кліки проходять; на живому pen3d-view 9, smoke 21. Джерело: `raw/projects/penpot-ai/2026-10-07-pen3d-view-live-session.md`. Оновлено [[penpot-ai-pen3d]], [[penpot-ai]], [[penpot-ai-features]], [[penpot-ai-testing]], [[penpot-ai-architecture]], [[penpot-ai-gotchas]], index.
+
+## [2026-10-07] query | penpot-ai — щільніша сітка точок на дошках
+
+Сесія `23`, з розмови. Богдан: «сітку точок на борді зроби плотнішу» → `5700d3b` (+ збірка `5ae920e`): крок 24 → 16 одиниць; на живому board-select 13 (з перевіркою кроку), на збірці sticky 43, board-keys 14. Оновлено [[penpot-ai-features]].
