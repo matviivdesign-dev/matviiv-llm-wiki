@@ -339,3 +339,7 @@ Scale / Rotation / Opacity) → вісім пропозицій → «все щ�
 Сесія `4e`, з розмови. Богдан: «добав два режими зверху. едіт — по дефолту і превю, коли всі плашки зникають» →
 `9d64811`, на живому (`preview-mode` 6, `minimap` 11, `toolbar-gap` 8, `smoke` 21, `layout` 4, `coords` 19).
 З мінімапою виправлено відступ 8/4 (сесія 23 помітила тест). Оновлено [[penpot-ai-features]], [[penpot-ai-gotchas]].
+
+## [2026-10-07] ingest | penpot-ai — 3D-сцени як шари в макеті; Scene settings
+
+Сесія `23`. Богдан: «як ми можемо реалізувати логіку вставляння 3dʼ в макет» → план (шар-знімок, пов'язаний зі сценою; живе 3D лише під час редагування) → «давай тоді імплементуй»; через сесію `4e` — «ми можемо сюди добавити налаштування сцени як у анімації?». `dd3a1a2` у `main`, на живому: pen3d-layers 32, pen3d-edit 34, smoke 21. Джерела: `raw/projects/penpot-ai/2026-10-07-pen3d-layers-session.md` (чернетку закомітила сесія `4e` у `0ecc907`), `…-pen3d-layers-merge.md`. Оновлено [[penpot-ai-pen3d]], [[penpot-ai]], [[penpot-ai-architecture]], [[penpot-ai-features]], [[penpot-ai-testing]], [[penpot-ai-decisions]], [[penpot-ai-gotchas]], [[penpot-ai-open-issues]], [[me]], index.

@@ -378,8 +378,20 @@ Pen 3D — напряму. Виділення на полотні — `--color-a
   `exportShape` повертає знімок вікна, розділ у `prompt.js`, вітання — повідомлення `filetype` від тіку.
 - `ai-store`: `GET/POST /file-types` (індекс 3D-файлів для карток), `GET/POST /file-thumb/<id>` (прев'ю,
   204 — немає); доступ — `get-file-summary` Penpot.
-- Код: `src/pen3d.js`, `src/pen3d/{model,store,api,editor,types,dashboard}.js`, `src/pen3d-app.js`,
-  `src/pen3d.html`. Докладно — [[penpot-ai-pen3d]].
+- **3D-шари в дизайн-файлах** (`raw/projects/penpot-ai/2026-10-07-pen3d-layers-session.md`): рідний прямокутник Penpot із знімком сцени в
+  заливці (`uploadMediaData`, `fillImage`, `keepAspectRatio`), дані `ai3d/layer` на ньому. Сцену іншого
+  файлу читає `get-file` Penpot (JSON: `data.pagesIndex[...].objects[...].pluginData.ai3d`), список 3D-файлів —
+  `get-projects` + `get-project-files` + індекс `ai-store`. Знімок — прихована сторінка 3D-вікна
+  (`pen3d.html?mode=shot`, `window.pen3d.shot`, WebGL з прозорим тлом), живе редагування — `?mode=embed`
+  поверх полотна в межах шару (місце — `camera.place` з `webgl.js` або вікно Penpot). Перезйомка: розмір
+  обраного шару (не після Ctrl+Z/повтору), ракурс/фон, хеш сцени (обхід сторінки по 8 мс при відкритті,
+  відомі шари при поверненні у вкладку, BroadcastChannel `ai-pen3d-scenes` від 3D-файлу через 4 с після
+  зміни). Claude — `layers3d` (`src/pen3d/layer-api.js`), `layer3d` у контексті.
+- **Scene settings** — картка біля панелі інструментів (`#ai-pen3d-settings`, `editor.js`) із тими самими
+  розділами, що властивості сцени; сітку підлоги ховає `window.pen3d.grid` (localStorage `ai-pen3d-grid`).
+  У Preview (`mode-switch.js`) ховаються всі `ai-pen3d-*`, крім самого 3D-вікна.
+- Код: `src/pen3d.js`, `src/pen3d/{model,store,api,editor,types,dashboard,layers,layer-ui,layer-api}.js`,
+  `src/pen3d-app.js` (режими edit / shot / embed), `src/pen3d.html`. Докладно — [[penpot-ai-pen3d]].
 
 ## Файли
 
