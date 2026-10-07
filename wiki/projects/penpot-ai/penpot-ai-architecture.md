@@ -364,10 +364,22 @@ Pen 3D — напряму. Виділення на полотні — `--color-a
 
 ## Pen 3D (2026-10-07)
 
-Тип файлу `aichat/fileType = 3d` у даних плагіна самого файлу; у 3D-файлі iframe `pen3d.html`
-(three.js) рівно над полотном, як дошка на Excalidraw; індекс 3D-файлів для карток дашборда — в
-`ai-store` (`GET/POST /file-types`, доступ перевіряється через `get-file-summary`). Код: `src/pen3d.js`,
-`src/pen3d/{types,dashboard}.js`, `src/pen3d-app.js`. Докладно — [[penpot-ai-pen3d]].
+Джерела: `raw/projects/penpot-ai/2026-10-07-pen3d-step1-session.md` … `…-pen3d-polish-and-colours-session.md`.
+
+- Тип файлу `aichat/fileType = 3d` у даних плагіна самого файлу. Сцена — у даних прихованої заблокованої
+  фігури «Pen 3D scene» (`ai3d`, ключ на об'єкт), бо Ctrl+Z Penpot стирає дані плагіна сторінки.
+- 3D-вікно — iframe `pen3d.html` (three.js) на все вікно в шарі полотна (`workspace-content`, під
+  картками), центр камери зсунуто на середину між панелями (view offset); `pen3d.js` передає йому сцену
+  (одразу після коду Claude, раз на секунду для решти) і місце між панелями.
+- Редактор у сторінці Penpot — `src/pen3d/editor.js`: панель інструментів, дерево поверх списку Layers,
+  властивості поверх вкладки Design (рідні класи Penpot), вибір, клавіші; вікно повідомляє вибір і
+  перетягування через `parent.aiPen3d`.
+- Claude: глобальний `scene3d` у пісочниці (`src/pen3d/api.js`), `fileType`/`scene3d` у `context.js`,
+  `exportShape` повертає знімок вікна, розділ у `prompt.js`, вітання — повідомлення `filetype` від тіку.
+- `ai-store`: `GET/POST /file-types` (індекс 3D-файлів для карток), `GET/POST /file-thumb/<id>` (прев'ю,
+  204 — немає); доступ — `get-file-summary` Penpot.
+- Код: `src/pen3d.js`, `src/pen3d/{model,store,api,editor,types,dashboard}.js`, `src/pen3d-app.js`,
+  `src/pen3d.html`. Докладно — [[penpot-ai-pen3d]].
 
 ## Файли
 
@@ -388,3 +400,14 @@ Pen 3D — напряму. Виділення на полотні — `--color-a
 - `render-wasm/` — патч до коду Penpot (`penpot-2.18.1.patch`), `build.sh`, README; готова збірка —
   `plugins/ai-chat/render-wasm/`.
 - `bridge/server.mjs`, `bridge/browser.mjs`; `build.mjs`; `README.md`; `test/*.mjs`.
+
+## Колір полотна й поля кольору (2026-10-07)
+
+Джерело: `raw/projects/penpot-ai/2026-10-07-pen3d-polish-and-colours-session.md`.
+
+- Колір полотна за замовчуванням `#19191c` — `engine/canvas-colour.js` (нові сторінки й раз — сторінки на
+  #101315 / #1E1E1E), `theme/palette.js`, `boot.js`, запасні значення CSS.
+- `#rrggbbaa` у полях кольору — у патчі фронтенда Penpot (`app.common.types.color/parse-hex-alpha`,
+  `components/color_input.cljs` з `on-change-alpha`, `color_row.cljs`, `colorpicker/color_inputs.cljs`).
+- Зміна фону полотна на WebGL — `webgl.js` обгортає `_set_canvas_background`: наступний `_render` з
+  `SYNC_TILES` ([[penpot-ai-renderer]]).
