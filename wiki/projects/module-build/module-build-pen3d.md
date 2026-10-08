@@ -1,6 +1,6 @@
-# penpot-ai — Pen 3D
+# module.build — Pen 3D
 
-Частина [[penpot-ai]]. Джерела: `raw/projects/penpot-ai/2026-10-07-pen3d-research-plan-session.md`,
+Частина [[module-build]]. Джерела: `raw/projects/penpot-ai/2026-10-07-pen3d-research-plan-session.md`,
 `raw/projects/penpot-ai/2026-10-07-pen3d-step1-session.md`,
 `raw/projects/penpot-ai/2026-10-07-pen3d-new-file-menus-session.md`,
 `raw/projects/penpot-ai/2026-10-07-pen3d-ai-session.md`,
@@ -11,8 +11,8 @@
 `raw/projects/penpot-ai/2026-10-07-pen3d-layers-merge.md`,
 `raw/projects/penpot-ai/2026-10-07-pen3d-picker-size-session.md`,
 `raw/projects/penpot-ai/2026-10-07-pen3d-view-live-session.md`.
-Дослідження аналогів і бібліотек — [[penpot-ai-3d-research]]; рішення — [[penpot-ai-decisions]];
-пастки — [[penpot-ai-gotchas]]; тести — [[penpot-ai-testing]].
+Дослідження аналогів і бібліотек — [[module-build-3d-research]]; рішення — [[module-build-decisions]];
+пастки — [[module-build-gotchas]]; тести — [[module-build-testing]].
 
 ## Що це
 
@@ -157,16 +157,16 @@ Design. Богдан: «як у фігмі є фігма файл фігма с�
 - **Контактна тінь** (`drawContact`): глибина з-під підлоги вгору, два розмиття, площина над найбільшою підлогою,
   що приймає тіні; зникає з тінями сцени.
 - **Чистовий кадр у спокої** (`stillStep`): до 16 семплів із субпіксельним зсувом, середнє у лінійному світлі,
-  тонмапінг і фон — у власному шейдері ([[penpot-ai-gotchas]]: фон поза тонмапінгом). Лише в редакторі, не з туманом.
+  тонмапінг і фон — у власному шейдері ([[module-build-gotchas]]: фон поза тонмапінгом). Лише в редакторі, не з туманом.
 - **Знімки у 2×** (`pictureOf`): 1920 × 1080 за ~100 мс.
 
-Тест `pen3d-quality` (12). Межі — [[penpot-ai-open-issues]].
+Тест `pen3d-quality` (12). Межі — [[module-build-open-issues]].
 
 ## Майбутні фічі (2026-10-07)
 
 Богдан попросив зафіксувати перелік того, чого бракує 3D (`raw/projects/penpot-ai/2026-10-07-pen3d-future-features.md`): текстури й рельєф, тонше скло (колір у товщі,
 перелив, sheen), кілька середовищ для відблисків, власні форми (фаски, lathe, булеві, 3D-текст, GLB), постобробка
-(DoF, SSAO, bloom), інтерактив (hover, click). Докладно — [[penpot-ai-open-issues]]. «В майбутньому будемо
+(DoF, SSAO, bloom), інтерактив (hover, click). Докладно — [[module-build-open-issues]]. «В майбутньому будемо
 допрацьовувати 3d».
 
 ## Кроки плану
@@ -188,7 +188,7 @@ Design. Богдан: «як у фігмі є фігма файл фігма с�
 ## Відкриті питання
 
 - Один прогін `pen3d-ai.mjs` одразу після злиття ручного редагування втратив сцену після перезавантаження;
-  дев'ять наступних — ні; причину не знайдено, тест посилено — [[penpot-ai-open-issues]].
+  дев'ять наступних — ні; причину не знайдено, тест посилено — [[module-build-open-issues]].
 - Копія 3D-файлу отримує куб на картці лише після першого відкриття.
 - Ліміт розміру даних плагіна в Penpot (неперевірено).
 - Hunyuan3D 2.1 ліцензією виключає ЄС, Велику Британію й Південну Корею — чи важливо для замовників, TBD.

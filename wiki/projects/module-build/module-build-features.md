@@ -1,12 +1,12 @@
-# penpot-ai — функції
+# module.build — функції
 
-Частина [[penpot-ai]]. Джерела: `raw/projects/penpot-ai/2026-10-03-build-session.md`,
+Частина [[module-build]]. Джерела: `raw/projects/penpot-ai/2026-10-03-build-session.md`,
 `raw/projects/penpot-ai/2026-10-04-audit-stickies-dashboard-session.md`,
 `raw/projects/penpot-ai/2026-10-04-load-perf-fonts-wasm-session.md`,
 `raw/projects/penpot-ai/2026-10-05-webgl-default-own-renderer-session.md`,
 `raw/projects/penpot-ai/2026-10-05-webgl-audit-session.md`,
 `raw/projects/penpot-ai/2026-10-07-animate-keyframes-variables-tests-engine-session.md`.
-Як це влаштовано всередині — [[penpot-ai-architecture]].
+Як це влаштовано всередині — [[module-build-architecture]].
 
 ## Чат «Design anything…»
 
@@ -16,7 +16,7 @@
   ключа, витрачає ліміт підписки) або **Anthropic API key** (оплата за запити).
 - Знає, що виділено («зроби це темнішим»), сам дивиться на результат картинкою й виправляє.
   Дивитись може на фігуру, на виділене або на всю сторінку; погляд на всю сторінку запрацював лише
-  2026-10-05 (до того — помилка або порожня картинка, див. [[penpot-ai-gotchas]]).
+  2026-10-05 (до того — помилка або порожня картинка, див. [[module-build-gotchas]]).
 - Референси через скріпку або вставку з буфера.
 - Кнопка зупинки, New chat, світла й темна тема як у Penpot.
 - Чіпи під полем вводу: режим ⚡, кількість варіантів ⊞, модель.
@@ -224,7 +224,7 @@
 
 ## Режим Animate (2026-10-05 → 07)
 
-Джерело: `raw/projects/penpot-ai/2026-10-07-animate-keyframes-variables-tests-engine-session.md`. Повний опис — [[penpot-ai-animate]].
+Джерело: `raw/projects/penpot-ai/2026-10-07-animate-keyframes-variables-tests-engine-session.md`. Повний опис — [[module-build-animate]].
 
 - Вкладка **Animate** у правій панелі після Prototype: дошка — сцена, під полотном таймлайн.
 - Анімації з меню (Fade, Slide, Grow, Move, Scale, Rotate, Opacity; Scroll для сторінки) і ключові
@@ -284,7 +284,7 @@
 
 ## Pen 3D — 3D-файли (2026-10-07)
 
-Джерела: `raw/projects/penpot-ai/2026-10-07-pen3d-*.md`. Докладно — [[penpot-ai-pen3d]].
+Джерела: `raw/projects/penpot-ai/2026-10-07-pen3d-*.md`. Докладно — [[module-build-pen3d]].
 
 - Дашборд: «+ New File» → Design file / 3D file (сторінка проєкту, Drafts, «+» рядків All Projects, наша
   «+ New File» на All Projects); «+» біля PROJECTS — новий проєкт; картки 3D-файлів з кубом і прев'ю сцени.
@@ -305,7 +305,7 @@
 
 ## Sitemap-сторінки, як у Relume (2026-10-07, ніч)
 
-Джерело: `raw/projects/penpot-ai/2026-10-07-sitemap-session.md`. Докладно — [[penpot-ai-sitemap]].
+Джерело: `raw/projects/penpot-ai/2026-10-07-sitemap-session.md`. Докладно — [[module-build-sitemap]].
 
 - «+» у Pages → **Sitemap page**: на сторінці не малюють, а збирають структуру сайту — смуга проєкту, Home і
   сторінки деревом, на кожній секції (назва й опис), групи сторінок, глобальні Navbar / Footer.

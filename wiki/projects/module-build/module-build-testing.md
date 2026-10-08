@@ -1,6 +1,6 @@
-# penpot-ai — тести й перевірки
+# module.build — тести й перевірки
 
-Частина [[penpot-ai]]. Джерела: `raw/projects/penpot-ai/2026-10-03-build-session.md`,
+Частина [[module-build]]. Джерела: `raw/projects/penpot-ai/2026-10-03-build-session.md`,
 `raw/projects/penpot-ai/2026-10-04-ui-polish-session.md`, `raw/projects/penpot-ai/2026-10-04-audit-stickies-dashboard-session.md`,
 `raw/projects/penpot-ai/2026-10-04-load-perf-fonts-wasm-session.md`,
 `raw/projects/penpot-ai/2026-10-05-webgl-default-own-renderer-session.md`,
@@ -179,7 +179,7 @@
 - **Як ловити хиткий тест**: зайняти процесор (`yes > /dev/null` у 8 процесів) і ганяти тест у циклі;
   падіння 1 з 7 стає 2 з 8. Перевірка на час має звірятись із тим, що сторінка справді отримала, а не
   з паузами, які просив тест.
-- Знайдені причини й виправлення — [[penpot-ai-gotchas]]: перший кадр зуму (продукт), тег у
+- Знайдені причини й виправлення — [[module-build-gotchas]]: перший кадр зуму (продукт), тег у
   референсах (продукт), щипок і лінійки в `smooth-zoom`, `updateScene` у `board-select` /
   `board-keys`, пропущений кадр у `history-tab` / `tabs` / `tabs-jump`, порожнє місце в
   `dashboard-nav`, крок undo на повільному рендері.

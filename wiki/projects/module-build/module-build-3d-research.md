@@ -1,6 +1,6 @@
-# penpot-ai — дослідження: open-source 3D-редактори як Spline (2026-10-07)
+# module.build — дослідження: open-source 3D-редактори як Spline (2026-10-07)
 
-Частина [[penpot-ai]], для [[penpot-ai-pen3d]]. Джерело:
+Частина [[module-build]], для [[module-build-pen3d]]. Джерело:
 `raw/projects/penpot-ai/2026-10-07-pen3d-research-plan-session.md`. Зірки, ліцензії й дати — з GitHub
 API і npm на 2026-10-07.
 

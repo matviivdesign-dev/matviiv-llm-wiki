@@ -1,6 +1,6 @@
-# penpot-ai — розгортання й запуск
+# module.build — розгортання й запуск
 
-Частина [[penpot-ai]]. Джерела: `raw/projects/penpot-ai/2026-10-03-build-session.md`,
+Частина [[module-build]]. Джерела: `raw/projects/penpot-ai/2026-10-03-build-session.md`,
 `raw/projects/penpot-ai/2026-10-04-audit-stickies-dashboard-session.md`,
 `raw/projects/penpot-ai/2026-10-04-load-perf-fonts-wasm-session.md`,
 `raw/projects/penpot-ai/2026-10-05-webgl-default-own-renderer-session.md`,
@@ -35,7 +35,7 @@
   `/plugins/ai-chat/` віддається з `Cache-Control: no-cache` і з заголовками безпеки Penpot.
 - З 2026-10-04 nginx має окремий `location = /js/render-wasm.js`: віддає наш `wasm-hook.js` (з
   `no-cache`), а файл Penpot — на запит з `&real=1` (`map $arg_real` в `ai-chat-map.conf`). З 2026-10-05
-  у `plugins/ai-chat/render-wasm/` лежить наша збірка рендера — [[penpot-ai-renderer]]. З аудиту
+  у `plugins/ai-chat/render-wasm/` лежить наша збірка рендера — [[module-build-renderer]]. З аудиту
   2026-10-05 той самий `location` віддає рідний файл Penpot, якщо нашої обгортки нема (`try_files …
   /js/render-wasm.js =404`); на живому Penpot це запрацює після наступного перезапуску
   frontend-контейнера.
@@ -52,6 +52,28 @@
 - Тестовий акаунт для headless-перевірок: `ai-chat-test@example.test`, пароль лише в
   `~/penpot/.test-account`.
 
+## Перейменування на module.build (2026-10-08)
+
+Богдан: «також перейменуй весь додаток на module.build - це нова назва», «Назву всюди зміни»; на питання про обсяг
+обрав «Плюс репозиторій і код», логотип — «Лишити знак Penpot».
+
+- Видно людині: переклади Penpot (усі 34 мови) збираються з назвою — «Penpot» → «module.build» у текстах, крім
+  посилань, адрес, формату `.penpot` і текстів про сам проєкт Penpot (хто робить, спільнота, розсилка, тарифи,
+  довідка); заголовок вкладки «module.build | Full-stack design»; наші панелі; Figma-плагін «Copy to module.build».
+  Release notes Penpot лишились Penpot-івськими.
+- Код і система: тека `~/module.build` (`~/penpot` — посилання на неї, щоб старі шляхи й worktrees працювали),
+  `plugins/module.build-src`, збірка `plugins/module.build` (адреса `/plugins/module.build/`; стара
+  `/plugins/ai-chat/` теж відповідає — для вкладок, відкритих до того), `nginx/module.build-*.conf`, сервіс
+  `module-build-store`, launchd `design.matviiv.module-build-bridge` (лог `~/Library/Logs/module-build-bridge.log`),
+  чати в `~/.module.build` (перенесено з `~/.penpot-ai-chat` разом із транскриптами Claude Code; продовження старої
+  розмови після переїзду перевірено), репозиторій `matviivdesign-dev/module.build` (GitHub перенаправляє стару адресу).
+- Навмисно зі старою назвою (перейменування втратило б дані або зламало б інші checkout-и): ключі localStorage
+  `ai-chat-*`, ключі даних у файлах `aichat/*`, IndexedDB «ai-chat», черга тестів `penpot-ai-tests.queue`, том
+  `penpot_ai_store`, проєкт compose «penpot» і його контейнери й томи бази, e-mail тестового акаунта.
+- Тести: на стейджингу 64 з 66 файлів пройшли; два провали (`animate-scale`, `minimap-own`) такі самі на старому коді.
+  Попутно знайдено й прибрано: панелі тягнули Work Sans з fonts.bunny.net (без інтернету сторінка «вантажилась»
+  довго) — тепер шрифт Penpot з диска.
+
 ## Команди
 
 - Після перезавантаження Mac: `colima start`, потім у `~/penpot`: `docker compose -p penpot up -d`.
@@ -62,7 +84,7 @@
   і видалити plist.
 - Міст вручну: `node bridge/server.mjs`.
 - Після зміни `nginx/*.conf` через git: `docker compose -p penpot restart penpot-frontend` — інакше
-  контейнер втрачає конфіг (див. [[penpot-ai-gotchas]]).
+  контейнер втрачає конфіг (див. [[module-build-gotchas]]).
 - **Копія Penpot з WebGL-рендерером** (гілка `render-wasm`, з 2026-10-04): у worktree
   `~/penpot-render-wasm` — `scripts/frontend-wasm.sh` піднімає контейнер `penpot-frontend-wasm` на
   http://127.0.0.1:9021 (збірка з гілки, той самий backend і база; вхід окремий від 9001). Файл
@@ -102,7 +124,7 @@ localhost, підключитися може лише Claude на цьому Mac
   картинок на місяць; RunPod serverless RTX 4090 ≈ $0,009 за 30 с.
 - **Разом при середньому використанні**: 1 дизайнер ≈ $105–195 на місяць (Sonnet / Opus), 10 ≈ $950–1 850,
   50 ≈ $4,7–9,2 тис.; сервер у цьому — 1–10 %. Якщо кожен дизайнер працює зі своїм API-ключем чи своєю
-  підпискою Claude, платформа коштує лише сервер (підписка через продукт — сіра зона, [[penpot-ai-selling]]).
+  підпискою Claude, платформа коштує лише сервер (підписка через продукт — сіра зона, [[module-build-selling]]).
 - Час: налаштування ~пів дня, далі 1–2 год на місяць; кожне оновлення Penpot — перезбирання наших патчів.
 
 ## Сервер для команди ~10 дизайнерів (оцінка Claude, неперевірено; застаріло — ціни Hetzner змінились, див. вище)

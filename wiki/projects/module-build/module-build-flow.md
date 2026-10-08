@@ -1,9 +1,9 @@
-# penpot-ai — Nodes-файли (ноди, що роблять картинки; у коді — flow)
+# module.build — Nodes-файли (ноди, що роблять картинки; у коді — flow)
 
-Частина [[penpot-ai]]. Джерела: `raw/projects/penpot-ai/2026-10-07-flow-step1-session.md`,
+Частина [[module-build]]. Джерела: `raw/projects/penpot-ai/2026-10-07-flow-step1-session.md`,
 `raw/projects/penpot-ai/2026-10-07-nodes-step2-session.md`,
-`raw/projects/penpot-ai/2026-10-07-flow-research.md`. Зразок — [[penpot-ai-pen3d]] (так само окремий тип
-файлу); тести — [[penpot-ai-testing]].
+`raw/projects/penpot-ai/2026-10-07-flow-research.md`. Зразок — [[module-build-pen3d]] (так само окремий тип
+файлу); тести — [[module-build-testing]].
 
 ## Що це
 
@@ -93,7 +93,7 @@ Move / Hand, масштаб, нова іконка — `279512f`); ai-store пе
   ключ — тип, налаштування, seed якщо заданий, що прийшло на вхід). Логіка — власна, за ідеєю Rivet / ComfyUI.
 - **Дані** — дані плагіна сторінки (`aiflow`, ключ `node:<id>` і `edge:<id>`, порожній — видалений) на
   прихованій заблокованій фігурі «Nodes data» (до перейменування — «Flow data»), бо Ctrl+Z Penpot стирає дані плагіна сторінки цілком
-  ([[penpot-ai-pen3d]]). Кожна зміна пишеться одразу (текст — через 400 мс після останньої клавіші),
+  ([[module-build-pen3d]]). Кожна зміна пишеться одразу (текст — через 400 мс після останньої клавіші),
   кілька — одним кроком Ctrl+Z; сторінка передає флоу у вікно одразу після запису й раз на секунду.
 - **Запуск** — через `ai-store` (`ai-store/flow.mjs`), бо браузер до ComfyUI не дістанеться: ComfyUI
   слухає 127.0.0.1 і відхиляє чужі origin, а контейнер бачить його на `host.docker.internal:8188`.

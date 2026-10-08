@@ -1,6 +1,6 @@
-# penpot-ai — рішення
+# module.build — рішення
 
-Частина [[penpot-ai]]. Джерела: `raw/projects/penpot-ai/2026-10-03-build-session.md`,
+Частина [[module-build]]. Джерела: `raw/projects/penpot-ai/2026-10-03-build-session.md`,
 `raw/projects/penpot-ai/2026-10-04-audit-stickies-dashboard-session.md`,
 `raw/projects/penpot-ai/2026-10-04-load-perf-fonts-wasm-session.md`,
 `raw/projects/penpot-ai/2026-10-05-webgl-default-own-renderer-session.md`,
@@ -313,7 +313,7 @@ Pencil до значення; виділення на полотні — син�
 файлу** з позначкою у файлі, за зразком сторінок-дошок на Excalidraw (`aichat/pageType = board`):
 Penpot зберігає й синхронізує сцену, оболонка й чат спільні. Відкинуто: окремий застосунок (втратив
 би дашборд, чат і сховище Penpot), 3D-шар у дизайн-файлі як основа (лишається кроком 7 — вставка).
-Деталі — [[penpot-ai-pen3d]].
+Деталі — [[module-build-pen3d]].
 
 ## Pen 3D на three.js без React Three Fiber (2026-10-07)
 
@@ -321,7 +321,7 @@ R3F 9 вимагає React 19, а плагін на React 18; R3F 8.x (React 18)
 three.js має власні стрілки переміщення й керування камерою; потрібні бібліотеки (three-mesh-bvh,
 camera-controls, manifold, troika) від React не залежать. Панелі — React 18, як в Animate. Чужі
 редактори (Three.js Editor, PlayCanvas Editor, Zephyr3D — усі MIT) — лише джерело логіки;
-AGPL-код (Triplex, studio Theatre.js) не брати — [[penpot-ai-3d-research]].
+AGPL-код (Triplex, studio Theatre.js) не брати — [[module-build-3d-research]].
 
 ## Pen 3D: сцена на прихованій фігурі, а не на сторінці (2026-10-07)
 
@@ -330,7 +330,7 @@ Ctrl+Z у Penpot стирає дані плагіна на рівні сторі
 даних прихованої заблокованої фігури «Pen 3D scene» на сторінці. Відкинуто: власний стек скасування в
 3D-файлі (рідний Ctrl+Z Penpot, кнопки History і меню однаково стерли б сцену). Сцени, записані на
 сторінці раніше, читаються й переїжджають з першою зміною; копію на сторінці не чистимо, щоб скасування
-переїзду знаходило їх знову — [[penpot-ai-pen3d]].
+переїзду знаходило їх знову — [[module-build-pen3d]].
 
 ## Колір полотна за замовчуванням — #19191c (2026-10-07)
 
@@ -431,3 +431,9 @@ Relume). Рішення:
 
 Перша мапа бере налаштування з проєкту (старі дані працюють без міграції), інші — окремі записи; `treeOf` за
 замовчуванням — перша, тож код, що не знає про кілька мап, не плутає дерева. Глобальні секції спільні, як у Relume.
+
+## Назва — module.build (2026-10-08)
+
+Рішення Богдана: «перейменуй весь додаток на module.build - це нова назва», «Назву всюди зміни». Обсяг — усе видиме,
+репозиторій і код; логотип Penpot лишити. Імена збережених даних і спільної черги тестів — без змін (див.
+[[module-build-setup]], «Перейменування на module.build»).

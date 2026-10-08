@@ -1,9 +1,9 @@
-# penpot-ai — Sitemap-сторінки (мапа сайту, як у Relume)
+# module.build — Sitemap-сторінки (мапа сайту, як у Relume)
 
-Частина [[penpot-ai]]. Джерела: `raw/projects/penpot-ai/2026-10-07-sitemap-session.md` (що зроблено),
+Частина [[module-build]]. Джерела: `raw/projects/penpot-ai/2026-10-07-sitemap-session.md` (що зроблено),
 `raw/projects/penpot-ai/2026-10-07-sitemap-merge.md` (доробки після злиття),
 `raw/projects/penpot-ai/2026-10-07-relume-sitemap-research.md` (як працює Relume). Сусіди: сторінки-дошки
-([[penpot-ai-features]], розділ про стікери й дошки), тести — [[penpot-ai-testing]].
+([[module-build-features]], розділ про стікери й дошки), тести — [[module-build-testing]].
 
 ## Що це
 
@@ -58,7 +58,7 @@
 ## Як влаштовано
 
 - Тип сторінки — `aichat/pageType = sitemap` (як дошки). Класи й id наші починаються з `ai-site`, бо панель
-  Pages у Penpot має «sitemap» у своїх класах, і наш CSS шукає її саме так ([[penpot-ai-gotchas]]).
+  Pages у Penpot має «sitemap» у своїх класах, і наш CSS шукає її саме так ([[module-build-gotchas]]).
 - Вікно (React, `site-app.jsx`) у iframe поверх полотна; список Layers на сторінці схований (там лише носій
   даних), як на сторінці Nodes; мінімапи немає (сесія Nodes дала нашим полотнам спосіб її підключити —
   `globalThis.aiMinimapSources`; мапа поки без джерела). Дані — спільні дані плагіна на прихованій фігурі

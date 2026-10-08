@@ -1,6 +1,6 @@
-# penpot-ai — архітектура
+# module.build — архітектура
 
-Частина [[penpot-ai]]. Джерела: `raw/projects/penpot-ai/2026-10-03-build-session.md`,
+Частина [[module-build]]. Джерела: `raw/projects/penpot-ai/2026-10-03-build-session.md`,
 `raw/projects/penpot-ai/2026-10-04-audit-stickies-dashboard-session.md`,
 `raw/projects/penpot-ai/2026-10-04-load-perf-fonts-wasm-session.md`,
 `raw/projects/penpot-ai/2026-10-05-webgl-default-own-renderer-session.md`,
@@ -241,7 +241,7 @@ Penpot (браузер, localhost:9001)
 - Колесо: одиночний крок анімується з опорою під курсором; потік кроків (< 90 мс) — без анімації.
 - На WebGL-полотні (основне з 2026-10-04) анімація йде інакше: проміжні вигляди малює сам рендер зі
   свого кешу плиток, а SVG керування (виділення, назви дошок) отримує той самий CSS-трансформ —
-  [[penpot-ai-renderer]].
+  [[module-build-renderer]].
 
 ## Сторінка Fonts (2026-10-04)
 
@@ -270,7 +270,7 @@ Penpot (браузер, localhost:9001)
   шрифти й картинки, і `fetch` для шрифтів та картинок.
 - `sharp-thumbnails.js` подвоює ширину превʼю файлів на дашборді: для SVG-шляху — у запиті до
   растеризатора, для WebGL-шляху — ще й у повідомленні воркеру Penpot.
-- Подробиці, таблиця змін у рендері й виміри — [[penpot-ai-renderer]].
+- Подробиці, таблиця змін у рендері й виміри — [[module-build-renderer]].
 
 ## engine.js на модулі (2026-10-06)
 
@@ -314,7 +314,7 @@ Penpot (браузер, localhost:9001)
 Дані у файлі Penpot (`aianim/blocks`, `aianim/keys`, `aianim/scene`), код у `src/animate.js` і
 `src/animate/`, панелі — iframe з `src/animate-pane.jsx` (`?view=inspector|timeline|curves|tools`;
 `tools` — вікно біля панелі інструментів, з 2026-10-07); показ через рендер WebGL. Докладно —
-[[penpot-ai-animate]].
+[[module-build-animate]].
 
 ## Кольори інтерфейсу (2026-10-07)
 
@@ -391,11 +391,11 @@ Pen 3D — напряму. Виділення на полотні — `--color-a
   розділами, що властивості сцени; сітку підлоги ховає `window.pen3d.grid` (localStorage `ai-pen3d-grid`).
   У Preview (`mode-switch.js`) ховаються всі `ai-pen3d-*`, крім самого 3D-вікна.
 - Код: `src/pen3d.js`, `src/pen3d/{model,store,api,editor,types,dashboard,layers,layer-ui,layer-api}.js`,
-  `src/pen3d-app.js` (режими edit / shot / embed), `src/pen3d.html`. Докладно — [[penpot-ai-pen3d]].
+  `src/pen3d-app.js` (режими edit / shot / embed), `src/pen3d.html`. Докладно — [[module-build-pen3d]].
 
 ## Sitemap-сторінки (2026-10-07)
 
-Джерело: `raw/projects/penpot-ai/2026-10-07-sitemap-session.md`. Докладно — [[penpot-ai-sitemap]].
+Джерело: `raw/projects/penpot-ai/2026-10-07-sitemap-session.md`. Докладно — [[module-build-sitemap]].
 
 - Тип сторінки `aichat/pageType = sitemap` (як дошки, `board.js` знає три типи). Дані — на прихованій фігурі
   «Sitemap data» (`aisite`: `project`; `page:<id>` — сторінка з її секціями по порядку), запис — один крок
@@ -443,7 +443,7 @@ Pen 3D — напряму. Виділення на полотні — `--color-a
 - `#rrggbbaa` у полях кольору — у патчі фронтенда Penpot (`app.common.types.color/parse-hex-alpha`,
   `components/color_input.cljs` з `on-change-alpha`, `color_row.cljs`, `colorpicker/color_inputs.cljs`).
 - Зміна фону полотна на WebGL — `webgl.js` обгортає `_set_canvas_background`: наступний `_render` з
-  `SYNC_TILES` ([[penpot-ai-renderer]]).
+  `SYNC_TILES` ([[module-build-renderer]]).
 
 ## Живий 3D-шар у режимі перегляду (2026-10-07)
 
