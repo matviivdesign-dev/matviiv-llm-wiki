@@ -598,3 +598,11 @@ README скорочено до огляду, правила для сесій в
 Figma MCP — у [[module-build-decisions]]; пропозиції щодо ядра та відкрите по Figma — у [[module-build-open-issues]];
 index. Підключено MCP `claude_design` (на рівні користувача) і виконано `/design-login` — для дизайну «Editor
 Panels» у новій сесії.
+
+## [2026-10-09] ingest | module.build — меню без «Power up», картка плагінів, розділювачі сторінок
+
+Богдан: «Закоміть все у wiki matviiv». Нове джерело: `raw/projects/penpot-ai/2026-10-09-menu-plugins-dividers-session.md`.
+«Power up your plan» прибрано в нашій збірці Penpot (сесія 68, `arch/integrate`); кнопка плагінів відкриває картку,
+як «3D scene» (`feat/plugins-card`, `02eca62`); розділювачі в Pages з підписом посередині (`feat/page-dividers`,
+`c0037ba`, зміна Penpot чекає на кеш). Дописано: статус у [[module-build]], [[module-build-features]],
+[[module-build-decisions]], [[module-build-open-issues]], index.
