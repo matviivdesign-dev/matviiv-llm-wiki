@@ -650,3 +650,10 @@ index.
 `raw/projects/penpot-ai/2026-10-09-penpot-2.18.3-upgrade.md`. Penpot 2.18.1 → 2.18.3 без конфліктів, тести зелені, на живому з 19:41 (`a315143`, `3d0170c`, без push).
 Дописано [[module-build]] (статус), [[module-build-open-issues]] (перехід зроблено; стан пропозицій «Ядро: що ще
 зміцнити»), [[module-build-architecture-audit]], [[module-build-setup]].
+
+## [2026-10-09] ingest | module.build — вимикачі модулів
+
+Богдан: «Давай реалізуй вимикачі», «Починай модулі». Нове джерело: `raw/projects/penpot-ai/2026-10-09-module-switches.md`.
+Чотири модулі (Pen 3D, Paste from Figma, Auto layout, Minimap) вимикаються в «Modules…» меню файлу; на живому
+(`c5f8620`, `78ae927`, без push). Дописано [[module-build]] (статус), [[module-build-decisions]] (крок 1 плану модулів),
+[[module-build-open-issues]] (що лишилось), [[index]].
