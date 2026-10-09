@@ -726,3 +726,10 @@ link», частина 2 розблокована — [[module-build-figma-impor
 кнопкою «Dashboard» назад (`d6a159b`, `ui/editor-panels`, без push). Дописано джерело
 `raw/projects/penpot-ai/2026-10-09-dashboard-design-session.md`, [[module-build-editor-panels]],
 [[module-build-decisions]], [[module-build-open-issues]].
+
+## [2026-10-10] lint | module.build — підсумок дизайну панелей і дашборду
+
+Богдан: «зафіксуй все у wiki що зробли». Усі дев'ять комітів гілки `ui/editor-panels` уже мали записи; сторінку
+[[module-build-editor-panels]] переписано цілісно (таблиця етапів з комітами й макетами, розділи по панелях і дашборду,
+Sources, стрибок сторінок, зведення тестів; прибрано застаріле: старий коміт `7e473fc`, «права панель в роботі»).
+Оновлено [[module-build]] (статус, опис сторінки), index.
