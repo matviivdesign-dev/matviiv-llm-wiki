@@ -47,6 +47,7 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
 `raw/projects/penpot-ai/2026-10-08-text-load-rename-audit-session.md` (текст при завантаженні, перейменування на module.build, глибокий аудит і 63 виправлення),
 `raw/projects/penpot-ai/2026-10-09-architecture-audit.md` (аудит архітектури всієї апки, сім звітів дослівно),
 `raw/projects/penpot-ai/2026-10-09-architecture-fixes-session.md` (виправлення за аудитом, підготовка до проду, викладання; New File 7),
+`raw/projects/penpot-ai/2026-10-09-engine-fixes-report.md` (рушій за аудитом: `src/core/`, guard, таблиця Penpot і канарка, цифри до/після),
 `raw/projects/penpot-ai/2026-10-09-menu-plugins-dividers-session.md` (меню без «Power up your plan», картка плагінів, розділювачі сторінок),
 `raw/projects/penpot-ai/2026-10-09-plugins-card-dividers-shipped.md` (картка плагінів і розділювачі на живому),
 `raw/projects/penpot-ai/2026-10-09-editor-panels-session.md` (дизайн «Editor Panels» з Claude Design у гілці, запуск локально).
@@ -76,7 +77,10 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
 module.build і «About module.build», Claude на ключі команди («Team (server key)», ключ не налаштовано), `deploy/`
 для Hetzner, `src/core/` (фоновий код у 15 разів легший), відеопам'ять рендерера ×⅓, CI. Інцидент: близько 11:52 VM
 з 6 ГіБ OOM-кілером убила живий бекенд (сам піднявся). New File 7: у Chrome зум плавний, Arc — чекає перевірки.
-Push не робився. Що лишилось — [[module-build-open-issues]].
+Push не робився. Що лишилось — [[module-build-open-issues]]. Що це дало простими словами (бекапи, без білого
+екрана після оновлень, Claude не виконує чужий текст, дані не губляться, застосунок не падає весь, у ~15 разів легший
+фоновий код, канарка для оновлень Penpot, готовність до команди) — [[module-build-architecture-audit]], розділ «Що
+це дало».
 
 ## Статус (2026-10-09: дизайн «Editor Panels» у гілці)
 
