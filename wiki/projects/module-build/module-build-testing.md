@@ -303,3 +303,22 @@ PDF, Word, Markdown, PNG), `image-edit` 11, `chat-context-menu` 10, `bar-tips` 4
 виправлено. Зелені 21: bar-tips, boot, canvas-under, composer-fit, coords, cursor-ui, drag-through, layout, menu,
 notes, panel-bounds, popups (і `--narrow`), preview-mode, resize-smooth, slides, smoke, tabs, tabs-jump, tabs-right,
 tool-groups, toolbar-gap. Повний набір не запускався.
+
+## Після аудиту архітектури (2026-10-09)
+
+Джерело — `raw/projects/penpot-ai/2026-10-09-architecture-fixes-session.md`.
+- `run-all.mjs` бачить усі тести на `lib.mjs` (раніше пропускав 12, зокрема `chat-resume`); тест не на `lib.mjs` —
+  провал, а не пропуск. Смуги: `default`, `gpu` і `perf` (з `GPU=1`), `stock` (поруч стоковий Penpot,
+  `PENPOT_STOCK_URL`), `external` (ComfyUI, справжній Claude). `expectFail(name, reason, owner)` — відомий провал;
+  run-all розрізняє нові провали й відомі. Кожен прогін — тека з `results.json`, скриншотами й трейсом провалених.
+- Тести не ходять в інтернет (локальний сайт для бокового браузера, відповідь Anthropic підставлена) і не ставлять
+  задачі в ComfyUI без `FLOW_RUN=1`.
+- **Юніт-тести**: `npm run test:unit` — 236 (моделі Animate, Nodes, Sitemap, 3D, вставка з Figma зі знімками, обробка
+  фото, маршрути ai-store, проксі ключа Claude), ~0,6–4 с. `npm test` = юніт + тести мосту з фейковим claude.
+  `npm run check` — збірка збігається з закоміченою. CI: `.github/workflows/ci.yml` (запрацює після push).
+- `test/internals.mjs` — канарка: 153 внутрішні елементи Penpot, на які спирається рушій; першою після оновлення
+  Penpot.
+- Результати: повний набір на staging 101/111 → після виправлень 109/110 → останній провал (`dashboard-nav`, Enter
+  на Recent) виправлено; смуги gpu і perf — 8/8 після виправлення страховки рендерера; на живому після викладання
+  13/13.
+

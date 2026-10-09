@@ -76,6 +76,25 @@
   Попутно знайдено й прибрано: панелі тягнули Work Sans з fonts.bunny.net (без інтернету сторінка «вантажилась»
   довго) — тепер шрифт Penpot з диска.
 
+## Після аудиту архітектури (2026-10-09)
+
+Джерело — `raw/projects/penpot-ai/2026-10-09-architecture-fixes-session.md`; повний список — [[module-build-architecture-audit]].
+- **Colima**: 6 CPU, **16 ГіБ** (було 4 / 6 ГіБ; 6 ГіБ без swap раз уже коштували живого бекенда — OOM). Мак має
+  96 ГБ. Після входу в систему Colima стартує сам (launchd `design.matviiv.colima`).
+- **Бекапи**: `scripts/backup.sh` щоночі о 03:00 (launchd `design.matviiv.module-build-backup`) у
+  `~/module.build-backups/<дата>/` — база (`pg_dump`), томи assets і ai-store, `.env`, контрольні суми; останні 7.
+  Відновлення — `scripts/restore.sh <тека>` (за замовчуванням у тимчасові контейнери, з перевіркою; `--into-live`
+  — на живий). Перший — `2026-10-09-1750`, 525 МБ.
+- **Версії**: усі образи закріплені тегом і digest (Penpot 2.18.1); `PENPOT_VERSION` більше нема; перевірка —
+  `scripts/versions.sh`.
+- **Compose**: `docker compose up -d --wait`; health checks; prepl вимкнено; бекенд `-Xmx1g`, ліміт 2 ГБ; сховище
+  ai-store з `init`, від користувача `node` (том передано йому один раз: `chown -R 1000:1000`); змінні ключа Claude
+  для команди (`ANTHROPIC_API_KEY`, `AI_*`) — порожні, тобто вимкнено.
+- **Staging**: `scripts/staging.sh frontend|list|prune`, спільний `scripts/staging.env`; кожна копія з лімітом 400 МБ
+  і першою на вбивство при нестачі пам'яті.
+- **Сервер для команди**: `deploy/` (Hetzner CX33/CX43, Ubuntu 24.04, Caddy з HTTPS, закрита реєстрація, справжня
+  пошта, образи з нашою збіркою; `deploy/README.md`). Сервер і домен не куплені — TBD.
+
 ## Команди
 
 - Після перезавантаження Mac: `colima start`, потім у `~/penpot`: `docker compose -p penpot up -d`.
