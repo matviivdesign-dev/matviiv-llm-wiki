@@ -712,3 +712,10 @@ index.
 розділи не в дешборді». Причина стрибка й виправлення (`963fced`), Sources у вигляді дашборду (`575c77d`), обидва в
 `ui/editor-panels`, без push. Дописано джерело `raw/projects/penpot-ai/2026-10-09-dashboard-design-session.md`,
 [[module-build-editor-panels]], [[module-build-open-issues]], [[module-build-testing]].
+
+## [2026-10-10] ingest | module.build — розділювачі й картка на 2.18.3; Figma link розблоковано; модулі за 68
+
+Богдан: «ти все зафіксував у wiki». Нове джерело: `raw/projects/penpot-ai/2026-10-10-bc-after-2.18.3-and-modules.md`.
+Розділювачі й картка плагінів перевірені на живому 2.18.3 (12/12, 10/10) — [[module-build-features]]; «module.build
+link», частина 2 розблокована — [[module-build-figma-import]], [[module-build-open-issues]]; задача модулів — за 68
+(bc не дублює) — [[module-build-open-issues]].
