@@ -325,7 +325,8 @@ tool-groups, toolbar-gap. Повний набір не запускався.
 ## Тести під макет «Dashboard» (2026-10-09)
 
 Джерело: `raw/projects/penpot-ai/2026-10-09-dashboard-design-session.md`. Новий `dashboard-look` (7 перевірок).
-Дашборд-тести 11 з 13 одразу: канарка `internals` не знала класу рядка Deleted (він без правил у CSS Penpot —
+Після: `pages-head` перевіряє по кадрах, що сторінки не стрибають при переході на Layers з Assets (`963fced`);
+`dashboard-look` перевіряє й сторінку Sources (8 перевірок). Дашборд-тести 11 з 13 одразу: канарка `internals` не знала класу рядка Deleted (він без правил у CSS Penpot —
 селектор замінено), `pen3d` чекав старий колір бейджа 3D. Після цього зелені.
 
 ## Тести під макет «Home sidebar» (2026-10-09)

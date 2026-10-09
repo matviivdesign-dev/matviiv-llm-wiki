@@ -705,3 +705,10 @@ index.
 `raw/projects/penpot-ai/2026-10-09-dashboard-design-session.md`. Коміт `e75cec0` у `ui/editor-panels` (без push).
 Дописано [[module-build-editor-panels]] (п'ятий етап), [[module-build]], [[module-build-open-issues]],
 [[module-build-testing]]; index.
+
+## [2026-10-09] ingest | module.build — стрибок сторінок у Layers; сторінки Sources у вигляді дашборду
+
+Богдан: «при перемикані на шари сторінки пригають досліди цей баг» і «коли клікаєш на сорси то переходить на окремі
+розділи не в дешборді». Причина стрибка й виправлення (`963fced`), Sources у вигляді дашборду (`575c77d`), обидва в
+`ui/editor-panels`, без push. Дописано джерело `raw/projects/penpot-ai/2026-10-09-dashboard-design-session.md`,
+[[module-build-editor-panels]], [[module-build-open-issues]], [[module-build-testing]].
