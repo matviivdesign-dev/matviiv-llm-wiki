@@ -676,3 +676,11 @@ index.
 
 Богдан: «зафіксуй цей момент у wiki». Дописано [[module-build]] (статус), [[module-build-open-issues]] («привид»
 дошки — що знайдено 2026-10-09), index. Джерело `raw/projects/penpot-ai/2026-10-09-delete-artifacts.md`.
+
+## [2026-10-09] ingest | module.build — макет «Right panel» у гілці
+
+Богдан: «після цього імплементуєш праву панель» (файл `Right panel.dc.html` того ж проєкту Claude Design), посеред роботи
+— «запусти локально проект». Нове джерело: `raw/projects/penpot-ai/2026-10-09-right-panel-session.md`. Коміт
+`540b847` у `ui/editor-panels` (без push). Дописано [[module-build-editor-panels]] (третій етап),
+[[module-build-decisions]] (права згортається, як ліва; вкладка Design — тільки вигляд), [[module-build-open-issues]],
+[[module-build-testing]], [[module-build]]; index.
