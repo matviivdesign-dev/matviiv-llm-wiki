@@ -615,3 +615,12 @@ wiki Matviiv». Нове джерело: `raw/projects/penpot-ai/2026-10-09-edit
 [[module-build-editor-panels]]; дописано [[module-build]] (статус, сторінки), [[module-build-decisions]] (розміри й
 поведінка з макета, палітра й шрифт свої, згортання до шапки), [[module-build-open-issues]], [[module-build-testing]];
 index.
+
+## [2026-10-09] ingest | module.build — виправлення за аудитом, прод, викладання; New File 7
+
+Богдан: «Можеш все фіксанути. І підготувати продукт до проду і спільного використання», «досліди будь ласка чому
+платформа висне наприклад у файлі New File 7». Виправлення в гілках `arch/*`, зведені й викладені (`main`
+`96e8c59`, без push); інцидент з OOM живого бекенда; New File 7 у Chrome плавний. Джерело
+`raw/projects/penpot-ai/2026-10-09-architecture-fixes-session.md`. Оновлено [[module-build]],
+[[module-build-architecture-audit]] (стан ризиків), [[module-build-setup]], [[module-build-testing]],
+[[module-build-gotchas]], [[module-build-open-issues]], index.
