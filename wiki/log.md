@@ -643,3 +643,10 @@ index.
 
 Богдан: «Не роби поки публічного репозиторі». Дописано [[module-build-decisions]] (рішення 2026-10-09 «патчі
 відкриті» — репозиторій відкладено), [[module-build-open-issues]], [[module-build-architecture-audit]].
+
+## [2026-10-09] ingest | module.build — Penpot 2.18.3 на живому; пропозиції щодо ядра звірено
+
+Богдан: «Якщо без конфліктів то оновлюй», «Подивись який аудит паралельна сесія робила?». Нове джерело:
+`raw/projects/penpot-ai/2026-10-09-penpot-2.18.3-upgrade.md`. Penpot 2.18.1 → 2.18.3 без конфліктів, тести зелені, на живому з 19:41 (`a315143`, `3d0170c`, без push).
+Дописано [[module-build]] (статус), [[module-build-open-issues]] (перехід зроблено; стан пропозицій «Ядро: що ще
+зміцнити»), [[module-build-architecture-audit]], [[module-build-setup]].
