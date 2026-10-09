@@ -322,6 +322,12 @@ tool-groups, toolbar-gap. Повний набір не запускався.
   на Recent) виправлено; смуги gpu і perf — 8/8 після виправлення страховки рендерера; на живому після викладання
   13/13.
 
+## Тести під макет «Dashboard» (2026-10-09)
+
+Джерело: `raw/projects/penpot-ai/2026-10-09-dashboard-design-session.md`. Новий `dashboard-look` (7 перевірок).
+Дашборд-тести 11 з 13 одразу: канарка `internals` не знала класу рядка Deleted (він без правил у CSS Penpot —
+селектор замінено), `pen3d` чекав старий колір бейджа 3D. Після цього зелені.
+
 ## Тести під макет «Home sidebar» (2026-10-09)
 
 Джерело: `raw/projects/penpot-ai/2026-10-09-home-sidebar-session.md`. Новий `home-sidebar` (8 перевірок). Тести

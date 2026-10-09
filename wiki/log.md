@@ -698,3 +698,10 @@ index.
 Перенесено в `ui/editor-panels` (`24a269b`, без push). Дописано джерело
 `raw/projects/penpot-ai/2026-10-09-right-panel-session.md` (розділ «Оновлення макета»), [[module-build-editor-panels]],
 [[module-build-open-issues]].
+
+## [2026-10-09] ingest | module.build — макет «Dashboard»: сторінка дашборду в гілці
+
+Богдан: «онови дешборд» (файл `Dashboard.dc.html`). Нове джерело:
+`raw/projects/penpot-ai/2026-10-09-dashboard-design-session.md`. Коміт `e75cec0` у `ui/editor-panels` (без push).
+Дописано [[module-build-editor-panels]] (п'ятий етап), [[module-build]], [[module-build-open-issues]],
+[[module-build-testing]]; index.

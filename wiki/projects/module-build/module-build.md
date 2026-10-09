@@ -55,7 +55,8 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
 `raw/projects/penpot-ai/2026-10-09-editor-panels-session.md` (дизайн «Editor Panels» з Claude Design у гілці, запуск локально),
 `raw/projects/penpot-ai/2026-10-09-left-panel-session.md` (макет «Left panel»: меню, клавіші, згортання в кут, Layers),
 `raw/projects/penpot-ai/2026-10-09-right-panel-session.md` (макет «Right panel»: згортання вправо в кут, шапка й плашки, вкладка Design),
-`raw/projects/penpot-ai/2026-10-09-home-sidebar-session.md` (макет «Home sidebar»: бічна панель дашборду).
+`raw/projects/penpot-ai/2026-10-09-home-sidebar-session.md` (макет «Home sidebar»: бічна панель дашборду),
+`raw/projects/penpot-ai/2026-10-09-dashboard-design-session.md` (макет «Dashboard»: сторінка дашборду).
 
 ## Навіщо
 
@@ -64,6 +65,12 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
 - Розглядає Penpot на власному сервері для команди ~10 дизайнерів (відповідь про ціну —
   [[module-build-setup]]). Рішення про сервер не прийнято — TBD. 2026-10-09 Богдан: «Можеш все фіксанути. І
   підготувати продукт до проду і спільного використання» — де й як саме сервер, ще TBD.
+
+## Статус (2026-10-09, вечір: макет «Dashboard» — сторінка дашборду в гілці)
+
+Богдан: «онови дешборд». Коміт `e75cec0` у `ui/editor-panels`: сторінка дашборду у вигляді макета (тло з крапками,
+шапка-картка з кількістю файлів і вкладками, картки з бейджем типу, Libraries & Templates згортається в картку). Тести
+зелені. Не злито, без push. Деталі — [[module-build-editor-panels]].
 
 ## Статус (2026-10-09, вечір: макет «Home sidebar» — дашборд у гілці)
 
