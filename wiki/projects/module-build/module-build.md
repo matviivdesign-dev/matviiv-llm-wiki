@@ -54,7 +54,8 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
 `raw/projects/penpot-ai/2026-10-09-plugins-card-dividers-shipped.md` (картка плагінів і розділювачі на живому),
 `raw/projects/penpot-ai/2026-10-09-editor-panels-session.md` (дизайн «Editor Panels» з Claude Design у гілці, запуск локально),
 `raw/projects/penpot-ai/2026-10-09-left-panel-session.md` (макет «Left panel»: меню, клавіші, згортання в кут, Layers),
-`raw/projects/penpot-ai/2026-10-09-right-panel-session.md` (макет «Right panel»: згортання вправо в кут, шапка й плашки, вкладка Design).
+`raw/projects/penpot-ai/2026-10-09-right-panel-session.md` (макет «Right panel»: згортання вправо в кут, шапка й плашки, вкладка Design),
+`raw/projects/penpot-ai/2026-10-09-home-sidebar-session.md` (макет «Home sidebar»: бічна панель дашборду).
 
 ## Навіщо
 
@@ -63,6 +64,12 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
 - Розглядає Penpot на власному сервері для команди ~10 дизайнерів (відповідь про ціну —
   [[module-build-setup]]). Рішення про сервер не прийнято — TBD. 2026-10-09 Богдан: «Можеш все фіксанути. І
   підготувати продукт до проду і спільного використання» — де й як саме сервер, ще TBD.
+
+## Статус (2026-10-09, вечір: макет «Home sidebar» — дашборд у гілці)
+
+Богдан: «тпере заміни дешборд». Коміт `1690f4a` у `ui/editor-panels`: бічна панель дашборду у вигляді макета
+(картка, шапка 36 px, пошук з ⌘K, секції, що згортаються, перейменування й видалення проєкту з ⋯). Тести зелені.
+Не злито, без push. Деталі — [[module-build-editor-panels]].
 
 ## Статус (2026-10-09, вечір: макет «Right panel» у гілці)
 

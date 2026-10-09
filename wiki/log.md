@@ -684,3 +684,10 @@ index.
 `540b847` у `ui/editor-panels` (без push). Дописано [[module-build-editor-panels]] (третій етап),
 [[module-build-decisions]] (права згортається, як ліва; вкладка Design — тільки вигляд), [[module-build-open-issues]],
 [[module-build-testing]], [[module-build]]; index.
+
+## [2026-10-09] ingest | module.build — макет «Home sidebar»: дашборд у гілці
+
+Богдан: «тпере заміни дешборд» (файл `Home sidebar.dc.html`). Нове джерело:
+`raw/projects/penpot-ai/2026-10-09-home-sidebar-session.md`. Коміт `1690f4a` у `ui/editor-panels` (без push).
+Дописано [[module-build-editor-panels]] (четвертий етап), [[module-build]], [[module-build-open-issues]],
+[[module-build-testing]]; index.
