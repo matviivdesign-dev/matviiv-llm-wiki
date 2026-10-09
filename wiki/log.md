@@ -719,3 +719,10 @@ index.
 Розділювачі й картка плагінів перевірені на живому 2.18.3 (12/12, 10/10) — [[module-build-features]]; «module.build
 link», частина 2 розблокована — [[module-build-figma-import]], [[module-build-open-issues]]; задача модулів — за 68
 (bc не дублює) — [[module-build-open-issues]].
+
+## [2026-10-10] ingest | module.build — Sources окремими розділами
+
+Богдан: «зроби сорси щоб відкривались окрмо як окремий файл». Sources відкриваються без бічної панелі дашборду, з
+кнопкою «Dashboard» назад (`d6a159b`, `ui/editor-panels`, без push). Дописано джерело
+`raw/projects/penpot-ai/2026-10-09-dashboard-design-session.md`, [[module-build-editor-panels]],
+[[module-build-decisions]], [[module-build-open-issues]].
