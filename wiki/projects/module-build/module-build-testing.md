@@ -293,3 +293,13 @@ PDF, Word, Markdown, PNG), `image-edit` 11, `chat-context-menu` 10, `bar-tips` 4
   бібліотеки, зображення, вставка з Figma, ховер, скелет, стилі, підказки).
 - Відомі провали на старому й новому коді: `animate-curves` (чекає 8 px, тепер 4), `animate-scale` (превʼю важкої
   сцени, «Nothing to export»), `minimap-own` (клік у мінікарті); `browser` залежить від зовнішнього сайту.
+
+## Тести під дизайн «Editor Panels» (2026-10-09)
+
+Джерело: `raw/projects/penpot-ai/2026-10-09-editor-panels-session.md`. Прогони на збірці гілки (`AI_CHAT_BUILD`).
+Переписано під нову поведінку: `tabs`, `tabs-jump`, `bar-tips`, `tool-groups`, `toolbar-gap`, `coords`,
+`canvas-under`, `composer-fit`, `smoke`, `layout`, `menu` (плаваючий чат — через згортання самого Penpot). Тести
+знайшли ривок іконки нової активної вкладки й підписи, що проявлялись 11 кадрів після перезавантаження (`boot`) —
+виправлено. Зелені 21: bar-tips, boot, canvas-under, composer-fit, coords, cursor-ui, drag-through, layout, menu,
+notes, panel-bounds, popups (і `--narrow`), preview-mode, resize-smooth, slides, smoke, tabs, tabs-jump, tabs-right,
+tool-groups, toolbar-gap. Повний набір не запускався.

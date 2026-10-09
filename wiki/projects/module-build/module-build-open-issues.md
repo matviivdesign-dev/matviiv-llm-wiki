@@ -9,6 +9,18 @@
 `raw/projects/penpot-ai/2026-10-07-animate-keyframes-variables-tests-engine-session.md`,
 `raw/projects/penpot-ai/2026-10-07-animate-marquee-toolbar-windows-perf-scale-session.md`.
 
+## Дизайн «Editor Panels» (2026-10-09)
+
+Джерело: `raw/projects/penpot-ai/2026-10-09-editor-panels-session.md`. Деталі — [[module-build-editor-panels]].
+
+- Гілка `ui/editor-panels` (`7e473fc`) не злита в `main`, без push і PR; збірка плагіна не закомічена.
+- Staging на :9081 і міст на 9082 запущені й лишаються працювати, доки їх не зупинити; база спільна з :9001.
+- Чи переводити інтерфейс на Geist / Geist Mono з макета — питання до Богдана (TBD).
+- Чат у світлій темі не переглянуто очима; повний набір тестів не запускався; `file-header`, `page-switch`,
+  `canvas-defaults`, `dividers` (не на `lib.mjs`) не запускались.
+- Права панель за макетом — чекає дизайну («задизайнь тепер праву панель» у Claude Design).
+- Рядок «saving» у шапці показує стан Penpot `pending` теж (зміни ще не записані).
+
 ## Після ночі 2026-10-07 (сесія 4e)
 
 Джерело: `raw/projects/penpot-ai/2026-10-07-night-hover-sitemap-image-chat-session.md`.

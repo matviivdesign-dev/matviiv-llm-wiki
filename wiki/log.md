@@ -606,3 +606,12 @@ Panels» у новій сесії.
 як «3D scene» (`feat/plugins-card`, `02eca62`); розділювачі в Pages з підписом посередині (`feat/page-dividers`,
 `c0037ba`, зміна Penpot чекає на кеш). Дописано: статус у [[module-build]], [[module-build-features]],
 [[module-build-decisions]], [[module-build-open-issues]], index.
+
+## [2026-10-09] ingest | module.build — дизайн «Editor Panels» з Claude Design у гілці
+
+Богдан: «попробуй імплементувати на окремій гілці цей дизайн», «запусти локально», «Закоміть у вікі все що зробили
+wiki Matviiv». Нове джерело: `raw/projects/penpot-ai/2026-10-09-editor-panels-session.md` (його розмова з Claude Design,
+реалізація в `ui/editor-panels` — `7e473fc`, тести, staging :9081 з мостом 9082). Нова сторінка
+[[module-build-editor-panels]]; дописано [[module-build]] (статус, сторінки), [[module-build-decisions]] (розміри й
+поведінка з макета, палітра й шрифт свої, згортання до шапки), [[module-build-open-issues]], [[module-build-testing]];
+index.
