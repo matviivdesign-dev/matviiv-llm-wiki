@@ -665,3 +665,9 @@ index.
 перенесено на свіжий `main`, коміт `4740aab`. Дописано [[module-build-editor-panels]] (другий етап),
 [[module-build-decisions]] (згортання до кутової кнопки замість «до шапки»), [[module-build-open-issues]],
 [[module-build-testing]], [[module-build]]; index.
+
+## [2026-10-09] ingest | module.build — артефакти після видалення: причина й виправлення
+
+Богдан: «коли я видалив якийсь елмент чи борд після можуть ще зявлятися або мигати артефакти після видалення». Відтворено
+на справжній відеокарті; причина в кешах рендерера Penpot (успадкована нашою збіркою); виправлено в патчі рендерера,
+на живому (`main` `018dd36`, без push). Джерело `raw/projects/penpot-ai/2026-10-09-delete-artifacts.md`. Оновлено [[module-build-gotchas]], [[module-build-renderer]].
