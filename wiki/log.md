@@ -638,3 +638,8 @@ index.
 таблиця Penpot і канарка, фоновий код 252 → 16 мс/с; коміти `7c7a9a5`, `fa60380` у `main`). Дописано
 [[module-build-architecture-audit]] — розділ «Що це дало» простими словами і чого ще нема; [[module-build-open-issues]]
 — хвости рушія; [[module-build]] — джерело й посилання; index.
+
+## [2026-10-09] ingest | module.build — публічний репозиторій відкладено
+
+Богдан: «Не роби поки публічного репозиторі». Дописано [[module-build-decisions]] (рішення 2026-10-09 «патчі
+відкриті» — репозиторій відкладено), [[module-build-open-issues]], [[module-build-architecture-audit]].
