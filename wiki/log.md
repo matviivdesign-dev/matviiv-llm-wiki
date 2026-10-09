@@ -657,3 +657,11 @@ index.
 Чотири модулі (Pen 3D, Paste from Figma, Auto layout, Minimap) вимикаються в «Modules…» меню файлу; на живому
 (`c5f8620`, `78ae927`, без push). Дописано [[module-build]] (статус), [[module-build-decisions]] (крок 1 плану модулів),
 [[module-build-open-issues]] (що лишилось), [[index]].
+
+## [2026-10-09] ingest | module.build — макет «Left panel» у гілці
+
+Богдан: «онови будь ласка ліву панель», потім «після цього імплементуєш праву панель … я завершиш з лівою панелю і
+закомітиш все і запишеш wiki». Нове джерело: `raw/projects/penpot-ai/2026-10-09-left-panel-session.md`. Гілку
+перенесено на свіжий `main`, коміт `4740aab`. Дописано [[module-build-editor-panels]] (другий етап),
+[[module-build-decisions]] (згортання до кутової кнопки замість «до шапки»), [[module-build-open-issues]],
+[[module-build-testing]], [[module-build]]; index.
