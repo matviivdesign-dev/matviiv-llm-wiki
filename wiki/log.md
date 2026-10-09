@@ -624,3 +624,9 @@ index.
 `raw/projects/penpot-ai/2026-10-09-architecture-fixes-session.md`. Оновлено [[module-build]],
 [[module-build-architecture-audit]] (стан ризиків), [[module-build-setup]], [[module-build-testing]],
 [[module-build-gotchas]], [[module-build-open-issues]], index.
+
+## [2026-10-09] ingest | module.build — картка плагінів і розділювачі на живому
+
+Нове джерело: `raw/projects/penpot-ai/2026-10-09-plugins-card-dividers-shipped.md`. Після викладання `arch/*` (68)
+картка плагінів (`e8796f0`) і розділювачі з підписом (`1f72dac`, латка Penpot `5a94198d378a`) — на `:9001`, тести
+зелені; `main` без push. Оновлено [[module-build]], [[module-build-features]], [[module-build-open-issues]], index.
