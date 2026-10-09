@@ -691,3 +691,10 @@ index.
 `raw/projects/penpot-ai/2026-10-09-home-sidebar-session.md`. Коміт `1690f4a` у `ui/editor-panels` (без push).
 Дописано [[module-build-editor-panels]] (четвертий етап), [[module-build]], [[module-build-open-issues]],
 [[module-build-testing]]; index.
+
+## [2026-10-09] ingest | module.build — оновлений макет «Right panel»
+
+Богдан: «онови праву панель». У макеті поля стали «заповненими», заголовок секції підсвічується цілим рядком.
+Перенесено в `ui/editor-panels` (`24a269b`, без push). Дописано джерело
+`raw/projects/penpot-ai/2026-10-09-right-panel-session.md` (розділ «Оновлення макета»), [[module-build-editor-panels]],
+[[module-build-open-issues]].
