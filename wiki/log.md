@@ -577,3 +577,7 @@ Figma), або своїм плагіном на коді Penpot Exporter — у 
 ## [2026-10-09] query | module.build — детальний README на GitHub
 
 Кореневий README репо `matviivdesign-dev/module.build` переписано повністю (коміт `ae31988`, запушено) — [[module-build]].
+
+## [2026-10-09] query | module.build — README стиснуто, CLAUDE.md
+
+README скорочено до огляду, правила для сесій винесено в `CLAUDE.md`, ризики — у `docs/known-risks.md` (коміт `530abb5` у module.build) — [[module-build]].
