@@ -19,7 +19,9 @@
 - Прапорці (`PENPOT_FLAGS`): `disable-email-verification enable-smtp enable-prepl-server
   disable-secure-session-cookies enable-mcp enable-admin-console`; у frontend з 2026-10-04 ще
   `disable-render-wasm-info` (без напису «WebGL rendering» на полотні).
-- `PENPOT_SECRET_KEY` замінено на власний (значення в compose-файлі).
+- `PENPOT_SECRET_KEY` замінено на власний. Значення — у `.env` поруч із compose-файлом (права 600, поза git, у
+  історії git ніколи не було; compose без нього не стартує). Раніше тут стояло «у compose-файлі» — застаріло (аудит
+  2026-10-09, [[module-build-architecture-audit]]).
 - Акаунти зберігаються в локальному Postgres — усе тільки на цьому Mac.
 
 ## Що додано для AI-чату
