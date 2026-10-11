@@ -741,3 +741,11 @@ Sources, стрибок сторінок, зведення тестів; при�
 виправлено (серед них підсвітка рейки на Hand), злито перемоткою, збірка з основного checkout `4f5fd16`; staging :9081
 зупинено, push не робився. Оновлено [[module-build-editor-panels]] (нові хеші після перенесення, тести, стан),
 [[module-build]] (статус), [[module-build-open-issues]], [[module-build-testing]] (новий розділ), index.
+
+## [2026-10-11] ingest | module.build: Figma link, частина 1, злито; стан плагіна Figma
+
+Джерело: `raw/projects/penpot-ai/2026-10-11-figma-link-merge-session.md`. Богдан: «злий і другу лінку і досліди що там
+з плагінок мігми». `feat/figma-link` перенесено на свіжий `main` (конфлікт у `figma-paste.js`), тести 15/15, 63/63,
+21/21, злито (`173ab3a`, збірка `f29c2e7`). Link досі не під'єднаний до моста й чату (частина 2). Також: порожній екран
+на `127.0.0.1:9001` (CORS; живий — лише `localhost`), нічні копії не робляться з 2026-10-09. Оновлено
+[[module-build-figma-import]], [[module-build-open-issues]].
