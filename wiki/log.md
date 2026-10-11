@@ -857,3 +857,10 @@ WebGL-полотна живого module.build; зсув на 24 px дає 5,41 
 Макети витягнуто субагентом (`packages/app/design/`, `docs/design-spec.md`), застосунок перероблено під них; e2e
 зелені, паритет 0 px. План: етап 1 [x], етап 2 — властивості на запис [~]. Оновлено [[module-build-next]],
 [[module-build-rewrite-plan]], [[module-build-decisions]], хаб; raw `raw/projects/penpot-ai/2026-10-11-design-port.md`.
+
+## [2026-10-11] ingest | module.build: інструменти створення — пункт 1 етапу 2 закрито
+
+Фрейм, прямокутник, еліпс, лінія, стрілка, текст у редакторі рушія, картинка як ассет; контури їдуть разом із
+фігурою; сервер не висне на перезапуску. `tools.mjs` 33 перевірки, решта e2e зелені, паритет 0 px. Оновлено
+[[module-build-next]], [[module-build-rewrite-plan]], [[module-build-decisions]], хаб; raw
+`raw/projects/penpot-ai/2026-10-11-creation-tools.md`.
