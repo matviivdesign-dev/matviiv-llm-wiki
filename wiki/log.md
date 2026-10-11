@@ -802,3 +802,10 @@ flex-рядок не переноситься (так і в чистому 2.18.
 `~/module.build-next` (без remote), спайк 01: наша збірка `render-wasm` керована з TypeScript — прямокутники, текст
 і шрифти, flex-розкладка рушієм, текстовий редактор; headless-тест зелений. Оновлено [[module-build]],
 [[module-build-rewrite-plan]].
+
+## [2026-10-11] ingest | module.build: Option-drag завжди копіює
+
+Джерело: `raw/projects/penpot-ai/2026-10-11-option-drag-duplicate.md`. Богдан: Option-drag «не завжди» копіює. Вада
+Penpot (так само в чистому 2.18.3): швидкий жест лишав копію на місці оригіналу, Option посеред руху на SVG рухав обидві.
+Виправлено в нашій збірці Penpot, тест `alt-duplicate` (до 0/4, після 40/40), злито (`78c613a` + `31458c4`). Оновлено
+[[module-build-gotchas]].
