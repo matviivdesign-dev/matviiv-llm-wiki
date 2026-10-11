@@ -761,3 +761,9 @@ Sources, стрибок сторінок, зведення тестів; при�
 Джерело: `raw/projects/penpot-ai/2026-10-11-people-pill-top.md`. Богдан спитав відступ правої панелі до краю (8 px;
 між шапкою й вкладками 4 px) і попросив плашку людей теж на 8 px від верху (була 18 px, по центру шапки). `ad16603` +
 збірка `f40be67`, тести `right-fold`, `popups`, `preview-mode` зелені. Оновлено [[module-build-editor-panels]].
+
+## [2026-10-11] ingest | module.build: стрибки тексту при масштабуванні — причина знайдена
+
+Джерело: `raw/projects/penpot-ai/2026-10-11-text-scale-jumps.md`. На WebGL масштабований текст переносить останнє
+слово (округлення Skia `set_apply_rounding_hack`); вимкнено в гілці `fix/text-scale` (`ebfb7bc`), новий тест
+`text-scale.mjs`; у `main` не злито. Оновлено [[module-build-renderer]].
