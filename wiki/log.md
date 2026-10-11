@@ -795,3 +795,10 @@ flex-рядок не переноситься (так і в чистому 2.18.
 все ппереписати». Виміряно Penpot 2.18.3, `render-wasm` (181 функція, текстовий редактор у wasm), наш код і патчі.
 Коду не писали. Нова сторінка [[module-build-rewrite-plan]]; оновлено [[module-build]], [[module-build-decisions]],
 індекс. Джерело `raw/projects/penpot-ai/2026-10-11-rewrite-research-and-plan.md`.
+
+## [2026-10-11] ingest | module.build — етап 0 почато: спайк 01 (render-wasm із TypeScript) проходить
+
+Богдан: «окей давай робити тоді. тілкьи в окремому репохиторії. те що є в нс зараз залиш як є». Новий репозиторій
+`~/module.build-next` (без remote), спайк 01: наша збірка `render-wasm` керована з TypeScript — прямокутники, текст
+і шрифти, flex-розкладка рушієм, текстовий редактор; headless-тест зелений. Оновлено [[module-build]],
+[[module-build-rewrite-plan]].
