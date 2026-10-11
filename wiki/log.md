@@ -864,3 +864,10 @@ WebGL-полотна живого module.build; зсув на 24 px дає 5,41 
 фігурою; сервер не висне на перезапуску. `tools.mjs` 33 перевірки, решта e2e зелені, паритет 0 px. Оновлено
 [[module-build-next]], [[module-build-rewrite-plan]], [[module-build-decisions]], хаб; raw
 `raw/projects/penpot-ai/2026-10-11-creation-tools.md`.
+
+## [2026-10-12] ingest | module.build: множинне виділення й текстові властивості на запис
+
+Виділення — список: Shift, рамка, ⌘A, рух/Delete разом, правила вибору Penpot, шари згори вниз; секція TEXT пише
+(каталог шрифтів, накреслення, розмір, інтервали, вирівнювання, ріст, колір через FILL), авто-розмір у тому
+самому кроці undo. `select.mjs` 28, `text-props.mjs` 16. Оновлено [[module-build-next]], [[module-build-rewrite-plan]],
+[[module-build-decisions]], хаб.
