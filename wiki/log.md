@@ -851,3 +851,9 @@ WebGL-полотна живого module.build; зсув на 24 px дає 5,41 
 застосунку: структура, що працює, числа, акаунти, як запустити, пастки, чого немає), план переписано зі станом
 етапів і детальними пунктами ([[module-build-rewrite-plan]]), технічні рішення в [[module-build-decisions]], raw
 `raw/projects/penpot-ai/2026-10-11-rewrite-build-session.md`.
+
+## [2026-10-11] ingest | module.build-next — вигляд за макетами Claude Design, етап 1 закрито
+
+Макети витягнуто субагентом (`packages/app/design/`, `docs/design-spec.md`), застосунок перероблено під них; e2e
+зелені, паритет 0 px. План: етап 1 [x], етап 2 — властивості на запис [~]. Оновлено [[module-build-next]],
+[[module-build-rewrite-plan]], [[module-build-decisions]], хаб; raw `raw/projects/penpot-ai/2026-10-11-design-port.md`.
