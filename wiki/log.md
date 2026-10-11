@@ -871,3 +871,10 @@ WebGL-полотна живого module.build; зсув на 24 px дає 5,41 
 (каталог шрифтів, накреслення, розмір, інтервали, вирівнювання, ріст, колір через FILL), авто-розмір у тому
 самому кроці undo. `select.mjs` 28, `text-props.mjs` 16. Оновлено [[module-build-next]], [[module-build-rewrite-plan]],
 [[module-build-decisions]], хаб.
+
+## [2026-10-12] ingest | module.build: агент переїхав — перший зріз етапу 3
+
+Вкладка Agent: чат із Claude, інструменти `read_document` і `apply_operations` в браузері, один undo на повідомлення,
+чати на сервері, ключ команди через сервер або власний; живий запуск чекає на ключ (локально порожній), цикл
+перевірено підміною (`agent.mjs` 15). Оновлено [[module-build-next]], [[module-build-rewrite-plan]],
+[[module-build-decisions]], хаб; raw `raw/projects/penpot-ai/2026-10-12-night.md`.
