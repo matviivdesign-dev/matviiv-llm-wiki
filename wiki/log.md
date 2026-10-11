@@ -767,3 +767,9 @@ Sources, стрибок сторінок, зведення тестів; при�
 Джерело: `raw/projects/penpot-ai/2026-10-11-text-scale-jumps.md`. На WebGL масштабований текст переносить останнє
 слово (округлення Skia `set_apply_rounding_hack`); вимкнено в гілці `fix/text-scale` (`ebfb7bc`), новий тест
 `text-scale.mjs`; у `main` не злито. Оновлено [[module-build-renderer]].
+
+## [2026-10-11] ingest | module.build: «Image» відкриває редагування; ширші кнопки вирівнювання
+
+Джерело: `raw/projects/penpot-ai/2026-10-11-image-name-align-rows.md`. Один клік по назві заливки-картинки відкриває
+палітру з редагуванням (`601b807` + `110561d`); рядки вирівнювання й булевих операцій — кнопки 32 px по колонці з
+восьми (`14fcac9` + `bf408b7`). Тести зелені на :9001. Оновлено [[module-build-editor-panels]].
