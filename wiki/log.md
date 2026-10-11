@@ -878,3 +878,10 @@ WebGL-полотна живого module.build; зсув на 24 px дає 5,41 
 чати на сервері, ключ команди через сервер або власний; живий запуск чекає на ключ (локально порожній), цикл
 перевірено підміною (`agent.mjs` 15). Оновлено [[module-build-next]], [[module-build-rewrite-plan]],
 [[module-build-decisions]], хаб; raw `raw/projects/penpot-ai/2026-10-12-night.md`.
+
+## [2026-10-12] ingest | module.build: міст Claude Code — агент працює наживо
+
+`packages/bridge` (порт 9003, `claude -p` на повідомлення, MCP, ретрансляція інструментів у панель, `--resume`);
+живий хід Sonnet через Claude Code 2.1.296: екран входу за 9,4 с; `agent-bridge.mjs` 7 перевірок. Оновлено
+[[module-build-next]], [[module-build-rewrite-plan]], [[module-build-decisions]], хаб; raw
+`raw/projects/penpot-ai/2026-10-12-night.md` доповнено.
