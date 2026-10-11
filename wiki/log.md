@@ -885,3 +885,9 @@ WebGL-полотна живого module.build; зсув на 24 px дає 5,41 
 живий хід Sonnet через Claude Code 2.1.296: екран входу за 9,4 с; `agent-bridge.mjs` 7 перевірок. Оновлено
 [[module-build-next]], [[module-build-rewrite-plan]], [[module-build-decisions]], хаб; raw
 `raw/projects/penpot-ai/2026-10-12-night.md` доповнено.
+
+## [2026-10-12] ingest | module.build: render_png — агент бачить свій результат
+
+Рушій рендерить вузол/сторінку в PNG окремо від екрана; картинка в картці й у Claude; режими просять дивитись;
+наживо в Normal агент виправив підпис кнопки за картинкою. Оновлено [[module-build-next]],
+[[module-build-rewrite-plan]], [[module-build-decisions]], хаб; raw `raw/projects/penpot-ai/2026-10-12-night.md`.
