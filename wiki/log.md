@@ -950,3 +950,9 @@ raw `raw/projects/penpot-ai/2026-10-12-comments.md`.
 
 Міст тримає сесію 3 хв і повторює події, сторінка повертається за токеном і дограє хід; `agent-bridge.mjs` 13. Оновлено
 [[module-build-next]], [[module-build-rewrite-plan]], [[module-build-decisions]], хаб; raw `raw/projects/penpot-ai/2026-10-12-agent-reload.md`.
+
+## [2026-10-12] ingest | module.build: нотатки на полотні й стилі файлу як контекст агента
+
+N-нотатки (context з кожним повідомленням, prompt із Run), `<file_styles>`, правило про матеріал; `notes.mjs` 9, 1 unit.
+Оновлено [[module-build-next]], [[module-build-rewrite-plan]], [[module-build-decisions]], хаб;
+raw `raw/projects/penpot-ai/2026-10-12-agent-notes.md`.
