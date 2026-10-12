@@ -973,3 +973,8 @@ raw `raw/projects/penpot-ai/2026-10-12-stroke.md`.
 Свій поповер кольору (solid / linear / radial / image), стопи на смузі, одне перетягування = один крок undo, агент
 задає градієнт; `fill.mjs` 26. Оновлено [[module-build-next]], [[module-build-rewrite-plan]], [[module-build-decisions]],
 хаб; raw `raw/projects/penpot-ai/2026-10-12-fill-popover.md`.
+
+## [2026-10-12] ingest | module.build: віддзеркалення, ⌥N, маски, булеві; клавіші інструментів за кодом
+
+⇧H / ⇧V, ⌥N, ⌘M / ⇧⌘M, ⌥⌘U / D / I / E через `calculate_bool`; `shape-ops.mjs` 30. Оновлено [[module-build-next]],
+[[module-build-rewrite-plan]], [[module-build-decisions]], хаб; raw `raw/projects/penpot-ai/2026-10-12-shape-ops.md`.
