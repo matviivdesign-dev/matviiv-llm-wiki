@@ -1008,3 +1008,9 @@ raw `raw/projects/penpot-ai/2026-10-12-stroke.md`.
 
 `grid.mjs` 14, 4 unit; «Властивості на запис» етапу 2 закрито. Оновлено [[module-build-next]],
 [[module-build-rewrite-plan]], [[module-build-decisions]], хаб; raw `raw/projects/penpot-ai/2026-10-12-grid.md`.
+
+## [2026-10-12] ingest | module.build: етап 4 почато — сторінки-дошки на Excalidraw
+
+Вид сторінки в моделі, дошка зі сценою в документі, `board.mjs` 14 (двоє), 3 unit; повний лейн 23 скрипти без
+падінь. Оновлено [[module-build-next]], [[module-build-rewrite-plan]], [[module-build-decisions]], хаб;
+raw `raw/projects/penpot-ai/2026-10-12-board.md`.
