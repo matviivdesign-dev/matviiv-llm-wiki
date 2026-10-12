@@ -1187,3 +1187,9 @@ Copy), перевірка моделей qmd для української, чо
 Четверте зауваження Богдана за ніч. Джерело `raw/projects/penpot-ai/2026-10-12-drop-outline.md`; оновлено
 [[module-build-next]] (стан, пастка), [[module-build-log]], хаб [[module-build]] (коміт `540fa75`). `me.md` і
 [[waiting]] без змін — нових питань і змін стану Богдана немає.
+
+## [2026-10-12] ingest | module.build-next: властивості дошки у вкладці Design
+
+Крок із хаба, без зауваження Богдана. Джерело `raw/projects/penpot-ai/2026-10-12-board-design-tab.md`; оновлено
+[[module-build-next]] (стан дошки, пастки, таблиця e2e), [[module-build-log]], хаб [[module-build]] (коміт `7d943fb`,
+наступний крок — запис на дошку агентом). `me.md` і [[waiting]] без змін — нових питань і змін стану Богдана немає.
