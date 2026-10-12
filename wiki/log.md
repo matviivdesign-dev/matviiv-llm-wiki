@@ -891,3 +891,9 @@ WebGL-полотна живого module.build; зсув на 24 px дає 5,41 
 Рушій рендерить вузол/сторінку в PNG окремо від екрана; картинка в картці й у Claude; режими просять дивитись;
 наживо в Normal агент виправив підпис кнопки за картинкою. Оновлено [[module-build-next]],
 [[module-build-rewrite-plan]], [[module-build-decisions]], хаб; raw `raw/projects/penpot-ai/2026-10-12-night.md`.
+
+## [2026-10-12] ingest | module.build: структура — групи, дошка навколо, дублікати, буфер, порядок, контекстне меню
+
+Пункт 5 етапу 2 майже закрито (`model/structure.ts`, редактор підганяє рамки груп у тому ж кроці undo; `structure.mjs`
+46 перевірок, 13 unit). Оновлено [[module-build-next]], [[module-build-rewrite-plan]] (таблиця етапів на 2026-10-12),
+[[module-build-decisions]], хаб; raw `raw/projects/penpot-ai/2026-10-12-structure.md`.
