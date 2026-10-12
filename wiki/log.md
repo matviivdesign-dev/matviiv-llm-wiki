@@ -988,3 +988,8 @@ raw `raw/projects/penpot-ai/2026-10-12-stroke.md`.
 
 Лінія й дві ручки на фігурі, поки відкритий поповер градієнта; `fill.mjs` 31. Оновлено [[module-build-next]],
 [[module-build-rewrite-plan]], [[module-build-decisions]], хаб; raw `raw/projects/penpot-ai/2026-10-12-gradient-handles.md`.
+
+## [2026-10-12] ingest | module.build: вставка SVG; svg-raw фігури нарешті малюються
+
+`paste-svg.mjs` 11, 2 unit; структуру етапу 2 закрито. Оновлено [[module-build-next]], [[module-build-rewrite-plan]],
+[[module-build-decisions]], хаб; raw `raw/projects/penpot-ai/2026-10-12-paste-svg.md`.
