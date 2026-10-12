@@ -1211,3 +1211,10 @@ Sitemap), [[waiting]] (питання про Sitemap: беру в записан
 За планом після «Роби все». Джерело `raw/projects/penpot-ai/2026-10-13-nodes-port.md`; оновлено [[module-build-next]] (стан, пастка, таблиця e2e),
 [[module-build-rewrite-plan]] (етап 4: Nodes [x]), [[module-build-log]], хаб [[module-build]] (коміт `1881d1c`, наступний
 крок — Pen 3D). `me.md` і [[waiting]] без змін.
+
+## [2026-10-13] ingest | module.build-next: Pen 3D — сцени як сторінки й 3D-шари в дизайн-файлах
+
+За планом після «Роби все». Джерело `raw/projects/penpot-ai/2026-10-13-pen3d-port.md`; оновлено [[module-build-next]]
+(стан, таблиця e2e, числа, «чого немає»), [[module-build-rewrite-plan]] (етап 4: типи сторінок [~] лише без
+`animation`, Pen 3D [x]), [[module-build-log]], хаб [[module-build]] (коміти `c8764c2`, `4e10388`, наступний крок —
+Animate), [[waiting]] (нове питання про живе 3D у Present і скло), `me.md` (рядок проєкту: етап 4 триває, 3D є).
