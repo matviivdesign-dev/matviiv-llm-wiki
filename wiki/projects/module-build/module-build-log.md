@@ -32,6 +32,7 @@ sources:
   - raw/projects/penpot-ai/2026-10-12-board-design-tab.md
   - raw/projects/penpot-ai/2026-10-12-agent-board.md
   - raw/projects/penpot-ai/2026-10-13-sitemap-port.md
+  - raw/projects/penpot-ai/2026-10-13-nodes-port.md
 tags: []
 ---
 # module.build — журнал
@@ -39,6 +40,14 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-13] ніч: Nodes-сторінки — ноди на React Flow, ComfyUI через сервер
+
+За планом. Четвертий вид сторінки й Nodes-файл: Prompt, File, Image, Edit, Remove background, Upscale; модель у
+документі з власним undo; сервер `/api/flow` ставить графи в чергу ComfyUI цього Mac, тримає картинки, тягне публічні
+посилання; вікно з рейкою, Run по ланцюжку, Z-лупа, зум пілом; агент читає сторінку. Пастка: мапу сторінки й undo
+створювати при відкритті. `nodes.mjs` 18 (+2 на ComfyUI: картинка зі слів і фон → 2×); `sitemap`, `board-design`
+зелені. Коміт `1881d1c` (локально). Джерело `raw/projects/penpot-ai/2026-10-13-nodes-port.md`. Далі — Pen 3D.
 
 ## [2026-10-13] ніч: Sitemap-сторінки як у Relume — модель, вікно, вкладка Design, інструмент агента
 

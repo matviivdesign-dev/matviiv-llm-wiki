@@ -1205,3 +1205,9 @@ Sitemap), [[waiting]] (питання про Sitemap: беру в записан
 За планом після «Роби все» (12-го). Джерело `raw/projects/penpot-ai/2026-10-13-sitemap-port.md`; оновлено [[module-build-next]] (стан, пастки, таблиця e2e),
 [[module-build-rewrite-plan]] (етап 4: дошка готова, Sitemap [~]), [[module-build-log]], хаб [[module-build]] (коміт
 `3392be6`, наступний крок — Nodes), [[waiting]] (питання про обсяг Sitemap закреслено). `me.md` без змін.
+
+## [2026-10-13] ingest | module.build-next: Nodes-сторінки на React Flow з ComfyUI через сервер
+
+За планом після «Роби все». Джерело `raw/projects/penpot-ai/2026-10-13-nodes-port.md`; оновлено [[module-build-next]] (стан, пастка, таблиця e2e),
+[[module-build-rewrite-plan]] (етап 4: Nodes [x]), [[module-build-log]], хаб [[module-build]] (коміт `1881d1c`, наступний
+крок — Pen 3D). `me.md` і [[waiting]] без змін.
