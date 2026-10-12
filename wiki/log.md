@@ -1225,3 +1225,10 @@ Animate), [[waiting]] (нове питання про живе 3D у Present і 
 (стан, таблиця e2e, числа, «чого немає»), [[module-build-rewrite-plan]] (етап 4: Animate [x]), [[module-build-log]],
 хаб [[module-build]] (коміт `a1ebb42`, наступний крок — Slides і решта пункту 7), [[module-build-animate]] (вказівник на
 перенесення), [[waiting]] (перевірити на машині Богдана, живі 3D-шари у сцені), `me.md` (рядок проєкту).
+
+## [2026-10-13] query | Як зроблена малина raspberry.luruke.com і що треба module.build для такого 3D
+
+Питання Богдана про https://raspberry.luruke.com/. Сайт розібрано з бандла й ассетів, факти збережено як джерело
+`raw/articles/2026-10-13-raspberry-luruke-com.md`; відповідь — [[2026-10-13-raspberry-3d-for-module-build]] (три рівні робіт,
+рекомендація — рівень 1). Оновлено [[module-build-pen3d]] (лінк на зразок), [[waiting]] (рівень 1 у план? Blender?), `index.md`.
+`me.md` без змін: стан проєктів не змінився.

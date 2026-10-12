@@ -2,7 +2,7 @@
 type: project
 title: "module.build — Pen 3D"
 created: 2026-10-07
-updated: 2026-10-08
+updated: 2026-10-13
 status: active
 sources:
   - raw/projects/penpot-ai/2026-10-07-pen3d-ai-session.md
@@ -190,6 +190,10 @@ Design. Богдан: «як у фігмі є фігма файл фігма с�
 перелив, sheen), кілька середовищ для відблисків, власні форми (фаски, lathe, булеві, 3D-текст, GLB), постобробка
 (DoF, SSAO, bloom), інтерактив (hover, click). Докладно — [[module-build-open-issues]]. «В майбутньому будемо
 допрацьовувати 3d».
+
+Зразок, на який рівнятися, і порядок робіт — [[2026-10-13-raspberry-3d-for-module-build]] (2026-10-13): розбір малини
+raspberry.luruke.com і три рівні — генеричний фундамент (імпорт GLB/KTX2, текстури й sheen, HDRI, пост, софтбокси), наближення
+без запікання (SSS, ворс, пресети), повний еквівалент лише через Blender.
 
 ## Кроки плану
 
