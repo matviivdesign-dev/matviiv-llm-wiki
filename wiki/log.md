@@ -939,3 +939,9 @@ raw `raw/projects/penpot-ai/2026-10-12-agent-variants.md`.
 Додати layout (зчитаний з дітей, як у Penpot), напрям / проміжки / wrap / відступи / align / justify / зняти; ⇧A;
 sizing і align дитини; `layout.mjs` 16 перевірок. Оновлено [[module-build-next]], [[module-build-rewrite-plan]],
 [[module-build-decisions]], хаб; raw `raw/projects/penpot-ai/2026-10-12-layout-panel.md`.
+
+## [2026-10-12] ingest | module.build: коментарі на полотні (режим C) — пункт 7 етапу 2 почато
+
+Нитки в Yjs-мапі документа, бульбашки, чернетка, відповіді, resolve, видалення, список; `comments.mjs` 15 перевірок на
+двох людей, 2 unit. Оновлено [[module-build-next]], [[module-build-rewrite-plan]], [[module-build-decisions]], хаб;
+raw `raw/projects/penpot-ai/2026-10-12-comments.md`.
