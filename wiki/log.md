@@ -998,3 +998,8 @@ raw `raw/projects/penpot-ai/2026-10-12-stroke.md`.
 
 `layout.mjs` 20, `gaps.mjs` 7, 4 unit. Оновлено [[module-build-next]], [[module-build-rewrite-plan]],
 [[module-build-decisions]], хаб; raw `raw/projects/penpot-ai/2026-10-12-hug-gaps.md`.
+
+## [2026-10-12] ingest | module.build: копії наживо під Alt
+
+Копії на місці на старті руху, оригінали нерухомі, один крок undo; `transform.mjs` 30. Оновлено [[module-build-next]],
+[[module-build-rewrite-plan]], [[module-build-decisions]], хаб.
