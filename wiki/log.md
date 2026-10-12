@@ -1199,3 +1199,9 @@ Copy), перевірка моделей qmd для української, чо
 Богдан: «Роби все» (після відповіді «що далі по плану»). Джерело `raw/projects/penpot-ai/2026-10-12-agent-board.md`; оновлено [[module-build-next]] (стан дошки,
 пастки, таблиця e2e), [[module-build-log]], хаб [[module-build]] (коміт `099270d`, етап 4 триває, наступний крок —
 Sitemap), [[waiting]] (питання про Sitemap: беру в записаному порядку). `me.md` без змін.
+
+## [2026-10-13] ingest | module.build-next: Sitemap-сторінки як у Relume
+
+За планом після «Роби все» (12-го). Джерело `raw/projects/penpot-ai/2026-10-13-sitemap-port.md`; оновлено [[module-build-next]] (стан, пастки, таблиця e2e),
+[[module-build-rewrite-plan]] (етап 4: дошка готова, Sitemap [~]), [[module-build-log]], хаб [[module-build]] (коміт
+`3392be6`, наступний крок — Nodes), [[waiting]] (питання про обсяг Sitemap закреслено). `me.md` без змін.

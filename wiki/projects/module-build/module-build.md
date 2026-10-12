@@ -2,7 +2,7 @@
 type: project
 title: "module.build"
 created: 2026-10-03
-updated: 2026-10-12
+updated: 2026-10-13
 status: active
 sources:
   - raw/projects/penpot-ai/2026-10-03-build-session.md
@@ -56,6 +56,7 @@ sources:
   - raw/projects/penpot-ai/2026-10-09-right-panel-session.md
   - raw/projects/penpot-ai/2026-10-10-editor-panels-merge-session.md
   - raw/projects/penpot-ai/2026-10-11-rewrite-research-and-plan.md
+  - raw/projects/penpot-ai/2026-10-13-sitemap-port.md
 tags: []
 ---
 # module.build
@@ -134,19 +135,19 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
 
 - **Старий, на Penpot** — `~/module.build`, живий на :9001, `main` `31458c4` (2026-10-11), не запушений. З 2026-10-11 не
   змінюється; чекає рішення, з якого моменту отримує лише виправлення.
-- **Новий, свій** — `~/module.build-next`, локальний `main` до `099270d` (2026-10-12), без remote: репозиторій на
+- **Новий, свій** — `~/module.build-next`, локальний `main` до `3392be6` (2026-10-13), без remote: репозиторій на
   GitHub не створено. Етапи [[module-build-rewrite-plan]] на 2026-10-12: 0 і 1 зроблено (2026-10-11); 2 майже все
   (лишились лінійки з напрямними, сітка, повернута рамка групи); 3 основне є (лишились документи як вкладення,
-  бюджети ключа команди); 4 триває з 2026-10-12 — дошка на Excalidraw готова (сцена в документі, стікери, зум, властивості
-  у Design, агент пише на неї), далі sitemap, Nodes, 3D, Animate, Slides; 5–7 не почато. Стан детально — [[module-build-next]].
+  бюджети ключа команди); 4 триває з 2026-10-12 — дошка на Excalidraw готова, Sitemap як у Relume є з 2026-10-13 (без
+  просторів, нотаток, контексту), далі Nodes, 3D, Animate, Slides; 5–7 не почато. Стан детально — [[module-build-next]].
 
 Що робилось по сесіях — [[module-build-log]] (журнал, найновіше зверху). Усе, що чекає на Богдана, — [[waiting]].
 Огляд проекту одним текстом — [[2026-10-12-module-build-overview]].
 
-## Наступний крок (записано 2026-10-12, ніч)
+## Наступний крок (записано 2026-10-13, ніч)
 
-Sitemap з логікою Relume (етап 4, пункт 3) у порядку з [[waiting]]: модель → вікно → панель → ключі Relume →
-Claude API; Богдан 2026-10-12: «Роби все». Потім Nodes, 3D, Animate, Slides.
+Nodes (етап 4, пункт 4): React Flow і ComfyUI через сервер — Prompt, File, Image, Edit, Remove background, Upscale;
+потім 3D, Animate, Slides. Хвости Sitemap (простори, нотатки, контекст, Z) — після модулів.
 
 ## Сторінки проєкту
 

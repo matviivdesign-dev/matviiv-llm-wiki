@@ -2,7 +2,7 @@
 type: journal
 title: "module.build — журнал"
 created: 2026-10-03
-updated: 2026-10-12
+updated: 2026-10-13
 sources:
   - raw/projects/penpot-ai/2026-10-07-afternoon-ui-polish-session.md
   - raw/projects/penpot-ai/2026-10-07-animate-marquee-toolbar-windows-perf-scale-session.md
@@ -31,6 +31,7 @@ sources:
   - raw/projects/penpot-ai/2026-10-12-drop-outline.md
   - raw/projects/penpot-ai/2026-10-12-board-design-tab.md
   - raw/projects/penpot-ai/2026-10-12-agent-board.md
+  - raw/projects/penpot-ai/2026-10-13-sitemap-port.md
 tags: []
 ---
 # module.build — журнал
@@ -38,6 +39,14 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-13] ніч: Sitemap-сторінки як у Relume — модель, вікно, вкладка Design, інструмент агента
+
+За планом після «Роби все». Третій вид сторінки зі структурою сайту: модель у документі з власним undo (спільний
+Y.UndoManager), вікно з усіма діями Relume (секції в один подих, перетягування, меню, панель Add, клавіші, зум),
+вкладка Design для смуги / сторінки / секції, інструмент `sitemap` для агента, Generate коротким повідомленням з
+блоком `<sitemap_request>`. Відкладено простори, нотатки, контекстні файли, Z-лупу. `sitemap.mjs` 26 перевірок;
+`agent`, `tools`, `layers`, `notes` зелені. Коміт `3392be6` (локально). Джерело `raw/projects/penpot-ai/2026-10-13-sitemap-port.md`. Далі — Nodes.
 
 ## [2026-10-12] ніч: агент пише на дошку; прибирання дошки; автор і підказка стікера
 
