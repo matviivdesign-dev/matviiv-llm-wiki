@@ -915,3 +915,10 @@ raw `raw/projects/penpot-ai/2026-10-12-structure.md` (доповнено роз�
 Картинки до повідомлення (кнопка, вставка, перетягування), рецензент через те саме підключення (через міст — окремий
 `claude -p` без інструментів), модель рецензента в налаштуваннях; `agent.mjs` 19, `agent-bridge.mjs` 8. Оновлено
 [[module-build-next]], [[module-build-rewrite-plan]], [[module-build-decisions]], хаб; raw `raw/projects/penpot-ai/2026-10-12-agent-critic.md`.
+
+## [2026-10-12] ingest | module.build: агент — варіанти 2× / 3× паралельно
+
+Дошка на варіант у своїй смузі, окремі агенти одночасно (через міст — окремі `claude -p` без сесії), група в чаті,
+дошки вишикувані після, головний чат дізнається підсумком з наступним повідомленням; `agent.mjs` 22, `agent-bridge.mjs` 9.
+Оновлено [[module-build-next]], [[module-build-rewrite-plan]], [[module-build-decisions]], хаб;
+raw `raw/projects/penpot-ai/2026-10-12-agent-variants.md`.
