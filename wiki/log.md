@@ -1029,3 +1029,8 @@ raw `raw/projects/penpot-ai/2026-10-12-board.md`.
 
 Рейка дошки, крапчасте полотно, без інтерфейсу Excalidraw, жовте виділення, темний текст стікера; `board-tools.mjs` 19.
 Оновлено [[module-build-next]], хаб; raw `raw/projects/penpot-ai/2026-10-12-board-look.md`.
+
+## [2026-10-12] ingest | module.build: кадри як у Penpot — миготіння й шматки при зумі (зауваження Богдана)
+
+Один ланцюжок кадрів, продовження часткових, SYNC-TILES після зміни виду; серія зумів на 4 522 фігурах — 0 відмінних
+пікселів. Оновлено [[module-build-next]]; raw `raw/projects/penpot-ai/2026-10-12-frames.md`.
