@@ -1014,3 +1014,8 @@ raw `raw/projects/penpot-ai/2026-10-12-stroke.md`.
 Вид сторінки в моделі, дошка зі сценою в документі, `board.mjs` 14 (двоє), 3 unit; повний лейн 23 скрипти без
 падінь. Оновлено [[module-build-next]], [[module-build-rewrite-plan]], [[module-build-decisions]], хаб;
 raw `raw/projects/penpot-ai/2026-10-12-board.md`.
+
+## [2026-10-12] ingest | module.build: решта дошки — стікери, зум, вид, вид сторінки, агент читає
+
+`board-tools.mjs` 17, `board.mjs` зелений. Оновлено [[module-build-next]], [[module-build-rewrite-plan]],
+[[module-build-decisions]], хаб; raw `raw/projects/penpot-ai/2026-10-12-board-tools.md`.
