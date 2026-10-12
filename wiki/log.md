@@ -1158,3 +1158,8 @@ raw `raw/projects/penpot-ai/2026-10-12-board.md`.
 сторінок скриптом: тип за папкою, назва з H1, `created` / `updated` з git, `sources` — шляхи `raw/`, згадані на
 сторінці. Пропущено два чернетки статті у `matviiv-design/articles/`. `examples/` і `init.sh` не переносились — для
 живої wiki не потрібні.
+
+## [2026-10-12] lint | Пастка qmd update записана
+
+`qmd update` обривається на `ddd-wiki` і не оновлює `matviiv-wiki`; індекс пересоздано (182 файли, контексти
+повернуто). Обхід — у `CLAUDE.md` (Ingest), рішення — у [[waiting]].

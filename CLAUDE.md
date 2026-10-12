@@ -92,8 +92,11 @@ tags: []
   2. `themes/` — патерн, що проявився у двох і більше джерелах, отримує сторінку або доповнює наявну.
   3. `me.md` — перечитати й оновити.
   4. `waiting.md` — додати нові питання до мене, закреслити вирішені.
-  Наприкінці — `index.md`, `log.md` і пошук: `qmd update; qmd embed -c matviiv-wiki` (помилка `update` у чужій
-  колекції — не наша). Нова підпапка у `raw/` або `wiki/` — `qmd context add qmd://matviiv-wiki/<шлях> "<що тут>"`.
+  Наприкінці — `index.md`, `log.md` і пошук: `qmd update; qmd embed -c matviiv-wiki`. Пастка (2026-10-12): `qmd update`
+  обривається на колекції `ddd-wiki` (її update-cmd `git pull --rebase` падає без upstream) і до нашої не доходить,
+  а `update` не має прапорця колекції. Поки це не виправлено — перестворити колекцію:
+  `qmd collection remove matviiv-wiki && qmd collection add . --name matviiv-wiki --mask "**/*.md"`, потім п'ять
+  `qmd context add` (список у [[module-build-log]] не потрібен — вони у `wiki/log.md`, запис 2026-10-12 lint) і `embed`. Нова підпапка у `raw/` або `wiki/` — `qmd context add qmd://matviiv-wiki/<шлях> "<що тут>"`.
 - **Capture**: я сказав щось цінне у розмові, а джерела у `raw/` нема. Спершу запиши сказане як
   `raw/notes/YYYY-MM-DD-<тема>.md` (дата, контекст, дослівно або близько до тексту), потім ingest цього файлу.
   Так кожен факт у wiki має джерело.
