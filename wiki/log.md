@@ -922,3 +922,8 @@ raw `raw/projects/penpot-ai/2026-10-12-structure.md` (доповнено роз�
 дошки вишикувані після, головний чат дізнається підсумком з наступним повідомленням; `agent.mjs` 22, `agent-bridge.mjs` 9.
 Оновлено [[module-build-next]], [[module-build-rewrite-plan]], [[module-build-decisions]], хаб;
 raw `raw/projects/penpot-ai/2026-10-12-agent-variants.md`.
+
+## [2026-10-12] ingest | module.build: перетягування рядків у шарах
+
+Зони над / під / усередину, виділення разом, `Document.keysAt`, `relocateOps`; `layers.mjs` 14 перевірок. Оновлено
+[[module-build-next]], [[module-build-rewrite-plan]], [[module-build-decisions]], хаб; raw `raw/projects/penpot-ai/2026-10-12-layers-drag.md`.
