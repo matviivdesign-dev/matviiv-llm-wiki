@@ -1,3 +1,107 @@
+---
+type: hub
+title: "Log"
+created: 2026-07-26
+updated: 2026-10-12
+sources:
+  - raw/projects/matviiv-video/2026-09-29-build-session.md
+  - raw/projects/matviiv-video/2026-09-29-ui-session.md
+  - raw/projects/matviiv-video/2026-09-30-editor-and-redesign-session.md
+  - raw/projects/matviiv-video/2026-10-01-auth-timeline-session.md
+  - raw/projects/matviiv-video/2026-10-01-design-v5-session.md
+  - raw/projects/matviiv-video/2026-10-01-supabase-session.md
+  - raw/projects/matviiv-video/2026-10-02-security-session.md
+  - raw/projects/penpot-ai/2026-10-03-build-session.md
+  - raw/projects/penpot-ai/2026-10-04-audit-stickies-dashboard-session.md
+  - raw/projects/penpot-ai/2026-10-04-figma-import-research.md
+  - raw/projects/penpot-ai/2026-10-04-load-perf-fonts-wasm-session.md
+  - raw/projects/penpot-ai/2026-10-04-ui-polish-session-2.md
+  - raw/projects/penpot-ai/2026-10-04-ui-polish-session.md
+  - raw/projects/penpot-ai/2026-10-05-renderer-repo-docs.md
+  - raw/projects/penpot-ai/2026-10-05-webgl-default-own-renderer-session.md
+  - raw/projects/penpot-ai/2026-10-07-afternoon-ui-polish-session.md
+  - raw/projects/penpot-ai/2026-10-07-animate-keyframes-variables-tests-engine-session.md
+  - raw/projects/penpot-ai/2026-10-07-animate-marquee-toolbar-windows-perf-scale-session.md
+  - raw/projects/penpot-ai/2026-10-07-board-reload-flash.md
+  - raw/projects/penpot-ai/2026-10-07-board-view-memory-session.md
+  - raw/projects/penpot-ai/2026-10-07-board-zoom-session.md
+  - raw/projects/penpot-ai/2026-10-07-flow-research.md
+  - raw/projects/penpot-ai/2026-10-07-flow-step1-session.md
+  - raw/projects/penpot-ai/2026-10-07-home-chevron-fix-note.md
+  - raw/projects/penpot-ai/2026-10-07-icons-undo-z-session.md
+  - raw/projects/penpot-ai/2026-10-07-library-badge-board-export-session.md
+  - raw/projects/penpot-ai/2026-10-07-library-badge-redraw-session.md
+  - raw/projects/penpot-ai/2026-10-07-library-chip-home-menu-session.md
+  - raw/projects/penpot-ai/2026-10-07-minimap-board-view-session.md
+  - raw/projects/penpot-ai/2026-10-07-neutral-theme-session.md
+  - raw/projects/penpot-ai/2026-10-07-night-hover-sitemap-image-chat-session.md
+  - raw/projects/penpot-ai/2026-10-07-nodes-step2-session.md
+  - raw/projects/penpot-ai/2026-10-07-pen3d-future-features.md
+  - raw/projects/penpot-ai/2026-10-07-pen3d-layers-session.md
+  - raw/projects/penpot-ai/2026-10-07-pen3d-picker-size-session.md
+  - raw/projects/penpot-ai/2026-10-07-pen3d-render-quality-session.md
+  - raw/projects/penpot-ai/2026-10-07-pen3d-view-live-session.md
+  - raw/projects/penpot-ai/2026-10-07-people-figma-session.md
+  - raw/projects/penpot-ai/2026-10-07-people-pill-session.md
+  - raw/projects/penpot-ai/2026-10-07-relume-sitemap-research.md
+  - raw/projects/penpot-ai/2026-10-07-sitemap-merge.md
+  - raw/projects/penpot-ai/2026-10-07-sitemap-session.md
+  - raw/projects/penpot-ai/2026-10-08-text-load-rename-audit-session.md
+  - raw/projects/penpot-ai/2026-10-09-architecture-audit.md
+  - raw/projects/penpot-ai/2026-10-09-architecture-fixes-session.md
+  - raw/projects/penpot-ai/2026-10-09-dashboard-design-session.md
+  - raw/projects/penpot-ai/2026-10-09-delete-artifacts.md
+  - raw/projects/penpot-ai/2026-10-09-editor-panels-session.md
+  - raw/projects/penpot-ai/2026-10-09-engine-fixes-report.md
+  - raw/projects/penpot-ai/2026-10-09-figma-transfer-session.md
+  - raw/projects/penpot-ai/2026-10-09-home-sidebar-session.md
+  - raw/projects/penpot-ai/2026-10-09-left-panel-session.md
+  - raw/projects/penpot-ai/2026-10-09-menu-plugins-dividers-session.md
+  - raw/projects/penpot-ai/2026-10-09-module-switches.md
+  - raw/projects/penpot-ai/2026-10-09-penpot-2.18.3-upgrade.md
+  - raw/projects/penpot-ai/2026-10-09-plugins-card-dividers-shipped.md
+  - raw/projects/penpot-ai/2026-10-09-right-panel-session.md
+  - raw/projects/penpot-ai/2026-10-10-bc-after-2.18.3-and-modules.md
+  - raw/projects/penpot-ai/2026-10-10-editor-panels-merge-session.md
+  - raw/projects/penpot-ai/2026-10-11-brand-3d-logo.md
+  - raw/projects/penpot-ai/2026-10-11-chat-field-hint.md
+  - raw/projects/penpot-ai/2026-10-11-creation-tools.md
+  - raw/projects/penpot-ai/2026-10-11-design-port.md
+  - raw/projects/penpot-ai/2026-10-11-figma-link-merge-session.md
+  - raw/projects/penpot-ai/2026-10-11-image-name-align-rows.md
+  - raw/projects/penpot-ai/2026-10-11-layout-fields-section-titles.md
+  - raw/projects/penpot-ai/2026-10-11-option-drag-duplicate.md
+  - raw/projects/penpot-ai/2026-10-11-people-pill-top.md
+  - raw/projects/penpot-ai/2026-10-11-rewrite-build-session.md
+  - raw/projects/penpot-ai/2026-10-11-rewrite-research-and-plan.md
+  - raw/projects/penpot-ai/2026-10-11-text-scale-jumps.md
+  - raw/projects/penpot-ai/2026-10-12-agent-critic.md
+  - raw/projects/penpot-ai/2026-10-12-agent-notes.md
+  - raw/projects/penpot-ai/2026-10-12-agent-reload.md
+  - raw/projects/penpot-ai/2026-10-12-agent-variants.md
+  - raw/projects/penpot-ai/2026-10-12-board-look.md
+  - raw/projects/penpot-ai/2026-10-12-board-tools.md
+  - raw/projects/penpot-ai/2026-10-12-board.md
+  - raw/projects/penpot-ai/2026-10-12-comments.md
+  - raw/projects/penpot-ai/2026-10-12-constraints.md
+  - raw/projects/penpot-ai/2026-10-12-distances.md
+  - raw/projects/penpot-ai/2026-10-12-fill-popover.md
+  - raw/projects/penpot-ai/2026-10-12-frames.md
+  - raw/projects/penpot-ai/2026-10-12-gradient-handles.md
+  - raw/projects/penpot-ai/2026-10-12-grid.md
+  - raw/projects/penpot-ai/2026-10-12-hug-gaps.md
+  - raw/projects/penpot-ai/2026-10-12-layers-drag.md
+  - raw/projects/penpot-ai/2026-10-12-layout-panel.md
+  - raw/projects/penpot-ai/2026-10-12-move-artifacts.md
+  - raw/projects/penpot-ai/2026-10-12-night.md
+  - raw/projects/penpot-ai/2026-10-12-paste-svg.md
+  - raw/projects/penpot-ai/2026-10-12-shape-ops.md
+  - raw/projects/penpot-ai/2026-10-12-snap.md
+  - raw/projects/penpot-ai/2026-10-12-stroke.md
+  - raw/projects/penpot-ai/2026-10-12-structure.md
+  - raw/projects/penpot-ai/2026-10-12-text-range.md
+tags: []
+---
 # Log
 
 Append-only. Формат: `## [YYYY-MM-DD] ingest|query|lint | Назва`
@@ -1044,3 +1148,13 @@ raw `raw/projects/penpot-ai/2026-10-12-board.md`.
 Богдана, з датами), [[questions]] (10 контрольних питань), `answers/` з [[2026-10-12-module-build-overview]].
 `index.md` переписано: рядки ≤ 160 символів, групи по проектах. `me.md` оновлено без TBD-заглушок там, де є що
 сказати. Правила — у `CLAUDE.md`, розділ «Відповіді». Те саме внесено у шаблон `matviivdesign-dev/llm-wiki-template`.
+
+## [2026-10-12] lint | Схема з шаблону перенесена у wiki: frontmatter, templates, raw/README, Capture, lint-чекліст
+
+За проханням Богдана («імплементуй все у моє wiki все що зробив у темплейті»). `CLAUDE.md` переписано за шаблоном
+із збереженням особистого (ddd-wiki окремо, «Відповіді»): шапка сторінки, `templates/`, `raw/README.md`, Capture,
+чотири обов'язкові кроки ingest (decisions, themes, me, waiting), lint кожен десятий ingest із чек-листом, приватність,
+правило стислості (wiki 890 тис. знаків проти 671 тис. у raw — зафіксовано як перекіс). Frontmatter додано на 55
+сторінок скриптом: тип за папкою, назва з H1, `created` / `updated` з git, `sources` — шляхи `raw/`, згадані на
+сторінці. Пропущено два чернетки статті у `matviiv-design/articles/`. `examples/` і `init.sh` не переносились — для
+живої wiki не потрібні.

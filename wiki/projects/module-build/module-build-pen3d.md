@@ -1,3 +1,25 @@
+---
+type: project
+title: "module.build — Pen 3D"
+created: 2026-10-07
+updated: 2026-10-08
+status: active
+sources:
+  - raw/projects/penpot-ai/2026-10-07-pen3d-ai-session.md
+  - raw/projects/penpot-ai/2026-10-07-pen3d-future-features.md
+  - raw/projects/penpot-ai/2026-10-07-pen3d-layers-merge.md
+  - raw/projects/penpot-ai/2026-10-07-pen3d-layers-session.md
+  - raw/projects/penpot-ai/2026-10-07-pen3d-new-file-menus-session.md
+  - raw/projects/penpot-ai/2026-10-07-pen3d-no-slides-session.md
+  - raw/projects/penpot-ai/2026-10-07-pen3d-picker-size-session.md
+  - raw/projects/penpot-ai/2026-10-07-pen3d-polish-and-colours-session.md
+  - raw/projects/penpot-ai/2026-10-07-pen3d-previews-edit-session.md
+  - raw/projects/penpot-ai/2026-10-07-pen3d-render-quality-session.md
+  - raw/projects/penpot-ai/2026-10-07-pen3d-research-plan-session.md
+  - raw/projects/penpot-ai/2026-10-07-pen3d-step1-session.md
+  - raw/projects/penpot-ai/2026-10-07-pen3d-view-live-session.md
+tags: []
+---
 # module.build — Pen 3D
 
 Частина [[module-build]]. Джерела: `raw/projects/penpot-ai/2026-10-07-pen3d-research-plan-session.md`,

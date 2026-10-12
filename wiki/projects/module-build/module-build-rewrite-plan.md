@@ -1,3 +1,15 @@
+---
+type: project
+title: "module.build — план переписування (прийнято 2026-10-11; оновлено того ж дня пізно ввечері)"
+created: 2026-10-11
+updated: 2026-10-12
+status: active
+sources:
+  - raw/projects/penpot-ai/2026-10-11-design-port.md
+  - raw/projects/penpot-ai/2026-10-11-rewrite-build-session.md
+  - raw/projects/penpot-ai/2026-10-11-rewrite-research-and-plan.md
+tags: []
+---
 # module.build — план переписування (прийнято 2026-10-11; оновлено того ж дня пізно ввечері)
 
 Частина [[module-build]]. Стан побудованого — [[module-build-next]]. Джерела:

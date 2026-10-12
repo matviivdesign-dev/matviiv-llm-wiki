@@ -1,3 +1,13 @@
+---
+type: project
+title: "module.build — чи можна продавати"
+created: 2026-10-06
+updated: 2026-10-08
+status: active
+sources:
+  - raw/projects/penpot-ai/2026-10-06-selling-research.md
+tags: []
+---
 # module.build — чи можна продавати
 
 Частина [[module-build]]. Джерело: `raw/projects/penpot-ai/2026-10-06-selling-research.md`

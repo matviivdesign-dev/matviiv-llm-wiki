@@ -1,3 +1,19 @@
+---
+type: project
+title: "module.build — WebGL-полотно і власна збірка рендера"
+created: 2026-10-05
+updated: 2026-10-11
+status: active
+sources:
+  - raw/projects/penpot-ai/2026-10-04-load-perf-fonts-wasm-session.md
+  - raw/projects/penpot-ai/2026-10-05-renderer-repo-docs.md
+  - raw/projects/penpot-ai/2026-10-05-webgl-audit-session.md
+  - raw/projects/penpot-ai/2026-10-05-webgl-default-own-renderer-session.md
+  - raw/projects/penpot-ai/2026-10-07-pen3d-polish-and-colours-session.md
+  - raw/projects/penpot-ai/2026-10-09-delete-artifacts.md
+  - raw/projects/penpot-ai/2026-10-11-text-scale-jumps.md
+tags: []
+---
 # module.build — WebGL-полотно і власна збірка рендера
 
 Частина [[module-build]]. Джерела: `raw/projects/penpot-ai/2026-10-04-load-perf-fonts-wasm-session.md`

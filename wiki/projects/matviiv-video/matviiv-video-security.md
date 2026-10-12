@@ -1,3 +1,13 @@
+---
+type: project
+title: "matviiv-video — безпека"
+created: 2026-10-02
+updated: 2026-10-02
+status: active
+sources:
+  - raw/projects/matviiv-video/2026-10-02-security-session.md
+tags: []
+---
 # matviiv-video — безпека
 
 Хаб: [[matviiv-video]]. Джерело: `raw/projects/matviiv-video/2026-10-02-security-session.md`

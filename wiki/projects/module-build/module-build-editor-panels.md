@@ -1,3 +1,18 @@
+---
+type: project
+title: "module.build — дизайн панелей і дашборду з Claude Design"
+created: 2026-10-09
+updated: 2026-10-11
+status: active
+sources:
+  - raw/projects/penpot-ai/2026-10-09-dashboard-design-session.md
+  - raw/projects/penpot-ai/2026-10-09-editor-panels-session.md
+  - raw/projects/penpot-ai/2026-10-09-home-sidebar-session.md
+  - raw/projects/penpot-ai/2026-10-09-left-panel-session.md
+  - raw/projects/penpot-ai/2026-10-09-right-panel-session.md
+  - raw/projects/penpot-ai/2026-10-10-editor-panels-merge-session.md
+tags: []
+---
 # module.build — дизайн панелей і дашборду з Claude Design
 
 Частина [[module-build]]. Джерела: `raw/projects/penpot-ai/2026-10-09-editor-panels-session.md` (перший етап: розмова

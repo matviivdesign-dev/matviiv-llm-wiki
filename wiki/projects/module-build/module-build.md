@@ -1,3 +1,63 @@
+---
+type: project
+title: "module.build"
+created: 2026-10-03
+updated: 2026-10-12
+status: active
+sources:
+  - raw/projects/penpot-ai/2026-10-03-build-session.md
+  - raw/projects/penpot-ai/2026-10-04-audit-stickies-dashboard-session.md
+  - raw/projects/penpot-ai/2026-10-04-figma-import-research.md
+  - raw/projects/penpot-ai/2026-10-04-load-perf-fonts-wasm-session.md
+  - raw/projects/penpot-ai/2026-10-04-ui-polish-session-2.md
+  - raw/projects/penpot-ai/2026-10-04-ui-polish-session.md
+  - raw/projects/penpot-ai/2026-10-05-renderer-repo-docs.md
+  - raw/projects/penpot-ai/2026-10-05-webgl-audit-session.md
+  - raw/projects/penpot-ai/2026-10-05-webgl-default-own-renderer-session.md
+  - raw/projects/penpot-ai/2026-10-06-selling-research.md
+  - raw/projects/penpot-ai/2026-10-07-animate-keyframes-variables-tests-engine-session.md
+  - raw/projects/penpot-ai/2026-10-07-board-view-memory-session.md
+  - raw/projects/penpot-ai/2026-10-07-board-zoom-session.md
+  - raw/projects/penpot-ai/2026-10-07-flow-research.md
+  - raw/projects/penpot-ai/2026-10-07-flow-step1-session.md
+  - raw/projects/penpot-ai/2026-10-07-icons-undo-z-session.md
+  - raw/projects/penpot-ai/2026-10-07-library-badge-board-export-session.md
+  - raw/projects/penpot-ai/2026-10-07-library-badge-redraw-session.md
+  - raw/projects/penpot-ai/2026-10-07-library-chip-home-menu-session.md
+  - raw/projects/penpot-ai/2026-10-07-nodes-step2-session.md
+  - raw/projects/penpot-ai/2026-10-07-pen3d-ai-session.md
+  - raw/projects/penpot-ai/2026-10-07-pen3d-layers-merge.md
+  - raw/projects/penpot-ai/2026-10-07-pen3d-layers-session.md
+  - raw/projects/penpot-ai/2026-10-07-pen3d-new-file-menus-session.md
+  - raw/projects/penpot-ai/2026-10-07-pen3d-no-slides-session.md
+  - raw/projects/penpot-ai/2026-10-07-pen3d-picker-size-session.md
+  - raw/projects/penpot-ai/2026-10-07-pen3d-polish-and-colours-session.md
+  - raw/projects/penpot-ai/2026-10-07-pen3d-previews-edit-session.md
+  - raw/projects/penpot-ai/2026-10-07-pen3d-research-plan-session.md
+  - raw/projects/penpot-ai/2026-10-07-pen3d-step1-session.md
+  - raw/projects/penpot-ai/2026-10-07-pen3d-view-live-session.md
+  - raw/projects/penpot-ai/2026-10-07-people-figma-session.md
+  - raw/projects/penpot-ai/2026-10-07-people-pill-session.md
+  - raw/projects/penpot-ai/2026-10-07-relume-sitemap-research.md
+  - raw/projects/penpot-ai/2026-10-07-sitemap-merge.md
+  - raw/projects/penpot-ai/2026-10-07-sitemap-session.md
+  - raw/projects/penpot-ai/2026-10-08-text-load-rename-audit-session.md
+  - raw/projects/penpot-ai/2026-10-09-architecture-audit.md
+  - raw/projects/penpot-ai/2026-10-09-architecture-fixes-session.md
+  - raw/projects/penpot-ai/2026-10-09-dashboard-design-session.md
+  - raw/projects/penpot-ai/2026-10-09-delete-artifacts.md
+  - raw/projects/penpot-ai/2026-10-09-editor-panels-session.md
+  - raw/projects/penpot-ai/2026-10-09-engine-fixes-report.md
+  - raw/projects/penpot-ai/2026-10-09-home-sidebar-session.md
+  - raw/projects/penpot-ai/2026-10-09-left-panel-session.md
+  - raw/projects/penpot-ai/2026-10-09-menu-plugins-dividers-session.md
+  - raw/projects/penpot-ai/2026-10-09-penpot-2.18.3-upgrade.md
+  - raw/projects/penpot-ai/2026-10-09-plugins-card-dividers-shipped.md
+  - raw/projects/penpot-ai/2026-10-09-right-panel-session.md
+  - raw/projects/penpot-ai/2026-10-10-editor-panels-merge-session.md
+  - raw/projects/penpot-ai/2026-10-11-rewrite-research-and-plan.md
+tags: []
+---
 # module.build
 
 > З 2026-10-08 проєкт називається **module.build** (раніше penpot-ai). Богдан: «також перейменуй весь додаток на

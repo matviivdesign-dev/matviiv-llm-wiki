@@ -1,3 +1,15 @@
+---
+type: project
+title: "module.build — Nodes-файли (ноди, що роблять картинки; у коді — flow)"
+created: 2026-10-07
+updated: 2026-10-08
+status: active
+sources:
+  - raw/projects/penpot-ai/2026-10-07-flow-research.md
+  - raw/projects/penpot-ai/2026-10-07-flow-step1-session.md
+  - raw/projects/penpot-ai/2026-10-07-nodes-step2-session.md
+tags: []
+---
 # module.build — Nodes-файли (ноди, що роблять картинки; у коді — flow)
 
 Частина [[module-build]]. Джерела: `raw/projects/penpot-ai/2026-10-07-flow-step1-session.md`,

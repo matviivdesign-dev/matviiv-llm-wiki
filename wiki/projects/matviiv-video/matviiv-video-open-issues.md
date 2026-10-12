@@ -1,3 +1,15 @@
+---
+type: project
+title: "matviiv-video — відкрите й наступні кроки"
+created: 2026-09-30
+updated: 2026-10-02
+status: active
+sources:
+  - raw/projects/matviiv-video/2026-09-29-ui-session.md
+  - raw/projects/matviiv-video/2026-10-01-auth-timeline-session.md
+  - raw/projects/matviiv-video/2026-10-02-security-session.md
+tags: []
+---
 # matviiv-video — відкрите й наступні кроки
 
 Хаб: [[matviiv-video]]. Стан на 2026-10-02.

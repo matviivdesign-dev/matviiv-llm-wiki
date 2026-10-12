@@ -1,3 +1,14 @@
+---
+type: project
+title: "module.build — режим Animate"
+created: 2026-10-07
+updated: 2026-10-08
+status: active
+sources:
+  - raw/projects/penpot-ai/2026-10-07-animate-keyframes-variables-tests-engine-session.md
+  - raw/projects/penpot-ai/2026-10-07-animate-marquee-toolbar-windows-perf-scale-session.md
+tags: []
+---
 # module.build — режим Animate
 
 Частина [[module-build]]. Джерела: `raw/projects/penpot-ai/2026-10-07-animate-keyframes-variables-tests-engine-session.md`

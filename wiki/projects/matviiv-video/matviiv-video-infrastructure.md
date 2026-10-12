@@ -1,3 +1,12 @@
+---
+type: project
+title: "matviiv-video — інфраструктура й вартість"
+created: 2026-09-30
+updated: 2026-10-02
+status: active
+sources: []
+tags: []
+---
 # matviiv-video — інфраструктура й вартість
 
 Хаб: [[matviiv-video]]. Секрети тут не зберігаються — лише назви й місця.

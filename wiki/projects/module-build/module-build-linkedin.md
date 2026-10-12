@@ -1,3 +1,13 @@
+---
+type: project
+title: "module.build — пости для LinkedIn"
+created: 2026-10-09
+updated: 2026-10-09
+status: active
+sources:
+  - raw/projects/penpot-ai/2026-10-08-text-load-rename-audit-session.md
+tags: []
+---
 # module.build — пости для LinkedIn
 
 Частина [[module-build]]. Запит Богдана (2026-10-09): «а можеш з wiki написати дуже прості лінкедин пости. я хочу

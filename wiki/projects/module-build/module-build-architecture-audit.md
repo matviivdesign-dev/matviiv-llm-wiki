@@ -1,3 +1,15 @@
+---
+type: project
+title: "module.build — аудит архітектури (2026-10-09)"
+created: 2026-10-09
+updated: 2026-10-10
+status: active
+sources:
+  - raw/projects/penpot-ai/2026-10-09-architecture-audit.md
+  - raw/projects/penpot-ai/2026-10-09-architecture-fixes-session.md
+  - raw/projects/penpot-ai/2026-10-09-engine-fixes-report.md
+tags: []
+---
 # module.build — аудит архітектури (2026-10-09)
 
 Богдан: «Проведи загалом весь аудит всієї апки та всіх файлів. Всієї архітектури». Сім перевіряльників паралельно,

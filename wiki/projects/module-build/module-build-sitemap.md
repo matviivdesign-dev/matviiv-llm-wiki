@@ -1,3 +1,17 @@
+---
+type: project
+title: "module.build — Sitemap-сторінки (мапа сайту, як у Relume)"
+created: 2026-10-07
+updated: 2026-10-08
+status: active
+sources:
+  - raw/projects/penpot-ai/2026-10-07-icons-undo-z-session.md
+  - raw/projects/penpot-ai/2026-10-07-night-hover-sitemap-image-chat-session.md
+  - raw/projects/penpot-ai/2026-10-07-relume-sitemap-research.md
+  - raw/projects/penpot-ai/2026-10-07-sitemap-merge.md
+  - raw/projects/penpot-ai/2026-10-07-sitemap-session.md
+tags: []
+---
 # module.build — Sitemap-сторінки (мапа сайту, як у Relume)
 
 Частина [[module-build]]. Джерела: `raw/projects/penpot-ai/2026-10-07-sitemap-session.md` (що зроблено),

@@ -1,3 +1,25 @@
+---
+type: project
+title: "module.build — архітектура"
+created: 2026-10-03
+updated: 2026-10-08
+status: active
+sources:
+  - raw/projects/penpot-ai/2026-10-03-build-session.md
+  - raw/projects/penpot-ai/2026-10-04-audit-stickies-dashboard-session.md
+  - raw/projects/penpot-ai/2026-10-04-load-perf-fonts-wasm-session.md
+  - raw/projects/penpot-ai/2026-10-05-webgl-audit-session.md
+  - raw/projects/penpot-ai/2026-10-05-webgl-default-own-renderer-session.md
+  - raw/projects/penpot-ai/2026-10-07-animate-keyframes-variables-tests-engine-session.md
+  - raw/projects/penpot-ai/2026-10-07-animate-marquee-toolbar-windows-perf-scale-session.md
+  - raw/projects/penpot-ai/2026-10-07-neutral-theme-session.md
+  - raw/projects/penpot-ai/2026-10-07-pen3d-layers-session.md
+  - raw/projects/penpot-ai/2026-10-07-pen3d-polish-and-colours-session.md
+  - raw/projects/penpot-ai/2026-10-07-pen3d-step1-session.md
+  - raw/projects/penpot-ai/2026-10-07-pen3d-view-live-session.md
+  - raw/projects/penpot-ai/2026-10-07-sitemap-session.md
+tags: []
+---
 # module.build — архітектура
 
 Частина [[module-build]]. Джерела: `raw/projects/penpot-ai/2026-10-03-build-session.md`,

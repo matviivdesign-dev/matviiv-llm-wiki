@@ -1,3 +1,11 @@
+---
+type: pattern
+title: "WebGL відео-композитинг з pixelation-ефектом"
+created: 2026-09-30
+updated: 2026-09-30
+sources: []
+tags: []
+---
 # WebGL відео-композитинг з pixelation-ефектом
 
 **Категорія:** Графіка / WebGL / Анімації

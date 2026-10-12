@@ -1,3 +1,12 @@
+---
+type: project
+title: "matviiv-video — рішення"
+created: 2026-09-30
+updated: 2026-10-02
+status: active
+sources: []
+tags: []
+---
 # matviiv-video — рішення
 
 Хаб: [[matviiv-video]]. Дата — 2026-09-29/30, якщо не вказано інше.

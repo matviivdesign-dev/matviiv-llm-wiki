@@ -1,3 +1,11 @@
+---
+type: analysis
+title: "ERA Residence — технічний аналіз"
+created: 2026-09-30
+updated: 2026-09-30
+sources: []
+tags: []
+---
 # ERA Residence — технічний аналіз
 
 **URL:** https://www.era-residence.com/

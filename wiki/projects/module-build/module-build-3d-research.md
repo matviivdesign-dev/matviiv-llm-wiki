@@ -1,3 +1,13 @@
+---
+type: project
+title: "module.build — дослідження: open-source 3D-редактори як Spline (2026-10-07)"
+created: 2026-10-07
+updated: 2026-10-08
+status: active
+sources:
+  - raw/projects/penpot-ai/2026-10-07-pen3d-research-plan-session.md
+tags: []
+---
 # module.build — дослідження: open-source 3D-редактори як Spline (2026-10-07)
 
 Частина [[module-build]], для [[module-build-pen3d]]. Джерело:

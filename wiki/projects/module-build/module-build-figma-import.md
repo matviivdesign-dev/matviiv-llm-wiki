@@ -1,3 +1,14 @@
+---
+type: project
+title: "module.build — імпорт із Figma"
+created: 2026-10-04
+updated: 2026-10-11
+status: active
+sources:
+  - raw/projects/penpot-ai/2026-10-04-figma-import-research.md
+  - raw/projects/penpot-ai/2026-10-11-figma-link-merge-session.md
+tags: []
+---
 # module.build — імпорт із Figma
 
 Частина [[module-build]]. Джерело: `raw/projects/penpot-ai/2026-10-04-figma-import-research.md`

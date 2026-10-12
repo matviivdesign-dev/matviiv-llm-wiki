@@ -1,3 +1,34 @@
+---
+type: journal
+title: "module.build — журнал"
+created: 2026-10-03
+updated: 2026-10-12
+sources:
+  - raw/projects/penpot-ai/2026-10-07-afternoon-ui-polish-session.md
+  - raw/projects/penpot-ai/2026-10-07-animate-marquee-toolbar-windows-perf-scale-session.md
+  - raw/projects/penpot-ai/2026-10-07-flow-step1-session.md
+  - raw/projects/penpot-ai/2026-10-07-icons-undo-z-session.md
+  - raw/projects/penpot-ai/2026-10-07-library-badge-board-export-session.md
+  - raw/projects/penpot-ai/2026-10-07-library-badge-redraw-session.md
+  - raw/projects/penpot-ai/2026-10-07-library-chip-home-menu-session.md
+  - raw/projects/penpot-ai/2026-10-07-neutral-theme-session.md
+  - raw/projects/penpot-ai/2026-10-07-night-hover-sitemap-image-chat-session.md
+  - raw/projects/penpot-ai/2026-10-07-nodes-step2-session.md
+  - raw/projects/penpot-ai/2026-10-07-pen3d-render-quality-session.md
+  - raw/projects/penpot-ai/2026-10-07-people-figma-session.md
+  - raw/projects/penpot-ai/2026-10-07-people-pill-session.md
+  - raw/projects/penpot-ai/2026-10-07-sitemap-session.md
+  - raw/projects/penpot-ai/2026-10-09-module-switches.md
+  - raw/projects/penpot-ai/2026-10-09-penpot-2.18.3-upgrade.md
+  - raw/projects/penpot-ai/2026-10-11-brand-3d-logo.md
+  - raw/projects/penpot-ai/2026-10-11-creation-tools.md
+  - raw/projects/penpot-ai/2026-10-11-design-port.md
+  - raw/projects/penpot-ai/2026-10-11-figma-link-merge-session.md
+  - raw/projects/penpot-ai/2026-10-11-rewrite-build-session.md
+  - raw/projects/penpot-ai/2026-10-11-rewrite-research-and-plan.md
+  - raw/projects/penpot-ai/2026-10-12-night.md
+tags: []
+---
 # module.build — журнал
 
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і

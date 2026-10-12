@@ -1,3 +1,39 @@
+---
+type: project
+title: "module.build — пастки"
+created: 2026-10-03
+updated: 2026-10-11
+status: active
+sources:
+  - raw/projects/penpot-ai/2026-10-03-build-session.md
+  - raw/projects/penpot-ai/2026-10-04-audit-stickies-dashboard-session.md
+  - raw/projects/penpot-ai/2026-10-04-load-perf-fonts-wasm-session.md
+  - raw/projects/penpot-ai/2026-10-05-webgl-audit-session.md
+  - raw/projects/penpot-ai/2026-10-05-webgl-default-own-renderer-session.md
+  - raw/projects/penpot-ai/2026-10-07-animate-keyframes-variables-tests-engine-session.md
+  - raw/projects/penpot-ai/2026-10-07-animate-marquee-toolbar-windows-perf-scale-session.md
+  - raw/projects/penpot-ai/2026-10-07-board-zoom-session.md
+  - raw/projects/penpot-ai/2026-10-07-home-chevron-fix-note.md
+  - raw/projects/penpot-ai/2026-10-07-icons-undo-z-session.md
+  - raw/projects/penpot-ai/2026-10-07-library-badge-board-export-session.md
+  - raw/projects/penpot-ai/2026-10-07-neutral-theme-session.md
+  - raw/projects/penpot-ai/2026-10-07-night-hover-sitemap-image-chat-session.md
+  - raw/projects/penpot-ai/2026-10-07-pen3d-layers-merge.md
+  - raw/projects/penpot-ai/2026-10-07-pen3d-layers-session.md
+  - raw/projects/penpot-ai/2026-10-07-pen3d-picker-size-session.md
+  - raw/projects/penpot-ai/2026-10-07-pen3d-render-quality-session.md
+  - raw/projects/penpot-ai/2026-10-07-pen3d-step1-session.md
+  - raw/projects/penpot-ai/2026-10-07-pen3d-view-live-session.md
+  - raw/projects/penpot-ai/2026-10-07-people-figma-session.md
+  - raw/projects/penpot-ai/2026-10-07-people-pill-session.md
+  - raw/projects/penpot-ai/2026-10-07-sitemap-merge.md
+  - raw/projects/penpot-ai/2026-10-07-sitemap-session.md
+  - raw/projects/penpot-ai/2026-10-08-text-load-rename-audit-session.md
+  - raw/projects/penpot-ai/2026-10-09-architecture-fixes-session.md
+  - raw/projects/penpot-ai/2026-10-09-delete-artifacts.md
+  - raw/projects/penpot-ai/2026-10-11-option-drag-duplicate.md
+tags: []
+---
 # module.build — пастки
 
 Частина [[module-build]]. Джерела: `raw/projects/penpot-ai/2026-10-03-build-session.md`,

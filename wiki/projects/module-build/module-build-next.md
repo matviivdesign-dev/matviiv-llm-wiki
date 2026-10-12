@@ -1,3 +1,15 @@
+---
+type: project
+title: "module.build-next — новий застосунок: що є на 2026-10-11"
+created: 2026-10-11
+updated: 2026-10-12
+status: active
+sources:
+  - raw/projects/penpot-ai/2026-10-11-design-port.md
+  - raw/projects/penpot-ai/2026-10-11-rewrite-build-session.md
+  - raw/projects/penpot-ai/2026-10-11-rewrite-research-and-plan.md
+tags: []
+---
 # module.build-next — новий застосунок: що є на 2026-10-11
 
 Частина [[module-build]]. План і етапи — [[module-build-rewrite-plan]]; рішення — [[module-build-decisions]]
