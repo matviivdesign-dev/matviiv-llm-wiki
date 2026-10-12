@@ -961,3 +961,9 @@ raw `raw/projects/penpot-ai/2026-10-12-agent-notes.md`.
 
 `applyRangeStyle` над виділенням рушія, ⌘B ⌘I ⌘U, секція Text / Fill на виділення; `text-range.mjs` 13, 3 unit. Оновлено
 [[module-build-next]], [[module-build-rewrite-plan]], [[module-build-decisions]], хаб; raw `raw/projects/penpot-ai/2026-10-12-text-range.md`.
+
+## [2026-10-12] ingest | module.build: стиль обведення й кінцівки шляхів у Design
+
+Solid / Dotted / Dashed / Mixed у рядку обведення, два кінці зі swap для шляхів, агент задає те саме; `stroke.mjs` 16.
+Оновлено [[module-build-next]], [[module-build-rewrite-plan]], [[module-build-decisions]], хаб;
+raw `raw/projects/penpot-ai/2026-10-12-stroke.md`.
