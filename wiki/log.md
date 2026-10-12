@@ -945,3 +945,8 @@ sizing і align дитини; `layout.mjs` 16 перевірок. Оновлен
 Нитки в Yjs-мапі документа, бульбашки, чернетка, відповіді, resolve, видалення, список; `comments.mjs` 15 перевірок на
 двох людей, 2 unit. Оновлено [[module-build-next]], [[module-build-rewrite-plan]], [[module-build-decisions]], хаб;
 raw `raw/projects/penpot-ai/2026-10-12-comments.md`.
+
+## [2026-10-12] ingest | module.build: хід агента через міст переживає перезавантаження сторінки
+
+Міст тримає сесію 3 хв і повторює події, сторінка повертається за токеном і дограє хід; `agent-bridge.mjs` 13. Оновлено
+[[module-build-next]], [[module-build-rewrite-plan]], [[module-build-decisions]], хаб; raw `raw/projects/penpot-ai/2026-10-12-agent-reload.md`.
