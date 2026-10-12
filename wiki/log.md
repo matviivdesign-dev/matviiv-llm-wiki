@@ -1024,3 +1024,8 @@ raw `raw/projects/penpot-ai/2026-10-12-board.md`.
 
 Один цикл кадрів за раз: новий рендер скасовує частковий і малює заново; назва дошки їде за превʼю. `tools.mjs` 34.
 Оновлено [[module-build-next]]; raw `raw/projects/penpot-ai/2026-10-12-move-artifacts.md`.
+
+## [2026-10-12] ingest | module.build: дошка у вигляді старої на Penpot (зауваження Богдана)
+
+Рейка дошки, крапчасте полотно, без інтерфейсу Excalidraw, жовте виділення, темний текст стікера; `board-tools.mjs` 19.
+Оновлено [[module-build-next]], хаб; raw `raw/projects/penpot-ai/2026-10-12-board-look.md`.
