@@ -2,7 +2,7 @@
 type: project
 title: "module.build — режим Animate"
 created: 2026-10-07
-updated: 2026-10-08
+updated: 2026-10-13
 status: active
 sources:
   - raw/projects/penpot-ai/2026-10-07-animate-keyframes-variables-tests-engine-session.md
@@ -14,6 +14,11 @@ tags: []
 Частина [[module-build]]. Джерела: `raw/projects/penpot-ai/2026-10-07-animate-keyframes-variables-tests-engine-session.md`
 (розділи 2–5, 10, 12–16) і `raw/projects/penpot-ai/2026-10-07-animate-marquee-toolbar-windows-perf-scale-session.md` (рамка ключів, вікна біля панелі інструментів, блимання, масштаб). Як це виглядає для користувача коротко — [[module-build-features]]; тести —
 [[module-build-testing]]; пастки — [[module-build-gotchas]].
+
+> **Перенесено у новий застосунок** (2026-10-13, коміт `a1ebb42` у `~/module.build-next`): та сама модель і дані,
+> вікна намальовані власними частинами, без iframe і без бібліотеки таймлайна; що саме і які пастки —
+> [[module-build-next]], розділ про Animate, і `raw/projects/penpot-ai/2026-10-13-animate-port.md`. Нижче — опис
+> старого режиму на Penpot.
 
 ## Що це
 

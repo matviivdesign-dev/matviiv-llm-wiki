@@ -34,6 +34,7 @@ sources:
   - raw/projects/penpot-ai/2026-10-13-sitemap-port.md
   - raw/projects/penpot-ai/2026-10-13-nodes-port.md
   - raw/projects/penpot-ai/2026-10-13-pen3d-port.md
+  - raw/projects/penpot-ai/2026-10-13-animate-port.md
 tags: []
 ---
 # module.build — журнал
@@ -41,6 +42,17 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-13] ніч: режим Animate — блоки, ключові кадри, таймлайн, stage, експорт
+
+За планом. Модель зі старих `animate/model.js` + `stage.js` на вузлах документа (`meta.anim`, `meta.animScene`), запис
+кроками undo; плеєр кладе момент у рушій модифікаторами інтерактивної трансформації й прозорістю, stage — через вид
+полотна; вкладка Animate, таймлайн під полотном без бібліотеки, редактори bezier / spring / curve, рамка stage і
+захоплення на полотні, пробіл; інструмент `animation` і `render_png` з `time`; експорт MP4 / WebM / GIF. Пастки:
+слухач, замінений між слухачами однієї події; форма в рушій під модифікатором (`suspend` / `resume`); чорна смуга на
+знімках — композитинг headless Chromium. `animate.mjs` 31; `tools`, `select`, `agent`, `layers`, `notes`,
+`pen3d-layers` зелені. Коміт `a1ebb42` (локально). Джерело `raw/projects/penpot-ai/2026-10-13-animate-port.md`.
+Далі — Slides, Fonts, Ref / Icon Library, вставка з Figma.
 
 ## [2026-10-13] ніч: Pen 3D — сцени як сторінки й 3D-шари в дизайн-файлах
 
