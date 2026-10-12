@@ -909,3 +909,9 @@ raw `raw/projects/penpot-ai/2026-10-12-structure.md` (доповнено роз�
 Рух, зміна розміру й малювання тягнуться до країв і центрів фігур тієї ж дошки в межах 10 px екрана, ⌘ вимикає,
 напрямна з хрестиками (`model/snap.ts`, канвас; `transform.mjs` 29 перевірок, 5 unit). Оновлено [[module-build-next]],
 [[module-build-rewrite-plan]], [[module-build-decisions]], хаб; raw `raw/projects/penpot-ai/2026-10-12-snap.md`.
+
+## [2026-10-12] ingest | module.build: агент — вкладення-картинки й рецензент request_critique
+
+Картинки до повідомлення (кнопка, вставка, перетягування), рецензент через те саме підключення (через міст — окремий
+`claude -p` без інструментів), модель рецензента в налаштуваннях; `agent.mjs` 19, `agent-bridge.mjs` 8. Оновлено
+[[module-build-next]], [[module-build-rewrite-plan]], [[module-build-decisions]], хаб; raw `raw/projects/penpot-ai/2026-10-12-agent-critic.md`.
