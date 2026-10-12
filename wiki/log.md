@@ -967,3 +967,9 @@ raw `raw/projects/penpot-ai/2026-10-12-agent-notes.md`.
 Solid / Dotted / Dashed / Mixed у рядку обведення, два кінці зі swap для шляхів, агент задає те саме; `stroke.mjs` 16.
 Оновлено [[module-build-next]], [[module-build-rewrite-plan]], [[module-build-decisions]], хаб;
 raw `raw/projects/penpot-ai/2026-10-12-stroke.md`.
+
+## [2026-10-12] ingest | module.build: пікер кольору з градієнтами й картинкою в заливці
+
+Свій поповер кольору (solid / linear / radial / image), стопи на смузі, одне перетягування = один крок undo, агент
+задає градієнт; `fill.mjs` 26. Оновлено [[module-build-next]], [[module-build-rewrite-plan]], [[module-build-decisions]],
+хаб; raw `raw/projects/penpot-ai/2026-10-12-fill-popover.md`.
