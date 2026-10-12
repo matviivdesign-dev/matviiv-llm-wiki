@@ -897,3 +897,9 @@ WebGL-полотна живого module.build; зсув на 24 px дає 5,41 
 Пункт 5 етапу 2 майже закрито (`model/structure.ts`, редактор підганяє рамки груп у тому ж кроці undo; `structure.mjs`
 46 перевірок, 13 unit). Оновлено [[module-build-next]], [[module-build-rewrite-plan]] (таблиця етапів на 2026-10-12),
 [[module-build-decisions]], хаб; raw `raw/projects/penpot-ai/2026-10-12-structure.md`.
+
+## [2026-10-12] ingest | module.build: трансформації — поворот, Shift/Alt, кілька разом, вирівнювання й розподіл
+
+Перша половина пункту 3 етапу 2 (`model/geometry.ts`, операції в `structure.ts`, канвас і Design; `transform.mjs`
+24 перевірки, 10 unit). Оновлено [[module-build-next]], [[module-build-rewrite-plan]], [[module-build-decisions]], хаб;
+raw `raw/projects/penpot-ai/2026-10-12-structure.md` (доповнено розділом про трансформації).
