@@ -978,3 +978,8 @@ raw `raw/projects/penpot-ai/2026-10-12-stroke.md`.
 
 ⇧H / ⇧V, ⌥N, ⌘M / ⇧⌘M, ⌥⌘U / D / I / E через `calculate_bool`; `shape-ops.mjs` 30. Оновлено [[module-build-next]],
 [[module-build-rewrite-plan]], [[module-build-decisions]], хаб; raw `raw/projects/penpot-ai/2026-10-12-shape-ops.md`.
+
+## [2026-10-12] ingest | module.build: відстані під Alt
+
+Міри до фігури під курсором або батьківської дошки; `distances.mjs` 9, 4 unit. Оновлено [[module-build-next]],
+[[module-build-rewrite-plan]], [[module-build-decisions]], хаб; raw `raw/projects/penpot-ai/2026-10-12-distances.md`.
