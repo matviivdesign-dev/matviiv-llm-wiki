@@ -13,3 +13,6 @@
 - Вид сторінки: `localStorage["mb.board-view:<pageId>"]` пишеться у flush (той самий 300 мс), читається в `initialData`.
 - `setPageKind` править `meta` сторінки; меню сторінок — `Menu className="ctx"` з `position: fixed`.
 - `read_document`: гілка для дошки через `Boards(ctx.document).elementsOf(pageId)`.
+- Після 2× скріншотів: піл присутності наїжджав на кнопку Sticky — перенесено в `renderTopRightUI` вайтборду
+  (`topRight` проп, `.board-top .pill-shell { position: static }`); темна тема Excalidraw інвертує кольори на
+  полотні (крем → коричневий), тому вайтборд світлий (`theme="light"`), кнопки ряду перестилізовано під світле.
