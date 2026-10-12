@@ -1019,3 +1019,8 @@ raw `raw/projects/penpot-ai/2026-10-12-board.md`.
 
 `board-tools.mjs` 17, `board.mjs` зелений. Оновлено [[module-build-next]], [[module-build-rewrite-plan]],
 [[module-build-decisions]], хаб; raw `raw/projects/penpot-ai/2026-10-12-board-tools.md`.
+
+## [2026-10-12] ingest | module.build: смуги після перенесення й назва дошки під час перетягування (звіт Богдана)
+
+Один цикл кадрів за раз: новий рендер скасовує частковий і малює заново; назва дошки їде за превʼю. `tools.mjs` 34.
+Оновлено [[module-build-next]]; raw `raw/projects/penpot-ai/2026-10-12-move-artifacts.md`.
