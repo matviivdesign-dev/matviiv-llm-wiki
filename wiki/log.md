@@ -1003,3 +1003,8 @@ raw `raw/projects/penpot-ai/2026-10-12-stroke.md`.
 
 Копії на місці на старті руху, оригінали нерухомі, один крок undo; `transform.mjs` 30. Оновлено [[module-build-next]],
 [[module-build-rewrite-plan]], [[module-build-decisions]], хаб.
+
+## [2026-10-12] ingest | module.build: grid-розкладка
+
+`grid.mjs` 14, 4 unit; «Властивості на запис» етапу 2 закрито. Оновлено [[module-build-next]],
+[[module-build-rewrite-plan]], [[module-build-decisions]], хаб; raw `raw/projects/penpot-ai/2026-10-12-grid.md`.
