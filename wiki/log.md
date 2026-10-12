@@ -933,3 +933,9 @@ raw `raw/projects/penpot-ai/2026-10-12-agent-variants.md`.
 Зміна розміру дошки / кількох / групи через `propagateModifiers` (вид «child»), місця layout-дітей у документ тим
 самим кроком, секція Constraints у Design; `constraints.mjs` 14 перевірок, 6 unit. Оновлено [[module-build-next]],
 [[module-build-rewrite-plan]], [[module-build-decisions]], хаб; raw `raw/projects/penpot-ai/2026-10-12-constraints.md`.
+
+## [2026-10-12] ingest | module.build: секція Layout на запис, ⇧A, Layout element
+
+Додати layout (зчитаний з дітей, як у Penpot), напрям / проміжки / wrap / відступи / align / justify / зняти; ⇧A;
+sizing і align дитини; `layout.mjs` 16 перевірок. Оновлено [[module-build-next]], [[module-build-rewrite-plan]],
+[[module-build-decisions]], хаб; raw `raw/projects/penpot-ai/2026-10-12-layout-panel.md`.
