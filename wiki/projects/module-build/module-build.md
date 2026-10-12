@@ -60,6 +60,7 @@ sources:
   - raw/projects/penpot-ai/2026-10-13-nodes-port.md
   - raw/projects/penpot-ai/2026-10-13-pen3d-port.md
   - raw/projects/penpot-ai/2026-10-13-animate-port.md
+  - raw/projects/penpot-ai/2026-10-13-slides-figma-port.md
 tags: []
 ---
 # module.build
@@ -138,21 +139,22 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
 
 - **Старий, на Penpot** — `~/module.build`, живий на :9001, `main` `31458c4` (2026-10-11), не запушений. З 2026-10-11 не
   змінюється; чекає рішення, з якого моменту отримує лише виправлення.
-- **Новий, свій** — `~/module.build-next`, локальний `main` до `a1ebb42` (2026-10-13), без remote: репозиторій на
+- **Новий, свій** — `~/module.build-next`, локальний `main` до `d8038f0` (2026-10-13), без remote: репозиторій на
   GitHub не створено. Етапи [[module-build-rewrite-plan]] на 2026-10-12: 0 і 1 зроблено (2026-10-11); 2 майже все
   (лишились лінійки з напрямними, сітка, повернута рамка групи); 3 основне є (лишились документи як вкладення,
-  бюджети ключа команди); 4 триває з 2026-10-12 — дошка на Excalidraw готова, Sitemap як у Relume, Nodes з ComfyUI, Pen 3D (сцени й 3D-шари)
-  і Animate є з 2026-10-13, далі Slides; 5–7 не почато. Стан детально — [[module-build-next]].
+  бюджети ключа команди); 4 триває з 2026-10-12 — дошка на Excalidraw готова, Sitemap як у Relume, Nodes з ComfyUI, Pen 3D (сцени й 3D-шари),
+  Animate, Slides і вставка з Figma з плагіном і Figma link є з 2026-10-13, далі Fonts та Icon / Ref Library; 5–7 не
+  почато. Стан детально — [[module-build-next]].
 
 Що робилось по сесіях — [[module-build-log]] (журнал, найновіше зверху). Усе, що чекає на Богдана, — [[waiting]].
 Огляд проекту одним текстом — [[2026-10-12-module-build-overview]].
 
-## Наступний крок (записано 2026-10-13, ніч, ще пізніше)
+## Наступний крок (записано 2026-10-13, під ранок)
 
-Slides (етап 4, пункт 7): презентація вже є як зерно — вкладка Slides зі списком дошок як слайдів, показ; разом із
-нею сторінка Fonts, Ref і Icon Library, вставка з Figma і плагін «Copy to module.build», «module.build link»; потім
-тести модулів (8). Хвости Sitemap, Nodes, 3D (живе 3D у Present, скло) і Animate (3D-шари у сцені, прекомпозиція) —
-після модулів.
+Решта пункту 7 етапу 4: сторінка Fonts у дашборді (Sources → Fonts; сервер уже має `/api/fonts`), Icon Library і
+Ref Library (потрібне сховище на сервері та інтерфейс); потім тести модулів (8). Хвости Sitemap, Nodes, 3D (живе 3D у
+Present, скло) і Animate (3D-шари у сцені, прекомпозиція) — після модулів. На машині Богдана не перевірено: вставка з
+Figma і «Link to module.build» проти нового мосту (див. [[waiting]]).
 
 ## Сторінки проєкту
 

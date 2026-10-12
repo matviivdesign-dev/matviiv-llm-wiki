@@ -35,6 +35,7 @@ sources:
   - raw/projects/penpot-ai/2026-10-13-nodes-port.md
   - raw/projects/penpot-ai/2026-10-13-pen3d-port.md
   - raw/projects/penpot-ai/2026-10-13-animate-port.md
+  - raw/projects/penpot-ai/2026-10-13-slides-figma-port.md
 tags: []
 ---
 # module.build — журнал
@@ -42,6 +43,19 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-13] ніч: Slides і вставка з Figma — вкладка слайдів, читач буфера Figma, плагін, Figma link у мості
+
+За планом. Slides (`282f16d`): вкладка Presentation з дошками як слайдами в порядку читання, картинки з рушія в
+IndexedDB з відбитком дошки, ▶ з будь-якого слайда, «+» 1920×1080; `slides.mjs` 16. Вставка з Figma (`d8038f0`):
+власний ⌘C Figma через читач Grida у воркері та копія плагіна з картинками; `figmaBuild.ts` робить вузли REST
+операціями одним кроком undo (flex, текст зі шрифтами з каталогу, маски, трансформації Figma як є, контури через
+`mapPath`); кутові й ромбічні градієнти у PNG; плагін у репо; Figma link у мості (`/figma`, парний код,
+`figma_status` / `figma_import` / `figma_screenshot`, `figma_build` панелі). Пастки: група маски загортала себе;
+`\u2028` у регулярці ліг символом; hug-висота 306 проти 307 (метрики шрифтів). `figma-paste.mjs` 60, `figma-link.mjs`
+15; `paste-svg`, `agent-bridge`, `agent`, `tools`, `select`, `layers` зелені. Джерело
+`raw/projects/penpot-ai/2026-10-13-slides-figma-port.md`. Далі — сторінка Fonts, Icon Library, Ref Library, потім тести
+модулів.
 
 ## [2026-10-13] ніч: режим Animate — блоки, ключові кадри, таймлайн, stage, експорт
 

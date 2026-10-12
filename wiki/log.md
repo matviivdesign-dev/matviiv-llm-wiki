@@ -1232,3 +1232,10 @@ Animate), [[waiting]] (нове питання про живе 3D у Present і 
 `raw/articles/2026-10-13-raspberry-luruke-com.md`; відповідь — [[2026-10-13-raspberry-3d-for-module-build]] (три рівні робіт,
 рекомендація — рівень 1). Оновлено [[module-build-pen3d]] (лінк на зразок), [[waiting]] (рівень 1 у план? Blender?), `index.md`.
 `me.md` без змін: стан проєктів не змінився.
+
+## [2026-10-13] ingest | module.build-next: Slides і вставка з Figma — вкладка слайдів, читач буфера, плагін, Figma link
+
+За планом після «Роби все». Джерело `raw/projects/penpot-ai/2026-10-13-slides-figma-port.md`; оновлено [[module-build-next]]
+(стан, таблиця e2e, числа, «чого немає»), [[module-build-rewrite-plan]] (етап 4: пункт 7 [~] — лишились Fonts, Icon / Ref
+Library), [[module-build-log]], хаб [[module-build]] (коміти `282f16d`, `d8038f0`, наступний крок — Fonts, Icon / Ref
+Library), [[waiting]] (перевірити Figma на машині Богдана, порт 9003), `me.md` (рядок проєкту).
