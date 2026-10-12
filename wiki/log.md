@@ -927,3 +927,9 @@ raw `raw/projects/penpot-ai/2026-10-12-agent-variants.md`.
 
 Зони над / під / усередину, виділення разом, `Document.keysAt`, `relocateOps`; `layers.mjs` 14 перевірок. Оновлено
 [[module-build-next]], [[module-build-rewrite-plan]], [[module-build-decisions]], хаб; raw `raw/projects/penpot-ai/2026-10-12-layers-drag.md`.
+
+## [2026-10-12] ingest | module.build: семантика розміру через рушій — constraints, layout, місця в документі
+
+Зміна розміру дошки / кількох / групи через `propagateModifiers` (вид «child»), місця layout-дітей у документ тим
+самим кроком, секція Constraints у Design; `constraints.mjs` 14 перевірок, 6 unit. Оновлено [[module-build-next]],
+[[module-build-rewrite-plan]], [[module-build-decisions]], хаб; raw `raw/projects/penpot-ai/2026-10-12-constraints.md`.
