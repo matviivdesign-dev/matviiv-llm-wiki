@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-10-13
 sources:
+  - raw/projects/penpot-ai/2026-10-13-schema-separation-implementation.md
   - raw/notes/2026-10-13-module-build-schema-separation.md
   - raw/projects/penpot-ai/2026-10-13-durable-save-implementation.md
   - raw/notes/2026-10-13-module-build-durable-save.md
@@ -64,6 +65,12 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-13] schema separation — реалізовано й перевірено
+
+План `e7d11dd` до коду; реалізація `0372472`: [[module-build-schema-separation]], model без canvas,
+14 → 2 exceptions. Чиста копія: 361 тест + 2 PG, type/arch/docs checks; browser save/retry/reconnect пройшов.
+Джерело `raw/projects/penpot-ai/2026-10-13-schema-separation-implementation.md`; без push/deploy. Далі application.
 
 ## [2026-10-13] schema separation — контракт до коду
 

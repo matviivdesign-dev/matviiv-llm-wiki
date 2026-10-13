@@ -5,6 +5,7 @@ created: 2026-10-03
 updated: 2026-10-13
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-10-13-schema-separation-implementation.md
   - raw/notes/2026-10-13-module-build-schema-separation.md
   - raw/projects/penpot-ai/2026-10-13-durable-save-implementation.md
   - raw/projects/penpot-ai/2026-10-13-module-tests-animate-nodes-parity.md
@@ -161,12 +162,14 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
 dependency checks, контекст AI, generated docs і WS-пілот restore/reconnect; 342 тести та локальні checks пройдені.
 2026-10-13: [[module-build-durable-save]] реалізовано (`2d1b991`): DB acknowledgement, чесний saved-status,
 retry; 356 тестів + 2 PostgreSQL-тести й ізольований browser check пройдені. Production HA і весь roadmap не закриті.
+2026-10-13: [[module-build-schema-separation]] реалізовано (`0372472`): model без canvas, 14 → 2 винятки;
+чиста копія — 361 тест + 2 PG і type/arch/docs checks. Далі application capabilities.
 
 Два застосунки:
 
 - **Старий, на Penpot** — `~/module.build`, живий на :9001, `main` `31458c4` (2026-10-11), не запушений. З 2026-10-11 не
   змінюється; чекає рішення, з якого моменту отримує лише виправлення.
-- **Новий, свій** — `~/module.build-next`, локальний `main` до `9898aea` (2026-10-13), без remote: репозиторій на
+- **Новий, свій** — `~/module.build-next`, локальний `main` до `0372472` (2026-10-13), без remote: репозиторій на
   GitHub не створено. Етапи [[module-build-rewrite-plan]] на 2026-10-13: 0 і 1 зроблено (2026-10-11); 2 майже все
   (лінійки, напрямні, сітки й повернута рамка групи — 2026-10-13, ніч; етап 2 закрито); 3 основне є (лишились документи як вкладення,
   бюджети ключа команди); 4 триває з 2026-10-12 — дошка на Excalidraw готова, Sitemap як у Relume, Nodes з ComfyUI, Pen 3D (сцени й 3D-шари),
@@ -186,8 +189,8 @@ retry; 356 тестів + 2 PostgreSQL-тести й ізольований brow
 ## Наступний крок (записано 2026-10-13, ніч, після рамки групи й зміни пароля)
 
 Архітектурний трек на 2026-10-13: checks, restore-пілот і durable-save contract готові локально; далі
-[[module-build-schema-separation]] взято в роботу перед application capabilities, деталі — [[module-build-executable-architecture]]. Продуктовий трек збережено нижче;
-паралельні зміни напрямних не належать до архітектурного коміту.
+schema/helpers теж виділено (`0372472`), далі application capabilities — [[module-build-executable-architecture]]. Продуктовий трек збережено нижче;
+паралельні зміни Sitemap не належать до архітектурного коміту.
 
 Продуктовий трек: етап 5 зроблено, крім питання 5 (plugin API); етап 2 закрито (лінійки, напрямні, сітки `bcddb3a`,
 `f97be79`; рамка групи `b0e5476`), з дрібного етапу 1 — зміна пароля (`af7071f`); дошка в `slides-speed` чекає слова

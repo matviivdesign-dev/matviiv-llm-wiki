@@ -5,6 +5,7 @@ created: 2026-10-13
 updated: 2026-10-13
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-10-13-schema-separation-implementation.md
   - raw/projects/penpot-ai/2026-10-13-durable-save-implementation.md
   - raw/notes/2026-10-13-module-build-durable-save.md
 tags: [architecture, testing, persistence]
@@ -41,7 +42,8 @@ tags: [architecture, testing, persistence]
 
 ## Наступний крок
 
-Schema/helpers і renderer-independent application capabilities — [[module-build-executable-architecture]].
+[[module-build-schema-separation]] реалізовано в `0372472` (2026-10-13). Далі renderer-independent
+application capabilities — [[module-build-executable-architecture]].
 
 ## Межі
 

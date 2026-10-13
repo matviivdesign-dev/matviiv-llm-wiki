@@ -65,9 +65,9 @@ _Порожньо._
 
 ### module.build
 
-- [[module-build-executable-architecture]] — dependency gate, контекст AI, WS restore й durable save; далі schema/application separation
+- [[module-build-executable-architecture]] — dependency gate, контекст AI, restore, durable save й schema; далі application capabilities
 - [[module-build-durable-save]] — реалізовано: DB receipt, чесний saved-status, retry; 356 тестів + 2 PostgreSQL-тести й browser check
-- [[module-build-schema-separation]] — контракт до коду: спільні типи й геометрія без залежності моделі від рендерера
+- [[module-build-schema-separation]] — реалізовано: model без canvas, 14 → 2 exceptions; 361 тест + 2 PG, старі документи й API сумісні
 - [[2026-10-13-executable-architecture]] — рішення про AI-розробку через перевірювані правила та тести
 - [[module-build]] — хаб: дизайн-редактор з Claude-чатом як у Pencil; поточний стан двох застосунків і наступний крок
 - [[module-build-log]] — журнал сесій 2026-10-03 → зараз, найновіше зверху (колишні розділи «Статус» хаба)

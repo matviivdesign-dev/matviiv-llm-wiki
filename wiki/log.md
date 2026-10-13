@@ -1388,3 +1388,8 @@ Sync без durable save відтворено тестом, не виправл�
 
 Дозвіл «роби» і контракт — `raw/notes/2026-10-13-module-build-schema-separation.md`; [[module-build-schema-separation]], архітектурний план, хаб, журнал, [[me]], [[index]] оновлені.
 [[waiting]] переглянуто: offline/NFR рішення незмінні. Це наступний зріз чинного рішення, без нових тем чи міжпроєктних рішень; результати ще не заявлені.
+
+## [2026-10-13] ingest | module.build: schema separation реалізовано
+
+Джерело `raw/projects/penpot-ai/2026-10-13-schema-separation-implementation.md`, code `0372472`; чиста копія: 361 тест + 2 PG, type/arch/docs checks. 14 → 2 exceptions, browser save/retry/reconnect пройшов.
+Оновлено [[module-build-schema-separation]], архітектурний план, durable-save next step, хаби, журнал, [[me]], [[index]]. [[waiting]] переглянуто: offline/NFR рішення лишились; нових тем чи міжпроєктних рішень немає.

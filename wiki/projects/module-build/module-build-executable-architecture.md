@@ -5,6 +5,7 @@ created: 2026-10-13
 updated: 2026-10-13
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-10-13-schema-separation-implementation.md
   - raw/notes/2026-10-13-module-build-schema-separation.md
   - raw/projects/penpot-ai/2026-10-13-durable-save-implementation.md
   - raw/notes/2026-10-13-module-build-durable-save.md
@@ -43,7 +44,7 @@ static checks → runtime evidence → актуалізація моделі.
 |---|---|---|
 | 1 | Current package graph, dependency-cruiser, exact baseline, локальна команда й CI | Реалізовано локально; remote required checks ще немає |
 | 2 | Пілот version restore: feature spec, real WS clients, reconnect, persistence seam | Реалізовано й перевірено; production durability не доведено |
-| 3 | Виділення schema та renderer-independent application capabilities | Поступова міграція після пілота |
+| 3 | Виділення schema та renderer-independent application capabilities | Schema реалізовано в `0372472`; application capabilities — наступний зріз |
 | 4 | Edit/agent/import/render flows, server auth, інші NFR та migrations | Наступні зрізи |
 | 5 | Відтворюваний WASM/DB release, backups, remote required checks | Окрема operational перевірка |
 
@@ -91,6 +92,7 @@ Postgres durability, справжню HTTP/session/tenant isolation і offline-�
 2026-10-13: [[module-build-durable-save]] реалізовано (`2d1b991`) після wiki-плану `4e2e094`.
 356 тестів + 2 PostgreSQL-тести, browser failure/retry/reconnect, type/arch/docs checks пройдені; 14 exceptions без змін.
 Single-server commit contract перевірено локально, production HA/recovery не оголошено готовими.
-2026-10-13: [[module-build-schema-separation]] взято в роботу; контракт записано до коду.
-Спочатку schema/helpers, потім application capabilities;
+2026-10-13: [[module-build-schema-separation]] реалізовано (`0372472`) після wiki-плану `e7d11dd`.
+Model без canvas/DOM; чиста копія: 361 тест + 2 PG і type/arch/docs checks пройдені. 14 → 2 exceptions,
+браузерний Workspace save/retry/reconnect пройшов. Наступний зріз — application capabilities;
 продуктові рішення про offline writes та NFR — у [[waiting]]. Весь roadmap не оголошено виконаним.

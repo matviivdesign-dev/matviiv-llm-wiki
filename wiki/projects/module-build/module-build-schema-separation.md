@@ -5,6 +5,7 @@ created: 2026-10-13
 updated: 2026-10-13
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-10-13-schema-separation-implementation.md
   - raw/notes/2026-10-13-module-build-schema-separation.md
 tags: [architecture, testing]
 ---
@@ -27,9 +28,19 @@ tags: [architecture, testing]
 
 ## Зараз (2026-10-13)
 
-План зафіксовано перед кодом; початкова ревізія `2d1b991`. Реалізація та результати ще не заявлені.
+Реалізовано локально: `0372472`, після wiki-плану `e7d11dd`. Початкова ревізія — `2d1b991`.
+Результати: `raw/projects/penpot-ai/2026-10-13-schema-separation-implementation.md`.
+
+- `schema` — окремий пакет; модель більше не імпортує canvas. DOM/WASM і байтові адаптери лишились у canvas.
+- 12 зайвих залежностей прибрано: **14 → 2 точні винятки**, без послаблення правил.
+- 4 нові перевірки спочатку впали; після перенесення всі 5 нових тестів пройшли.
+- Чиста копія `0372472`: **361 тест + 2 PostgreSQL-тести**, typecheck без DOM для model/schema,
+  arch/docs/diff checks пройдені. Headless-процес працює з документом при активно забороненому canvas.
+- Незмінні fixtures до/після: типові дані, font ID, геометрія, scene, старий Yjs snapshot і undo/redo.
+  Браузерний Workspace save/retry/reconnect теж пройшов; це не повний pixel-regression.
+- Без push/deploy; паралельні Sitemap-зміни збережено. Editor ще залежить від рендерера.
 
 ## Наступний крок
 
-Виконати цей контракт, потім виділяти renderer-independent application capabilities по одному сценарію.
+Виділити першу renderer-independent application capability з Editor, зберігши єдиний шлях UI/агента й undo.
 Production/offline рішення — [[waiting]]; зміни формату й повний рефакторинг Editor сюди не входять.
