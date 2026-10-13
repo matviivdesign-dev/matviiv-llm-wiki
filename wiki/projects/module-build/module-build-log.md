@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-10-13
 sources:
+  - raw/projects/penpot-ai/2026-10-13-durable-save-implementation.md
   - raw/notes/2026-10-13-module-build-durable-save.md
   - raw/projects/penpot-ai/2026-10-13-group-frame-password-port.md
   - raw/projects/penpot-ai/2026-10-13-executable-architecture-pilot.md
@@ -62,6 +63,13 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-13] durable save — реалізовано й перевірено
+
+План `4e2e094` до коду; реалізація `2d1b991`: DB receipt, serialized/atomic writes, restore applied-vs-saved,
+UI status/retry без скидання undo. Чиста копія: 356 тестів + 2 PG, type/arch/docs checks; реальний Workspace у
+ізольованому браузерному сценарії теж пройшов. [[module-build-durable-save]], джерело
+`raw/projects/penpot-ai/2026-10-13-durable-save-implementation.md`. Без push/deploy; production HA не заявлено.
 
 ## [2026-10-13] ніч: перевірки старих Animate і Nodes — пункт 8 етапу 4, дві третини
 

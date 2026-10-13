@@ -5,6 +5,7 @@ created: 2026-10-03
 updated: 2026-10-13
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-10-13-durable-save-implementation.md
   - raw/projects/penpot-ai/2026-10-13-module-tests-animate-nodes-parity.md
   - raw/notes/2026-10-13-module-build-durable-save.md
   - raw/projects/penpot-ai/2026-10-13-executable-architecture-pilot.md
@@ -157,8 +158,8 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
 
 2026-10-13: перший зріз [[module-build-executable-architecture]] реалізовано (`41dcce7`) після запису плану в wiki:
 dependency checks, контекст AI, generated docs і WS-пілот restore/reconnect; 342 тести та локальні checks пройдені.
-Відтворено ризик sync без durable save; 2026-10-13 у роботу взято [[module-build-durable-save]].
-Production-надійність і весь roadmap не оголошено готовими.
+2026-10-13: [[module-build-durable-save]] реалізовано (`2d1b991`): DB acknowledgement, чесний saved-status,
+retry; 356 тестів + 2 PostgreSQL-тести й ізольований browser check пройдені. Production HA і весь roadmap не закриті.
 
 Два застосунки:
 
@@ -183,8 +184,8 @@ Production-надійність і весь roadmap не оголошено го
 
 ## Наступний крок (записано 2026-10-13, ніч, після рамки групи й зміни пароля)
 
-Архітектурний трек на 2026-10-13: checks і restore-пілот готові; далі schema/application separation та
-durable-save contract, деталі — [[module-build-executable-architecture]]. Продуктовий трек збережено нижче;
+Архітектурний трек на 2026-10-13: checks, restore-пілот і durable-save contract готові локально; далі
+schema/application separation, деталі — [[module-build-executable-architecture]]. Продуктовий трек збережено нижче;
 паралельні зміни напрямних не належать до архітектурного коміту.
 
 Продуктовий трек: етап 5 зроблено, крім питання 5 (plugin API); етап 2 закрито (лінійки, напрямні, сітки `bcddb3a`,

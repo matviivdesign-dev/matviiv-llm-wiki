@@ -5,6 +5,7 @@ created: 2026-10-13
 updated: 2026-10-13
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-10-13-durable-save-implementation.md
   - raw/notes/2026-10-13-module-build-durable-save.md
   - raw/projects/penpot-ai/2026-10-13-executable-architecture-pilot.md
   - raw/notes/2026-10-13-module-build-executable-architecture.md
@@ -81,11 +82,13 @@ static checks → runtime evidence → актуалізація моделі.
 - Новий цикл GuidesSection↔Properties був спійманий і зник у паралельних змінах без нового винятку.
 - CI workflow додано, але remote CI / required checks не запускались і не налаштовані. Push/deploy не було.
 
-Відтворений ризик: store може впасти, хоча peers уже бачать restore і helper повертає результат.
-Потрібен окремий durable-save/retry/recovery contract; `RESTORE-AC6` наразі **документує проблему**, не усуває її.
+На `41dcce7` відтворено ризик: store може впасти, хоча peers уже бачать restore і helper повертає результат.
+Історичний `RESTORE-AC6` документував проблему; у `2d1b991` його посилено: applied-but-not-saved — явна помилка.
 Postgres durability, справжню HTTP/session/tenant isolation і offline-конфлікти цей пілот не сертифікує.
 `npm audit` показує 18 advisories (6 high); remediation не входила до цього зрізу.
 
-2026-10-13: у роботу взято [[module-build-durable-save]] — спочатку контракт і wiki, потім реалізація.
-Schema/application separation іде після цього зрізу;
+2026-10-13: [[module-build-durable-save]] реалізовано (`2d1b991`) після wiki-плану `4e2e094`.
+356 тестів + 2 PostgreSQL-тести, browser failure/retry/reconnect, type/arch/docs checks пройдені; 14 exceptions без змін.
+Single-server commit contract перевірено локально, production HA/recovery не оголошено готовими.
+Далі schema/application separation;
 продуктові рішення про offline writes та NFR — у [[waiting]]. Весь roadmap не оголошено виконаним.

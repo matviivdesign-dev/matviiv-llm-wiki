@@ -1378,3 +1378,8 @@ Sync без durable save відтворено тестом, не виправл�
 Джерело `raw/projects/penpot-ai/2026-10-13-module-tests-animate-nodes-parity.md` (коміти `6777b8d`, `9898aea`). Оновлено
 [[module-build-next]], [[module-build-rewrite-plan]], [[module-build-log]], хаб [[module-build]]. [[waiting]] і [[me]] без змін:
 нових питань немає, стан Богдана той самий (запис — про тести модулів).
+
+## [2026-10-13] ingest | module.build: durable save реалізовано
+
+Джерело `raw/projects/penpot-ai/2026-10-13-durable-save-implementation.md`, code `2d1b991`; 356 тестів + 2 PG, browser, type/arch/docs checks пройдені.
+Оновлено [[module-build-durable-save]], архітектурний план, хаби, журнал, [[me]], [[index]]; [[waiting]] переглянуто, offline/NFR питання лишились. Нових міжпроєктних рішень чи тем немає.
