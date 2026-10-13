@@ -5,6 +5,7 @@ created: 2026-10-11
 updated: 2026-10-13
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-10-13-restore-ordering-implementation.md
   - raw/projects/penpot-ai/2026-10-13-merge-checkpoints-implementation.md
   - raw/projects/penpot-ai/2026-10-13-access-boundary-implementation.md
   - raw/projects/penpot-ai/2026-10-13-safe-batches-implementation.md
@@ -76,6 +77,8 @@ fresh sessions і chat/file access. Чиста копія — **393 основн
 MB-RECOVERY-001 (`4aa3edb`, 2026-10-13) додає server-before/prepared-result copies у History до initial sync,
 failure/retry і захист History від stale response. Чиста копія — 422 тести + 29 PG, browser/type/arch/docs;
 [[module-build-executable-architecture]]. Це не повний security audit чи release readiness.
+MB-RESTORE-003 (`aa5a522`, 2026-10-13): backup/restore/save attempt у спільній per-file черзі, access rechecks;
+чиста копія — 426 тестів + 34 PG, browser/type/arch/docs. Не cross-store rollback чи нова conflict policy.
 
 - Репозиторій `~/module.build-next`, локальний git на `main`, ~22 коміти, **без remote і без push**
   (репозиторій на GitHub ще не створено — відкрите питання до Богдана). `~/module.build` не змінювався.

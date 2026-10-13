@@ -5,6 +5,7 @@ created: 2026-10-13
 updated: 2026-10-13
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-10-13-restore-ordering-implementation.md
   - raw/projects/penpot-ai/2026-10-13-merge-checkpoints-implementation.md
   - raw/notes/2026-10-13-module-build-merge-checkpoints.md
   - raw/projects/penpot-ai/2026-10-13-restore-undo-implementation.md
@@ -73,8 +74,10 @@ result зберігаються разом до прийняття initial-sync 
 Копії доступні в History: перегляд, restore, збереження з назвою; діють 7 днів / 50 system entries.
 Prepared result не підтверджує завершене злиття. Чиста копія: 422 тести + 29 PG, browser/type/arch/docs.
 
-Далі — узгоджений порядок backup+restore щодо конкурентних записів. Offline conflict policy, ширший
-offline startup і NFR — окремо, продуктові рішення у [[waiting]].
+Порядок backup+restore реалізовано 2026-10-13 в MB-RESTORE-003 (`aa5a522`): та сама per-file черга,
+HTTP доступ після очікування й після backup, явна різниця backup failure / applied-but-unsaved;
+[[module-build-executable-architecture]]. Чиста копія: 426 тестів + 34 PG, browser/type/arch/docs.
+Offline conflict policy, ширший offline startup і NFR — окремо, продуктові рішення у [[waiting]].
 
 ## Межі
 

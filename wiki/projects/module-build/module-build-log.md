@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-10-13
 sources:
+  - raw/projects/penpot-ai/2026-10-13-restore-ordering-implementation.md
   - raw/notes/2026-10-13-module-build-restore-ordering.md
   - raw/projects/penpot-ai/2026-10-13-merge-checkpoints-implementation.md
   - raw/notes/2026-10-13-module-build-merge-checkpoints.md
@@ -80,6 +81,15 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-13] Backup + restore ordering — реалізовано
+
+Code `aa5a522`, wiki-план `bb5e15a`: backup/apply/flush у тій самій per-file черзі, access rechecks,
+backup failure без apply, save failure з 202 і safe retry; [[module-build-executable-architecture]].
+Стару HTTP/PG гонку відтворено на `4aa3edb`. Чиста копія: 426 тестів / 48 файлів + 31 access/History +
+3 persistence PG, browser/type/arch/docs; 11 features, ті самі 2 exceptions. Докази:
+`raw/projects/penpot-ai/2026-10-13-restore-ordering-implementation.md`. Не cross-store/distributed atomicity.
+Далі — вимірювання workload перед resource limits; conflict policy/NFR відкриті. Без push/deploy/live tests.
 
 ## [2026-10-13] Backup + restore ordering — план до коду
 

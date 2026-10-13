@@ -4,6 +4,7 @@ title: "Me"
 created: 2026-07-26
 updated: 2026-10-13
 sources:
+  - raw/projects/penpot-ai/2026-10-13-restore-ordering-implementation.md
   - raw/notes/2026-10-13-module-build-restore-ordering.md
   - raw/projects/penpot-ai/2026-10-13-merge-checkpoints-implementation.md
   - raw/notes/2026-10-13-module-build-merge-checkpoints.md
@@ -36,12 +37,13 @@ tags: []
 
 ## Зараз (2026-10-13)
 
-У роботі MB-RESTORE-003: backup+restore в одній per-file черзі з перевіркою доступу після очікування;
-[[module-build-executable-architecture]]. План записано до коду; offline conflict policy не змінюється.
+Реалізовано MB-RESTORE-003 (`aa5a522`): backup+restore в одній per-file черзі, повторний доступ після
+очікування; [[module-build-executable-architecture]]. Чиста копія: 426 тестів + 34 PG, browser/type/arch/docs.
+Далі — вимірювання великих документів/конкурентних клієнтів; conflict policy й production NFR — [[waiting]].
 
 Реалізовано MB-RECOVERY-001 (`4aa3edb`): контрольні версії перед прийняттям офлайн-змін;
 [[module-build-executable-architecture]]. Чиста копія: 422 тести + 29 PG, browser/type/arch/docs.
-Далі — цілісність backup+restore; правила offline-конфліктів ще очікують рішення у [[waiting]].
+Backup+restore ordering додано наступним зрізом вище; правила offline-конфліктів ще очікують рішення у [[waiting]].
 
 MB-RESTORE-002 реалізовано (`b1a366c`): захист Undo після offline/restore, [[module-build-executable-architecture]].
 Чиста копія: 415 тестів + 26 PG, browser/type/arch/docs. Checkpoints додано наступним зрізом вище; conflict policy відкрита.

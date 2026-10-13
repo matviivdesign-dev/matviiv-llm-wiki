@@ -1476,3 +1476,9 @@ CI-команда додана, remote enforcement/push/deploy не викону
 
 Джерело `raw/notes/2026-10-13-module-build-restore-ordering.md`: MB-RESTORE-003 після «Давай далі», [[module-build-executable-architecture]].
 Оновлено [[me]], [[index]] і журнал. [[waiting]] переглянуто: conflict policy/NFR відкриті; нових міжпроєктних рішень чи тем немає.
+
+## [2026-10-13] ingest | module.build: backup + restore ordering реалізовано
+
+Джерело `raw/projects/penpot-ai/2026-10-13-restore-ordering-implementation.md`, code `aa5a522`, wiki-план `bb5e15a`. Чиста копія: 426 тестів + 31 access/History + 3 persistence PG, browser/type/arch/docs; стара гонка відтворена.
+Оновлено [[module-build-executable-architecture]], active-access, хаби/журнал, [[me]], [[index]], [[waiting]]. Conflict policy/NFR відкриті; далі вимірювання workload. Переглянуто decisions/themes: нових міжпроєктних рішень чи патернів немає.
+Без push/deploy/live tests; чужі зміни збережено, старі raw незмінні. Пошук оновлюється лише для matviiv-wiki.

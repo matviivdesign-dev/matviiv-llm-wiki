@@ -5,6 +5,7 @@ created: 2026-10-13
 updated: 2026-10-13
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-10-13-restore-ordering-implementation.md
   - raw/notes/2026-10-13-module-build-restore-ordering.md
   - raw/projects/penpot-ai/2026-10-13-merge-checkpoints-implementation.md
   - raw/notes/2026-10-13-module-build-merge-checkpoints.md
@@ -29,8 +30,9 @@ tags: [architecture, testing]
 ---
 # module.build-next — виконувана архітектура
 
-У роботі 2026-10-13: MB-RESTORE-003 — одна per-file операція для перевірки доступу, backup, restore
-та спроби збереження. План до коду: `raw/notes/2026-10-13-module-build-restore-ordering.md`.
+Реалізовано 2026-10-13: MB-RESTORE-003 (`aa5a522`), wiki-план `bb5e15a` до коду — одна per-file черга
+для backup, restore та спроби збереження, з повторною перевіркою доступу. Чиста копія: 426 тестів +
+31 access/History + 3 persistence PG, browser/type/arch/docs пройдені. 11 features, ті самі 2 exceptions.
 Це ordering проти конкурентних записів, не спільна ACID transaction PostgreSQL/Yjs чи conflict policy.
 
 Реалізовано 2026-10-13: MB-RECOVERY-001 (`4aa3edb`), wiki-план `881dae9` до коду — пара recovery-копій
@@ -80,7 +82,7 @@ static checks → runtime evidence → актуалізація моделі.
 | 1 | Current package graph, dependency-cruiser, exact baseline, локальна команда й CI | Реалізовано локально; remote required checks ще немає |
 | 2 | Пілот version restore: feature spec, real WS clients, reconnect, persistence seam | Реалізовано й перевірено; production durability не доведено |
 | 3 | Виділення schema та renderer-independent application capabilities | Schema `0372472`; shared apply `a7d23c4` — [[module-build-application-edits]]. Інші capabilities Editor ще в app |
-| 4 | Edit/agent/import/render flows, server auth, інші NFR та migrations | Safe batches, HTTP/new/active WS, чернетки, restore Undo й recovery copies реалізовано; інші flows/NFR/migrations лишаються |
+| 4 | Edit/agent/import/render flows, server auth, інші NFR та migrations | Safe batches, HTTP/new/active WS, чернетки, restore Undo, recovery copies і backup/restore ordering реалізовано; інші flows/NFR/migrations лишаються |
 | 5 | Відтворюваний WASM/DB release, backups, remote required checks | Окрема operational перевірка |
 
 ## Обмеження, які обов'язково враховуємо
@@ -108,14 +110,22 @@ static checks → runtime evidence → актуалізація моделі.
 
 ## Результат
 
-Поточне доповнення `4aa3edb`: атомарний DB commit копій server-before/prepared-result до native apply;
+Поточне доповнення `aa5a522`: точна копія стану перед кожним restore, без проміжної чужої правки;
+повторний доступ після черги й backup. Backup failure не застосовує restore; save failure після apply
+лишає 202 і retry поточного стану. Реальний HTTP/PG тест відтворив стару гонку на `4aa3edb` і пройшов
+на виправленні. Докази: `raw/projects/penpot-ai/2026-10-13-restore-ordering-implementation.md`.
+Single-process, без rollback довільного apply error; вже передані дані не відкликаються. Наступний
+безпечний технічний зріз — відтворювані вимірювання великих документів/конкурентних клієнтів перед
+вибором resource limits. Production workload/SLO й offline conflict policy — [[waiting]].
+
+Попереднє доповнення `4aa3edb`: атомарний DB commit копій server-before/prepared-result до native apply;
 per-file черга incoming/direct writes і повторна перевірка доступу. History дозволяє перегляд, restore,
 збереження з назвою; live refresh захищений від запізнілих HTTP-відповідей. Невдале копіювання не приймає
 зміну й не стирає локальну чернетку. Звичайні online edits і no-op reconnect не створюють копій.
 Докази: `raw/projects/penpot-ai/2026-10-13-merge-checkpoints-implementation.md`.
 Одна пара — один initial-sync пакет; повтори можуть дублювати пари. Чинні 7 днів / 50 system entries,
-не permanent backup. Черга single-process; повний backup+restore ще не атомарний. Це наступний технічний
-зріз; conflict policy й production NFR — [[waiting]], цим кроком не обрані.
+не permanent backup. Черга single-process; backup/restore ordering додано в `aa5a522` вище,
+але cross-store rollback не обіцяється. Conflict policy й production NFR — [[waiting]], цими кроками не обрані.
 
 Попереднє доповнення `b1a366c`: revision у Yjs зберігається разом із restore; model/editor перевіряють її
 перед Undo/Redo/cancel/новими кроками й очищують старі side histories та pending renderer work. Звичайний
