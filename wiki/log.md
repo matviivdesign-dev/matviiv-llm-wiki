@@ -1360,3 +1360,10 @@ Meshy → моделювання; рішення немає), [[module-build-3d-
 Джерело `raw/projects/penpot-ai/2026-10-13-executable-architecture-pilot.md`; code `41dcce7`, 342 тести й локальні checks пройдені.
 Оновлено [[module-build-executable-architecture]], рішення, хаби, [[module-build-log]], [[me]], [[index]]; [[waiting]] переглянуто — offline/NFR питання ще відкриті.
 Sync без durable save відтворено тестом, не виправлено; schema/application і production evidence лишаються наступними зрізами.
+
+## [2026-10-13] ingest | module.build-next: власна повернута рамка групи, зміна пароля — етап 2 закрито
+
+Джерело `raw/projects/penpot-ai/2026-10-13-group-frame-password-port.md` (коміти `b0e5476`, `af7071f`). Оновлено
+[[module-build-next]], [[module-build-rewrite-plan]] (етап 2 закрито; пункт 7 етапу 2 позначено зробленим у пункті 6 етапу 5),
+[[module-build-log]], хаб [[module-build]] (наступний крок — пункт 8 етапу 4), [[waiting]] (slides-speed, перевірка й 5
+хвилин сесій), [[me]]. Нових рішень і тем немає; закомічено на спільну гілку `ingest/module-build-executable-architecture`.
