@@ -1592,3 +1592,9 @@ Production cache не вмикаємо, shadow Y.Doc не додаємо; без
 «продовжуй» у `raw/notes/2026-10-14-module-build-ws-retry.md`: shadow reuse на фактичному WS failure/retry, active peer, зміни, natural unload, expiry; без production activation чи timing висновків.
 Оновлено [[module-build-executable-architecture]], [[module-build-log]], [[me]], [[index]]. Waiting/decisions/themes не мають нового продуктового рішення; NFR/global budget лишаються відкритими.
 Зберігаємо всі recovery/auth/queue гарантії й сторонні edits; без push/deploy/live DB/старого module.build.
+
+## [2026-10-14] ingest | module.build-next: real-WS retry opportunity
+
+`raw/projects/penpot-ai/2026-10-14-checkpoint-retry-implementation.md` і report/context/failure JSON: код `1e6c25e` після плану `55d4423`, 508 тестів на чистій копії, type/arch/docs, 36 WS сценаріїв.
+6/6 shadow hits для незмінного документа з peer; edits/unload/expiry без hits, denial без writer. Census ізоляція V8 не доводить default-runtime lifecycle; не speedup, PG/browser не повторювали, кеш вимкнений; далі Workspace rapid Retry.
+Оновлено [[module-build-executable-architecture]], хаби/журнал, [[me]], [[waiting]], [[index]]; decisions/themes переглянуто без нового міжпроєктного рішення. Старі raw та сторонні edits збережено; без push/deploy/live DB, пошук лише matviiv-wiki.

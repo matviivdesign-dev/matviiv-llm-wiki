@@ -1,0 +1,504 @@
+{
+  "note": "Development failures before synchronous census compilation; not accepted measurement results. Original report objects retained below.",
+  "reports": [
+    {
+      "sourcePath": "/tmp/module-build-prepared-reuse-y8ih5p/report.json",
+      "report": {
+        "schemaVersion": 1,
+        "feature": "MB-WORKLOAD-003",
+        "measurementMethod": "prepared-reuse-v1",
+        "productionEnabled": false,
+        "startedAt": "2026-10-13T22:28:16.782Z",
+        "options": {
+          "profile": "quick",
+          "repeats": 2
+        },
+        "bounds": {
+          "maxBytes": 8388608,
+          "ttlMs": 30000
+        },
+        "revision": "fffd7e3a14842623959a201edb56b3951aab925f",
+        "workingTree": "dirty",
+        "environment": {
+          "node": "v22.22.3",
+          "os": "darwin",
+          "release": "25.6.0",
+          "arch": "arm64",
+          "cpu": "Apple M2 Max",
+          "yjs": "13.6.33"
+        },
+        "limits": [
+          "Preparation + no-I/O writer stub only, not WS reconnect, actual storage, access checks, browser, WAN or production acceleration.",
+          "Fresh child per A/B pair; alternating order, one excluded same-mode warmup per variant, explicit GC before each measured attempt. Synthetic simple rectangle history.",
+          "Retry includes an excluded failed attempt on both sides. Measured writer fails again. No cached persistence receipt or skipped writer; this is a best-case identical retry opportunity, not observed frequency.",
+          "Changing measures five successive successful preparation calls, applying each edit between calls; no retry hit is expected. Report per-pair means, not independent five-sample confidence.",
+          "8 MiB retained encoded payload cap per single-entry instance and fixed 30 s TTL are experimental, not total heap/RSS/peak-work caps or approved product limits.",
+          "Twenty separate lifecycle cycles use experimental Node queryObjects after GC. Counts/heap observations and unit tests do not prove production lifecycle safety.",
+          "1536 MiB old-space, 180-second child deadline, PATH-only child environment. No credentials, live data, server or DB opened. Counts/min/median/max only; no SLO."
+        ],
+        "status": "failed",
+        "error": "Command failed: /Users/bogdanmatviiv/Library/Application Support/Herd/config/nvm/versions/node/v22.22.3/bin/node --expose-gc --max-old-space-size=1536 /Users/bogdanmatviiv/module.build-next/scripts/workload/checkpoint-reuse.ts --census\n(node:69940) ExperimentalWarning: v8.queryObjects() is an experimental feature and might change at any time\n(Use `node --trace-warnings ...` to show where the warning was created)\nExpected values to be strictly equal:\n\n1 !== 0\n\n",
+        "cases": [
+          {
+            "nodes": 1000,
+            "samples": [
+              {
+                "childPid": 69684,
+                "fixtureSha256": "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+                "nodes": 1000,
+                "order": [
+                  "baseline",
+                  "candidate"
+                ],
+                "correctness": "passed",
+                "cold": {
+                  "baseline": {
+                    "timingsMs": [
+                      51.37020800000005
+                    ],
+                    "writerCalls": 1,
+                    "hashes": [
+                      [
+                        "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+                        "3689940f80e26c48746fc9359612bbe42c832e3596c9e99fc2678e5078488d7c"
+                      ]
+                    ],
+                    "cache": {
+                      "entries": 0,
+                      "retainedBytes": 0,
+                      "hits": 0,
+                      "misses": 0,
+                      "noops": 0,
+                      "bypasses": 0,
+                      "evictions": 0
+                    }
+                  },
+                  "candidate": {
+                    "timingsMs": [
+                      47.07950000000005
+                    ],
+                    "writerCalls": 1,
+                    "hashes": [
+                      [
+                        "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+                        "3689940f80e26c48746fc9359612bbe42c832e3596c9e99fc2678e5078488d7c"
+                      ]
+                    ],
+                    "cache": {
+                      "entries": 1,
+                      "retainedBytes": 499068,
+                      "hits": 0,
+                      "misses": 1,
+                      "noops": 0,
+                      "bypasses": 0,
+                      "evictions": 0
+                    }
+                  }
+                },
+                "retry": {
+                  "baseline": {
+                    "timingsMs": [
+                      26.48029200000019
+                    ],
+                    "writerCalls": 1,
+                    "hashes": [
+                      [
+                        "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+                        "3689940f80e26c48746fc9359612bbe42c832e3596c9e99fc2678e5078488d7c"
+                      ]
+                    ],
+                    "cache": {
+                      "entries": 0,
+                      "retainedBytes": 0,
+                      "hits": 0,
+                      "misses": 0,
+                      "noops": 0,
+                      "bypasses": 0,
+                      "evictions": 0
+                    }
+                  },
+                  "candidate": {
+                    "timingsMs": [
+                      19.399790999999823
+                    ],
+                    "writerCalls": 1,
+                    "hashes": [
+                      [
+                        "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+                        "3689940f80e26c48746fc9359612bbe42c832e3596c9e99fc2678e5078488d7c"
+                      ]
+                    ],
+                    "cache": {
+                      "entries": 1,
+                      "retainedBytes": 499068,
+                      "hits": 1,
+                      "misses": 1,
+                      "noops": 0,
+                      "bypasses": 0,
+                      "evictions": 0
+                    }
+                  }
+                },
+                "changing": {
+                  "baseline": {
+                    "timingsMs": [
+                      48.06074999999964,
+                      72.95654100000002,
+                      49.02287500000011,
+                      60.776582999999846,
+                      33.52812500000073
+                    ],
+                    "writerCalls": 5,
+                    "hashes": [
+                      [
+                        "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+                        "3689940f80e26c48746fc9359612bbe42c832e3596c9e99fc2678e5078488d7c"
+                      ],
+                      [
+                        "3689940f80e26c48746fc9359612bbe42c832e3596c9e99fc2678e5078488d7c",
+                        "ed2f707e376d577ac8b21e9945a286014e38b7036cd0d7a7b8992c53fb22bde5"
+                      ],
+                      [
+                        "ed2f707e376d577ac8b21e9945a286014e38b7036cd0d7a7b8992c53fb22bde5",
+                        "f8de162a4166758d4077dce9334be20962570f1f8428e2b4b4b035843859b9b9"
+                      ],
+                      [
+                        "f8de162a4166758d4077dce9334be20962570f1f8428e2b4b4b035843859b9b9",
+                        "354543e2c173bf0bd2f0f1b4e9ff0556ecd18a9bda4e5a24bae1c26b6cf9a6f2"
+                      ],
+                      [
+                        "354543e2c173bf0bd2f0f1b4e9ff0556ecd18a9bda4e5a24bae1c26b6cf9a6f2",
+                        "490232361e4d03de41b60a642247cdc3447247dec4fe7095eb88796c02b2074a"
+                      ]
+                    ],
+                    "cache": {
+                      "entries": 0,
+                      "retainedBytes": 0,
+                      "hits": 0,
+                      "misses": 0,
+                      "noops": 0,
+                      "bypasses": 0,
+                      "evictions": 0
+                    }
+                  },
+                  "candidate": {
+                    "timingsMs": [
+                      33.53829200000018,
+                      30.726707999999235,
+                      34.10883300000023,
+                      29.24766600000021,
+                      42.66724999999951
+                    ],
+                    "writerCalls": 5,
+                    "hashes": [
+                      [
+                        "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+                        "3689940f80e26c48746fc9359612bbe42c832e3596c9e99fc2678e5078488d7c"
+                      ],
+                      [
+                        "3689940f80e26c48746fc9359612bbe42c832e3596c9e99fc2678e5078488d7c",
+                        "ed2f707e376d577ac8b21e9945a286014e38b7036cd0d7a7b8992c53fb22bde5"
+                      ],
+                      [
+                        "ed2f707e376d577ac8b21e9945a286014e38b7036cd0d7a7b8992c53fb22bde5",
+                        "f8de162a4166758d4077dce9334be20962570f1f8428e2b4b4b035843859b9b9"
+                      ],
+                      [
+                        "f8de162a4166758d4077dce9334be20962570f1f8428e2b4b4b035843859b9b9",
+                        "354543e2c173bf0bd2f0f1b4e9ff0556ecd18a9bda4e5a24bae1c26b6cf9a6f2"
+                      ],
+                      [
+                        "354543e2c173bf0bd2f0f1b4e9ff0556ecd18a9bda4e5a24bae1c26b6cf9a6f2",
+                        "490232361e4d03de41b60a642247cdc3447247dec4fe7095eb88796c02b2074a"
+                      ]
+                    ],
+                    "cache": {
+                      "entries": 0,
+                      "retainedBytes": 0,
+                      "hits": 0,
+                      "misses": 5,
+                      "noops": 0,
+                      "bypasses": 0,
+                      "evictions": 5
+                    }
+                  }
+                }
+              },
+              {
+                "childPid": 69888,
+                "fixtureSha256": "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+                "nodes": 1000,
+                "order": [
+                  "candidate",
+                  "baseline"
+                ],
+                "correctness": "passed",
+                "cold": {
+                  "candidate": {
+                    "timingsMs": [
+                      26.397875
+                    ],
+                    "writerCalls": 1,
+                    "hashes": [
+                      [
+                        "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+                        "3689940f80e26c48746fc9359612bbe42c832e3596c9e99fc2678e5078488d7c"
+                      ]
+                    ],
+                    "cache": {
+                      "entries": 1,
+                      "retainedBytes": 499068,
+                      "hits": 0,
+                      "misses": 1,
+                      "noops": 0,
+                      "bypasses": 0,
+                      "evictions": 0
+                    }
+                  },
+                  "baseline": {
+                    "timingsMs": [
+                      35.046790999999985
+                    ],
+                    "writerCalls": 1,
+                    "hashes": [
+                      [
+                        "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+                        "3689940f80e26c48746fc9359612bbe42c832e3596c9e99fc2678e5078488d7c"
+                      ]
+                    ],
+                    "cache": {
+                      "entries": 0,
+                      "retainedBytes": 0,
+                      "hits": 0,
+                      "misses": 0,
+                      "noops": 0,
+                      "bypasses": 0,
+                      "evictions": 0
+                    }
+                  }
+                },
+                "retry": {
+                  "candidate": {
+                    "timingsMs": [
+                      14.544083
+                    ],
+                    "writerCalls": 1,
+                    "hashes": [
+                      [
+                        "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+                        "3689940f80e26c48746fc9359612bbe42c832e3596c9e99fc2678e5078488d7c"
+                      ]
+                    ],
+                    "cache": {
+                      "entries": 1,
+                      "retainedBytes": 499068,
+                      "hits": 1,
+                      "misses": 1,
+                      "noops": 0,
+                      "bypasses": 0,
+                      "evictions": 0
+                    }
+                  },
+                  "baseline": {
+                    "timingsMs": [
+                      34.05774999999994
+                    ],
+                    "writerCalls": 1,
+                    "hashes": [
+                      [
+                        "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+                        "3689940f80e26c48746fc9359612bbe42c832e3596c9e99fc2678e5078488d7c"
+                      ]
+                    ],
+                    "cache": {
+                      "entries": 0,
+                      "retainedBytes": 0,
+                      "hits": 0,
+                      "misses": 0,
+                      "noops": 0,
+                      "bypasses": 0,
+                      "evictions": 0
+                    }
+                  }
+                },
+                "changing": {
+                  "candidate": {
+                    "timingsMs": [
+                      30.0876659999999,
+                      44.91350000000011,
+                      32.93691600000011,
+                      28.94362500000034,
+                      48.002500000000055
+                    ],
+                    "writerCalls": 5,
+                    "hashes": [
+                      [
+                        "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+                        "3689940f80e26c48746fc9359612bbe42c832e3596c9e99fc2678e5078488d7c"
+                      ],
+                      [
+                        "3689940f80e26c48746fc9359612bbe42c832e3596c9e99fc2678e5078488d7c",
+                        "ed2f707e376d577ac8b21e9945a286014e38b7036cd0d7a7b8992c53fb22bde5"
+                      ],
+                      [
+                        "ed2f707e376d577ac8b21e9945a286014e38b7036cd0d7a7b8992c53fb22bde5",
+                        "f8de162a4166758d4077dce9334be20962570f1f8428e2b4b4b035843859b9b9"
+                      ],
+                      [
+                        "f8de162a4166758d4077dce9334be20962570f1f8428e2b4b4b035843859b9b9",
+                        "354543e2c173bf0bd2f0f1b4e9ff0556ecd18a9bda4e5a24bae1c26b6cf9a6f2"
+                      ],
+                      [
+                        "354543e2c173bf0bd2f0f1b4e9ff0556ecd18a9bda4e5a24bae1c26b6cf9a6f2",
+                        "490232361e4d03de41b60a642247cdc3447247dec4fe7095eb88796c02b2074a"
+                      ]
+                    ],
+                    "cache": {
+                      "entries": 0,
+                      "retainedBytes": 0,
+                      "hits": 0,
+                      "misses": 5,
+                      "noops": 0,
+                      "bypasses": 0,
+                      "evictions": 5
+                    }
+                  },
+                  "baseline": {
+                    "timingsMs": [
+                      56.27912500000002,
+                      24.830249999999978,
+                      26.83212500000036,
+                      25.409958000000188,
+                      27.20337500000005
+                    ],
+                    "writerCalls": 5,
+                    "hashes": [
+                      [
+                        "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+                        "3689940f80e26c48746fc9359612bbe42c832e3596c9e99fc2678e5078488d7c"
+                      ],
+                      [
+                        "3689940f80e26c48746fc9359612bbe42c832e3596c9e99fc2678e5078488d7c",
+                        "ed2f707e376d577ac8b21e9945a286014e38b7036cd0d7a7b8992c53fb22bde5"
+                      ],
+                      [
+                        "ed2f707e376d577ac8b21e9945a286014e38b7036cd0d7a7b8992c53fb22bde5",
+                        "f8de162a4166758d4077dce9334be20962570f1f8428e2b4b4b035843859b9b9"
+                      ],
+                      [
+                        "f8de162a4166758d4077dce9334be20962570f1f8428e2b4b4b035843859b9b9",
+                        "354543e2c173bf0bd2f0f1b4e9ff0556ecd18a9bda4e5a24bae1c26b6cf9a6f2"
+                      ],
+                      [
+                        "354543e2c173bf0bd2f0f1b4e9ff0556ecd18a9bda4e5a24bae1c26b6cf9a6f2",
+                        "490232361e4d03de41b60a642247cdc3447247dec4fe7095eb88796c02b2074a"
+                      ]
+                    ],
+                    "cache": {
+                      "entries": 0,
+                      "retainedBytes": 0,
+                      "hits": 0,
+                      "misses": 0,
+                      "noops": 0,
+                      "bypasses": 0,
+                      "evictions": 0
+                    }
+                  }
+                }
+              }
+            ],
+            "summary": {
+              "cold": {
+                "baseline": {
+                  "count": 2,
+                  "min": 35.046790999999985,
+                  "median": 43.208499500000016,
+                  "max": 51.37020800000005
+                },
+                "candidate": {
+                  "count": 2,
+                  "min": 26.397875,
+                  "median": 36.738687500000026,
+                  "max": 47.07950000000005
+                }
+              },
+              "retry": {
+                "baseline": {
+                  "count": 2,
+                  "min": 26.48029200000019,
+                  "median": 30.269021000000066,
+                  "max": 34.05774999999994
+                },
+                "candidate": {
+                  "count": 2,
+                  "min": 14.544083,
+                  "median": 16.97193699999991,
+                  "max": 19.399790999999823
+                }
+              },
+              "changing": {
+                "baseline": {
+                  "count": 2,
+                  "min": 32.11096660000012,
+                  "median": 42.48997070000009,
+                  "max": 52.86897480000007
+                },
+                "candidate": {
+                  "count": 2,
+                  "min": 34.057749799999876,
+                  "median": 35.51729559999999,
+                  "max": 36.976841400000104
+                }
+              }
+            }
+          }
+        ],
+        "finishedAt": "2026-10-13T22:28:24.915Z"
+      }
+    },
+    {
+      "sourcePath": "/tmp/module-build-ws-retry-19CKNS/report.json",
+      "report": {
+        "feature": "MB-WORKLOAD-003",
+        "method": "ws-retry-shadow-v1",
+        "schemaVersion": 1,
+        "productionEnabled": false,
+        "options": {
+          "profile": "quick",
+          "repeats": 2
+        },
+        "startedAt": "2026-10-13T22:30:11.649Z",
+        "revision": "fffd7e3a14842623959a201edb56b3951aab925f",
+        "workingTree": "dirty",
+        "environment": {
+          "node": "v22.22.3",
+          "os": "darwin",
+          "release": "25.6.0",
+          "arch": "arm64",
+          "cpu": "Apple M2 Max",
+          "yjs": "13.6.33",
+          "hocuspocus": "4.7.0"
+        },
+        "limits": [
+          "Actual production WS composition/normalization with loopback providers, synthetic authorization and memory storage. Shadow memo observes each real writer entry; it never replaces or skips the original preparation/writer.",
+          "Duplicated shadow preparation/hash checks perturb time and allocation. Timestamps describe event order/delay only, not reconnect performance, acceleration, CPU attribution or SLO.",
+          "Six controlled cases per fresh bounded child, no excluded warmup: kept peer, peer edit, draft edit, natural last-client unload/reload, expiry delay, denied retry. No forced unload, document pin or invented production hit rate.",
+          "Same retained client Y.Doc and explicit detach/re-attach; not the actual React Workspace, HTTP preflight, IndexedDB or browser. Denial uses a synthetic current-access callback, not real sessions/PostgreSQL.",
+          "Shadow memo uses the existing 8 MiB per-instance payload cap and 30 s TTL, shortened to 100 ms only for the expiry case with at least 130 ms deliberate delay. No approved production limits/global budget.",
+          "Inputs are recorded as document IDs and SHA-256 hashes; actual shadow-vs-production snapshots are compared byte-for-byte. Identical inputs and retained cache availability are distinct observations.",
+          "Tracked Server/Y.Doc/provider/socket counts after GC must return to the fresh child baseline after each case. Experimental Node queryObjects and bounded cycles do not establish universal memory/lifecycle safety.",
+          "PATH-only child environment, 1536 MiB old-space, 180 s deadline; 10000 ms scenario waits, 16 writer records/256 transaction events. No live data, .env, external services, DB or renderer artifacts."
+        ],
+        "status": "failed",
+        "error": "Command failed: /Users/bogdanmatviiv/Library/Application Support/Herd/config/nvm/versions/node/v22.22.3/bin/node --expose-gc --max-old-space-size=1536 /Users/bogdanmatviiv/module.build-next/scripts/workload/checkpoint-retry.ts --child 1000\n(node:72564) ExperimentalWarning: v8.queryObjects() is an experimental feature and might change at any time\n(Use `node --trace-warnings ...` to show where the warning was created)\n[beforeSync] Recovery checkpoint failed\nclosing connection ce7a4c87-d61c-4cdb-bc6e-b717c5335ac1 (while handling retry) because of exception Error: Recovery checkpoint failed\n    at Object.beforeSync (file:///Users/bogdanmatviiv/module.build-next/packages/server/src/collaboration.ts:58:29)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async MessageReceiver.readSyncMessage (file:///Users/bogdanmatviiv/module.build-next/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:251:19)\n    at async MessageReceiver.apply (file:///Users/bogdanmatviiv/module.build-next/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:190:5)\n    at async Connection.processMessages (file:///Users/bogdanmatviiv/module.build-next/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:460:6) {\n  code: 4408,\n  reason: 'mb:checkpoint-failed'\n}\n[beforeSync] Recovery checkpoint failed\nclosing connection ccabcef7-0a3b-417e-91bb-841534c86e2f (while handling retry) because of exception Error: Recovery checkpoint failed\n    at Object.beforeSync (file:///Users/bogdanmatviiv/module.build-next/packages/server/src/collaboration.ts:58:29)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async MessageReceiver.readSyncMessage (file:///Users/bogdanmatviiv/module.build-next/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:251:19)\n    at async MessageReceiver.apply (file:///Users/bogdanmatviiv/module.build-next/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:190:5)\n    at async Connection.processMessages (file:///Users/bogdanmatviiv/module.build-next/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:460:6) {\n  code: 4408,\n  reason: 'mb:checkpoint-failed'\n}\n[beforeSync] Recovery checkpoint failed\nclosing connection 88874114-ec72-4f84-a58f-9ff8f9ef150a (while handling retry) because of exception Error: Recovery checkpoint failed\n    at Object.beforeSync (file:///Users/bogdanmatviiv/module.build-next/packages/server/src/collaboration.ts:58:29)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async MessageReceiver.readSyncMessage (file:///Users/bogdanmatviiv/module.build-next/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:251:19)\n    at async MessageReceiver.apply (file:///Users/bogdanmatviiv/module.build-next/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:190:5)\n    at async Connection.processMessages (file:///Users/bogdanmatviiv/module.build-next/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:460:6) {\n  code: 4408,\n  reason: 'mb:checkpoint-failed'\n}\nTracked objects retained after client-edit: {\"baseline\":{\"servers\":0,\"documents\":1,\"providers\":0,\"sockets\":0},\"after\":{\"servers\":1,\"documents\":3,\"providers\":2,\"sockets\":2}}\n",
+        "cases": [
+          {
+            "nodes": 1000,
+            "samples": []
+          }
+        ],
+        "finishedAt": "2026-10-13T22:30:16.912Z"
+      }
+    }
+  ]
+}

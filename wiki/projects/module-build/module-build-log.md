@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-10-14
 sources:
+  - raw/projects/penpot-ai/2026-10-14-checkpoint-retry-implementation.md
   - raw/notes/2026-10-14-module-build-ws-retry.md
   - raw/projects/penpot-ai/2026-10-14-checkpoint-reuse-implementation.md
   - raw/notes/2026-10-14-module-build-checkpoint-reuse.md
@@ -96,6 +97,14 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-14] Real-WS retry — можливість підтверджено, кеш не ввімкнено
+
+Wiki-план `55d4423`, код `1e6c25e`: 15 нових тестів, 508 на чистій копії, type/arch/docs; 36 WS сценаріїв.
+6/6 hits при незмінному документі з peer; edits/unload/expiry без hits, denied retry без writer.
+Census із synchronous V8 compilation; попередні failures збережено, default-runtime lifecycle не доведено.
+Це не speedup чи PG/browser evidence. Далі — Workspace rapid Retry; production cache лишається вимкненим.
+[[module-build-executable-architecture]], `raw/projects/penpot-ai/2026-10-14-checkpoint-retry-implementation.md`.
 
 ## [2026-10-14] Real-WS retry — план до коду
 

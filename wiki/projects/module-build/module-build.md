@@ -5,6 +5,7 @@ created: 2026-10-03
 updated: 2026-10-14
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-10-14-checkpoint-retry-implementation.md
   - raw/projects/penpot-ai/2026-10-14-checkpoint-reuse-implementation.md
   - raw/projects/penpot-ai/2026-10-14-materialization-investigation.md
   - raw/projects/penpot-ai/2026-10-14-checkpoint-preparation-experiment.md
@@ -244,7 +245,9 @@ retry; 356 тестів + 2 PostgreSQL-тести й ізольований brow
 Workload baseline `d17d12a`; retention виправлено `d6ef1c2`, one-server churn перевірено `9c8df30`.
 Оновлення 2026-10-14: reconnect profiling `2af579f` завершено; batching і binary merge/normalization
 кандидати відхилено. `4a01a27` + `9eb9635` додали 17 recovery tests. `fffd7e3` додав diagnostic reuse,
-26 тестів і cold/retry/changing заміри. Далі — реальний WS retry/unload, не ввімкнення production cache.
+26 тестів і cold/retry/changing заміри. WS retry/unload завершено `1e6c25e`: 508 тестів на чистій копії,
+36 сценаріїв; hits лише для незмінного документа, який тримає peer. Production cache вимкнений.
+Далі — Workspace rapid Retry і уточнення default-runtime lifecycle; це не виміряний reconnect speedup.
 Offline conflict policy й NFR — [[waiting]];
 [[module-build-executable-architecture]]. Продуктовий трек збережено нижче;
 паралельні зміни Sitemap не належать до архітектурного коміту.

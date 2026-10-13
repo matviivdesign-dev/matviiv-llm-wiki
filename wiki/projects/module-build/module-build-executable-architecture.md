@@ -5,6 +5,10 @@ created: 2026-10-13
 updated: 2026-10-14
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-10-14-checkpoint-retry-implementation.md
+  - raw/projects/penpot-ai/2026-10-14-checkpoint-retry-report.json
+  - raw/projects/penpot-ai/2026-10-14-checkpoint-retry-context.json
+  - raw/projects/penpot-ai/2026-10-14-checkpoint-retry-census-failures.json
   - raw/notes/2026-10-14-module-build-ws-retry.md
   - raw/projects/penpot-ai/2026-10-14-checkpoint-reuse-implementation.md
   - raw/projects/penpot-ai/2026-10-14-checkpoint-reuse-report.json
@@ -59,10 +63,31 @@ tags: [architecture, testing]
 ---
 # module.build-next — виконувана архітектура
 
-У роботі 2026-10-14: real-WS retry diagnostic — active peer, зміни peer/draft, natural unload і expiry.
-Shadow memo порівнюється з фактичними production-prepared bytes, але не замінює writer чи runtime.
-Це перевірка можливості reuse, не timing benchmark; результату ще немає. План до коду:
-`raw/notes/2026-10-14-module-build-ws-retry.md`.
+Реалізовано 2026-10-14: real-WS retry diagnostic (`1e6c25e`, wiki-план `55d4423`), продовження MB-WORKLOAD-003.
+Чиста копія: **508 тестів**, type/arch/docs; 36 контрольних сценаріїв на 1k/10k фігур пройшли.
+Production cache вимкнений; production packages/lockfile незмінні. Докази й межі:
+`raw/projects/penpot-ai/2026-10-14-checkpoint-retry-implementation.md`, report/context/failure JSON.
+
+### Реальні WS retry: результат 2026-10-14
+
+| Умова повтору після невдалого checkpoint | Результат шести повторів |
+|---|---|
+| Інший клієнт тримає документ, змін немає | 6/6 shadow cache hits, усі writer повторно викликані |
+| Інший клієнт або локальна чернетка змінилися | 0 hits; актуальні bytes готуються заново |
+| Останній клієнт пішов, документ природно unload/reload | 0 hits; новий server Y.Doc, два load |
+| Минув тестовий TTL | 0 hits, навіть за однакових inputs |
+| На повторі немає доступу | Другий writer не викликаний, чернетка збережена |
+
+Усі 36 failed attempts не застосували offline edit; 30 дозволених retry отримали save receipt і збіглися
+з peers/memory store. Це synthetic auth/storage, **не PostgreSQL commits і не прискорення reconnect**:
+shadow memo дублює preparation. Реальна частота корисних retry невідома.
+
+Census у всіх 36 випадках повернувся до baseline, memo bytes — 0. Non-timing children ізолюють фонову
+компіляцію V8; попередні нестабільні counts і heap evidence збережені, очікувані counts не послаблено.
+Повний шлях одного default-runtime all-object failure не встановлений; production lifecycle не сертифіковано.
+Стенд чекає фізичного закриття socket перед retry: ранній connect може бути no-op. Це не UI fix.
+Далі — реальний Workspace rapid Retry, потім default-runtime lifecycle перед можливим кешем.
+PG/browser у цьому tooling-only зрізі не повторювали; global budget/NFR/conflict policy — [[waiting]].
 
 Реалізовано 2026-10-14: MB-WORKLOAD-003 (`fffd7e3`), після wiki-плану `0ac6e2c` — diagnostic-only
 прототип повторного використання готових recovery bytes. Чиста копія: 493 тести, type/arch/docs;
@@ -88,9 +113,9 @@ Shadow memo порівнюється з фактичними production-prepared
 26 нових тестів включають TTL/cap, pending/delete changes, already-open transaction, weak ownership,
 late writers, normalized GC history та регресію Buffer.slice. Не доказ усіх production memory гарантій.
 
-Далі — ізольований реальний WS retry: активний peer проти last-client unload, зміни між спробами й затримка.
-Після checkpoint failure клієнт від'єднується, тому той самий server Y.Doc/exact bytes не гарантовані.
-Частота корисних hits ще невідома. Production adoption потребує ownership/global budget, owned PG/access/browser
+Запланований тут WS retry виконано `1e6c25e` вище: opportunity є лише за відповідних незмінних inputs
+і збереженого entry; natural unload змінює identity. Production frequency досі невідома.
+Production adoption потребує ownership/global budget, owned PG/access/browser
 і lifecycle перевірок та NFR-рішення; у цьому tooling-only зрізі PG/browser не повторювали. [[waiting]].
 
 Результат 2026-10-14 після wiki-плану `b84f51f`: обидва materialization-кандидати відхилено.

@@ -4,6 +4,7 @@ title: "Me"
 created: 2026-07-26
 updated: 2026-10-14
 sources:
+  - raw/projects/penpot-ai/2026-10-14-checkpoint-retry-implementation.md
   - raw/notes/2026-10-14-module-build-ws-retry.md
   - raw/projects/penpot-ai/2026-10-14-checkpoint-reuse-implementation.md
   - raw/notes/2026-10-14-module-build-checkpoint-reuse.md
@@ -52,12 +53,13 @@ tags: []
 
 ## Зараз (2026-10-14)
 
-За «продовжуй» — у роботі ізольований real-WS retry/unload diagnostic: чи справді зберігається можливість
-reuse після checkpoint failure. План у [[module-build-executable-architecture]]; production cache не вмикаємо.
+Real-WS retry diagnostic завершено (`1e6c25e`): 508 тестів на чистій копії, 36 сценаріїв; 6/6 hits
+лише при незмінному документі, який тримає інший клієнт. Production cache вимкнений, speedup не виміряно.
+[[module-build-executable-architecture]]. Далі — Workspace rapid Retry; default-runtime lifecycle ще має межі доказів.
 
 MB-WORKLOAD-003 (`fffd7e3`): diagnostic-only bounded recovery-byte reuse; чиста копія 493 тести,
 type/arch/docs. Виграш лише для однакового failed retry, healthy changes без hits; production cache вимкнений.
-[[module-build-executable-architecture]]. Далі — реальний WS retry/unload, щоб перевірити наявність таких hits.
+[[module-build-executable-architecture]]. Запланований WS retry/unload виконано наступним зрізом вище.
 
 Materialization-дослідження завершено: binary merge нееквівалентний, merge + normalization повільніший
 у A/B. `9eb9635` додав лише 3 тести/AC8; чиста копія 467 тестів, type/arch/docs, runtime незмінний.
