@@ -2,7 +2,7 @@
 type: project
 title: "module.build — дослідження: open-source 3D-редактори як Spline (2026-10-07)"
 created: 2026-10-07
-updated: 2026-10-08
+updated: 2026-10-13
 status: active
 sources:
   - raw/projects/penpot-ai/2026-10-07-pen3d-research-plan-session.md
@@ -60,7 +60,7 @@ API і npm на 2026-10-07.
 
 | Варіант | Ціна | Обмеження |
 |---|---|---|
-| Tripo / Meshy API | ~$0.10–0.30 за модель | платно |
+| Tripo / Meshy API | ~$0.10–0.30 за модель; Meshy Image to 3D з текстурою — 30 кредитів (Meshy-6) або 15 (старіші), retexture 10 (прайс API, 2026-10-13) | платно; комерція — на платних планах; див. [[2026-10-13-raspberry-3d-for-module-build]] |
 | Rodin API | від ~$0.50 | дорожче |
 | Hunyuan3D 2.1 у ComfyUI | безкоштовно | ліцензія виключає ЄС, Велику Британію, Південну Корею; на Mac через MPS повільно |
 | TRELLIS.2 | безкоштовно, MIT | Linux і NVIDIA від 24 ГБ; текстури через nvdiffrast (NVIDIA, комерція — окремий дозвіл) |

@@ -1239,3 +1239,10 @@ Animate), [[waiting]] (нове питання про живе 3D у Present і 
 (стан, таблиця e2e, числа, «чого немає»), [[module-build-rewrite-plan]] (етап 4: пункт 7 [~] — лишились Fonts, Icon / Ref
 Library), [[module-build-log]], хаб [[module-build]] (коміти `282f16d`, `d8038f0`, наступний крок — Fonts, Icon / Ref
 Library), [[waiting]] (перевірити Figma на машині Богдана, порт 9003), `me.md` (рядок проєкту).
+
+## [2026-10-13] capture | Після малини: який функціонал потрібен, чи створювати предмети самим, Meshy з фото
+
+Розмова записана як `raw/notes/2026-10-13-raspberry-3d-followup.md` (питання Богдана дослівно, суть відповідей). Доповнено
+[[2026-10-13-raspberry-3d-for-module-build]] (три нові розділи), [[waiting]] (запропонований порядок імпорт → світло/пост →
+Meshy → моделювання; рішення немає), [[module-build-3d-research]] (ціни Meshy з прайсу API), `index.md`. `me.md` без змін.
+
