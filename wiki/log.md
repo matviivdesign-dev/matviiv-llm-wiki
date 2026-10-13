@@ -1346,3 +1346,11 @@ Meshy → моделювання; рішення немає), [[module-build-3d-
 Дозвіл Богдана й усі уточнення записані у `raw/notes/2026-10-13-module-build-executable-architecture.md`.
 Створено [[module-build-executable-architecture]] та [[2026-10-13-executable-architecture]], оновлено хаби,
 [[module-build-log]], [[index]], [[me]], [[waiting]]. Код ще не змінювався; runtime результати не заявлені.
+
+## [2026-10-13] ingest | module.build-next: лінійки, напрямні, сітки дошок, піксельна сітка — незроблене з етапів 1–2
+
+Джерело `raw/projects/penpot-ai/2026-10-13-rulers-guides-grids-port.md` (коміти `bcddb3a`, `f97be79`). Оновлено
+[[module-build-next]], [[module-build-rewrite-plan]], [[module-build-log]], хаб [[module-build]], [[me]], [[waiting]] (перевірка й
+рішення про лінійки, питання про окремі checkout); нова тема [[parallel-claude-sessions]], [[index]]. Закомічено на гілку
+`ingest/module-build-executable-architecture` (спільний checkout), лише свої файли. qmd перестворено; сьомий контекст — `wiki/themes`
+(«Теми: наскрізні патерни, що проступають у кількох джерелах…»).

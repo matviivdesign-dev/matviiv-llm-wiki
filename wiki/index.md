@@ -111,7 +111,7 @@ _Порожньо._
 
 ## Themes
 
-_Порожньо._
+- [[parallel-claude-sessions]] — кілька сесій Claude паралельно над module.build в одних каталогах: аудит і будівництво, спільні checkout і правила
 
 ## Decisions
 
