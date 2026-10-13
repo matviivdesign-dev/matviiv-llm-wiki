@@ -4,6 +4,7 @@ title: "Me"
 created: 2026-07-26
 updated: 2026-10-14
 sources:
+  - raw/notes/2026-10-14-module-build-ws-retry.md
   - raw/projects/penpot-ai/2026-10-14-checkpoint-reuse-implementation.md
   - raw/notes/2026-10-14-module-build-checkpoint-reuse.md
   - raw/projects/penpot-ai/2026-10-14-materialization-investigation.md
@@ -50,6 +51,9 @@ tags: []
 питання до wiki — [[questions]]; збережені відповіді — `answers/`.
 
 ## Зараз (2026-10-14)
+
+За «продовжуй» — у роботі ізольований real-WS retry/unload diagnostic: чи справді зберігається можливість
+reuse після checkpoint failure. План у [[module-build-executable-architecture]]; production cache не вмикаємо.
 
 MB-WORKLOAD-003 (`fffd7e3`): diagnostic-only bounded recovery-byte reuse; чиста копія 493 тести,
 type/arch/docs. Виграш лише для однакового failed retry, healthy changes без hits; production cache вимкнений.

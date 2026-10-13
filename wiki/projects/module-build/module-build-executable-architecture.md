@@ -5,6 +5,7 @@ created: 2026-10-13
 updated: 2026-10-14
 status: active
 sources:
+  - raw/notes/2026-10-14-module-build-ws-retry.md
   - raw/projects/penpot-ai/2026-10-14-checkpoint-reuse-implementation.md
   - raw/projects/penpot-ai/2026-10-14-checkpoint-reuse-report.json
   - raw/projects/penpot-ai/2026-10-14-checkpoint-reuse-context.json
@@ -57,6 +58,11 @@ sources:
 tags: [architecture, testing]
 ---
 # module.build-next — виконувана архітектура
+
+У роботі 2026-10-14: real-WS retry diagnostic — active peer, зміни peer/draft, natural unload і expiry.
+Shadow memo порівнюється з фактичними production-prepared bytes, але не замінює writer чи runtime.
+Це перевірка можливості reuse, не timing benchmark; результату ще немає. План до коду:
+`raw/notes/2026-10-14-module-build-ws-retry.md`.
 
 Реалізовано 2026-10-14: MB-WORKLOAD-003 (`fffd7e3`), після wiki-плану `0ac6e2c` — diagnostic-only
 прототип повторного використання готових recovery bytes. Чиста копія: 493 тести, type/arch/docs;

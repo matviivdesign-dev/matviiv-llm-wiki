@@ -1586,3 +1586,9 @@ Production cache не вмикаємо, shadow Y.Doc не додаємо; без
 `raw/projects/penpot-ai/2026-10-14-checkpoint-reuse-implementation.md` + report/context JSON: wiki-план `0ac6e2c`, код `fffd7e3`, 493 тести на чистій копії, type/arch/docs; production cache вимкнений.
 10 clean A/B пар: виграш лише для identical failed retry, healthy changes без hits; 20 lifecycle cycles без залишкових Y.Docs/bytes. PG/browser не повторювали, packages/lockfile незмінні; далі real WS retry/unload.
 Оновлено [[module-build-executable-architecture]], хаби/журнал, [[me]], [[waiting]], [[index]]. Decisions/themes переглянуто, нових міжпроєктних правил немає; старі raw й сторонні edits збережено, без push/deploy/live DB; пошук лише matviiv-wiki.
+
+## [2026-10-14] capture | module.build-next: real-WS retry перед кодом
+
+«продовжуй» у `raw/notes/2026-10-14-module-build-ws-retry.md`: shadow reuse на фактичному WS failure/retry, active peer, зміни, natural unload, expiry; без production activation чи timing висновків.
+Оновлено [[module-build-executable-architecture]], [[module-build-log]], [[me]], [[index]]. Waiting/decisions/themes не мають нового продуктового рішення; NFR/global budget лишаються відкритими.
+Зберігаємо всі recovery/auth/queue гарантії й сторонні edits; без push/deploy/live DB/старого module.build.
