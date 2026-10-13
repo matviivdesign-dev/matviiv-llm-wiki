@@ -1314,3 +1314,9 @@ Meshy → моделювання; рішення немає), [[module-build-3d-
 За планом після стилів. Джерело `raw/projects/penpot-ai/2026-10-13-prototypes-viewer-port.md`; оновлено [[module-build-next]] (стан, числа, рядок e2e),
 [[module-build-rewrite-plan]] (пункт 4 закрито), [[module-build-log]], хаб [[module-build]] (коміт `eb5811e`, наступний
 крок — експорт), [[waiting]] (перевірити прототипи), `me.md`.
+
+## [2026-10-13] ingest | module.build-next: експорт і редагування зображень — пункт 5 етапу 5
+
+За планом після прототипів. Джерело `raw/projects/penpot-ai/2026-10-13-export-image-editing-port.md`; оновлено [[module-build-next]] (стан, числа, рядки e2e),
+[[module-build-rewrite-plan]] (пункт 5 закрито), [[module-build-log]], хаб [[module-build]] (коміт `39c1f78`, наступний
+крок — імпорт .penpot, коментарі, історія версій, пошук), [[waiting]], `me.md`.

@@ -46,6 +46,7 @@ sources:
   - raw/projects/penpot-ai/2026-10-13-variables-port.md
   - raw/projects/penpot-ai/2026-10-13-styles-assets-port.md
   - raw/projects/penpot-ai/2026-10-13-prototypes-viewer-port.md
+  - raw/projects/penpot-ai/2026-10-13-export-image-editing-port.md
 tags: []
 ---
 # module.build — журнал
@@ -53,6 +54,12 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-13] вечір: експорт і редагування зображень — пункт 5 етапу 5 закрито
+
+Після «продовжуй». Експорт: налаштування на шарах, секція Export, ⇧⌘E із zip, PNG / JPG / WebP і PDF рушієм, SVG з
+документа з контурами гліфів (`f82d2d0`). Редагування зображень: секція Image з обрізкою, сімома корекціями,
+Replace і Reset, неруйнівно (`39c1f78`). 5 unit + 31 e2e, регресія зелена. Джерело `raw/projects/penpot-ai/2026-10-13-export-image-editing-port.md`.
 
 ## [2026-10-13] день: прототипи і viewer — пункт 4 етапу 5 закрито
 
