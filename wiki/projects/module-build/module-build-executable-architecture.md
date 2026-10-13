@@ -5,6 +5,8 @@ created: 2026-10-13
 updated: 2026-10-14
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-10-14-materialization-investigation.md
+  - raw/projects/penpot-ai/2026-10-14-materialization-comparison-report.json
   - raw/notes/2026-10-14-module-build-checkpoint-materialization.md
   - raw/projects/penpot-ai/2026-10-14-checkpoint-preparation-experiment.md
   - raw/projects/penpot-ai/2026-10-14-checkpoint-comparison-report.json
@@ -52,10 +54,29 @@ tags: [architecture, testing]
 ---
 # module.build-next — виконувана архітектура
 
-План до коду 2026-10-14 за «далі»: перевірити binary merge без повної матеріалізації на конкретних
-normalization/safety контрприкладах, потім окремо merge + одна нормалізація. Приймати лише за незмінних
-гарантій і повторного clean A/B; кеші/нова CRDT-логіка поза зрізом. Результату ще немає;
-джерело `raw/notes/2026-10-14-module-build-checkpoint-materialization.md`.
+Результат 2026-10-14 після wiki-плану `b84f51f`: обидва materialization-кандидати відхилено.
+Binary merge не зберігає normalized representation; merge + normalization не прискорює reconnect.
+У `main` прийнято тільки 3 додаткові тести й RECOVERY-AC8 (`9eb9635`): видалений/програний у конфлікті
+вміст та відкладені видалення. Чиста копія: 467 тестів, type/arch/docs; 15 features, ті самі 2 exceptions.
+Runtime не змінено, PG/browser не повторювали для tests/spec/docs-only результату. Повні докази:
+`raw/projects/penpot-ai/2026-10-14-materialization-investigation.md`.
+
+### Materialization: перевірка двох альтернатив 2026-10-14
+
+У конкретному delete-only прикладі видимий JSON однаковий, але binary merge лишає старий payload:
+65 594 bytes проти 37 bytes normalized result. Це порушення нашого контракту, не поломка Yjs merge чи
+гарантія безпечного стирання: before-копія й History навмисно зберігають старі стани. Другий кандидат
+пройшов 467 тестів, але clean alternating A/B (по 5 пар, 30 samples + 30 excluded warmups) дав:
+
+| Фігури/клієнти | Baseline `4a01a27`, reconnect median ms | Merge + normalize `e07df25`, median ms | Повільніших пар |
+|---|---|---|---|
+| 1k/2 | 67,6 | 77,0 | 4/5 |
+| 10k/2 | 325,0 | 396,6 | 4/5 |
+| 10k/8 | 404,8 | 505,3 | 5/5 |
+
+Synthetic Node/loopback/memory store, не production SLO або пояснення історичної регресії. Raw samples,
+ranges, scripts і rejected patches збережено. Далі потрібен окремий дизайн повторного використання
+підготовленого стану з memory/lifecycle/invalidation перевірками та cold/warm workloads; кеш не реалізовано.
 
 Результат 2026-10-14 після wiki-плану `ef5d28c`: об'єднання двох scratch-транзакцій перевірено й
 відхилено — повторний A/B не підтвердив прискорення. У `main` прийнято лише 14 додаткових тестів
@@ -76,8 +97,8 @@ type/arch/docs; 192 modules, 718 edges, 15 features, ті самі 2 exceptions.
 
 Усі три медіани кандидата гірші, знаки парних різниць змішані: користь не доведено, не універсальний
 доказ уповільнення. Кандидат залишився лише в тимчасовій копії й raw patch, не в основному runtime.
-Мікропроби вказують на повне копіювання/матеріалізацію Y.Doc та кодування як наступний напрям;
-raw binary merge без доказу GC/pending-state/validation еквівалентності не замінює normalized snapshot.
+Повне копіювання/матеріалізацію досліджено наступним зрізом вище: raw binary merge нееквівалентний,
+а merge + normalization не дав виграшу. GC/pending-state/validation гарантії не послаблено.
 PG/browser не повторювали: фінальний зріз — лише tests/spec/docs, кандидат відхилений до цього gate.
 Synthetic Node/loopback з memory store не визначає production latency/SLO чи причину старої регресії.
 
@@ -101,8 +122,8 @@ GC уже накладається на інші інтервали; вклад�
 виключають verification/cleanup; невіднесений залишок показано окремо. No-op reconnect: 18,4 / 42,6 / 40,7 ms.
 Окремий звичайний стенд дав reconnect 68,4 / 359,1 / 413,7 ms; це не парний A/B і не доказ speedup.
 
-Експеримент зі скороченням scratch-транзакцій завершено вище: виграшу немає. Наступний напрям —
-вартість повної матеріалізації копії; лише з normalized equivalence, failure safety й repeated A/B.
+Експерименти зі скороченням scratch-транзакцій та binary merge/normalization завершено вище: виграшу
+без зміни гарантій немає. Повторне використання стану потребує окремого дизайну й memory/lifecycle доказів.
 Прискорення й історична причина регресії не доведені. Для цього profiling-зрізу PG/browser не перезапускали:
 packages і lockfile не змінювались. Повні межі, перевірки та JSON —
 `raw/projects/penpot-ai/2026-10-14-reconnect-profiling-implementation.md`.

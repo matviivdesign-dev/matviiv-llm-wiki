@@ -5,6 +5,7 @@ created: 2026-10-11
 updated: 2026-10-14
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-10-14-materialization-investigation.md
   - raw/projects/penpot-ai/2026-10-14-checkpoint-preparation-experiment.md
   - raw/projects/penpot-ai/2026-10-14-reconnect-profiling-implementation.md
   - raw/projects/penpot-ai/2026-10-13-document-churn-implementation.md
@@ -65,10 +66,10 @@ tags: []
 
 ## Коротко
 
-Оновлення 2026-10-14: `4a01a27` — 14 нових recovery regression tests, разом 464 на чистій копії,
-type/arch/docs. Після `bench:reconnect` (`2af579f`, точні spans/GC) перевірено batching scratch-транзакцій:
-30 clean A/B samples без стабільного виграшу, кандидат відхилено. Production runtime не змінено;
-[[module-build-executable-architecture]]. Далі — вартість повної матеріалізації Y.Doc, не готовий speedup.
+Оновлення 2026-10-14: `9eb9635` — ще 3 recovery representation/deferred-delete tests, разом 467 на
+чистій копії, type/arch/docs. Binary merge не зберігає normalized snapshot; merge + normalization
+відхилено після 30 A/B samples (10k/8: 404,8 → 505,3 ms, median). Production runtime незмінний;
+[[module-build-executable-architecture]]. Повторне використання стану потребує окремого дизайну; кешу ще немає.
 
 Оновлення 2026-10-13: перший зріз [[module-build-executable-architecture]] (`41dcce7`) — dependency gate,
 контекст AI, generated docs і ізольований WS restore-пілот. 342 тести, typecheck та arch/doc checks пройдені;

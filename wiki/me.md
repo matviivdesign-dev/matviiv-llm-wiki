@@ -4,6 +4,7 @@ title: "Me"
 created: 2026-07-26
 updated: 2026-10-14
 sources:
+  - raw/projects/penpot-ai/2026-10-14-materialization-investigation.md
   - raw/notes/2026-10-14-module-build-checkpoint-materialization.md
   - raw/projects/penpot-ai/2026-10-14-checkpoint-preparation-experiment.md
   - raw/notes/2026-10-14-module-build-checkpoint-preparation.md
@@ -48,12 +49,13 @@ tags: []
 
 ## Зараз (2026-10-14)
 
-За «далі» досліджуємо повну матеріалізацію recovery-копії: binary merge та normalized compatibility
-перед замірами; план до коду у [[module-build-executable-architecture]]. Прискорення не обіцяне.
+Materialization-дослідження завершено: binary merge нееквівалентний, merge + normalization повільніший
+у A/B. `9eb9635` додав лише 3 тести/AC8; чиста копія 467 тестів, type/arch/docs, runtime незмінний.
+[[module-build-executable-architecture]]. Далі — окремий дизайн повторного використання стану, не готовий кеш.
 
 Експеримент checkpoint preparation завершено: batching відхилено після 30 clean A/B samples без
 стабільного виграшу. У `main` лише 14 нових recovery regression tests (`4a01a27`), разом 464 на чистій копії;
-[[module-build-executable-architecture]]. Runtime незмінний; наступний напрям — вартість повної копії Y.Doc.
+[[module-build-executable-architecture]]. Runtime незмінний; повну копію досліджено наступним зрізом вище.
 
 MB-WORKLOAD-002 реалізовано (`2af579f`): точні reconnect spans/GC, 450 тестів і 18 measured samples
 на чистій копії; [[module-build-executable-architecture]]. Найбільший виміряний блок — підготовка recovery-копій;

@@ -1,0 +1,69 @@
+diff --git a/packages/server/src/recovery-checkpoint-equivalence.test.ts b/packages/server/src/recovery-checkpoint-equivalence.test.ts
+index 776709b..f717d92 100644
+--- a/packages/server/src/recovery-checkpoint-equivalence.test.ts
++++ b/packages/server/src/recovery-checkpoint-equivalence.test.ts
+@@ -77,3 +77,50 @@ test("RECOVERY-AC7 malformed update and writer rejection leave live untouched an
+   await expect(checkpointMerge(live, update, async () => { throw error; })).rejects.toBe(error);
+   expect(destroyed).toHaveBeenCalledOnce(); expect(Y.encodeStateAsUpdateV2(live)).toEqual(before);
+ });
++
++const decodedContents = (state: Uint8Array) => Y.decodeUpdateV2(state).structs.flatMap(struct => struct instanceof Y.Item ? struct.content.getContent() : []);
++async function prepared(live: Y.Doc, update: Uint8Array) {
++  let pair: { before: Uint8Array; merged: Uint8Array } | undefined;
++  expect(await checkpointMerge(live, update, async (before, merged) => { pair = { before, merged }; })).toBe(true);
++  expect(pair).toBeDefined();
++  return pair!;
++}
++
++test("RECOVERY-AC6 normalized deletion drops obsolete payload, not just visible JSON", async () => {
++  const live = doc(); live.clientID = 101;
++  const obsolete = "obsolete payload:" + "x".repeat(65536);
++  live.getMap("root").set("removed", obsolete);
++  const before = Y.encodeStateAsUpdateV2(live), remote = doc(before), vector = Y.encodeStateVector(remote);
++  remote.getMap("root").delete("removed");
++  const pair = await prepared(live, Y.encodeStateAsUpdate(remote, vector));
++  expect(pair.before).toEqual(before); expect(Y.encodeStateAsUpdateV2(live)).toEqual(before);
++  expect(decodedContents(pair.before)).toContain(obsolete);
++  expect(doc(pair.merged).getMap("root").toJSON()).toEqual({});
++  // Binary update merging can give identical visible JSON while retaining the obsolete Item content.
++  expect(decodedContents(pair.merged)).not.toContain(obsolete);
++});
++
++test("RECOVERY-AC6 normalized concurrent winner excludes the losing payload", async () => {
++  const live = doc(); live.clientID = 201; live.getMap("root").set("value", "base");
++  const remote = doc(Y.encodeStateAsUpdateV2(live)); remote.clientID = 301;
++  const vector = Y.encodeStateVector(remote), losing = "losing concurrent payload";
++  live.getMap("root").set("value", losing); remote.getMap("root").set("value", "winner");
++  const before = Y.encodeStateAsUpdateV2(live), pair = await prepared(live, Y.encodeStateAsUpdate(remote, vector));
++  expect(pair.before).toEqual(before); expect(Y.encodeStateAsUpdateV2(live)).toEqual(before);
++  expect(doc(pair.merged).getMap("root").get("value")).toBe("winner");
++  expect(decodedContents(pair.before)).toContain(losing);
++  expect(decodedContents(pair.merged)).not.toContain(losing);
++});
++
++test("RECOVERY-AC6 pending deletion survives preparation and deletes a later arriving prefix", async () => {
++  const live = doc(), remote = doc(); remote.clientID = 401;
++  const updates: Uint8Array[] = []; remote.on("update", u => updates.push(u));
++  remote.getMap("root").set("late", "must remain deleted"); remote.getMap("root").delete("late");
++  const before = Y.encodeStateAsUpdateV2(live), pair = await prepared(live, updates[1]!);
++  expect(pair.before).toEqual(before); expect(Y.encodeStateAsUpdateV2(live)).toEqual(before);
++  const restored = doc(pair.merged), expected = doc(before);
++  Y.applyUpdate(expected, updates[1]!);
++  Y.applyUpdate(restored, updates[0]!); Y.applyUpdate(expected, updates[0]!);
++  expect(restored.getMap("root").toJSON()).toEqual({});
++  expect(Y.encodeStateAsUpdateV2(restored)).toEqual(Y.encodeStateAsUpdateV2(expected));
++});
+diff --git a/packages/server/src/recovery-checkpoints.ts b/packages/server/src/recovery-checkpoints.ts
+index 6247a8e..be9a1cb 100644
+--- a/packages/server/src/recovery-checkpoints.ts
++++ b/packages/server/src/recovery-checkpoints.ts
+@@ -12,8 +12,7 @@ export async function checkpointMerge(document: Y.Doc, update: Uint8Array, write
+   if (Y.snapshotContainsUpdate(Y.snapshot(document), update)) return false;
+   const before = Y.encodeStateAsUpdateV2(document), merged = new Y.Doc();
+   try {
+-    Y.applyUpdateV2(merged, before);
+-    Y.applyUpdate(merged, update); // Hocuspocus/y-protocols wire updates use v1.
++    Y.applyUpdateV2(merged, Y.mergeUpdatesV2([before, Y.convertUpdateFormatV1ToV2(update)]));
+     await write(before, Y.encodeStateAsUpdateV2(merged));
+     return true;
+   } finally { merged.destroy(); }

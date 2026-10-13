@@ -1568,3 +1568,9 @@ Main `4a01a27` прийняв лише 14 normalization/safety tests та AC/doc
 «далі» збережено у `raw/notes/2026-10-14-module-build-checkpoint-materialization.md`: перевірити binary merge та окремий normalized кандидат, не послаблюючи recovery гарантій.
 Оновлено [[module-build-executable-architecture]], [[module-build-log]], [[me]], [[index]]. Waiting/decisions/themes переглянуто: NFR/conflict policy відкриті, нових міжпроєктних рішень немає.
 Adoption лише після correctness і повторного clean A/B; без кешів/нової CRDT, push/deploy/live DB та правок старого module.build.
+
+## [2026-10-14] ingest | module.build-next: materialization-кандидати відхилено
+
+`raw/projects/penpot-ai/2026-10-14-materialization-investigation.md` + 8 artifacts: direct binary merge нееквівалентний, merge + normalization без виграшу у 30 clean A/B samples; wiki-план `b84f51f`.
+Main `9eb9635` — лише 3 тести/AC8/docs; чиста копія 467 тестів, type/arch/docs. PG/browser не повторювали, runtime незмінний; старі raw й сторонні Sitemap edits збережено.
+Оновлено [[module-build-executable-architecture]], хаби/журнал, [[me]], [[index]], [[waiting]]. Decisions/themes переглянуто, нових міжпроєктних правил немає; NFR/conflict policy відкриті. Без push/deploy/live DB; пошук лише matviiv-wiki.

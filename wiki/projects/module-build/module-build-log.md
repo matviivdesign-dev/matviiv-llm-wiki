@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-10-14
 sources:
+  - raw/projects/penpot-ai/2026-10-14-materialization-investigation.md
   - raw/notes/2026-10-14-module-build-checkpoint-materialization.md
   - raw/projects/penpot-ai/2026-10-14-checkpoint-preparation-experiment.md
   - raw/notes/2026-10-14-module-build-checkpoint-preparation.md
@@ -92,6 +93,14 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-14] Checkpoint materialization — два кандидати відхилено
+
+Wiki-план `b84f51f`: raw binary merge не зберігає normalized representation; merge + normalization
+пройшов 467 тестів, але у 30 clean A/B samples не дав виграшу (10k/8: 404,8 → 505,3 ms, median).
+Main `9eb9635` — лише 3 нові representation/future-delete tests, AC8/docs; чиста копія 467 тестів,
+type/arch/docs. Runtime незмінний, PG/browser не повторювали. [[module-build-executable-architecture]],
+`raw/projects/penpot-ai/2026-10-14-materialization-investigation.md` і 8 raw artifacts. Кеші не реалізовано.
 
 ## [2026-10-14] Checkpoint materialization — план до коду
 
