@@ -1253,3 +1253,9 @@ Meshy → моделювання; рішення немає), [[module-build-3d-
 (стан, таблиця e2e, числа, «чого немає»), [[module-build-rewrite-plan]] (етап 4: пункт 7 [x]), [[module-build-log]], хаб
 [[module-build]] (коміти `1ac760c`, `af10917`, `7041753`, `009a574`; наступний крок — тести модулів), [[waiting]] (ролі в
 бібліотеках, перевірити на машині Богдана), `me.md` (рядок проєкту).
+
+## [2026-10-13] ingest | module.build-next: unit-тести моделей модулів перенесено у vitest
+
+За планом після «Роби все». Джерело `raw/projects/penpot-ai/2026-10-13-module-tests-port.md`; оновлено [[module-build-next]]
+(числа, стан), [[module-build-rewrite-plan]] (етап 4: пункт 8 [~]), [[module-build-log]], хаб [[module-build]] (коміт
+`dfae47d`, наступний крок — вибір між хвостами модулів і етапами 5–6), [[waiting]] (що далі після етапу 4), `me.md`.

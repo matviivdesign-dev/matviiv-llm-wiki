@@ -37,6 +37,7 @@ sources:
   - raw/projects/penpot-ai/2026-10-13-animate-port.md
   - raw/projects/penpot-ai/2026-10-13-slides-figma-port.md
   - raw/projects/penpot-ai/2026-10-13-libraries-port.md
+  - raw/projects/penpot-ai/2026-10-13-module-tests-port.md
 tags: []
 ---
 # module.build — журнал
@@ -44,6 +45,12 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-13] ранок: unit-тести моделей модулів перенесено у vitest
+
+За планом (пункт 8). `animate`, `flow`, `scene3d`, `sitemap` — 137 тестів зі старих `test/unit/*-model.test.mjs`, усі
+зелені з першого прогону (разом 226 unit); JSON-рядки → об'єкти, `normalizeProject(null)`. Старі e2e модулів один в
+один не перенесено (наші менші) — хвіст. Коміт `dfae47d`. Джерело `raw/projects/penpot-ai/2026-10-13-module-tests-port.md`.
 
 ## [2026-10-13] ранок: Fonts, Icon Library і Ref Library — три бібліотеки дашборду
 

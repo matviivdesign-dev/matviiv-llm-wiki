@@ -18,6 +18,7 @@ sources:
   - raw/projects/penpot-ai/2026-10-13-animate-port.md
   - raw/projects/penpot-ai/2026-10-13-slides-figma-port.md
   - raw/projects/penpot-ai/2026-10-13-libraries-port.md
+  - raw/projects/penpot-ai/2026-10-13-module-tests-port.md
 tags: []
 ---
 # module.build-next — новий застосунок: що є на 2026-10-11
@@ -464,6 +465,10 @@ delete, абзац, рух каретки, виділення вказівник
   PNG, Export, кошик з Restore / Delete forever). Браузер міряє картинку до завантаження (розмір, палітра, WebP-прев'ю);
   сервер — `library_refs` з файлом і прев'ю як ассетами, `POST /refs/fetch` через `fetchPublic`. `refs.mjs` 31. Пастки:
   класу `.field` не було (поля без вигляду), глобальний `.chip` давав чіпам 28 px — виправлено у `009a574`.
+- Тести моделей модулів (2026-10-13, ранок; коміт `dfae47d`; етап 4, пункт 8): старі unit-тести `animate-model`,
+  `flow-model`, `pen3d-model`, `site-model` перенесено у vitest (`packages/model/src/*.test.ts`, 137 тестів, зелені з
+  першого прогону); JSON-рядки старого API замінено об'єктами, тестів просторів / нотаток / контексту sitemap ще
+  немає. Старі e2e модулів (Animate 104, Nodes 58…) один в один не перенесено — наші e2e менші.
 - Виправлення за звітом Богдана (2026-10-12, ніч): після перенесення дошки на старому місці лишалися білі смуги, а
   назва дошки стрибала лише після відпускання. Причина смуг — рендер, запитаний посеред попереднього, біг поруч і
   продовжував чужий частковий кадр, тож на полотні лишались плитки з-перед зміни; тепер, як `request-render` Penpot,
@@ -622,7 +627,7 @@ delete, абзац, рух каретки, виділення вказівник
 | Рушій | 4 521 фігура: надсилання 21 мс, повний кадр 57 мс (GPU), крок пану 0,5 мс; flex-перерахунок трьох дітей 1,5 мс |
 | Документ | Yjs: 10 000 вузлів вантажаться за 140 мс, 50 000 за 670 мс, правка — 35 байт |
 | Claude на новій моделі | екран входу: Sonnet, 4 ходи, 12,6 с, $0,032, 10 вузлів |
-| Тести | 89 unit (vitest) + 38 e2e-скрипти; `icons.mjs` 34, `refs.mjs` 31, `fonts.mjs` 20, `figma-paste.mjs` 60, `slides.mjs` 16, `figma-link.mjs` 15, `animate.mjs` 31, `pen3d.mjs` 29, `pen3d-layers.mjs` 24, `board.mjs` 14, `board-tools.mjs` 19, `grid.mjs` 14, `tools.mjs` 34, `select.mjs` 28, `text-props.mjs` 16, `text-range.mjs` 13, `stroke.mjs` 16, `fill.mjs` 31, `shape-ops.mjs` 30, `distances.mjs` 9, `paste-svg.mjs` 11, `gaps.mjs` 7, `layout.mjs` 20, `structure.mjs` 46, `transform.mjs` 30, `layers.mjs` 14, `constraints.mjs` 14, `layout.mjs` 16, `comments.mjs` 15, `notes.mjs` 9, `agent.mjs` 22, `agent-bridge.mjs` 13 перевірок; 4 попередні сценарії (23) зелені; паритет 0 px на New File 7 |
+| Тести | 226 unit (vitest; з них 137 — моделі модулів, перенесені зі старого) + 38 e2e-скрипти; `icons.mjs` 34, `refs.mjs` 31, `fonts.mjs` 20, `figma-paste.mjs` 60, `slides.mjs` 16, `figma-link.mjs` 15, `animate.mjs` 31, `pen3d.mjs` 29, `pen3d-layers.mjs` 24, `board.mjs` 14, `board-tools.mjs` 19, `grid.mjs` 14, `tools.mjs` 34, `select.mjs` 28, `text-props.mjs` 16, `text-range.mjs` 13, `stroke.mjs` 16, `fill.mjs` 31, `shape-ops.mjs` 30, `distances.mjs` 9, `paste-svg.mjs` 11, `gaps.mjs` 7, `layout.mjs` 20, `structure.mjs` 46, `transform.mjs` 30, `layers.mjs` 14, `constraints.mjs` 14, `layout.mjs` 16, `comments.mjs` 15, `notes.mjs` 9, `agent.mjs` 22, `agent-bridge.mjs` 13 перевірок; 4 попередні сценарії (23) зелені; паритет 0 px на New File 7 |
 | Агент наживо | Claude Code 2.1.296, Sonnet. Fast: екран входу (frame + 11 вузлів) за 9,4 с і 14 тис. токенів. Normal: 14,3 с і 32 тис. токенів, два `render_png`; за картинкою помітив відсутній підпис кнопки й виправив |
 
 ## Акаунти й дані (локально)
