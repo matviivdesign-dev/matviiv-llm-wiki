@@ -5,6 +5,7 @@ created: 2026-10-03
 updated: 2026-10-14
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-10-14-rapid-retry-implementation.md
   - raw/notes/2026-10-14-module-build-user-capacity.md
   - raw/projects/penpot-ai/2026-10-14-checkpoint-retry-implementation.md
   - raw/projects/penpot-ai/2026-10-14-checkpoint-reuse-implementation.md
@@ -202,10 +203,11 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
 
 ## Зараз (2026-10-14)
 
-Поточний архітектурний результат — `fffd7e3`: diagnostic-only bounded reuse recovery bytes, 493 тести
-на чистій копії, type/arch/docs; 16 features / ті самі 2 exceptions. Однаковий failed retry дешевший,
-healthy changes без hits; production cache вимкнений. Попередні batching/materialization кандидати відхилено.
-[[module-build-executable-architecture]]. Далі — реальний WS retry/unload та перевірка можливості reuse.
+Поточний архітектурний результат — `dc6cadd`: Workspace rapid Retry після cleanup старого WS,
+свіжа перевірка доступу, coalesced clicks, скасування при виході й збережена чернетка.
+Чиста копія: 517 тестів + 34 PG, browser/type/arch/docs; 16 features / ті самі 2 exceptions.
+Попередній WS reuse diagnostic `1e6c25e` не вмикає кеш і не доводить reconnect speedup.
+[[module-build-executable-architecture]]. Далі — default-runtime lifecycle/census.
 
 2026-10-13: перший зріз [[module-build-executable-architecture]] реалізовано (`41dcce7`) після запису плану в wiki:
 dependency checks, контекст AI, generated docs і WS-пілот restore/reconnect; 342 тести та локальні checks пройдені.
@@ -220,7 +222,7 @@ retry; 356 тестів + 2 PostgreSQL-тести й ізольований brow
 
 - **Старий, на Penpot** — `~/module.build`, живий на :9001, `main` `31458c4` (2026-10-11), не запушений. З 2026-10-11 не
   змінюється; чекає рішення, з якого моменту отримує лише виправлення.
-- **Новий, свій** — `~/module.build-next`, локальний `main` до `fffd7e3` (2026-10-14), без remote: репозиторій на
+- **Новий, свій** — `~/module.build-next`, локальний `main` до `dc6cadd` (2026-10-14), без remote: репозиторій на
   GitHub не створено. Етапи [[module-build-rewrite-plan]] на 2026-10-13: 0 і 1 зроблено (2026-10-11); 2 майже все
   (лінійки, напрямні, сітки й повернута рамка групи — 2026-10-13, ніч; етап 2 закрито); 3 основне є (лишились документи як вкладення,
   бюджети ключа команди); 4 триває з 2026-10-12 — дошка на Excalidraw готова, Sitemap як у Relume, Nodes з ComfyUI, Pen 3D (сцени й 3D-шари),
@@ -249,7 +251,8 @@ Workload baseline `d17d12a`; retention виправлено `d6ef1c2`, one-serve
 кандидати відхилено. `4a01a27` + `9eb9635` додали 17 recovery tests. `fffd7e3` додав diagnostic reuse,
 26 тестів і cold/retry/changing заміри. WS retry/unload завершено `1e6c25e`: 508 тестів на чистій копії,
 36 сценаріїв; hits лише для незмінного документа, який тримає peer. Production cache вимкнений.
-Далі — Workspace rapid Retry і уточнення default-runtime lifecycle; це не виміряний reconnect speedup.
+Workspace rapid Retry виправлено `dc6cadd`: 517 тестів + 34 PG і browser на чистій копії.
+Далі — уточнення default-runtime lifecycle; це не виміряний reconnect speedup.
 Offline conflict policy й NFR — [[waiting]];
 [[module-build-executable-architecture]]. Продуктовий трек збережено нижче;
 паралельні зміни Sitemap не належать до архітектурного коміту.

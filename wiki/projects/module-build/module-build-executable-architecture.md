@@ -5,6 +5,9 @@ created: 2026-10-13
 updated: 2026-10-14
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-10-14-rapid-retry-implementation.md
+  - raw/projects/penpot-ai/2026-10-14-rapid-retry-context.json
+  - raw/projects/penpot-ai/2026-10-14-rapid-retry-verification.md
   - raw/notes/2026-10-14-module-build-rapid-retry.md
   - raw/projects/penpot-ai/2026-10-14-checkpoint-retry-implementation.md
   - raw/projects/penpot-ai/2026-10-14-checkpoint-retry-report.json
@@ -64,9 +67,14 @@ tags: [architecture, testing]
 ---
 # module.build-next — виконувана архітектура
 
-У роботі 2026-10-14: реальний Workspace rapid Retry під час закриття старого socket; спершу browser
-відтворення, потім мінімальне виправлення за потреби. План до коду:
-`raw/notes/2026-10-14-module-build-rapid-retry.md`. Кеш не вмикаємо; default-runtime census — окремий follow-up.
+Реалізовано 2026-10-14: Workspace rapid Retry (`dc6cadd`, wiki-план `2407076`). Browser відтворив
+передчасне повернення canvas до cleanup старого socket. Retry тепер чекає cleanup, потім заново
+перевіряє акаунт/доступ; подвійний клік дає одну спробу, unmount скасовує wait, чернетка зберігається.
+Чиста копія: **517 тестів + 31 access / 3 persistence PG**, browser/type/arch/docs — PASS;
+193 модулі / 719 edges / 16 features / ті самі 2 exceptions. Докази:
+`raw/projects/penpot-ai/2026-10-14-rapid-retry-implementation.md`, context/verification і saved screenshot.
+Browser контролює доставлення native close, HTTP mocked; 10 s wait deadline — не SLO.
+Кеш вимкнений; **далі default-runtime lifecycle/census**, не обіцянка прискорення reconnect.
 
 Реалізовано 2026-10-14: real-WS retry diagnostic (`1e6c25e`, wiki-план `55d4423`), продовження MB-WORKLOAD-003.
 Чиста копія: **508 тестів**, type/arch/docs; 36 контрольних сценаріїв на 1k/10k фігур пройшли.
@@ -91,7 +99,7 @@ Census у всіх 36 випадках повернувся до baseline, memo 
 компіляцію V8; попередні нестабільні counts і heap evidence збережені, очікувані counts не послаблено.
 Повний шлях одного default-runtime all-object failure не встановлений; production lifecycle не сертифіковано.
 Стенд чекає фізичного закриття socket перед retry: ранній connect може бути no-op. Це не UI fix.
-Далі — реальний Workspace rapid Retry, потім default-runtime lifecycle перед можливим кешем.
+Запланований Workspace rapid Retry завершено `dc6cadd` вище; default-runtime lifecycle перед можливим кешем ще відкритий.
 PG/browser у цьому tooling-only зрізі не повторювали; global budget/NFR/conflict policy — [[waiting]].
 
 Реалізовано 2026-10-14: MB-WORKLOAD-003 (`fffd7e3`), після wiki-плану `0ac6e2c` — diagnostic-only

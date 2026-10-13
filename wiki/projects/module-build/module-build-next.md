@@ -5,6 +5,7 @@ created: 2026-10-11
 updated: 2026-10-14
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-10-14-rapid-retry-implementation.md
   - raw/projects/penpot-ai/2026-10-14-checkpoint-retry-implementation.md
   - raw/projects/penpot-ai/2026-10-14-checkpoint-reuse-implementation.md
   - raw/projects/penpot-ai/2026-10-14-materialization-investigation.md
@@ -68,10 +69,14 @@ tags: []
 
 ## Коротко
 
+Оновлення 2026-10-14: `dc6cadd` — Workspace Retry після cleanup старого WS і свіжої перевірки доступу;
+подвійні кліки/unmount не створюють зайвих підключень, чернетка збережена. Чиста копія: 517 тестів + 34 PG,
+browser/type/arch/docs — PASS. Далі default-runtime lifecycle; [[module-build-executable-architecture]].
+
 Оновлення 2026-10-14: `1e6c25e` — real-WS retry diagnostic, 508 тестів на чистій копії + type/arch/docs,
 36 сценаріїв. Незмінний документ з активним peer дає 6/6 shadow hits; edits/unload/expiry їх не дають,
-denied retry не доходить до writer. Це не speedup; production cache вимкнений. Далі — Workspace rapid Retry
-і уточнення default-runtime lifecycle; [[module-build-executable-architecture]].
+denied retry не доходить до writer. Це не speedup; production cache вимкнений. Workspace rapid Retry
+реалізовано вище; default-runtime lifecycle ще відкритий; [[module-build-executable-architecture]].
 
 Оновлення 2026-10-14: `fffd7e3` — diagnostic-only bounded reuse recovery bytes; 493 тести на чистій копії,
 type/arch/docs. Однаковий failed retry: 17,1 → 7,6 ms на 1k та 143,6 → 36,9 ms на 10k фігур; це лише

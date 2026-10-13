@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-10-14
 sources:
+  - raw/projects/penpot-ai/2026-10-14-rapid-retry-implementation.md
   - raw/notes/2026-10-14-module-build-rapid-retry.md
   - raw/projects/penpot-ai/2026-10-14-checkpoint-retry-implementation.md
   - raw/notes/2026-10-14-module-build-ws-retry.md
@@ -98,6 +99,15 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-14] Workspace rapid Retry — гонку відтворено й виправлено
+
+Wiki-план `2407076`, код `dc6cadd`: canvas більше не повертається до cleanup старого WS;
+після очікування свіжий доступ, одна retry спроба на подвійний клік, unmount abort, та сама чернетка.
+Чиста копія: 517 тестів + 31 access / 3 persistence PG, browser/type/arch/docs — PASS; 2 exceptions без змін.
+HTTP у browser mocked, close delivery контрольований; 10 s — deadline, не SLO. Кеш не ввімкнено,
+default-runtime census лишається наступним дослідженням. Без push/deploy/live DB, сторонні edits збережено.
+[[module-build-executable-architecture]], `raw/projects/penpot-ai/2026-10-14-rapid-retry-implementation.md`.
 
 ## [2026-10-14] Workspace rapid Retry — план до коду
 

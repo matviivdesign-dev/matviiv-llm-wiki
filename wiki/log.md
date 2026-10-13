@@ -1610,3 +1610,9 @@ Production cache не вмикаємо, shadow Y.Doc не додаємо; без
 [[2026-10-14-module-build-user-capacity]]: read-only код `1e6c25e`, історичні 2/8-client workloads і upstream scaling docs; нових load tests немає.
 Відокремлено намір команди ~10, акаунти, активні сесії й редакторів одного документа; one-process ownership не дозволяє довільне дублювання сервера.
 Оновлено answer/index/хаб; me і waiting переглянуто, пріоритет та NFR не обрані, змін не потребують. Нових decisions/themes немає; лише локальна документація, без push/deploy.
+
+## [2026-10-14] ingest | module.build-next: Workspace rapid Retry виправлено
+
+`raw/projects/penpot-ai/2026-10-14-rapid-retry-implementation.md`, context/verification/screenshot: код `dc6cadd` після плану `2407076`; чиста копія 517 тестів + 34 PG, browser/type/arch/docs — PASS.
+Retry чекає cleanup, потім свіжий доступ; повторні кліки/unmount не відновлюють зайве підключення, чернетка збережена. Контрольований close, browser HTTP mocked; кеш вимкнений, default-runtime census і NFR відкриті.
+Оновлено [[module-build-executable-architecture]], хаби/журнал, [[me]], [[waiting]], [[index]]; decisions/themes переглянуто без нового міжпроєктного рішення. Старі raw й сторонні edits збережено, без push/deploy/live DB; пошук лише matviiv-wiki.

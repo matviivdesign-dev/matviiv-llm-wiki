@@ -4,6 +4,7 @@ title: "Me"
 created: 2026-07-26
 updated: 2026-10-14
 sources:
+  - raw/projects/penpot-ai/2026-10-14-rapid-retry-implementation.md
   - raw/notes/2026-10-14-module-build-rapid-retry.md
   - raw/projects/penpot-ai/2026-10-14-checkpoint-retry-implementation.md
   - raw/notes/2026-10-14-module-build-ws-retry.md
@@ -54,12 +55,14 @@ tags: []
 
 ## Зараз (2026-10-14)
 
-За «роби» — у роботі Workspace rapid Retry: відтворити натискання до завершення socket close і зберегти
-чернетку/перевірки доступу. План у [[module-build-executable-architecture]]; production cache не вмикаємо.
+Workspace rapid Retry виправлено (`dc6cadd`, план `2407076`): wait старого transport, свіжий доступ,
+одна спроба на повторні кліки, скасування при виході, та сама чернетка. Чиста копія: 517 тестів + 34 PG,
+browser/type/arch/docs — PASS; [[module-build-executable-architecture]]. Далі default-runtime lifecycle;
+production cache вимкнений, speedup не обіцяємо.
 
 Real-WS retry diagnostic завершено (`1e6c25e`): 508 тестів на чистій копії, 36 сценаріїв; 6/6 hits
 лише при незмінному документі, який тримає інший клієнт. Production cache вимкнений, speedup не виміряно.
-[[module-build-executable-architecture]]. Далі — Workspace rapid Retry; default-runtime lifecycle ще має межі доказів.
+[[module-build-executable-architecture]]. Workspace rapid Retry закрито наступним зрізом вище; default-runtime lifecycle ще має межі доказів.
 
 MB-WORKLOAD-003 (`fffd7e3`): diagnostic-only bounded recovery-byte reuse; чиста копія 493 тести,
 type/arch/docs. Виграш лише для однакового failed retry, healthy changes без hits; production cache вимкнений.
