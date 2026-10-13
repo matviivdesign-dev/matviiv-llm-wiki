@@ -1259,3 +1259,10 @@ Meshy → моделювання; рішення немає), [[module-build-3d-
 За планом після «Роби все». Джерело `raw/projects/penpot-ai/2026-10-13-module-tests-port.md`; оновлено [[module-build-next]]
 (числа, стан), [[module-build-rewrite-plan]] (етап 4: пункт 8 [~]), [[module-build-log]], хаб [[module-build]] (коміт
 `dfae47d`, наступний крок — вибір між хвостами модулів і етапами 5–6), [[waiting]] (що далі після етапу 4), `me.md`.
+
+## [2026-10-13] ingest | module.build-next: компоненти, перший зріз — етап 5 почато
+
+За планом (без відповіді на «що далі»). Джерело `raw/projects/penpot-ai/2026-10-13-components-slice-1.md`; оновлено
+[[module-build-next]] (стан, числа, рядок e2e, «чого немає»), [[module-build-rewrite-plan]] (етап 5 почато, пункт 1 [~]),
+[[module-build-log]], хаб [[module-build]] (коміт `f777a72`, наступний крок), [[waiting]] (перевірка компонентів, що перше
+у другому зрізі), `me.md`.
