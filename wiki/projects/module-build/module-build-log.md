@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-10-13
 sources:
+  - raw/notes/2026-10-13-module-build-active-access.md
   - raw/projects/penpot-ai/2026-10-13-access-boundary-implementation.md
   - raw/notes/2026-10-13-module-build-access-boundary.md
   - raw/projects/penpot-ai/2026-10-13-safe-batches-implementation.md
@@ -71,6 +72,12 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-13] Active WS access — контракт і діагностика
+
+Богдан: «Бери дальше в роботу»; [[module-build-active-access]], MB-ACCESS-002, baseline `d8290d4`.
+Джерело `raw/notes/2026-10-13-module-build-active-access.md`. Потрібні incoming та idle checks, не лише admission.
+UI policy незбережених змін очікує відповіді у [[waiting]]; production implementation ще не заявлена.
 
 ## [2026-10-13] HTTP/WS access — реалізовано й перевірено
 

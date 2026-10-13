@@ -5,6 +5,7 @@ created: 2026-10-13
 updated: 2026-10-13
 status: active
 sources:
+  - raw/notes/2026-10-13-module-build-active-access.md
   - raw/projects/penpot-ai/2026-10-13-access-boundary-implementation.md
   - raw/notes/2026-10-13-module-build-access-boundary.md
   - raw/projects/penpot-ai/2026-10-13-safe-batches-implementation.md
@@ -20,6 +21,8 @@ sources:
 tags: [architecture, testing]
 ---
 # module.build-next — виконувана архітектура
+
+Підготовка 2026-10-13: [[module-build-active-access]], MB-ACCESS-002; UI policy очікує погодження у [[waiting]].
 
 Реалізовано 2026-10-13: [[module-build-access-boundary]] (`d8290d4`) — HTTP/new WS session/file access;
 393 основні + 15 access + 2 persistence PG тести, type/arch/docs і окремий browser пройдені.

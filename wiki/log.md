@@ -1428,3 +1428,8 @@ Sync без durable save відтворено тестом, не виправл�
 Джерело `raw/projects/penpot-ai/2026-10-13-access-boundary-implementation.md`, code `d8290d4`, wiki-план `54f22ab` до коду. Чиста копія: 393 + 15 access + 2 persistence PG, type/arch/docs; окремий browser пройшов.
 Оновлено [[module-build-access-boundary]], архітектурний план, safe-batches next, хаби, [[me]], [[index]], журнал. [[waiting]] уточнює cache/admission проти active WS revocation; offline/NFR без змін. Нових тем чи міжпроєктних рішень немає.
 CI-команда додана, remote enforcement/push/deploy не виконувались. Старий застосунок і користувацька БД не зачіпались; паралельні Sitemap-зміни збережено.
+
+## [2026-10-13] capture | module.build: active WS access перед реалізацією
+
+«Бери дальше в роботу»; джерело `raw/notes/2026-10-13-module-build-active-access.md`, [[module-build-active-access]], baseline `d8290d4`.
+Оновлено архітектурний план, попередній access slice, хаб/журнал, [[me]], [[index]], [[waiting]]. UI policy очікує відповіді; production змін немає. Нових міжпроєктних рішень/тем немає.
