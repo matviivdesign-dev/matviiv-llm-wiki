@@ -5,6 +5,7 @@ created: 2026-10-03
 updated: 2026-10-13
 status: active
 sources:
+  - raw/notes/2026-10-13-module-build-schema-separation.md
   - raw/projects/penpot-ai/2026-10-13-durable-save-implementation.md
   - raw/projects/penpot-ai/2026-10-13-module-tests-animate-nodes-parity.md
   - raw/notes/2026-10-13-module-build-durable-save.md
@@ -185,7 +186,7 @@ retry; 356 тестів + 2 PostgreSQL-тести й ізольований brow
 ## Наступний крок (записано 2026-10-13, ніч, після рамки групи й зміни пароля)
 
 Архітектурний трек на 2026-10-13: checks, restore-пілот і durable-save contract готові локально; далі
-schema/application separation, деталі — [[module-build-executable-architecture]]. Продуктовий трек збережено нижче;
+[[module-build-schema-separation]] взято в роботу перед application capabilities, деталі — [[module-build-executable-architecture]]. Продуктовий трек збережено нижче;
 паралельні зміни напрямних не належать до архітектурного коміту.
 
 Продуктовий трек: етап 5 зроблено, крім питання 5 (plugin API); етап 2 закрито (лінійки, напрямні, сітки `bcddb3a`,
@@ -199,6 +200,7 @@ schema/application separation, деталі — [[module-build-executable-archit
 
 - [[module-build-executable-architecture]] — план, критерії готовності й результати перевірюваної архітектури нового застосунку
 - [[module-build-durable-save]] — наступний зріз: підтверджений запис, помилки БД, retry без повторного restore
+- [[module-build-schema-separation]] — модель без залежності від рендерера: контракт, перевірки й стан
 - [[module-build-setup]] — Docker/Colima, compose, nginx, launchd, команди; ціна сервера для команди
 - [[module-build-architecture]] — як чат вбудований, пісочниця, провайдери, міст, браузер, розкладка
 - [[module-build-features]] — усі функції чату й переробленого UI

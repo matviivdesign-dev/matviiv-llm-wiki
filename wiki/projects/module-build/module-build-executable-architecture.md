@@ -5,6 +5,7 @@ created: 2026-10-13
 updated: 2026-10-13
 status: active
 sources:
+  - raw/notes/2026-10-13-module-build-schema-separation.md
   - raw/projects/penpot-ai/2026-10-13-durable-save-implementation.md
   - raw/notes/2026-10-13-module-build-durable-save.md
   - raw/projects/penpot-ai/2026-10-13-executable-architecture-pilot.md
@@ -90,5 +91,6 @@ Postgres durability, справжню HTTP/session/tenant isolation і offline-�
 2026-10-13: [[module-build-durable-save]] реалізовано (`2d1b991`) після wiki-плану `4e2e094`.
 356 тестів + 2 PostgreSQL-тести, browser failure/retry/reconnect, type/arch/docs checks пройдені; 14 exceptions без змін.
 Single-server commit contract перевірено локально, production HA/recovery не оголошено готовими.
-Далі schema/application separation;
+2026-10-13: [[module-build-schema-separation]] взято в роботу; контракт записано до коду.
+Спочатку schema/helpers, потім application capabilities;
 продуктові рішення про offline writes та NFR — у [[waiting]]. Весь roadmap не оголошено виконаним.

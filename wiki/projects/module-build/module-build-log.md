@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-10-13
 sources:
+  - raw/notes/2026-10-13-module-build-schema-separation.md
   - raw/projects/penpot-ai/2026-10-13-durable-save-implementation.md
   - raw/notes/2026-10-13-module-build-durable-save.md
   - raw/projects/penpot-ai/2026-10-13-group-frame-password-port.md
@@ -63,6 +64,12 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-13] schema separation — контракт до коду
+
+Богдан: «роби». [[module-build-schema-separation]]: спільні типи й чисті функції окремо від canvas, старі
+документи/API без змін; application extraction наступним зрізом. Джерело
+`raw/notes/2026-10-13-module-build-schema-separation.md`; початковий code `2d1b991`, результатів ще немає.
 
 ## [2026-10-13] durable save — реалізовано й перевірено
 
