@@ -2,8 +2,9 @@
 type: journal
 title: "module.build — журнал"
 created: 2026-10-03
-updated: 2026-10-13
+updated: 2026-10-14
 sources:
+  - raw/notes/2026-10-14-module-build-reconnect-profiling.md
   - raw/projects/penpot-ai/2026-10-13-document-churn-implementation.md
   - raw/notes/2026-10-13-module-build-document-churn.md
   - raw/projects/penpot-ai/2026-10-13-lifecycle-retention-implementation.md
@@ -87,6 +88,13 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-14] Reconnect phase profiling — план до коду
+
+За уточненням Богдана беремо MB-WORKLOAD-002: точні межі reconnect, sync/checkpoint/save і GC,
+окремий diagnostic режим із raw evidence. Наявний scenario й correctness зберігаються; production
+поведінку не змінюємо. [[module-build-executable-architecture]], джерело
+`raw/notes/2026-10-14-module-build-reconnect-profiling.md`. Версіонування відкладено.
 
 ## [2026-10-13] One-server document churn — реалізовано
 

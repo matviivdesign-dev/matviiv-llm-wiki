@@ -2,9 +2,10 @@
 type: project
 title: "module.build-next — виконувана архітектура"
 created: 2026-10-13
-updated: 2026-10-13
+updated: 2026-10-14
 status: active
 sources:
+  - raw/notes/2026-10-14-module-build-reconnect-profiling.md
   - raw/projects/penpot-ai/2026-10-13-document-churn-implementation.md
   - raw/projects/penpot-ai/2026-10-13-document-churn-report.json
   - raw/projects/penpot-ai/2026-10-13-churn-lifecycle-report.json
@@ -43,6 +44,11 @@ sources:
 tags: [architecture, testing]
 ---
 # module.build-next — виконувана архітектура
+
+План до коду 2026-10-14: MB-WORKLOAD-002 — окреме вимірювання складових reconnect, як уточнив Богдан.
+Точні межі фаз, sync/checkpoint/save і GC, повтори на synthetic WS; вкладені wall-time інтервали не
+підсумовуються як незалежні витрати CPU. Версіонування відкладено. Production runtime не змінюємо;
+стабільне прискорення досі не підтверджено. Джерело: `raw/notes/2026-10-14-module-build-reconnect-profiling.md`.
 
 Реалізовано 2026-10-13: MB-LIFECYCLE-002 (`9c8df30`), wiki-план `9832450` до коду. Один сервер/anchor,
 natural unload/reload і saved-state verification; 15 document cycles без додаткових tracked objects.

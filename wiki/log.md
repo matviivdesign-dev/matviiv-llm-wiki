@@ -1532,3 +1532,9 @@ Me не змінено: продуктовий напрям обговорюєт
 Чиста копія: 443 тести + 34 PG, browser/type/arch/docs; 15 document cycles, 9 server lifecycles і 9 timing samples. Scratch retention у стенді прибрано, але історичну reconnect регресію не пояснено; далі phase-specific profiling.
 Оновлено [[module-build-executable-architecture]], хаби/журнал, [[me]], [[index]], [[waiting]]. Decisions/themes переглянуто: нових міжпроєктних рішень чи патернів немає; NFR/conflict policy відкриті.
 Без production code changes, push/deploy/live DB; старі raw й Sitemap edits збережено. Пошук оновлюється лише для matviiv-wiki; bounded churn не є production soak/SLO доказом.
+
+## [2026-10-14] capture | module.build: reconnect profiling перед кодом
+
+Уточнення Богдана збережено у `raw/notes/2026-10-14-module-build-reconnect-profiling.md`: наступний крок — складові reconnect, не versioning.
+Оновлено [[module-build-executable-architecture]], [[module-build-log]], [[me]], [[index]]. Waiting переглянуто: NFR/conflict policy лишаються відкритими; нових рішень чи наскрізних themes немає.
+План: точні spans/GC, окремий diagnostic режим, synthetic WS correctness і повтори; без production changes/push/deploy/live DB.
