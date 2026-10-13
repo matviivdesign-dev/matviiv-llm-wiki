@@ -5,6 +5,7 @@ created: 2026-10-11
 updated: 2026-10-13
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-10-13-executable-architecture-pilot.md
   - raw/notes/2026-10-13-module-build-executable-architecture.md
   - raw/projects/penpot-ai/2026-10-11-design-port.md
   - raw/projects/penpot-ai/2026-10-11-rewrite-build-session.md
@@ -50,6 +51,10 @@ tags: []
 «перенеси самостійно файли мої і продовжуй», «добре прдовжуй».
 
 ## Коротко
+
+Оновлення 2026-10-13: перший зріз [[module-build-executable-architecture]] (`41dcce7`) — dependency gate,
+контекст AI, generated docs і ізольований WS restore-пілот. 342 тести, typecheck та arch/doc checks пройдені;
+це не перевірка PostgreSQL durability чи production-ready статус.
 
 - Репозиторій `~/module.build-next`, локальний git на `main`, ~22 коміти, **без remote і без push**
   (репозиторій на GitHub ще не створено — відкрите питання до Богдана). `~/module.build` не змінювався.

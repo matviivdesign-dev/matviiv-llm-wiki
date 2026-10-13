@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-10-13
 sources:
+  - raw/projects/penpot-ai/2026-10-13-executable-architecture-pilot.md
   - raw/projects/penpot-ai/2026-10-13-rulers-guides-grids-port.md
   - raw/notes/2026-10-13-module-build-executable-architecture.md
   - raw/projects/penpot-ai/2026-10-07-afternoon-ui-polish-session.md
@@ -59,6 +60,13 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-13] виконувана архітектура: перший зріз реалізовано
+
+План у wiki до коду (`ce7d07d`), імплементація `41dcce7`: dependency gate, 14 точних винятків, context/docs,
+CI-конфігурація, WS restore-пілот. 342 тести й type/arch/doc checks пройдені. Fault-injection відтворив
+sync без durable save; проблему не оголошено усуненою. Джерело:
+`raw/projects/penpot-ai/2026-10-13-executable-architecture-pilot.md`; деталі [[module-build-executable-architecture]].
 
 ## [2026-10-13] ніч: лінійки, напрямні, сітки дошок, піксельна сітка — незроблене з етапів 1–2
 

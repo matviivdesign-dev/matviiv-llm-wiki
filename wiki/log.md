@@ -1354,3 +1354,9 @@ Meshy → моделювання; рішення немає), [[module-build-3d-
 рішення про лінійки, питання про окремі checkout); нова тема [[parallel-claude-sessions]], [[index]]. Закомічено на гілку
 `ingest/module-build-executable-architecture` (спільний checkout), лише свої файли. qmd перестворено; сьомий контекст — `wiki/themes`
 («Теми: наскрізні патерни, що проступають у кількох джерелах…»).
+
+## [2026-10-13] ingest | module.build: executable architecture pilot реалізовано і перевірено
+
+Джерело `raw/projects/penpot-ai/2026-10-13-executable-architecture-pilot.md`; code `41dcce7`, 342 тести й локальні checks пройдені.
+Оновлено [[module-build-executable-architecture]], рішення, хаби, [[module-build-log]], [[me]], [[index]]; [[waiting]] переглянуто — offline/NFR питання ще відкриті.
+Sync без durable save відтворено тестом, не виправлено; schema/application і production evidence лишаються наступними зрізами.

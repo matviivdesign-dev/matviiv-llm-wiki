@@ -4,6 +4,7 @@ title: "Me"
 created: 2026-07-26
 updated: 2026-10-13
 sources:
+  - raw/projects/penpot-ai/2026-10-13-executable-architecture-pilot.md
   - raw/projects/penpot-ai/2026-10-13-rulers-guides-grids-port.md
   - raw/notes/2026-10-13-module-build-executable-architecture.md
 tags: []
@@ -15,8 +16,9 @@ tags: []
 
 ## Зараз (2026-10-13)
 
-Оновлення 2026-10-13: розпочато [[module-build-executable-architecture]] — архітектурні перевірки й
-пілот restore/reconnect для нового застосунку. Рішення про спосіб розробки — [[2026-10-13-executable-architecture]].
+Оновлення 2026-10-13: перший зріз [[module-build-executable-architecture]] реалізовано (`41dcce7`) —
+архітектурні перевірки, контекст AI й restore/reconnect-пілот; 342 тести пройдені. Надійність durable save ще
+потребує роботи. Рішення про спосіб розробки — [[2026-10-13-executable-architecture]].
 Паралельно в тому ж коді продуктова сесія закрила лінійки, напрямні й сітки (ніч 2026-10-13); дві сесії в одному
 каталозі — [[parallel-claude-sessions]].
 

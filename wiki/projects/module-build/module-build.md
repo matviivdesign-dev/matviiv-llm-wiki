@@ -5,6 +5,7 @@ created: 2026-10-03
 updated: 2026-10-13
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-10-13-executable-architecture-pilot.md
   - raw/notes/2026-10-13-module-build-executable-architecture.md
   - raw/projects/penpot-ai/2026-10-03-build-session.md
   - raw/projects/penpot-ai/2026-10-04-audit-stickies-dashboard-session.md
@@ -151,14 +152,15 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
 
 ## Зараз (2026-10-13)
 
-2026-10-13: Богдан доручив впровадити [[module-build-executable-architecture]] після фіксації у wiki:
-dependency checks, контекст для AI й пілот version restore/reconnect. Поки це план у роботі, не готовий захист.
+2026-10-13: перший зріз [[module-build-executable-architecture]] реалізовано (`41dcce7`) після запису плану в wiki:
+dependency checks, контекст AI, generated docs і WS-пілот restore/reconnect; 342 тести та локальні checks пройдені.
+Відтворено ризик sync без durable save; production-надійність і весь roadmap не оголошено готовими.
 
 Два застосунки:
 
 - **Старий, на Penpot** — `~/module.build`, живий на :9001, `main` `31458c4` (2026-10-11), не запушений. З 2026-10-11 не
   змінюється; чекає рішення, з якого моменту отримує лише виправлення.
-- **Новий, свій** — `~/module.build-next`, локальний `main` до `f97be79` (2026-10-13), без remote: репозиторій на
+- **Новий, свій** — `~/module.build-next`, локальний `main` до `41dcce7` (2026-10-13), без remote: репозиторій на
   GitHub не створено. Етапи [[module-build-rewrite-plan]] на 2026-10-13: 0 і 1 зроблено (2026-10-11); 2 майже все
   (лінійки, напрямні й сітки — 2026-10-13, ніч; лишилась повернута рамка групи); 3 основне є (лишились документи як вкладення,
   бюджети ключа команди); 4 триває з 2026-10-12 — дошка на Excalidraw готова, Sitemap як у Relume, Nodes з ComfyUI, Pen 3D (сцени й 3D-шари),
@@ -177,9 +179,9 @@ dependency checks, контекст для AI й пілот version restore/reco
 
 ## Наступний крок (записано 2026-10-13, ніч, після лінійок, напрямних і сіток)
 
-Уточнення 2026-10-13 за новим дорученням: спочатку architecture checks і пілот
-[[module-build-executable-architecture]]. Попередній продуктовий наступний крок збережено нижче;
-паралельні зміни напрямних не належать до цієї архітектурної ітерації.
+Архітектурний трек на 2026-10-13: checks і restore-пілот готові; далі schema/application separation та
+durable-save contract, деталі — [[module-build-executable-architecture]]. Продуктовий трек збережено нижче;
+паралельні зміни напрямних не належать до архітектурного коміту.
 
 Продуктовий трек: етап 5 зроблено, крім питання 5 (plugin API); з незробленого етапів 1–2 лінійки, напрямні й сітки
 закрито (2026-10-13, ніч, `bcddb3a`, `f97be79`). Далі — власна повернута рамка групи, потім дрібне етапу 1 (дошка в
