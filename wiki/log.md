@@ -1308,3 +1308,9 @@ Meshy → моделювання; рішення немає), [[module-build-3d-
 
 Богдан спитав посеред етапу 5. Відповідь зважено по тижнях плану: ≈ 65–70 % до переїзду команди, ≈ 55 % з етапом 7.
 Збережено у [[2026-10-13-progress-percent]], лінк з хаба [[module-build]] і в [[index]].
+
+## [2026-10-13] ingest | module.build-next: прототипи і viewer — пункт 4 етапу 5
+
+За планом після стилів. Джерело `raw/projects/penpot-ai/2026-10-13-prototypes-viewer-port.md`; оновлено [[module-build-next]] (стан, числа, рядок e2e),
+[[module-build-rewrite-plan]] (пункт 4 закрито), [[module-build-log]], хаб [[module-build]] (коміт `eb5811e`, наступний
+крок — експорт), [[waiting]] (перевірити прототипи), `me.md`.
