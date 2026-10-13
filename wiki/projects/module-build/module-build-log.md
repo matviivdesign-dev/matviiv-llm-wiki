@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-10-13
 sources:
+  - raw/notes/2026-10-13-module-build-document-churn.md
   - raw/projects/penpot-ai/2026-10-13-lifecycle-retention-implementation.md
   - raw/notes/2026-10-13-module-build-lifecycle-retention.md
   - raw/projects/penpot-ai/2026-10-13-workload-measurements-implementation.md
@@ -85,6 +86,12 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-13] One-server document churn — план до коду
+
+«Давай»: MB-LIFECYCLE-002 — natural unload/reload на одному сервері, інший активний файл,
+bounded object census і окреме CPU/GC profiling reconnect; [[module-build-executable-architecture]].
+Джерело `raw/notes/2026-10-13-module-build-document-churn.md`; runtime fix лише після підтвердження причини.
 
 ## [2026-10-13] Lifecycle retention — retaining path підтверджено й виправлено
 

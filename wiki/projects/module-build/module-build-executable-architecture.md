@@ -5,6 +5,7 @@ created: 2026-10-13
 updated: 2026-10-13
 status: active
 sources:
+  - raw/notes/2026-10-13-module-build-document-churn.md
   - raw/projects/penpot-ai/2026-10-13-lifecycle-retention-implementation.md
   - raw/projects/penpot-ai/2026-10-13-lifecycle-retention-before.json
   - raw/projects/penpot-ai/2026-10-13-lifecycle-retention-after.json
@@ -37,6 +38,9 @@ sources:
 tags: [architecture, testing]
 ---
 # module.build-next — виконувана архітектура
+
+У роботі 2026-10-13: MB-LIFECYCLE-002 — document churn на одному сервері та attribution sync/reconnect
+CPU/GC. План до коду: `raw/notes/2026-10-13-module-build-document-churn.md`; без автоматичного вибору NFR.
 
 Реалізовано 2026-10-13: MB-LIFECYCLE-001 (`d6ef1c2`), wiki-план `be01932` до коду. Після native
 store/unload закривається транспортний heartbeat, який утримував знищені сервери й callback state.

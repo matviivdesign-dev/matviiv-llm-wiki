@@ -4,6 +4,7 @@ title: "Me"
 created: 2026-07-26
 updated: 2026-10-13
 sources:
+  - raw/notes/2026-10-13-module-build-document-churn.md
   - raw/projects/penpot-ai/2026-10-13-lifecycle-retention-implementation.md
   - raw/notes/2026-10-13-module-build-lifecycle-retention.md
   - raw/projects/penpot-ai/2026-10-13-workload-measurements-implementation.md
@@ -40,6 +41,9 @@ tags: []
 питання до wiki — [[questions]]; збережені відповіді — `answers/`.
 
 ## Зараз (2026-10-13)
+
+У роботі MB-LIFECYCLE-002: багато document lifecycles на одному сервері й пояснення reconnect timings;
+[[module-build-executable-architecture]]. План записано до коду.
 
 Реалізовано MB-LIFECYCLE-001 (`d6ef1c2`): transport cleanup після закриття сервера;
 [[module-build-executable-architecture]]. 440 тестів + 34 PG, browser/type/arch/docs; 15 lifecycle cycles

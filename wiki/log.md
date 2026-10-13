@@ -1506,3 +1506,8 @@ Runtime, user DB і паралельні UI-зміни не чіпали; без
 Джерело `raw/projects/penpot-ai/2026-10-13-lifecycle-retention-implementation.md` і три JSON reports; code `d6ef1c2`, wiki-план `be01932`. Чиста копія: 440 тестів + 34 PG, browser/type/arch/docs; 15 lifecycle cycles і 9 timing samples.
 Оновлено [[module-build-executable-architecture]], хаби/журнал, [[me]], [[index]], [[waiting]]. Далі long-lived document churn і CPU/GC; reconnect повільніший, SLO/conflict policy відкриті. Decisions/themes: нових міжпроєктних рішень чи патернів немає.
 Без push/deploy/live DB, старі raw та Sitemap edits збережено. Пошук оновлюється лише для matviiv-wiki; lifecycle fix не сертифікує production leak freedom.
+
+## [2026-10-13] capture | module.build: one-server document churn до коду
+
+Джерело `raw/notes/2026-10-13-module-build-document-churn.md`, «Давай»: MB-LIFECYCLE-002; [[module-build-executable-architecture]].
+Оновлено [[me]], [[index]], журнал. [[waiting]]: NFR/conflict policy незмінні; нових міжпроєктних рішень/тем немає. Лише synthetic loopback і локальні зміни.
