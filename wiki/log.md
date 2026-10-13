@@ -1340,3 +1340,9 @@ Meshy → моделювання; рішення немає), [[module-build-3d-
 Одразу після пункту 7. Джерело `raw/projects/penpot-ai/2026-10-13-fallback-fonts-team-fonts-port.md`; оновлено [[module-build-next]], [[module-build-rewrite-plan]] (пункт 8
 закрито, етап 5 — крім питання 5), [[module-build-log]], хаб [[module-build]] (коміт `901465b`, наступний крок — хвости
 етапів 1–2), `me.md`. [[waiting]] без змін: питання 5 (plugin API) там уже є. Нових рішень і тем немає.
+
+## [2026-10-13] capture | module.build: узгоджена виконувана архітектура до реалізації
+
+Дозвіл Богдана й усі уточнення записані у `raw/notes/2026-10-13-module-build-executable-architecture.md`.
+Створено [[module-build-executable-architecture]] та [[2026-10-13-executable-architecture]], оновлено хаби,
+[[module-build-log]], [[index]], [[me]], [[waiting]]. Код ще не змінювався; runtime результати не заявлені.

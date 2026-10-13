@@ -3,7 +3,8 @@ type: hub
 title: "Me"
 created: 2026-07-26
 updated: 2026-10-13
-sources: []
+sources:
+  - raw/notes/2026-10-13-module-build-executable-architecture.md
 tags: []
 ---
 # Me
@@ -12,6 +13,9 @@ tags: []
 питання до wiki — [[questions]]; збережені відповіді — `answers/`.
 
 ## Зараз (2026-10-12)
+
+Оновлення 2026-10-13: розпочато [[module-build-executable-architecture]] — архітектурні перевірки й
+пілот restore/reconnect для нового застосунку. Рішення про спосіб розробки — [[2026-10-13-executable-architecture]].
 
 Фактично весь час з 2026-10-03 іде в [[module-build]]: за десять днів зроблено редактор на Penpot із Claude-чатом і
 модулями, а з 2026-10-11 почато переписування у власний застосунок, який за два дні дійшов до етапу 4 плану.

@@ -1,0 +1,72 @@
+---
+type: project
+title: "module.build-next — виконувана архітектура"
+created: 2026-10-13
+updated: 2026-10-13
+status: active
+sources:
+  - raw/notes/2026-10-13-module-build-executable-architecture.md
+tags: [architecture, testing]
+---
+# module.build-next — виконувана архітектура
+
+Узгоджений підхід і план для [[module-build-next]], батьківський хаб [[module-build]]. Джерело —
+`raw/notes/2026-10-13-module-build-executable-architecture.md`: скріншоти, обговорення, перевірка коду і дозвіл
+Богдана «бери в роботу і імплементовуй але перед тим зафіксуй все у wiki». Рішення про спосіб роботи —
+[[2026-10-13-executable-architecture]].
+
+## Мета
+
+Зменшити drift, дублювання й ручне збирання контексту: вимоги пов'язуються з правилами, контрактами, тестами
+та кодом. Задумана модель, фактичний dependency graph і runtime evidence зберігаються окремо.
+Автоматизація доводить конкретні перевірені властивості, не «ідеальність» усієї архітектури.
+
+## Форма в репозиторії
+
+- `architecture/system.ts`: чинні компоненти, ownership, public entry points і дозволені залежності.
+- Feature/flow/capability/NFR записи: сталі ID, intent, AC, контракти, affected components, tests, status.
+- `arch:check`: imports/exports, cycles, точні тимчасові exceptions з owner/review date.
+- `arch:context -- <feature>`: релевантний граф, правила, capabilities, файли, тести й ревізія коду.
+- `arch:docs`: generated views; `--check` виявляє drift. Контракти посилаються на code, не копіюють всі типи.
+- CI: structural checks, contract/model tests, isolated transport tests; release evidence окремо.
+
+Робочий цикл: intent → impact → architecture delta → invariants/NFR → AC → contracts → failing tests → code →
+static checks → runtime evidence → актуалізація моделі.
+
+## Порядок реалізації
+
+| Крок | Обсяг | Стан на 2026-10-13 до реалізації |
+|---|---|---|
+| 1 | Current package graph, dependency-cruiser, exact baseline, локальна команда й CI | В роботі |
+| 2 | Пілот version restore: feature spec, real WS clients, reconnect, persistence seam | Заплановано в цій ітерації |
+| 3 | Виділення schema та renderer-independent application capabilities | Поступова міграція після пілота |
+| 4 | Edit/agent/import/render flows, server auth, інші NFR та migrations | Наступні зрізи |
+| 5 | Відтворюваний WASM/DB release, backups, remote required checks | Окрема operational перевірка |
+
+## Обмеження, які обов'язково враховуємо
+
+- Registry metadata не забезпечує permission/undo: server HTTP/WS enforcement і поведінкові тести потрібні окремо.
+- Поточний Editor залежить від renderer; application має отримувати ports, не імпортувати UI.
+- Undo grouping і Yjs transaction — різні поняття. Restore компенсується backup, не звичайним editor undo.
+- Reconnect без offline writes не скасовує restore. Конфліктні offline writes не обіцяємо автоматично відкинути.
+- Sync не означає durable save. Окремі crash/restart, assets consistency, backup restore і saved-state contract.
+- Versioning документів/API/tools, старі вкладки, migrations і rollback входять до наступних зрізів.
+- Нові винятки чи послаблення правил потребують явного review; baseline не генерується мовчки.
+- NFR мають workload/environment/measurement і погоджені пороги; невідомі production цілі не вигадуємо.
+- Context pack — snapshot, прив'язаний до коду; документація генерується з правил і extracted facts.
+- Нові абстракції вводяться лише на перевірених сценаріях, без великого перенесення всього застосунку.
+
+## Готовність першої ітерації
+
+1. Перевірка проходить на baseline, але ловить нове forbidden edge і cycle; має негативні regression fixtures.
+2. Усі feature/flow/test references існують; невідомий feature ID не дає порожнього «успішного» context.
+3. Generated docs детерміновані, drift перевіряється командою.
+4. Restore доходить до двох клієнтів; stale reconnect без offline edits не повертає старий стан;
+   comments залишаються; повторний restore не змінює дизайн; редагування після reconnect працює.
+5. Transport/persistence тести ізольовані від live app/особистої БД; Postgres durability не приписується mock store.
+6. Typecheck і релевантні тести пройдені, конкретні результати записані нижче після реалізації.
+
+## Результат
+
+2026-10-13: план зафіксовано перед змінами коду. Початковий code HEAD `901465b`; робочі зміни guides/snapping
+належать іншій сесії. Runtime/CI результати цієї ітерації ще не отримано. Питання до власника — [[waiting]].

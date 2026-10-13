@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-10-13
 sources:
+  - raw/notes/2026-10-13-module-build-executable-architecture.md
   - raw/projects/penpot-ai/2026-10-07-afternoon-ui-polish-session.md
   - raw/projects/penpot-ai/2026-10-07-animate-marquee-toolbar-windows-perf-scale-session.md
   - raw/projects/penpot-ai/2026-10-07-flow-step1-session.md
@@ -57,6 +58,12 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-13] виконувана архітектура: план записано перед реалізацією
+
+Богдан дозволив імплементацію після запису в wiki. [[module-build-executable-architecture]] містить повний
+підхід, уточнені гарантії, roadmap і критерії першого пілота. Джерело:
+`raw/notes/2026-10-13-module-build-executable-architecture.md`; code HEAD до змін `901465b`.
 
 ## [2026-10-13] ніч: запасні шрифти й шрифти команд Penpot — пункт 8 етапу 5 закрито
 

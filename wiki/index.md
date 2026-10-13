@@ -2,7 +2,7 @@
 type: hub
 title: "Index"
 created: 2026-07-26
-updated: 2026-10-12
+updated: 2026-10-13
 sources: []
 tags: []
 ---
@@ -65,6 +65,8 @@ _Порожньо._
 
 ### module.build
 
+- [[module-build-executable-architecture]] — архітектурні правила, feature contracts, CI, контекст AI і пілот restore/reconnect
+- [[2026-10-13-executable-architecture]] — рішення про AI-розробку через перевірювані правила та тести
 - [[module-build]] — хаб: дизайн-редактор з Claude-чатом як у Pencil; поточний стан двох застосунків і наступний крок
 - [[module-build-log]] — журнал сесій 2026-10-03 → зараз, найновіше зверху (колишні розділи «Статус» хаба)
 - [[module-build-rewrite-plan]] — план переписування у власний застосунок (2026-10-11): етапи 0–7, їхній стан, ризики, ліцензії

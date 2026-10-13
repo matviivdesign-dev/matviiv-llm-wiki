@@ -5,6 +5,7 @@ created: 2026-10-03
 updated: 2026-10-13
 status: active
 sources:
+  - raw/notes/2026-10-13-module-build-executable-architecture.md
   - raw/projects/penpot-ai/2026-10-03-build-session.md
   - raw/projects/penpot-ai/2026-10-04-audit-stickies-dashboard-session.md
   - raw/projects/penpot-ai/2026-10-04-figma-import-research.md
@@ -149,6 +150,9 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
 
 ## Зараз (2026-10-13)
 
+2026-10-13: Богдан доручив впровадити [[module-build-executable-architecture]] після фіксації у wiki:
+dependency checks, контекст для AI й пілот version restore/reconnect. Поки це план у роботі, не готовий захист.
+
 Два застосунки:
 
 - **Старий, на Penpot** — `~/module.build`, живий на :9001, `main` `31458c4` (2026-10-11), не запушений. З 2026-10-11 не
@@ -172,6 +176,10 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
 
 ## Наступний крок (записано 2026-10-13, ніч, після пункту 8 етапу 5)
 
+Уточнення 2026-10-13 за новим дорученням: спочатку architecture checks і пілот
+[[module-build-executable-architecture]]. Попередній продуктовий наступний крок збережено нижче;
+паралельні зміни напрямних не належать до цієї архітектурної ітерації.
+
 Етап 5 зроблено, крім питання 5 (plugin API). Етап 6 потребує сервера й рішень Богдана, тож далі — незроблене з
 етапів 1–2, що рішень не потребує: лінійки відносно виділеної дошки, напрямні лінійок, сітка, власна повернута рамка
 групи; поки Богдан не скаже інакше (питання про хвости модулів чи етап 6, plugin API й запрошення — у [[waiting]]).
@@ -179,6 +187,7 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
 
 ## Сторінки проєкту
 
+- [[module-build-executable-architecture]] — план, критерії готовності й результати перевірюваної архітектури нового застосунку
 - [[module-build-setup]] — Docker/Colima, compose, nginx, launchd, команди; ціна сервера для команди
 - [[module-build-architecture]] — як чат вбудований, пісочниця, провайдери, міст, браузер, розкладка
 - [[module-build-features]] — усі функції чату й переробленого UI

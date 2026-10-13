@@ -5,6 +5,7 @@ created: 2026-10-11
 updated: 2026-10-13
 status: active
 sources:
+  - raw/notes/2026-10-13-module-build-executable-architecture.md
   - raw/projects/penpot-ai/2026-10-11-design-port.md
   - raw/projects/penpot-ai/2026-10-11-rewrite-build-session.md
   - raw/projects/penpot-ai/2026-10-11-rewrite-research-and-plan.md
@@ -61,6 +62,9 @@ tags: []
   вставка з Figma з Figma link, Fonts, Icon Library, Ref Library — є з 2026-10-12/13). Детально — у плані.
 
 ## Як влаштовано
+
+Оновлення процесу 2026-10-13: [[module-build-executable-architecture]] — дозволена до реалізації
+перевірювана модель залежностей і пілот restore/reconnect; нижче опис поточного застосунку, не майбутніх пакетів.
 
 Один репозиторій на npm workspaces (рішення «монорепо — так», обговорено з Богданом 2026-10-11: один коміт на
 зміну, що зачіпає модель, сервер і застосунок; спільні типи без публікації пакетів; ділити лише те, що заживе
