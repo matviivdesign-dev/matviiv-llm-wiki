@@ -5,6 +5,7 @@ created: 2026-10-11
 updated: 2026-10-13
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-10-13-workload-measurements-implementation.md
   - raw/projects/penpot-ai/2026-10-13-restore-ordering-implementation.md
   - raw/projects/penpot-ai/2026-10-13-merge-checkpoints-implementation.md
   - raw/projects/penpot-ai/2026-10-13-access-boundary-implementation.md
@@ -79,6 +80,8 @@ failure/retry і захист History від stale response. Чиста копі
 [[module-build-executable-architecture]]. Це не повний security audit чи release readiness.
 MB-RESTORE-003 (`aa5a522`, 2026-10-13): backup/restore/save attempt у спільній per-file черзі, access rechecks;
 чиста копія — 426 тестів + 34 PG, browser/type/arch/docs. Не cross-store rollback чи нова conflict policy.
+MB-WORKLOAD-001 (`d17d12a`, 2026-10-13): opt-in synthetic WS benchmark 1k/10k × 2/8; 9 samples пройшли.
+Чиста копія — 435 тестів + 34 PG, browser/type/arch/docs. Lifecycle retention потребує профілювання, не production leak diagnosis.
 
 - Репозиторій `~/module.build-next`, локальний git на `main`, ~22 коміти, **без remote і без push**
   (репозиторій на GitHub ще не створено — відкрите питання до Богдана). `~/module.build` не змінювався.

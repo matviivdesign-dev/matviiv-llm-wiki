@@ -5,6 +5,8 @@ created: 2026-10-13
 updated: 2026-10-13
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-10-13-workload-measurements-implementation.md
+  - raw/projects/penpot-ai/2026-10-13-workload-measurements-report.json
   - raw/notes/2026-10-13-module-build-workload-measurements.md
   - raw/projects/penpot-ai/2026-10-13-restore-ordering-implementation.md
   - raw/notes/2026-10-13-module-build-restore-ordering.md
@@ -31,9 +33,10 @@ tags: [architecture, testing]
 ---
 # module.build-next — виконувана архітектура
 
-У роботі 2026-10-13: MB-WORKLOAD-001 — відтворювані synthetic WS workloads 1k/10k фігур, 2/8 клієнтів,
-restore/reconnect/save correctness і вимірювання. План до коду: `raw/notes/2026-10-13-module-build-workload-measurements.md`.
-Це локальний стенд з memory storage/auth fixtures, не PostgreSQL/WAN/SLO доказ чи нові production limits.
+Реалізовано 2026-10-13: MB-WORKLOAD-001 (`d17d12a`), wiki-план `b44a5b7` до коду — reproducible synthetic
+WS workloads 1k/10k фігур, 2/8 клієнтів, correctness і JSON-вимірювання. Чиста копія: 435 тестів + 34 PG,
+browser/type/arch/docs; 9 measured samples пройшли, 12 features / ті самі 2 exceptions.
+Memory storage/auth fixtures — не PostgreSQL/WAN/SLO доказ. Далі — профілювання lifecycle retention.
 
 Реалізовано 2026-10-13: MB-RESTORE-003 (`aa5a522`), wiki-план `bb5e15a` до коду — одна per-file черга
 для backup, restore та спроби збереження, з повторною перевіркою доступу. Чиста копія: 426 тестів +
@@ -115,13 +118,30 @@ static checks → runtime evidence → актуалізація моделі.
 
 ## Результат
 
-Поточне доповнення `aa5a522`: точна копія стану перед кожним restore, без проміжної чужої правки;
+Поточне доповнення `d17d12a`: `npm run bench:collaboration -- --profile full`, по три вимірювання на workload,
+кожне в окремому процесі з warmup. Повні raw samples/hash/environment —
+`raw/projects/penpot-ai/2026-10-13-workload-measurements-report.json`; пояснення й verification —
+`raw/projects/penpot-ai/2026-10-13-workload-measurements-implementation.md`.
+
+Локальні медіани, ms; прості фігури, memory store з 10 ms delay, не production latency:
+
+| Фігури / клієнти | Initial sync + save barriers | Restore + queued writes | Reconnect + save |
+|---|---:|---:|---:|
+| 1 000 / 2 | 83,5 | 61,9 | 64,8 |
+| 10 000 / 2 | 563,0 | 254,5 | 154,5 |
+| 10 000 / 8 | 1 692,0 | 256,6 | 169,8 |
+
+Найдовша з цих фаз — initial sync. Після cleanup/GC великих сценаріїв лишається додаткова heap-пам'ять;
+retaining paths ще не досліджено, production leak не встановлено. Fresh children ізолюють повтори, не
+виправляють retention. Наступний зріз — bounded lifecycle/heap profiling, тоді цільова оптимізація;
+погоджені workload/SLO й conflict policy — [[waiting]].
+
+Попереднє доповнення `aa5a522`: точна копія стану перед кожним restore, без проміжної чужої правки;
 повторний доступ після черги й backup. Backup failure не застосовує restore; save failure після apply
 лишає 202 і retry поточного стану. Реальний HTTP/PG тест відтворив стару гонку на `4aa3edb` і пройшов
 на виправленні. Докази: `raw/projects/penpot-ai/2026-10-13-restore-ordering-implementation.md`.
-Single-process, без rollback довільного apply error; вже передані дані не відкликаються. Наступний
-безпечний технічний зріз — відтворювані вимірювання великих документів/конкурентних клієнтів перед
-вибором resource limits. Production workload/SLO й offline conflict policy — [[waiting]].
+Single-process, без rollback довільного apply error; вже передані дані не відкликаються. Вимірювання
+великих документів/конкурентних клієнтів додано вище; production workload/SLO й offline conflict policy — [[waiting]].
 
 Попереднє доповнення `4aa3edb`: атомарний DB commit копій server-before/prepared-result до native apply;
 per-file черга incoming/direct writes і повторна перевірка доступу. History дозволяє перегляд, restore,

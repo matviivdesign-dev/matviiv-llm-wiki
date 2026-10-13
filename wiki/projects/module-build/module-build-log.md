@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-10-13
 sources:
+  - raw/projects/penpot-ai/2026-10-13-workload-measurements-implementation.md
   - raw/notes/2026-10-13-module-build-workload-measurements.md
   - raw/projects/penpot-ai/2026-10-13-restore-ordering-implementation.md
   - raw/notes/2026-10-13-module-build-restore-ordering.md
@@ -82,6 +83,15 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-13] Workload measurements — реалізовано й виміряно
+
+Code `d17d12a`, wiki-план `b44a5b7`; [[module-build-executable-architecture]]. Докази й повний JSON:
+`raw/projects/penpot-ai/2026-10-13-workload-measurements-implementation.md`.
+Чиста копія: 435 тестів / 49 файлів + 34 PG, browser/type/arch/docs; 3 workloads × 3 measured samples,
+кожен з окремим warmup/process. 10k/8: initial sync 1 692 ms, restore+queued 257 ms median, не production SLO.
+Early repeated-process harness уперся в heap cap; arrays cleanup/ізоляція вимірювань додані без підняття cap.
+Lifecycle retention лишається для профілювання, root cause не встановлено. Runtime не змінено; без push/deploy/live DB.
 
 ## [2026-10-13] Workload measurements — план до коду
 

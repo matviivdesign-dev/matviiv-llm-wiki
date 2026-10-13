@@ -1487,3 +1487,9 @@ CI-команда додана, remote enforcement/push/deploy не викону
 
 Джерело `raw/notes/2026-10-13-module-build-workload-measurements.md`: MB-WORKLOAD-001 після «Далі», [[module-build-executable-architecture]].
 Оновлено [[me]], [[index]], журнал; [[waiting]] переглянуто: workload/SLO й conflict policy відкриті. Decisions/themes без нових міжпроєктних рішень чи патернів.
+
+## [2026-10-13] ingest | module.build: workload baseline реалізовано
+
+Джерела `raw/projects/penpot-ai/2026-10-13-workload-measurements-implementation.md` і повний JSON report; code `d17d12a`, wiki-план `b44a5b7`. Чиста копія: 435 тестів + 34 PG, browser/type/arch/docs, 9 measured samples.
+Оновлено [[module-build-executable-architecture]], хаби/журнал, [[me]], [[index]], [[waiting]]. Далі lifecycle heap profiling; SLO/conflict policy відкриті. Decisions/themes переглянуто: нових міжпроєктних рішень чи патернів немає.
+Runtime, user DB і паралельні UI-зміни не чіпали; без push/deploy, старі raw незмінні. Пошук оновлюється лише для matviiv-wiki.
