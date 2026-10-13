@@ -1,0 +1,1137 @@
+{
+  "schemaVersion": 1,
+  "feature": "MB-LIFECYCLE-002",
+  "method": "Diagnostic summaries from separate clean-checkout profiler runs, one warmup and one profiled sample each. Forced-GC object counts are separate from timings.",
+  "limits": [
+    "No production runtime/dependency change; snapshot lifetime is a harness method change, not production speedup.",
+    "Same-process server, clients, memory storage and verification; no DB/WAN or production files.",
+    "Progress intervals include untimed checks. timedGcMs clips PerformanceObserver GC events to an approximate timed window (progress callback precedes the actual timer by a small amount).",
+    "Inspector self durations are sampled timeDelta attribution over the whole scenario, not exact server-only CPU. Profiler overhead can change timings. One sample per configuration cannot establish latency distributions or causal historical regressions.",
+    "Full inspector profiles remain at sourceArtifact local paths with hashes; this archive retains summaries/call paths, not complete CPU traces."
+  ],
+  "counts": [
+    {
+      "revision": "d6ef1c2f1924fdc9f49473a7246c5fae44a20266",
+      "workingTree": "clean",
+      "correctness": "passed",
+      "initial": 1,
+      "phases": [
+        {
+          "phase": "fixture",
+          "documents": 1
+        },
+        {
+          "phase": "decode",
+          "documents": 2
+        },
+        {
+          "phase": "initialSync",
+          "documents": 3
+        },
+        {
+          "phase": "burstConvergence",
+          "documents": 6
+        },
+        {
+          "phase": "restoreAndQueuedWrites",
+          "documents": 6
+        },
+        {
+          "phase": "reconnect",
+          "documents": 7
+        },
+        {
+          "phase": "noopReconnect",
+          "documents": 9
+        },
+        {
+          "phase": "explicitSave",
+          "documents": 9
+        },
+        {
+          "phase": "verifyDesigns",
+          "documents": 9
+        },
+        {
+          "phase": "cleanup",
+          "documents": 10
+        }
+      ],
+      "afterCleanup": 1,
+      "limits": [
+        "Separate forced-GC object-count diagnostic; timings intentionally omitted. Two clients and 24 simple shapes; not production capacity or natural GC behavior."
+      ]
+    },
+    {
+      "revision": "9c8df3067181064f4b9d2b8d9bc2834964df746f",
+      "workingTree": "clean",
+      "correctness": "passed",
+      "initial": 1,
+      "phases": [
+        {
+          "phase": "fixture",
+          "documents": 1
+        },
+        {
+          "phase": "decode",
+          "documents": 1
+        },
+        {
+          "phase": "initialSync",
+          "documents": 1
+        },
+        {
+          "phase": "burstConvergence",
+          "documents": 4
+        },
+        {
+          "phase": "restoreAndQueuedWrites",
+          "documents": 4
+        },
+        {
+          "phase": "reconnect",
+          "documents": 4
+        },
+        {
+          "phase": "noopReconnect",
+          "documents": 4
+        },
+        {
+          "phase": "explicitSave",
+          "documents": 4
+        },
+        {
+          "phase": "verifyDesigns",
+          "documents": 4
+        },
+        {
+          "phase": "cleanup",
+          "documents": 4
+        }
+      ],
+      "afterCleanup": 1,
+      "limits": [
+        "Separate forced-GC object-count diagnostic; timings intentionally omitted. Two clients and 24 simple shapes; not production capacity or natural GC behavior."
+      ]
+    }
+  ],
+  "profiles": [
+    {
+      "label": "before-clean",
+      "sourceArtifact": "/private/tmp/module-build-churn-profile.zFFSKc/before-clean-2.json",
+      "sourceArtifactSha256": "857852ed7297a7e04eab161cbf7cc6f4d9546867221d7da5f76318060f54bc6d",
+      "revision": "d6ef1c2f1924fdc9f49473a7246c5fae44a20266",
+      "workingTree": "clean",
+      "node": "v22.22.3",
+      "workload": {
+        "nodes": 10000,
+        "clients": 2,
+        "rounds": 10,
+        "storageDelayMs": 10,
+        "timeoutMs": 15000
+      },
+      "result": {
+        "correctness": "passed",
+        "fixtureSha256": "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+        "fixtureBytes": 2514258,
+        "savedBytes": 2514408,
+        "checkpointBytes": 5028815,
+        "restoreBackups": 1,
+        "checkpointPairs": 1,
+        "storeCalls": 6,
+        "timingsMs": {
+          "build": 74.94733300000007,
+          "encode": 38.375,
+          "decode": 106.60116599999992,
+          "initialSync": 569.0374159999997,
+          "burstConvergence": 4.9412499999998545,
+          "restoreAndQueuedWrites": 248.52395799999977,
+          "reconnect": 380.5416660000001,
+          "noopReconnect": 38.38920899999994,
+          "explicitSave": 33.72333400000025
+        },
+        "totalMs": 2020.0248330000004,
+        "cpuMs": {
+          "user": 3793.048,
+          "system": 183.573
+        },
+        "processMemory": {
+          "heapAtStartBytes": 14844160,
+          "rssBytes": 914604032,
+          "heapUsedBytes": 660984344,
+          "maxRssKiB": 893360
+        },
+        "eventLoopMs": {
+          "samples": 31,
+          "mean": 65.48169496774193,
+          "max": 286.523391
+        }
+      },
+      "summary": [
+        {
+          "phase": "fixture",
+          "interval": 114.4447909999999,
+          "heapMiB": 14.165115356445312,
+          "gcMs": 24.13679200410843,
+          "timedMs": null,
+          "timedGcMs": null
+        },
+        {
+          "phase": "decode",
+          "interval": 108.13545900000008,
+          "heapMiB": 61.51548767089844,
+          "gcMs": 35.29266795516014,
+          "timedMs": 106.60116599999992,
+          "timedGcMs": 35.29266795516014
+        },
+        {
+          "phase": "initialSync",
+          "interval": 569.0723330000001,
+          "heapMiB": 119.65763092041016,
+          "gcMs": 83.64896190166473,
+          "timedMs": 569.0374159999997,
+          "timedGcMs": 83.64896190166473
+        },
+        {
+          "phase": "burstConvergence",
+          "interval": 4.978458000000046,
+          "heapMiB": 262.10508728027344,
+          "gcMs": 0,
+          "timedMs": 4.9412499999998545,
+          "timedGcMs": 0
+        },
+        {
+          "phase": "restoreAndQueuedWrites",
+          "interval": 333.01174999999967,
+          "heapMiB": 263.42821502685547,
+          "gcMs": 45.959959983825684,
+          "timedMs": 248.52395799999977,
+          "timedGcMs": 26.476417005062103
+        },
+        {
+          "phase": "reconnect",
+          "interval": 516.5770000000002,
+          "heapMiB": 410.3328323364258,
+          "gcMs": 73.92453905940101,
+          "timedMs": 380.5416660000001,
+          "timedGcMs": 32.58062502741814
+        },
+        {
+          "phase": "noopReconnect",
+          "interval": 38.41675000000032,
+          "heapMiB": 530.6945877075195,
+          "gcMs": 0,
+          "timedMs": 38.38920899999994,
+          "timedGcMs": 0
+        },
+        {
+          "phase": "explicitSave",
+          "interval": 33.7568339999998,
+          "heapMiB": 537.1713333129883,
+          "gcMs": 0,
+          "timedMs": 33.72333400000025,
+          "timedGcMs": 0
+        },
+        {
+          "phase": "verifyDesigns",
+          "interval": 301.68120799999997,
+          "heapMiB": 543.2797775268555,
+          "gcMs": 43.56816706061363,
+          "timedMs": null,
+          "timedGcMs": null
+        },
+        {
+          "phase": "cleanup",
+          "interval": 60.04950000000008,
+          "heapMiB": 630.3931121826172,
+          "gcMs": 0,
+          "timedMs": null,
+          "timedGcMs": null
+        }
+      ],
+      "totalGcMs": 306.5310879647732,
+      "wholeScenarioTopSampledMicroseconds": [
+        [
+          "(garbage collector) @ :0",
+          382080
+        ],
+        [
+          "integrate @ [checkout]/node_modules/yjs/dist/yjs.mjs:9910",
+          166873
+        ],
+        [
+          "(idle) @ :0",
+          138251
+        ],
+        [
+          "(anonymous) @ [checkout]/node_modules/yjs/dist/yjs.mjs:216",
+          113750
+        ],
+        [
+          "writeAny @ [checkout]/node_modules/lib0/encoding.js:544",
+          96044
+        ],
+        [
+          "canonical @ [checkout]/scripts/workload/fixture.ts:30",
+          89461
+        ],
+        [
+          "(anonymous) @ [checkout]/node_modules/yjs/dist/yjs.mjs:6082",
+          76251
+        ],
+        [
+          "decodeUTF8 @ :0",
+          60671
+        ],
+        [
+          "integrateStructs @ [checkout]/node_modules/yjs/dist/yjs.mjs:1496",
+          55750
+        ],
+        [
+          "encodeInto @ :0",
+          46836
+        ]
+      ],
+      "deleteSetStacks": [
+        {
+          "sampledSelfMs": 52.29,
+          "path": [
+            "(anonymous) @ [checkout]/node_modules/yjs/dist/yjs.mjs:216",
+            "createDeleteSetFromStructStore @ [checkout]/node_modules/yjs/dist/yjs.mjs:214",
+            "writeStateAsUpdate @ [checkout]/node_modules/yjs/dist/yjs.mjs:1773",
+            "encodeStateAsUpdateV2 @ [checkout]/node_modules/yjs/dist/yjs.mjs:1791",
+            "encodeStateAsUpdate @ [checkout]/node_modules/yjs/dist/yjs.mjs:1824",
+            "writeSyncStep2 @ [checkout]/node_modules/y-protocols/sync.js:59",
+            "readSyncStep1 @ [checkout]/node_modules/y-protocols/sync.js:71",
+            "readSyncMessage @ [checkout]/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:248",
+            "runMicrotasks @ :0",
+            "processTicksAndRejections @ node:internal/process/task_queues:71",
+            "(root) @ :0"
+          ]
+        },
+        {
+          "sampledSelfMs": 2.459,
+          "path": [
+            "(anonymous) @ [checkout]/node_modules/yjs/dist/yjs.mjs:216",
+            "createDeleteSetFromStructStore @ [checkout]/node_modules/yjs/dist/yjs.mjs:214",
+            "writeStateAsUpdate @ [checkout]/node_modules/yjs/dist/yjs.mjs:1773",
+            "encodeStateAsUpdateV2 @ [checkout]/node_modules/yjs/dist/yjs.mjs:1791",
+            "checkpointMerge @ [checkout]/packages/server/src/recovery-checkpoints.ts:11",
+            "beforeSync @ [checkout]/packages/server/src/collaboration.ts:51",
+            "(anonymous) @ [checkout]/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:1563",
+            "runMicrotasks @ :0",
+            "processTicksAndRejections @ node:internal/process/task_queues:71",
+            "(root) @ :0"
+          ]
+        },
+        {
+          "sampledSelfMs": 52.709,
+          "path": [
+            "(anonymous) @ [checkout]/node_modules/yjs/dist/yjs.mjs:216",
+            "createDeleteSetFromStructStore @ [checkout]/node_modules/yjs/dist/yjs.mjs:214",
+            "writeStateAsUpdate @ [checkout]/node_modules/yjs/dist/yjs.mjs:1773",
+            "encodeStateAsUpdateV2 @ [checkout]/node_modules/yjs/dist/yjs.mjs:1791",
+            "encodeStateAsUpdate @ [checkout]/node_modules/yjs/dist/yjs.mjs:1824",
+            "writeSyncStep2 @ [checkout]/node_modules/y-protocols/sync.js:59",
+            "readSyncStep1 @ [checkout]/node_modules/y-protocols/sync.js:71",
+            "readSyncMessage @ [checkout]/node_modules/y-protocols/sync.js:118",
+            "applySyncMessage @ [checkout]/node_modules/@hocuspocus/provider/dist/hocuspocus-provider.esm.js:470",
+            "apply @ [checkout]/node_modules/@hocuspocus/provider/dist/hocuspocus-provider.esm.js:433",
+            "onMessage @ [checkout]/node_modules/@hocuspocus/provider/dist/hocuspocus-provider.esm.js:881",
+            "onMessage @ [checkout]/node_modules/@hocuspocus/provider/dist/hocuspocus-provider.esm.js:307",
+            "(anonymous) @ [checkout]/node_modules/@hocuspocus/provider/dist/hocuspocus-provider.esm.js:25",
+            "emit @ [checkout]/node_modules/@hocuspocus/provider/dist/hocuspocus-provider.esm.js:23",
+            "onMessageHandler @ [checkout]/node_modules/@hocuspocus/provider/dist/hocuspocus-provider.esm.js:258",
+            "(anonymous) @ node:internal/event_target:780",
+            "dispatchEvent @ node:internal/event_target:764",
+            "fireEvent @ node:internal/deps/undici/undici:11881",
+            "websocketMessageReceived @ node:internal/deps/undici/undici:11886",
+            "run @ node:internal/deps/undici/undici:12473",
+            "_write @ node:internal/deps/undici/undici:12462",
+            "writeOrBuffer @ node:internal/streams/writable:548",
+            "_write @ node:internal/streams/writable:453",
+            "Writable.write @ node:internal/streams/writable:504",
+            "onSocketData @ node:internal/deps/undici/undici:12263",
+            "emit @ node:events:466",
+            "addChunk @ node:internal/streams/readable:550",
+            "readableAddChunkPushByteMode @ node:internal/streams/readable:463",
+            "Readable.push @ node:internal/streams/readable:387",
+            "onStreamRead @ node:internal/stream_base_commons:166",
+            "(root) @ :0"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "after-clean",
+      "sourceArtifact": "/private/tmp/module-build-churn-profile.zFFSKc/after-clean-2.json",
+      "sourceArtifactSha256": "8f7afc9923cc1390b104d7415b459673943258883a7538e0f49ceaaeeee97f06",
+      "revision": "9c8df3067181064f4b9d2b8d9bc2834964df746f",
+      "workingTree": "clean",
+      "node": "v22.22.3",
+      "workload": {
+        "nodes": 10000,
+        "clients": 2,
+        "rounds": 10,
+        "storageDelayMs": 10,
+        "timeoutMs": 15000
+      },
+      "result": {
+        "correctness": "passed",
+        "fixtureSha256": "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+        "fixtureBytes": 2514258,
+        "savedBytes": 2514408,
+        "checkpointBytes": 5028814,
+        "restoreBackups": 1,
+        "checkpointPairs": 1,
+        "storeCalls": 6,
+        "timingsMs": {
+          "build": 62.226084000000355,
+          "encode": 29.61462500000016,
+          "decode": 89.827542,
+          "initialSync": 561.698875,
+          "burstConvergence": 4.975792000000183,
+          "restoreAndQueuedWrites": 295.91391699999986,
+          "reconnect": 508.11566700000003,
+          "noopReconnect": 93.45674999999937,
+          "explicitSave": 47.48408400000062
+        },
+        "totalMs": 2374.83825,
+        "cpuMs": {
+          "user": 4054.465,
+          "system": 165.158
+        },
+        "processMemory": {
+          "heapAtStartBytes": 14745872,
+          "rssBytes": 727793664,
+          "heapUsedBytes": 266735128,
+          "maxRssKiB": 721680
+        },
+        "eventLoopMs": {
+          "samples": 28,
+          "mean": 85.282816,
+          "max": 369.623039
+        }
+      },
+      "summary": [
+        {
+          "phase": "fixture",
+          "interval": 92.97470900000008,
+          "heapMiB": 14.072013854980469,
+          "gcMs": 17.19300001859665,
+          "timedMs": null,
+          "timedGcMs": null
+        },
+        {
+          "phase": "decode",
+          "interval": 92.33624999999984,
+          "heapMiB": 62.857460021972656,
+          "gcMs": 29.402126044034958,
+          "timedMs": 89.827542,
+          "timedGcMs": 29.402126044034958
+        },
+        {
+          "phase": "initialSync",
+          "interval": 561.732708,
+          "heapMiB": 91.19229888916016,
+          "gcMs": 82.55466893315315,
+          "timedMs": 561.698875,
+          "timedGcMs": 82.55466893315315
+        },
+        {
+          "phase": "burstConvergence",
+          "interval": 5.052292000000307,
+          "heapMiB": 195.6385726928711,
+          "gcMs": 0,
+          "timedMs": 4.975792000000183,
+          "timedGcMs": 0
+        },
+        {
+          "phase": "restoreAndQueuedWrites",
+          "interval": 358.3869159999999,
+          "heapMiB": 196.82501983642578,
+          "gcMs": 60.247749000787735,
+          "timedMs": 295.91391699999986,
+          "timedGcMs": 43.906122982501984
+        },
+        {
+          "phase": "reconnect",
+          "interval": 740.8851250000002,
+          "heapMiB": 311.1637268066406,
+          "gcMs": 146.2698330283165,
+          "timedMs": 508.11566700000003,
+          "timedGcMs": 57.343834072351456
+        },
+        {
+          "phase": "noopReconnect",
+          "interval": 93.52579199999946,
+          "heapMiB": 394.8979949951172,
+          "gcMs": 2.364500015974045,
+          "timedMs": 93.45674999999937,
+          "timedGcMs": 2.364500015974045
+        },
+        {
+          "phase": "explicitSave",
+          "interval": 47.52354199999991,
+          "heapMiB": 399.80074310302734,
+          "gcMs": 0,
+          "timedMs": 47.48408400000062,
+          "timedGcMs": 0
+        },
+        {
+          "phase": "verifyDesigns",
+          "interval": 382.4885000000004,
+          "heapMiB": 405.90392303466797,
+          "gcMs": 67.93450400233269,
+          "timedMs": null,
+          "timedGcMs": null
+        },
+        {
+          "phase": "cleanup",
+          "interval": 67.68329100000028,
+          "heapMiB": 254.41144561767578,
+          "gcMs": 0,
+          "timedMs": null,
+          "timedGcMs": null
+        }
+      ],
+      "totalGcMs": 405.9663810431957,
+      "wholeScenarioTopSampledMicroseconds": [
+        [
+          "(garbage collector) @ :0",
+          459496
+        ],
+        [
+          "integrate @ [checkout]/node_modules/yjs/dist/yjs.mjs:9910",
+          230169
+        ],
+        [
+          "(idle) @ :0",
+          149999
+        ],
+        [
+          "writeAny @ [checkout]/node_modules/lib0/encoding.js:544",
+          114126
+        ],
+        [
+          "(anonymous) @ [checkout]/node_modules/yjs/dist/yjs.mjs:216",
+          93041
+        ],
+        [
+          "canonical @ [checkout]/scripts/workload/fixture.ts:43",
+          92750
+        ],
+        [
+          "(anonymous) @ [checkout]/node_modules/yjs/dist/yjs.mjs:6082",
+          82500
+        ],
+        [
+          "getMissing @ [checkout]/node_modules/yjs/dist/yjs.mjs:9863",
+          77170
+        ],
+        [
+          "integrateStructs @ [checkout]/node_modules/yjs/dist/yjs.mjs:1496",
+          60499
+        ],
+        [
+          "decodeUTF8 @ :0",
+          56833
+        ]
+      ],
+      "deleteSetStacks": [
+        {
+          "sampledSelfMs": 3.8760000000000003,
+          "path": [
+            "(anonymous) @ [checkout]/node_modules/yjs/dist/yjs.mjs:216",
+            "createDeleteSetFromStructStore @ [checkout]/node_modules/yjs/dist/yjs.mjs:214",
+            "writeStateAsUpdate @ [checkout]/node_modules/yjs/dist/yjs.mjs:1773",
+            "encodeStateAsUpdateV2 @ [checkout]/node_modules/yjs/dist/yjs.mjs:1791",
+            "encodeStateAsUpdate @ [checkout]/node_modules/yjs/dist/yjs.mjs:1824",
+            "writeSyncStep2 @ [checkout]/node_modules/y-protocols/sync.js:59",
+            "readSyncStep1 @ [checkout]/node_modules/y-protocols/sync.js:71",
+            "readSyncMessage @ [checkout]/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:248",
+            "runMicrotasks @ :0",
+            "processTicksAndRejections @ node:internal/process/task_queues:71",
+            "(root) @ :0"
+          ]
+        },
+        {
+          "sampledSelfMs": 2.9989999999999997,
+          "path": [
+            "(anonymous) @ [checkout]/node_modules/yjs/dist/yjs.mjs:216",
+            "createDeleteSetFromStructStore @ [checkout]/node_modules/yjs/dist/yjs.mjs:214",
+            "writeStateAsUpdate @ [checkout]/node_modules/yjs/dist/yjs.mjs:1773",
+            "encodeStateAsUpdateV2 @ [checkout]/node_modules/yjs/dist/yjs.mjs:1791",
+            "(anonymous) @ [checkout]/packages/server/src/persistence.ts:10",
+            "runMicrotasks @ :0",
+            "processTicksAndRejections @ node:internal/process/task_queues:71",
+            "(root) @ :0"
+          ]
+        },
+        {
+          "sampledSelfMs": 2.5,
+          "path": [
+            "(anonymous) @ [checkout]/node_modules/yjs/dist/yjs.mjs:216",
+            "createDeleteSetFromStructStore @ [checkout]/node_modules/yjs/dist/yjs.mjs:214",
+            "snapshot @ [checkout]/node_modules/yjs/dist/yjs.mjs:2673",
+            "checkpointMerge @ [checkout]/packages/server/src/recovery-checkpoints.ts:11",
+            "beforeSync @ [checkout]/packages/server/src/collaboration.ts:51",
+            "(anonymous) @ [checkout]/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:1563",
+            "runMicrotasks @ :0",
+            "processTicksAndRejections @ node:internal/process/task_queues:71",
+            "(root) @ :0"
+          ]
+        },
+        {
+          "sampledSelfMs": 32.791,
+          "path": [
+            "(anonymous) @ [checkout]/node_modules/yjs/dist/yjs.mjs:216",
+            "createDeleteSetFromStructStore @ [checkout]/node_modules/yjs/dist/yjs.mjs:214",
+            "writeStateAsUpdate @ [checkout]/node_modules/yjs/dist/yjs.mjs:1773",
+            "encodeStateAsUpdateV2 @ [checkout]/node_modules/yjs/dist/yjs.mjs:1791",
+            "encodeStateAsUpdate @ [checkout]/node_modules/yjs/dist/yjs.mjs:1824",
+            "writeSyncStep2 @ [checkout]/node_modules/y-protocols/sync.js:59",
+            "readSyncStep1 @ [checkout]/node_modules/y-protocols/sync.js:71",
+            "readSyncMessage @ [checkout]/node_modules/y-protocols/sync.js:118",
+            "applySyncMessage @ [checkout]/node_modules/@hocuspocus/provider/dist/hocuspocus-provider.esm.js:470",
+            "apply @ [checkout]/node_modules/@hocuspocus/provider/dist/hocuspocus-provider.esm.js:433",
+            "onMessage @ [checkout]/node_modules/@hocuspocus/provider/dist/hocuspocus-provider.esm.js:881",
+            "onMessage @ [checkout]/node_modules/@hocuspocus/provider/dist/hocuspocus-provider.esm.js:307",
+            "(anonymous) @ [checkout]/node_modules/@hocuspocus/provider/dist/hocuspocus-provider.esm.js:25",
+            "emit @ [checkout]/node_modules/@hocuspocus/provider/dist/hocuspocus-provider.esm.js:23",
+            "onMessageHandler @ [checkout]/node_modules/@hocuspocus/provider/dist/hocuspocus-provider.esm.js:258",
+            "(anonymous) @ node:internal/event_target:780",
+            "dispatchEvent @ node:internal/event_target:764",
+            "fireEvent @ node:internal/deps/undici/undici:11881",
+            "websocketMessageReceived @ node:internal/deps/undici/undici:11886",
+            "run @ node:internal/deps/undici/undici:12473",
+            "_write @ node:internal/deps/undici/undici:12462",
+            "writeOrBuffer @ node:internal/streams/writable:548",
+            "_write @ node:internal/streams/writable:453",
+            "Writable.write @ node:internal/streams/writable:504",
+            "onSocketData @ node:internal/deps/undici/undici:12263",
+            "emit @ node:events:466",
+            "addChunk @ node:internal/streams/readable:550",
+            "readableAddChunkPushByteMode @ node:internal/streams/readable:463",
+            "Readable.push @ node:internal/streams/readable:387",
+            "onStreamRead @ node:internal/stream_base_commons:166",
+            "(root) @ :0"
+          ]
+        },
+        {
+          "sampledSelfMs": 45.74999999999999,
+          "path": [
+            "(anonymous) @ [checkout]/node_modules/yjs/dist/yjs.mjs:216",
+            "createDeleteSetFromStructStore @ [checkout]/node_modules/yjs/dist/yjs.mjs:214",
+            "snapshot @ [checkout]/node_modules/yjs/dist/yjs.mjs:2673",
+            "checkpointMerge @ [checkout]/packages/server/src/recovery-checkpoints.ts:11",
+            "beforeSync @ [checkout]/packages/server/src/collaboration.ts:51",
+            "(anonymous) @ [checkout]/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:1563",
+            "(root) @ :0"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "before-clean",
+      "sourceArtifact": "/private/tmp/module-build-churn-profile.zFFSKc/before-clean-8.json",
+      "sourceArtifactSha256": "52ba1d3c61c6e530c51edd983d5d830132bfdd8e837ef186050f2a7f74c99815",
+      "revision": "d6ef1c2f1924fdc9f49473a7246c5fae44a20266",
+      "workingTree": "clean",
+      "node": "v22.22.3",
+      "workload": {
+        "nodes": 10000,
+        "clients": 8,
+        "rounds": 10,
+        "storageDelayMs": 10,
+        "timeoutMs": 15000
+      },
+      "result": {
+        "correctness": "passed",
+        "fixtureSha256": "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+        "fixtureBytes": 2514258,
+        "savedBytes": 2514650,
+        "checkpointBytes": 5029297,
+        "restoreBackups": 1,
+        "checkpointPairs": 1,
+        "storeCalls": 12,
+        "timingsMs": {
+          "build": 75.79462500000045,
+          "encode": 29.429041000000325,
+          "decode": 99.28874999999971,
+          "initialSync": 1706.1689590000005,
+          "burstConvergence": 10.334917000000132,
+          "restoreAndQueuedWrites": 219.71512499999972,
+          "reconnect": 346.779125,
+          "noopReconnect": 49.6387079999995,
+          "explicitSave": 37.96112500000072
+        },
+        "totalMs": 3729.893833,
+        "cpuMs": {
+          "user": 6920.38,
+          "system": 429.924
+        },
+        "processMemory": {
+          "heapAtStartBytes": 15437936,
+          "rssBytes": 1362935808,
+          "heapUsedBytes": 961613592,
+          "maxRssKiB": 1348272
+        },
+        "eventLoopMs": {
+          "samples": 48,
+          "mean": 77.92571733333332,
+          "max": 891.813887
+        }
+      },
+      "summary": [
+        {
+          "phase": "fixture",
+          "interval": 106.3559580000001,
+          "heapMiB": 14.732162475585938,
+          "gcMs": 25.07849994301796,
+          "timedMs": null,
+          "timedGcMs": null
+        },
+        {
+          "phase": "decode",
+          "interval": 102.16499999999996,
+          "heapMiB": 60.74530792236328,
+          "gcMs": 30.28600099682808,
+          "timedMs": 99.28874999999971,
+          "timedGcMs": 30.28600099682808
+        },
+        {
+          "phase": "initialSync",
+          "interval": 1706.2006250000004,
+          "heapMiB": 119.62543487548828,
+          "gcMs": 278.7213718891144,
+          "timedMs": 1706.1689590000005,
+          "timedGcMs": 278.7213718891144
+        },
+        {
+          "phase": "burstConvergence",
+          "interval": 11.0815419999999,
+          "heapMiB": 614.7556915283203,
+          "gcMs": 0,
+          "timedMs": 10.334917000000132,
+          "timedGcMs": 0
+        },
+        {
+          "phase": "restoreAndQueuedWrites",
+          "interval": 311.20308300000033,
+          "heapMiB": 620.2631072998047,
+          "gcMs": 49.197622030973434,
+          "timedMs": 219.71512499999972,
+          "timedGcMs": 25.528041005134583
+        },
+        {
+          "phase": "reconnect",
+          "interval": 497.2862919999998,
+          "heapMiB": 759.7296676635742,
+          "gcMs": 84.04945999383926,
+          "timedMs": 346.779125,
+          "timedGcMs": 35.896794974803925
+        },
+        {
+          "phase": "noopReconnect",
+          "interval": 49.67595799999981,
+          "heapMiB": 1003.4051666259766,
+          "gcMs": 5.959457993507385,
+          "timedMs": 49.6387079999995,
+          "timedGcMs": 5.959457993507385
+        },
+        {
+          "phase": "explicitSave",
+          "interval": 38.00620799999979,
+          "heapMiB": 996.0317001342773,
+          "gcMs": 0,
+          "timedMs": 37.96112500000072,
+          "timedGcMs": 0
+        },
+        {
+          "phase": "verifyDesigns",
+          "interval": 908.0275420000007,
+          "heapMiB": 1002.1098098754883,
+          "gcMs": 159.59204503893852,
+          "timedMs": null,
+          "timedGcMs": null
+        },
+        {
+          "phase": "cleanup",
+          "interval": 60.6591669999998,
+          "heapMiB": 917.0991287231445,
+          "gcMs": 2.1744159758090973,
+          "timedMs": null,
+          "timedGcMs": null
+        }
+      ],
+      "totalGcMs": 635.0588738620281,
+      "wholeScenarioTopSampledMicroseconds": [
+        [
+          "(garbage collector) @ :0",
+          731542
+        ],
+        [
+          "(anonymous) @ [checkout]/node_modules/yjs/dist/yjs.mjs:6082",
+          323502
+        ],
+        [
+          "integrate @ [checkout]/node_modules/yjs/dist/yjs.mjs:9910",
+          279167
+        ],
+        [
+          "canonical @ [checkout]/scripts/workload/fixture.ts:30",
+          247040
+        ],
+        [
+          "(idle) @ :0",
+          189834
+        ],
+        [
+          "writeAny @ [checkout]/node_modules/lib0/encoding.js:544",
+          162209
+        ],
+        [
+          "(anonymous) @ [checkout]/node_modules/yjs/dist/yjs.mjs:216",
+          125208
+        ],
+        [
+          "encodeInto @ :0",
+          106543
+        ],
+        [
+          "encodeInto @ node:internal/encoding:356",
+          100122
+        ],
+        [
+          "_writeVarStringNative @ [checkout]/node_modules/lib0/encoding.js:306",
+          97460
+        ]
+      ],
+      "deleteSetStacks": [
+        {
+          "sampledSelfMs": 60.041,
+          "path": [
+            "(anonymous) @ [checkout]/node_modules/yjs/dist/yjs.mjs:216",
+            "createDeleteSetFromStructStore @ [checkout]/node_modules/yjs/dist/yjs.mjs:214",
+            "writeStateAsUpdate @ [checkout]/node_modules/yjs/dist/yjs.mjs:1773",
+            "encodeStateAsUpdateV2 @ [checkout]/node_modules/yjs/dist/yjs.mjs:1791",
+            "encodeStateAsUpdate @ [checkout]/node_modules/yjs/dist/yjs.mjs:1824",
+            "writeSyncStep2 @ [checkout]/node_modules/y-protocols/sync.js:59",
+            "readSyncStep1 @ [checkout]/node_modules/y-protocols/sync.js:71",
+            "readSyncMessage @ [checkout]/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:248",
+            "runMicrotasks @ :0",
+            "processTicksAndRejections @ node:internal/process/task_queues:71",
+            "(root) @ :0"
+          ]
+        },
+        {
+          "sampledSelfMs": 2.542,
+          "path": [
+            "(anonymous) @ [checkout]/node_modules/yjs/dist/yjs.mjs:216",
+            "createDeleteSetFromStructStore @ [checkout]/node_modules/yjs/dist/yjs.mjs:214",
+            "snapshot @ [checkout]/node_modules/yjs/dist/yjs.mjs:2673",
+            "checkpointMerge @ [checkout]/packages/server/src/recovery-checkpoints.ts:11",
+            "beforeSync @ [checkout]/packages/server/src/collaboration.ts:51",
+            "(anonymous) @ [checkout]/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:1563",
+            "runMicrotasks @ :0",
+            "processTicksAndRejections @ node:internal/process/task_queues:71",
+            "(root) @ :0"
+          ]
+        },
+        {
+          "sampledSelfMs": 58.875,
+          "path": [
+            "(anonymous) @ [checkout]/node_modules/yjs/dist/yjs.mjs:216",
+            "createDeleteSetFromStructStore @ [checkout]/node_modules/yjs/dist/yjs.mjs:214",
+            "writeStateAsUpdate @ [checkout]/node_modules/yjs/dist/yjs.mjs:1773",
+            "encodeStateAsUpdateV2 @ [checkout]/node_modules/yjs/dist/yjs.mjs:1791",
+            "encodeStateAsUpdate @ [checkout]/node_modules/yjs/dist/yjs.mjs:1824",
+            "writeSyncStep2 @ [checkout]/node_modules/y-protocols/sync.js:59",
+            "readSyncStep1 @ [checkout]/node_modules/y-protocols/sync.js:71",
+            "readSyncMessage @ [checkout]/node_modules/y-protocols/sync.js:118",
+            "applySyncMessage @ [checkout]/node_modules/@hocuspocus/provider/dist/hocuspocus-provider.esm.js:470",
+            "apply @ [checkout]/node_modules/@hocuspocus/provider/dist/hocuspocus-provider.esm.js:433",
+            "onMessage @ [checkout]/node_modules/@hocuspocus/provider/dist/hocuspocus-provider.esm.js:881",
+            "onMessage @ [checkout]/node_modules/@hocuspocus/provider/dist/hocuspocus-provider.esm.js:307",
+            "(anonymous) @ [checkout]/node_modules/@hocuspocus/provider/dist/hocuspocus-provider.esm.js:25",
+            "emit @ [checkout]/node_modules/@hocuspocus/provider/dist/hocuspocus-provider.esm.js:23",
+            "onMessageHandler @ [checkout]/node_modules/@hocuspocus/provider/dist/hocuspocus-provider.esm.js:258",
+            "(anonymous) @ node:internal/event_target:780",
+            "dispatchEvent @ node:internal/event_target:764",
+            "fireEvent @ node:internal/deps/undici/undici:11881",
+            "websocketMessageReceived @ node:internal/deps/undici/undici:11886",
+            "run @ node:internal/deps/undici/undici:12473",
+            "_write @ node:internal/deps/undici/undici:12462",
+            "writeOrBuffer @ node:internal/streams/writable:548",
+            "_write @ node:internal/streams/writable:453",
+            "Writable.write @ node:internal/streams/writable:504",
+            "onSocketData @ node:internal/deps/undici/undici:12263",
+            "emit @ node:events:466",
+            "addChunk @ node:internal/streams/readable:550",
+            "readableAddChunkPushByteMode @ node:internal/streams/readable:463",
+            "Readable.push @ node:internal/streams/readable:387",
+            "onStreamRead @ node:internal/stream_base_commons:166",
+            "(root) @ :0"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "after-clean",
+      "sourceArtifact": "/private/tmp/module-build-churn-profile.zFFSKc/after-clean-8.json",
+      "sourceArtifactSha256": "5e16931af8aa9b325f85ca6e54f9334e44bd328c1cc0f53940cf119aa5931e1a",
+      "revision": "9c8df3067181064f4b9d2b8d9bc2834964df746f",
+      "workingTree": "clean",
+      "node": "v22.22.3",
+      "workload": {
+        "nodes": 10000,
+        "clients": 8,
+        "rounds": 10,
+        "storageDelayMs": 10,
+        "timeoutMs": 15000
+      },
+      "result": {
+        "correctness": "passed",
+        "fixtureSha256": "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+        "fixtureBytes": 2514258,
+        "savedBytes": 2514650,
+        "checkpointBytes": 5029298,
+        "restoreBackups": 1,
+        "checkpointPairs": 1,
+        "storeCalls": 12,
+        "timingsMs": {
+          "build": 57.495334000000184,
+          "encode": 34.91491700000006,
+          "decode": 91.57966599999963,
+          "initialSync": 1649.6809999999996,
+          "burstConvergence": 11.611542000000554,
+          "restoreAndQueuedWrites": 311.55624999999964,
+          "reconnect": 347.3748340000002,
+          "noopReconnect": 42.32166700000016,
+          "explicitSave": 36.2651249999999
+        },
+        "totalMs": 3641.8860409999998,
+        "cpuMs": {
+          "user": 6294.308,
+          "system": 294.753
+        },
+        "processMemory": {
+          "heapAtStartBytes": 15327568,
+          "rssBytes": 1309884416,
+          "heapUsedBytes": 1041826408,
+          "maxRssKiB": 1279184
+        },
+        "eventLoopMs": {
+          "samples": 45,
+          "mean": 81.16105671111112,
+          "max": 794.296319
+        }
+      },
+      "summary": [
+        {
+          "phase": "fixture",
+          "interval": 93.57370899999933,
+          "heapMiB": 14.626853942871094,
+          "gcMs": 20.011875987052917,
+          "timedMs": null,
+          "timedGcMs": null
+        },
+        {
+          "phase": "decode",
+          "interval": 94.44291599999997,
+          "heapMiB": 56.47075653076172,
+          "gcMs": 27.4293330013752,
+          "timedMs": 91.57966599999963,
+          "timedGcMs": 27.4293330013752
+        },
+        {
+          "phase": "initialSync",
+          "interval": 1649.7200840000005,
+          "heapMiB": 84.56379699707031,
+          "gcMs": 241.03754076361656,
+          "timedMs": 1649.6809999999996,
+          "timedGcMs": 241.03754076361656
+        },
+        {
+          "phase": "burstConvergence",
+          "interval": 11.646165999999539,
+          "heapMiB": 542.6136093139648,
+          "gcMs": 0,
+          "timedMs": 11.611542000000554,
+          "timedGcMs": 0
+        },
+        {
+          "phase": "restoreAndQueuedWrites",
+          "interval": 411.6230000000005,
+          "heapMiB": 548.1705093383789,
+          "gcMs": 67.33337303996086,
+          "timedMs": 311.55624999999964,
+          "timedGcMs": 38.37141606211662
+        },
+        {
+          "phase": "reconnect",
+          "interval": 493.23091699999986,
+          "heapMiB": 631.7630233764648,
+          "gcMs": 79.32229089736938,
+          "timedMs": 347.3748340000002,
+          "timedGcMs": 34.98670998215675
+        },
+        {
+          "phase": "noopReconnect",
+          "interval": 42.36333300000024,
+          "heapMiB": 860.5976257324219,
+          "gcMs": 2.247500002384186,
+          "timedMs": 42.32166700000016,
+          "timedGcMs": 2.247500002384186
+        },
+        {
+          "phase": "explicitSave",
+          "interval": 36.30458399999952,
+          "heapMiB": 853.1840362548828,
+          "gcMs": 0,
+          "timedMs": 36.2651249999999,
+          "timedGcMs": 0
+        },
+        {
+          "phase": "verifyDesigns",
+          "interval": 809.0984160000007,
+          "heapMiB": 859.2734222412109,
+          "gcMs": 106.15816202759743,
+          "timedMs": null,
+          "timedGcMs": null
+        },
+        {
+          "phase": "cleanup",
+          "interval": 65.02349999999933,
+          "heapMiB": 993.5946426391602,
+          "gcMs": 9.473625004291534,
+          "timedMs": null,
+          "timedGcMs": null
+        }
+      ],
+      "totalGcMs": 553.0137007236481,
+      "wholeScenarioTopSampledMicroseconds": [
+        [
+          "(garbage collector) @ :0",
+          671082
+        ],
+        [
+          "(anonymous) @ [checkout]/node_modules/yjs/dist/yjs.mjs:6082",
+          317583
+        ],
+        [
+          "integrate @ [checkout]/node_modules/yjs/dist/yjs.mjs:9910",
+          258583
+        ],
+        [
+          "canonical @ [checkout]/scripts/workload/fixture.ts:43",
+          213667
+        ],
+        [
+          "writeAny @ [checkout]/node_modules/lib0/encoding.js:544",
+          187627
+        ],
+        [
+          "(idle) @ :0",
+          143249
+        ],
+        [
+          "(anonymous) @ [checkout]/node_modules/yjs/dist/yjs.mjs:216",
+          131502
+        ],
+        [
+          "decodeUTF8 @ :0",
+          108206
+        ],
+        [
+          "encodeInto @ node:internal/encoding:356",
+          106294
+        ],
+        [
+          "encodeInto @ :0",
+          91788
+        ]
+      ],
+      "deleteSetStacks": [
+        {
+          "sampledSelfMs": 67.209,
+          "path": [
+            "(anonymous) @ [checkout]/node_modules/yjs/dist/yjs.mjs:216",
+            "createDeleteSetFromStructStore @ [checkout]/node_modules/yjs/dist/yjs.mjs:214",
+            "writeStateAsUpdate @ [checkout]/node_modules/yjs/dist/yjs.mjs:1773",
+            "encodeStateAsUpdateV2 @ [checkout]/node_modules/yjs/dist/yjs.mjs:1791",
+            "encodeStateAsUpdate @ [checkout]/node_modules/yjs/dist/yjs.mjs:1824",
+            "writeSyncStep2 @ [checkout]/node_modules/y-protocols/sync.js:59",
+            "readSyncStep1 @ [checkout]/node_modules/y-protocols/sync.js:71",
+            "readSyncMessage @ [checkout]/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:248",
+            "runMicrotasks @ :0",
+            "processTicksAndRejections @ node:internal/process/task_queues:71",
+            "(root) @ :0"
+          ]
+        },
+        {
+          "sampledSelfMs": 2.5,
+          "path": [
+            "(anonymous) @ [checkout]/node_modules/yjs/dist/yjs.mjs:216",
+            "createDeleteSetFromStructStore @ [checkout]/node_modules/yjs/dist/yjs.mjs:214",
+            "snapshot @ [checkout]/node_modules/yjs/dist/yjs.mjs:2673",
+            "checkpointMerge @ [checkout]/packages/server/src/recovery-checkpoints.ts:11",
+            "beforeSync @ [checkout]/packages/server/src/collaboration.ts:51",
+            "(anonymous) @ [checkout]/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:1563",
+            "runMicrotasks @ :0",
+            "processTicksAndRejections @ node:internal/process/task_queues:71",
+            "(root) @ :0"
+          ]
+        },
+        {
+          "sampledSelfMs": 54.126000000000005,
+          "path": [
+            "(anonymous) @ [checkout]/node_modules/yjs/dist/yjs.mjs:216",
+            "createDeleteSetFromStructStore @ [checkout]/node_modules/yjs/dist/yjs.mjs:214",
+            "writeStateAsUpdate @ [checkout]/node_modules/yjs/dist/yjs.mjs:1773",
+            "encodeStateAsUpdateV2 @ [checkout]/node_modules/yjs/dist/yjs.mjs:1791",
+            "encodeStateAsUpdate @ [checkout]/node_modules/yjs/dist/yjs.mjs:1824",
+            "writeSyncStep2 @ [checkout]/node_modules/y-protocols/sync.js:59",
+            "readSyncStep1 @ [checkout]/node_modules/y-protocols/sync.js:71",
+            "readSyncMessage @ [checkout]/node_modules/y-protocols/sync.js:118",
+            "applySyncMessage @ [checkout]/node_modules/@hocuspocus/provider/dist/hocuspocus-provider.esm.js:470",
+            "apply @ [checkout]/node_modules/@hocuspocus/provider/dist/hocuspocus-provider.esm.js:433",
+            "onMessage @ [checkout]/node_modules/@hocuspocus/provider/dist/hocuspocus-provider.esm.js:881",
+            "onMessage @ [checkout]/node_modules/@hocuspocus/provider/dist/hocuspocus-provider.esm.js:307",
+            "(anonymous) @ [checkout]/node_modules/@hocuspocus/provider/dist/hocuspocus-provider.esm.js:25",
+            "emit @ [checkout]/node_modules/@hocuspocus/provider/dist/hocuspocus-provider.esm.js:23",
+            "onMessageHandler @ [checkout]/node_modules/@hocuspocus/provider/dist/hocuspocus-provider.esm.js:258",
+            "(anonymous) @ node:internal/event_target:780",
+            "dispatchEvent @ node:internal/event_target:764",
+            "fireEvent @ node:internal/deps/undici/undici:11881",
+            "websocketMessageReceived @ node:internal/deps/undici/undici:11886",
+            "run @ node:internal/deps/undici/undici:12473",
+            "_write @ node:internal/deps/undici/undici:12462",
+            "writeOrBuffer @ node:internal/streams/writable:548",
+            "_write @ node:internal/streams/writable:453",
+            "Writable.write @ node:internal/streams/writable:504",
+            "onSocketData @ node:internal/deps/undici/undici:12263",
+            "emit @ node:events:466",
+            "addChunk @ node:internal/streams/readable:550",
+            "readableAddChunkPushByteMode @ node:internal/streams/readable:463",
+            "Readable.push @ node:internal/streams/readable:387",
+            "onStreamRead @ node:internal/stream_base_commons:166",
+            "(root) @ :0"
+          ]
+        },
+        {
+          "sampledSelfMs": 5.125,
+          "path": [
+            "(anonymous) @ [checkout]/node_modules/yjs/dist/yjs.mjs:216",
+            "createDeleteSetFromStructStore @ [checkout]/node_modules/yjs/dist/yjs.mjs:214",
+            "writeStateAsUpdate @ [checkout]/node_modules/yjs/dist/yjs.mjs:1773",
+            "encodeStateAsUpdateV2 @ [checkout]/node_modules/yjs/dist/yjs.mjs:1791",
+            "(anonymous) @ [checkout]/packages/server/src/persistence.ts:10",
+            "(root) @ :0"
+          ]
+        }
+      ]
+    }
+  ]
+}

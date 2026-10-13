@@ -5,6 +5,7 @@ created: 2026-10-11
 updated: 2026-10-13
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-10-13-document-churn-implementation.md
   - raw/projects/penpot-ai/2026-10-13-lifecycle-retention-implementation.md
   - raw/projects/penpot-ai/2026-10-13-workload-measurements-implementation.md
   - raw/projects/penpot-ai/2026-10-13-restore-ordering-implementation.md
@@ -87,6 +88,10 @@ MB-LIFECYCLE-001 (`d6ef1c2`, 2026-10-13): закриття transport heartbeat �
 440 тестів + 34 PG, browser/type/arch/docs. 15 repeated lifecycles — без додаткових tracked objects;
 heap після GC 13–14 MiB. Private API shim до pinned Hocuspocus — явний compatibility debt;
 не доказ per-file/browser leak freedom чи загального прискорення, [[module-build-executable-architecture]].
+MB-LIFECYCLE-002 (`9c8df30`, 2026-10-13): один сервер/anchor, 15 file edit/save/unload/reload cycles,
+reused/distinct names, persisted digest і census. 443 тести + 34 PG, browser/type/arch/docs пройдено;
+tracked objects повертаються до live baseline і початкового після shutdown. Scoped snapshots зменшують
+зайве утримання Y.Docs у вимірювальному стенді; це не зміна production чи доказ повної leak freedom.
 
 - Репозиторій `~/module.build-next`, локальний git на `main`, ~22 коміти, **без remote і без push**
   (репозиторій на GitHub ще не створено — відкрите питання до Богдана). `~/module.build` не змінювався.

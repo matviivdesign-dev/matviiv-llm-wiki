@@ -5,6 +5,7 @@ created: 2026-10-03
 updated: 2026-10-13
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-10-13-document-churn-implementation.md
   - raw/projects/penpot-ai/2026-10-13-lifecycle-retention-implementation.md
   - raw/projects/penpot-ai/2026-10-13-workload-measurements-implementation.md
   - raw/projects/penpot-ai/2026-10-13-restore-ordering-implementation.md
@@ -102,6 +103,11 @@ sources:
 tags: []
 ---
 # module.build
+
+Реалізовано 2026-10-13: MB-LIFECYCLE-002 (`9c8df30`) — автоматична перевірка файлів на одному сервері:
+edit/save/unload/reload, інший активний файл і object census; [[module-build-executable-architecture]].
+Чиста копія: 443 тести + 34 PG, browser/type/arch/docs; 15 document cycles без накопичення tracked objects.
+Виправлено lifetime тимчасових копій у стенді; production code не змінювався, push/deploy не було.
 
 Реалізовано 2026-10-13: MB-LIFECYCLE-001 (`d6ef1c2`) — прибрано heartbeat, що утримував знищений
 сервер; [[module-build-executable-architecture]]. Чиста копія: 440 тестів + 34 PG, browser/type/arch/docs,

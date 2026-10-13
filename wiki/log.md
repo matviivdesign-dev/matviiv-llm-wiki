@@ -1525,3 +1525,10 @@ Runtime, user DB і паралельні UI-зміни не чіпали; без
 [[2026-10-13-website-builder-for-module-build]], index, хаб і waiting. GrapesJS — кандидат після пілота,
 спільний web-документ/UI/AI, окремі Design/3D джерела, правила custom code та публікації.
 Me не змінено: продуктовий напрям обговорюється, реалізація не почалась. Нових міжпроєктних рішень/тем немає.
+
+## [2026-10-13] ingest | module.build: one-server document churn реалізовано
+
+Джерело `raw/projects/penpot-ai/2026-10-13-document-churn-implementation.md`, чотири JSON reports/summaries і два diagnostic scripts; code `9c8df30`, wiki-план `9832450`.
+Чиста копія: 443 тести + 34 PG, browser/type/arch/docs; 15 document cycles, 9 server lifecycles і 9 timing samples. Scratch retention у стенді прибрано, але історичну reconnect регресію не пояснено; далі phase-specific profiling.
+Оновлено [[module-build-executable-architecture]], хаби/журнал, [[me]], [[index]], [[waiting]]. Decisions/themes переглянуто: нових міжпроєктних рішень чи патернів немає; NFR/conflict policy відкриті.
+Без production code changes, push/deploy/live DB; старі raw й Sitemap edits збережено. Пошук оновлюється лише для matviiv-wiki; bounded churn не є production soak/SLO доказом.

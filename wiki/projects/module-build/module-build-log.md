@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-10-13
 sources:
+  - raw/projects/penpot-ai/2026-10-13-document-churn-implementation.md
   - raw/notes/2026-10-13-module-build-document-churn.md
   - raw/projects/penpot-ai/2026-10-13-lifecycle-retention-implementation.md
   - raw/notes/2026-10-13-module-build-lifecycle-retention.md
@@ -86,6 +87,15 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-13] One-server document churn — реалізовано
+
+`9c8df30`, план `9832450`: natural unload/reload без рестарту сервера, reused/distinct файли,
+перевірка save/semantic digest і працездатності окремого anchor. 15 cycles повертають object census
+до live baseline, після shutdown — до initial. 443 тести + 34 PG, browser/type/arch/docs на чистій копії.
+Вимірювальний стенд тепер звільняє scratch Y.Docs у коротких scopes; measurementMethod позначено v2.
+Production runtime не змінювався; CPU/GC атрибуція та обмеження — [[module-build-executable-architecture]],
+джерело `raw/projects/penpot-ai/2026-10-13-document-churn-implementation.md`. Без push/deploy/live DB.
 
 ## [2026-10-13] One-server document churn — план до коду
 

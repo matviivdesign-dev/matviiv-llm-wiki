@@ -4,6 +4,7 @@ title: "Me"
 created: 2026-07-26
 updated: 2026-10-13
 sources:
+  - raw/projects/penpot-ai/2026-10-13-document-churn-implementation.md
   - raw/notes/2026-10-13-module-build-document-churn.md
   - raw/projects/penpot-ai/2026-10-13-lifecycle-retention-implementation.md
   - raw/notes/2026-10-13-module-build-lifecycle-retention.md
@@ -42,12 +43,13 @@ tags: []
 
 ## Зараз (2026-10-13)
 
-У роботі MB-LIFECYCLE-002: багато document lifecycles на одному сервері й пояснення reconnect timings;
-[[module-build-executable-architecture]]. План записано до коду.
+Реалізовано MB-LIFECYCLE-002 (`9c8df30`): перевірка unload/reload на одному сервері, активний інший файл;
+15 document cycles без додаткових tracked objects. Чиста копія: 443 тести + 34 PG, browser/type/arch/docs;
+[[module-build-executable-architecture]]. Тимчасові копії у стенді звільняються раніше; не production speedup.
 
 Реалізовано MB-LIFECYCLE-001 (`d6ef1c2`): transport cleanup після закриття сервера;
 [[module-build-executable-architecture]]. 440 тестів + 34 PG, browser/type/arch/docs; 15 lifecycle cycles
-без додаткових tracked objects. Далі — document churn на одному сервері й sync/reconnect CPU/GC.
+без додаткових tracked objects. Document churn і CPU/GC досліджено наступним зрізом вище.
 
 Реалізовано MB-WORKLOAD-001 (`d17d12a`): відтворювані synthetic WS workloads, 9 вимірювань без втрати даних;
 [[module-build-executable-architecture]]. Чиста копія: 435 тестів + 34 PG, browser/type/arch/docs.

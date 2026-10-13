@@ -5,6 +5,11 @@ created: 2026-10-13
 updated: 2026-10-13
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-10-13-document-churn-implementation.md
+  - raw/projects/penpot-ai/2026-10-13-document-churn-report.json
+  - raw/projects/penpot-ai/2026-10-13-churn-lifecycle-report.json
+  - raw/projects/penpot-ai/2026-10-13-churn-workload-report.json
+  - raw/projects/penpot-ai/2026-10-13-churn-profiling-summary.json
   - raw/notes/2026-10-13-module-build-document-churn.md
   - raw/projects/penpot-ai/2026-10-13-lifecycle-retention-implementation.md
   - raw/projects/penpot-ai/2026-10-13-lifecycle-retention-before.json
@@ -39,8 +44,10 @@ tags: [architecture, testing]
 ---
 # module.build-next — виконувана архітектура
 
-У роботі 2026-10-13: MB-LIFECYCLE-002 — document churn на одному сервері та attribution sync/reconnect
-CPU/GC. План до коду: `raw/notes/2026-10-13-module-build-document-churn.md`; без автоматичного вибору NFR.
+Реалізовано 2026-10-13: MB-LIFECYCLE-002 (`9c8df30`), wiki-план `9832450` до коду. Один сервер/anchor,
+natural unload/reload і saved-state verification; 15 document cycles без додаткових tracked objects.
+Чиста копія: 443 тести + 34 PG, browser/type/arch/docs; 14 features, ті самі 2 exceptions.
+Scope тимчасових snapshot docs у стенді виправлено; CPU/GC дані не означають production speedup.
 
 Реалізовано 2026-10-13: MB-LIFECYCLE-001 (`d6ef1c2`), wiki-план `be01932` до коду. Після native
 store/unload закривається транспортний heartbeat, який утримував знищені сервери й callback state.
@@ -132,7 +139,35 @@ static checks → runtime evidence → актуалізація моделі.
 
 ## Результат
 
-Поточне доповнення `d6ef1c2`: heap snapshot показав `heartbeat timer → adapter hooks → Server → callbacks`.
+Поточне доповнення `9c8df30`: `npm run bench:churn -- --profile full --repeats 5` — 1k/2, 10k/2, 10k/8.
+Сервер і маленький anchor лишаються відкритими; target файли редагуються, отримують save receipts,
+природно вивантажуються після останнього клієнта й завантажуються у свіжий provider. Два storage loads
+на цикл, persisted semantic equality, reused/distinct names і новий saved edit anchor перевірено.
+
+Усі 15 циклів: census `{servers:1, documents:3, providers:1, sockets:1}` — live baseline; один із трьох
+Y.Doc counts є library prototype, решта два — серверний і клієнтський anchor. Після shutdown знову
+`{0,1,0,0}`. Heap між циклами 12,90–13,66 MiB — спостереження, не CI threshold. Окремий старий
+server-lifecycle режим теж пройшов 9 full-profile циклів. Це bounded stress, не довготривалий soak,
+browser/IDB чи доказ звільнення всіх native resources.
+
+У старому timing harness fixture/decode/backup/pair docs утримувались до кінця. Окремий forced-GC probe
+показав перед reconnect 7 → 4 Y.Doc counts, перед фінальною verification 9 → 4; після cleanup обидва
+варіанти повертаються до 1 prototype. `withSnapshot` / `fixtureSnapshot` звільняють тимчасові документи
+після використання, включно з помилками. `measurementMethod: scoped-snapshots-v2` явно відділяє нові
+вимірювання від старих: runtime/dependencies/fixtures/correctness незмінні, production оптимізації немає.
+Докази й commands — `raw/projects/penpot-ai/2026-10-13-document-churn-implementation.md`, JSON sources.
+
+9 measured samples + 9 warmups пройшли. Нові reconnect medians: 64,3 / 336,8 / 407,2 ms для
+1k/2 / 10k/2 / 10k/8. Нижчий live heap не дав стабільного прискорення: в окремих clean CPU profiles
+10k/2 reconnect 380,5 → 508,1 ms, 10k/8 346,8 → 347,4 ms. GC — лише частина витрат; помітні Yjs
+delete-set scans у server/provider sync encoding. Один profile не доводить причину історичної регресії;
+її **не встановлено**, production fix цього зрізу немає.
+
+Наступний технічний крок: окремо виміряти sync encoding клієнта/сервера, підготовку checkpoint і save,
+відділивши їх від GC та verification. Не змінювати CRDT/checkpoint semantics за припущенням.
+Production NFR, offline conflict policy й release gates лишаються відкритими, [[waiting]].
+
+Попереднє доповнення `d6ef1c2`: heap snapshot показав `heartbeat timer → adapter hooks → Server → callbacks`.
 Новий regression спершу впав: після трьох циклів залишались 3 сервери й 9 додаткових документів.
 Виправлення — `onDestroy` і один перевірюваний compatibility adapter до приватного crossws API;
 Hocuspocus зафіксовано на тій самій 4.7.0. Це явний борг для review при upgrade, не новий transport.
@@ -142,8 +177,8 @@ Hocuspocus зафіксовано на тій самій 4.7.0. Це явний 
 порівняння однакових трьох quick cycles: 57,35 → 13,50 MiB. Byte threshold у CI не вигадано.
 Докази/команди/межі — `raw/projects/penpot-ai/2026-10-13-lifecycle-retention-implementation.md` і три JSON sources.
 У timing rerun correctness пройшла, але reconnect medians 10k/2 та 10k/8 виросли до 350/330 ms;
-загального прискорення не заявлено. Далі — document lifecycles на одному довгоживучому сервері й
-окреме профілювання sync/reconnect CPU/GC. Погоджені NFR/conflict policy — [[waiting]].
+загального прискорення не заявлено. Document lifecycles і CPU/GC досліджено наступним зрізом вище;
+погоджені NFR/conflict policy — [[waiting]].
 
 Попереднє доповнення `d17d12a`: `npm run bench:collaboration -- --profile full`, по три вимірювання на workload,
 кожне в окремому процесі з warmup. Повні raw samples/hash/environment —

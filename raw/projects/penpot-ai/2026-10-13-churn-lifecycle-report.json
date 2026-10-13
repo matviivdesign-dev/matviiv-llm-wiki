@@ -1,0 +1,219 @@
+{
+  "schemaVersion": 1,
+  "feature": "MB-LIFECYCLE-001",
+  "startedAt": "2026-10-13T20:47:54.530Z",
+  "options": {
+    "profile": "full",
+    "repeats": 3,
+    "mode": "servers"
+  },
+  "revision": "9c8df3067181064f4b9d2b8d9bc2834964df746f",
+  "workingTree": "clean",
+  "environment": {
+    "node": "v22.22.3",
+    "os": "darwin",
+    "release": "25.6.0",
+    "arch": "arm64",
+    "cpuModel": "Apple M2 Max",
+    "yjs": "13.6.33",
+    "hocuspocus": "4.7.0",
+    "crossws": "0.4.15"
+  },
+  "limits": [
+    "Synthetic loopback server/clients, memory auth/storage and correctness assertions from MB-WORKLOAD-001. No live data, .env, renderer, HTTP/DB auth or PostgreSQL.",
+    "One fresh child per workload, repeated lifecycles in that child, no warmup exclusion. Native signal handlers disabled. Minimal child environment, 1536 MiB old space and 180 second deadline.",
+    "Node 22 experimental v8.queryObjects counts after full GC; compare baseline (may include dependency prototypes). Heap/RSS are observations, not thresholds or proof of all resources being released.",
+    "Counts include server, Y.Doc and provider/socket instances only. This is not a production per-file leak or sustained capacity/SLO test.",
+    "Each cycle destroys the whole server after the collaboration workload."
+  ],
+  "status": "passed",
+  "cases": [
+    {
+      "workload": {
+        "rounds": 10,
+        "storageDelayMs": 10,
+        "timeoutMs": 15000,
+        "nodes": 1000,
+        "clients": 2
+      },
+      "childPid": 26688,
+      "status": "passed",
+      "baseline": {
+        "objects": {
+          "servers": 0,
+          "documents": 1,
+          "providers": 0,
+          "sockets": 0
+        },
+        "heapUsedBytes": 11757384,
+        "rssBytes": 114589696
+      },
+      "samples": [
+        {
+          "cycle": 1,
+          "correctness": "passed",
+          "fixtureSha256": "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+          "objects": {
+            "servers": 0,
+            "documents": 1,
+            "providers": 0,
+            "sockets": 0
+          },
+          "heapUsedBytes": 13667304,
+          "rssBytes": 127991808
+        },
+        {
+          "cycle": 2,
+          "correctness": "passed",
+          "fixtureSha256": "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+          "objects": {
+            "servers": 0,
+            "documents": 1,
+            "providers": 0,
+            "sockets": 0
+          },
+          "heapUsedBytes": 13631600,
+          "rssBytes": 128188416
+        },
+        {
+          "cycle": 3,
+          "correctness": "passed",
+          "fixtureSha256": "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+          "objects": {
+            "servers": 0,
+            "documents": 1,
+            "providers": 0,
+            "sockets": 0
+          },
+          "heapUsedBytes": 14154400,
+          "rssBytes": 129302528
+        }
+      ]
+    },
+    {
+      "workload": {
+        "rounds": 10,
+        "storageDelayMs": 10,
+        "timeoutMs": 15000,
+        "nodes": 10000,
+        "clients": 2
+      },
+      "childPid": 26717,
+      "status": "passed",
+      "baseline": {
+        "objects": {
+          "servers": 0,
+          "documents": 1,
+          "providers": 0,
+          "sockets": 0
+        },
+        "heapUsedBytes": 11757336,
+        "rssBytes": 114933760
+      },
+      "samples": [
+        {
+          "cycle": 1,
+          "correctness": "passed",
+          "fixtureSha256": "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+          "objects": {
+            "servers": 0,
+            "documents": 1,
+            "providers": 0,
+            "sockets": 0
+          },
+          "heapUsedBytes": 13524672,
+          "rssBytes": 181960704
+        },
+        {
+          "cycle": 2,
+          "correctness": "passed",
+          "fixtureSha256": "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+          "objects": {
+            "servers": 0,
+            "documents": 1,
+            "providers": 0,
+            "sockets": 0
+          },
+          "heapUsedBytes": 13578304,
+          "rssBytes": 188907520
+        },
+        {
+          "cycle": 3,
+          "correctness": "passed",
+          "fixtureSha256": "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+          "objects": {
+            "servers": 0,
+            "documents": 1,
+            "providers": 0,
+            "sockets": 0
+          },
+          "heapUsedBytes": 14026184,
+          "rssBytes": 193626112
+        }
+      ]
+    },
+    {
+      "workload": {
+        "rounds": 10,
+        "storageDelayMs": 10,
+        "timeoutMs": 15000,
+        "nodes": 10000,
+        "clients": 8
+      },
+      "childPid": 26980,
+      "status": "passed",
+      "baseline": {
+        "objects": {
+          "servers": 0,
+          "documents": 1,
+          "providers": 0,
+          "sockets": 0
+        },
+        "heapUsedBytes": 11757288,
+        "rssBytes": 114262016
+      },
+      "samples": [
+        {
+          "cycle": 1,
+          "correctness": "passed",
+          "fixtureSha256": "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+          "objects": {
+            "servers": 0,
+            "documents": 1,
+            "providers": 0,
+            "sockets": 0
+          },
+          "heapUsedBytes": 14108704,
+          "rssBytes": 218071040
+        },
+        {
+          "cycle": 2,
+          "correctness": "passed",
+          "fixtureSha256": "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+          "objects": {
+            "servers": 0,
+            "documents": 1,
+            "providers": 0,
+            "sockets": 0
+          },
+          "heapUsedBytes": 14160096,
+          "rssBytes": 228802560
+        },
+        {
+          "cycle": 3,
+          "correctness": "passed",
+          "fixtureSha256": "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+          "objects": {
+            "servers": 0,
+            "documents": 1,
+            "providers": 0,
+            "sockets": 0
+          },
+          "heapUsedBytes": 14256384,
+          "rssBytes": 235798528
+        }
+      ]
+    }
+  ],
+  "finishedAt": "2026-10-13T20:48:18.902Z"
+}
