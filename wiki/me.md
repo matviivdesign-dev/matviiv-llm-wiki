@@ -4,6 +4,7 @@ title: "Me"
 created: 2026-07-26
 updated: 2026-10-13
 sources:
+  - raw/notes/2026-10-13-module-build-durable-save.md
   - raw/projects/penpot-ai/2026-10-13-group-frame-password-port.md
   - raw/projects/penpot-ai/2026-10-13-executable-architecture-pilot.md
   - raw/projects/penpot-ai/2026-10-13-rulers-guides-grids-port.md
@@ -19,7 +20,8 @@ tags: []
 
 Оновлення 2026-10-13: перший зріз [[module-build-executable-architecture]] реалізовано (`41dcce7`) —
 архітектурні перевірки, контекст AI й restore/reconnect-пілот; 342 тести пройдені. Надійність durable save ще
-потребує роботи. Рішення про спосіб розробки — [[2026-10-13-executable-architecture]].
+потребує роботи: 2026-10-13 у роботу взято [[module-build-durable-save]], контракт фіксується до коду.
+Рішення про спосіб розробки — [[2026-10-13-executable-architecture]].
 Паралельно в тому ж коді продуктова сесія закрила лінійки, напрямні, сітки й повернуту рамку групи — етап 2 (ніч
 2026-10-13) — і додала зміну пароля; дві сесії в одному каталозі — [[parallel-claude-sessions]].
 

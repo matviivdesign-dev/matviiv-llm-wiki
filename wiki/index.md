@@ -66,6 +66,7 @@ _Порожньо._
 ### module.build
 
 - [[module-build-executable-architecture]] — перший зріз: dependency gate, контекст AI, WS restore; 342 тести, durable save ще відкрито
+- [[module-build-durable-save]] — контракт наступного зрізу: DB acknowledgement, чесний saved-status, безпечний retry і recovery tests
 - [[2026-10-13-executable-architecture]] — рішення про AI-розробку через перевірювані правила та тести
 - [[module-build]] — хаб: дизайн-редактор з Claude-чатом як у Pencil; поточний стан двох застосунків і наступний крок
 - [[module-build-log]] — журнал сесій 2026-10-03 → зараз, найновіше зверху (колишні розділи «Статус» хаба)

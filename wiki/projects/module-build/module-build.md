@@ -5,6 +5,7 @@ created: 2026-10-03
 updated: 2026-10-13
 status: active
 sources:
+  - raw/notes/2026-10-13-module-build-durable-save.md
   - raw/projects/penpot-ai/2026-10-13-executable-architecture-pilot.md
   - raw/notes/2026-10-13-module-build-executable-architecture.md
   - raw/projects/penpot-ai/2026-10-03-build-session.md
@@ -155,7 +156,8 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
 
 2026-10-13: перший зріз [[module-build-executable-architecture]] реалізовано (`41dcce7`) після запису плану в wiki:
 dependency checks, контекст AI, generated docs і WS-пілот restore/reconnect; 342 тести та локальні checks пройдені.
-Відтворено ризик sync без durable save; production-надійність і весь roadmap не оголошено готовими.
+Відтворено ризик sync без durable save; 2026-10-13 у роботу взято [[module-build-durable-save]].
+Production-надійність і весь roadmap не оголошено готовими.
 
 Два застосунки:
 
@@ -195,6 +197,7 @@ durable-save contract, деталі — [[module-build-executable-architecture]]
 ## Сторінки проєкту
 
 - [[module-build-executable-architecture]] — план, критерії готовності й результати перевірюваної архітектури нового застосунку
+- [[module-build-durable-save]] — наступний зріз: підтверджений запис, помилки БД, retry без повторного restore
 - [[module-build-setup]] — Docker/Colima, compose, nginx, launchd, команди; ціна сервера для команди
 - [[module-build-architecture]] — як чат вбудований, пісочниця, провайдери, міст, браузер, розкладка
 - [[module-build-features]] — усі функції чату й переробленого UI

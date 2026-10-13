@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-10-13
 sources:
+  - raw/notes/2026-10-13-module-build-durable-save.md
   - raw/projects/penpot-ai/2026-10-13-group-frame-password-port.md
   - raw/projects/penpot-ai/2026-10-13-executable-architecture-pilot.md
   - raw/projects/penpot-ai/2026-10-13-rulers-guides-grids-port.md
@@ -61,6 +62,12 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-13] надійне збереження — контракт до реалізації
+
+Богдан доручив наступний крок; [[module-build-durable-save]] взято перед schema/application separation.
+План: commit acknowledgement, UI status/retry, serialized/atomic writes, isolated PostgreSQL drill.
+Джерело `raw/notes/2026-10-13-module-build-durable-save.md`; на момент запису код ще не змінено.
 
 ## [2026-10-13] ніч: власна повернута рамка групи, зміна пароля — етап 2 закрито
 

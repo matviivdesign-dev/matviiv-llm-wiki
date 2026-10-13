@@ -1367,3 +1367,8 @@ Sync без durable save відтворено тестом, не виправл�
 [[module-build-next]], [[module-build-rewrite-plan]] (етап 2 закрито; пункт 7 етапу 2 позначено зробленим у пункті 6 етапу 5),
 [[module-build-log]], хаб [[module-build]] (наступний крок — пункт 8 етапу 4), [[waiting]] (slides-speed, перевірка й 5
 хвилин сесій), [[me]]. Нових рішень і тем немає; закомічено на спільну гілку `ingest/module-build-executable-architecture`.
+
+## [2026-10-13] capture | module.build: durable-save contract до коду
+
+Дозвіл і план — `raw/notes/2026-10-13-module-build-durable-save.md`; нова [[module-build-durable-save]], оновлено архітектурний план, хаб, журнал, [[me]], [[index]].
+[[waiting]] переглянуто: offline/NFR рішення ще відкриті, нових немає. Це реалізація наявного рішення, не нова тема чи міжпроєктне рішення; результати ще не заявлені.

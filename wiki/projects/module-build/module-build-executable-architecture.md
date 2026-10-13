@@ -5,6 +5,7 @@ created: 2026-10-13
 updated: 2026-10-13
 status: active
 sources:
+  - raw/notes/2026-10-13-module-build-durable-save.md
   - raw/projects/penpot-ai/2026-10-13-executable-architecture-pilot.md
   - raw/notes/2026-10-13-module-build-executable-architecture.md
 tags: [architecture, testing]
@@ -85,5 +86,6 @@ static checks → runtime evidence → актуалізація моделі.
 Postgres durability, справжню HTTP/session/tenant isolation і offline-конфлікти цей пілот не сертифікує.
 `npm audit` показує 18 advisories (6 high); remediation не входила до цього зрізу.
 
-Наступний технічний зріз — schema/application separation і контракт надійного збереження;
+2026-10-13: у роботу взято [[module-build-durable-save]] — спочатку контракт і wiki, потім реалізація.
+Schema/application separation іде після цього зрізу;
 продуктові рішення про offline writes та NFR — у [[waiting]]. Весь roadmap не оголошено виконаним.
