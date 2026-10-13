@@ -67,6 +67,7 @@ sources:
   - raw/projects/penpot-ai/2026-10-13-components-slice-2.md
   - raw/projects/penpot-ai/2026-10-13-components-slice-3-variants.md
   - raw/projects/penpot-ai/2026-10-13-components-slice-4-libraries.md
+  - raw/projects/penpot-ai/2026-10-13-drag-out-of-board-bug.md
 tags: []
 ---
 # module.build
@@ -145,7 +146,7 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
 
 - **Старий, на Penpot** — `~/module.build`, живий на :9001, `main` `31458c4` (2026-10-11), не запушений. З 2026-10-11 не
   змінюється; чекає рішення, з якого моменту отримує лише виправлення.
-- **Новий, свій** — `~/module.build-next`, локальний `main` до `b73b7bf` (2026-10-13), без remote: репозиторій на
+- **Новий, свій** — `~/module.build-next`, локальний `main` до `27de72e` (2026-10-13), без remote: репозиторій на
   GitHub не створено. Етапи [[module-build-rewrite-plan]] на 2026-10-12: 0 і 1 зроблено (2026-10-11); 2 майже все
   (лишились лінійки з напрямними, сітка, повернута рамка групи); 3 основне є (лишились документи як вкладення,
   бюджети ключа команди); 4 триває з 2026-10-12 — дошка на Excalidraw готова, Sitemap як у Relume, Nodes з ComfyUI, Pen 3D (сцени й 3D-шари),

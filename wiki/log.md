@@ -1286,3 +1286,8 @@ Meshy → моделювання; рішення немає), [[module-build-3d-
 За планом після «Роби далі». Джерело `raw/projects/penpot-ai/2026-10-13-components-slice-4-libraries.md`; оновлено [[module-build-next]] (стан, числа, рядок e2e,
 «чого немає»), [[module-build-rewrite-plan]] (пункт 1 етапу 5 закрито), [[module-build-log]], хаб [[module-build]]
 (коміт `b73b7bf`, наступний крок — Variables), [[waiting]], `me.md`.
+
+## [2026-10-13] capture | Богдан: елементи зникають при перетягуванні — виправлено
+
+Слова Богдана зі скриншотом записано у `raw/projects/penpot-ai/2026-10-13-drag-out-of-board-bug.md`; причина й виправлення там само. Оновлено [[module-build-next]]
+(пастка, рядок e2e, числа), [[module-build-log]], хаб [[module-build]] (коміт `27de72e`), [[waiting]] (перевірити на своїй машині).
