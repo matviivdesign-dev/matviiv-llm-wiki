@@ -5,6 +5,7 @@ created: 2026-10-13
 updated: 2026-10-13
 status: active
 sources:
+  - raw/notes/2026-10-13-module-build-safe-batches.md
   - raw/projects/penpot-ai/2026-10-13-application-edits-implementation.md
   - raw/notes/2026-10-13-module-build-application-edits.md
   - raw/projects/penpot-ai/2026-10-13-schema-separation-implementation.md
@@ -16,6 +17,8 @@ sources:
 tags: [architecture, testing]
 ---
 # module.build-next — виконувана архітектура
+
+У роботі 2026-10-13: [[module-build-safe-batches]] — контракт rejection-before-write й надійного undo до коду.
 
 Узгоджений підхід і план для [[module-build-next]], батьківський хаб [[module-build]]. Джерело —
 `raw/notes/2026-10-13-module-build-executable-architecture.md`: скріншоти, обговорення, перевірка коду і дозвіл

@@ -65,6 +65,7 @@ _Порожньо._
 
 ### module.build
 
+- [[module-build-safe-batches]] — у роботі: невалідний пакет без запису, undo до notifications, явні межі атомарності
 - [[module-build-application-edits]] — реалізовано: UI/AI apply без renderer; 375 тестів + 2 PG і browser; далі безпечні failed batches
 - [[module-build-executable-architecture]] — dependency gate, контекст AI, restore, durable save, schema й application apply; roadmap і межі
 - [[module-build-durable-save]] — реалізовано: DB receipt, чесний saved-status, retry; 356 тестів + 2 PostgreSQL-тести й browser check

@@ -5,6 +5,7 @@ created: 2026-10-03
 updated: 2026-10-13
 status: active
 sources:
+  - raw/notes/2026-10-13-module-build-safe-batches.md
   - raw/projects/penpot-ai/2026-10-13-application-edits-implementation.md
   - raw/notes/2026-10-13-module-build-application-edits.md
   - raw/projects/penpot-ai/2026-10-13-schema-separation-implementation.md
@@ -91,7 +92,7 @@ tags: []
 # module.build
 
 Архітектурний зріз реалізовано 2026-10-13: [[module-build-application-edits]] (`a7d23c4`) — єдиний
-edit pipeline UI/AI без renderer; далі безпечна обробка помилок пакетів операцій.
+edit pipeline UI/AI без renderer; [[module-build-safe-batches]] у роботі, контракт записано до коду.
 
 > З 2026-10-08 проєкт називається **module.build** (раніше penpot-ai). Богдан: «також перейменуй весь додаток на
 > module.build - це нова назва», «Назву всюди зміни». Репозиторій — приватний `matviivdesign-dev/module.build`,

@@ -1405,3 +1405,8 @@ Sync без durable save відтворено тестом, не виправл�
 Джерело `raw/projects/penpot-ai/2026-10-13-application-edits-implementation.md`, code `a7d23c4`, wiki-план `a334c2a` до коду.
 Чиста копія: 375 тестів + 2 PG, type/arch/docs; окремий browser UI/AI/renderer/undo/save пройшов. Оновлено [[module-build-application-edits]], архітектурний план, хаби, [[me]], [[index]], журнал.
 [[waiting]] переглянуто: offline/NFR без змін; нових міжпроєктних рішень чи тем немає. Наступне — failed batches без втрати undo; push/deploy не було.
+
+## [2026-10-13] capture | module.build: safe batches до коду
+
+Дозвіл «працюй далі» й контракт — `raw/notes/2026-10-13-module-build-safe-batches.md`; нова [[module-build-safe-batches]].
+Оновлено архітектурний план, хаб, журнал, [[me]], [[index]]. Offline/NFR без змін; це продовження чинного рішення, результатів ще немає.
