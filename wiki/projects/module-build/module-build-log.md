@@ -40,6 +40,7 @@ sources:
   - raw/projects/penpot-ai/2026-10-13-module-tests-port.md
   - raw/projects/penpot-ai/2026-10-13-components-slice-1.md
   - raw/projects/penpot-ai/2026-10-13-components-slice-2.md
+  - raw/projects/penpot-ai/2026-10-13-components-slice-3-variants.md
 tags: []
 ---
 # module.build — журнал
@@ -47,6 +48,14 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-13] день: компоненти, третій зріз — варіанти
+
+За планом після swap і Update main. Контейнер варіантів з головними, властивості зі значеннями на головних, ⌘K
+робить набір, Add variant, властивості на контейнері, Make plain; копія перемикається випадайками зі збереженням
+перевизначень за іменами шарів; шари, картка набору, агент (make_variants, add_variant, set_property, switch),
+імпорт полів Penpot. 9 unit + 11 e2e (разом 268 unit, `components.mjs` 53), регресія зелена. Коміт `79b6a29`.
+Джерело `raw/projects/penpot-ai/2026-10-13-components-slice-3-variants.md`.
 
 ## [2026-10-13] день: компоненти, другий зріз — swap і Update main
 

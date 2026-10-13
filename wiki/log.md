@@ -1273,3 +1273,10 @@ Meshy → моделювання; рішення немає), [[module-build-3d-
 (стан, числа, рядок e2e, «чого немає»), [[module-build-rewrite-plan]] (пункт 1 етапу 5: swap і Update main зроблено),
 [[module-build-log]], хаб [[module-build]] (коміт `672433d`, наступний крок — варіанти й бібліотеки), [[waiting]]
 (питання «що перше» знято, перевірка на машині Богдана лишається), `me.md`.
+
+## [2026-10-13] ingest | module.build-next: компоненти, третій зріз — варіанти
+
+За планом після «Роби далі». Джерело `raw/projects/penpot-ai/2026-10-13-components-slice-3-variants.md`; оновлено
+[[module-build-next]] (стан, числа, рядок e2e, «чого немає»), [[module-build-rewrite-plan]] (пункт 1 етапу 5: лишились
+бібліотеки між файлами), [[module-build-log]], хаб [[module-build]] (коміт `79b6a29`, наступний крок — бібліотеки),
+[[waiting]] (перевірка варіантів), `me.md`.
