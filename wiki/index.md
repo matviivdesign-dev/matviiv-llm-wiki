@@ -71,7 +71,7 @@ _Порожньо._
 - [[module-build-access-boundary]] — реалізовано: fresh sessions, HTTP/WS admission, file/chat isolation; 15 real access tests і межі
 - [[module-build-safe-batches]] — реалізовано: невалідний пакет без запису, надійне undo; 391 тест + 2 PG і browser; межі атомарності
 - [[module-build-application-edits]] — спільний UI/AI apply без renderer; frozen поведінка й undo; failed batches посилено окремим зрізом
-- [[module-build-executable-architecture]] — checks і recovery safety; batching та binary merge відхилено, 467 тестів
+- [[module-build-executable-architecture]] — checks і recovery safety; план bounded reuse прототипу, production cache вимкнений
 - [[module-build-durable-save]] — реалізовано: DB receipt, чесний saved-status, retry; 356 тестів + 2 PostgreSQL-тести й browser check
 - [[module-build-schema-separation]] — реалізовано: model без canvas, 14 → 2 exceptions; 361 тест + 2 PG, старі документи й API сумісні
 - [[2026-10-13-executable-architecture]] — рішення про AI-розробку через перевірювані правила та тести

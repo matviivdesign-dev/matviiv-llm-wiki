@@ -4,6 +4,7 @@ title: "Me"
 created: 2026-07-26
 updated: 2026-10-14
 sources:
+  - raw/notes/2026-10-14-module-build-checkpoint-reuse.md
   - raw/projects/penpot-ai/2026-10-14-materialization-investigation.md
   - raw/notes/2026-10-14-module-build-checkpoint-materialization.md
   - raw/projects/penpot-ai/2026-10-14-checkpoint-preparation-experiment.md
@@ -48,6 +49,9 @@ tags: []
 питання до wiki — [[questions]]; збережені відповіді — `answers/`.
 
 ## Зараз (2026-10-14)
+
+За «роби далі» — diagnostic-only прототип повторного використання готових recovery bytes, з перевіркою
+актуальності й пам'яті; план у [[module-build-executable-architecture]]. Production cache не вмикаємо.
 
 Materialization-дослідження завершено: binary merge нееквівалентний, merge + normalization повільніший
 у A/B. `9eb9635` додав лише 3 тести/AC8; чиста копія 467 тестів, type/arch/docs, runtime незмінний.

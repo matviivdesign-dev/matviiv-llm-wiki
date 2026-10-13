@@ -5,6 +5,7 @@ created: 2026-10-13
 updated: 2026-10-14
 status: active
 sources:
+  - raw/notes/2026-10-14-module-build-checkpoint-reuse.md
   - raw/projects/penpot-ai/2026-10-14-materialization-investigation.md
   - raw/projects/penpot-ai/2026-10-14-materialization-comparison-report.json
   - raw/notes/2026-10-14-module-build-checkpoint-materialization.md
@@ -53,6 +54,11 @@ sources:
 tags: [architecture, testing]
 ---
 # module.build-next — виконувана архітектура
+
+План до коду 2026-10-14 за «роби далі»: diagnostic-only прототип повторного використання готової пари
+за exact document/update/before, один bounded entry з expiry/disposal. Окремо cold, identical retry,
+здорові змінні reconnect та пам'ять; production cache не вмикаємо. Результату ще немає, джерело
+`raw/notes/2026-10-14-module-build-checkpoint-reuse.md`.
 
 Результат 2026-10-14 після wiki-плану `b84f51f`: обидва materialization-кандидати відхилено.
 Binary merge не зберігає normalized representation; merge + normalization не прискорює reconnect.

@@ -1574,3 +1574,9 @@ Adoption лише після correctness і повторного clean A/B; бе
 `raw/projects/penpot-ai/2026-10-14-materialization-investigation.md` + 8 artifacts: direct binary merge нееквівалентний, merge + normalization без виграшу у 30 clean A/B samples; wiki-план `b84f51f`.
 Main `9eb9635` — лише 3 тести/AC8/docs; чиста копія 467 тестів, type/arch/docs. PG/browser не повторювали, runtime незмінний; старі raw й сторонні Sitemap edits збережено.
 Оновлено [[module-build-executable-architecture]], хаби/журнал, [[me]], [[index]], [[waiting]]. Decisions/themes переглянуто, нових міжпроєктних правил немає; NFR/conflict policy відкриті. Без push/deploy/live DB; пошук лише matviiv-wiki.
+
+## [2026-10-14] capture | module.build-next: bounded preparation reuse перед кодом
+
+«роби далі» у `raw/notes/2026-10-14-module-build-checkpoint-reuse.md`: diagnostic-only byte memo, exact freshness і lifecycle/memory; окремі cold/identical retry/healthy сценарії.
+Оновлено [[module-build-executable-architecture]], [[module-build-log]], [[me]], [[index]]. Waiting/decisions/themes переглянуто: NFR/conflict policy відкриті, нових міжпроєктних правил немає.
+Production cache не вмикаємо, shadow Y.Doc не додаємо; без push/deploy/live DB/старого module.build, сторонні зміни збережено.
