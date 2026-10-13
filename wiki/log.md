@@ -1556,3 +1556,9 @@ Decisions/themes переглянуто: нового міжпроєктного
 «продовжуй» зафіксовано у `raw/notes/2026-10-14-module-build-checkpoint-preparation.md`; одна мала оптимізація scratch preparation, equivalence/safety і чергований clean A/B.
 Оновлено [[module-build-executable-architecture]], [[module-build-log]], [[me]], [[index]]. Waiting/decisions/themes переглянуто: нових policy-рішень немає, NFR/conflict policy відкриті.
 Обидві recovery-копії й failure-before-apply лишаються; без push/deploy/live DB, незмінні сторонні правки. Прискорення ще не заявлено.
+
+## [2026-10-14] ingest | module.build: checkpoint candidate відхилено за A/B
+
+`raw/projects/penpot-ai/2026-10-14-checkpoint-preparation-experiment.md`, 3 JSON reports, 3 scripts і candidate patch: 30 clean A/B samples без стабільного виграшу; runtime не змінено.
+Main `4a01a27` прийняв лише 14 normalization/safety tests та AC/docs; чиста копія 464 тести, type/arch/docs. PG/browser для tests-only результату не повторювали; старі raw незмінні.
+Оновлено [[module-build-executable-architecture]], хаби/журнал, [[me]], [[index]], [[waiting]]. Нових міжпроєктних decisions/themes немає; NFR/conflict policy відкриті. Без push/deploy/live DB, Sitemap edits збережено; пошук лише matviiv-wiki.

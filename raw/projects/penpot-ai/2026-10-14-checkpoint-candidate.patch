@@ -1,0 +1,115 @@
+diff --git a/packages/server/src/checkpoint-preparation.test.ts b/packages/server/src/checkpoint-preparation.test.ts
+new file mode 100644
+index 0000000..a98071b
+--- /dev/null
++++ b/packages/server/src/checkpoint-preparation.test.ts
+@@ -0,0 +1,92 @@
++import { afterEach, expect, test, vi } from "vitest";
++import * as Y from "yjs";
++import { checkpointMerge } from "./recovery-checkpoints.ts";
++
++// Frozen 2af579f behavior: the candidate must not trade normalized recovery state for speed.
++async function baseline(document: Y.Doc, update: Uint8Array) {
++  if (Y.snapshotContainsUpdate(Y.snapshot(document), update)) return null;
++  const before = Y.encodeStateAsUpdateV2(document), merged = new Y.Doc();
++  try {
++    Y.applyUpdateV2(merged, before); Y.applyUpdate(merged, update);
++    return { before, merged: Y.encodeStateAsUpdateV2(merged) };
++  } finally { merged.destroy(); }
++}
++const docs: Y.Doc[] = [];
++const doc = (state?: Uint8Array, gc = true) => { const d = new Y.Doc({ gc }); docs.push(d); if (state) Y.applyUpdateV2(d, state); return d; };
++afterEach(() => { for (const d of docs.splice(0)) d.destroy(); vi.restoreAllMocks(); });
++async function equivalent(live: Y.Doc, update: Uint8Array) {
++  const before = Y.encodeStateAsUpdateV2(live), expected = await baseline(live, update);
++  let pair: { before: Uint8Array; merged: Uint8Array } | null = null;
++  const result = await checkpointMerge(live, update, async (before, merged) => { pair = { before, merged }; });
++  expect(result).toBe(expected !== null); expect(pair).toEqual(expected);
++  expect(Y.encodeStateAsUpdateV2(live)).toEqual(before);
++  return pair;
++}
++
++test("CHECKPOINT-EXPERIMENT one scratch transaction performs both applies before writing", async () => {
++  const live = doc(); live.getMap("root").set("value", 1);
++  const remote = doc(Y.encodeStateAsUpdateV2(live)), vector = Y.encodeStateVector(remote);
++  remote.getMap("root").set("value", 2);
++  const update = Y.encodeStateAsUpdate(remote, vector), commits: unknown[] = [];
++  const original = Y.Doc.prototype.emit;
++  vi.spyOn(Y.Doc.prototype, "emit").mockImplementation(function (this: Y.Doc, name, args) {
++    if (name === "afterTransaction" && this !== live && this !== remote) commits.push(this);
++    return original.call(this, name, args);
++  });
++  await checkpointMerge(live, update, async () => { expect(commits).toHaveLength(1); });
++  expect(new Set(commits).size).toBe(1);
++});
++
++test.each(Array.from({ length: 12 }, (_, i) => i))("CHECKPOINT-EXPERIMENT byte equivalence across nested/concurrent/GC history %i", async seed => {
++  const live = doc(undefined, seed % 2 === 0); live.clientID = 1000 + seed * 10;
++  const root = live.getMap<unknown>("root"), array = new Y.Array<number>(), text = new Y.Text(), nested = new Y.Map<unknown>();
++  root.set("array", array); root.set("text", text); root.set("nested", nested);
++  array.insert(0, [1, 2, 3]); text.insert(0, "initial text"); nested.set("binary", new Uint8Array([1, 2, 3]));
++  root.set("garbage", "deleted content"); root.delete("garbage");
++  const remote = doc(Y.encodeStateAsUpdateV2(live)); remote.clientID = live.clientID + 1;
++  const vector = Y.encodeStateVector(remote), rr = remote.getMap("root");
++  for (let i = 0; i < 8; i++) {
++    root.set("conflict", seed + i);
++    rr.set("conflict", seed - i);
++    (rr.get("array") as Y.Array<number>).insert(0, [seed * 100 + i]);
++    if (i % 2 === 0) (rr.get("array") as Y.Array<number>).delete(1);
++    (rr.get("text") as Y.Text).format(0, 3, { bold: i % 2 === 0, color: i % 3 ? "red" : null });
++    (rr.get("nested") as Y.Map<unknown>).set(`k${i}`, { n: i, values: [seed] });
++    if (i === 4) (rr.get("nested") as Y.Map<unknown>).delete("binary");
++  }
++  const update = Y.encodeStateAsUpdate(remote, vector);
++  await equivalent(live, update);
++  Y.applyUpdate(live, update);
++  expect(await equivalent(live, update)).toBeNull();
++});
++
++test("CHECKPOINT-EXPERIMENT delete-only, empty, full import and unresolved updates preserve normalized state", async () => {
++  const live = doc(); live.getMap("root").set("keep", 1); live.getMap("root").set("delete", 2);
++  const remote = doc(Y.encodeStateAsUpdateV2(live)), vector = Y.encodeStateVector(remote);
++  remote.getMap("root").delete("delete");
++  expect(Y.encodeStateVector(remote)).toEqual(vector);
++  await equivalent(live, Y.encodeStateAsUpdate(remote, vector));
++  await equivalent(live, Y.encodeStateAsUpdate(live));
++  await equivalent(live, Y.encodeStateAsUpdate(doc()));
++  const imported = doc(); imported.getMap("root").set("large", "x".repeat(16384));
++  await equivalent(live, Y.encodeStateAsUpdate(imported));
++  const updates: Uint8Array[] = [], pending = doc(Y.encodeStateAsUpdateV2(live));
++  pending.on("update", u => updates.push(u)); pending.getMap("root").set("first", 1); pending.getMap("root").set("second", 2);
++  await equivalent(live, updates[1]!); // Missing prefix remains pending.
++  Y.applyUpdate(live, updates[1]!);
++  await equivalent(live, updates[0]!); // Arrival of the prefix resolves pending structs.
++});
++
++test("CHECKPOINT-EXPERIMENT malformed update and writer rejection leave live untouched and destroy scratch", async () => {
++  const live = doc(); live.getMap("root").set("value", 1);
++  const before = Y.encodeStateAsUpdateV2(live), remote = doc(before), vector = Y.encodeStateVector(remote);
++  remote.getMap("root").set("value", "new value");
++  const update = Y.encodeStateAsUpdate(remote, vector), write = vi.fn(async () => {});
++  for (const malformed of [new Uint8Array([255]), update.slice(0, -1), update.slice(0, 5)]) {
++    await expect(checkpointMerge(live, malformed, write)).rejects.toThrow();
++    expect(Y.encodeStateAsUpdateV2(live)).toEqual(before); expect(write).not.toHaveBeenCalled();
++  }
++  const destroyed = vi.spyOn(Y.Doc.prototype, "destroy"), error = new Error("pair failed");
++  await expect(checkpointMerge(live, update, async () => { throw error; })).rejects.toBe(error);
++  expect(destroyed).toHaveBeenCalledOnce(); expect(Y.encodeStateAsUpdateV2(live)).toEqual(before);
++});
+diff --git a/packages/server/src/recovery-checkpoints.ts b/packages/server/src/recovery-checkpoints.ts
+index 6247a8e..e4202c4 100644
+--- a/packages/server/src/recovery-checkpoints.ts
++++ b/packages/server/src/recovery-checkpoints.ts
+@@ -12,8 +12,10 @@ export async function checkpointMerge(document: Y.Doc, update: Uint8Array, write
+   if (Y.snapshotContainsUpdate(Y.snapshot(document), update)) return false;
+   const before = Y.encodeStateAsUpdateV2(document), merged = new Y.Doc();
+   try {
+-    Y.applyUpdateV2(merged, before);
+-    Y.applyUpdate(merged, update); // Hocuspocus/y-protocols wire updates use v1.
++    merged.transact(() => {
++      Y.applyUpdateV2(merged, before);
++      Y.applyUpdate(merged, update); // Hocuspocus/y-protocols wire updates use v1.
++    });
+     await write(before, Y.encodeStateAsUpdateV2(merged));
+     return true;
+   } finally { merged.destroy(); }

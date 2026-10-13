@@ -4,6 +4,7 @@ title: "Me"
 created: 2026-07-26
 updated: 2026-10-14
 sources:
+  - raw/projects/penpot-ai/2026-10-14-checkpoint-preparation-experiment.md
   - raw/notes/2026-10-14-module-build-checkpoint-preparation.md
   - raw/projects/penpot-ai/2026-10-14-reconnect-profiling-implementation.md
   - raw/notes/2026-10-14-module-build-reconnect-profiling.md
@@ -46,8 +47,9 @@ tags: []
 
 ## Зараз (2026-10-14)
 
-За «продовжуй» — вузький експеримент оптимізації підготовки recovery-копій; план до коду
-у [[module-build-executable-architecture]]. Збереження даних і обох копій важливіше за показник швидкості.
+Експеримент checkpoint preparation завершено: batching відхилено після 30 clean A/B samples без
+стабільного виграшу. У `main` лише 14 нових recovery regression tests (`4a01a27`), разом 464 на чистій копії;
+[[module-build-executable-architecture]]. Runtime незмінний; наступний напрям — вартість повної копії Y.Doc.
 
 MB-WORKLOAD-002 реалізовано (`2af579f`): точні reconnect spans/GC, 450 тестів і 18 measured samples
 на чистій копії; [[module-build-executable-architecture]]. Найбільший виміряний блок — підготовка recovery-копій;

@@ -5,6 +5,7 @@ created: 2026-10-03
 updated: 2026-10-14
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-10-14-checkpoint-preparation-experiment.md
   - raw/projects/penpot-ai/2026-10-14-reconnect-profiling-implementation.md
   - raw/notes/2026-10-14-module-build-photo-performance.md
   - raw/projects/penpot-ai/2026-10-13-document-churn-implementation.md
@@ -197,9 +198,10 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
 
 ## Зараз (2026-10-14)
 
-Поточний архітектурний зріз — MB-WORKLOAD-002 (`2af579f`): reconnect розкладено на sync/checkpoint/save/GC.
-Чиста копія: 450 тестів, type/arch/docs і 18 timing samples; 15 features / ті самі 2 exceptions.
-Найбільший виміряний блок — підготовка recovery-копій; runtime не прискорювали. [[module-build-executable-architecture]].
+Поточний архітектурний результат — `4a01a27`: 14 нових recovery regression tests, разом 464 на чистій
+копії, type/arch/docs; 15 features / ті самі 2 exceptions. Після phase profiling `2af579f` кандидат
+скорочення scratch-транзакцій відхилено: 30 clean A/B samples не підтвердили виграшу. Runtime незмінний;
+[[module-build-executable-architecture]]. Наступний напрям — вартість повного копіювання Y.Doc.
 
 2026-10-13: перший зріз [[module-build-executable-architecture]] реалізовано (`41dcce7`) після запису плану в wiki:
 dependency checks, контекст AI, generated docs і WS-пілот restore/reconnect; 342 тести та локальні checks пройдені.
@@ -214,7 +216,7 @@ retry; 356 тестів + 2 PostgreSQL-тести й ізольований brow
 
 - **Старий, на Penpot** — `~/module.build`, живий на :9001, `main` `31458c4` (2026-10-11), не запушений. З 2026-10-11 не
   змінюється; чекає рішення, з якого моменту отримує лише виправлення.
-- **Новий, свій** — `~/module.build-next`, локальний `main` до `4aa3edb` (2026-10-13), без remote: репозиторій на
+- **Новий, свій** — `~/module.build-next`, локальний `main` до `4a01a27` (2026-10-14), без remote: репозиторій на
   GitHub не створено. Етапи [[module-build-rewrite-plan]] на 2026-10-13: 0 і 1 зроблено (2026-10-11); 2 майже все
   (лінійки, напрямні, сітки й повернута рамка групи — 2026-10-13, ніч; етап 2 закрито); 3 основне є (лишились документи як вкладення,
   бюджети ключа команди); 4 триває з 2026-10-12 — дошка на Excalidraw готова, Sitemap як у Relume, Nodes з ComfyUI, Pen 3D (сцени й 3D-шари),
@@ -238,8 +240,9 @@ retry; 356 тестів + 2 PostgreSQL-тести й ізольований brow
 Архітектурний трек на 2026-10-13: checks, restore/durable save, schema, shared application apply, safe batches
 та HTTP/new WS admission, active WS guards, чернетки, restore Undo, recovery copies і backup/restore ordering реалізовано локально.
 Workload baseline `d17d12a`; retention виправлено `d6ef1c2`, one-server churn перевірено `9c8df30`.
-Оновлення 2026-10-14: phase-specific reconnect profiling `2af579f` завершено; далі — перевірити одну
-оптимізацію підготовки recovery-копій з незмінними safety tests і repeated A/B. Offline conflict policy й NFR — [[waiting]];
+Оновлення 2026-10-14: reconnect profiling `2af579f` завершено; batching-кандидат відхилено після A/B,
+14 safety tests прийнято `4a01a27`. Далі — дослідити повну матеріалізацію recovery-копії без зміни гарантій.
+Offline conflict policy й NFR — [[waiting]];
 [[module-build-executable-architecture]]. Продуктовий трек збережено нижче;
 паралельні зміни Sitemap не належать до архітектурного коміту.
 

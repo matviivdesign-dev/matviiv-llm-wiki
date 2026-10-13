@@ -5,6 +5,8 @@ created: 2026-10-13
 updated: 2026-10-14
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-10-14-checkpoint-preparation-experiment.md
+  - raw/projects/penpot-ai/2026-10-14-checkpoint-comparison-report.json
   - raw/notes/2026-10-14-module-build-checkpoint-preparation.md
   - raw/projects/penpot-ai/2026-10-14-reconnect-profiling-implementation.md
   - raw/projects/penpot-ai/2026-10-14-reconnect-profile-report.json
@@ -49,10 +51,29 @@ tags: [architecture, testing]
 ---
 # module.build-next — виконувана архітектура
 
-План до коду 2026-10-14: перевірити зайву роботу підготовки checkpoint після `2af579f` — насамперед
-дві окремі транзакції у тимчасовому Y.Doc. Прийняти одну малу оптимізацію лише після equivalence/safety
-тестів і чергованого clean A/B. Обидві копії, GC-нормалізація, failure-before-apply й ordering незмінні.
-Джерело: `raw/notes/2026-10-14-module-build-checkpoint-preparation.md`; результат ще не заявлено.
+Результат 2026-10-14 після wiki-плану `ef5d28c`: об'єднання двох scratch-транзакцій перевірено й
+відхилено — повторний A/B не підтвердив прискорення. У `main` прийнято лише 14 додаткових тестів
+сумісності recovery-копій і AC6/AC7 (`4a01a27`); production runtime не змінено. Чиста копія: 464 тести,
+type/arch/docs; 192 modules, 718 edges, 15 features, ті самі 2 exceptions. Обидві копії й safety незмінні.
+Джерело: `raw/projects/penpot-ai/2026-10-14-checkpoint-preparation-experiment.md`.
+
+### Checkpoint preparation: відхилений кандидат 2026-10-14
+
+П'ять пар на профіль, порядок AB/BA, окремі чисті checkout baseline `2af579f` і candidate `e4d623f`;
+30 measured samples + 30 excluded warmups пройшли correctness. Звичайний стенд без profiler:
+
+| Фігури/клієнти | Baseline reconnect, медіана [min–max], ms | Кандидат, медіана [min–max], ms |
+|---|---|---|
+| 1k/2 | 66,7 [41,0–70,3] | 71,4 [65,8–72,7] |
+| 10k/2 | 327,6 [268,9–350,0] | 341,6 [312,6–357,8] |
+| 10k/8 | 375,9 [327,9–435,9] | 410,7 [334,6–429,6] |
+
+Усі три медіани кандидата гірші, знаки парних різниць змішані: користь не доведено, не універсальний
+доказ уповільнення. Кандидат залишився лише в тимчасовій копії й raw patch, не в основному runtime.
+Мікропроби вказують на повне копіювання/матеріалізацію Y.Doc та кодування як наступний напрям;
+raw binary merge без доказу GC/pending-state/validation еквівалентності не замінює normalized snapshot.
+PG/browser не повторювали: фінальний зріз — лише tests/spec/docs, кандидат відхилений до цього gate.
+Synthetic Node/loopback з memory store не визначає production latency/SLO чи причину старої регресії.
 
 Реалізовано 2026-10-14: MB-WORKLOAD-002 (`2af579f`), wiki-план `3b6da81` до коду — точні reconnect
 spans, окремо sync/checkpoint/save та GC. Чиста копія: 450 тестів, type/arch/docs; 15 features і ті самі
@@ -74,9 +95,9 @@ GC уже накладається на інші інтервали; вклад�
 виключають verification/cleanup; невіднесений залишок показано окремо. No-op reconnect: 18,4 / 42,6 / 40,7 ms.
 Окремий звичайний стенд дав reconnect 68,4 / 359,1 / 413,7 ms; це не парний A/B і не доказ speedup.
 
-Наступний обґрунтований експеримент — зайві encode/decode або інша повторна робота під час підготовки
-контрольних копій; одна мала зміна з незмінною парою before/merged, failure safety й repeated A/B.
-Оптимізацію ще не зроблено; історична причина регресії не доведена. PG/browser цього разу не перезапускали:
+Експеримент зі скороченням scratch-транзакцій завершено вище: виграшу немає. Наступний напрям —
+вартість повної матеріалізації копії; лише з normalized equivalence, failure safety й repeated A/B.
+Прискорення й історична причина регресії не доведені. Для цього profiling-зрізу PG/browser не перезапускали:
 packages і lockfile не змінювались. Повні межі, перевірки та JSON —
 `raw/projects/penpot-ai/2026-10-14-reconnect-profiling-implementation.md`.
 
@@ -199,8 +220,8 @@ browser/IDB чи доказ звільнення всіх native resources.
 delete-set scans у server/provider sync encoding. Один profile не доводить причину історичної регресії;
 її **не встановлено**, production fix цього зрізу немає.
 
-Наступний технічний крок: окремо виміряти sync encoding клієнта/сервера, підготовку checkpoint і save,
-відділивши їх від GC та verification. Не змінювати CRDT/checkpoint semantics за припущенням.
+Заплановане тут вимірювання sync/checkpoint/save виконано `2af579f` вище; GC/verification відділено.
+Подальший кандидат batching відхилено. Не змінювати CRDT/checkpoint semantics за припущенням.
 Production NFR, offline conflict policy й release gates лишаються відкритими, [[waiting]].
 
 Попереднє доповнення `d6ef1c2`: heap snapshot показав `heartbeat timer → adapter hooks → Server → callbacks`.

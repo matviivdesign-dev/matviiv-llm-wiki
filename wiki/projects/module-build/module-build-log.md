@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-10-14
 sources:
+  - raw/projects/penpot-ai/2026-10-14-checkpoint-preparation-experiment.md
   - raw/notes/2026-10-14-module-build-checkpoint-preparation.md
   - raw/projects/penpot-ai/2026-10-14-reconnect-profiling-implementation.md
   - raw/notes/2026-10-14-module-build-reconnect-profiling.md
@@ -90,6 +91,16 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-14] Checkpoint preparation — кандидат відхилено, safety tests прийнято
+
+Wiki-план `ef5d28c`; isolated candidate `e4d623f` пройшов 465 тестів, але 30 clean alternating A/B
+samples не підтвердили виграшу: reconnect 10k/2 327,6 → 341,6 ms, 10k/8 375,9 → 410,7 ms (медіани).
+У `main` лише 14 загальних regression tests + AC6/AC7/docs (`4a01a27`), без runtime зміни:
+чиста копія 464 тести, type/arch/docs; 15 features / ті самі 2 exceptions. PG/browser не повторювали
+для tests-only результату; старі результати не видаються за нові. [[module-build-executable-architecture]],
+джерело `raw/projects/penpot-ai/2026-10-14-checkpoint-preparation-experiment.md`, 3 reports, 3 scripts і patch.
+Далі досліджувати повну матеріалізацію копії, не приймати binary merge без normalization/safety доказів.
 
 ## [2026-10-14] Checkpoint preparation — план до коду
 

@@ -4,6 +4,7 @@ title: "Чекає на Богдана"
 created: 2026-10-12
 updated: 2026-10-14
 sources:
+  - raw/projects/penpot-ai/2026-10-14-checkpoint-preparation-experiment.md
   - raw/projects/penpot-ai/2026-10-14-reconnect-profiling-implementation.md
   - raw/notes/2026-10-14-module-build-photo-performance.md
   - raw/projects/penpot-ai/2026-10-13-document-churn-implementation.md
@@ -45,6 +46,8 @@ ingest: що вирішено — закреслюється з датою й л
   Причина історичної timing регресії ще не доведена; production targets і limits досі не обрані.
   Уточнення 2026-10-14: `2af579f` виміряв складові reconnect; найбільший synthetic блок — підготовка
   recovery-копій. Це діагностика, не production speedup чи вибір SLO; питання лишається відкритим.
+  Експеримент після цього: batching відхилено за 30 clean A/B samples без виграшу; `4a01a27` додав
+  лише 14 safety tests. Нових latency/limits гарантій немає, питання production NFR не закрито.
   Уточнення 2026-10-14: [[2026-10-14-module-build-photo-performance]] — Богдан просить спершу дослідити
   доцільність масштабу pen.dev; 10k фото / 60 FPS не прийняті як вимога чи дозвіл на реалізацію.
 - 2026-10-13 — Паралельні сесії ([[parallel-claude-sessions]]): архітектурна й продуктова сесії працюють в одному
