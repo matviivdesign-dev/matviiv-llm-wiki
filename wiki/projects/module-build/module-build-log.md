@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-10-13
 sources:
+  - raw/projects/penpot-ai/2026-10-13-merge-checkpoints-implementation.md
   - raw/notes/2026-10-13-module-build-merge-checkpoints.md
   - raw/projects/penpot-ai/2026-10-13-restore-undo-implementation.md
   - raw/notes/2026-10-13-module-build-restore-undo.md
@@ -78,6 +79,15 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-13] Merge checkpoints — реалізовано
+
+Code `4aa3edb`, wiki-план `881dae9`: дві History-копії перед initial-sync apply, атомарний DB запис,
+per-file turns, access recheck, failure/retry зі збереженою чернеткою; [[module-build-executable-architecture]].
+Чиста копія: 422 тести / 47 файлів + 26 access/History + 3 persistence PG, browser/type/arch/docs;
+191 modules / 717 edges / 10 features / ті самі 2 exceptions. Окремо відтворено й виправлено stale History response.
+Prepared result не підтверджує завершений sync. Conflict policy, full backup+restore atomicity і production NFR
+лишаються. Без push/deploy/live tests; чужі зміни не включено, старі raw незмінні.
 
 ## [2026-10-13] Merge checkpoints — план до коду
 

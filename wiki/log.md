@@ -1465,3 +1465,9 @@ CI-команда додана, remote enforcement/push/deploy не викону
 
 Джерело `raw/notes/2026-10-13-module-build-merge-checkpoints.md`: MB-RECOVERY-001 після «Далі», [[module-build-executable-architecture]].
 Оновлено active-access, [[me]], [[index]], журнал. [[waiting]] переглянуто: conflict policy і NFR відкриті; нових міжпроєктних рішень чи тем немає.
+
+## [2026-10-13] ingest | module.build: recovery checkpoints реалізовано
+
+Джерело `raw/projects/penpot-ai/2026-10-13-merge-checkpoints-implementation.md`, code `4aa3edb`, wiki-план `881dae9`. Чиста копія: 422 тести + 26 access/History + 3 persistence PG, browser/type/arch/docs.
+Оновлено [[module-build-executable-architecture]], active-access, хаби/журнал, [[me]], [[index]], [[waiting]]. Conflict policy й NFR відкриті; наступний технічний зріз — backup+restore ordering. Нових міжпроєктних рішень чи тем немає.
+Без push/deploy/live tests; паралельні зміни збережено, старі raw незмінні. Пошук оновлюється лише для matviiv-wiki.

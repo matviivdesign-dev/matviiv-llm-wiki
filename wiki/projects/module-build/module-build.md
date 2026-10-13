@@ -5,6 +5,7 @@ created: 2026-10-03
 updated: 2026-10-13
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-10-13-merge-checkpoints-implementation.md
   - raw/projects/penpot-ai/2026-10-13-restore-undo-implementation.md
   - raw/projects/penpot-ai/2026-10-13-local-drafts-implementation.md
   - raw/notes/2026-10-13-module-build-local-drafts.md
@@ -181,6 +182,10 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
 
 ## Зараз (2026-10-13)
 
+Поточний архітектурний зріз — MB-RECOVERY-001 (`4aa3edb`): копії до прийняття офлайн-змін у History,
+failure/retry без втрати чернетки. [[module-build-executable-architecture]]: чиста копія — 422 тести + 29 PG,
+browser/type/arch/docs; 10 features / ті самі 2 exceptions. Локально, без push/deploy.
+
 2026-10-13: перший зріз [[module-build-executable-architecture]] реалізовано (`41dcce7`) після запису плану в wiki:
 dependency checks, контекст AI, generated docs і WS-пілот restore/reconnect; 342 тести та локальні checks пройдені.
 2026-10-13: [[module-build-durable-save]] реалізовано (`2d1b991`): DB acknowledgement, чесний saved-status,
@@ -194,7 +199,7 @@ retry; 356 тестів + 2 PostgreSQL-тести й ізольований brow
 
 - **Старий, на Penpot** — `~/module.build`, живий на :9001, `main` `31458c4` (2026-10-11), не запушений. З 2026-10-11 не
   змінюється; чекає рішення, з якого моменту отримує лише виправлення.
-- **Новий, свій** — `~/module.build-next`, локальний `main` до `970ccd5` (2026-10-13), без remote: репозиторій на
+- **Новий, свій** — `~/module.build-next`, локальний `main` до `4aa3edb` (2026-10-13), без remote: репозиторій на
   GitHub не створено. Етапи [[module-build-rewrite-plan]] на 2026-10-13: 0 і 1 зроблено (2026-10-11); 2 майже все
   (лінійки, напрямні, сітки й повернута рамка групи — 2026-10-13, ніч; етап 2 закрито); 3 основне є (лишились документи як вкладення,
   бюджети ключа команди); 4 триває з 2026-10-12 — дошка на Excalidraw готова, Sitemap як у Relume, Nodes з ComfyUI, Pen 3D (сцени й 3D-шари),
@@ -214,7 +219,8 @@ retry; 356 тестів + 2 PostgreSQL-тести й ізольований brow
 ## Наступний крок (записано 2026-10-13, ніч, після рамки групи й зміни пароля)
 
 Архітектурний трек на 2026-10-13: checks, restore/durable save, schema, shared application apply, safe batches
-та HTTP/new WS admission, active WS guards і локальні чернетки реалізовано локально. Далі — offline/restore conflict policy;
+та HTTP/new WS admission, active WS guards, чернетки, restore Undo й recovery copies реалізовано локально.
+Наступний технічний зріз — цілісність backup+restore щодо конкурентних записів; offline conflict policy лишається у [[waiting]];
 [[module-build-executable-architecture]]. Продуктовий трек збережено нижче;
 паралельні зміни Sitemap не належать до архітектурного коміту.
 
@@ -223,7 +229,8 @@ retry; 356 тестів + 2 PostgreSQL-тести й ізольований brow
 Богдана (переімпорт замінює дані). Пункт 8 етапу 4: Animate і Nodes дотягнуто (`6777b8d`, `9898aea`); далі Sitemap —
 його перевірки й те, що з нього відкладено (нотатки, простори, Z-зум; контекст файлів — після рішення про документи). Етап 6 потребує сервера й рішень Богдана (хвости модулів чи етап 6, plugin API, запрошення, лінійки за
 замовчуванням — у [[waiting]]). Обидві сесії працюють в одному `~/module.build-next`:
-кожна комітить лише свої файли. На машині Богдана не перевірено нічого зробленого 2026-10-13.
+кожна комітить лише свої файли. Продуктові зміни у live-застосунку цією сесією не перевірялися;
+ізольовані архітектурні тести за 2026-10-13 описано вище.
 
 ## Сторінки проєкту
 

@@ -4,6 +4,7 @@ title: "Me"
 created: 2026-07-26
 updated: 2026-10-13
 sources:
+  - raw/projects/penpot-ai/2026-10-13-merge-checkpoints-implementation.md
   - raw/notes/2026-10-13-module-build-merge-checkpoints.md
   - raw/projects/penpot-ai/2026-10-13-restore-undo-implementation.md
   - raw/notes/2026-10-13-module-build-restore-undo.md
@@ -34,11 +35,12 @@ tags: []
 
 ## Зараз (2026-10-13)
 
-У роботі MB-RECOVERY-001: контрольні версії перед прийняттям офлайн-змін;
-[[module-build-executable-architecture]]. План зафіксовано до коду, правила конфліктів не змінюються.
+Реалізовано MB-RECOVERY-001 (`4aa3edb`): контрольні версії перед прийняттям офлайн-змін;
+[[module-build-executable-architecture]]. Чиста копія: 422 тести + 29 PG, browser/type/arch/docs.
+Далі — цілісність backup+restore; правила offline-конфліктів ще очікують рішення у [[waiting]].
 
 MB-RESTORE-002 реалізовано (`b1a366c`): захист Undo після offline/restore, [[module-build-executable-architecture]].
-Чиста копія: 415 тестів + 26 PG, browser/type/arch/docs. Conflict policy й checkpoints — ще окремі кроки.
+Чиста копія: 415 тестів + 26 PG, browser/type/arch/docs. Checkpoints додано наступним зрізом вище; conflict policy відкрита.
 
 [[module-build-active-access]] реалізовано 2026-10-13 (`970ccd5`): active WS guards і локальні чернетки;
 чиста копія — 403 тести + 23 access + 2 persistence PG, browser/type/arch/docs. Не повна offline/Figma parity.

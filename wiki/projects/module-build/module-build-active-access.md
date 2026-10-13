@@ -5,6 +5,7 @@ created: 2026-10-13
 updated: 2026-10-13
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-10-13-merge-checkpoints-implementation.md
   - raw/notes/2026-10-13-module-build-merge-checkpoints.md
   - raw/projects/penpot-ai/2026-10-13-restore-undo-implementation.md
   - raw/notes/2026-10-13-module-build-restore-undo.md
@@ -64,13 +65,16 @@ Code `970ccd5`, wiki-план `0317dd5` до коду. Докази — `raw/pro
 скидається після restore/reconnect навіть без transient message; перевірено browser/WS/PG та IDB reload.
 Неконфліктна offline-зміна зберігається; конфліктну чернетку цей захист не відкидає.
 
-## Далі
+## Контрольні копії перед злиттям
 
-У роботі 2026-10-13: MB-RECOVERY-001 — контрольні версії до initial-sync merge та його розрахованого
-результату; [[module-build-executable-architecture]]. Не обирає conflict policy, використовує наявну History.
+Реалізовано 2026-10-13: MB-RECOVERY-001 (`4aa3edb`), wiki-план `881dae9` — серверний стан і prepared merge
+result зберігаються разом до прийняття initial-sync змін; [[module-build-executable-architecture]].
+Помилка зупиняє sync/edit, залишає чернетку й пропонує retry після перевірки початкового акаунта.
+Копії доступні в History: перегляд, restore, збереження з назвою; діють 7 днів / 50 system entries.
+Prepared result не підтверджує завершене злиття. Чиста копія: 422 тести + 29 PG, browser/type/arch/docs.
 
-Offline edits проти version restore, pre/post-merge checkpoints і ширший offline startup — окремі кроки;
-продуктові рішення та NFR — [[waiting]].
+Далі — узгоджений порядок backup+restore щодо конкурентних записів. Offline conflict policy, ширший
+offline startup і NFR — окремо, продуктові рішення у [[waiting]].
 
 ## Межі
 

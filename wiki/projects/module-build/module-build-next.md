@@ -5,6 +5,7 @@ created: 2026-10-11
 updated: 2026-10-13
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-10-13-merge-checkpoints-implementation.md
   - raw/projects/penpot-ai/2026-10-13-access-boundary-implementation.md
   - raw/projects/penpot-ai/2026-10-13-safe-batches-implementation.md
   - raw/projects/penpot-ai/2026-10-13-application-edits-implementation.md
@@ -71,7 +72,10 @@ canvas/DOM. Чиста копія — **375 тестів + 2 PG**, type/arch/doc
 і undo після observer errors: чиста копія **391 тест + 2 PG**, type/arch/docs; browser пройшов. Whole-step/AI
 atomicity не обіцяється. [[module-build-access-boundary]] (`d8290d4`, 2026-10-13): real HTTP/new WS admission,
 fresh sessions і chat/file access. Чиста копія — **393 основні + 15 access + 2 persistence PG**, type/arch/docs;
-окремий browser пройшов. Далі — active WS revocation; це не повний security audit чи release readiness.
+окремий browser пройшов. Active WS і локальні чернетки додано в `970ccd5`, restore Undo — `b1a366c`.
+MB-RECOVERY-001 (`4aa3edb`, 2026-10-13) додає server-before/prepared-result copies у History до initial sync,
+failure/retry і захист History від stale response. Чиста копія — 422 тести + 29 PG, browser/type/arch/docs;
+[[module-build-executable-architecture]]. Це не повний security audit чи release readiness.
 
 - Репозиторій `~/module.build-next`, локальний git на `main`, ~22 коміти, **без remote і без push**
   (репозиторій на GitHub ще не створено — відкрите питання до Богдана). `~/module.build` не змінювався.
