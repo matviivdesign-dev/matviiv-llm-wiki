@@ -4,6 +4,7 @@ title: "Me"
 created: 2026-07-26
 updated: 2026-10-13
 sources:
+  - raw/notes/2026-10-13-module-build-merge-checkpoints.md
   - raw/projects/penpot-ai/2026-10-13-restore-undo-implementation.md
   - raw/notes/2026-10-13-module-build-restore-undo.md
   - raw/projects/penpot-ai/2026-10-13-local-drafts-implementation.md
@@ -32,6 +33,9 @@ tags: []
 питання до wiki — [[questions]]; збережені відповіді — `answers/`.
 
 ## Зараз (2026-10-13)
+
+У роботі MB-RECOVERY-001: контрольні версії перед прийняттям офлайн-змін;
+[[module-build-executable-architecture]]. План зафіксовано до коду, правила конфліктів не змінюються.
 
 MB-RESTORE-002 реалізовано (`b1a366c`): захист Undo після offline/restore, [[module-build-executable-architecture]].
 Чиста копія: 415 тестів + 26 PG, browser/type/arch/docs. Conflict policy й checkpoints — ще окремі кроки.

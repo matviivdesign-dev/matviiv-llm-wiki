@@ -5,6 +5,7 @@ created: 2026-10-13
 updated: 2026-10-13
 status: active
 sources:
+  - raw/notes/2026-10-13-module-build-merge-checkpoints.md
   - raw/projects/penpot-ai/2026-10-13-restore-undo-implementation.md
   - raw/notes/2026-10-13-module-build-restore-undo.md
   - raw/projects/penpot-ai/2026-10-13-local-drafts-implementation.md
@@ -25,6 +26,10 @@ sources:
 tags: [architecture, testing]
 ---
 # module.build-next — виконувана архітектура
+
+У роботі 2026-10-13: MB-RECOVERY-001 — серверний стан і розрахований результат initial-sync merge
+як пара версій у наявній History. План: `raw/notes/2026-10-13-module-build-merge-checkpoints.md`.
+Обидві копії мають зберегтися перед прийняттям змін; збій зупиняє sync, не видаляє чернетку.
 
 Реалізовано 2026-10-13: MB-RESTORE-002 (`b1a366c`), wiki-план `61e4911` до коду — захист Undo після
 restore/reconnect. Чиста копія: 415 тестів + 23 access + 3 persistence PG, browser/type/arch/docs пройдені.

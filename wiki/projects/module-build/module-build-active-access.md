@@ -5,6 +5,7 @@ created: 2026-10-13
 updated: 2026-10-13
 status: active
 sources:
+  - raw/notes/2026-10-13-module-build-merge-checkpoints.md
   - raw/projects/penpot-ai/2026-10-13-restore-undo-implementation.md
   - raw/notes/2026-10-13-module-build-restore-undo.md
   - raw/projects/penpot-ai/2026-10-13-local-drafts-implementation.md
@@ -64,6 +65,9 @@ Code `970ccd5`, wiki-план `0317dd5` до коду. Докази — `raw/pro
 Неконфліктна offline-зміна зберігається; конфліктну чернетку цей захист не відкидає.
 
 ## Далі
+
+У роботі 2026-10-13: MB-RECOVERY-001 — контрольні версії до initial-sync merge та його розрахованого
+результату; [[module-build-executable-architecture]]. Не обирає conflict policy, використовує наявну History.
 
 Offline edits проти version restore, pre/post-merge checkpoints і ширший offline startup — окремі кроки;
 продуктові рішення та NFR — [[waiting]].
