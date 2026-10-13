@@ -1598,3 +1598,9 @@ Production cache не вмикаємо, shadow Y.Doc не додаємо; без
 `raw/projects/penpot-ai/2026-10-14-checkpoint-retry-implementation.md` і report/context/failure JSON: код `1e6c25e` після плану `55d4423`, 508 тестів на чистій копії, type/arch/docs, 36 WS сценаріїв.
 6/6 shadow hits для незмінного документа з peer; edits/unload/expiry без hits, denial без writer. Census ізоляція V8 не доводить default-runtime lifecycle; не speedup, PG/browser не повторювали, кеш вимкнений; далі Workspace rapid Retry.
 Оновлено [[module-build-executable-architecture]], хаби/журнал, [[me]], [[waiting]], [[index]]; decisions/themes переглянуто без нового міжпроєктного рішення. Старі raw та сторонні edits збережено; без push/deploy/live DB, пошук лише matviiv-wiki.
+
+## [2026-10-14] query | module.build: на скільки користувачів розрахований
+
+[[2026-10-14-module-build-user-capacity]]: read-only код `1e6c25e`, історичні 2/8-client workloads і upstream scaling docs; нових load tests немає.
+Відокремлено намір команди ~10, акаунти, активні сесії й редакторів одного документа; one-process ownership не дозволяє довільне дублювання сервера.
+Оновлено answer/index/хаб; me і waiting переглянуто, пріоритет та NFR не обрані, змін не потребують. Нових decisions/themes немає; лише локальна документація, без push/deploy.

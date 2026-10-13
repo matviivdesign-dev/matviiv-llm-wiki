@@ -21,6 +21,7 @@ tags: []
 
 Збережені відповіді: огляди, порівняння, синтез. Нова відповідь — нова сторінка з датою.
 
+- [[2026-10-14-module-build-user-capacity]] — місткість: команда ~10, перевірені 8 synthetic clients, межі одного сервера й шлях росту
 - [[2026-10-14-module-build-photo-performance]] — 10k фото / 60 FPS: можливість, веб-Figma та чи потрібен такий масштаб module
 - [[2026-10-13-website-builder-for-module-build]] — єдина система Sitemap, Website й агента як Aura: web-модель, GrapesJS, сценарії та пілот
 - [[2026-10-12-module-build-overview]] — загальний огляд module.build: два етапи, стан етапів плану, продаж, сервер, що чекає

@@ -5,6 +5,7 @@ created: 2026-10-03
 updated: 2026-10-14
 status: active
 sources:
+  - raw/notes/2026-10-14-module-build-user-capacity.md
   - raw/projects/penpot-ai/2026-10-14-checkpoint-retry-implementation.md
   - raw/projects/penpot-ai/2026-10-14-checkpoint-reuse-implementation.md
   - raw/projects/penpot-ai/2026-10-14-materialization-investigation.md
@@ -235,7 +236,8 @@ retry; 356 тестів + 2 PostgreSQL-тести й ізольований brow
 Що робилось по сесіях — [[module-build-log]] (журнал, найновіше зверху). Усе, що чекає на Богдана, — [[waiting]].
 Огляд проекту одним текстом — [[2026-10-12-module-build-overview]].
 Остання концепція — [[2026-10-13-website-builder-for-module-build]]: Sitemap, Website й агент як Aura в одній системі (пропозиція, 2026-10-13).
-Останнє дослідження — [[2026-10-14-module-build-photo-performance]]: 10k фото, веб-Figma й доцільність; спершу дослідити, реалізацію не почато.
+Дослідження полотна — [[2026-10-14-module-build-photo-performance]]: 10k фото, веб-Figma й доцільність; спершу дослідити, реалізацію не почато.
+Останнє дослідження — [[2026-10-14-module-build-user-capacity]]: один сервер, початкова команда ~10, до 8 synthetic clients перевірено; production capacity не встановлена.
 Прогрес у відсотках на 2026-10-13 — [[2026-10-13-progress-percent]].
 
 ## Наступний крок (записано 2026-10-13, ніч, після рамки групи й зміни пароля)
