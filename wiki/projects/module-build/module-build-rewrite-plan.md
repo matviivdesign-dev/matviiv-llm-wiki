@@ -5,6 +5,7 @@ created: 2026-10-11
 updated: 2026-10-13
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-10-13-module-tests-animate-nodes-parity.md
   - raw/projects/penpot-ai/2026-10-13-group-frame-password-port.md
   - raw/projects/penpot-ai/2026-10-13-rulers-guides-grids-port.md
   - raw/projects/penpot-ai/2026-10-11-design-port.md
@@ -287,7 +288,10 @@ Skia у WebAssembly). Penpot лишається лише імпортером ф
 8. [~] Перенос тестів модулів (`flow.mjs`, `sitemap.mjs`, `animate.mjs`, дошки). Unit-тести моделей перенесено
    2026-10-13 (`dfae47d`): `animate`, `flow`, `scene3d`, `sitemap` — 137 тестів у vitest, усі зелені з першого прогону
    (разом 226). E2e на кожен модуль є, але менші за старі (Animate 31 проти 104, Nodes 19 проти 58, Sitemap 26
-   проти 34 + підсуїти): решту старих перевірок проходити модуль за модулем — хвіст.
+   проти 34 + підсуїти): решту старих перевірок проходити модуль за модулем — хвіст. 2026-10-13, ніч: Animate — +3
+   скрипти (`animate-timeline` 34, `animate-stage` 16, `animate-curves` 13; разом 94 e2e-перевірки, `6777b8d`) і сім
+   виправлень за старим модулем; Nodes — `nodes-view` 15 без ComfyUI (`9898aea`). Лишився Sitemap: нотатки, простори
+   й Z-зум ще не перенесені як функції; контекст файлів чекає рішення про документи як вкладення.
 
 ### Етап 5 — довгий хвіст до паритету (почато 2026-10-13, ранок)
 

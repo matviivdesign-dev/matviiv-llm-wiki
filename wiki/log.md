@@ -1372,3 +1372,9 @@ Sync без durable save відтворено тестом, не виправл�
 
 Дозвіл і план — `raw/notes/2026-10-13-module-build-durable-save.md`; нова [[module-build-durable-save]], оновлено архітектурний план, хаб, журнал, [[me]], [[index]].
 [[waiting]] переглянуто: offline/NFR рішення ще відкриті, нових немає. Це реалізація наявного рішення, не нова тема чи міжпроєктне рішення; результати ще не заявлені.
+
+## [2026-10-13] ingest | module.build-next: перевірки старих Animate і Nodes (пункт 8 етапу 4)
+
+Джерело `raw/projects/penpot-ai/2026-10-13-module-tests-animate-nodes-parity.md` (коміти `6777b8d`, `9898aea`). Оновлено
+[[module-build-next]], [[module-build-rewrite-plan]], [[module-build-log]], хаб [[module-build]]. [[waiting]] і [[me]] без змін:
+нових питань немає, стан Богдана той самий (запис — про тести модулів).
