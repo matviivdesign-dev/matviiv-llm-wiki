@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-10-13
 sources:
+  - raw/notes/2026-10-13-module-build-restore-ordering.md
   - raw/projects/penpot-ai/2026-10-13-merge-checkpoints-implementation.md
   - raw/notes/2026-10-13-module-build-merge-checkpoints.md
   - raw/projects/penpot-ai/2026-10-13-restore-undo-implementation.md
@@ -79,6 +80,11 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-13] Backup + restore ordering — план до коду
+
+«Давай далі»: MB-RESTORE-003, одна per-file операція backup/apply/flush, recheck доступу після очікування;
+[[module-build-executable-architecture]]. Не ACID rollback чи нова offline conflict policy.
 
 ## [2026-10-13] Merge checkpoints — реалізовано
 

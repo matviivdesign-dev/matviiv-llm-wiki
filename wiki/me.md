@@ -4,6 +4,7 @@ title: "Me"
 created: 2026-07-26
 updated: 2026-10-13
 sources:
+  - raw/notes/2026-10-13-module-build-restore-ordering.md
   - raw/projects/penpot-ai/2026-10-13-merge-checkpoints-implementation.md
   - raw/notes/2026-10-13-module-build-merge-checkpoints.md
   - raw/projects/penpot-ai/2026-10-13-restore-undo-implementation.md
@@ -34,6 +35,9 @@ tags: []
 питання до wiki — [[questions]]; збережені відповіді — `answers/`.
 
 ## Зараз (2026-10-13)
+
+У роботі MB-RESTORE-003: backup+restore в одній per-file черзі з перевіркою доступу після очікування;
+[[module-build-executable-architecture]]. План записано до коду; offline conflict policy не змінюється.
 
 Реалізовано MB-RECOVERY-001 (`4aa3edb`): контрольні версії перед прийняттям офлайн-змін;
 [[module-build-executable-architecture]]. Чиста копія: 422 тести + 29 PG, browser/type/arch/docs.

@@ -5,6 +5,7 @@ created: 2026-10-13
 updated: 2026-10-13
 status: active
 sources:
+  - raw/notes/2026-10-13-module-build-restore-ordering.md
   - raw/projects/penpot-ai/2026-10-13-merge-checkpoints-implementation.md
   - raw/notes/2026-10-13-module-build-merge-checkpoints.md
   - raw/projects/penpot-ai/2026-10-13-restore-undo-implementation.md
@@ -27,6 +28,10 @@ sources:
 tags: [architecture, testing]
 ---
 # module.build-next — виконувана архітектура
+
+У роботі 2026-10-13: MB-RESTORE-003 — одна per-file операція для перевірки доступу, backup, restore
+та спроби збереження. План до коду: `raw/notes/2026-10-13-module-build-restore-ordering.md`.
+Це ordering проти конкурентних записів, не спільна ACID transaction PostgreSQL/Yjs чи conflict policy.
 
 Реалізовано 2026-10-13: MB-RECOVERY-001 (`4aa3edb`), wiki-план `881dae9` до коду — пара recovery-копій
 у наявній History перед прийняттям initial-sync змін. Збій призупиняє sync і зберігає чернетку для retry.

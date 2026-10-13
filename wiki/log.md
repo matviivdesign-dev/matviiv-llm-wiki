@@ -1471,3 +1471,8 @@ CI-команда додана, remote enforcement/push/deploy не викону
 Джерело `raw/projects/penpot-ai/2026-10-13-merge-checkpoints-implementation.md`, code `4aa3edb`, wiki-план `881dae9`. Чиста копія: 422 тести + 26 access/History + 3 persistence PG, browser/type/arch/docs.
 Оновлено [[module-build-executable-architecture]], active-access, хаби/журнал, [[me]], [[index]], [[waiting]]. Conflict policy й NFR відкриті; наступний технічний зріз — backup+restore ordering. Нових міжпроєктних рішень чи тем немає.
 Без push/deploy/live tests; паралельні зміни збережено, старі raw незмінні. Пошук оновлюється лише для matviiv-wiki.
+
+## [2026-10-13] capture | module.build: backup + restore ordering до коду
+
+Джерело `raw/notes/2026-10-13-module-build-restore-ordering.md`: MB-RESTORE-003 після «Давай далі», [[module-build-executable-architecture]].
+Оновлено [[me]], [[index]] і журнал. [[waiting]] переглянуто: conflict policy/NFR відкриті; нових міжпроєктних рішень чи тем немає.
