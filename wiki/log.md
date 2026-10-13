@@ -1493,3 +1493,10 @@ CI-команда додана, remote enforcement/push/deploy не викону
 Джерела `raw/projects/penpot-ai/2026-10-13-workload-measurements-implementation.md` і повний JSON report; code `d17d12a`, wiki-план `b44a5b7`. Чиста копія: 435 тестів + 34 PG, browser/type/arch/docs, 9 measured samples.
 Оновлено [[module-build-executable-architecture]], хаби/журнал, [[me]], [[index]], [[waiting]]. Далі lifecycle heap profiling; SLO/conflict policy відкриті. Decisions/themes переглянуто: нових міжпроєктних рішень чи патернів немає.
 Runtime, user DB і паралельні UI-зміни не чіпали; без push/deploy, старі raw незмінні. Пошук оновлюється лише для matviiv-wiki.
+
+## [2026-10-13] capture | module.build: lifecycle profiling до коду
+
+Джерело `raw/notes/2026-10-13-module-build-lifecycle-retention.md`: MB-LIFECYCLE-001 після «Роби далі»;
+[[module-build-executable-architecture]]. Оновлено [[me]], [[index]], журнал. Production leak не встановлено;
+спочатку retaining paths, потім regression/fix. Workload/SLO й conflict policy лишаються у [[waiting]].
+Нових міжпроєктних рішень чи тем немає; raw з попередніх сесій незмінні.

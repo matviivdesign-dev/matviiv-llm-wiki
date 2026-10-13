@@ -5,6 +5,7 @@ created: 2026-10-13
 updated: 2026-10-13
 status: active
 sources:
+  - raw/notes/2026-10-13-module-build-lifecycle-retention.md
   - raw/projects/penpot-ai/2026-10-13-workload-measurements-implementation.md
   - raw/projects/penpot-ai/2026-10-13-workload-measurements-report.json
   - raw/notes/2026-10-13-module-build-workload-measurements.md
@@ -32,6 +33,10 @@ sources:
 tags: [architecture, testing]
 ---
 # module.build-next — виконувана архітектура
+
+У роботі 2026-10-13: MB-LIFECYCLE-001 — bounded heap profiling після cleanup, retaining paths,
+регресія й мінімальне виправлення лише підтвердженої причини. План записано до змін коду;
+`raw/notes/2026-10-13-module-build-lifecycle-retention.md`. Production leak поки не встановлено.
 
 Реалізовано 2026-10-13: MB-WORKLOAD-001 (`d17d12a`), wiki-план `b44a5b7` до коду — reproducible synthetic
 WS workloads 1k/10k фігур, 2/8 клієнтів, correctness і JSON-вимірювання. Чиста копія: 435 тестів + 34 PG,

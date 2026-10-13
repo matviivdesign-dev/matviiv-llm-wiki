@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-10-13
 sources:
+  - raw/notes/2026-10-13-module-build-lifecycle-retention.md
   - raw/projects/penpot-ai/2026-10-13-workload-measurements-implementation.md
   - raw/notes/2026-10-13-module-build-workload-measurements.md
   - raw/projects/penpot-ai/2026-10-13-restore-ordering-implementation.md
@@ -83,6 +84,12 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-13] Lifecycle retention — план до коду
+
+«Роби далі»: MB-LIFECYCLE-001, профілювання synthetic repeated lifecycles, retaining paths і
+targeted regression/fix після підтвердження причини; [[module-build-executable-architecture]].
+Джерело `raw/notes/2026-10-13-module-build-lifecycle-retention.md`. Без live даних чи production SLO.
 
 ## [2026-10-13] Workload measurements — реалізовано й виміряно
 
