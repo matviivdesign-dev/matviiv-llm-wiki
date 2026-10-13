@@ -1449,3 +1449,8 @@ CI-команда додана, remote enforcement/push/deploy не викону
 Джерело `raw/projects/penpot-ai/2026-10-13-local-drafts-implementation.md`, code `970ccd5`, wiki-план `0317dd5`. Чиста копія: 403 тести + 23 access + 2 persistence PG, browser/type/arch/docs.
 Оновлено [[module-build-active-access]], access/architecture pages, хаби/журнал, [[me]], [[index]]. [[waiting]] переглянуто: policy погоджено, offline/restore conflicts і NFR лишились; нових міжпроєктних рішень чи тем немає.
 Без push/deploy/live tests; паралельні Sitemap-зміни збережено. Пошук оновлюється лише для matviiv-wiki.
+
+## [2026-10-13] capture | module.build: restore Undo до коду
+
+Джерело `raw/notes/2026-10-13-module-build-restore-undo.md`: MB-RESTORE-002 після «Продовжуй далі»; [[module-build-executable-architecture]].
+Оновлено active-access, [[me]], [[index]] і журнал. [[waiting]] переглянуто: offline conflict policy лишається відкритою, цей захист її не обирає. Нових міжпроєктних рішень чи тем немає.

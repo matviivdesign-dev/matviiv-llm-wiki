@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-10-13
 sources:
+  - raw/notes/2026-10-13-module-build-restore-undo.md
   - raw/projects/penpot-ai/2026-10-13-local-drafts-implementation.md
   - raw/notes/2026-10-13-module-build-local-drafts.md
   - raw/projects/penpot-ai/2026-10-13-active-access-reproduction.md
@@ -75,6 +76,11 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-13] Restore Undo — план до коду
+
+«Продовжуй далі»: MB-RESTORE-002, durable revision для скидання старої history після reconnect;
+[[module-build-executable-architecture]]. Не вирішуємо offline conflict policy й не видаляємо чернеток.
 
 ## [2026-10-13] Локальні чернетки й active access — реалізовано
 

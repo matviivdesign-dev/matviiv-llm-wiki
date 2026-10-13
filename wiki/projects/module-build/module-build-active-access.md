@@ -5,6 +5,7 @@ created: 2026-10-13
 updated: 2026-10-13
 status: active
 sources:
+  - raw/notes/2026-10-13-module-build-restore-undo.md
   - raw/projects/penpot-ai/2026-10-13-local-drafts-implementation.md
   - raw/notes/2026-10-13-module-build-local-drafts.md
   - raw/projects/penpot-ai/2026-10-13-active-access-reproduction.md
@@ -56,6 +57,9 @@ Code `970ccd5`, wiki-план `0317dd5` до коду. Докази — `raw/pro
   187 modules / 708 edges / 8 features; 2 exceptions без змін. Локально, без push/deploy.
 
 ## Далі
+
+У роботі 2026-10-13: MB-RESTORE-002 у [[module-build-executable-architecture]] — reconnect не має залишати
+старе Undo після restore, навіть якщо transient message пропущено. Конфліктну чернетку це не відкидає.
 
 Offline edits проти version restore, pre/post-merge checkpoints і ширший offline startup — окремі кроки;
 продуктові рішення та NFR — [[waiting]].

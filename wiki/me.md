@@ -4,6 +4,7 @@ title: "Me"
 created: 2026-07-26
 updated: 2026-10-13
 sources:
+  - raw/notes/2026-10-13-module-build-restore-undo.md
   - raw/projects/penpot-ai/2026-10-13-local-drafts-implementation.md
   - raw/notes/2026-10-13-module-build-local-drafts.md
   - raw/projects/penpot-ai/2026-10-13-active-access-reproduction.md
@@ -30,6 +31,9 @@ tags: []
 питання до wiki — [[questions]]; збережені відповіді — `answers/`.
 
 ## Зараз (2026-10-13)
+
+Наступний архітектурний зріз у роботі: MB-RESTORE-002, захист Undo після offline/restore;
+[[module-build-executable-architecture]]. План зафіксовано до коду; conflict policy не змінюється.
 
 [[module-build-active-access]] реалізовано 2026-10-13 (`970ccd5`): active WS guards і локальні чернетки;
 чиста копія — 403 тести + 23 access + 2 persistence PG, browser/type/arch/docs. Не повна offline/Figma parity.

@@ -5,6 +5,7 @@ created: 2026-10-13
 updated: 2026-10-13
 status: active
 sources:
+  - raw/notes/2026-10-13-module-build-restore-undo.md
   - raw/projects/penpot-ai/2026-10-13-local-drafts-implementation.md
   - raw/notes/2026-10-13-module-build-local-drafts.md
   - raw/notes/2026-10-13-module-build-active-access.md
@@ -23,6 +24,10 @@ sources:
 tags: [architecture, testing]
 ---
 # module.build-next — виконувана архітектура
+
+У роботі 2026-10-13: MB-RESTORE-002 — стійке скидання старого Undo після restore/reconnect.
+План до коду: `raw/notes/2026-10-13-module-build-restore-undo.md`. Metadata revision у Yjs, захист model/editor
+history й pending renderer work; без зміни CRDT conflict policy, видалення чернеток чи нових SLO.
 
 Реалізовано 2026-10-13: [[module-build-active-access]], MB-ACCESS-002 + MB-OFFLINE-001 (`970ccd5`);
 active guards і локальні чернетки, перевірено на чистій копії. Повна offline/Figma parity не заявлена.
