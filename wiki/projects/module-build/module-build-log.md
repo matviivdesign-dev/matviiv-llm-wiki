@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-10-14
 sources:
+  - raw/notes/2026-10-14-module-build-checkpoint-materialization.md
   - raw/projects/penpot-ai/2026-10-14-checkpoint-preparation-experiment.md
   - raw/notes/2026-10-14-module-build-checkpoint-preparation.md
   - raw/projects/penpot-ai/2026-10-14-reconnect-profiling-implementation.md
@@ -91,6 +92,12 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-14] Checkpoint materialization — план до коду
+
+За «далі»: binary merge проти normalized oracle, конкретні контрприклади й окремий merge + normalization
+кандидат; adoption лише після equivalence та clean A/B. Кеші/нова CRDT/зміна гарантій поза зрізом.
+[[module-build-executable-architecture]], `raw/notes/2026-10-14-module-build-checkpoint-materialization.md`.
 
 ## [2026-10-14] Checkpoint preparation — кандидат відхилено, safety tests прийнято
 

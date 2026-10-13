@@ -5,6 +5,7 @@ created: 2026-10-13
 updated: 2026-10-14
 status: active
 sources:
+  - raw/notes/2026-10-14-module-build-checkpoint-materialization.md
   - raw/projects/penpot-ai/2026-10-14-checkpoint-preparation-experiment.md
   - raw/projects/penpot-ai/2026-10-14-checkpoint-comparison-report.json
   - raw/notes/2026-10-14-module-build-checkpoint-preparation.md
@@ -50,6 +51,11 @@ sources:
 tags: [architecture, testing]
 ---
 # module.build-next — виконувана архітектура
+
+План до коду 2026-10-14 за «далі»: перевірити binary merge без повної матеріалізації на конкретних
+normalization/safety контрприкладах, потім окремо merge + одна нормалізація. Приймати лише за незмінних
+гарантій і повторного clean A/B; кеші/нова CRDT-логіка поза зрізом. Результату ще немає;
+джерело `raw/notes/2026-10-14-module-build-checkpoint-materialization.md`.
 
 Результат 2026-10-14 після wiki-плану `ef5d28c`: об'єднання двох scratch-транзакцій перевірено й
 відхилено — повторний A/B не підтвердив прискорення. У `main` прийнято лише 14 додаткових тестів

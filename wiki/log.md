@@ -1562,3 +1562,9 @@ Decisions/themes переглянуто: нового міжпроєктного
 `raw/projects/penpot-ai/2026-10-14-checkpoint-preparation-experiment.md`, 3 JSON reports, 3 scripts і candidate patch: 30 clean A/B samples без стабільного виграшу; runtime не змінено.
 Main `4a01a27` прийняв лише 14 normalization/safety tests та AC/docs; чиста копія 464 тести, type/arch/docs. PG/browser для tests-only результату не повторювали; старі raw незмінні.
 Оновлено [[module-build-executable-architecture]], хаби/журнал, [[me]], [[index]], [[waiting]]. Нових міжпроєктних decisions/themes немає; NFR/conflict policy відкриті. Без push/deploy/live DB, Sitemap edits збережено; пошук лише matviiv-wiki.
+
+## [2026-10-14] capture | module.build: checkpoint materialization перед кодом
+
+«далі» збережено у `raw/notes/2026-10-14-module-build-checkpoint-materialization.md`: перевірити binary merge та окремий normalized кандидат, не послаблюючи recovery гарантій.
+Оновлено [[module-build-executable-architecture]], [[module-build-log]], [[me]], [[index]]. Waiting/decisions/themes переглянуто: NFR/conflict policy відкриті, нових міжпроєктних рішень немає.
+Adoption лише після correctness і повторного clean A/B; без кешів/нової CRDT, push/deploy/live DB та правок старого module.build.

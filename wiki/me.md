@@ -4,6 +4,7 @@ title: "Me"
 created: 2026-07-26
 updated: 2026-10-14
 sources:
+  - raw/notes/2026-10-14-module-build-checkpoint-materialization.md
   - raw/projects/penpot-ai/2026-10-14-checkpoint-preparation-experiment.md
   - raw/notes/2026-10-14-module-build-checkpoint-preparation.md
   - raw/projects/penpot-ai/2026-10-14-reconnect-profiling-implementation.md
@@ -46,6 +47,9 @@ tags: []
 питання до wiki — [[questions]]; збережені відповіді — `answers/`.
 
 ## Зараз (2026-10-14)
+
+За «далі» досліджуємо повну матеріалізацію recovery-копії: binary merge та normalized compatibility
+перед замірами; план до коду у [[module-build-executable-architecture]]. Прискорення не обіцяне.
 
 Експеримент checkpoint preparation завершено: batching відхилено після 30 clean A/B samples без
 стабільного виграшу. У `main` лише 14 нових recovery regression tests (`4a01a27`), разом 464 на чистій копії;
