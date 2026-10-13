@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-10-14
 sources:
+  - raw/notes/2026-10-14-module-build-rapid-retry.md
   - raw/projects/penpot-ai/2026-10-14-checkpoint-retry-implementation.md
   - raw/notes/2026-10-14-module-build-ws-retry.md
   - raw/projects/penpot-ai/2026-10-14-checkpoint-reuse-implementation.md
@@ -97,6 +98,12 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-14] Workspace rapid Retry — план до коду
+
+За «роби»: фактичний UI retry у контрольованому socket-close вікні, TDD, мінімальний lifecycle fix лише
+після відтворення; чернетка й актуальний original-account/access check обов'язкові. Census — окремий follow-up.
+[[module-build-executable-architecture]], `raw/notes/2026-10-14-module-build-rapid-retry.md`.
 
 ## [2026-10-14] Real-WS retry — можливість підтверджено, кеш не ввімкнено
 

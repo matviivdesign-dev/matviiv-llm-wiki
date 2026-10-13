@@ -1599,6 +1599,12 @@ Production cache не вмикаємо, shadow Y.Doc не додаємо; без
 6/6 shadow hits для незмінного документа з peer; edits/unload/expiry без hits, denial без writer. Census ізоляція V8 не доводить default-runtime lifecycle; не speedup, PG/browser не повторювали, кеш вимкнений; далі Workspace rapid Retry.
 Оновлено [[module-build-executable-architecture]], хаби/журнал, [[me]], [[waiting]], [[index]]; decisions/themes переглянуто без нового міжпроєктного рішення. Старі raw та сторонні edits збережено; без push/deploy/live DB, пошук лише matviiv-wiki.
 
+## [2026-10-14] capture | module.build-next: Workspace rapid Retry перед кодом
+
+«роби» у `raw/notes/2026-10-14-module-build-rapid-retry.md`: перевірити реальний UI retry до socket close, відтворити збій і виправити за потреби без втрати draft/access guarantees.
+Оновлено [[module-build-executable-architecture]], [[module-build-log]], [[me]], [[index]]. Waiting/decisions/themes без нового продуктового рішення; default-runtime census і NFR лишаються відкритими.
+Без кешу, push/deploy/live DB/старого module.build; сторонні зміни зберігаємо, пошук оновимо разом із результатом цього зрізу.
+
 ## [2026-10-14] query | module.build: на скільки користувачів розрахований
 
 [[2026-10-14-module-build-user-capacity]]: read-only код `1e6c25e`, історичні 2/8-client workloads і upstream scaling docs; нових load tests немає.

@@ -5,6 +5,7 @@ created: 2026-10-13
 updated: 2026-10-14
 status: active
 sources:
+  - raw/notes/2026-10-14-module-build-rapid-retry.md
   - raw/projects/penpot-ai/2026-10-14-checkpoint-retry-implementation.md
   - raw/projects/penpot-ai/2026-10-14-checkpoint-retry-report.json
   - raw/projects/penpot-ai/2026-10-14-checkpoint-retry-context.json
@@ -62,6 +63,10 @@ sources:
 tags: [architecture, testing]
 ---
 # module.build-next — виконувана архітектура
+
+У роботі 2026-10-14: реальний Workspace rapid Retry під час закриття старого socket; спершу browser
+відтворення, потім мінімальне виправлення за потреби. План до коду:
+`raw/notes/2026-10-14-module-build-rapid-retry.md`. Кеш не вмикаємо; default-runtime census — окремий follow-up.
 
 Реалізовано 2026-10-14: real-WS retry diagnostic (`1e6c25e`, wiki-план `55d4423`), продовження MB-WORKLOAD-003.
 Чиста копія: **508 тестів**, type/arch/docs; 36 контрольних сценаріїв на 1k/10k фігур пройшли.
