@@ -5,6 +5,7 @@ created: 2026-10-03
 updated: 2026-10-13
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-10-13-lifecycle-retention-implementation.md
   - raw/projects/penpot-ai/2026-10-13-workload-measurements-implementation.md
   - raw/projects/penpot-ai/2026-10-13-restore-ordering-implementation.md
   - raw/projects/penpot-ai/2026-10-13-merge-checkpoints-implementation.md
@@ -102,9 +103,9 @@ tags: []
 ---
 # module.build
 
-Реалізовано 2026-10-13: MB-WORKLOAD-001 (`d17d12a`), synthetic workload baseline після backup/restore
-ordering (`aa5a522`); [[module-build-executable-architecture]]. Чиста копія: 435 тестів + 34 PG,
-browser/type/arch/docs і 9 measured samples. Без push/deploy, не production performance/SLO.
+Реалізовано 2026-10-13: MB-LIFECYCLE-001 (`d6ef1c2`) — прибрано heartbeat, що утримував знищений
+сервер; [[module-build-executable-architecture]]. Чиста копія: 440 тестів + 34 PG, browser/type/arch/docs,
+15 lifecycle cycles і 9 workload samples. Без push/deploy, не production performance/SLO.
 
 Реалізовано 2026-10-13: MB-RESTORE-002 (`b1a366c`), захист Undo після offline/restore;
 [[module-build-executable-architecture]]. Чиста копія: 415 тестів + 26 PG, browser/type/arch/docs. Без push/deploy.
@@ -226,7 +227,8 @@ retry; 356 тестів + 2 PostgreSQL-тести й ізольований brow
 
 Архітектурний трек на 2026-10-13: checks, restore/durable save, schema, shared application apply, safe batches
 та HTTP/new WS admission, active WS guards, чернетки, restore Undo, recovery copies і backup/restore ordering реалізовано локально.
-Workload baseline додано `d17d12a`; наступний технічний зріз — профілювання lifecycle memory retention перед оптимізацією. Offline conflict policy й NFR лишаються у [[waiting]];
+Workload baseline `d17d12a`; destroyed-server retention виправлено `d6ef1c2`. Далі — document lifecycles
+на одному довгоживучому сервері та sync/reconnect CPU/GC. Offline conflict policy й NFR — [[waiting]];
 [[module-build-executable-architecture]]. Продуктовий трек збережено нижче;
 паралельні зміни Sitemap не належать до архітектурного коміту.
 

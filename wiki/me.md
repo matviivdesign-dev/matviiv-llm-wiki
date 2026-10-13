@@ -4,6 +4,7 @@ title: "Me"
 created: 2026-07-26
 updated: 2026-10-13
 sources:
+  - raw/projects/penpot-ai/2026-10-13-lifecycle-retention-implementation.md
   - raw/notes/2026-10-13-module-build-lifecycle-retention.md
   - raw/projects/penpot-ai/2026-10-13-workload-measurements-implementation.md
   - raw/notes/2026-10-13-module-build-workload-measurements.md
@@ -40,12 +41,13 @@ tags: []
 
 ## Зараз (2026-10-13)
 
-У роботі MB-LIFECYCLE-001: з'ясувати утримання heap після закриття synthetic документів;
-[[module-build-executable-architecture]]. План до коду; production leak ще не підтверджено.
+Реалізовано MB-LIFECYCLE-001 (`d6ef1c2`): transport cleanup після закриття сервера;
+[[module-build-executable-architecture]]. 440 тестів + 34 PG, browser/type/arch/docs; 15 lifecycle cycles
+без додаткових tracked objects. Далі — document churn на одному сервері й sync/reconnect CPU/GC.
 
 Реалізовано MB-WORKLOAD-001 (`d17d12a`): відтворювані synthetic WS workloads, 9 вимірювань без втрати даних;
 [[module-build-executable-architecture]]. Чиста копія: 435 тестів + 34 PG, browser/type/arch/docs.
-Далі — з'ясувати lifecycle memory retention; production SLO/limits цим стендом не встановлено.
+Retention досліджено й виправлено `d6ef1c2` вище; production SLO/limits цим стендом не встановлено.
 
 Реалізовано MB-RESTORE-003 (`aa5a522`): backup+restore в одній per-file черзі, повторний доступ після
 очікування; [[module-build-executable-architecture]]. Чиста копія: 426 тестів + 34 PG, browser/type/arch/docs.

@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-10-13
 sources:
+  - raw/projects/penpot-ai/2026-10-13-lifecycle-retention-implementation.md
   - raw/notes/2026-10-13-module-build-lifecycle-retention.md
   - raw/projects/penpot-ai/2026-10-13-workload-measurements-implementation.md
   - raw/notes/2026-10-13-module-build-workload-measurements.md
@@ -84,6 +85,15 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-13] Lifecycle retention — retaining path підтверджено й виправлено
+
+Code `d6ef1c2`, wiki-план `be01932`; [[module-build-executable-architecture]]. Джерело й JSON evidence:
+`raw/projects/penpot-ai/2026-10-13-lifecycle-retention-implementation.md`. Heartbeat тримав знищені
+сервери через callbacks; `onDestroy` тепер закриває transport після store/unload, є failing-first regression.
+Чиста копія: 440 тестів + 34 PG, browser/type/arch/docs; 15 циклів — zero additional tracked objects,
+heap 13–14 MiB. 9 timing samples correctness пройшли, reconnect повільніший — не загальний speedup.
+Далі long-lived server/document churn і CPU/GC profiling. Без push/deploy/live DB; Sitemap edits збережено.
 
 ## [2026-10-13] Lifecycle retention — план до коду
 

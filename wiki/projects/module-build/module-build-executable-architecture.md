@@ -5,6 +5,10 @@ created: 2026-10-13
 updated: 2026-10-13
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-10-13-lifecycle-retention-implementation.md
+  - raw/projects/penpot-ai/2026-10-13-lifecycle-retention-before.json
+  - raw/projects/penpot-ai/2026-10-13-lifecycle-retention-after.json
+  - raw/projects/penpot-ai/2026-10-13-lifecycle-workload-after.json
   - raw/notes/2026-10-13-module-build-lifecycle-retention.md
   - raw/projects/penpot-ai/2026-10-13-workload-measurements-implementation.md
   - raw/projects/penpot-ai/2026-10-13-workload-measurements-report.json
@@ -34,14 +38,15 @@ tags: [architecture, testing]
 ---
 # module.build-next — виконувана архітектура
 
-У роботі 2026-10-13: MB-LIFECYCLE-001 — bounded heap profiling після cleanup, retaining paths,
-регресія й мінімальне виправлення лише підтвердженої причини. План записано до змін коду;
-`raw/notes/2026-10-13-module-build-lifecycle-retention.md`. Production leak поки не встановлено.
+Реалізовано 2026-10-13: MB-LIFECYCLE-001 (`d6ef1c2`), wiki-план `be01932` до коду. Після native
+store/unload закривається транспортний heartbeat, який утримував знищені сервери й callback state.
+Чиста копія: 440 тестів + 34 PG, browser/type/arch/docs, 15 lifecycle cycles і 9 workload samples.
+13 features, ті самі 2 exceptions. Це shutdown cleanup, не доказ відсутності всіх production leaks.
 
 Реалізовано 2026-10-13: MB-WORKLOAD-001 (`d17d12a`), wiki-план `b44a5b7` до коду — reproducible synthetic
 WS workloads 1k/10k фігур, 2/8 клієнтів, correctness і JSON-вимірювання. Чиста копія: 435 тестів + 34 PG,
 browser/type/arch/docs; 9 measured samples пройшли, 12 features / ті самі 2 exceptions.
-Memory storage/auth fixtures — не PostgreSQL/WAN/SLO доказ. Далі — профілювання lifecycle retention.
+Memory storage/auth fixtures — не PostgreSQL/WAN/SLO доказ. Retention досліджено наступним зрізом `d6ef1c2` вище.
 
 Реалізовано 2026-10-13: MB-RESTORE-003 (`aa5a522`), wiki-план `bb5e15a` до коду — одна per-file черга
 для backup, restore та спроби збереження, з повторною перевіркою доступу. Чиста копія: 426 тестів +
@@ -123,7 +128,20 @@ static checks → runtime evidence → актуалізація моделі.
 
 ## Результат
 
-Поточне доповнення `d17d12a`: `npm run bench:collaboration -- --profile full`, по три вимірювання на workload,
+Поточне доповнення `d6ef1c2`: heap snapshot показав `heartbeat timer → adapter hooks → Server → callbacks`.
+Новий regression спершу впав: після трьох циклів залишались 3 сервери й 9 додаткових документів.
+Виправлення — `onDestroy` і один перевірюваний compatibility adapter до приватного crossws API;
+Hocuspocus зафіксовано на тій самій 4.7.0. Це явний борг для review при upgrade, не новий transport.
+
+`npm run bench:lifecycle -- --profile full --repeats 5`: усі 15 циклів (1k/2, 10k/2, 10k/8) повертають
+кількість server/document/provider/socket об'єктів до baseline. Heap після GC — 13–14 MiB;
+порівняння однакових трьох quick cycles: 57,35 → 13,50 MiB. Byte threshold у CI не вигадано.
+Докази/команди/межі — `raw/projects/penpot-ai/2026-10-13-lifecycle-retention-implementation.md` і три JSON sources.
+У timing rerun correctness пройшла, але reconnect medians 10k/2 та 10k/8 виросли до 350/330 ms;
+загального прискорення не заявлено. Далі — document lifecycles на одному довгоживучому сервері й
+окреме профілювання sync/reconnect CPU/GC. Погоджені NFR/conflict policy — [[waiting]].
+
+Попереднє доповнення `d17d12a`: `npm run bench:collaboration -- --profile full`, по три вимірювання на workload,
 кожне в окремому процесі з warmup. Повні raw samples/hash/environment —
 `raw/projects/penpot-ai/2026-10-13-workload-measurements-report.json`; пояснення й verification —
 `raw/projects/penpot-ai/2026-10-13-workload-measurements-implementation.md`.
@@ -136,10 +154,9 @@ static checks → runtime evidence → актуалізація моделі.
 | 10 000 / 2 | 563,0 | 254,5 | 154,5 |
 | 10 000 / 8 | 1 692,0 | 256,6 | 169,8 |
 
-Найдовша з цих фаз — initial sync. Після cleanup/GC великих сценаріїв лишається додаткова heap-пам'ять;
-retaining paths ще не досліджено, production leak не встановлено. Fresh children ізолюють повтори, не
-виправляють retention. Наступний зріз — bounded lifecycle/heap profiling, тоді цільова оптимізація;
-погоджені workload/SLO й conflict policy — [[waiting]].
+У baseline `d17d12a` найдовша з цих фаз — initial sync; після cleanup/GC лишалась додаткова heap-пам'ять.
+На той момент retaining paths не досліджували; fresh children лише ізолювали повтори. Оновлення
+`d6ef1c2` вище встановило й прибрало destroyed-server root; це не per-file/browser leak diagnosis.
 
 Попереднє доповнення `aa5a522`: точна копія стану перед кожним restore, без проміжної чужої правки;
 повторний доступ після черги й backup. Backup failure не застосовує restore; save failure після apply

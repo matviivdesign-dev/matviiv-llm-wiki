@@ -4,6 +4,7 @@ title: "Чекає на Богдана"
 created: 2026-10-12
 updated: 2026-10-13
 sources:
+  - raw/projects/penpot-ai/2026-10-13-lifecycle-retention-implementation.md
   - raw/projects/penpot-ai/2026-10-13-workload-measurements-implementation.md
   - raw/projects/penpot-ai/2026-10-13-restore-ordering-implementation.md
   - raw/projects/penpot-ai/2026-10-13-merge-checkpoints-implementation.md
@@ -31,7 +32,8 @@ ingest: що вирішено — закреслюється з датою й л
   latency, доступність і допустиму втрату даних/час відновлення. Поки тільки вимірювання й correctness tests,
   без вигаданих SLO; [[module-build-executable-architecture]].
   MB-WORKLOAD-001 (`d17d12a`, 2026-10-13) додав baseline 1k/10k фігур і 2/8 клієнтів; memory fixtures,
-  не production workload/SLO чи погоджені limits. Вибір досі відкритий.
+  не production workload/SLO чи погоджені limits. MB-LIFECYCLE-001 (`d6ef1c2`) прибрав shutdown retention,
+  але не обрав capacity/latency targets; reconnect timings ще потребують пояснення. Вибір досі відкритий.
 - 2026-10-13 — Паралельні сесії ([[parallel-claude-sessions]]): архітектурна й продуктова сесії працюють в одному
   `~/module.build-next`, а спільний checkout wiki стоїть на гілці `ingest/module-build-executable-architecture` — туди
   ж ліг і запис про лінійки. Давати кожній сесії окремий worktree (код і wiki) чи лишати спільний з правилом «лише свої

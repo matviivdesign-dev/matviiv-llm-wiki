@@ -1500,3 +1500,9 @@ Runtime, user DB і паралельні UI-зміни не чіпали; без
 [[module-build-executable-architecture]]. Оновлено [[me]], [[index]], журнал. Production leak не встановлено;
 спочатку retaining paths, потім regression/fix. Workload/SLO й conflict policy лишаються у [[waiting]].
 Нових міжпроєктних рішень чи тем немає; raw з попередніх сесій незмінні.
+
+## [2026-10-13] ingest | module.build: destroyed-server retention виправлено
+
+Джерело `raw/projects/penpot-ai/2026-10-13-lifecycle-retention-implementation.md` і три JSON reports; code `d6ef1c2`, wiki-план `be01932`. Чиста копія: 440 тестів + 34 PG, browser/type/arch/docs; 15 lifecycle cycles і 9 timing samples.
+Оновлено [[module-build-executable-architecture]], хаби/журнал, [[me]], [[index]], [[waiting]]. Далі long-lived document churn і CPU/GC; reconnect повільніший, SLO/conflict policy відкриті. Decisions/themes: нових міжпроєктних рішень чи патернів немає.
+Без push/deploy/live DB, старі raw та Sitemap edits збережено. Пошук оновлюється лише для matviiv-wiki; lifecycle fix не сертифікує production leak freedom.
