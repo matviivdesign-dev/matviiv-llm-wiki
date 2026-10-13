@@ -5,6 +5,7 @@ created: 2026-10-13
 updated: 2026-10-14
 status: active
 sources:
+  - raw/notes/2026-10-14-module-build-checkpoint-preparation.md
   - raw/projects/penpot-ai/2026-10-14-reconnect-profiling-implementation.md
   - raw/projects/penpot-ai/2026-10-14-reconnect-profile-report.json
   - raw/projects/penpot-ai/2026-10-14-reconnect-workload-report.json
@@ -47,6 +48,11 @@ sources:
 tags: [architecture, testing]
 ---
 # module.build-next — виконувана архітектура
+
+План до коду 2026-10-14: перевірити зайву роботу підготовки checkpoint після `2af579f` — насамперед
+дві окремі транзакції у тимчасовому Y.Doc. Прийняти одну малу оптимізацію лише після equivalence/safety
+тестів і чергованого clean A/B. Обидві копії, GC-нормалізація, failure-before-apply й ordering незмінні.
+Джерело: `raw/notes/2026-10-14-module-build-checkpoint-preparation.md`; результат ще не заявлено.
 
 Реалізовано 2026-10-14: MB-WORKLOAD-002 (`2af579f`), wiki-план `3b6da81` до коду — точні reconnect
 spans, окремо sync/checkpoint/save та GC. Чиста копія: 450 тестів, type/arch/docs; 15 features і ті самі

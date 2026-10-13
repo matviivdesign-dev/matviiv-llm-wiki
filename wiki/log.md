@@ -1550,3 +1550,9 @@ Me перечитано й не змінено: реалізаційний пр�
 `raw/projects/penpot-ai/2026-10-14-reconnect-profiling-implementation.md` і два raw JSON: code `2af579f`, wiki-план `3b6da81`; 450 тестів, type/arch/docs, 9 diagnostic + 9 ordinary samples на чистій копії.
 Оновлено [[module-build-executable-architecture]], хаби/журнал, [[me]], [[index]], [[waiting]]. Найбільший synthetic блок — checkpoint preparation; runtime/speedup/SLO не заявлено, PG/browser не перезапускали.
 Decisions/themes переглянуто: нового міжпроєктного правила немає. Старі raw й паралельне photo-research збережено; без push/deploy/live DB. Пошук оновлюється лише для matviiv-wiki.
+
+## [2026-10-14] capture | module.build: checkpoint optimization перед кодом
+
+«продовжуй» зафіксовано у `raw/notes/2026-10-14-module-build-checkpoint-preparation.md`; одна мала оптимізація scratch preparation, equivalence/safety і чергований clean A/B.
+Оновлено [[module-build-executable-architecture]], [[module-build-log]], [[me]], [[index]]. Waiting/decisions/themes переглянуто: нових policy-рішень немає, NFR/conflict policy відкриті.
+Обидві recovery-копії й failure-before-apply лишаються; без push/deploy/live DB, незмінні сторонні правки. Прискорення ще не заявлено.

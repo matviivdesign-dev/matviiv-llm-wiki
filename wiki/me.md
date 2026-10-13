@@ -4,6 +4,7 @@ title: "Me"
 created: 2026-07-26
 updated: 2026-10-14
 sources:
+  - raw/notes/2026-10-14-module-build-checkpoint-preparation.md
   - raw/projects/penpot-ai/2026-10-14-reconnect-profiling-implementation.md
   - raw/notes/2026-10-14-module-build-reconnect-profiling.md
   - raw/projects/penpot-ai/2026-10-13-document-churn-implementation.md
@@ -44,6 +45,9 @@ tags: []
 питання до wiki — [[questions]]; збережені відповіді — `answers/`.
 
 ## Зараз (2026-10-14)
+
+За «продовжуй» — вузький експеримент оптимізації підготовки recovery-копій; план до коду
+у [[module-build-executable-architecture]]. Збереження даних і обох копій важливіше за показник швидкості.
 
 MB-WORKLOAD-002 реалізовано (`2af579f`): точні reconnect spans/GC, 450 тестів і 18 measured samples
 на чистій копії; [[module-build-executable-architecture]]. Найбільший виміряний блок — підготовка recovery-копій;
