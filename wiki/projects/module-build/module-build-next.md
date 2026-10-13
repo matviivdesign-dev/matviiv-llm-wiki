@@ -5,6 +5,7 @@ created: 2026-10-11
 updated: 2026-10-14
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-10-14-checkpoint-reuse-implementation.md
   - raw/projects/penpot-ai/2026-10-14-materialization-investigation.md
   - raw/projects/penpot-ai/2026-10-14-checkpoint-preparation-experiment.md
   - raw/projects/penpot-ai/2026-10-14-reconnect-profiling-implementation.md
@@ -66,10 +67,10 @@ tags: []
 
 ## Коротко
 
-Оновлення 2026-10-14: `9eb9635` — ще 3 recovery representation/deferred-delete tests, разом 467 на
-чистій копії, type/arch/docs. Binary merge не зберігає normalized snapshot; merge + normalization
-відхилено після 30 A/B samples (10k/8: 404,8 → 505,3 ms, median). Production runtime незмінний;
-[[module-build-executable-architecture]]. Повторне використання стану потребує окремого дизайну; кешу ще немає.
+Оновлення 2026-10-14: `fffd7e3` — diagnostic-only bounded reuse recovery bytes; 493 тести на чистій копії,
+type/arch/docs. Однаковий failed retry: 17,1 → 7,6 ms на 1k та 143,6 → 36,9 ms на 10k фігур; це лише
+підготовка, не reconnect. Healthy changes без hits; production cache вимкнений. Попередні batching і
+binary merge/normalization кандидати відхилено. [[module-build-executable-architecture]].
 
 Оновлення 2026-10-13: перший зріз [[module-build-executable-architecture]] (`41dcce7`) — dependency gate,
 контекст AI, generated docs і ізольований WS restore-пілот. 342 тести, typecheck та arch/doc checks пройдені;

@@ -1,0 +1,2092 @@
+{
+  "schemaVersion": 1,
+  "feature": "MB-WORKLOAD-003",
+  "measurementMethod": "prepared-reuse-v1",
+  "productionEnabled": false,
+  "startedAt": "2026-10-13T22:09:20.463Z",
+  "options": {
+    "profile": "full",
+    "repeats": 5
+  },
+  "bounds": {
+    "maxBytes": 8388608,
+    "ttlMs": 30000
+  },
+  "revision": "fffd7e3a14842623959a201edb56b3951aab925f",
+  "workingTree": "clean",
+  "environment": {
+    "node": "v22.22.3",
+    "os": "darwin",
+    "release": "25.6.0",
+    "arch": "arm64",
+    "cpu": "Apple M2 Max",
+    "yjs": "13.6.33"
+  },
+  "limits": [
+    "Preparation + no-I/O writer stub only, not WS reconnect, actual storage, access checks, browser, WAN or production acceleration.",
+    "Fresh child per A/B pair; alternating order, one excluded same-mode warmup per variant, explicit GC before each measured attempt. Synthetic simple rectangle history.",
+    "Retry includes an excluded failed attempt on both sides. Measured writer fails again. No cached persistence receipt or skipped writer; this is a best-case identical retry opportunity, not observed frequency.",
+    "Changing measures five successive successful preparation calls, applying each edit between calls; no retry hit is expected. Report per-pair means, not independent five-sample confidence.",
+    "8 MiB retained encoded payload cap per single-entry instance and fixed 30 s TTL are experimental, not total heap/RSS/peak-work caps or approved product limits.",
+    "Twenty separate lifecycle cycles use experimental Node queryObjects after GC. Counts/heap observations and unit tests do not prove production lifecycle safety.",
+    "1536 MiB old-space, 180-second child deadline, PATH-only child environment. No credentials, live data, server or DB opened. Counts/min/median/max only; no SLO."
+  ],
+  "status": "passed",
+  "cases": [
+    {
+      "nodes": 1000,
+      "samples": [
+        {
+          "childPid": 43720,
+          "fixtureSha256": "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+          "nodes": 1000,
+          "order": [
+            "baseline",
+            "candidate"
+          ],
+          "correctness": "passed",
+          "cold": {
+            "baseline": {
+              "timingsMs": [
+                26.78249999999997
+              ],
+              "writerCalls": 1,
+              "hashes": [
+                [
+                  "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+                  "3689940f80e26c48746fc9359612bbe42c832e3596c9e99fc2678e5078488d7c"
+                ]
+              ],
+              "cache": {
+                "entries": 0,
+                "retainedBytes": 0,
+                "hits": 0,
+                "misses": 0,
+                "noops": 0,
+                "bypasses": 0,
+                "evictions": 0
+              }
+            },
+            "candidate": {
+              "timingsMs": [
+                22.241792000000032
+              ],
+              "writerCalls": 1,
+              "hashes": [
+                [
+                  "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+                  "3689940f80e26c48746fc9359612bbe42c832e3596c9e99fc2678e5078488d7c"
+                ]
+              ],
+              "cache": {
+                "entries": 1,
+                "retainedBytes": 499068,
+                "hits": 0,
+                "misses": 1,
+                "noops": 0,
+                "bypasses": 0,
+                "evictions": 0
+              }
+            }
+          },
+          "retry": {
+            "baseline": {
+              "timingsMs": [
+                22.579375000000027
+              ],
+              "writerCalls": 1,
+              "hashes": [
+                [
+                  "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+                  "3689940f80e26c48746fc9359612bbe42c832e3596c9e99fc2678e5078488d7c"
+                ]
+              ],
+              "cache": {
+                "entries": 0,
+                "retainedBytes": 0,
+                "hits": 0,
+                "misses": 0,
+                "noops": 0,
+                "bypasses": 0,
+                "evictions": 0
+              }
+            },
+            "candidate": {
+              "timingsMs": [
+                7.406582999999955
+              ],
+              "writerCalls": 1,
+              "hashes": [
+                [
+                  "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+                  "3689940f80e26c48746fc9359612bbe42c832e3596c9e99fc2678e5078488d7c"
+                ]
+              ],
+              "cache": {
+                "entries": 1,
+                "retainedBytes": 499068,
+                "hits": 1,
+                "misses": 1,
+                "noops": 0,
+                "bypasses": 0,
+                "evictions": 0
+              }
+            }
+          },
+          "changing": {
+            "baseline": {
+              "timingsMs": [
+                24.02558299999987,
+                23.900333000000046,
+                25.31816600000002,
+                24.885667000000012,
+                23.94425000000001
+              ],
+              "writerCalls": 5,
+              "hashes": [
+                [
+                  "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+                  "3689940f80e26c48746fc9359612bbe42c832e3596c9e99fc2678e5078488d7c"
+                ],
+                [
+                  "3689940f80e26c48746fc9359612bbe42c832e3596c9e99fc2678e5078488d7c",
+                  "ed2f707e376d577ac8b21e9945a286014e38b7036cd0d7a7b8992c53fb22bde5"
+                ],
+                [
+                  "ed2f707e376d577ac8b21e9945a286014e38b7036cd0d7a7b8992c53fb22bde5",
+                  "f8de162a4166758d4077dce9334be20962570f1f8428e2b4b4b035843859b9b9"
+                ],
+                [
+                  "f8de162a4166758d4077dce9334be20962570f1f8428e2b4b4b035843859b9b9",
+                  "354543e2c173bf0bd2f0f1b4e9ff0556ecd18a9bda4e5a24bae1c26b6cf9a6f2"
+                ],
+                [
+                  "354543e2c173bf0bd2f0f1b4e9ff0556ecd18a9bda4e5a24bae1c26b6cf9a6f2",
+                  "490232361e4d03de41b60a642247cdc3447247dec4fe7095eb88796c02b2074a"
+                ]
+              ],
+              "cache": {
+                "entries": 0,
+                "retainedBytes": 0,
+                "hits": 0,
+                "misses": 0,
+                "noops": 0,
+                "bypasses": 0,
+                "evictions": 0
+              }
+            },
+            "candidate": {
+              "timingsMs": [
+                15.673125000000027,
+                26.38124999999991,
+                18.104874999999993,
+                25.70349999999985,
+                24.964958000000024
+              ],
+              "writerCalls": 5,
+              "hashes": [
+                [
+                  "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+                  "3689940f80e26c48746fc9359612bbe42c832e3596c9e99fc2678e5078488d7c"
+                ],
+                [
+                  "3689940f80e26c48746fc9359612bbe42c832e3596c9e99fc2678e5078488d7c",
+                  "ed2f707e376d577ac8b21e9945a286014e38b7036cd0d7a7b8992c53fb22bde5"
+                ],
+                [
+                  "ed2f707e376d577ac8b21e9945a286014e38b7036cd0d7a7b8992c53fb22bde5",
+                  "f8de162a4166758d4077dce9334be20962570f1f8428e2b4b4b035843859b9b9"
+                ],
+                [
+                  "f8de162a4166758d4077dce9334be20962570f1f8428e2b4b4b035843859b9b9",
+                  "354543e2c173bf0bd2f0f1b4e9ff0556ecd18a9bda4e5a24bae1c26b6cf9a6f2"
+                ],
+                [
+                  "354543e2c173bf0bd2f0f1b4e9ff0556ecd18a9bda4e5a24bae1c26b6cf9a6f2",
+                  "490232361e4d03de41b60a642247cdc3447247dec4fe7095eb88796c02b2074a"
+                ]
+              ],
+              "cache": {
+                "entries": 0,
+                "retainedBytes": 0,
+                "hits": 0,
+                "misses": 5,
+                "noops": 0,
+                "bypasses": 0,
+                "evictions": 5
+              }
+            }
+          }
+        },
+        {
+          "childPid": 43739,
+          "fixtureSha256": "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+          "nodes": 1000,
+          "order": [
+            "candidate",
+            "baseline"
+          ],
+          "correctness": "passed",
+          "cold": {
+            "candidate": {
+              "timingsMs": [
+                21.378625
+              ],
+              "writerCalls": 1,
+              "hashes": [
+                [
+                  "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+                  "3689940f80e26c48746fc9359612bbe42c832e3596c9e99fc2678e5078488d7c"
+                ]
+              ],
+              "cache": {
+                "entries": 1,
+                "retainedBytes": 499068,
+                "hits": 0,
+                "misses": 1,
+                "noops": 0,
+                "bypasses": 0,
+                "evictions": 0
+              }
+            },
+            "baseline": {
+              "timingsMs": [
+                21.069542000000013
+              ],
+              "writerCalls": 1,
+              "hashes": [
+                [
+                  "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+                  "3689940f80e26c48746fc9359612bbe42c832e3596c9e99fc2678e5078488d7c"
+                ]
+              ],
+              "cache": {
+                "entries": 0,
+                "retainedBytes": 0,
+                "hits": 0,
+                "misses": 0,
+                "noops": 0,
+                "bypasses": 0,
+                "evictions": 0
+              }
+            }
+          },
+          "retry": {
+            "candidate": {
+              "timingsMs": [
+                7.879167000000052
+              ],
+              "writerCalls": 1,
+              "hashes": [
+                [
+                  "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+                  "3689940f80e26c48746fc9359612bbe42c832e3596c9e99fc2678e5078488d7c"
+                ]
+              ],
+              "cache": {
+                "entries": 1,
+                "retainedBytes": 499068,
+                "hits": 1,
+                "misses": 1,
+                "noops": 0,
+                "bypasses": 0,
+                "evictions": 0
+              }
+            },
+            "baseline": {
+              "timingsMs": [
+                21.79566699999998
+              ],
+              "writerCalls": 1,
+              "hashes": [
+                [
+                  "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+                  "3689940f80e26c48746fc9359612bbe42c832e3596c9e99fc2678e5078488d7c"
+                ]
+              ],
+              "cache": {
+                "entries": 0,
+                "retainedBytes": 0,
+                "hits": 0,
+                "misses": 0,
+                "noops": 0,
+                "bypasses": 0,
+                "evictions": 0
+              }
+            }
+          },
+          "changing": {
+            "candidate": {
+              "timingsMs": [
+                23.602542000000085,
+                24.816708000000062,
+                17.771375000000035,
+                24.00712499999986,
+                24.99195799999984
+              ],
+              "writerCalls": 5,
+              "hashes": [
+                [
+                  "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+                  "3689940f80e26c48746fc9359612bbe42c832e3596c9e99fc2678e5078488d7c"
+                ],
+                [
+                  "3689940f80e26c48746fc9359612bbe42c832e3596c9e99fc2678e5078488d7c",
+                  "ed2f707e376d577ac8b21e9945a286014e38b7036cd0d7a7b8992c53fb22bde5"
+                ],
+                [
+                  "ed2f707e376d577ac8b21e9945a286014e38b7036cd0d7a7b8992c53fb22bde5",
+                  "f8de162a4166758d4077dce9334be20962570f1f8428e2b4b4b035843859b9b9"
+                ],
+                [
+                  "f8de162a4166758d4077dce9334be20962570f1f8428e2b4b4b035843859b9b9",
+                  "354543e2c173bf0bd2f0f1b4e9ff0556ecd18a9bda4e5a24bae1c26b6cf9a6f2"
+                ],
+                [
+                  "354543e2c173bf0bd2f0f1b4e9ff0556ecd18a9bda4e5a24bae1c26b6cf9a6f2",
+                  "490232361e4d03de41b60a642247cdc3447247dec4fe7095eb88796c02b2074a"
+                ]
+              ],
+              "cache": {
+                "entries": 0,
+                "retainedBytes": 0,
+                "hits": 0,
+                "misses": 5,
+                "noops": 0,
+                "bypasses": 0,
+                "evictions": 5
+              }
+            },
+            "baseline": {
+              "timingsMs": [
+                21.54904099999999,
+                24.212582999999995,
+                24.310166999999865,
+                23.873000000000047,
+                23.752291999999898
+              ],
+              "writerCalls": 5,
+              "hashes": [
+                [
+                  "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+                  "3689940f80e26c48746fc9359612bbe42c832e3596c9e99fc2678e5078488d7c"
+                ],
+                [
+                  "3689940f80e26c48746fc9359612bbe42c832e3596c9e99fc2678e5078488d7c",
+                  "ed2f707e376d577ac8b21e9945a286014e38b7036cd0d7a7b8992c53fb22bde5"
+                ],
+                [
+                  "ed2f707e376d577ac8b21e9945a286014e38b7036cd0d7a7b8992c53fb22bde5",
+                  "f8de162a4166758d4077dce9334be20962570f1f8428e2b4b4b035843859b9b9"
+                ],
+                [
+                  "f8de162a4166758d4077dce9334be20962570f1f8428e2b4b4b035843859b9b9",
+                  "354543e2c173bf0bd2f0f1b4e9ff0556ecd18a9bda4e5a24bae1c26b6cf9a6f2"
+                ],
+                [
+                  "354543e2c173bf0bd2f0f1b4e9ff0556ecd18a9bda4e5a24bae1c26b6cf9a6f2",
+                  "490232361e4d03de41b60a642247cdc3447247dec4fe7095eb88796c02b2074a"
+                ]
+              ],
+              "cache": {
+                "entries": 0,
+                "retainedBytes": 0,
+                "hits": 0,
+                "misses": 0,
+                "noops": 0,
+                "bypasses": 0,
+                "evictions": 0
+              }
+            }
+          }
+        },
+        {
+          "childPid": 43778,
+          "fixtureSha256": "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+          "nodes": 1000,
+          "order": [
+            "baseline",
+            "candidate"
+          ],
+          "correctness": "passed",
+          "cold": {
+            "baseline": {
+              "timingsMs": [
+                20.69508300000001
+              ],
+              "writerCalls": 1,
+              "hashes": [
+                [
+                  "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+                  "3689940f80e26c48746fc9359612bbe42c832e3596c9e99fc2678e5078488d7c"
+                ]
+              ],
+              "cache": {
+                "entries": 0,
+                "retainedBytes": 0,
+                "hits": 0,
+                "misses": 0,
+                "noops": 0,
+                "bypasses": 0,
+                "evictions": 0
+              }
+            },
+            "candidate": {
+              "timingsMs": [
+                22.20550000000003
+              ],
+              "writerCalls": 1,
+              "hashes": [
+                [
+                  "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+                  "3689940f80e26c48746fc9359612bbe42c832e3596c9e99fc2678e5078488d7c"
+                ]
+              ],
+              "cache": {
+                "entries": 1,
+                "retainedBytes": 499068,
+                "hits": 0,
+                "misses": 1,
+                "noops": 0,
+                "bypasses": 0,
+                "evictions": 0
+              }
+            }
+          },
+          "retry": {
+            "baseline": {
+              "timingsMs": [
+                15.689082999999982
+              ],
+              "writerCalls": 1,
+              "hashes": [
+                [
+                  "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+                  "3689940f80e26c48746fc9359612bbe42c832e3596c9e99fc2678e5078488d7c"
+                ]
+              ],
+              "cache": {
+                "entries": 0,
+                "retainedBytes": 0,
+                "hits": 0,
+                "misses": 0,
+                "noops": 0,
+                "bypasses": 0,
+                "evictions": 0
+              }
+            },
+            "candidate": {
+              "timingsMs": [
+                8.262708000000089
+              ],
+              "writerCalls": 1,
+              "hashes": [
+                [
+                  "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+                  "3689940f80e26c48746fc9359612bbe42c832e3596c9e99fc2678e5078488d7c"
+                ]
+              ],
+              "cache": {
+                "entries": 1,
+                "retainedBytes": 499068,
+                "hits": 1,
+                "misses": 1,
+                "noops": 0,
+                "bypasses": 0,
+                "evictions": 0
+              }
+            }
+          },
+          "changing": {
+            "baseline": {
+              "timingsMs": [
+                24.84199999999987,
+                24.295458999999937,
+                16.03641700000003,
+                23.098958999999923,
+                23.54983399999992
+              ],
+              "writerCalls": 5,
+              "hashes": [
+                [
+                  "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+                  "3689940f80e26c48746fc9359612bbe42c832e3596c9e99fc2678e5078488d7c"
+                ],
+                [
+                  "3689940f80e26c48746fc9359612bbe42c832e3596c9e99fc2678e5078488d7c",
+                  "ed2f707e376d577ac8b21e9945a286014e38b7036cd0d7a7b8992c53fb22bde5"
+                ],
+                [
+                  "ed2f707e376d577ac8b21e9945a286014e38b7036cd0d7a7b8992c53fb22bde5",
+                  "f8de162a4166758d4077dce9334be20962570f1f8428e2b4b4b035843859b9b9"
+                ],
+                [
+                  "f8de162a4166758d4077dce9334be20962570f1f8428e2b4b4b035843859b9b9",
+                  "354543e2c173bf0bd2f0f1b4e9ff0556ecd18a9bda4e5a24bae1c26b6cf9a6f2"
+                ],
+                [
+                  "354543e2c173bf0bd2f0f1b4e9ff0556ecd18a9bda4e5a24bae1c26b6cf9a6f2",
+                  "490232361e4d03de41b60a642247cdc3447247dec4fe7095eb88796c02b2074a"
+                ]
+              ],
+              "cache": {
+                "entries": 0,
+                "retainedBytes": 0,
+                "hits": 0,
+                "misses": 0,
+                "noops": 0,
+                "bypasses": 0,
+                "evictions": 0
+              }
+            },
+            "candidate": {
+              "timingsMs": [
+                24.48025000000007,
+                27.122874999999794,
+                15.534458000000086,
+                24.51537499999995,
+                24.784583999999995
+              ],
+              "writerCalls": 5,
+              "hashes": [
+                [
+                  "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+                  "3689940f80e26c48746fc9359612bbe42c832e3596c9e99fc2678e5078488d7c"
+                ],
+                [
+                  "3689940f80e26c48746fc9359612bbe42c832e3596c9e99fc2678e5078488d7c",
+                  "ed2f707e376d577ac8b21e9945a286014e38b7036cd0d7a7b8992c53fb22bde5"
+                ],
+                [
+                  "ed2f707e376d577ac8b21e9945a286014e38b7036cd0d7a7b8992c53fb22bde5",
+                  "f8de162a4166758d4077dce9334be20962570f1f8428e2b4b4b035843859b9b9"
+                ],
+                [
+                  "f8de162a4166758d4077dce9334be20962570f1f8428e2b4b4b035843859b9b9",
+                  "354543e2c173bf0bd2f0f1b4e9ff0556ecd18a9bda4e5a24bae1c26b6cf9a6f2"
+                ],
+                [
+                  "354543e2c173bf0bd2f0f1b4e9ff0556ecd18a9bda4e5a24bae1c26b6cf9a6f2",
+                  "490232361e4d03de41b60a642247cdc3447247dec4fe7095eb88796c02b2074a"
+                ]
+              ],
+              "cache": {
+                "entries": 0,
+                "retainedBytes": 0,
+                "hits": 0,
+                "misses": 5,
+                "noops": 0,
+                "bypasses": 0,
+                "evictions": 5
+              }
+            }
+          }
+        },
+        {
+          "childPid": 43829,
+          "fixtureSha256": "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+          "nodes": 1000,
+          "order": [
+            "candidate",
+            "baseline"
+          ],
+          "correctness": "passed",
+          "cold": {
+            "candidate": {
+              "timingsMs": [
+                20.99287499999997
+              ],
+              "writerCalls": 1,
+              "hashes": [
+                [
+                  "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+                  "3689940f80e26c48746fc9359612bbe42c832e3596c9e99fc2678e5078488d7c"
+                ]
+              ],
+              "cache": {
+                "entries": 1,
+                "retainedBytes": 499068,
+                "hits": 0,
+                "misses": 1,
+                "noops": 0,
+                "bypasses": 0,
+                "evictions": 0
+              }
+            },
+            "baseline": {
+              "timingsMs": [
+                15.729708000000073
+              ],
+              "writerCalls": 1,
+              "hashes": [
+                [
+                  "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+                  "3689940f80e26c48746fc9359612bbe42c832e3596c9e99fc2678e5078488d7c"
+                ]
+              ],
+              "cache": {
+                "entries": 0,
+                "retainedBytes": 0,
+                "hits": 0,
+                "misses": 0,
+                "noops": 0,
+                "bypasses": 0,
+                "evictions": 0
+              }
+            }
+          },
+          "retry": {
+            "candidate": {
+              "timingsMs": [
+                7.647208999999975
+              ],
+              "writerCalls": 1,
+              "hashes": [
+                [
+                  "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+                  "3689940f80e26c48746fc9359612bbe42c832e3596c9e99fc2678e5078488d7c"
+                ]
+              ],
+              "cache": {
+                "entries": 1,
+                "retainedBytes": 499068,
+                "hits": 1,
+                "misses": 1,
+                "noops": 0,
+                "bypasses": 0,
+                "evictions": 0
+              }
+            },
+            "baseline": {
+              "timingsMs": [
+                17.12379199999998
+              ],
+              "writerCalls": 1,
+              "hashes": [
+                [
+                  "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+                  "3689940f80e26c48746fc9359612bbe42c832e3596c9e99fc2678e5078488d7c"
+                ]
+              ],
+              "cache": {
+                "entries": 0,
+                "retainedBytes": 0,
+                "hits": 0,
+                "misses": 0,
+                "noops": 0,
+                "bypasses": 0,
+                "evictions": 0
+              }
+            }
+          },
+          "changing": {
+            "candidate": {
+              "timingsMs": [
+                22.00383399999987,
+                24.944500000000062,
+                26.026875000000018,
+                17.993584000000055,
+                27.284792000000152
+              ],
+              "writerCalls": 5,
+              "hashes": [
+                [
+                  "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+                  "3689940f80e26c48746fc9359612bbe42c832e3596c9e99fc2678e5078488d7c"
+                ],
+                [
+                  "3689940f80e26c48746fc9359612bbe42c832e3596c9e99fc2678e5078488d7c",
+                  "ed2f707e376d577ac8b21e9945a286014e38b7036cd0d7a7b8992c53fb22bde5"
+                ],
+                [
+                  "ed2f707e376d577ac8b21e9945a286014e38b7036cd0d7a7b8992c53fb22bde5",
+                  "f8de162a4166758d4077dce9334be20962570f1f8428e2b4b4b035843859b9b9"
+                ],
+                [
+                  "f8de162a4166758d4077dce9334be20962570f1f8428e2b4b4b035843859b9b9",
+                  "354543e2c173bf0bd2f0f1b4e9ff0556ecd18a9bda4e5a24bae1c26b6cf9a6f2"
+                ],
+                [
+                  "354543e2c173bf0bd2f0f1b4e9ff0556ecd18a9bda4e5a24bae1c26b6cf9a6f2",
+                  "490232361e4d03de41b60a642247cdc3447247dec4fe7095eb88796c02b2074a"
+                ]
+              ],
+              "cache": {
+                "entries": 0,
+                "retainedBytes": 0,
+                "hits": 0,
+                "misses": 5,
+                "noops": 0,
+                "bypasses": 0,
+                "evictions": 5
+              }
+            },
+            "baseline": {
+              "timingsMs": [
+                17.845833999999968,
+                25.45683299999996,
+                25.44708300000002,
+                24.68162499999994,
+                25.152333
+              ],
+              "writerCalls": 5,
+              "hashes": [
+                [
+                  "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+                  "3689940f80e26c48746fc9359612bbe42c832e3596c9e99fc2678e5078488d7c"
+                ],
+                [
+                  "3689940f80e26c48746fc9359612bbe42c832e3596c9e99fc2678e5078488d7c",
+                  "ed2f707e376d577ac8b21e9945a286014e38b7036cd0d7a7b8992c53fb22bde5"
+                ],
+                [
+                  "ed2f707e376d577ac8b21e9945a286014e38b7036cd0d7a7b8992c53fb22bde5",
+                  "f8de162a4166758d4077dce9334be20962570f1f8428e2b4b4b035843859b9b9"
+                ],
+                [
+                  "f8de162a4166758d4077dce9334be20962570f1f8428e2b4b4b035843859b9b9",
+                  "354543e2c173bf0bd2f0f1b4e9ff0556ecd18a9bda4e5a24bae1c26b6cf9a6f2"
+                ],
+                [
+                  "354543e2c173bf0bd2f0f1b4e9ff0556ecd18a9bda4e5a24bae1c26b6cf9a6f2",
+                  "490232361e4d03de41b60a642247cdc3447247dec4fe7095eb88796c02b2074a"
+                ]
+              ],
+              "cache": {
+                "entries": 0,
+                "retainedBytes": 0,
+                "hits": 0,
+                "misses": 0,
+                "noops": 0,
+                "bypasses": 0,
+                "evictions": 0
+              }
+            }
+          }
+        },
+        {
+          "childPid": 43857,
+          "fixtureSha256": "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+          "nodes": 1000,
+          "order": [
+            "baseline",
+            "candidate"
+          ],
+          "correctness": "passed",
+          "cold": {
+            "baseline": {
+              "timingsMs": [
+                20.992875000000026
+              ],
+              "writerCalls": 1,
+              "hashes": [
+                [
+                  "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+                  "3689940f80e26c48746fc9359612bbe42c832e3596c9e99fc2678e5078488d7c"
+                ]
+              ],
+              "cache": {
+                "entries": 0,
+                "retainedBytes": 0,
+                "hits": 0,
+                "misses": 0,
+                "noops": 0,
+                "bypasses": 0,
+                "evictions": 0
+              }
+            },
+            "candidate": {
+              "timingsMs": [
+                21.267832999999996
+              ],
+              "writerCalls": 1,
+              "hashes": [
+                [
+                  "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+                  "3689940f80e26c48746fc9359612bbe42c832e3596c9e99fc2678e5078488d7c"
+                ]
+              ],
+              "cache": {
+                "entries": 1,
+                "retainedBytes": 499068,
+                "hits": 0,
+                "misses": 1,
+                "noops": 0,
+                "bypasses": 0,
+                "evictions": 0
+              }
+            }
+          },
+          "retry": {
+            "baseline": {
+              "timingsMs": [
+                15.961708000000044
+              ],
+              "writerCalls": 1,
+              "hashes": [
+                [
+                  "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+                  "3689940f80e26c48746fc9359612bbe42c832e3596c9e99fc2678e5078488d7c"
+                ]
+              ],
+              "cache": {
+                "entries": 0,
+                "retainedBytes": 0,
+                "hits": 0,
+                "misses": 0,
+                "noops": 0,
+                "bypasses": 0,
+                "evictions": 0
+              }
+            },
+            "candidate": {
+              "timingsMs": [
+                7.616457999999966
+              ],
+              "writerCalls": 1,
+              "hashes": [
+                [
+                  "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+                  "3689940f80e26c48746fc9359612bbe42c832e3596c9e99fc2678e5078488d7c"
+                ]
+              ],
+              "cache": {
+                "entries": 1,
+                "retainedBytes": 499068,
+                "hits": 1,
+                "misses": 1,
+                "noops": 0,
+                "bypasses": 0,
+                "evictions": 0
+              }
+            }
+          },
+          "changing": {
+            "baseline": {
+              "timingsMs": [
+                23.849917000000005,
+                24.665875000000142,
+                25.56337499999995,
+                16.061374999999998,
+                23.094041999999945
+              ],
+              "writerCalls": 5,
+              "hashes": [
+                [
+                  "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+                  "3689940f80e26c48746fc9359612bbe42c832e3596c9e99fc2678e5078488d7c"
+                ],
+                [
+                  "3689940f80e26c48746fc9359612bbe42c832e3596c9e99fc2678e5078488d7c",
+                  "ed2f707e376d577ac8b21e9945a286014e38b7036cd0d7a7b8992c53fb22bde5"
+                ],
+                [
+                  "ed2f707e376d577ac8b21e9945a286014e38b7036cd0d7a7b8992c53fb22bde5",
+                  "f8de162a4166758d4077dce9334be20962570f1f8428e2b4b4b035843859b9b9"
+                ],
+                [
+                  "f8de162a4166758d4077dce9334be20962570f1f8428e2b4b4b035843859b9b9",
+                  "354543e2c173bf0bd2f0f1b4e9ff0556ecd18a9bda4e5a24bae1c26b6cf9a6f2"
+                ],
+                [
+                  "354543e2c173bf0bd2f0f1b4e9ff0556ecd18a9bda4e5a24bae1c26b6cf9a6f2",
+                  "490232361e4d03de41b60a642247cdc3447247dec4fe7095eb88796c02b2074a"
+                ]
+              ],
+              "cache": {
+                "entries": 0,
+                "retainedBytes": 0,
+                "hits": 0,
+                "misses": 0,
+                "noops": 0,
+                "bypasses": 0,
+                "evictions": 0
+              }
+            },
+            "candidate": {
+              "timingsMs": [
+                23.40320799999995,
+                25.91991700000017,
+                16.594459000000143,
+                25.815292,
+                25.18429200000014
+              ],
+              "writerCalls": 5,
+              "hashes": [
+                [
+                  "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+                  "3689940f80e26c48746fc9359612bbe42c832e3596c9e99fc2678e5078488d7c"
+                ],
+                [
+                  "3689940f80e26c48746fc9359612bbe42c832e3596c9e99fc2678e5078488d7c",
+                  "ed2f707e376d577ac8b21e9945a286014e38b7036cd0d7a7b8992c53fb22bde5"
+                ],
+                [
+                  "ed2f707e376d577ac8b21e9945a286014e38b7036cd0d7a7b8992c53fb22bde5",
+                  "f8de162a4166758d4077dce9334be20962570f1f8428e2b4b4b035843859b9b9"
+                ],
+                [
+                  "f8de162a4166758d4077dce9334be20962570f1f8428e2b4b4b035843859b9b9",
+                  "354543e2c173bf0bd2f0f1b4e9ff0556ecd18a9bda4e5a24bae1c26b6cf9a6f2"
+                ],
+                [
+                  "354543e2c173bf0bd2f0f1b4e9ff0556ecd18a9bda4e5a24bae1c26b6cf9a6f2",
+                  "490232361e4d03de41b60a642247cdc3447247dec4fe7095eb88796c02b2074a"
+                ]
+              ],
+              "cache": {
+                "entries": 0,
+                "retainedBytes": 0,
+                "hits": 0,
+                "misses": 5,
+                "noops": 0,
+                "bypasses": 0,
+                "evictions": 5
+              }
+            }
+          }
+        }
+      ],
+      "summary": {
+        "cold": {
+          "baseline": {
+            "count": 5,
+            "min": 15.729708000000073,
+            "median": 20.992875000000026,
+            "max": 26.78249999999997
+          },
+          "candidate": {
+            "count": 5,
+            "min": 20.99287499999997,
+            "median": 21.378625,
+            "max": 22.241792000000032
+          }
+        },
+        "retry": {
+          "baseline": {
+            "count": 5,
+            "min": 15.689082999999982,
+            "median": 17.12379199999998,
+            "max": 22.579375000000027
+          },
+          "candidate": {
+            "count": 5,
+            "min": 7.406582999999955,
+            "median": 7.647208999999975,
+            "max": 8.262708000000089
+          }
+        },
+        "changing": {
+          "baseline": {
+            "count": 5,
+            "min": 22.364533799999936,
+            "median": 23.53941659999996,
+            "max": 24.41479979999999
+          },
+          "candidate": {
+            "count": 5,
+            "min": 22.165541599999962,
+            "median": 23.28750839999998,
+            "max": 23.650717000000032
+          }
+        }
+      }
+    },
+    {
+      "nodes": 10000,
+      "samples": [
+        {
+          "childPid": 43894,
+          "fixtureSha256": "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+          "nodes": 10000,
+          "order": [
+            "baseline",
+            "candidate"
+          ],
+          "correctness": "passed",
+          "cold": {
+            "baseline": {
+              "timingsMs": [
+                118.91412500000001
+              ],
+              "writerCalls": 1,
+              "hashes": [
+                [
+                  "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+                  "cdfc2abbbca49352fa6e0f678ba2ea8e6f6013b516db7e91531428539a1613d4"
+                ]
+              ],
+              "cache": {
+                "entries": 0,
+                "retainedBytes": 0,
+                "hits": 0,
+                "misses": 0,
+                "noops": 0,
+                "bypasses": 0,
+                "evictions": 0
+              }
+            },
+            "candidate": {
+              "timingsMs": [
+                128.03762499999993
+              ],
+              "writerCalls": 1,
+              "hashes": [
+                [
+                  "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+                  "cdfc2abbbca49352fa6e0f678ba2ea8e6f6013b516db7e91531428539a1613d4"
+                ]
+              ],
+              "cache": {
+                "entries": 1,
+                "retainedBytes": 5028548,
+                "hits": 0,
+                "misses": 1,
+                "noops": 0,
+                "bypasses": 0,
+                "evictions": 0
+              }
+            }
+          },
+          "retry": {
+            "baseline": {
+              "timingsMs": [
+                143.59812499999953
+              ],
+              "writerCalls": 1,
+              "hashes": [
+                [
+                  "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+                  "cdfc2abbbca49352fa6e0f678ba2ea8e6f6013b516db7e91531428539a1613d4"
+                ]
+              ],
+              "cache": {
+                "entries": 0,
+                "retainedBytes": 0,
+                "hits": 0,
+                "misses": 0,
+                "noops": 0,
+                "bypasses": 0,
+                "evictions": 0
+              }
+            },
+            "candidate": {
+              "timingsMs": [
+                34.21904200000063
+              ],
+              "writerCalls": 1,
+              "hashes": [
+                [
+                  "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+                  "cdfc2abbbca49352fa6e0f678ba2ea8e6f6013b516db7e91531428539a1613d4"
+                ]
+              ],
+              "cache": {
+                "entries": 1,
+                "retainedBytes": 5028548,
+                "hits": 1,
+                "misses": 1,
+                "noops": 0,
+                "bypasses": 0,
+                "evictions": 0
+              }
+            }
+          },
+          "changing": {
+            "baseline": {
+              "timingsMs": [
+                151.4340830000001,
+                156.7319580000003,
+                157.61762499999895,
+                158.66512500000135,
+                162.71262500000012
+              ],
+              "writerCalls": 5,
+              "hashes": [
+                [
+                  "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+                  "cdfc2abbbca49352fa6e0f678ba2ea8e6f6013b516db7e91531428539a1613d4"
+                ],
+                [
+                  "cdfc2abbbca49352fa6e0f678ba2ea8e6f6013b516db7e91531428539a1613d4",
+                  "2baf768a292eeb431c57c73853b49b1dc73fab9f9dc618cc3b1ccf761b6ef277"
+                ],
+                [
+                  "2baf768a292eeb431c57c73853b49b1dc73fab9f9dc618cc3b1ccf761b6ef277",
+                  "82ecded29c1683693738f13b95119dc917b20cdc320ac32a65fc1f1d66dbf069"
+                ],
+                [
+                  "82ecded29c1683693738f13b95119dc917b20cdc320ac32a65fc1f1d66dbf069",
+                  "3a6034d6bc820304ac846ed57a165000fd09999844cf73f9a26ec001d8cb30f4"
+                ],
+                [
+                  "3a6034d6bc820304ac846ed57a165000fd09999844cf73f9a26ec001d8cb30f4",
+                  "f66796eaed7ad8a16cddb3830b383aa85e518a1ce271123dad094f04e27d7e1a"
+                ]
+              ],
+              "cache": {
+                "entries": 0,
+                "retainedBytes": 0,
+                "hits": 0,
+                "misses": 0,
+                "noops": 0,
+                "bypasses": 0,
+                "evictions": 0
+              }
+            },
+            "candidate": {
+              "timingsMs": [
+                154.26599999999962,
+                152.20904100000007,
+                157.56125000000065,
+                166.1770830000005,
+                154.5445409999993
+              ],
+              "writerCalls": 5,
+              "hashes": [
+                [
+                  "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+                  "cdfc2abbbca49352fa6e0f678ba2ea8e6f6013b516db7e91531428539a1613d4"
+                ],
+                [
+                  "cdfc2abbbca49352fa6e0f678ba2ea8e6f6013b516db7e91531428539a1613d4",
+                  "2baf768a292eeb431c57c73853b49b1dc73fab9f9dc618cc3b1ccf761b6ef277"
+                ],
+                [
+                  "2baf768a292eeb431c57c73853b49b1dc73fab9f9dc618cc3b1ccf761b6ef277",
+                  "82ecded29c1683693738f13b95119dc917b20cdc320ac32a65fc1f1d66dbf069"
+                ],
+                [
+                  "82ecded29c1683693738f13b95119dc917b20cdc320ac32a65fc1f1d66dbf069",
+                  "3a6034d6bc820304ac846ed57a165000fd09999844cf73f9a26ec001d8cb30f4"
+                ],
+                [
+                  "3a6034d6bc820304ac846ed57a165000fd09999844cf73f9a26ec001d8cb30f4",
+                  "f66796eaed7ad8a16cddb3830b383aa85e518a1ce271123dad094f04e27d7e1a"
+                ]
+              ],
+              "cache": {
+                "entries": 0,
+                "retainedBytes": 0,
+                "hits": 0,
+                "misses": 5,
+                "noops": 0,
+                "bypasses": 0,
+                "evictions": 5
+              }
+            }
+          }
+        },
+        {
+          "childPid": 44188,
+          "fixtureSha256": "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+          "nodes": 10000,
+          "order": [
+            "candidate",
+            "baseline"
+          ],
+          "correctness": "passed",
+          "cold": {
+            "candidate": {
+              "timingsMs": [
+                134.57016700000008
+              ],
+              "writerCalls": 1,
+              "hashes": [
+                [
+                  "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+                  "cdfc2abbbca49352fa6e0f678ba2ea8e6f6013b516db7e91531428539a1613d4"
+                ]
+              ],
+              "cache": {
+                "entries": 1,
+                "retainedBytes": 5028548,
+                "hits": 0,
+                "misses": 1,
+                "noops": 0,
+                "bypasses": 0,
+                "evictions": 0
+              }
+            },
+            "baseline": {
+              "timingsMs": [
+                145.77058399999987
+              ],
+              "writerCalls": 1,
+              "hashes": [
+                [
+                  "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+                  "cdfc2abbbca49352fa6e0f678ba2ea8e6f6013b516db7e91531428539a1613d4"
+                ]
+              ],
+              "cache": {
+                "entries": 0,
+                "retainedBytes": 0,
+                "hits": 0,
+                "misses": 0,
+                "noops": 0,
+                "bypasses": 0,
+                "evictions": 0
+              }
+            }
+          },
+          "retry": {
+            "candidate": {
+              "timingsMs": [
+                67.22320799999943
+              ],
+              "writerCalls": 1,
+              "hashes": [
+                [
+                  "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+                  "cdfc2abbbca49352fa6e0f678ba2ea8e6f6013b516db7e91531428539a1613d4"
+                ]
+              ],
+              "cache": {
+                "entries": 1,
+                "retainedBytes": 5028548,
+                "hits": 1,
+                "misses": 1,
+                "noops": 0,
+                "bypasses": 0,
+                "evictions": 0
+              }
+            },
+            "baseline": {
+              "timingsMs": [
+                135.85333300000002
+              ],
+              "writerCalls": 1,
+              "hashes": [
+                [
+                  "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+                  "cdfc2abbbca49352fa6e0f678ba2ea8e6f6013b516db7e91531428539a1613d4"
+                ]
+              ],
+              "cache": {
+                "entries": 0,
+                "retainedBytes": 0,
+                "hits": 0,
+                "misses": 0,
+                "noops": 0,
+                "bypasses": 0,
+                "evictions": 0
+              }
+            }
+          },
+          "changing": {
+            "candidate": {
+              "timingsMs": [
+                162.55304199999955,
+                154.3310419999998,
+                168.33820899999955,
+                162.19074999999975,
+                157.0647080000017
+              ],
+              "writerCalls": 5,
+              "hashes": [
+                [
+                  "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+                  "cdfc2abbbca49352fa6e0f678ba2ea8e6f6013b516db7e91531428539a1613d4"
+                ],
+                [
+                  "cdfc2abbbca49352fa6e0f678ba2ea8e6f6013b516db7e91531428539a1613d4",
+                  "2baf768a292eeb431c57c73853b49b1dc73fab9f9dc618cc3b1ccf761b6ef277"
+                ],
+                [
+                  "2baf768a292eeb431c57c73853b49b1dc73fab9f9dc618cc3b1ccf761b6ef277",
+                  "82ecded29c1683693738f13b95119dc917b20cdc320ac32a65fc1f1d66dbf069"
+                ],
+                [
+                  "82ecded29c1683693738f13b95119dc917b20cdc320ac32a65fc1f1d66dbf069",
+                  "3a6034d6bc820304ac846ed57a165000fd09999844cf73f9a26ec001d8cb30f4"
+                ],
+                [
+                  "3a6034d6bc820304ac846ed57a165000fd09999844cf73f9a26ec001d8cb30f4",
+                  "f66796eaed7ad8a16cddb3830b383aa85e518a1ce271123dad094f04e27d7e1a"
+                ]
+              ],
+              "cache": {
+                "entries": 0,
+                "retainedBytes": 0,
+                "hits": 0,
+                "misses": 5,
+                "noops": 0,
+                "bypasses": 0,
+                "evictions": 5
+              }
+            },
+            "baseline": {
+              "timingsMs": [
+                158.81595799999923,
+                166.23775000000023,
+                156.707124999999,
+                158.19354199999907,
+                152.1814579999991
+              ],
+              "writerCalls": 5,
+              "hashes": [
+                [
+                  "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+                  "cdfc2abbbca49352fa6e0f678ba2ea8e6f6013b516db7e91531428539a1613d4"
+                ],
+                [
+                  "cdfc2abbbca49352fa6e0f678ba2ea8e6f6013b516db7e91531428539a1613d4",
+                  "2baf768a292eeb431c57c73853b49b1dc73fab9f9dc618cc3b1ccf761b6ef277"
+                ],
+                [
+                  "2baf768a292eeb431c57c73853b49b1dc73fab9f9dc618cc3b1ccf761b6ef277",
+                  "82ecded29c1683693738f13b95119dc917b20cdc320ac32a65fc1f1d66dbf069"
+                ],
+                [
+                  "82ecded29c1683693738f13b95119dc917b20cdc320ac32a65fc1f1d66dbf069",
+                  "3a6034d6bc820304ac846ed57a165000fd09999844cf73f9a26ec001d8cb30f4"
+                ],
+                [
+                  "3a6034d6bc820304ac846ed57a165000fd09999844cf73f9a26ec001d8cb30f4",
+                  "f66796eaed7ad8a16cddb3830b383aa85e518a1ce271123dad094f04e27d7e1a"
+                ]
+              ],
+              "cache": {
+                "entries": 0,
+                "retainedBytes": 0,
+                "hits": 0,
+                "misses": 0,
+                "noops": 0,
+                "bypasses": 0,
+                "evictions": 0
+              }
+            }
+          }
+        },
+        {
+          "childPid": 44789,
+          "fixtureSha256": "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+          "nodes": 10000,
+          "order": [
+            "baseline",
+            "candidate"
+          ],
+          "correctness": "passed",
+          "cold": {
+            "baseline": {
+              "timingsMs": [
+                127.42462499999988
+              ],
+              "writerCalls": 1,
+              "hashes": [
+                [
+                  "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+                  "cdfc2abbbca49352fa6e0f678ba2ea8e6f6013b516db7e91531428539a1613d4"
+                ]
+              ],
+              "cache": {
+                "entries": 0,
+                "retainedBytes": 0,
+                "hits": 0,
+                "misses": 0,
+                "noops": 0,
+                "bypasses": 0,
+                "evictions": 0
+              }
+            },
+            "candidate": {
+              "timingsMs": [
+                128.01583400000027
+              ],
+              "writerCalls": 1,
+              "hashes": [
+                [
+                  "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+                  "cdfc2abbbca49352fa6e0f678ba2ea8e6f6013b516db7e91531428539a1613d4"
+                ]
+              ],
+              "cache": {
+                "entries": 1,
+                "retainedBytes": 5028548,
+                "hits": 0,
+                "misses": 1,
+                "noops": 0,
+                "bypasses": 0,
+                "evictions": 0
+              }
+            }
+          },
+          "retry": {
+            "baseline": {
+              "timingsMs": [
+                142.3521249999999
+              ],
+              "writerCalls": 1,
+              "hashes": [
+                [
+                  "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+                  "cdfc2abbbca49352fa6e0f678ba2ea8e6f6013b516db7e91531428539a1613d4"
+                ]
+              ],
+              "cache": {
+                "entries": 0,
+                "retainedBytes": 0,
+                "hits": 0,
+                "misses": 0,
+                "noops": 0,
+                "bypasses": 0,
+                "evictions": 0
+              }
+            },
+            "candidate": {
+              "timingsMs": [
+                35.699000000000524
+              ],
+              "writerCalls": 1,
+              "hashes": [
+                [
+                  "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+                  "cdfc2abbbca49352fa6e0f678ba2ea8e6f6013b516db7e91531428539a1613d4"
+                ]
+              ],
+              "cache": {
+                "entries": 1,
+                "retainedBytes": 5028548,
+                "hits": 1,
+                "misses": 1,
+                "noops": 0,
+                "bypasses": 0,
+                "evictions": 0
+              }
+            }
+          },
+          "changing": {
+            "baseline": {
+              "timingsMs": [
+                202.31216700000004,
+                164.12075000000004,
+                159.97170899999946,
+                311.9420829999999,
+                173.79516700000022
+              ],
+              "writerCalls": 5,
+              "hashes": [
+                [
+                  "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+                  "cdfc2abbbca49352fa6e0f678ba2ea8e6f6013b516db7e91531428539a1613d4"
+                ],
+                [
+                  "cdfc2abbbca49352fa6e0f678ba2ea8e6f6013b516db7e91531428539a1613d4",
+                  "2baf768a292eeb431c57c73853b49b1dc73fab9f9dc618cc3b1ccf761b6ef277"
+                ],
+                [
+                  "2baf768a292eeb431c57c73853b49b1dc73fab9f9dc618cc3b1ccf761b6ef277",
+                  "82ecded29c1683693738f13b95119dc917b20cdc320ac32a65fc1f1d66dbf069"
+                ],
+                [
+                  "82ecded29c1683693738f13b95119dc917b20cdc320ac32a65fc1f1d66dbf069",
+                  "3a6034d6bc820304ac846ed57a165000fd09999844cf73f9a26ec001d8cb30f4"
+                ],
+                [
+                  "3a6034d6bc820304ac846ed57a165000fd09999844cf73f9a26ec001d8cb30f4",
+                  "f66796eaed7ad8a16cddb3830b383aa85e518a1ce271123dad094f04e27d7e1a"
+                ]
+              ],
+              "cache": {
+                "entries": 0,
+                "retainedBytes": 0,
+                "hits": 0,
+                "misses": 0,
+                "noops": 0,
+                "bypasses": 0,
+                "evictions": 0
+              }
+            },
+            "candidate": {
+              "timingsMs": [
+                152.69633299999987,
+                158.60525000000052,
+                155.95308299999851,
+                153.07308299999931,
+                158.46158300000025
+              ],
+              "writerCalls": 5,
+              "hashes": [
+                [
+                  "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+                  "cdfc2abbbca49352fa6e0f678ba2ea8e6f6013b516db7e91531428539a1613d4"
+                ],
+                [
+                  "cdfc2abbbca49352fa6e0f678ba2ea8e6f6013b516db7e91531428539a1613d4",
+                  "2baf768a292eeb431c57c73853b49b1dc73fab9f9dc618cc3b1ccf761b6ef277"
+                ],
+                [
+                  "2baf768a292eeb431c57c73853b49b1dc73fab9f9dc618cc3b1ccf761b6ef277",
+                  "82ecded29c1683693738f13b95119dc917b20cdc320ac32a65fc1f1d66dbf069"
+                ],
+                [
+                  "82ecded29c1683693738f13b95119dc917b20cdc320ac32a65fc1f1d66dbf069",
+                  "3a6034d6bc820304ac846ed57a165000fd09999844cf73f9a26ec001d8cb30f4"
+                ],
+                [
+                  "3a6034d6bc820304ac846ed57a165000fd09999844cf73f9a26ec001d8cb30f4",
+                  "f66796eaed7ad8a16cddb3830b383aa85e518a1ce271123dad094f04e27d7e1a"
+                ]
+              ],
+              "cache": {
+                "entries": 0,
+                "retainedBytes": 0,
+                "hits": 0,
+                "misses": 5,
+                "noops": 0,
+                "bypasses": 0,
+                "evictions": 5
+              }
+            }
+          }
+        },
+        {
+          "childPid": 45100,
+          "fixtureSha256": "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+          "nodes": 10000,
+          "order": [
+            "candidate",
+            "baseline"
+          ],
+          "correctness": "passed",
+          "cold": {
+            "candidate": {
+              "timingsMs": [
+                132.59183399999984
+              ],
+              "writerCalls": 1,
+              "hashes": [
+                [
+                  "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+                  "cdfc2abbbca49352fa6e0f678ba2ea8e6f6013b516db7e91531428539a1613d4"
+                ]
+              ],
+              "cache": {
+                "entries": 1,
+                "retainedBytes": 5028548,
+                "hits": 0,
+                "misses": 1,
+                "noops": 0,
+                "bypasses": 0,
+                "evictions": 0
+              }
+            },
+            "baseline": {
+              "timingsMs": [
+                149.02154199999995
+              ],
+              "writerCalls": 1,
+              "hashes": [
+                [
+                  "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+                  "cdfc2abbbca49352fa6e0f678ba2ea8e6f6013b516db7e91531428539a1613d4"
+                ]
+              ],
+              "cache": {
+                "entries": 0,
+                "retainedBytes": 0,
+                "hits": 0,
+                "misses": 0,
+                "noops": 0,
+                "bypasses": 0,
+                "evictions": 0
+              }
+            }
+          },
+          "retry": {
+            "candidate": {
+              "timingsMs": [
+                36.91766699999971
+              ],
+              "writerCalls": 1,
+              "hashes": [
+                [
+                  "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+                  "cdfc2abbbca49352fa6e0f678ba2ea8e6f6013b516db7e91531428539a1613d4"
+                ]
+              ],
+              "cache": {
+                "entries": 1,
+                "retainedBytes": 5028548,
+                "hits": 1,
+                "misses": 1,
+                "noops": 0,
+                "bypasses": 0,
+                "evictions": 0
+              }
+            },
+            "baseline": {
+              "timingsMs": [
+                146.83920899999976
+              ],
+              "writerCalls": 1,
+              "hashes": [
+                [
+                  "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+                  "cdfc2abbbca49352fa6e0f678ba2ea8e6f6013b516db7e91531428539a1613d4"
+                ]
+              ],
+              "cache": {
+                "entries": 0,
+                "retainedBytes": 0,
+                "hits": 0,
+                "misses": 0,
+                "noops": 0,
+                "bypasses": 0,
+                "evictions": 0
+              }
+            }
+          },
+          "changing": {
+            "candidate": {
+              "timingsMs": [
+                158.68937499999993,
+                155.24995799999851,
+                156.26662499999838,
+                153.87633300000016,
+                161.11991599999965
+              ],
+              "writerCalls": 5,
+              "hashes": [
+                [
+                  "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+                  "cdfc2abbbca49352fa6e0f678ba2ea8e6f6013b516db7e91531428539a1613d4"
+                ],
+                [
+                  "cdfc2abbbca49352fa6e0f678ba2ea8e6f6013b516db7e91531428539a1613d4",
+                  "2baf768a292eeb431c57c73853b49b1dc73fab9f9dc618cc3b1ccf761b6ef277"
+                ],
+                [
+                  "2baf768a292eeb431c57c73853b49b1dc73fab9f9dc618cc3b1ccf761b6ef277",
+                  "82ecded29c1683693738f13b95119dc917b20cdc320ac32a65fc1f1d66dbf069"
+                ],
+                [
+                  "82ecded29c1683693738f13b95119dc917b20cdc320ac32a65fc1f1d66dbf069",
+                  "3a6034d6bc820304ac846ed57a165000fd09999844cf73f9a26ec001d8cb30f4"
+                ],
+                [
+                  "3a6034d6bc820304ac846ed57a165000fd09999844cf73f9a26ec001d8cb30f4",
+                  "f66796eaed7ad8a16cddb3830b383aa85e518a1ce271123dad094f04e27d7e1a"
+                ]
+              ],
+              "cache": {
+                "entries": 0,
+                "retainedBytes": 0,
+                "hits": 0,
+                "misses": 5,
+                "noops": 0,
+                "bypasses": 0,
+                "evictions": 5
+              }
+            },
+            "baseline": {
+              "timingsMs": [
+                154.0742910000008,
+                154.85483299999942,
+                159.44725000000108,
+                155.1754579999997,
+                158.051958
+              ],
+              "writerCalls": 5,
+              "hashes": [
+                [
+                  "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+                  "cdfc2abbbca49352fa6e0f678ba2ea8e6f6013b516db7e91531428539a1613d4"
+                ],
+                [
+                  "cdfc2abbbca49352fa6e0f678ba2ea8e6f6013b516db7e91531428539a1613d4",
+                  "2baf768a292eeb431c57c73853b49b1dc73fab9f9dc618cc3b1ccf761b6ef277"
+                ],
+                [
+                  "2baf768a292eeb431c57c73853b49b1dc73fab9f9dc618cc3b1ccf761b6ef277",
+                  "82ecded29c1683693738f13b95119dc917b20cdc320ac32a65fc1f1d66dbf069"
+                ],
+                [
+                  "82ecded29c1683693738f13b95119dc917b20cdc320ac32a65fc1f1d66dbf069",
+                  "3a6034d6bc820304ac846ed57a165000fd09999844cf73f9a26ec001d8cb30f4"
+                ],
+                [
+                  "3a6034d6bc820304ac846ed57a165000fd09999844cf73f9a26ec001d8cb30f4",
+                  "f66796eaed7ad8a16cddb3830b383aa85e518a1ce271123dad094f04e27d7e1a"
+                ]
+              ],
+              "cache": {
+                "entries": 0,
+                "retainedBytes": 0,
+                "hits": 0,
+                "misses": 0,
+                "noops": 0,
+                "bypasses": 0,
+                "evictions": 0
+              }
+            }
+          }
+        },
+        {
+          "childPid": 45410,
+          "fixtureSha256": "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+          "nodes": 10000,
+          "order": [
+            "baseline",
+            "candidate"
+          ],
+          "correctness": "passed",
+          "cold": {
+            "baseline": {
+              "timingsMs": [
+                131.2066659999998
+              ],
+              "writerCalls": 1,
+              "hashes": [
+                [
+                  "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+                  "cdfc2abbbca49352fa6e0f678ba2ea8e6f6013b516db7e91531428539a1613d4"
+                ]
+              ],
+              "cache": {
+                "entries": 0,
+                "retainedBytes": 0,
+                "hits": 0,
+                "misses": 0,
+                "noops": 0,
+                "bypasses": 0,
+                "evictions": 0
+              }
+            },
+            "candidate": {
+              "timingsMs": [
+                131.98583400000007
+              ],
+              "writerCalls": 1,
+              "hashes": [
+                [
+                  "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+                  "cdfc2abbbca49352fa6e0f678ba2ea8e6f6013b516db7e91531428539a1613d4"
+                ]
+              ],
+              "cache": {
+                "entries": 1,
+                "retainedBytes": 5028548,
+                "hits": 0,
+                "misses": 1,
+                "noops": 0,
+                "bypasses": 0,
+                "evictions": 0
+              }
+            }
+          },
+          "retry": {
+            "baseline": {
+              "timingsMs": [
+                149.33608399999957
+              ],
+              "writerCalls": 1,
+              "hashes": [
+                [
+                  "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+                  "cdfc2abbbca49352fa6e0f678ba2ea8e6f6013b516db7e91531428539a1613d4"
+                ]
+              ],
+              "cache": {
+                "entries": 0,
+                "retainedBytes": 0,
+                "hits": 0,
+                "misses": 0,
+                "noops": 0,
+                "bypasses": 0,
+                "evictions": 0
+              }
+            },
+            "candidate": {
+              "timingsMs": [
+                37.642290999999204
+              ],
+              "writerCalls": 1,
+              "hashes": [
+                [
+                  "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+                  "cdfc2abbbca49352fa6e0f678ba2ea8e6f6013b516db7e91531428539a1613d4"
+                ]
+              ],
+              "cache": {
+                "entries": 1,
+                "retainedBytes": 5028548,
+                "hits": 1,
+                "misses": 1,
+                "noops": 0,
+                "bypasses": 0,
+                "evictions": 0
+              }
+            }
+          },
+          "changing": {
+            "baseline": {
+              "timingsMs": [
+                165.27291700000023,
+                163.3455840000006,
+                166.84662500000013,
+                166.84929199999897,
+                166.87245900000016
+              ],
+              "writerCalls": 5,
+              "hashes": [
+                [
+                  "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+                  "cdfc2abbbca49352fa6e0f678ba2ea8e6f6013b516db7e91531428539a1613d4"
+                ],
+                [
+                  "cdfc2abbbca49352fa6e0f678ba2ea8e6f6013b516db7e91531428539a1613d4",
+                  "2baf768a292eeb431c57c73853b49b1dc73fab9f9dc618cc3b1ccf761b6ef277"
+                ],
+                [
+                  "2baf768a292eeb431c57c73853b49b1dc73fab9f9dc618cc3b1ccf761b6ef277",
+                  "82ecded29c1683693738f13b95119dc917b20cdc320ac32a65fc1f1d66dbf069"
+                ],
+                [
+                  "82ecded29c1683693738f13b95119dc917b20cdc320ac32a65fc1f1d66dbf069",
+                  "3a6034d6bc820304ac846ed57a165000fd09999844cf73f9a26ec001d8cb30f4"
+                ],
+                [
+                  "3a6034d6bc820304ac846ed57a165000fd09999844cf73f9a26ec001d8cb30f4",
+                  "f66796eaed7ad8a16cddb3830b383aa85e518a1ce271123dad094f04e27d7e1a"
+                ]
+              ],
+              "cache": {
+                "entries": 0,
+                "retainedBytes": 0,
+                "hits": 0,
+                "misses": 0,
+                "noops": 0,
+                "bypasses": 0,
+                "evictions": 0
+              }
+            },
+            "candidate": {
+              "timingsMs": [
+                156.12462500000038,
+                155.56824999999844,
+                149.84791699999914,
+                155.46962499999972,
+                150.45158300000003
+              ],
+              "writerCalls": 5,
+              "hashes": [
+                [
+                  "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+                  "cdfc2abbbca49352fa6e0f678ba2ea8e6f6013b516db7e91531428539a1613d4"
+                ],
+                [
+                  "cdfc2abbbca49352fa6e0f678ba2ea8e6f6013b516db7e91531428539a1613d4",
+                  "2baf768a292eeb431c57c73853b49b1dc73fab9f9dc618cc3b1ccf761b6ef277"
+                ],
+                [
+                  "2baf768a292eeb431c57c73853b49b1dc73fab9f9dc618cc3b1ccf761b6ef277",
+                  "82ecded29c1683693738f13b95119dc917b20cdc320ac32a65fc1f1d66dbf069"
+                ],
+                [
+                  "82ecded29c1683693738f13b95119dc917b20cdc320ac32a65fc1f1d66dbf069",
+                  "3a6034d6bc820304ac846ed57a165000fd09999844cf73f9a26ec001d8cb30f4"
+                ],
+                [
+                  "3a6034d6bc820304ac846ed57a165000fd09999844cf73f9a26ec001d8cb30f4",
+                  "f66796eaed7ad8a16cddb3830b383aa85e518a1ce271123dad094f04e27d7e1a"
+                ]
+              ],
+              "cache": {
+                "entries": 0,
+                "retainedBytes": 0,
+                "hits": 0,
+                "misses": 5,
+                "noops": 0,
+                "bypasses": 0,
+                "evictions": 5
+              }
+            }
+          }
+        }
+      ],
+      "summary": {
+        "cold": {
+          "baseline": {
+            "count": 5,
+            "min": 118.91412500000001,
+            "median": 131.2066659999998,
+            "max": 149.02154199999995
+          },
+          "candidate": {
+            "count": 5,
+            "min": 128.01583400000027,
+            "median": 131.98583400000007,
+            "max": 134.57016700000008
+          }
+        },
+        "retry": {
+          "baseline": {
+            "count": 5,
+            "min": 135.85333300000002,
+            "median": 143.59812499999953,
+            "max": 149.33608399999957
+          },
+          "candidate": {
+            "count": 5,
+            "min": 34.21904200000063,
+            "median": 36.91766699999971,
+            "max": 67.22320799999943
+          }
+        },
+        "changing": {
+          "baseline": {
+            "count": 5,
+            "min": 156.3207580000002,
+            "median": 158.42716659999934,
+            "max": 202.42837519999995
+          },
+          "candidate": {
+            "count": 5,
+            "min": 153.49239999999955,
+            "median": 156.95158300000003,
+            "max": 160.89555020000006
+          }
+        }
+      }
+    }
+  ],
+  "lifecycle": {
+    "childPid": 45691,
+    "beforeDocs": 0,
+    "afterDocs": 0,
+    "final": {
+      "entries": 0,
+      "retainedBytes": 0,
+      "hits": 20,
+      "misses": 20,
+      "noops": 0,
+      "bypasses": 0,
+      "evictions": 20
+    },
+    "samples": [
+      {
+        "cycle": 1,
+        "docs": 0,
+        "retainedBytes": 49734,
+        "heapUsedBytes": 8452880
+      },
+      {
+        "cycle": 2,
+        "docs": 0,
+        "retainedBytes": 49734,
+        "heapUsedBytes": 8546432
+      },
+      {
+        "cycle": 3,
+        "docs": 0,
+        "retainedBytes": 49734,
+        "heapUsedBytes": 8587664
+      },
+      {
+        "cycle": 4,
+        "docs": 0,
+        "retainedBytes": 49734,
+        "heapUsedBytes": 8585600
+      },
+      {
+        "cycle": 5,
+        "docs": 0,
+        "retainedBytes": 49734,
+        "heapUsedBytes": 8602968
+      },
+      {
+        "cycle": 6,
+        "docs": 0,
+        "retainedBytes": 49734,
+        "heapUsedBytes": 8592640
+      },
+      {
+        "cycle": 7,
+        "docs": 0,
+        "retainedBytes": 49734,
+        "heapUsedBytes": 8595544
+      },
+      {
+        "cycle": 8,
+        "docs": 0,
+        "retainedBytes": 49734,
+        "heapUsedBytes": 8611344
+      },
+      {
+        "cycle": 9,
+        "docs": 0,
+        "retainedBytes": 49734,
+        "heapUsedBytes": 8706680
+      },
+      {
+        "cycle": 10,
+        "docs": 0,
+        "retainedBytes": 49734,
+        "heapUsedBytes": 8697784
+      },
+      {
+        "cycle": 11,
+        "docs": 0,
+        "retainedBytes": 49734,
+        "heapUsedBytes": 8689208
+      },
+      {
+        "cycle": 12,
+        "docs": 0,
+        "retainedBytes": 49734,
+        "heapUsedBytes": 8696736
+      },
+      {
+        "cycle": 13,
+        "docs": 0,
+        "retainedBytes": 49734,
+        "heapUsedBytes": 8688104
+      },
+      {
+        "cycle": 14,
+        "docs": 0,
+        "retainedBytes": 49734,
+        "heapUsedBytes": 8707808
+      },
+      {
+        "cycle": 15,
+        "docs": 0,
+        "retainedBytes": 49734,
+        "heapUsedBytes": 8693136
+      },
+      {
+        "cycle": 16,
+        "docs": 0,
+        "retainedBytes": 49734,
+        "heapUsedBytes": 8696888
+      },
+      {
+        "cycle": 17,
+        "docs": 0,
+        "retainedBytes": 49734,
+        "heapUsedBytes": 8688736
+      },
+      {
+        "cycle": 18,
+        "docs": 0,
+        "retainedBytes": 49734,
+        "heapUsedBytes": 8683200
+      },
+      {
+        "cycle": 19,
+        "docs": 0,
+        "retainedBytes": 49734,
+        "heapUsedBytes": 8692040
+      },
+      {
+        "cycle": 20,
+        "docs": 0,
+        "retainedBytes": 49734,
+        "heapUsedBytes": 8689728
+      }
+    ]
+  },
+  "finishedAt": "2026-10-13T22:10:39.632Z"
+}

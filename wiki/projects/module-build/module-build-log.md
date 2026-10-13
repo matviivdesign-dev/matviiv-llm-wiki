@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-10-14
 sources:
+  - raw/projects/penpot-ai/2026-10-14-checkpoint-reuse-implementation.md
   - raw/notes/2026-10-14-module-build-checkpoint-reuse.md
   - raw/projects/penpot-ai/2026-10-14-materialization-investigation.md
   - raw/notes/2026-10-14-module-build-checkpoint-materialization.md
@@ -94,6 +95,15 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-14] Bounded prepared reuse — діагностичний прототип
+
+Wiki-план `0ac6e2c`, код `fffd7e3`: один bounded byte entry, exact freshness, TTL/weak ownership;
+26 нових тестів, 493 на чистій копії, type/arch/docs, 16 features / ті самі 2 exceptions.
+10 clean A/B пар: identical retry preparation швидша (1k 17,1 → 7,6; 10k 143,6 → 36,9 ms),
+healthy changes мають 0 hits. 20 lifecycle cycles без залишкових Y.Docs/bytes. Production cache вимкнений;
+PG/browser не повторювали для tooling-only зміни. Далі — реальний WS retry/unload, щоб перевірити hit opportunity.
+[[module-build-executable-architecture]], `raw/projects/penpot-ai/2026-10-14-checkpoint-reuse-implementation.md`.
 
 ## [2026-10-14] Prepared-copy reuse — план до коду
 

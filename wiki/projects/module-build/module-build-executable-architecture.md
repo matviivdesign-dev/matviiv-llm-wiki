@@ -5,6 +5,9 @@ created: 2026-10-13
 updated: 2026-10-14
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-10-14-checkpoint-reuse-implementation.md
+  - raw/projects/penpot-ai/2026-10-14-checkpoint-reuse-report.json
+  - raw/projects/penpot-ai/2026-10-14-checkpoint-reuse-context.json
   - raw/notes/2026-10-14-module-build-checkpoint-reuse.md
   - raw/projects/penpot-ai/2026-10-14-materialization-investigation.md
   - raw/projects/penpot-ai/2026-10-14-materialization-comparison-report.json
@@ -55,10 +58,34 @@ tags: [architecture, testing]
 ---
 # module.build-next — виконувана архітектура
 
-План до коду 2026-10-14 за «роби далі»: diagnostic-only прототип повторного використання готової пари
-за exact document/update/before, один bounded entry з expiry/disposal. Окремо cold, identical retry,
-здорові змінні reconnect та пам'ять; production cache не вмикаємо. Результату ще немає, джерело
-`raw/notes/2026-10-14-module-build-checkpoint-reuse.md`.
+Реалізовано 2026-10-14: MB-WORKLOAD-003 (`fffd7e3`), після wiki-плану `0ac6e2c` — diagnostic-only
+прототип повторного використання готових recovery bytes. Чиста копія: 493 тести, type/arch/docs;
+16 features, ті самі 2 exceptions. Production cache **не ввімкнено**, packages/lockfile не змінено.
+Докази: `raw/projects/penpot-ai/2026-10-14-checkpoint-reuse-implementation.md` і raw JSON.
+
+### Prepared reuse: результат 2026-10-14
+
+Один entry з exact document/update/before key, приватними копіями, weak document reference й expiry.
+Експериментальні 8 MiB / 30 s — межа retained payload на один екземпляр, не всього сервера/пікової пам'яті.
+Кожна спроба знову викликає writer; зміни/destroy/dispose/expiry скидають entry. Авторизація й receipt не кешуються.
+
+П'ять alternating A/B пар на розмір у чистих children; **тільки підготовка + no-I/O writer**, не reconnect:
+
+| Фігур | Cold baseline → prototype, median ms | Однаковий failed retry, median ms | Змінний стан, median per-pair mean ms |
+|---|---|---|---|
+| 1k | 20,99 → 21,38 | 17,12 → 7,65 | 23,54 → 23,29 |
+| 10k | 131,21 → 131,99 | 143,60 → 36,92 | 158,43 → 156,95 |
+
+Кожен identical retry швидший (5/5 для кожного розміру), але healthy changes мають **0 hits**;
+невеликі різниці їхніх медіан не є доказом прискорення. Усі output bytes збігаються з normalization oracle.
+20 окремих lifecycle cycles: Y.Doc census повертається до 0, retainedBytes після cleanup — 0.
+26 нових тестів включають TTL/cap, pending/delete changes, already-open transaction, weak ownership,
+late writers, normalized GC history та регресію Buffer.slice. Не доказ усіх production memory гарантій.
+
+Далі — ізольований реальний WS retry: активний peer проти last-client unload, зміни між спробами й затримка.
+Після checkpoint failure клієнт від'єднується, тому той самий server Y.Doc/exact bytes не гарантовані.
+Частота корисних hits ще невідома. Production adoption потребує ownership/global budget, owned PG/access/browser
+і lifecycle перевірок та NFR-рішення; у цьому tooling-only зрізі PG/browser не повторювали. [[waiting]].
 
 Результат 2026-10-14 після wiki-плану `b84f51f`: обидва materialization-кандидати відхилено.
 Binary merge не зберігає normalized representation; merge + normalization не прискорює reconnect.
@@ -81,8 +108,8 @@ Runtime не змінено, PG/browser не повторювали для tests
 | 10k/8 | 404,8 | 505,3 | 5/5 |
 
 Synthetic Node/loopback/memory store, не production SLO або пояснення історичної регресії. Raw samples,
-ranges, scripts і rejected patches збережено. Далі потрібен окремий дизайн повторного використання
-підготовленого стану з memory/lifecycle/invalidation перевірками та cold/warm workloads; кеш не реалізовано.
+ranges, scripts і rejected patches збережено. Запланований після цього bounded reuse перевірено у
+діагностичному прототипі вище; production cache не реалізовано.
 
 Результат 2026-10-14 після wiki-плану `ef5d28c`: об'єднання двох scratch-транзакцій перевірено й
 відхилено — повторний A/B не підтвердив прискорення. У `main` прийнято лише 14 додаткових тестів
@@ -129,7 +156,7 @@ GC уже накладається на інші інтервали; вклад�
 Окремий звичайний стенд дав reconnect 68,4 / 359,1 / 413,7 ms; це не парний A/B і не доказ speedup.
 
 Експерименти зі скороченням scratch-транзакцій та binary merge/normalization завершено вище: виграшу
-без зміни гарантій немає. Повторне використання стану потребує окремого дизайну й memory/lifecycle доказів.
+без зміни гарантій немає. Наступний reuse-прототип описано вище; production користь ще не доведена.
 Прискорення й історична причина регресії не доведені. Для цього profiling-зрізу PG/browser не перезапускали:
 packages і lockfile не змінювались. Повні межі, перевірки та JSON —
 `raw/projects/penpot-ai/2026-10-14-reconnect-profiling-implementation.md`.

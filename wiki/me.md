@@ -4,6 +4,7 @@ title: "Me"
 created: 2026-07-26
 updated: 2026-10-14
 sources:
+  - raw/projects/penpot-ai/2026-10-14-checkpoint-reuse-implementation.md
   - raw/notes/2026-10-14-module-build-checkpoint-reuse.md
   - raw/projects/penpot-ai/2026-10-14-materialization-investigation.md
   - raw/notes/2026-10-14-module-build-checkpoint-materialization.md
@@ -50,12 +51,13 @@ tags: []
 
 ## Зараз (2026-10-14)
 
-За «роби далі» — diagnostic-only прототип повторного використання готових recovery bytes, з перевіркою
-актуальності й пам'яті; план у [[module-build-executable-architecture]]. Production cache не вмикаємо.
+MB-WORKLOAD-003 (`fffd7e3`): diagnostic-only bounded recovery-byte reuse; чиста копія 493 тести,
+type/arch/docs. Виграш лише для однакового failed retry, healthy changes без hits; production cache вимкнений.
+[[module-build-executable-architecture]]. Далі — реальний WS retry/unload, щоб перевірити наявність таких hits.
 
 Materialization-дослідження завершено: binary merge нееквівалентний, merge + normalization повільніший
 у A/B. `9eb9635` додав лише 3 тести/AC8; чиста копія 467 тестів, type/arch/docs, runtime незмінний.
-[[module-build-executable-architecture]]. Далі — окремий дизайн повторного використання стану, не готовий кеш.
+[[module-build-executable-architecture]]. Наступний diagnostic reuse-прототип — у результаті вище.
 
 Експеримент checkpoint preparation завершено: batching відхилено після 30 clean A/B samples без
 стабільного виграшу. У `main` лише 14 нових recovery regression tests (`4a01a27`), разом 464 на чистій копії;

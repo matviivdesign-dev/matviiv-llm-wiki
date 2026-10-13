@@ -1580,3 +1580,9 @@ Main `9eb9635` — лише 3 тести/AC8/docs; чиста копія 467 т�
 «роби далі» у `raw/notes/2026-10-14-module-build-checkpoint-reuse.md`: diagnostic-only byte memo, exact freshness і lifecycle/memory; окремі cold/identical retry/healthy сценарії.
 Оновлено [[module-build-executable-architecture]], [[module-build-log]], [[me]], [[index]]. Waiting/decisions/themes переглянуто: NFR/conflict policy відкриті, нових міжпроєктних правил немає.
 Production cache не вмикаємо, shadow Y.Doc не додаємо; без push/deploy/live DB/старого module.build, сторонні зміни збережено.
+
+## [2026-10-14] ingest | module.build-next: bounded reuse diagnostic
+
+`raw/projects/penpot-ai/2026-10-14-checkpoint-reuse-implementation.md` + report/context JSON: wiki-план `0ac6e2c`, код `fffd7e3`, 493 тести на чистій копії, type/arch/docs; production cache вимкнений.
+10 clean A/B пар: виграш лише для identical failed retry, healthy changes без hits; 20 lifecycle cycles без залишкових Y.Docs/bytes. PG/browser не повторювали, packages/lockfile незмінні; далі real WS retry/unload.
+Оновлено [[module-build-executable-architecture]], хаби/журнал, [[me]], [[waiting]], [[index]]. Decisions/themes переглянуто, нових міжпроєктних правил немає; старі raw й сторонні edits збережено, без push/deploy/live DB; пошук лише matviiv-wiki.
