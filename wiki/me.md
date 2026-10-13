@@ -28,7 +28,7 @@ TBD — немає жодного джерела у `raw/journal`, `raw/notes`, 
   (`~/module.build`, з 2026-10-03, не змінюється з 2026-10-11) і новий власний (`~/module.build-next`, з 2026-10-11,
   етапи 0–1 зроблено, 2–3 майже, 4 майже: усі модулі є на 2026-10-13 — дошка, Sitemap, Nodes, 3D, Animate, Slides, Figma, Fonts, Icon / Ref Library;
   unit-тести моделей перенесено; етап 5 почато 2026-10-13 — компоненти повністю: головний, копії, перевизначення, swap, Update main, варіанти, бібліотеки між файлами;
-  Variables з режимами). Огляд — [[2026-10-12-module-build-overview]].
+  Variables з режимами; стилі кольорів і типографіки з вкладкою Assets). Огляд — [[2026-10-12-module-build-overview]].
 - [[matviiv-video]] — відеохостинг замість Vimeo + програма запису [[matviiv-recorder]]; прод на Vercel з 2026-09-29,
   дизайн v5 з 2026-10-01; лишились DNS/CORS, прод-гілка Vercel (стан на 2026-10-01, з тих пір без ingest).
 - [[matviiv-design]] — особистий сайт; у розробці, з 2026-09-12 конвеєр SEO-статей ([[seo-content-pipeline]])
