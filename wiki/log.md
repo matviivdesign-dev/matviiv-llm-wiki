@@ -1280,3 +1280,9 @@ Meshy → моделювання; рішення немає), [[module-build-3d-
 [[module-build-next]] (стан, числа, рядок e2e, «чого немає»), [[module-build-rewrite-plan]] (пункт 1 етапу 5: лишились
 бібліотеки між файлами), [[module-build-log]], хаб [[module-build]] (коміт `79b6a29`, наступний крок — бібліотеки),
 [[waiting]] (перевірка варіантів), `me.md`.
+
+## [2026-10-13] ingest | module.build-next: компоненти, четвертий зріз — бібліотеки між файлами
+
+За планом після «Роби далі». Джерело `raw/projects/penpot-ai/2026-10-13-components-slice-4-libraries.md`; оновлено [[module-build-next]] (стан, числа, рядок e2e,
+«чого немає»), [[module-build-rewrite-plan]] (пункт 1 етапу 5 закрито), [[module-build-log]], хаб [[module-build]]
+(коміт `b73b7bf`, наступний крок — Variables), [[waiting]], `me.md`.

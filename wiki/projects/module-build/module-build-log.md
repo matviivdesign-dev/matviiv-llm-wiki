@@ -41,6 +41,7 @@ sources:
   - raw/projects/penpot-ai/2026-10-13-components-slice-1.md
   - raw/projects/penpot-ai/2026-10-13-components-slice-2.md
   - raw/projects/penpot-ai/2026-10-13-components-slice-3-variants.md
+  - raw/projects/penpot-ai/2026-10-13-components-slice-4-libraries.md
 tags: []
 ---
 # module.build — журнал
@@ -48,6 +49,13 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-13] день: компоненти, четвертий зріз — бібліотеки між файлами; пункт 1 етапу 5 закрито
+
+Файл як спільна бібліотека (`is_shared`), підключення з вкладки Components (`file_libraries`), живий документ
+бібліотеки у робочій області, копії з `componentFile`, рядок «N copies to update» і Update одним кроком undo (як у
+Penpot), Reset і swap проти бібліотеки, вставка з іншого файлу йде за ним. Агент: libraries, link, unlink,
+update_library. +4 unit (272), `library.mjs` 19. Коміт `b73b7bf`. Джерело `raw/projects/penpot-ai/2026-10-13-components-slice-4-libraries.md`.
 
 ## [2026-10-13] день: компоненти, третій зріз — варіанти
 
