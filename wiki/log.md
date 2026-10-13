@@ -2,7 +2,7 @@
 type: hub
 title: "Log"
 created: 2026-07-26
-updated: 2026-10-12
+updated: 2026-10-14
 sources:
   - raw/projects/matviiv-video/2026-09-29-build-session.md
   - raw/projects/matviiv-video/2026-09-29-ui-session.md
@@ -1538,3 +1538,9 @@ Me не змінено: продуктовий напрям обговорюєт
 Уточнення Богдана збережено у `raw/notes/2026-10-14-module-build-reconnect-profiling.md`: наступний крок — складові reconnect, не versioning.
 Оновлено [[module-build-executable-architecture]], [[module-build-log]], [[me]], [[index]]. Waiting переглянуто: NFR/conflict policy лишаються відкритими; нових рішень чи наскрізних themes немає.
 План: точні spans/GC, окремий diagnostic режим, synthetic WS correctness і повтори; без production changes/push/deploy/live DB.
+
+## [2026-10-14] query | module.build: 10k фото, веб-Figma й доцільність
+
+[[2026-10-14-module-build-photo-performance]]: первинні джерела Figma/pen.dev і read-only checkout `9c8df30`; без нових performance tests чи продуктового коду.
+Богдан уточнив: спершу дослідити необхідність. Оновлено answer, index, хаб і waiting; 10k/60 FPS не стали SLO.
+Me перечитано й не змінено: реалізаційний пріоритет не обрано. Нових міжпроєктних decisions/themes немає. Пошук оновлюється лише для matviiv-wiki.

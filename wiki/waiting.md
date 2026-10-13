@@ -2,8 +2,9 @@
 type: hub
 title: "Чекає на Богдана"
 created: 2026-10-12
-updated: 2026-10-13
+updated: 2026-10-14
 sources:
+  - raw/notes/2026-10-14-module-build-photo-performance.md
   - raw/projects/penpot-ai/2026-10-13-document-churn-implementation.md
   - raw/projects/penpot-ai/2026-10-13-lifecycle-retention-implementation.md
   - raw/projects/penpot-ai/2026-10-13-workload-measurements-implementation.md
@@ -41,6 +42,8 @@ ingest: що вирішено — закреслюється з датою й л
   але не обрав capacity/latency targets. MB-LIFECYCLE-002 (`9c8df30`) перевірив natural document unload
   на одному сервері й прибрав зайве scratch retention у стенді; стабільного прискорення reconnect немає.
   Причина історичної timing регресії ще не доведена; production targets і limits досі не обрані.
+  Уточнення 2026-10-14: [[2026-10-14-module-build-photo-performance]] — Богдан просить спершу дослідити
+  доцільність масштабу pen.dev; 10k фото / 60 FPS не прийняті як вимога чи дозвіл на реалізацію.
 - 2026-10-13 — Паралельні сесії ([[parallel-claude-sessions]]): архітектурна й продуктова сесії працюють в одному
   `~/module.build-next`, а спільний checkout wiki стоїть на гілці `ingest/module-build-executable-architecture` — туди
   ж ліг і запис про лінійки. Давати кожній сесії окремий worktree (код і wiki) чи лишати спільний з правилом «лише свої

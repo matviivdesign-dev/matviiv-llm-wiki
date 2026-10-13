@@ -2,9 +2,10 @@
 type: project
 title: "module.build"
 created: 2026-10-03
-updated: 2026-10-13
+updated: 2026-10-14
 status: active
 sources:
+  - raw/notes/2026-10-14-module-build-photo-performance.md
   - raw/projects/penpot-ai/2026-10-13-document-churn-implementation.md
   - raw/projects/penpot-ai/2026-10-13-lifecycle-retention-implementation.md
   - raw/projects/penpot-ai/2026-10-13-workload-measurements-implementation.md
@@ -228,6 +229,7 @@ retry; 356 тестів + 2 PostgreSQL-тести й ізольований brow
 Що робилось по сесіях — [[module-build-log]] (журнал, найновіше зверху). Усе, що чекає на Богдана, — [[waiting]].
 Огляд проекту одним текстом — [[2026-10-12-module-build-overview]].
 Остання концепція — [[2026-10-13-website-builder-for-module-build]]: Sitemap, Website й агент як Aura в одній системі (пропозиція, 2026-10-13).
+Останнє дослідження — [[2026-10-14-module-build-photo-performance]]: 10k фото, веб-Figma й доцільність; спершу дослідити, реалізацію не почато.
 Прогрес у відсотках на 2026-10-13 — [[2026-10-13-progress-percent]].
 
 ## Наступний крок (записано 2026-10-13, ніч, після рамки групи й зміни пароля)
