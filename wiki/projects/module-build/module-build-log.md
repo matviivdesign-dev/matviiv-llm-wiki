@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-10-13
 sources:
+  - raw/projects/penpot-ai/2026-10-13-restore-undo-implementation.md
   - raw/notes/2026-10-13-module-build-restore-undo.md
   - raw/projects/penpot-ai/2026-10-13-local-drafts-implementation.md
   - raw/notes/2026-10-13-module-build-local-drafts.md
@@ -76,6 +77,12 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-13] Restore Undo — реалізовано
+
+Code `b1a366c`, wiki-план `61e4911`: revision-based history invalidation після offline/reconnect, без видалення
+чернетки. [[module-build-executable-architecture]]. 415 тестів / 46 файлів + 23 access + 3 persistence PG,
+browser/type/arch/docs на чистій копії; 9 features / 2 exceptions. Conflict policy/checkpoints лишаються.
 
 ## [2026-10-13] Restore Undo — план до коду
 

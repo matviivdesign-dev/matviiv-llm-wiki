@@ -1454,3 +1454,9 @@ CI-команда додана, remote enforcement/push/deploy не викону
 
 Джерело `raw/notes/2026-10-13-module-build-restore-undo.md`: MB-RESTORE-002 після «Продовжуй далі»; [[module-build-executable-architecture]].
 Оновлено active-access, [[me]], [[index]] і журнал. [[waiting]] переглянуто: offline conflict policy лишається відкритою, цей захист її не обирає. Нових міжпроєктних рішень чи тем немає.
+
+## [2026-10-13] ingest | module.build: reconnect-safe restore Undo реалізовано
+
+Джерело `raw/projects/penpot-ai/2026-10-13-restore-undo-implementation.md`, code `b1a366c`, wiki-план `61e4911`. Чиста копія: 415 тестів + 23 access + 3 persistence PG, browser/type/arch/docs.
+Оновлено [[module-build-executable-architecture]], active-access, хаб/журнал, [[me]], [[index]], [[waiting]]. Conflict policy й checkpoints лишились; нових міжпроєктних рішень чи тем немає.
+Без push/deploy/live tests; паралельні зміни збережено, старі raw незмінні. Пошук оновлюється лише для matviiv-wiki.

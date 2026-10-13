@@ -5,6 +5,7 @@ created: 2026-10-13
 updated: 2026-10-13
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-10-13-restore-undo-implementation.md
   - raw/notes/2026-10-13-module-build-restore-undo.md
   - raw/projects/penpot-ai/2026-10-13-local-drafts-implementation.md
   - raw/notes/2026-10-13-module-build-local-drafts.md
@@ -25,9 +26,9 @@ tags: [architecture, testing]
 ---
 # module.build-next — виконувана архітектура
 
-У роботі 2026-10-13: MB-RESTORE-002 — стійке скидання старого Undo після restore/reconnect.
-План до коду: `raw/notes/2026-10-13-module-build-restore-undo.md`. Metadata revision у Yjs, захист model/editor
-history й pending renderer work; без зміни CRDT conflict policy, видалення чернеток чи нових SLO.
+Реалізовано 2026-10-13: MB-RESTORE-002 (`b1a366c`), wiki-план `61e4911` до коду — захист Undo після
+restore/reconnect. Чиста копія: 415 тестів + 23 access + 3 persistence PG, browser/type/arch/docs пройдені.
+9 features, ті самі 2 exceptions. CRDT conflict policy не змінено; чернетки не видаляються.
 
 Реалізовано 2026-10-13: [[module-build-active-access]], MB-ACCESS-002 + MB-OFFLINE-001 (`970ccd5`);
 active guards і локальні чернетки, перевірено на чистій копії. Повна offline/Figma parity не заявлена.
@@ -62,12 +63,12 @@ static checks → runtime evidence → актуалізація моделі.
 
 ## Порядок реалізації
 
-| Крок | Обсяг | Стан на 2026-10-13 після першої ітерації |
+| Крок | Обсяг | Стан на 2026-10-13 |
 |---|---|---|
 | 1 | Current package graph, dependency-cruiser, exact baseline, локальна команда й CI | Реалізовано локально; remote required checks ще немає |
 | 2 | Пілот version restore: feature spec, real WS clients, reconnect, persistence seam | Реалізовано й перевірено; production durability не доведено |
 | 3 | Виділення schema та renderer-independent application capabilities | Schema `0372472`; shared apply `a7d23c4` — [[module-build-application-edits]]. Інші capabilities Editor ще в app |
-| 4 | Edit/agent/import/render flows, server auth, інші NFR та migrations | Safe batches і HTTP/new WS admission реалізовано; active WS, інші flows/NFR/migrations лишаються |
+| 4 | Edit/agent/import/render flows, server auth, інші NFR та migrations | Safe batches, HTTP/new/active WS, локальні чернетки й restore Undo реалізовано; інші flows/NFR/migrations лишаються |
 | 5 | Відтворюваний WASM/DB release, backups, remote required checks | Окрема operational перевірка |
 
 ## Обмеження, які обов'язково враховуємо
@@ -94,6 +95,13 @@ static checks → runtime evidence → актуалізація моделі.
 6. Typecheck і релевантні тести пройдені, конкретні результати записані нижче після реалізації.
 
 ## Результат
+
+Поточне доповнення `b1a366c`: revision у Yjs зберігається разом із restore; model/editor перевіряють її
+перед Undo/Redo/cancel/новими кроками й очищують старі side histories та pending renderer work. Звичайний
+reconnect і restore без змін зберігають Undo, нові дії після restore скасовуються. Пропущений або запізнілий
+transient notice більше не є єдиним захистом. До реалізації відтворено 5 failing regressions.
+Докази: `raw/projects/penpot-ai/2026-10-13-restore-undo-implementation.md`. Не покриває всі вже запущені
+async gestures, standalone side stores поза Editor або старі сервери без revision. Політика конфліктів — [[waiting]].
 
 2026-10-13: план закомічено в wiki (`ce7d07d`) **перед кодом**; перша ітерація — code commit `41dcce7`.
 Джерело результатів: `raw/projects/penpot-ai/2026-10-13-executable-architecture-pilot.md`.

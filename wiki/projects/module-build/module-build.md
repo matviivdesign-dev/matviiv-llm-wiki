@@ -5,6 +5,7 @@ created: 2026-10-03
 updated: 2026-10-13
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-10-13-restore-undo-implementation.md
   - raw/projects/penpot-ai/2026-10-13-local-drafts-implementation.md
   - raw/notes/2026-10-13-module-build-local-drafts.md
   - raw/projects/penpot-ai/2026-10-13-active-access-reproduction.md
@@ -97,6 +98,9 @@ sources:
 tags: []
 ---
 # module.build
+
+Реалізовано 2026-10-13: MB-RESTORE-002 (`b1a366c`), захист Undo після offline/restore;
+[[module-build-executable-architecture]]. Чиста копія: 415 тестів + 26 PG, browser/type/arch/docs. Без push/deploy.
 
 Реалізовано 2026-10-13: [[module-build-active-access]] (`970ccd5`) — active WS guards і локальні чернетки;
 чиста копія: 403 тести + 23 access + 2 persistence PG, browser/type/arch/docs. Без push/deploy, не повна offline parity.

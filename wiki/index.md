@@ -65,7 +65,7 @@ _Порожньо._
 
 ### module.build
 
-- [[module-build-active-access]] — active WS guards і локальні чернетки; далі захист Undo після offline/restore
+- [[module-build-active-access]] — active WS guards, локальні чернетки й захист Undo після offline/restore
 - [[module-build-access-boundary]] — реалізовано: fresh sessions, HTTP/WS admission, file/chat isolation; 15 real access tests і межі
 - [[module-build-safe-batches]] — реалізовано: невалідний пакет без запису, надійне undo; 391 тест + 2 PG і browser; межі атомарності
 - [[module-build-application-edits]] — спільний UI/AI apply без renderer; frozen поведінка й undo; failed batches посилено окремим зрізом

@@ -5,6 +5,7 @@ created: 2026-10-13
 updated: 2026-10-13
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-10-13-restore-undo-implementation.md
   - raw/notes/2026-10-13-module-build-restore-undo.md
   - raw/projects/penpot-ai/2026-10-13-local-drafts-implementation.md
   - raw/notes/2026-10-13-module-build-local-drafts.md
@@ -56,10 +57,13 @@ Code `970ccd5`, wiki-план `0317dd5` до коду. Докази — `raw/pro
   browser suite пройшли. Browser: reload edits/deletes, дві вкладки, інший user, denial/expiry, quota/retry.
   187 modules / 708 edges / 8 features; 2 exceptions без змін. Локально, без push/deploy.
 
-## Далі
+## Захист Undo після reconnect
 
-У роботі 2026-10-13: MB-RESTORE-002 у [[module-build-executable-architecture]] — reconnect не має залишати
-старе Undo після restore, навіть якщо transient message пропущено. Конфліктну чернетку це не відкидає.
+Реалізовано 2026-10-13: MB-RESTORE-002 (`b1a366c`) у [[module-build-executable-architecture]] — старе Undo
+скидається після restore/reconnect навіть без transient message; перевірено browser/WS/PG та IDB reload.
+Неконфліктна offline-зміна зберігається; конфліктну чернетку цей захист не відкидає.
+
+## Далі
 
 Offline edits проти version restore, pre/post-merge checkpoints і ширший offline startup — окремі кроки;
 продуктові рішення та NFR — [[waiting]].

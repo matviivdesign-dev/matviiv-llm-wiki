@@ -4,6 +4,7 @@ title: "Чекає на Богдана"
 created: 2026-10-12
 updated: 2026-10-13
 sources:
+  - raw/projects/penpot-ai/2026-10-13-restore-undo-implementation.md
   - raw/notes/2026-10-13-module-build-local-drafts.md
   - raw/notes/2026-10-13-module-build-active-access.md
   - raw/projects/penpot-ai/2026-10-13-access-boundary-implementation.md
@@ -20,6 +21,7 @@ ingest: що вирішено — закреслюється з датою й л
 - 2026-10-13 — [[module-build-executable-architecture]]: до enforcement конфліктних offline-змін узгодити,
   чи restore відкидає їх, чи вони лишаються звичайними CRDT edits. Перший пілот перевіряє reconnect без нових
   offline writes і окремо характеризує конкурентні edits; цей вибір не блокує dependency checks.
+  Уточнення 2026-10-13: MB-RESTORE-002 (`b1a366c`) закрив stale Undo після reconnect, але не обрав цю policy.
 - 2026-10-13 — для production NFR визначити підтримувані розміри документів/кількість клієнтів,
   latency, доступність і допустиму втрату даних/час відновлення. Поки тільки вимірювання й correctness tests,
   без вигаданих SLO; [[module-build-executable-architecture]].
