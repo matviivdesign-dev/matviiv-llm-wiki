@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-10-14
 sources:
+  - raw/projects/penpot-ai/2026-10-14-reconnect-profiling-implementation.md
   - raw/notes/2026-10-14-module-build-reconnect-profiling.md
   - raw/projects/penpot-ai/2026-10-13-document-churn-implementation.md
   - raw/notes/2026-10-13-module-build-document-churn.md
@@ -88,6 +89,14 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-14] Reconnect phase profiling — реалізовано
+
+`2af579f`, wiki-план `3b6da81`: точні межі sync/checkpoint/save і GC, окрема команда `bench:reconnect`.
+Чиста копія: 450 тестів, type/arch/docs; 9 diagnostic + 9 ordinary samples. Для 10k/8 медіана reconnect
+410,8 ms, підготовка копій 215,0 ms; GC overlap 56,3 ms вже всередині spans. Production-код не змінено,
+PG/browser не перезапускали, speedup не заявлено. [[module-build-executable-architecture]];
+джерело `raw/projects/penpot-ai/2026-10-14-reconnect-profiling-implementation.md` і два raw JSON reports.
 
 ## [2026-10-14] Reconnect phase profiling — план до коду
 

@@ -2,9 +2,10 @@
 type: project
 title: "module.build-next — новий застосунок: що є на 2026-10-11"
 created: 2026-10-11
-updated: 2026-10-13
+updated: 2026-10-14
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-10-14-reconnect-profiling-implementation.md
   - raw/projects/penpot-ai/2026-10-13-document-churn-implementation.md
   - raw/projects/penpot-ai/2026-10-13-lifecycle-retention-implementation.md
   - raw/projects/penpot-ai/2026-10-13-workload-measurements-implementation.md
@@ -62,6 +63,10 @@ tags: []
 «перенеси самостійно файли мої і продовжуй», «добре прдовжуй».
 
 ## Коротко
+
+Оновлення 2026-10-14: `2af579f`, MB-WORKLOAD-002 — `bench:reconnect` з точними spans/GC.
+450 тестів, type/arch/docs і 18 measured samples на чистій копії. Підготовка recovery-копій —
+найбільший виміряний блок; production runtime не змінено, speedup не заявлено. [[module-build-executable-architecture]].
 
 Оновлення 2026-10-13: перший зріз [[module-build-executable-architecture]] (`41dcce7`) — dependency gate,
 контекст AI, generated docs і ізольований WS restore-пілот. 342 тести, typecheck та arch/doc checks пройдені;

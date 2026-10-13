@@ -5,6 +5,7 @@ created: 2026-10-03
 updated: 2026-10-14
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-10-14-reconnect-profiling-implementation.md
   - raw/notes/2026-10-14-module-build-photo-performance.md
   - raw/projects/penpot-ai/2026-10-13-document-churn-implementation.md
   - raw/projects/penpot-ai/2026-10-13-lifecycle-retention-implementation.md
@@ -194,11 +195,11 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
   [[module-build-setup]]). Рішення про сервер не прийнято — TBD. 2026-10-09 Богдан: «Можеш все фіксанути. І
   підготувати продукт до проду і спільного використання» — де й як саме сервер, ще TBD.
 
-## Зараз (2026-10-13)
+## Зараз (2026-10-14)
 
-Поточний архітектурний зріз — MB-RECOVERY-001 (`4aa3edb`): копії до прийняття офлайн-змін у History,
-failure/retry без втрати чернетки. [[module-build-executable-architecture]]: чиста копія — 422 тести + 29 PG,
-browser/type/arch/docs; 10 features / ті самі 2 exceptions. Локально, без push/deploy.
+Поточний архітектурний зріз — MB-WORKLOAD-002 (`2af579f`): reconnect розкладено на sync/checkpoint/save/GC.
+Чиста копія: 450 тестів, type/arch/docs і 18 timing samples; 15 features / ті самі 2 exceptions.
+Найбільший виміряний блок — підготовка recovery-копій; runtime не прискорювали. [[module-build-executable-architecture]].
 
 2026-10-13: перший зріз [[module-build-executable-architecture]] реалізовано (`41dcce7`) після запису плану в wiki:
 dependency checks, контекст AI, generated docs і WS-пілот restore/reconnect; 342 тести та локальні checks пройдені.
@@ -236,8 +237,9 @@ retry; 356 тестів + 2 PostgreSQL-тести й ізольований brow
 
 Архітектурний трек на 2026-10-13: checks, restore/durable save, schema, shared application apply, safe batches
 та HTTP/new WS admission, active WS guards, чернетки, restore Undo, recovery copies і backup/restore ordering реалізовано локально.
-Workload baseline `d17d12a`; destroyed-server retention виправлено `d6ef1c2`. Далі — document lifecycles
-на одному довгоживучому сервері та sync/reconnect CPU/GC. Offline conflict policy й NFR — [[waiting]];
+Workload baseline `d17d12a`; retention виправлено `d6ef1c2`, one-server churn перевірено `9c8df30`.
+Оновлення 2026-10-14: phase-specific reconnect profiling `2af579f` завершено; далі — перевірити одну
+оптимізацію підготовки recovery-копій з незмінними safety tests і repeated A/B. Offline conflict policy й NFR — [[waiting]];
 [[module-build-executable-architecture]]. Продуктовий трек збережено нижче;
 паралельні зміни Sitemap не належать до архітектурного коміту.
 

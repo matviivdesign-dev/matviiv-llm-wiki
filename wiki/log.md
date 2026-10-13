@@ -1544,3 +1544,9 @@ Me не змінено: продуктовий напрям обговорюєт
 [[2026-10-14-module-build-photo-performance]]: первинні джерела Figma/pen.dev і read-only checkout `9c8df30`; без нових performance tests чи продуктового коду.
 Богдан уточнив: спершу дослідити необхідність. Оновлено answer, index, хаб і waiting; 10k/60 FPS не стали SLO.
 Me перечитано й не змінено: реалізаційний пріоритет не обрано. Нових міжпроєктних decisions/themes немає. Пошук оновлюється лише для matviiv-wiki.
+
+## [2026-10-14] ingest | module.build: складові reconnect виміряно
+
+`raw/projects/penpot-ai/2026-10-14-reconnect-profiling-implementation.md` і два raw JSON: code `2af579f`, wiki-план `3b6da81`; 450 тестів, type/arch/docs, 9 diagnostic + 9 ordinary samples на чистій копії.
+Оновлено [[module-build-executable-architecture]], хаби/журнал, [[me]], [[index]], [[waiting]]. Найбільший synthetic блок — checkpoint preparation; runtime/speedup/SLO не заявлено, PG/browser не перезапускали.
+Decisions/themes переглянуто: нового міжпроєктного правила немає. Старі raw й паралельне photo-research збережено; без push/deploy/live DB. Пошук оновлюється лише для matviiv-wiki.

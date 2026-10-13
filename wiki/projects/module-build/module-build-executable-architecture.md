@@ -5,6 +5,9 @@ created: 2026-10-13
 updated: 2026-10-14
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-10-14-reconnect-profiling-implementation.md
+  - raw/projects/penpot-ai/2026-10-14-reconnect-profile-report.json
+  - raw/projects/penpot-ai/2026-10-14-reconnect-workload-report.json
   - raw/notes/2026-10-14-module-build-reconnect-profiling.md
   - raw/projects/penpot-ai/2026-10-13-document-churn-implementation.md
   - raw/projects/penpot-ai/2026-10-13-document-churn-report.json
@@ -45,10 +48,31 @@ tags: [architecture, testing]
 ---
 # module.build-next — виконувана архітектура
 
-План до коду 2026-10-14: MB-WORKLOAD-002 — окреме вимірювання складових reconnect, як уточнив Богдан.
-Точні межі фаз, sync/checkpoint/save і GC, повтори на synthetic WS; вкладені wall-time інтервали не
-підсумовуються як незалежні витрати CPU. Версіонування відкладено. Production runtime не змінюємо;
-стабільне прискорення досі не підтверджено. Джерело: `raw/notes/2026-10-14-module-build-reconnect-profiling.md`.
+Реалізовано 2026-10-14: MB-WORKLOAD-002 (`2af579f`), wiki-план `3b6da81` до коду — точні reconnect
+spans, окремо sync/checkpoint/save та GC. Чиста копія: 450 тестів, type/arch/docs; 15 features і ті самі
+2 exceptions; 9 diagnostic + 9 ordinary samples пройдені. Найбільший виміряний блок — підготовка recovery-копій.
+Production runtime не змінювався; це вимірювання, не прискорення. Версіонування відкладено.
+
+### Reconnect: що виміряно 2026-10-14
+
+`npm run bench:reconnect -- --profile full --repeats 3`; медіани трьох повторів, wall ms:
+
+| Фігури/клієнти | Reconnect | Підготовка копій | Sync-відповідь сервер / клієнт | Save receipt | GC overlap |
+|---|---|---|---|---|---|
+| 1k/2 | 67,8 | 26,0 | 6,0 / 5,8 | 16,6 | 8,2 |
+| 10k/2 | 350,3 | 157,9 | 72,4 / 63,8 | 39,2 | 34,0 |
+| 10k/8 | 410,8 | 215,0 | 71,7 / 69,3 | 38,1 | 56,3 |
+
+Це synthetic Node/loopback, memory auth/store й штучні 10 ms запису, не browser/DB/WAN/SLO.
+GC уже накладається на інші інтервали; вкладені spans і медіани не підсумовуються. Raw timestamps
+виключають verification/cleanup; невіднесений залишок показано окремо. No-op reconnect: 18,4 / 42,6 / 40,7 ms.
+Окремий звичайний стенд дав reconnect 68,4 / 359,1 / 413,7 ms; це не парний A/B і не доказ speedup.
+
+Наступний обґрунтований експеримент — зайві encode/decode або інша повторна робота під час підготовки
+контрольних копій; одна мала зміна з незмінною парою before/merged, failure safety й repeated A/B.
+Оптимізацію ще не зроблено; історична причина регресії не доведена. PG/browser цього разу не перезапускали:
+packages і lockfile не змінювались. Повні межі, перевірки та JSON —
+`raw/projects/penpot-ai/2026-10-14-reconnect-profiling-implementation.md`.
 
 Реалізовано 2026-10-13: MB-LIFECYCLE-002 (`9c8df30`), wiki-план `9832450` до коду. Один сервер/anchor,
 natural unload/reload і saved-state verification; 15 document cycles без додаткових tracked objects.
@@ -145,7 +169,7 @@ static checks → runtime evidence → актуалізація моделі.
 
 ## Результат
 
-Поточне доповнення `9c8df30`: `npm run bench:churn -- --profile full --repeats 5` — 1k/2, 10k/2, 10k/8.
+Попереднє доповнення `9c8df30`: `npm run bench:churn -- --profile full --repeats 5` — 1k/2, 10k/2, 10k/8.
 Сервер і маленький anchor лишаються відкритими; target файли редагуються, отримують save receipts,
 природно вивантажуються після останнього клієнта й завантажуються у свіжий provider. Два storage loads
 на цикл, persisted semantic equality, reused/distinct names і новий saved edit anchor перевірено.

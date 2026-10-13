@@ -4,6 +4,7 @@ title: "Me"
 created: 2026-07-26
 updated: 2026-10-14
 sources:
+  - raw/projects/penpot-ai/2026-10-14-reconnect-profiling-implementation.md
   - raw/notes/2026-10-14-module-build-reconnect-profiling.md
   - raw/projects/penpot-ai/2026-10-13-document-churn-implementation.md
   - raw/notes/2026-10-13-module-build-document-churn.md
@@ -44,8 +45,9 @@ tags: []
 
 ## Зараз (2026-10-14)
 
-Богдан уточнив наступний крок: окремо виміряти складові reconnect; MB-WORKLOAD-002, план до коду
-у [[module-build-executable-architecture]]. Стабільного прискорення поки не доведено; versioning не почато.
+MB-WORKLOAD-002 реалізовано (`2af579f`): точні reconnect spans/GC, 450 тестів і 18 measured samples
+на чистій копії; [[module-build-executable-architecture]]. Найбільший виміряний блок — підготовка recovery-копій;
+runtime не прискорювали. Versioning не почато; продуктові пріоритети — [[waiting]].
 
 Реалізовано MB-LIFECYCLE-002 (`9c8df30`): перевірка unload/reload на одному сервері, активний інший файл;
 15 document cycles без додаткових tracked objects. Чиста копія: 443 тести + 34 PG, browser/type/arch/docs;
