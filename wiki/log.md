@@ -1511,3 +1511,10 @@ Runtime, user DB і паралельні UI-зміни не чіпали; без
 
 Джерело `raw/notes/2026-10-13-module-build-document-churn.md`, «Давай»: MB-LIFECYCLE-002; [[module-build-executable-architecture]].
 Оновлено [[me]], [[index]], журнал. [[waiting]]: NFR/conflict policy незмінні; нових міжпроєктних рішень/тем немає. Лише synthetic loopback і локальні зміни.
+
+## [2026-10-13] query | Конструктор сайтів для module.build
+
+[[2026-10-13-website-builder-for-module-build]]: рекомендація GrapesJS core, Puck як альтернатива для React-блоків;
+контекст перевірено в локальному коді, зовнішні факти — в офіційній документації. Capture: [[2026-10-13-module-build-website-builder]].
+Оновлено index, хаб module-build і waiting. Me перечитано: поточна робота незмінна, інтеграція лише запропонована;
+нових прийнятих рішень чи міжпроєктних тем немає. Код продукту й старі raw не змінювались.

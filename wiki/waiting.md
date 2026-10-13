@@ -22,6 +22,8 @@ ingest: що вирішено — закреслюється з датою й л
 
 ## module.build — новий застосунок (`~/module.build-next`)
 
+- 2026-10-13 — [[2026-10-13-website-builder-for-module-build]]: запропоновано пілот Website-режиму на GrapesJS
+  зі зв'язком із Sitemap. Вибір і пріоритет реалізації ще не прийнято; Puck — альтернатива для готових React-блоків.
 - 2026-10-13 — [[module-build-executable-architecture]]: до enforcement конфліктних offline-змін узгодити,
   чи restore відкидає їх, чи вони лишаються звичайними CRDT edits. Перший пілот перевіряє reconnect без нових
   offline writes і окремо характеризує конкурентні edits; цей вибір не блокує dependency checks.
