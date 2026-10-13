@@ -5,6 +5,7 @@ created: 2026-10-13
 updated: 2026-10-13
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-10-13-application-edits-implementation.md
   - raw/projects/penpot-ai/2026-10-13-schema-separation-implementation.md
   - raw/notes/2026-10-13-module-build-schema-separation.md
 tags: [architecture, testing]
@@ -42,5 +43,6 @@ tags: [architecture, testing]
 
 ## Наступний крок
 
-Виділити першу renderer-independent application capability з Editor, зберігши єдиний шлях UI/агента й undo.
+2026-10-13: перший shared apply уже виділено — [[module-build-application-edits]] (`a7d23c4`).
+Далі безпечна обробка failed batches; інші renderer-coupled capabilities ще лишаються в Editor.
 Production/offline рішення — [[waiting]]; зміни формату й повний рефакторинг Editor сюди не входять.

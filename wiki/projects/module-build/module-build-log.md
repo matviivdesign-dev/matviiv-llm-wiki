@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-10-13
 sources:
+  - raw/projects/penpot-ai/2026-10-13-application-edits-implementation.md
   - raw/notes/2026-10-13-module-build-application-edits.md
   - raw/projects/penpot-ai/2026-10-13-schema-separation-implementation.md
   - raw/notes/2026-10-13-module-build-schema-separation.md
@@ -66,6 +67,14 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-13] application edits — реалізовано й перевірено
+
+План `a334c2a` до коду; результат `a7d23c4`, [[module-build-application-edits]]. Спільний UI/AI apply
+винесено без renderer, старі snapshots/undo сумісні. Чиста копія: 375 тестів + 2 PG, type/arch/docs;
+окремий browser UI/AI/flex/boolean/undo/save пройшов. 2 exceptions без змін, без push/deploy.
+Джерело `raw/projects/penpot-ai/2026-10-13-application-edits-implementation.md`; наступне — failed batches:
+наявна помилка може лишати часткові model-зміни без undo, це зафіксовано тестом, ще не виправлено.
 
 ## [2026-10-13] application edits — контракт до коду
 

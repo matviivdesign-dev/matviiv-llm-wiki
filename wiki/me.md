@@ -4,6 +4,7 @@ title: "Me"
 created: 2026-07-26
 updated: 2026-10-13
 sources:
+  - raw/projects/penpot-ai/2026-10-13-application-edits-implementation.md
   - raw/notes/2026-10-13-module-build-application-edits.md
   - raw/projects/penpot-ai/2026-10-13-schema-separation-implementation.md
   - raw/notes/2026-10-13-module-build-schema-separation.md
@@ -26,7 +27,8 @@ tags: []
 архітектурні перевірки, контекст AI й restore/reconnect-пілот. [[module-build-durable-save]] теж реалізовано
 (`2d1b991`, після wiki-плану): 356 тестів + 2 PostgreSQL-тести й browser check;
 [[module-build-schema-separation]] реалізовано 2026-10-13 (`0372472`): model без canvas, 14 → 2 exceptions,
-361 тест + 2 PG; [[module-build-application-edits]] у роботі: контракт спільного edit pipeline записано до коду.
+361 тест + 2 PG; [[module-build-application-edits]] реалізовано (`a7d23c4`) після wiki-плану:
+375 тестів + 2 PG, browser UI/AI/undo і type/arch/docs. Далі — безпечна обробка failed batches.
 Рішення про спосіб розробки — [[2026-10-13-executable-architecture]].
 Паралельно в тому ж коді продуктова сесія закрила лінійки, напрямні, сітки й повернуту рамку групи — етап 2 (ніч
 2026-10-13) — і додала зміну пароля; дві сесії в одному каталозі — [[parallel-claude-sessions]].

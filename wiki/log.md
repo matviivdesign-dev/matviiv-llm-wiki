@@ -1399,3 +1399,9 @@ Sync без durable save відтворено тестом, не виправл�
 Дозвіл «далі роби», baseline і контракт — `raw/notes/2026-10-13-module-build-application-edits.md`.
 Створено [[module-build-application-edits]], оновлено архітектурний план, хаб, журнал, [[me]], [[index]].
 Це продовження чинного рішення; offline/NFR питання лишаються відкриті. Реалізація ще не заявлена.
+
+## [2026-10-13] ingest | module.build: shared application edits реалізовано
+
+Джерело `raw/projects/penpot-ai/2026-10-13-application-edits-implementation.md`, code `a7d23c4`, wiki-план `a334c2a` до коду.
+Чиста копія: 375 тестів + 2 PG, type/arch/docs; окремий browser UI/AI/renderer/undo/save пройшов. Оновлено [[module-build-application-edits]], архітектурний план, хаби, [[me]], [[index]], журнал.
+[[waiting]] переглянуто: offline/NFR без змін; нових міжпроєктних рішень чи тем немає. Наступне — failed batches без втрати undo; push/deploy не було.

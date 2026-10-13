@@ -5,6 +5,7 @@ created: 2026-10-03
 updated: 2026-10-13
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-10-13-application-edits-implementation.md
   - raw/notes/2026-10-13-module-build-application-edits.md
   - raw/projects/penpot-ai/2026-10-13-schema-separation-implementation.md
   - raw/notes/2026-10-13-module-build-schema-separation.md
@@ -89,8 +90,8 @@ tags: []
 ---
 # module.build
 
-Архітектурний зріз у роботі: [[module-build-application-edits]] — єдиний edit pipeline UI/AI без renderer;
-контракт зафіксовано до коду, старт `0372472`.
+Архітектурний зріз реалізовано 2026-10-13: [[module-build-application-edits]] (`a7d23c4`) — єдиний
+edit pipeline UI/AI без renderer; далі безпечна обробка помилок пакетів операцій.
 
 > З 2026-10-08 проєкт називається **module.build** (раніше penpot-ai). Богдан: «також перейменуй весь додаток на
 > module.build - це нова назва», «Назву всюди зміни». Репозиторій — приватний `matviivdesign-dev/module.build`,
@@ -167,13 +168,15 @@ dependency checks, контекст AI, generated docs і WS-пілот restore/
 2026-10-13: [[module-build-durable-save]] реалізовано (`2d1b991`): DB acknowledgement, чесний saved-status,
 retry; 356 тестів + 2 PostgreSQL-тести й ізольований browser check пройдені. Production HA і весь roadmap не закриті.
 2026-10-13: [[module-build-schema-separation]] реалізовано (`0372472`): model без canvas, 14 → 2 винятки;
-чиста копія — 361 тест + 2 PG і type/arch/docs checks. Далі application capabilities.
+чиста копія — 361 тест + 2 PG і type/arch/docs checks.
+2026-10-13: [[module-build-application-edits]] (`a7d23c4`): shared apply у renderer-independent application;
+чиста копія — 375 тестів + 2 PG, type/arch/docs; browser UI/AI/renderer/undo/save теж пройшов.
 
 Два застосунки:
 
 - **Старий, на Penpot** — `~/module.build`, живий на :9001, `main` `31458c4` (2026-10-11), не запушений. З 2026-10-11 не
   змінюється; чекає рішення, з якого моменту отримує лише виправлення.
-- **Новий, свій** — `~/module.build-next`, локальний `main` до `0372472` (2026-10-13), без remote: репозиторій на
+- **Новий, свій** — `~/module.build-next`, локальний `main` до `a7d23c4` (2026-10-13), без remote: репозиторій на
   GitHub не створено. Етапи [[module-build-rewrite-plan]] на 2026-10-13: 0 і 1 зроблено (2026-10-11); 2 майже все
   (лінійки, напрямні, сітки й повернута рамка групи — 2026-10-13, ніч; етап 2 закрито); 3 основне є (лишились документи як вкладення,
   бюджети ключа команди); 4 триває з 2026-10-12 — дошка на Excalidraw готова, Sitemap як у Relume, Nodes з ComfyUI, Pen 3D (сцени й 3D-шари),

@@ -5,6 +5,7 @@ created: 2026-10-11
 updated: 2026-10-13
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-10-13-application-edits-implementation.md
   - raw/projects/penpot-ai/2026-10-13-schema-separation-implementation.md
   - raw/projects/penpot-ai/2026-10-13-durable-save-implementation.md
   - raw/projects/penpot-ai/2026-10-13-executable-architecture-pilot.md
@@ -62,7 +63,9 @@ DB commit acknowledgement, статуси/retry й ізольовані PG/brows
 type/arch/docs checks пройдені на чистій копії коміту. Це не production-ready/HA сертифікація.
 [[module-build-schema-separation]] (`0372472`, 2026-10-13): model без canvas, окремий schema, 14 → 2 винятки;
 чиста копія — **361 тест + 2 PG**, type/arch/docs checks; браузерний save/retry/reconnect теж пройшов.
-Application capabilities лишаються наступним зрізом.
+[[module-build-application-edits]] (`a7d23c4`, 2026-10-13): shared UI/AI apply виділено в application без
+canvas/DOM. Чиста копія — **375 тестів + 2 PG**, type/arch/docs; local browser UI/AI/renderer/undo/save пройшов.
+Інші capabilities Editor ще в app; наступний reliability зріз — failed batches без неundoable часткових змін.
 
 - Репозиторій `~/module.build-next`, локальний git на `main`, ~22 коміти, **без remote і без push**
   (репозиторій на GitHub ще не створено — відкрите питання до Богдана). `~/module.build` не змінювався.
@@ -769,7 +772,7 @@ delete, абзац, рух каретки, виділення вказівник
 | Рушій | 4 521 фігура: надсилання 21 мс, повний кадр 57 мс (GPU), крок пану 0,5 мс; flex-перерахунок трьох дітей 1,5 мс |
 | Документ | Yjs: 10 000 вузлів вантажаться за 140 мс, 50 000 за 670 мс, правка — 35 байт |
 | Claude на новій моделі | екран входу: Sonnet, 4 ходи, 12,6 с, $0,032, 10 вузлів |
-| Тести | На `0372472` (2026-10-13): **361 unit/transport/architecture + 2 PostgreSQL**, browser save/retry/undo/reconnect — [[module-build-schema-separation]]. Історичний продуктовий зріз до цього коміту: 346 unit (334 продуктових + 12 паралельної архітектурної сесії; 4 — рамка групи, 8 — напрямні, 5 — сітки дошок; 4 — таблиця запасних шрифтів, 2 — шрифти команд Penpot; 3 — повнота українського словника; з них 137 — моделі модулів, перенесені зі старого, 46 — компоненти, варіанти й бібліотеки, 6 — Variables, 4 — стилі, 6 — прототипи, 5 — корекції зображень, 5 — архів .penpot, 4 — коментарі, 2 — версії, 4 — пошук) + 61 e2e-скрипт; `animate-timeline.mjs` 34, `animate-stage.mjs` 16, `animate-curves.mjs` 13, `nodes-view.mjs` 15, `group-frame.mjs` 15, `password.mjs` 10, `rulers-guides.mjs` 31, `guides-grids.mjs` 18, `fallback-fonts.mjs` 5, `theme-a11y.mjs` 18, `i18n.mjs` 12, `penpot-import.mjs` 17, `comments-full.mjs` 27, `versions.mjs` 19, `search.mjs` 19, `export.mjs` 19, `image-edit.mjs` 12, `prototype.mjs` 30, `assets.mjs` 22, `variables.mjs` 25, `drag-drop.mjs` 15, `components.mjs` 53, `library.mjs` 19, `icons.mjs` 34, `refs.mjs` 31, `fonts.mjs` 20, `figma-paste.mjs` 60, `slides.mjs` 16, `figma-link.mjs` 15, `animate.mjs` 31, `pen3d.mjs` 29, `pen3d-layers.mjs` 24, `board.mjs` 14, `board-tools.mjs` 19, `grid.mjs` 14, `tools.mjs` 34, `select.mjs` 28, `text-props.mjs` 16, `text-range.mjs` 13, `stroke.mjs` 16, `fill.mjs` 31, `shape-ops.mjs` 30, `distances.mjs` 9, `paste-svg.mjs` 11, `gaps.mjs` 7, `layout.mjs` 20, `structure.mjs` 46, `transform.mjs` 30, `layers.mjs` 14, `constraints.mjs` 14, `layout.mjs` 16, `comments.mjs` 15, `notes.mjs` 9, `agent.mjs` 22, `agent-bridge.mjs` 13 перевірок; 4 попередні сценарії (23) зелені; паритет 0 px на New File 7 |
+| Тести | На `a7d23c4` (2026-10-13): **375 unit/transport/architecture + 2 PostgreSQL** на чистій копії; окремий browser UI/AI/layout/boolean/undo/save — [[module-build-application-edits]]. Історичний продуктовий зріз до цього коміту: 346 unit (334 продуктових + 12 паралельної архітектурної сесії; 4 — рамка групи, 8 — напрямні, 5 — сітки дошок; 4 — таблиця запасних шрифтів, 2 — шрифти команд Penpot; 3 — повнота українського словника; з них 137 — моделі модулів, перенесені зі старого, 46 — компоненти, варіанти й бібліотеки, 6 — Variables, 4 — стилі, 6 — прототипи, 5 — корекції зображень, 5 — архів .penpot, 4 — коментарі, 2 — версії, 4 — пошук) + 61 e2e-скрипт; `animate-timeline.mjs` 34, `animate-stage.mjs` 16, `animate-curves.mjs` 13, `nodes-view.mjs` 15, `group-frame.mjs` 15, `password.mjs` 10, `rulers-guides.mjs` 31, `guides-grids.mjs` 18, `fallback-fonts.mjs` 5, `theme-a11y.mjs` 18, `i18n.mjs` 12, `penpot-import.mjs` 17, `comments-full.mjs` 27, `versions.mjs` 19, `search.mjs` 19, `export.mjs` 19, `image-edit.mjs` 12, `prototype.mjs` 30, `assets.mjs` 22, `variables.mjs` 25, `drag-drop.mjs` 15, `components.mjs` 53, `library.mjs` 19, `icons.mjs` 34, `refs.mjs` 31, `fonts.mjs` 20, `figma-paste.mjs` 60, `slides.mjs` 16, `figma-link.mjs` 15, `animate.mjs` 31, `pen3d.mjs` 29, `pen3d-layers.mjs` 24, `board.mjs` 14, `board-tools.mjs` 19, `grid.mjs` 14, `tools.mjs` 34, `select.mjs` 28, `text-props.mjs` 16, `text-range.mjs` 13, `stroke.mjs` 16, `fill.mjs` 31, `shape-ops.mjs` 30, `distances.mjs` 9, `paste-svg.mjs` 11, `gaps.mjs` 7, `layout.mjs` 20, `structure.mjs` 46, `transform.mjs` 30, `layers.mjs` 14, `constraints.mjs` 14, `layout.mjs` 16, `comments.mjs` 15, `notes.mjs` 9, `agent.mjs` 22, `agent-bridge.mjs` 13 перевірок; 4 попередні сценарії (23) зелені; паритет 0 px на New File 7 |
 | Агент наживо | Claude Code 2.1.296, Sonnet. Fast: екран входу (frame + 11 вузлів) за 9,4 с і 14 тис. токенів. Normal: 14,3 с і 32 тис. токенів, два `render_png`; за картинкою помітив відсутній підпис кнопки й виправив |
 
 ## Акаунти й дані (локально)

@@ -5,6 +5,7 @@ created: 2026-10-13
 updated: 2026-10-13
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-10-13-application-edits-implementation.md
   - raw/notes/2026-10-13-module-build-application-edits.md
   - raw/projects/penpot-ai/2026-10-13-schema-separation-implementation.md
   - raw/notes/2026-10-13-module-build-schema-separation.md
@@ -45,7 +46,7 @@ static checks → runtime evidence → актуалізація моделі.
 |---|---|---|
 | 1 | Current package graph, dependency-cruiser, exact baseline, локальна команда й CI | Реалізовано локально; remote required checks ще немає |
 | 2 | Пілот version restore: feature spec, real WS clients, reconnect, persistence seam | Реалізовано й перевірено; production durability не доведено |
-| 3 | Виділення schema та renderer-independent application capabilities | Schema `0372472`; [[module-build-application-edits]] — контракт записано, реалізація в роботі |
+| 3 | Виділення schema та renderer-independent application capabilities | Schema `0372472`; shared apply `a7d23c4` — [[module-build-application-edits]]. Інші capabilities Editor ще в app |
 | 4 | Edit/agent/import/render flows, server auth, інші NFR та migrations | Наступні зрізи |
 | 5 | Відтворюваний WASM/DB release, backups, remote required checks | Окрема operational перевірка |
 
@@ -95,5 +96,8 @@ Postgres durability, справжню HTTP/session/tenant isolation і offline-�
 Single-server commit contract перевірено локально, production HA/recovery не оголошено готовими.
 2026-10-13: [[module-build-schema-separation]] реалізовано (`0372472`) після wiki-плану `e7d11dd`.
 Model без canvas/DOM; чиста копія: 361 тест + 2 PG і type/arch/docs checks пройдені. 14 → 2 exceptions,
-браузерний Workspace save/retry/reconnect пройшов. Наступний зріз — application capabilities;
-продуктові рішення про offline writes та NFR — у [[waiting]]. Весь roadmap не оголошено виконаним.
+браузерний Workspace save/retry/reconnect пройшов.
+2026-10-13: [[module-build-application-edits]] реалізовано (`a7d23c4`) після wiki-плану `a334c2a`:
+спільний UI/AI apply без renderer; чиста копія — 375 тестів + 2 PG, type/arch/docs checks; окремий browser
+UI/agent/layout/boolean/undo/save пройшов. 2 exceptions без змін. Далі — безпечні failed batches:
+існуюча помилка може залишити часткові зміни без undo. Offline/NFR — [[waiting]]; весь roadmap не закрито.

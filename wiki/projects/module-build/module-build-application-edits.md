@@ -5,6 +5,7 @@ created: 2026-10-13
 updated: 2026-10-13
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-10-13-application-edits-implementation.md
   - raw/notes/2026-10-13-module-build-application-edits.md
 tags: [architecture, testing]
 ---
@@ -23,11 +24,26 @@ tags: [architecture, testing]
 - Стара поведінка, порядок side effects, merge/tag/internal, повідомлення й undo/redo незмінні.
 - `internal` не є авторизацією; undo grouping не гарантує atomic rollback. Часткові помилки не приховуємо.
 
-## Докази готовності
+## Результат (2026-10-13)
 
-Frozen baseline до extraction; failing tests → implementation; headless import з blocked app/canvas;
-negative policy; реальні model operations і side effects; UI/AI adapter + isolated browser undo/save;
-повні tests/typecheck/arch/docs та clean checkout. На момент плану результати ще не заявлені.
+Реалізовано локально: `a7d23c4`, після wiki-плану `a334c2a`. Деталі —
+`raw/projects/penpot-ai/2026-10-13-application-edits-implementation.md`.
+
+- `EditSession` у пакеті application; Editor делегує shared step, stepKey, refit і черги renderer work.
+  12 тіл методів точно відповідають старому коду; немає дубльованих stores чи нового command bus.
+- До перенесення: 4 старі сценарії пройшли, 6 нових перевірок впали. Після: 14 нових тестів проходять.
+  Frozen snapshots/undo/redo однакові через application і Editor; blocked app/canvas import проходить.
+- Чиста копія коміту без .env/WASM: **375 тестів + 2 PostgreSQL**, typecheck та arch/docs/diff checks.
+  174 modules / 675 edges / 4 features; **2 exceptions**, нових немає.
+- Окремий браузерний тест пройшов: UI-клавіатура + реальний AI-dispatcher, flex і boolean renderer
+  completion, undo/redo, partial tool failure та save/retry/reconnect. Це local-only, не remote CI.
+- Паралельні Sitemap-зміни збережено; push/deploy не було.
+
+## Наступний крок
+
+Безпечна обробка failed batches. Поточний дефект зафіксовано тестом: помилка другої model operation
+може залишити першу зміну **без undo** і без завершеного settle. AI tool застосовує операції по одній,
+тому його раніші успішні зміни undoable. Цей зріз зберігає стару семантику, не виправляє атомарність.
 
 ## Межі
 
