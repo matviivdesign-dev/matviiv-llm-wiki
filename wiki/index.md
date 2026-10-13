@@ -65,9 +65,9 @@ _Порожньо._
 
 ### module.build
 
-- [[module-build-safe-batches]] — у роботі: невалідний пакет без запису, undo до notifications, явні межі атомарності
-- [[module-build-application-edits]] — реалізовано: UI/AI apply без renderer; 375 тестів + 2 PG і browser; далі безпечні failed batches
-- [[module-build-executable-architecture]] — dependency gate, контекст AI, restore, durable save, schema й application apply; roadmap і межі
+- [[module-build-safe-batches]] — реалізовано: невалідний пакет без запису, надійне undo; 391 тест + 2 PG і browser; межі атомарності
+- [[module-build-application-edits]] — спільний UI/AI apply без renderer; frozen поведінка й undo; failed batches посилено окремим зрізом
+- [[module-build-executable-architecture]] — dependency gate, контекст AI, restore/save, schema/application і safe batches; roadmap і межі
 - [[module-build-durable-save]] — реалізовано: DB receipt, чесний saved-status, retry; 356 тестів + 2 PostgreSQL-тести й browser check
 - [[module-build-schema-separation]] — реалізовано: model без canvas, 14 → 2 exceptions; 361 тест + 2 PG, старі документи й API сумісні
 - [[2026-10-13-executable-architecture]] — рішення про AI-розробку через перевірювані правила та тести

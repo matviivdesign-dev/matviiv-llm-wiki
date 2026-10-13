@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-10-13
 sources:
+  - raw/projects/penpot-ai/2026-10-13-safe-batches-implementation.md
   - raw/notes/2026-10-13-module-build-safe-batches.md
   - raw/projects/penpot-ai/2026-10-13-application-edits-implementation.md
   - raw/notes/2026-10-13-module-build-application-edits.md
@@ -68,6 +69,14 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-13] safe batches — реалізовано й перевірено
+
+Wiki-план `0887d62` до коду; результат `9efd444`, [[module-build-safe-batches]]. Invalid model batch без live writes,
+undo до observers, explicit committed/partial errors. Чиста копія: 391 тест + 2 PG і type/arch/docs checks;
+окремий browser UI/AI/renderer/undo/save пройшов. Ті самі 2 exceptions, без push/deploy чи чужих Sitemap-змін.
+Джерело `raw/projects/penpot-ai/2026-10-13-safe-batches-implementation.md`. Далі запропоновано session/HTTP/WS isolation;
+whole-step/AI atomicity, offline/NFR та production readiness не заявлено.
 
 ## [2026-10-13] safe batches — контракт до коду
 

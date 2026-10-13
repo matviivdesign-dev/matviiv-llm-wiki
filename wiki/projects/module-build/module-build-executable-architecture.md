@@ -5,6 +5,7 @@ created: 2026-10-13
 updated: 2026-10-13
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-10-13-safe-batches-implementation.md
   - raw/notes/2026-10-13-module-build-safe-batches.md
   - raw/projects/penpot-ai/2026-10-13-application-edits-implementation.md
   - raw/notes/2026-10-13-module-build-application-edits.md
@@ -18,7 +19,7 @@ tags: [architecture, testing]
 ---
 # module.build-next — виконувана архітектура
 
-У роботі 2026-10-13: [[module-build-safe-batches]] — контракт rejection-before-write й надійного undo до коду.
+Реалізовано 2026-10-13: [[module-build-safe-batches]] (`9efd444`) — rejection-before-write й надійне undo.
 
 Узгоджений підхід і план для [[module-build-next]], батьківський хаб [[module-build]]. Джерело —
 `raw/notes/2026-10-13-module-build-executable-architecture.md`: скріншоти, обговорення, перевірка коду і дозвіл
@@ -102,5 +103,8 @@ Model без canvas/DOM; чиста копія: 361 тест + 2 PG і type/arch
 браузерний Workspace save/retry/reconnect пройшов.
 2026-10-13: [[module-build-application-edits]] реалізовано (`a7d23c4`) після wiki-плану `a334c2a`:
 спільний UI/AI apply без renderer; чиста копія — 375 тестів + 2 PG, type/arch/docs checks; окремий browser
-UI/agent/layout/boolean/undo/save пройшов. 2 exceptions без змін. Далі — безпечні failed batches:
-існуюча помилка може залишити часткові зміни без undo. Offline/NFR — [[waiting]]; весь roadmap не закрито.
+UI/agent/layout/boolean/undo/save пройшов. 2 exceptions без змін. Тоді failed batches могли лишати зміни без undo.
+2026-10-13: [[module-build-safe-batches]] (`9efd444`) після wiki-плану `0887d62` закрив цей model-batch дефект:
+чиста копія — 391 тест + 2 PG, type/arch/docs; browser rejected/partial/observer error + undo пройшов.
+5 features, ті самі 2 exceptions. Whole-step/AI atomicity не обіцяється. Наступний запропонований зріз —
+реальні session/HTTP/WS isolation. Offline/NFR — [[waiting]]; весь roadmap не закрито.

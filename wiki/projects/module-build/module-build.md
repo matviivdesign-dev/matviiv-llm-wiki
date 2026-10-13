@@ -5,6 +5,7 @@ created: 2026-10-03
 updated: 2026-10-13
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-10-13-safe-batches-implementation.md
   - raw/notes/2026-10-13-module-build-safe-batches.md
   - raw/projects/penpot-ai/2026-10-13-application-edits-implementation.md
   - raw/notes/2026-10-13-module-build-application-edits.md
@@ -91,8 +92,8 @@ tags: []
 ---
 # module.build
 
-Архітектурний зріз реалізовано 2026-10-13: [[module-build-application-edits]] (`a7d23c4`) — єдиний
-edit pipeline UI/AI без renderer; [[module-build-safe-batches]] у роботі, контракт записано до коду.
+Архітектурний зріз реалізовано 2026-10-13: [[module-build-safe-batches]] (`9efd444`) — невалідні model
+пакети без запису, надійне undo після observer errors; 391 тест + 2 PG, browser. Спільний UI/AI pipeline збережено.
 
 > З 2026-10-08 проєкт називається **module.build** (раніше penpot-ai). Богдан: «також перейменуй весь додаток на
 > module.build - це нова назва», «Назву всюди зміни». Репозиторій — приватний `matviivdesign-dev/module.build`,
@@ -196,8 +197,9 @@ retry; 356 тестів + 2 PostgreSQL-тести й ізольований brow
 
 ## Наступний крок (записано 2026-10-13, ніч, після рамки групи й зміни пароля)
 
-Архітектурний трек на 2026-10-13: checks, restore-пілот і durable-save contract готові локально; далі
-schema/helpers теж виділено (`0372472`), далі application capabilities — [[module-build-executable-architecture]]. Продуктовий трек збережено нижче;
+Архітектурний трек на 2026-10-13: checks, restore/durable save, schema, shared application apply і safe batches
+реалізовано локально. Наступний запропонований зріз — session/HTTP/WS isolation із wiki-контрактом і тестами;
+[[module-build-executable-architecture]]. Продуктовий трек збережено нижче;
 паралельні зміни Sitemap не належать до архітектурного коміту.
 
 Продуктовий трек: етап 5 зроблено, крім питання 5 (plugin API); етап 2 закрито (лінійки, напрямні, сітки `bcddb3a`,

@@ -5,6 +5,7 @@ created: 2026-10-13
 updated: 2026-10-13
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-10-13-safe-batches-implementation.md
   - raw/projects/penpot-ai/2026-10-13-application-edits-implementation.md
   - raw/notes/2026-10-13-module-build-application-edits.md
 tags: [architecture, testing]
@@ -41,9 +42,10 @@ tags: [architecture, testing]
 
 ## Наступний крок
 
-Безпечна обробка failed batches. Поточний дефект зафіксовано тестом: помилка другої model operation
-може залишити першу зміну **без undo** і без завершеного settle. AI tool застосовує операції по одній,
-тому його раніші успішні зміни undoable. Цей зріз зберігає стару семантику, не виправляє атомарність.
+На baseline `a7d23c4` помилка другої model operation могла залишити першу зміну **без undo**.
+2026-10-13 це виправлено окремим [[module-build-safe-batches]] (`9efd444`): планування до live writes,
+undo до notifications, явні post-commit errors. Application phases та послідовний AI turn не атомарні;
+успішні попередні фази undoable. Далі — session/HTTP/WS isolation у наступному контракті.
 
 ## Межі
 

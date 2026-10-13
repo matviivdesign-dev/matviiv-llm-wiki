@@ -1410,3 +1410,9 @@ Sync без durable save відтворено тестом, не виправл�
 
 Дозвіл «працюй далі» й контракт — `raw/notes/2026-10-13-module-build-safe-batches.md`; нова [[module-build-safe-batches]].
 Оновлено архітектурний план, хаб, журнал, [[me]], [[index]]. Offline/NFR без змін; це продовження чинного рішення, результатів ще немає.
+
+## [2026-10-13] ingest | module.build: safe batches реалізовано
+
+Джерело `raw/projects/penpot-ai/2026-10-13-safe-batches-implementation.md`, code `9efd444`, wiki-план `0887d62` до коду. Чиста копія: 391 тест + 2 PG, type/arch/docs; окремий browser пройшов.
+Оновлено [[module-build-safe-batches]], application/architecture pages, хаби, [[me]], [[index]], журнал. [[waiting]] переглянуто: offline/NFR і production-рішення без змін; нових тем чи міжпроєктних рішень немає.
+Наступний запропонований зріз — session/HTTP/WS isolation. Push/deploy не було; паралельні Sitemap-зміни збережено.

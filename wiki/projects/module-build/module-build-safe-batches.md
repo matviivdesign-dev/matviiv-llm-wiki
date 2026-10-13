@@ -5,6 +5,7 @@ created: 2026-10-13
 updated: 2026-10-13
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-10-13-safe-batches-implementation.md
   - raw/notes/2026-10-13-module-build-safe-batches.md
 tags: [architecture, testing]
 ---
@@ -22,10 +23,25 @@ tags: [architecture, testing]
 - Application derived phases та послідовні AI-операції не оголошуємо атомарними: вже виконане має undo,
   часткова помилка повідомляється явно. Renderer completion — окремий етап.
 
-## Перевірки / стан
+## Результат (2026-10-13)
 
-У роботі, результатів ще немає. Invalid mixed batches, serialization, observer errors, peer convergence,
-merge/tag/redo, derived failures, frozen success fixtures, browser UI/AI/undo/save, повні checks і clean checkout.
+Реалізовано локально: `9efd444`, після wiki-плану `0887d62`. Деталі й команди —
+`raw/projects/penpot-ai/2026-10-13-safe-batches-implementation.md`.
+
+- Один planner + copy-on-write overlay; після успішної перевірки — property-level journal у Yjs.
+  Invalid mixed batch не залишає часткових змін. Frozen success fixtures не змінено.
+- History записується до callbacks; `CommittedBatchError` відрізняє applied error від rejection.
+  `EditStepError` називає failed application phase; завершені фази й AI-операції лишаються undoable.
+- До виправлення відтворено **11 failures**. Чиста копія exact commit: **391 тест + 2 PostgreSQL**,
+  typecheck, arch/docs/diff — пройдені. 177 modules / 685 edges / 5 features, ті самі **2 exceptions**.
+- Окремий browser test пройшов: actual UI/AI, rejected batch, explicit partial/observer error + undo,
+  renderer і save/retry/reconnect. Це local-only evidence, не remote CI.
+- Паралельні Sitemap-зміни збережено; старий застосунок, live data, push/deploy не зачіпались.
+
+## Наступний зріз
+
+Реальні session/HTTP/WS permissions та ізоляція файлів/команд із негативними тестами; спершу окремий
+wiki-контракт. Це пропозиція наступного кроку, не твердження про вже реалізовану авторизацію.
 
 ## Межі
 
