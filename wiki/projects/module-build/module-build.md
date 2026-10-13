@@ -5,6 +5,7 @@ created: 2026-10-03
 updated: 2026-10-13
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-10-13-access-boundary-implementation.md
   - raw/notes/2026-10-13-module-build-access-boundary.md
   - raw/projects/penpot-ai/2026-10-13-safe-batches-implementation.md
   - raw/notes/2026-10-13-module-build-safe-batches.md
@@ -93,7 +94,8 @@ tags: []
 ---
 # module.build
 
-У роботі 2026-10-13: [[module-build-access-boundary]] — HTTP/WS session/file access, wiki-контракт до коду.
+Реалізовано 2026-10-13: [[module-build-access-boundary]] (`d8290d4`) — HTTP/new WS session/file access;
+393 основні + 15 access + 2 persistence PG, browser і type/arch/docs пройдені. Active WS revocation — далі.
 
 Архітектурний зріз реалізовано 2026-10-13: [[module-build-safe-batches]] (`9efd444`) — невалідні model
 пакети без запису, надійне undo після observer errors; 391 тест + 2 PG, browser. Спільний UI/AI pipeline збережено.
@@ -181,7 +183,7 @@ retry; 356 тестів + 2 PostgreSQL-тести й ізольований brow
 
 - **Старий, на Penpot** — `~/module.build`, живий на :9001, `main` `31458c4` (2026-10-11), не запушений. З 2026-10-11 не
   змінюється; чекає рішення, з якого моменту отримує лише виправлення.
-- **Новий, свій** — `~/module.build-next`, локальний `main` до `a7d23c4` (2026-10-13), без remote: репозиторій на
+- **Новий, свій** — `~/module.build-next`, локальний `main` до `d8290d4` (2026-10-13), без remote: репозиторій на
   GitHub не створено. Етапи [[module-build-rewrite-plan]] на 2026-10-13: 0 і 1 зроблено (2026-10-11); 2 майже все
   (лінійки, напрямні, сітки й повернута рамка групи — 2026-10-13, ніч; етап 2 закрито); 3 основне є (лишились документи як вкладення,
   бюджети ключа команди); 4 триває з 2026-10-12 — дошка на Excalidraw готова, Sitemap як у Relume, Nodes з ComfyUI, Pen 3D (сцени й 3D-шари),
@@ -200,8 +202,8 @@ retry; 356 тестів + 2 PostgreSQL-тести й ізольований brow
 
 ## Наступний крок (записано 2026-10-13, ніч, після рамки групи й зміни пароля)
 
-Архітектурний трек на 2026-10-13: checks, restore/durable save, schema, shared application apply і safe batches
-реалізовано локально. Наступний запропонований зріз — session/HTTP/WS isolation із wiki-контрактом і тестами;
+Архітектурний трек на 2026-10-13: checks, restore/durable save, schema, shared application apply, safe batches
+та HTTP/new WS admission реалізовано локально. Далі запропоновано active WS revocation з окремим контрактом;
 [[module-build-executable-architecture]]. Продуктовий трек збережено нижче;
 паралельні зміни Sitemap не належать до архітектурного коміту.
 

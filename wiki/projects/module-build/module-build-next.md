@@ -5,6 +5,7 @@ created: 2026-10-11
 updated: 2026-10-13
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-10-13-access-boundary-implementation.md
   - raw/projects/penpot-ai/2026-10-13-safe-batches-implementation.md
   - raw/projects/penpot-ai/2026-10-13-application-edits-implementation.md
   - raw/projects/penpot-ai/2026-10-13-schema-separation-implementation.md
@@ -68,7 +69,9 @@ type/arch/docs checks пройдені на чистій копії коміту
 canvas/DOM. Чиста копія — **375 тестів + 2 PG**, type/arch/docs; local browser UI/AI/renderer/undo/save пройшов.
 Інші capabilities Editor ще в app. [[module-build-safe-batches]] (`9efd444`, 2026-10-13) додав rejection-before-write
 і undo після observer errors: чиста копія **391 тест + 2 PG**, type/arch/docs; browser пройшов. Whole-step/AI
-atomicity не обіцяється; наступний запропонований зріз — session/HTTP/WS isolation.
+atomicity не обіцяється. [[module-build-access-boundary]] (`d8290d4`, 2026-10-13): real HTTP/new WS admission,
+fresh sessions і chat/file access. Чиста копія — **393 основні + 15 access + 2 persistence PG**, type/arch/docs;
+окремий browser пройшов. Далі — active WS revocation; це не повний security audit чи release readiness.
 
 - Репозиторій `~/module.build-next`, локальний git на `main`, ~22 коміти, **без remote і без push**
   (репозиторій на GitHub ще не створено — відкрите питання до Богдана). `~/module.build` не змінювався.

@@ -5,6 +5,7 @@ created: 2026-10-13
 updated: 2026-10-13
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-10-13-access-boundary-implementation.md
   - raw/notes/2026-10-13-module-build-access-boundary.md
   - raw/projects/penpot-ai/2026-10-13-safe-batches-implementation.md
   - raw/notes/2026-10-13-module-build-safe-batches.md
@@ -20,8 +21,8 @@ tags: [architecture, testing]
 ---
 # module.build-next — виконувана архітектура
 
-У роботі 2026-10-13: [[module-build-access-boundary]] — чинні sessions і file access через HTTP/WS;
-контракт записано перед кодом, результати ще не заявлені.
+Реалізовано 2026-10-13: [[module-build-access-boundary]] (`d8290d4`) — HTTP/new WS session/file access;
+393 основні + 15 access + 2 persistence PG тести, type/arch/docs і окремий browser пройдені.
 
 Реалізовано 2026-10-13: [[module-build-safe-batches]] (`9efd444`) — rejection-before-write й надійне undo.
 
@@ -55,7 +56,7 @@ static checks → runtime evidence → актуалізація моделі.
 | 1 | Current package graph, dependency-cruiser, exact baseline, локальна команда й CI | Реалізовано локально; remote required checks ще немає |
 | 2 | Пілот version restore: feature spec, real WS clients, reconnect, persistence seam | Реалізовано й перевірено; production durability не доведено |
 | 3 | Виділення schema та renderer-independent application capabilities | Schema `0372472`; shared apply `a7d23c4` — [[module-build-application-edits]]. Інші capabilities Editor ще в app |
-| 4 | Edit/agent/import/render flows, server auth, інші NFR та migrations | Наступні зрізи |
+| 4 | Edit/agent/import/render flows, server auth, інші NFR та migrations | Safe batches і HTTP/new WS admission реалізовано; active WS, інші flows/NFR/migrations лишаються |
 | 5 | Відтворюваний WASM/DB release, backups, remote required checks | Окрема operational перевірка |
 
 ## Обмеження, які обов'язково враховуємо
@@ -110,5 +111,7 @@ Model без canvas/DOM; чиста копія: 361 тест + 2 PG і type/arch
 UI/agent/layout/boolean/undo/save пройшов. 2 exceptions без змін. Тоді failed batches могли лишати зміни без undo.
 2026-10-13: [[module-build-safe-batches]] (`9efd444`) після wiki-плану `0887d62` закрив цей model-batch дефект:
 чиста копія — 391 тест + 2 PG, type/arch/docs; browser rejected/partial/observer error + undo пройшов.
-5 features, ті самі 2 exceptions. Whole-step/AI atomicity не обіцяється. Наступний запропонований зріз —
-реальні session/HTTP/WS isolation. Offline/NFR — [[waiting]]; весь roadmap не закрито.
+5 features, ті самі 2 exceptions. Whole-step/AI atomicity не обіцяється.
+2026-10-13: [[module-build-access-boundary]] (`d8290d4`), wiki-план `54f22ab`: fresh DB sessions,
+chat/file isolation, Origin/UUID guards. Чиста копія — 393 + 15 access + 2 persistence PG; browser пройшов.
+6 features, ті самі 2 exceptions. Далі — active WS revocation; offline/NFR — [[waiting]]. Roadmap не закрито.

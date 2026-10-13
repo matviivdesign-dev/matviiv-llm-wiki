@@ -1422,3 +1422,9 @@ Sync без durable save відтворено тестом, не виправл�
 Дозвіл «працюй далі», контракт `MB-ACCESS-001` і scope — `raw/notes/2026-10-13-module-build-access-boundary.md`; [[module-build-access-boundary]].
 Оновлено архітектурний план, хаб, [[me]], [[index]], журнал; [[waiting]] переглянуто, нових продуктових рішень не прийнято. Це продовження чинного підходу; нових тем немає.
 Результатів ще немає; чинна session на HTTP/WS admission не означає миттєве закриття вже відкритих subscriptions.
+
+## [2026-10-13] ingest | module.build: HTTP/WS access реалізовано
+
+Джерело `raw/projects/penpot-ai/2026-10-13-access-boundary-implementation.md`, code `d8290d4`, wiki-план `54f22ab` до коду. Чиста копія: 393 + 15 access + 2 persistence PG, type/arch/docs; окремий browser пройшов.
+Оновлено [[module-build-access-boundary]], архітектурний план, safe-batches next, хаби, [[me]], [[index]], журнал. [[waiting]] уточнює cache/admission проти active WS revocation; offline/NFR без змін. Нових тем чи міжпроєктних рішень немає.
+CI-команда додана, remote enforcement/push/deploy не виконувались. Старий застосунок і користувацька БД не зачіпались; паралельні Sitemap-зміни збережено.

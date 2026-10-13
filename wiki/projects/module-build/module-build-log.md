@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-10-13
 sources:
+  - raw/projects/penpot-ai/2026-10-13-access-boundary-implementation.md
   - raw/notes/2026-10-13-module-build-access-boundary.md
   - raw/projects/penpot-ai/2026-10-13-safe-batches-implementation.md
   - raw/notes/2026-10-13-module-build-safe-batches.md
@@ -70,6 +71,14 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-13] HTTP/WS access — реалізовано й перевірено
+
+Wiki-план `54f22ab` до коду; результат `d8290d4`, [[module-build-access-boundary]]. Fresh sessions,
+chat/file isolation, Origin/ID guards/no-store; чиста копія — 393 + 15 access + 2 persistence PG і type/arch/docs.
+Окремий browser пройшов. 6 features, 2 exceptions; push/deploy не було, паралельні Sitemap-зміни збережено.
+Джерело `raw/projects/penpot-ai/2026-10-13-access-boundary-implementation.md`. Active WS revocation — окремо;
+[[waiting]] уточнює історичне твердження про 5-хвилинний кеш, offline/NFR рішення лишаються відкритими.
 
 ## [2026-10-13] HTTP/WS access — контракт до коду
 

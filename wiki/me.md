@@ -4,6 +4,7 @@ title: "Me"
 created: 2026-07-26
 updated: 2026-10-13
 sources:
+  - raw/projects/penpot-ai/2026-10-13-access-boundary-implementation.md
   - raw/notes/2026-10-13-module-build-access-boundary.md
   - raw/projects/penpot-ai/2026-10-13-safe-batches-implementation.md
   - raw/notes/2026-10-13-module-build-safe-batches.md
@@ -26,7 +27,8 @@ tags: []
 
 ## Зараз (2026-10-13)
 
-Наступний архітектурний зріз [[module-build-access-boundary]] у роботі: HTTP/WS access, контракт до коду.
+[[module-build-access-boundary]] реалізовано 2026-10-13 (`d8290d4`): HTTP/new WS session/file access;
+393 основні + 15 access + 2 persistence PG, browser і type/arch/docs. Далі — active WS revocation.
 
 Оновлення 2026-10-13: перший зріз [[module-build-executable-architecture]] реалізовано (`41dcce7`) —
 архітектурні перевірки, контекст AI й restore/reconnect-пілот. [[module-build-durable-save]] теж реалізовано
@@ -34,7 +36,7 @@ tags: []
 [[module-build-schema-separation]] реалізовано 2026-10-13 (`0372472`): model без canvas, 14 → 2 exceptions,
 361 тест + 2 PG; [[module-build-application-edits]] реалізовано (`a7d23c4`) після wiki-плану:
 375 тестів + 2 PG, browser UI/AI/undo і type/arch/docs. [[module-build-safe-batches]] теж реалізовано (`9efd444`):
-391 тест + 2 PG, browser; невалідні пакети без запису, undo після observer error. Далі запропоновано session/isolation.
+391 тест + 2 PG, browser; невалідні пакети без запису, undo після observer error.
 Рішення про спосіб розробки — [[2026-10-13-executable-architecture]].
 Паралельно в тому ж коді продуктова сесія закрила лінійки, напрямні, сітки й повернуту рамку групи — етап 2 (ніч
 2026-10-13) — і додала зміну пароля; дві сесії в одному каталозі — [[parallel-claude-sessions]].

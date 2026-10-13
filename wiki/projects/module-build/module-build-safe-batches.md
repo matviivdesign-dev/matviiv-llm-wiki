@@ -5,6 +5,7 @@ created: 2026-10-13
 updated: 2026-10-13
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-10-13-access-boundary-implementation.md
   - raw/projects/penpot-ai/2026-10-13-safe-batches-implementation.md
   - raw/notes/2026-10-13-module-build-safe-batches.md
 tags: [architecture, testing]
@@ -40,8 +41,9 @@ tags: [architecture, testing]
 
 ## Наступний зріз
 
-Реальні session/HTTP/WS permissions та ізоляція файлів/команд із негативними тестами; спершу окремий
-wiki-контракт. Це пропозиція наступного кроку, не твердження про вже реалізовану авторизацію.
+Реалізовано 2026-10-13: [[module-build-access-boundary]] (`d8290d4`) після wiki-плану `54f22ab` —
+real HTTP/new WS admission, fresh sessions і chat/file access; 15 інтеграційних перевірок.
+Відкликання вже відкритих WS subscriptions лишається наступним окремим зрізом.
 
 ## Межі
 
