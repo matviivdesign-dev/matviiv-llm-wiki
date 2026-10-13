@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-10-13
 sources:
+  - raw/notes/2026-10-13-module-build-local-drafts.md
   - raw/projects/penpot-ai/2026-10-13-active-access-reproduction.md
   - raw/notes/2026-10-13-module-build-active-access.md
   - raw/projects/penpot-ai/2026-10-13-access-boundary-implementation.md
@@ -73,6 +74,12 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-13] Локальні чернетки — погоджено до коду
+
+«Можемо зробити як у фігмі»; `raw/notes/2026-10-13-module-build-local-drafts.md`.
+[[module-build-active-access]]: IndexedDB замість RAM-only, user/file isolation, offline окремо від revoke.
+Production implementation ще не завершено; Figma active-revocation internals не стверджуються.
 
 ## [2026-10-13] Active WS access — негативні перевірки відтворені
 

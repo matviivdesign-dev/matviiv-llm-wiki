@@ -1438,3 +1438,8 @@ CI-команда додана, remote enforcement/push/deploy не викону
 
 Джерело `raw/projects/penpot-ai/2026-10-13-active-access-reproduction.md` і reproduction patch. Isolated `d8290d4`: 6 нових failures / 15 попередніх passed; write/save/read після revocation.
 Оновлено [[module-build-active-access]], хаб/журнал, [[me]], [[index]]. [[waiting]]: UI policy ще без відповіді; production fix не робився, одноразова БД видалена. Нових міжпроєктних рішень чи тем немає.
+
+## [2026-10-13] capture | module.build: локальні чернетки як у Figma
+
+Джерело `raw/notes/2026-10-13-module-build-local-drafts.md`: погоджено IndexedDB-чернетки замість RAM-only, offline окремо від revoke; [[module-build-active-access]].
+Оновлено канонічний контракт, архітектурний план, хаб/журнал, [[me]], [[index]], [[waiting]]. Нових міжпроєктних рішень чи тем немає; реалізація ще не заявлена.

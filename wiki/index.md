@@ -65,7 +65,7 @@ _Порожньо._
 
 ### module.build
 
-- [[module-build-active-access]] — контракт; 6 active WS failures відтворено, production fix чекає UI policy незбережених змін
+- [[module-build-active-access]] — 6 active WS failures; погоджено локальні чернетки як у Figma, реалізація починається
 - [[module-build-access-boundary]] — реалізовано: fresh sessions, HTTP/WS admission, file/chat isolation; 15 real access tests і межі
 - [[module-build-safe-batches]] — реалізовано: невалідний пакет без запису, надійне undo; 391 тест + 2 PG і browser; межі атомарності
 - [[module-build-application-edits]] — спільний UI/AI apply без renderer; frozen поведінка й undo; failed batches посилено окремим зрізом

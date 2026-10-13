@@ -5,6 +5,7 @@ created: 2026-10-03
 updated: 2026-10-13
 status: active
 sources:
+  - raw/notes/2026-10-13-module-build-local-drafts.md
   - raw/projects/penpot-ai/2026-10-13-active-access-reproduction.md
   - raw/notes/2026-10-13-module-build-active-access.md
   - raw/projects/penpot-ai/2026-10-13-access-boundary-implementation.md
@@ -97,7 +98,7 @@ tags: []
 # module.build
 
 Підготовка 2026-10-13: [[module-build-active-access]] — контракт і 6 active WS failures відтворено;
-production fix ще не зроблено, UI policy у [[waiting]].
+production fix ще не зроблено; локальні чернетки замість RAM-only погоджено 2026-10-13, реалізація починається.
 
 Реалізовано 2026-10-13: [[module-build-access-boundary]] (`d8290d4`) — HTTP/new WS session/file access;
 393 основні + 15 access + 2 persistence PG, browser і type/arch/docs пройдені. Active WS revocation — далі.

@@ -4,6 +4,7 @@ title: "Чекає на Богдана"
 created: 2026-10-12
 updated: 2026-10-13
 sources:
+  - raw/notes/2026-10-13-module-build-local-drafts.md
   - raw/notes/2026-10-13-module-build-active-access.md
   - raw/projects/penpot-ai/2026-10-13-access-boundary-implementation.md
 tags: []
@@ -80,9 +81,9 @@ ingest: що вирішено — закреслюється з датою й л
   пароль у меню акаунта на дашборді (`b0e5476`, `af7071f`). Уточнення 2026-10-13: після [[module-build-access-boundary]]
   (`d8290d4`) protected HTTP/new WS admission перевіряє DB session без очікування 5-хвилинного кешу.
   Уже відкриті WS subscriptions не відкликаються миттєво; 5 хвилин не є їх гарантованим timeout.
-  Наступний зріз [[module-build-active-access]] розпочато за «Бери дальше в роботу». Погодити UI policy:
-  після revoke зупиняти sync/edit, залишати незбережені зміни тільки в пам'яті вкладки, без auto-discard,
-  auto-export чи auto-replay після повторного входу? Питання поставлено 2026-10-13, відповіді ще немає.
+  ~~UI policy active access чекала погодження.~~ Вирішено 2026-10-13: «Можемо зробити як у фігмі» —
+  локальна IndexedDB-чернетка замість RAM-only, offline окремо від revoke, recovery після перевірки прав;
+  [[module-build-active-access]]. Це ще не рішення щодо конфліктів offline edits із version restore.
 - 2026-10-13 — Лінійки, напрямні, сітки: увімкнути ⇧R, витягти напрямну з лінійки на дошку, подивитись розділ GUIDES
   (рядки, «+» із сітками) і піксельну сітку від 800 % (⇧'). Рішення до підтвердження: лінійки за замовчуванням
   вимкнені (у макетах їх немає; Penpot вмикає) — лишати так?; напрямні видно й без лінійок (свій перемикач ⌘'), бо
