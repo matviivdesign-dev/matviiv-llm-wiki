@@ -36,6 +36,7 @@ sources:
   - raw/projects/penpot-ai/2026-10-13-pen3d-port.md
   - raw/projects/penpot-ai/2026-10-13-animate-port.md
   - raw/projects/penpot-ai/2026-10-13-slides-figma-port.md
+  - raw/projects/penpot-ai/2026-10-13-libraries-port.md
 tags: []
 ---
 # module.build — журнал
@@ -43,6 +44,16 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-13] ранок: Fonts, Icon Library і Ref Library — три бібліотеки дашборду
+
+За планом (решта пункту 7). Fonts (`1ac760c`): шрифти команди з TTF / OTF / WOFF, прочитані у браузері (`fontFile.ts`),
+ассетами на сервері (`team_fonts`), у рушій як `custom-<familyId>`, у пікері як «team font», категорія виміряна;
+`fonts.mjs` 20. Icon Library (`af10917`): іконки у вкладених наборах, маски для одноколірних, обране, кошик з Undo, теки
+SVG як набори, open-source набори з Iconify через npm і сітка, що малює лише біля виду; `icons.mjs` 34. Ref Library
+(`7041753`): masonry-стіна з теками, тегами, палітрою, lightbox, кошиком; браузер міряє картинки до завантаження;
+`refs.mjs` 31. Пастки: клас `status` канвасу, ширина сітки до появи списку, відсутній `.field` і глобальний `.chip`
+(`009a574`). Джерело `raw/projects/penpot-ai/2026-10-13-libraries-port.md`. Пункт 7 закрито; далі — тести модулів (8).
 
 ## [2026-10-13] ніч: Slides і вставка з Figma — вкладка слайдів, читач буфера Figma, плагін, Figma link у мості
 

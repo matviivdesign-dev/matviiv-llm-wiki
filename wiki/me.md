@@ -26,8 +26,8 @@ TBD — немає жодного джерела у `raw/journal`, `raw/notes`, 
 
 - [[module-build]] — дизайн-редактор з Claude-чатом як у Pencil для команди ~10 дизайнерів. Старий на Penpot
   (`~/module.build`, з 2026-10-03, не змінюється з 2026-10-11) і новий власний (`~/module.build-next`, з 2026-10-11,
-  етапи 0–1 зроблено, 2–3 майже, 4 триває: дошка, Sitemap, Nodes, 3D, Animate, Slides і вставка з Figma є на 2026-10-13, далі Fonts та Icon / Ref
-  Library). Огляд — [[2026-10-12-module-build-overview]].
+  етапи 0–1 зроблено, 2–3 майже, 4 майже: усі модулі є на 2026-10-13 — дошка, Sitemap, Nodes, 3D, Animate, Slides, Figma, Fonts, Icon / Ref Library;
+  лишились тести модулів). Огляд — [[2026-10-12-module-build-overview]].
 - [[matviiv-video]] — відеохостинг замість Vimeo + програма запису [[matviiv-recorder]]; прод на Vercel з 2026-09-29,
   дизайн v5 з 2026-10-01; лишились DNS/CORS, прод-гілка Vercel (стан на 2026-10-01, з тих пір без ingest).
 - [[matviiv-design]] — особистий сайт; у розробці, з 2026-09-12 конвеєр SEO-статей ([[seo-content-pipeline]])

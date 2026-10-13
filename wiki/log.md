@@ -1246,3 +1246,10 @@ Library), [[waiting]] (перевірити Figma на машині Богдан
 [[2026-10-13-raspberry-3d-for-module-build]] (три нові розділи), [[waiting]] (запропонований порядок імпорт → світло/пост →
 Meshy → моделювання; рішення немає), [[module-build-3d-research]] (ціни Meshy з прайсу API), `index.md`. `me.md` без змін.
 
+
+## [2026-10-13] ingest | module.build-next: Fonts, Icon Library і Ref Library — три бібліотеки дашборду
+
+За планом після «Роби все». Джерело `raw/projects/penpot-ai/2026-10-13-libraries-port.md`; оновлено [[module-build-next]]
+(стан, таблиця e2e, числа, «чого немає»), [[module-build-rewrite-plan]] (етап 4: пункт 7 [x]), [[module-build-log]], хаб
+[[module-build]] (коміти `1ac760c`, `af10917`, `7041753`, `009a574`; наступний крок — тести модулів), [[waiting]] (ролі в
+бібліотеках, перевірити на машині Богдана), `me.md` (рядок проєкту).
