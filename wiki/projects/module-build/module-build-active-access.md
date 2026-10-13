@@ -1,16 +1,17 @@
 ---
 type: project
-title: "module.build-next — відкликання активного доступу"
+title: "module.build-next — активний доступ і локальні чернетки"
 created: 2026-10-13
 updated: 2026-10-13
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-10-13-local-drafts-implementation.md
   - raw/notes/2026-10-13-module-build-local-drafts.md
   - raw/projects/penpot-ai/2026-10-13-active-access-reproduction.md
   - raw/notes/2026-10-13-module-build-active-access.md
 tags: [architecture, security, testing]
 ---
-# module.build-next — відкликання активного доступу
+# module.build-next — активний доступ і локальні чернетки
 
 Наступний зріз [[module-build-executable-architecture]] після [[module-build-access-boundary]], хаб [[module-build]].
 Богдан: «Бери дальше в роботу»; baseline `d8290d4`. Джерело — `raw/notes/2026-10-13-module-build-active-access.md`.
@@ -32,17 +33,38 @@ tags: [architecture, security, testing]
 Джерело рішення й AC — `raw/notes/2026-10-13-module-build-local-drafts.md`. Figma-документація
 підтверджує offline IndexedDB, але не точний алгоритм active revocation. Наш контракт не видаємо за їхню реалізацію.
 
-## Стан (2026-10-13)
+## Історична діагностика (2026-10-13, до реалізації)
 
 Контракт до тестів: wiki `ebf2556`. На isolated copy `d8290d4`: **6 нових негативних tests падають**,
 попередні 15 admission tests проходять. Cookie/raw після session revoke/expiry/membership removal
 ще записують у live document і DB, отримують saved receipt та нову private update від peer.
 Деталі й patch: `raw/projects/penpot-ai/2026-10-13-active-access-reproduction.md`.
 
-На момент погодження production code ще не змінено. UI policy погоджено; далі — server/client guard,
-idle/DB-failure/multiplexed checks, browser local recovery і clean-commit regression.
+## Реалізовано (2026-10-13)
+
+Code `970ccd5`, wiki-план `0317dd5` до коду. Докази — `raw/projects/penpot-ai/2026-10-13-local-drafts-implementation.md`.
+
+- Server перевіряє pinned session/user/file перед incoming messages/save; idle polling теж забирає підписку.
+  Помилка/timeout — fail-closed, late success не повертає доступ; інший дозволений document лишається живим.
+- IndexedDB journal за user/file; окремі update records і атомарна compaction не затирають записи іншої вкладки.
+  Local saved — після IDB commit, server saved — після receipt. Quota failure видима, є retry.
+- Loaded editor працює без мережі; явна відмова закриває редагування/viewer, від'єднує sync і скасовує agent run.
+  Чернетка лишається. Recovery після явної дії, перевірки початкового акаунта й актуальних прав; reconnect pin
+  не дозволяє відправити чернетку Alice з cookie Bob. Додано українські повідомлення.
+- Чиста копія exact commit: **403 тести / 45 файлів + 23 access PG + 2 persistence PG**; type/arch/docs і
+  browser suite пройшли. Browser: reload edits/deletes, дві вкладки, інший user, denial/expiry, quota/retry.
+  187 modules / 708 edges / 8 features; 2 exceptions без змін. Локально, без push/deploy.
+
+## Далі
+
+Offline edits проти version restore, pre/post-merge checkpoints і ширший offline startup — окремі кроки;
+продуктові рішення та NFR — [[waiting]].
 
 ## Межі
 
 Уже передані bytes не відкликаються; concurrent check+write і multi-process invalidation — не автоматична гарантія.
+Polling: 2 s між перевірками / 3 s deadline, не миттєвий чи погоджений SLO. UI guard не замінює server authorization.
+Journal зберігає також завантажений стан, не лише pending delta як у Figma; не backup і не кеш assets/fonts.
+Cold startup потребує HTTP для перевірки identity/access; browser eviction/clear/quota або закриття до IDB commit
+можуть втратити чернетку. Немає encryption/retention guarantee, cross-device recovery чи undo після reload.
 Offline restore conflicts, повний security audit, roles, public assets, production/NFR — окремо.

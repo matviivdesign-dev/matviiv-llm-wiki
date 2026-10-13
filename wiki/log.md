@@ -1443,3 +1443,9 @@ CI-команда додана, remote enforcement/push/deploy не викону
 
 Джерело `raw/notes/2026-10-13-module-build-local-drafts.md`: погоджено IndexedDB-чернетки замість RAM-only, offline окремо від revoke; [[module-build-active-access]].
 Оновлено канонічний контракт, архітектурний план, хаб/журнал, [[me]], [[index]], [[waiting]]. Нових міжпроєктних рішень чи тем немає; реалізація ще не заявлена.
+
+## [2026-10-13] ingest | module.build: local drafts і active access реалізовано
+
+Джерело `raw/projects/penpot-ai/2026-10-13-local-drafts-implementation.md`, code `970ccd5`, wiki-план `0317dd5`. Чиста копія: 403 тести + 23 access + 2 persistence PG, browser/type/arch/docs.
+Оновлено [[module-build-active-access]], access/architecture pages, хаби/журнал, [[me]], [[index]]. [[waiting]] переглянуто: policy погоджено, offline/restore conflicts і NFR лишились; нових міжпроєктних рішень чи тем немає.
+Без push/deploy/live tests; паралельні Sitemap-зміни збережено. Пошук оновлюється лише для matviiv-wiki.

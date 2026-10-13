@@ -5,6 +5,7 @@ created: 2026-10-13
 updated: 2026-10-13
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-10-13-local-drafts-implementation.md
   - raw/notes/2026-10-13-module-build-active-access.md
   - raw/projects/penpot-ai/2026-10-13-access-boundary-implementation.md
   - raw/notes/2026-10-13-module-build-access-boundary.md
@@ -39,7 +40,8 @@ tags: [architecture, security, testing]
 ## Наступний зріз
 
 [[module-build-active-access]]: контракт MB-ACCESS-002 записано 2026-10-13 після «Бери дальше в роботу».
-Почато діагностику; поведінка незбережених локальних змін очікує погодження у [[waiting]].
+Погоджено IndexedDB-чернетки; active guards і recovery реалізовано 2026-10-13 у `970ccd5`.
+Межі й перевірки — [[module-build-active-access]]; конфлікти offline/restore лишаються у [[waiting]].
 
 ## Межі
 

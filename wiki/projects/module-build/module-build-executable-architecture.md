@@ -5,6 +5,7 @@ created: 2026-10-13
 updated: 2026-10-13
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-10-13-local-drafts-implementation.md
   - raw/notes/2026-10-13-module-build-local-drafts.md
   - raw/notes/2026-10-13-module-build-active-access.md
   - raw/projects/penpot-ai/2026-10-13-access-boundary-implementation.md
@@ -23,8 +24,8 @@ tags: [architecture, testing]
 ---
 # module.build-next — виконувана архітектура
 
-Підготовка 2026-10-13: [[module-build-active-access]], MB-ACCESS-002 + MB-OFFLINE-001;
-локальні чернетки й розділення offline/revoke погоджено, код ще не заявлено готовим.
+Реалізовано 2026-10-13: [[module-build-active-access]], MB-ACCESS-002 + MB-OFFLINE-001 (`970ccd5`);
+active guards і локальні чернетки, перевірено на чистій копії. Повна offline/Figma parity не заявлена.
 
 Реалізовано 2026-10-13: [[module-build-access-boundary]] (`d8290d4`) — HTTP/new WS session/file access;
 393 основні + 15 access + 2 persistence PG тести, type/arch/docs і окремий browser пройдені.
@@ -120,3 +121,8 @@ UI/agent/layout/boolean/undo/save пройшов. 2 exceptions без змін. 
 2026-10-13: [[module-build-access-boundary]] (`d8290d4`), wiki-план `54f22ab`: fresh DB sessions,
 chat/file isolation, Origin/UUID guards. Чиста копія — 393 + 15 access + 2 persistence PG; browser пройшов.
 6 features, ті самі 2 exceptions. Далі — active WS revocation; offline/NFR — [[waiting]]. Roadmap не закрито.
+
+2026-10-13: [[module-build-active-access]] (`970ccd5`), wiki-план `0317dd5`: current active access, idle guards,
+user/file IndexedDB journal, explicit recovery, окремий local/server saved. Чиста копія — 403 тести,
+23 access + 2 persistence PG; browser/type/arch/docs пройшли. 8 features, ті самі 2 exceptions. Offline/restore conflicts,
+cold startup, production/NFR і ширший security audit залишаються поза цим зрізом.

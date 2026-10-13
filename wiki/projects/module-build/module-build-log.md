@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-10-13
 sources:
+  - raw/projects/penpot-ai/2026-10-13-local-drafts-implementation.md
   - raw/notes/2026-10-13-module-build-local-drafts.md
   - raw/projects/penpot-ai/2026-10-13-active-access-reproduction.md
   - raw/notes/2026-10-13-module-build-active-access.md
@@ -74,6 +75,13 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-13] Локальні чернетки й active access — реалізовано
+
+Code `970ccd5`, wiki-план `0317dd5`. Джерело `raw/projects/penpot-ai/2026-10-13-local-drafts-implementation.md`;
+[[module-build-active-access]]. Чиста копія: 403 тести + 23 access + 2 persistence PG, browser/type/arch/docs.
+Чернетки, reload/delete/two-tab recovery, quota/retry, active revoke й account pin; не повний offline/Figma parity.
+Старий застосунок, user DB й паралельні Sitemap-зміни не зачеплено; push/deploy не було.
 
 ## [2026-10-13] Локальні чернетки — погоджено до коду
 

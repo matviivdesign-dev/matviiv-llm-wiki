@@ -4,6 +4,7 @@ title: "Me"
 created: 2026-07-26
 updated: 2026-10-13
 sources:
+  - raw/projects/penpot-ai/2026-10-13-local-drafts-implementation.md
   - raw/notes/2026-10-13-module-build-local-drafts.md
   - raw/projects/penpot-ai/2026-10-13-active-access-reproduction.md
   - raw/notes/2026-10-13-module-build-active-access.md
@@ -30,11 +31,11 @@ tags: []
 
 ## Зараз (2026-10-13)
 
-[[module-build-active-access]]: контракт і 6 відтворених active WS failures на isolated baseline;
-production fix ще не зроблено; 2026-10-13 погоджено локальні чернетки як у Figma, замість RAM-only.
+[[module-build-active-access]] реалізовано 2026-10-13 (`970ccd5`): active WS guards і локальні чернетки;
+чиста копія — 403 тести + 23 access + 2 persistence PG, browser/type/arch/docs. Не повна offline/Figma parity.
 
 [[module-build-access-boundary]] реалізовано 2026-10-13 (`d8290d4`): HTTP/new WS session/file access;
-393 основні + 15 access + 2 persistence PG, browser і type/arch/docs. Далі — active WS revocation.
+393 основні + 15 access + 2 persistence PG, browser і type/arch/docs. Наступний active-access зріз реалізовано вище.
 
 Оновлення 2026-10-13: перший зріз [[module-build-executable-architecture]] реалізовано (`41dcce7`) —
 архітектурні перевірки, контекст AI й restore/reconnect-пілот. [[module-build-durable-save]] теж реалізовано
