@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-10-13
 sources:
+  - raw/notes/2026-10-13-module-build-workload-measurements.md
   - raw/projects/penpot-ai/2026-10-13-restore-ordering-implementation.md
   - raw/notes/2026-10-13-module-build-restore-ordering.md
   - raw/projects/penpot-ai/2026-10-13-merge-checkpoints-implementation.md
@@ -81,6 +82,12 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-13] Workload measurements — план до коду
+
+«Далі»: MB-WORKLOAD-001, deterministic synthetic fixtures, real isolated WS, correctness поруч із timings;
+[[module-build-executable-architecture]]. Джерело `raw/notes/2026-10-13-module-build-workload-measurements.md`.
+Без production resource limits, live DB/приватних samples; workloads не є погодженими SLO.
 
 ## [2026-10-13] Backup + restore ordering — реалізовано
 

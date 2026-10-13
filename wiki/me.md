@@ -4,6 +4,7 @@ title: "Me"
 created: 2026-07-26
 updated: 2026-10-13
 sources:
+  - raw/notes/2026-10-13-module-build-workload-measurements.md
   - raw/projects/penpot-ai/2026-10-13-restore-ordering-implementation.md
   - raw/notes/2026-10-13-module-build-restore-ordering.md
   - raw/projects/penpot-ai/2026-10-13-merge-checkpoints-implementation.md
@@ -36,6 +37,9 @@ tags: []
 питання до wiki — [[questions]]; збережені відповіді — `answers/`.
 
 ## Зараз (2026-10-13)
+
+У роботі MB-WORKLOAD-001: вимірювання великих синтетичних документів/одночасних WS-клієнтів;
+[[module-build-executable-architecture]]. План записано до коду; продуктові SLO/limits не вигадуються.
 
 Реалізовано MB-RESTORE-003 (`aa5a522`): backup+restore в одній per-file черзі, повторний доступ після
 очікування; [[module-build-executable-architecture]]. Чиста копія: 426 тестів + 34 PG, browser/type/arch/docs.

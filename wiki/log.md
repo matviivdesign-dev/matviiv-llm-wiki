@@ -1482,3 +1482,8 @@ CI-команда додана, remote enforcement/push/deploy не викону
 Джерело `raw/projects/penpot-ai/2026-10-13-restore-ordering-implementation.md`, code `aa5a522`, wiki-план `bb5e15a`. Чиста копія: 426 тестів + 31 access/History + 3 persistence PG, browser/type/arch/docs; стара гонка відтворена.
 Оновлено [[module-build-executable-architecture]], active-access, хаби/журнал, [[me]], [[index]], [[waiting]]. Conflict policy/NFR відкриті; далі вимірювання workload. Переглянуто decisions/themes: нових міжпроєктних рішень чи патернів немає.
 Без push/deploy/live tests; чужі зміни збережено, старі raw незмінні. Пошук оновлюється лише для matviiv-wiki.
+
+## [2026-10-13] capture | module.build: workload measurements до коду
+
+Джерело `raw/notes/2026-10-13-module-build-workload-measurements.md`: MB-WORKLOAD-001 після «Далі», [[module-build-executable-architecture]].
+Оновлено [[me]], [[index]], журнал; [[waiting]] переглянуто: workload/SLO й conflict policy відкриті. Decisions/themes без нових міжпроєктних рішень чи патернів.

@@ -5,6 +5,7 @@ created: 2026-10-13
 updated: 2026-10-13
 status: active
 sources:
+  - raw/notes/2026-10-13-module-build-workload-measurements.md
   - raw/projects/penpot-ai/2026-10-13-restore-ordering-implementation.md
   - raw/notes/2026-10-13-module-build-restore-ordering.md
   - raw/projects/penpot-ai/2026-10-13-merge-checkpoints-implementation.md
@@ -29,6 +30,10 @@ sources:
 tags: [architecture, testing]
 ---
 # module.build-next — виконувана архітектура
+
+У роботі 2026-10-13: MB-WORKLOAD-001 — відтворювані synthetic WS workloads 1k/10k фігур, 2/8 клієнтів,
+restore/reconnect/save correctness і вимірювання. План до коду: `raw/notes/2026-10-13-module-build-workload-measurements.md`.
+Це локальний стенд з memory storage/auth fixtures, не PostgreSQL/WAN/SLO доказ чи нові production limits.
 
 Реалізовано 2026-10-13: MB-RESTORE-003 (`aa5a522`), wiki-план `bb5e15a` до коду — одна per-file черга
 для backup, restore та спроби збереження, з повторною перевіркою доступу. Чиста копія: 426 тестів +
