@@ -1291,3 +1291,9 @@ Meshy → моделювання; рішення немає), [[module-build-3d-
 
 Слова Богдана зі скриншотом записано у `raw/projects/penpot-ai/2026-10-13-drag-out-of-board-bug.md`; причина й виправлення там само. Оновлено [[module-build-next]]
 (пастка, рядок e2e, числа), [[module-build-log]], хаб [[module-build]] (коміт `27de72e`), [[waiting]] (перевірити на своїй машині).
+
+## [2026-10-13] ingest | module.build-next: Variables з режимами — пункт 2 етапу 5
+
+За планом після бібліотек і виправлення перетягування. Джерело `raw/projects/penpot-ai/2026-10-13-variables-port.md`; оновлено [[module-build-next]] (стан, числа,
+рядок e2e, «чого немає»), [[module-build-rewrite-plan]] (пункт 2 закрито), [[module-build-log]], хаб [[module-build]]
+(коміт `02dd59f`, наступний крок — стилі й панель ассетів), [[waiting]] (перевірити Variables), `me.md`.
