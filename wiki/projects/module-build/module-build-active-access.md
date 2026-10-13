@@ -5,6 +5,7 @@ created: 2026-10-13
 updated: 2026-10-13
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-10-13-active-access-reproduction.md
   - raw/notes/2026-10-13-module-build-active-access.md
 tags: [architecture, security, testing]
 ---
@@ -23,9 +24,13 @@ tags: [architecture, security, testing]
 
 ## Стан (2026-10-13)
 
-Підготовка й isolated reproduction; production code ще не змінено. UI policy очікує погодження у [[waiting]].
-До реалізації — негативні тести cookie/raw, session revoke/expiry, membership, write/save та idle reads.
-Після — valid peer/multiplexed/browser regression і чиста копія коміту.
+Контракт до тестів: wiki `ebf2556`. На isolated copy `d8290d4`: **6 нових негативних tests падають**,
+попередні 15 admission tests проходять. Cookie/raw після session revoke/expiry/membership removal
+ще записують у live document і DB, отримують saved receipt та нову private update від peer.
+Деталі й patch: `raw/projects/penpot-ai/2026-10-13-active-access-reproduction.md`.
+
+Production code не змінено. До enforcement потрібне погодження UI policy у [[waiting]]. Далі —
+server/client guard, idle/DB-failure/multiplexed checks, browser unsaved-state і clean-commit regression.
 
 ## Межі
 

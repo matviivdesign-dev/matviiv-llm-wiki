@@ -4,6 +4,7 @@ title: "Me"
 created: 2026-07-26
 updated: 2026-10-13
 sources:
+  - raw/projects/penpot-ai/2026-10-13-active-access-reproduction.md
   - raw/notes/2026-10-13-module-build-active-access.md
   - raw/projects/penpot-ai/2026-10-13-access-boundary-implementation.md
   - raw/notes/2026-10-13-module-build-access-boundary.md
@@ -28,7 +29,8 @@ tags: []
 
 ## Зараз (2026-10-13)
 
-Почато [[module-build-active-access]]: контракт active WS revocation і діагностика; UI policy чекає погодження.
+[[module-build-active-access]]: контракт і 6 відтворених active WS failures на isolated baseline;
+production fix ще не зроблено, UI policy незбережених змін чекає погодження.
 
 [[module-build-access-boundary]] реалізовано 2026-10-13 (`d8290d4`): HTTP/new WS session/file access;
 393 основні + 15 access + 2 persistence PG, browser і type/arch/docs. Далі — active WS revocation.

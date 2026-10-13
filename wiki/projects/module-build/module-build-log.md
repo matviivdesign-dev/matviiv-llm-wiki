@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-10-13
 sources:
+  - raw/projects/penpot-ai/2026-10-13-active-access-reproduction.md
   - raw/notes/2026-10-13-module-build-active-access.md
   - raw/projects/penpot-ai/2026-10-13-access-boundary-implementation.md
   - raw/notes/2026-10-13-module-build-access-boundary.md
@@ -72,6 +73,13 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-13] Active WS access — негативні перевірки відтворені
+
+Після wiki-контракту `ebf2556` isolated baseline `d8290d4`: 6 ACTIVE-PROBE failures / 15 попередніх passed.
+Cookie/raw після session revoke/expiry/membership removal ще пишуть, зберігають і читають peer updates.
+Джерело й patch: `raw/projects/penpot-ai/2026-10-13-active-access-reproduction.md`, [[module-build-active-access]].
+Production code не змінено; UI policy незбережених правок очікує відповіді у [[waiting]].
 
 ## [2026-10-13] Active WS access — контракт і діагностика
 

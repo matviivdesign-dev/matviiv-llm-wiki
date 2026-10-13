@@ -1,0 +1,47 @@
+diff --git a/packages/server/test/access.postgres.test.ts b/packages/server/test/access.postgres.test.ts
+index 27e48fd..ce4131f 100644
+--- a/packages/server/test/access.postgres.test.ts
++++ b/packages/server/test/access.postgres.test.ts
+@@ -22,6 +22,42 @@ type Identity = { id: string; cookie: string; token: string };
+ let signupClient = 0;
+ const eventually = (fn: () => void | Promise<void>) => vi.waitFor(fn, { timeout: 5000, interval: 20 });
+ 
++// Proposed active-connection invariants: expected to fail on the admission-only
++// baseline. Kept in this isolated diagnostic checkout, not the production tree.
++for (const transport of ["cookie", "raw"] as const) for (const loss of ["revoked", "expired", "membership"] as const) {
++  test(`ACTIVE-PROBE ${transport}/${loss}: an already-open document loses write/save/read access`, async () => {
++    const who = await signup();
++    await sql`insert into team_members(team_id,user_id) values (${teamA},${who.id})`;
++    const file = await createFile(alice, projectA);
++    const subject = connect(file, transport === "cookie" ? { cookie: who.cookie, origin: ORIGIN } : { who });
++    const peer = connect(file, { who: alice });
++    let closed = false;
++    subject.provider.on("close", () => { closed = true; });
++    await eventually(() => { expect(subject.provider.isSynced).toBe(true); expect(peer.provider.isSynced).toBe(true); });
++    const id = [...peer.doc.getMap<Y.Map<unknown>>("nodes").keys()][0]!;
++    const original = peer.doc.getMap<Y.Map<unknown>>("nodes").get(id)!.get("name");
++    if (loss === "revoked") await sql`delete from session where user_id=${who.id}`;
++    else if (loss === "expired") await sql`update session set expires_at=now()-interval '1 minute' where user_id=${who.id}`;
++    else await sql`delete from team_members where team_id=${teamA} and user_id=${who.id}`;
++    // Positive control: the existing HTTP boundary observes the DB change.
++    expect((await request(`/files/${file}`, who)).status).toBe(loss === "membership" ? 404 : 401);
++    subject.doc.getMap<Y.Map<unknown>>("nodes").get(id)!.set("name", "forbidden-after-revocation");
++    subject.provider.sendStateless(JSON.stringify({ type: "save-document", protocol: 1, requestId: "active-probe" }));
++    await eventually(() => expect(closed || subject.replies.some(r => r.type === "document-save")).toBe(true));
++    const rows = await sql`select state from documents where file_id=${file}`;
++    const persisted = new Y.Doc(); Y.applyUpdateV2(persisted, rows[0]!.state);
++    const persistedName = persisted.getMap<Y.Map<unknown>>("nodes").get(id)!.get("name"); persisted.destroy();
++    const liveName = peer.doc.getMap<Y.Map<unknown>>("nodes").get(id)!.get("name");
++    peer.doc.getMap<Y.Map<unknown>>("nodes").get(id)!.set("privateAfterRevoke", "must not be delivered");
++    await eventually(() => expect(closed || subject.doc.getMap<Y.Map<unknown>>("nodes").get(id)!.has("privateAfterRevoke")).toBe(true));
++    expect({
++      peerName: liveName, persistedName,
++      savedByRevoked: subject.replies.some(r => r.type === "document-save" && r.status === "saved"),
++      receivedPrivateUpdate: subject.doc.getMap<Y.Map<unknown>>("nodes").get(id)!.has("privateAfterRevoke"),
++    }).toEqual({ peerName: original, persistedName: original, savedByRevoked: false, receivedPrivateUpdate: false });
++  });
++}
++
+ function ownedDatabase() {
+   const container = process.env.MB_TEST_DB_CONTAINER ?? "", run = process.env.MB_TEST_DB_RUN ?? "";
+   if (!/^[a-f0-9]{64}$/.test(container) || !run) throw new Error("Use npm run test:access:postgres (owned DB required)");
