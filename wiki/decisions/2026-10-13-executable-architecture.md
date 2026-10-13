@@ -5,6 +5,7 @@ created: 2026-10-13
 updated: 2026-10-13
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-10-13-executable-architecture-pilot.md
   - raw/notes/2026-10-13-module-build-executable-architecture.md
 tags: [architecture]
 ---
@@ -33,4 +34,7 @@ tags: [architecture]
 
 ## Як пішло
 
-2026-10-13: дозвіл отримано, план записано; результати реалізації будуть у [[module-build-executable-architecture]].
+2026-10-13: план записано до коду (`ce7d07d`); перша ітерація реалізована (`41dcce7`), 342 тести й локальні
+checks пройдені. Gate уже спіймав новий цикл у паралельній роботі; виняток для нього не додавали.
+Fault-injection підтвердив розрив між sync і durable save — проблему не вважаємо закритою.
+Докази й межі — [[module-build-executable-architecture]]; джерело `raw/projects/penpot-ai/2026-10-13-executable-architecture-pilot.md`.

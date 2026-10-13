@@ -5,6 +5,7 @@ created: 2026-10-13
 updated: 2026-10-13
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-10-13-executable-architecture-pilot.md
   - raw/notes/2026-10-13-module-build-executable-architecture.md
 tags: [architecture, testing]
 ---
@@ -35,10 +36,10 @@ static checks → runtime evidence → актуалізація моделі.
 
 ## Порядок реалізації
 
-| Крок | Обсяг | Стан на 2026-10-13 до реалізації |
+| Крок | Обсяг | Стан на 2026-10-13 після першої ітерації |
 |---|---|---|
-| 1 | Current package graph, dependency-cruiser, exact baseline, локальна команда й CI | В роботі |
-| 2 | Пілот version restore: feature spec, real WS clients, reconnect, persistence seam | Заплановано в цій ітерації |
+| 1 | Current package graph, dependency-cruiser, exact baseline, локальна команда й CI | Реалізовано локально; remote required checks ще немає |
+| 2 | Пілот version restore: feature spec, real WS clients, reconnect, persistence seam | Реалізовано й перевірено; production durability не доведено |
 | 3 | Виділення schema та renderer-independent application capabilities | Поступова міграція після пілота |
 | 4 | Edit/agent/import/render flows, server auth, інші NFR та migrations | Наступні зрізи |
 | 5 | Відтворюваний WASM/DB release, backups, remote required checks | Окрема operational перевірка |
@@ -68,5 +69,21 @@ static checks → runtime evidence → актуалізація моделі.
 
 ## Результат
 
-2026-10-13: план зафіксовано перед змінами коду. Початковий code HEAD `901465b`; робочі зміни guides/snapping
-належать іншій сесії. Runtime/CI результати цієї ітерації ще не отримано. Питання до власника — [[waiting]].
+2026-10-13: план закомічено в wiki (`ce7d07d`) **перед кодом**; перша ітерація — code commit `41dcce7`.
+Джерело результатів: `raw/projects/penpot-ai/2026-10-13-executable-architecture-pilot.md`.
+
+- 5 компонентів; 14 точних винятків із review date 2026-11-13; 2 явно описані локальні WASM-artifact imports.
+- `arch:check`, generated docs з drift-check, context pack із ревізією й hash, правила роботи в `AGENTS.md`.
+- Пілот `MB-RESTORE-001`: 6 AC, 5 transport/helper tests; ще 7 regression tests самої архітектурної перевірки.
+- Чиста ізольована копія без БД/WASM: **337 тестів**, typecheck, arch/doc checks пройдені.
+  Спільне дерево після паралельного `f97be79`: **342 тести**, ті самі checks пройдені; 162 модулі / 646 edges.
+- Новий цикл GuidesSection↔Properties був спійманий і зник у паралельних змінах без нового винятку.
+- CI workflow додано, але remote CI / required checks не запускались і не налаштовані. Push/deploy не було.
+
+Відтворений ризик: store може впасти, хоча peers уже бачать restore і helper повертає результат.
+Потрібен окремий durable-save/retry/recovery contract; `RESTORE-AC6` наразі **документує проблему**, не усуває її.
+Postgres durability, справжню HTTP/session/tenant isolation і offline-конфлікти цей пілот не сертифікує.
+`npm audit` показує 18 advisories (6 high); remediation не входила до цього зрізу.
+
+Наступний технічний зріз — schema/application separation і контракт надійного збереження;
+продуктові рішення про offline writes та NFR — у [[waiting]]. Весь roadmap не оголошено виконаним.
