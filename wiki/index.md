@@ -65,6 +65,7 @@ _Порожньо._
 
 ### module.build
 
+- [[module-build-access-boundary]] — у роботі: чинна session, HTTP/WS admission, file/chat isolation; контракт і межі
 - [[module-build-safe-batches]] — реалізовано: невалідний пакет без запису, надійне undo; 391 тест + 2 PG і browser; межі атомарності
 - [[module-build-application-edits]] — спільний UI/AI apply без renderer; frozen поведінка й undo; failed batches посилено окремим зрізом
 - [[module-build-executable-architecture]] — dependency gate, контекст AI, restore/save, schema/application і safe batches; roadmap і межі

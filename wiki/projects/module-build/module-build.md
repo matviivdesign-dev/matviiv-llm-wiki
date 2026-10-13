@@ -5,6 +5,7 @@ created: 2026-10-03
 updated: 2026-10-13
 status: active
 sources:
+  - raw/notes/2026-10-13-module-build-access-boundary.md
   - raw/projects/penpot-ai/2026-10-13-safe-batches-implementation.md
   - raw/notes/2026-10-13-module-build-safe-batches.md
   - raw/projects/penpot-ai/2026-10-13-application-edits-implementation.md
@@ -91,6 +92,8 @@ sources:
 tags: []
 ---
 # module.build
+
+У роботі 2026-10-13: [[module-build-access-boundary]] — HTTP/WS session/file access, wiki-контракт до коду.
 
 Архітектурний зріз реалізовано 2026-10-13: [[module-build-safe-batches]] (`9efd444`) — невалідні model
 пакети без запису, надійне undo після observer errors; 391 тест + 2 PG, browser. Спільний UI/AI pipeline збережено.

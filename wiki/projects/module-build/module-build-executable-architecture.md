@@ -5,6 +5,7 @@ created: 2026-10-13
 updated: 2026-10-13
 status: active
 sources:
+  - raw/notes/2026-10-13-module-build-access-boundary.md
   - raw/projects/penpot-ai/2026-10-13-safe-batches-implementation.md
   - raw/notes/2026-10-13-module-build-safe-batches.md
   - raw/projects/penpot-ai/2026-10-13-application-edits-implementation.md
@@ -18,6 +19,9 @@ sources:
 tags: [architecture, testing]
 ---
 # module.build-next — виконувана архітектура
+
+У роботі 2026-10-13: [[module-build-access-boundary]] — чинні sessions і file access через HTTP/WS;
+контракт записано перед кодом, результати ще не заявлені.
 
 Реалізовано 2026-10-13: [[module-build-safe-batches]] (`9efd444`) — rejection-before-write й надійне undo.
 
