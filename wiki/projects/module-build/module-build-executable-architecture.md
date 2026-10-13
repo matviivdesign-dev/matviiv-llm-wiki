@@ -5,6 +5,7 @@ created: 2026-10-13
 updated: 2026-10-13
 status: active
 sources:
+  - raw/notes/2026-10-13-module-build-application-edits.md
   - raw/projects/penpot-ai/2026-10-13-schema-separation-implementation.md
   - raw/notes/2026-10-13-module-build-schema-separation.md
   - raw/projects/penpot-ai/2026-10-13-durable-save-implementation.md
@@ -44,7 +45,7 @@ static checks → runtime evidence → актуалізація моделі.
 |---|---|---|
 | 1 | Current package graph, dependency-cruiser, exact baseline, локальна команда й CI | Реалізовано локально; remote required checks ще немає |
 | 2 | Пілот version restore: feature spec, real WS clients, reconnect, persistence seam | Реалізовано й перевірено; production durability не доведено |
-| 3 | Виділення schema та renderer-independent application capabilities | Schema реалізовано в `0372472`; application capabilities — наступний зріз |
+| 3 | Виділення schema та renderer-independent application capabilities | Schema `0372472`; [[module-build-application-edits]] — контракт записано, реалізація в роботі |
 | 4 | Edit/agent/import/render flows, server auth, інші NFR та migrations | Наступні зрізи |
 | 5 | Відтворюваний WASM/DB release, backups, remote required checks | Окрема operational перевірка |
 

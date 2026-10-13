@@ -5,6 +5,7 @@ created: 2026-10-03
 updated: 2026-10-13
 status: active
 sources:
+  - raw/notes/2026-10-13-module-build-application-edits.md
   - raw/projects/penpot-ai/2026-10-13-schema-separation-implementation.md
   - raw/notes/2026-10-13-module-build-schema-separation.md
   - raw/projects/penpot-ai/2026-10-13-durable-save-implementation.md
@@ -87,6 +88,9 @@ sources:
 tags: []
 ---
 # module.build
+
+Архітектурний зріз у роботі: [[module-build-application-edits]] — єдиний edit pipeline UI/AI без renderer;
+контракт зафіксовано до коду, старт `0372472`.
 
 > З 2026-10-08 проєкт називається **module.build** (раніше penpot-ai). Богдан: «також перейменуй весь додаток на
 > module.build - це нова назва», «Назву всюди зміни». Репозиторій — приватний `matviivdesign-dev/module.build`,

@@ -1393,3 +1393,9 @@ Sync без durable save відтворено тестом, не виправл�
 
 Джерело `raw/projects/penpot-ai/2026-10-13-schema-separation-implementation.md`, code `0372472`; чиста копія: 361 тест + 2 PG, type/arch/docs checks. 14 → 2 exceptions, browser save/retry/reconnect пройшов.
 Оновлено [[module-build-schema-separation]], архітектурний план, durable-save next step, хаби, журнал, [[me]], [[index]]. [[waiting]] переглянуто: offline/NFR рішення лишились; нових тем чи міжпроєктних рішень немає.
+
+## [2026-10-13] capture | module.build: application edits до коду
+
+Дозвіл «далі роби», baseline і контракт — `raw/notes/2026-10-13-module-build-application-edits.md`.
+Створено [[module-build-application-edits]], оновлено архітектурний план, хаб, журнал, [[me]], [[index]].
+Це продовження чинного рішення; offline/NFR питання лишаються відкриті. Реалізація ще не заявлена.

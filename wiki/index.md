@@ -65,6 +65,7 @@ _Порожньо._
 
 ### module.build
 
+- [[module-build-application-edits]] — у роботі: спільний UI/AI edit pipeline без renderer, контракт і перевірки до коду
 - [[module-build-executable-architecture]] — dependency gate, контекст AI, restore, durable save й schema; далі application capabilities
 - [[module-build-durable-save]] — реалізовано: DB receipt, чесний saved-status, retry; 356 тестів + 2 PostgreSQL-тести й browser check
 - [[module-build-schema-separation]] — реалізовано: model без canvas, 14 → 2 exceptions; 361 тест + 2 PG, старі документи й API сумісні

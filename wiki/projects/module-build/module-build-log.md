@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-10-13
 sources:
+  - raw/notes/2026-10-13-module-build-application-edits.md
   - raw/projects/penpot-ai/2026-10-13-schema-separation-implementation.md
   - raw/notes/2026-10-13-module-build-schema-separation.md
   - raw/projects/penpot-ai/2026-10-13-durable-save-implementation.md
@@ -65,6 +66,12 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-13] application edits — контракт до коду
+
+Богдан: «далі роби». [[module-build-application-edits]]: винесення спільного Editor.step у headless application,
+незмінні UI/AI path, undo й side effects. Джерело `raw/notes/2026-10-13-module-build-application-edits.md`;
+початковий code `0372472`, результатів ще немає. Старий застосунок і паралельні зміни не чіпаємо.
 
 ## [2026-10-13] schema separation — реалізовано й перевірено
 
