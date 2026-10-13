@@ -49,6 +49,7 @@ sources:
   - raw/projects/penpot-ai/2026-10-13-export-image-editing-port.md
   - raw/projects/penpot-ai/2026-10-13-import-comments-versions-search-port.md
   - raw/projects/penpot-ai/2026-10-13-theme-a11y-languages-port.md
+  - raw/projects/penpot-ai/2026-10-13-fallback-fonts-team-fonts-port.md
 tags: []
 ---
 # module.build — журнал
@@ -56,6 +57,12 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-13] ніч: запасні шрифти й шрифти команд Penpot — пункт 8 етапу 5 закрито
+
+Одразу після пункту 7. Емодзі й письмена тексту вантажать Noto як запасні шрифти рушія (таблиця Penpot з source map
+його фронтенда); імпорт переносить шрифти команд Penpot (`901465b`). Етап 5 зроблено, крім питання 5 (plugin API).
+Джерело `raw/projects/penpot-ai/2026-10-13-fallback-fonts-team-fonts-port.md`.
 
 ## [2026-10-13] ніч: світла тема, доступність, мови uk / en — пункт 7 етапу 5 закрито
 

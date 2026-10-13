@@ -30,6 +30,7 @@ sources:
   - raw/projects/penpot-ai/2026-10-13-export-image-editing-port.md
   - raw/projects/penpot-ai/2026-10-13-import-comments-versions-search-port.md
   - raw/projects/penpot-ai/2026-10-13-theme-a11y-languages-port.md
+  - raw/projects/penpot-ai/2026-10-13-fallback-fonts-team-fonts-port.md
 tags: []
 ---
 # module.build-next — новий застосунок: що є на 2026-10-11
@@ -552,6 +553,9 @@ delete, абзац, рух каретки, виділення вказівник
 - Мови uk / en (2026-10-13, ніч; коміт `62ef853`): рядок — сам собі ключ (`t`, `tp` з українськими формами
   множини), загорнуто кодмодом на API TypeScript і вручну; словник 998 рядків і 33 форми; Language у меню, мова
   браузера за замовчуванням; агент лишається англійським.
+- Запасні шрифти й шрифти команд Penpot (2026-10-13, ніч; коміт `901465b`; етап 5, пункт 8): за таблицею Penpot емодзі
+  й письмена тексту вантажать Noto Color Emoji і родини Noto як запасні шрифти рушія (прапорці emoji / fallback);
+  імпорт із Penpot переносить шрифти команди під їхніми id родин.
 - Виправлення за звітом Богдана (2026-10-12, ніч): після перенесення дошки на старому місці лишалися білі смуги, а
   назва дошки стрибала лише після відпускання. Причина смуг — рендер, запитаний посеред попереднього, біг поруч і
   продовжував чужий частковий кадр, тож на полотні лишались плитки з-перед зміни; тепер, як `request-render` Penpot,
@@ -685,6 +689,7 @@ delete, абзац, рух каретки, виділення вказівник
 | `comments-full.mjs [email] [password]` | дві людини однієї команди (друга створюється й видаляється тестом): @ зі списком людей, згадка збережена й намальована, нитка на дошці їде слідом, редагування, дзвіночок B і перехід до нитки, прочитане зникає, відповідь B нова для A до відкриття й після перезавантаження, перетягування з дошки й назад, Yours, Mark all as read, viewer, інструмент агента; 27 перевірок |
 | `versions.mjs [email] [password]` | Save version з назвою, хто й коли, Show з власними шарами версії, підтвердження, Restore для цього й другого вікна, коментар лишається, повідомлення, undo очищено, автозбереження перед відновленням, перейменування, замок, видалення, автозбереження з назвою, відновлення зі сторінки версії; 19 перевірок |
 | `theme-a11y.mjs [email] [password]` | темна за замовчуванням, Light з меню акаунта й збережена, світле полотно з пікселів рушія, жодного безіменного елемента в усіх вкладках і на дашборді, вкладки, головне меню з клавіатури, «Як у системі» за емульованою темною й світлою системою, React Flow світлий, кільце фокуса, зменшений рух, назад Dark; 18 перевірок |
+| `fallback-fonts.mjs [email] [password]` | текст шрифтом ABeeZee з емодзі, кирилицею, арабською, японською: шрифт емодзі й три родини Noto в рушії, без зайвих, емодзі кольорове, рядок із запасними гліфами; 5 перевірок |
 | `i18n.mjs [email] [password]` | англійська за замовчуванням, Українська з меню після перезавантаження (lang uk), дашборд, файли з українською формою множини, «Змінено щойно», дзвіночок, вкладки й розділи Design, заголовки головного меню, English назад; 12 перевірок |
 | `search.mjs [email] [password]` | ⌘F, чотири збіги на двох сторінках з позначками, Enter до іншої сторінки, ⇧Enter, Match case, This page, Replace all у текстах (червоний шматок лишився червоним, назва шару ні), один ⌘Z, авто-ширина після відкриття сторінки, Find layer › Texts і чип; 19 перевірок |
 | `library.mjs [email] [password]` | два файли: компонент у бібліотеці, «Share as library» з меню, поповер бібліотек і підключення, секція бібліотеки, копія кнопкою і перетягуванням з `componentFile`, ім'я бібліотеки у Design, зміна бібліотеки з другої вкладки як рядок оновлення, Update, undo, перевизначення і Reset проти бібліотеки, меню копії без Update main, відключення («Library not linked»); 19 перевірок |
@@ -724,7 +729,7 @@ delete, абзац, рух каретки, виділення вказівник
 | Рушій | 4 521 фігура: надсилання 21 мс, повний кадр 57 мс (GPU), крок пану 0,5 мс; flex-перерахунок трьох дітей 1,5 мс |
 | Документ | Yjs: 10 000 вузлів вантажаться за 140 мс, 50 000 за 670 мс, правка — 35 байт |
 | Claude на новій моделі | екран входу: Sonnet, 4 ходи, 12,6 с, $0,032, 10 вузлів |
-| Тести | 311 unit (vitest; 3 — повнота українського словника; з них 137 — моделі модулів, перенесені зі старого, 46 — компоненти, варіанти й бібліотеки, 6 — Variables, 4 — стилі, 6 — прототипи, 5 — корекції зображень, 5 — архів .penpot, 4 — коментарі, 2 — версії, 4 — пошук) + 52 e2e-скрипти; `theme-a11y.mjs` 18, `i18n.mjs` 12, `penpot-import.mjs` 17, `comments-full.mjs` 27, `versions.mjs` 19, `search.mjs` 19, `export.mjs` 19, `image-edit.mjs` 12, `prototype.mjs` 30, `assets.mjs` 22, `variables.mjs` 25, `drag-drop.mjs` 15, `components.mjs` 53, `library.mjs` 19, `icons.mjs` 34, `refs.mjs` 31, `fonts.mjs` 20, `figma-paste.mjs` 60, `slides.mjs` 16, `figma-link.mjs` 15, `animate.mjs` 31, `pen3d.mjs` 29, `pen3d-layers.mjs` 24, `board.mjs` 14, `board-tools.mjs` 19, `grid.mjs` 14, `tools.mjs` 34, `select.mjs` 28, `text-props.mjs` 16, `text-range.mjs` 13, `stroke.mjs` 16, `fill.mjs` 31, `shape-ops.mjs` 30, `distances.mjs` 9, `paste-svg.mjs` 11, `gaps.mjs` 7, `layout.mjs` 20, `structure.mjs` 46, `transform.mjs` 30, `layers.mjs` 14, `constraints.mjs` 14, `layout.mjs` 16, `comments.mjs` 15, `notes.mjs` 9, `agent.mjs` 22, `agent-bridge.mjs` 13 перевірок; 4 попередні сценарії (23) зелені; паритет 0 px на New File 7 |
+| Тести | 317 unit (vitest; 4 — таблиця запасних шрифтів, 2 — шрифти команд Penpot; 3 — повнота українського словника; з них 137 — моделі модулів, перенесені зі старого, 46 — компоненти, варіанти й бібліотеки, 6 — Variables, 4 — стилі, 6 — прототипи, 5 — корекції зображень, 5 — архів .penpot, 4 — коментарі, 2 — версії, 4 — пошук) + 53 e2e-скрипти; `fallback-fonts.mjs` 5, `theme-a11y.mjs` 18, `i18n.mjs` 12, `penpot-import.mjs` 17, `comments-full.mjs` 27, `versions.mjs` 19, `search.mjs` 19, `export.mjs` 19, `image-edit.mjs` 12, `prototype.mjs` 30, `assets.mjs` 22, `variables.mjs` 25, `drag-drop.mjs` 15, `components.mjs` 53, `library.mjs` 19, `icons.mjs` 34, `refs.mjs` 31, `fonts.mjs` 20, `figma-paste.mjs` 60, `slides.mjs` 16, `figma-link.mjs` 15, `animate.mjs` 31, `pen3d.mjs` 29, `pen3d-layers.mjs` 24, `board.mjs` 14, `board-tools.mjs` 19, `grid.mjs` 14, `tools.mjs` 34, `select.mjs` 28, `text-props.mjs` 16, `text-range.mjs` 13, `stroke.mjs` 16, `fill.mjs` 31, `shape-ops.mjs` 30, `distances.mjs` 9, `paste-svg.mjs` 11, `gaps.mjs` 7, `layout.mjs` 20, `structure.mjs` 46, `transform.mjs` 30, `layers.mjs` 14, `constraints.mjs` 14, `layout.mjs` 16, `comments.mjs` 15, `notes.mjs` 9, `agent.mjs` 22, `agent-bridge.mjs` 13 перевірок; 4 попередні сценарії (23) зелені; паритет 0 px на New File 7 |
 | Агент наживо | Claude Code 2.1.296, Sonnet. Fast: екран входу (frame + 11 вузлів) за 9,4 с і 14 тис. токенів. Normal: 14,3 с і 32 тис. токенів, два `render_png`; за картинкою помітив відсутній підпис кнопки й виправив |
 
 ## Акаунти й дані (локально)

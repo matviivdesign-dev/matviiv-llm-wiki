@@ -1334,3 +1334,9 @@ Meshy → моделювання; рішення немає), [[module-build-3d-
 [[module-build-rewrite-plan]] (пункт 7 закрито), [[module-build-log]], хаб [[module-build]] (коміт `62ef853`, наступний
 крок — шрифти команди й fallback Noto), [[waiting]] (перевірити тему й мову, питання про мову за замовчуванням), `me.md`.
 Нових рішень на кілька проектів і нових тем немає.
+
+## [2026-10-13] ingest | module.build-next: запасні шрифти й шрифти команд Penpot — пункт 8 етапу 5
+
+Одразу після пункту 7. Джерело `raw/projects/penpot-ai/2026-10-13-fallback-fonts-team-fonts-port.md`; оновлено [[module-build-next]], [[module-build-rewrite-plan]] (пункт 8
+закрито, етап 5 — крім питання 5), [[module-build-log]], хаб [[module-build]] (коміт `901465b`, наступний крок — хвости
+етапів 1–2), `me.md`. [[waiting]] без змін: питання 5 (plugin API) там уже є. Нових рішень і тем немає.
