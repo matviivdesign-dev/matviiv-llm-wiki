@@ -1763,3 +1763,7 @@ Failed receipts, пізніші edits і save-only Retry без нового mer
 ## [2026-10-15] ingest | module.build-next — Make-файли (як Figma Make)
 
 `e1c1983`: тип файлу Make — чат з агентом, живий React у пісочниці, Code, інструмент `make`; права колонка прибрана на прохання Богдана. Нова сторінка [[module-build-make]]; оновлено [[module-build]], [[module-build-log]], [[waiting]]. me.md не змінено: це фіча проекту, «Зараз» Богдана вона не змінює. Джерело — `raw/projects/penpot-ai/2026-10-15-make-files-session.md`.
+
+## [2026-10-15] ingest | module.build-next — флакі tools.mjs знайдено; бібліотека дошки під пігулками
+
+`573cf92`: флакі кроку «I відкриває вибір картинки» — гонка перехоплення вибору файлу в Playwright, не застосунок (4/4 проти 4/4); виправлено в тесті. `625c05d`: бібліотека дошки більше не під пігулками (знайдено руками в Chrome). Оновлено [[module-build-log]], [[module-build-next]], [[module-build-rewrite-plan]]; джерело — `raw/projects/penpot-ai/2026-10-15-tools-flake-library-placement.md`. `me.md` перечитано, не змінено: дрібні виправлення в тому ж треку.

@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-10-15
 sources:
+  - raw/projects/penpot-ai/2026-10-15-tools-flake-library-placement.md
   - raw/projects/penpot-ai/2026-10-15-make-files-session.md
   - raw/projects/penpot-ai/2026-10-15-slides-zoom-lens-board-parity.md
   - raw/projects/penpot-ai/2026-10-15-sitemap-notes-spaces-server-fix.md
@@ -117,6 +118,13 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-15] Флакі tools.mjs знайдено; бібліотека дошки під пігулками
+
+`573cf92`: крок «I відкриває вибір картинки» падав через гонку в Playwright (перехоплення вибору файлу вмикається
+без очікування, клавіша I випереджала) — 4 з 4 падали, 4 з 4 проходили з перехопленням від старту; виправлено в
+тесті. `625c05d`: перевірка дошки руками в Chrome показала бібліотеку Excalidraw під пігулками — тепер між ними,
+`board-more` 18. Джерело: `raw/projects/penpot-ai/2026-10-15-tools-flake-library-placement.md`.
 
 ## [2026-10-15] Make-файли: робочий застосунок, як Figma Make
 

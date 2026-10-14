@@ -5,6 +5,7 @@ created: 2026-10-11
 updated: 2026-10-15
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-10-15-tools-flake-library-placement.md
   - raw/projects/penpot-ai/2026-10-15-slides-zoom-lens-board-parity.md
   - raw/projects/penpot-ai/2026-10-15-pen3d-parity.md
   - raw/projects/penpot-ai/2026-10-15-duplicate-file.md
@@ -298,8 +299,8 @@ Skia у WebAssembly). Penpot лишається лише імпортером ф
    виправлень за старим модулем; Nodes — `nodes-view` 15 без ComfyUI (`9898aea`). 2026-10-15: Sitemap — `sitemap-more` 17,
    `sitemap-tools` 14, `sitemap-spaces` 20 (`cf83cfc`, `a249924`); контекст файлів чекає рішення про документи як
    вкладення. 2026-10-15: Pen 3D — `pen3d-more` 15, `pen3d-layers-more` 10, `pen3d-view` 6 (`39d2d13`, `576502b`).
-   2026-10-15: Slides — `slides-more` 8 (`b1539bc`); дошка — `board-more` 17 і Z-лупа `zoom-lens` 12 (`c6e5db6`,
-   `3f1052d`; зсув стрілками став кроком undo, після перезавантаження — остання сторінка). Лишились Nodes (мінімапа,
+   2026-10-15: Slides — `slides-more` 8 (`b1539bc`); дошка — `board-more` 18 і Z-лупа `zoom-lens` 12 (`c6e5db6`,
+   `3f1052d`, `625c05d`; зсув стрілками став кроком undo, після перезавантаження — остання сторінка). Лишились Nodes (мінімапа,
    правки агентом) і рамка дошки «що зачепила» — питання в [[waiting]]. Кожен модуль дав справжні баги —
    [[old-checks-find-bugs]].
 
