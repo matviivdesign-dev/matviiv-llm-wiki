@@ -5,6 +5,7 @@ created: 2026-10-13
 updated: 2026-10-14
 status: active
 sources:
+  - raw/notes/2026-10-14-module-build-lost-receipt.md
   - raw/projects/penpot-ai/2026-10-14-recovery-crash-implementation.md
   - raw/projects/penpot-ai/2026-10-14-recovery-crash-report.json
   - raw/projects/penpot-ai/2026-10-14-recovery-crash-context.json
@@ -88,6 +89,10 @@ sources:
 tags: [architecture, testing]
 ---
 # module.build-next — виконувана архітектура
+
+У роботі 2026-10-14: crash після document commit, до save receipt. План до коду —
+`raw/notes/2026-10-14-module-build-lost-receipt.md`: SIGKILL власному child, restart, no-op підтвердження
+без зміни document rows/recovery-пар, пізніші edits і свіжий receipt. Локальний app не чіпаємо.
 
 Перевірено 2026-10-14: SIGKILL між recovery commit і document commit (`f5e08f1`, wiki-план `3ede151`).
 Чиста копія: **545 основних тестів + 39 access / 3 persistence PG**, type/arch/docs — PASS.

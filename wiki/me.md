@@ -4,6 +4,7 @@ title: "Me"
 created: 2026-07-26
 updated: 2026-10-14
 sources:
+  - raw/notes/2026-10-14-module-build-lost-receipt.md
   - raw/projects/penpot-ai/2026-10-14-recovery-crash-implementation.md
   - raw/notes/2026-10-14-module-build-recovery-crash.md
   - raw/projects/penpot-ai/2026-10-14-post-checkpoint-save-implementation.md
@@ -64,6 +65,9 @@ tags: []
 питання до wiki — [[questions]]; збережені відповіді — `answers/`.
 
 ## Зараз (2026-10-14)
+
+У роботі: document commit без доставленого receipt; план до коду в [[module-build-executable-architecture]].
+Перевірити crash/restart і безпечне повторне підтвердження, не змінюючи локальний app чи conflict policy.
 
 Process crash перевірено (`f5e08f1`): 4 SIGKILL cases, 545 основних тестів + 42 PG, type/arch/docs.
 Recovery-копії цілі, last commit без auto replay; History/draft recovery і новий процес reload пройшли.

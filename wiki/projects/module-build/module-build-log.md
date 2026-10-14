@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-10-14
 sources:
+  - raw/notes/2026-10-14-module-build-lost-receipt.md
   - raw/projects/penpot-ai/2026-10-14-recovery-crash-implementation.md
   - raw/notes/2026-10-14-module-build-recovery-crash.md
   - raw/projects/penpot-ai/2026-10-14-post-checkpoint-save-implementation.md
@@ -109,6 +110,12 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-14] Commit без доставленого receipt — план до коду
+
+Богдан: «роби далі». Owned PG/child, test-only send boundary після справжнього save, SIGKILL,
+fresh-process reload, retained draft/no-op retry та пізніші edits; [[module-build-executable-architecture]].
+`raw/notes/2026-10-14-module-build-lost-receipt.md`. App/DB/чужі edits зберігаємо, runtime/cache не розширюємо.
 
 ## [2026-10-14] Recovery витримує SIGKILL до document commit
 

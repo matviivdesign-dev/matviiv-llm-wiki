@@ -1676,3 +1676,9 @@ Failed receipts, пізніші edits і save-only Retry без нового mer
 `raw/projects/penpot-ai/2026-10-14-recovery-crash-implementation.md` і report/context/verification/development-attempts: `f5e08f1`, план `3ede151`; 545 основних тестів + 42 PG, type/arch/docs — PASS.
 4 process crash cases: цілі recovery-пари, last commit без auto replay, явний History/draft recovery, DB receipt і новий процес reload. Runtime/cache незмінні; не DB/host/disk crash. Далі запропоновано commit-before-receipt crash.
 Оновлено [[module-build-executable-architecture]], хаби/журнал, [[me]], [[waiting]], [[index]]; decisions/themes переглянуто, нових рішень немає. Raw/чужі edits та локальний app збережено; без push/deploy/live DB; scoped пошук matviiv-wiki.
+
+## [2026-10-14] capture | module.build-next lost receipt перед кодом
+
+«роби далі» у `raw/notes/2026-10-14-module-build-lost-receipt.md`: document commit, утриманий receipt, SIGKILL, fresh-process read і no-op retry; лише owned PG/child.
+Оновлено [[module-build-executable-architecture]], [[module-build-log]], [[me]], [[index]]; [[waiting]]/decisions/themes переглянуто, нової conflict policy/NFR чи міжпроєктних рішень немає.
+Локальний app/DB та чужі edits зберігаємо; без push/deploy/cache. План окремо від результату; scoped пошук після результату.
