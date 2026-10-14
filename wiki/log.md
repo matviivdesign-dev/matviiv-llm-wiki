@@ -1658,3 +1658,9 @@ Counts повернулись до baseline, старий all-object failure н�
 «Наступне» у `raw/notes/2026-10-14-module-build-post-checkpoint-save.md`: owned PG, успішна recovery-пара, failed document save і безпечний save-only Retry з пізнішими edits.
 Оновлено [[module-build-executable-architecture]], [[module-build-log]], [[me]], [[index]]; [[waiting]]/decisions/themes переглянуто, нових продуктових чи міжпроєктних рішень немає.
 Без production cache/push/deploy/live DB/старого module.build; чужі edits зберігаємо, scoped пошук оновимо з результатом.
+
+## [2026-10-14] ingest | module.build-next save-only Retry після checkpoint
+
+`raw/projects/penpot-ai/2026-10-14-post-checkpoint-save-implementation.md` і report/context/verification/development-attempts: `af22c76`, план `690866b`; 544 основні тести + 38 PG, type/arch/docs — PASS.
+Failed receipts, пізніші edits і save-only Retry без нового merge/pair перевірені; runtime/cache незмінні. Далі запропоновано process crash між checkpoint і document save; негативний контроль збережений.
+Оновлено [[module-build-executable-architecture]], хаби/журнал, [[me]], [[waiting]], [[index]]; нових decisions/themes немає. Старі raw/чужі edits збережено, без push/deploy/live DB; scoped пошук matviiv-wiki.

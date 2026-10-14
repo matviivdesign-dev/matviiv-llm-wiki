@@ -5,6 +5,7 @@ created: 2026-10-11
 updated: 2026-10-14
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-10-14-post-checkpoint-save-implementation.md
   - raw/projects/penpot-ai/2026-10-14-pg-retry-cycles-implementation.md
   - raw/projects/penpot-ai/2026-10-14-live-retry-cycles-implementation.md
   - raw/projects/penpot-ai/2026-10-14-default-lifecycle-implementation.md
@@ -72,10 +73,15 @@ tags: []
 
 ## Коротко
 
+Оновлення 2026-10-14: `af22c76` — save failure після committed recovery-пари. На 1k/cookie та 10k/raw
+failed receipt не втрачає draft; Retry зберігає пізніші edits без повторного merge/нової пари.
+Чиста копія: 544 основні тести + 38 PG, type/arch/docs. Runtime/cache незмінні, browser не повторювали;
+[[module-build-executable-architecture]]. Далі запропоновано process crash між checkpoint і document save.
+
 Оновлення 2026-10-14: `7d242d0` — repeated recovery на owned PostgreSQL: 12 циклів, rollback обох copies,
 4 denied retries, retained draft, DB receipt/reload і live anchor — PASS. Чиста копія: 543 основні тести
-та 36 PG, type/arch/docs. Runtime/cache незмінні; [[module-build-executable-architecture]]. Наступна пропозиція:
-save failure після успішної recovery-пари, без повторного merge на Retry.
+та 36 PG, type/arch/docs. Runtime/cache незмінні; [[module-build-executable-architecture]]. Запропонований тоді
+save failure після recovery-пари перевірено наступним зрізом `af22c76` вище.
 
 Оновлення 2026-10-14: `b05c590` — 36 failure/retry циклів на одному сервері в кожному child,
 без restart між шістьма циклами; drafts/receipts/reload/anchor і counts — PASS. Чиста копія:

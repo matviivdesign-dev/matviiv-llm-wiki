@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-10-14
 sources:
+  - raw/projects/penpot-ai/2026-10-14-post-checkpoint-save-implementation.md
   - raw/notes/2026-10-14-module-build-post-checkpoint-save.md
   - raw/projects/penpot-ai/2026-10-14-pg-retry-cycles-implementation.md
   - raw/notes/2026-10-14-module-build-pg-retry-cycles.md
@@ -106,6 +107,16 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-14] Save failure після checkpoint — безпечний save-only Retry
+
+`af22c76`, план `690866b`: чиста копія 544 основні тести + 35 access / 3 persistence PG, type/arch/docs — PASS.
+1k/cookie і 10k/raw: 4 failed receipts, SQL rollback document bytes/metadata, draft і пара збережені.
+Retry записує пізніші local/peer edits без нового merge/pair; DB hash, no-op metadata і fresh reload збігаються.
+SAVE-AC5 захищає статус від recovery notices та старого receipt. Runtime/cache незмінні; browser не повторювали.
+Докази: `raw/projects/penpot-ai/2026-10-14-post-checkpoint-save-implementation.md`, report/context/verification
+і development-attempts із негативним контролем (2 очікувані failures). Без push/deploy/live DB; чужі edits збережені.
+Далі запропоновано process crash між checkpoint commit і document save; [[module-build-executable-architecture]].
 
 ## [2026-10-14] Save failure після checkpoint — план до коду
 

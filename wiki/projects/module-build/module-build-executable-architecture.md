@@ -5,6 +5,9 @@ created: 2026-10-13
 updated: 2026-10-14
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-10-14-post-checkpoint-save-implementation.md
+  - raw/projects/penpot-ai/2026-10-14-post-checkpoint-save-report.json
+  - raw/projects/penpot-ai/2026-10-14-post-checkpoint-save-context.json
   - raw/notes/2026-10-14-module-build-post-checkpoint-save.md
   - raw/projects/penpot-ai/2026-10-14-pg-retry-cycles-implementation.md
   - raw/projects/penpot-ai/2026-10-14-pg-retry-cycles-report.json
@@ -80,10 +83,16 @@ tags: [architecture, testing]
 ---
 # module.build-next — виконувана архітектура
 
-У роботі 2026-10-14: document-save failure після успішної recovery-пари; план до коду —
-`raw/notes/2026-10-14-module-build-post-checkpoint-save.md`. Owned PostgreSQL, failed receipt,
-збережені пізніші edits, save-only Retry без повторного merge/pair, DB hash і fresh reload.
-Окремо SaveState regression; runtime змін наперед не припускаємо. Результату ще немає.
+Перевірено 2026-10-14: save failure після успішної recovery-пари (`af22c76`, wiki-план `690866b`).
+Чиста копія: **544 основні тести + 35 access / 3 persistence PG**, type/arch/docs — PASS.
+RECOVERY-PG5 / SAVE-PG3: 1k/cookie й 10k/raw-token, 4 failed receipts без revision; DB bytes/metadata
+відкочуються, а live edits і пара збережені. Save-only Retry записує пізніші local/peer edits без нового
+merge/pair; receipt збігається з DB, no-op metadata й fresh reload перевірені. Anchor без disconnect.
+SAVE-AC5: recovery notice не означає «saved» і не знімає failed status; Retry чекає свіжого receipt.
+Докази: `raw/projects/penpot-ai/2026-10-14-post-checkpoint-save-implementation.md` та report/context/
+verification/development-attempts. Негативний контроль дав 2 очікувані failures; runtime/cache незмінні.
+Browser не повторювали. Наступна пропозиція — process crash між checkpoint commit і document save:
+цей проміжок ще не перевірений аварійним restart. NFR/budget/conflicts — [[waiting]].
 
 Перевірено 2026-10-14: repeated PostgreSQL failure/retry (`7d242d0`, wiki-план `a5664e7`).
 Чиста копія: **543 основні тести + 33 access / 3 persistence PG**, type/arch/docs — PASS.
@@ -93,8 +102,8 @@ RECOVERY-PG4: 1k/cookie та 10k/raw-token, **12 циклів** на одном�
 Докази: `raw/projects/penpot-ai/2026-10-14-pg-retry-cycles-implementation.md`, report/context/verification
 і development-attempts. Runtime/cache незмінні; failures стенда збережено, browser не повторювали.
 Це bounded correctness на owned PG, не soak/SLO чи checkpoint-to-document crash drill.
-Наступна пропозиція — failure document save після успішної recovery-пари: failed receipt і save-only Retry
-без повторного merge/нової пари. NFR/budget/conflicts — [[waiting]].
+Запропонований тоді save failure після recovery-пари перевірено наступним зрізом `af22c76` вище.
+Це не закриває checkpoint-to-document crash gap. NFR/budget/conflicts — [[waiting]].
 
 Перевірено 2026-10-14: repeated live-server failure/retry (`b05c590`, wiki-план `f1c6fdb`).
 Чиста копія: **543 тести**, type/arch/docs; **36 циклів / 6 children** на 1k/10k фігур.

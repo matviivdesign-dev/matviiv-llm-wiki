@@ -4,6 +4,7 @@ title: "Me"
 created: 2026-07-26
 updated: 2026-10-14
 sources:
+  - raw/projects/penpot-ai/2026-10-14-post-checkpoint-save-implementation.md
   - raw/notes/2026-10-14-module-build-post-checkpoint-save.md
   - raw/projects/penpot-ai/2026-10-14-pg-retry-cycles-implementation.md
   - raw/notes/2026-10-14-module-build-pg-retry-cycles.md
@@ -62,12 +63,13 @@ tags: []
 
 ## Зараз (2026-10-14)
 
-У роботі: save failure після успішного checkpoint; план перед кодом у
-[[module-build-executable-architecture]]. Перевіряємо failed status і save-only Retry на owned PG.
+Save failure після checkpoint перевірено (`af22c76`): 544 основні тести + 38 PG, type/arch/docs.
+Failed receipt чесний; Retry зберігає пізніші edits без повторного merge/pair. Runtime/cache незмінні.
+[[module-build-executable-architecture]]. Далі запропоновано process crash між checkpoint і document save.
 
 Repeated failure/retry на owned PostgreSQL завершено (`7d242d0`): 543 основні тести + 36 PG,
 12 циклів із цілими recovery-парами, збереженою чернеткою, DB receipts/reload й активним anchor.
-[[module-build-executable-architecture]]. Далі запропоновано save failure після успішного checkpoint;
+[[module-build-executable-architecture]]. Наступний save-failure зріз завершено `af22c76` вище;
 runtime/cache незмінні, production DB не чіпали.
 
 Live-server failure/retry завершено (`b05c590`): 543 тести й 36 циклів на чистій копії,
