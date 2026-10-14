@@ -4,6 +4,7 @@ title: "Чекає на Богдана"
 created: 2026-10-12
 updated: 2026-10-15
 sources:
+  - raw/notes/2026-10-15-codex-work-review.md
   - raw/projects/penpot-ai/2026-10-15-duplicate-file.md
   - raw/notes/2026-10-14-module-build-1000-concurrent-users.md
   - raw/projects/penpot-ai/2026-10-14-intervening-save-implementation.md
@@ -92,7 +93,14 @@ ingest: що вирішено — закреслюється з датою й л
   Наявні 2–8 synthetic clients не доводять цю місткість. Початковий напрям — один сервер + PostgreSQL,
   метрики й перевірений backup/restore; multi-server/LB після вимірів та рішення про Yjs Pub/Sub
   або document sharding/ownership. Деталі: [[2026-10-14-module-build-user-capacity]].
-- 2026-10-13 — Паралельні сесії ([[parallel-claude-sessions]]): архітектурна й продуктова сесії працюють в одному
+- 2026-10-15 — Codex (огляд — [[2026-10-15-codex-work-review]]): (1) передати Codex, що `58934d4` змінив
+  `onStateless` у `collaboration.ts` (хук не кидає; тест `stateless-guard.test.ts`) — Claude до нього достукатись не
+  може; (2) ризики його роботи, що варто йому віддати: перевірка доступу ходить у БД на кожне WS-повідомлення й кожні
+  2 с без кешу (проти цілі 1000 користувачів), збій перевірки за 3 с закриває файл усім, кожен клієнт шле повний
+  документ на збереження після чужих правок; (3) `~/module.build-next/test-results/` — 4 ГБ копій від його
+  контейнерних прогонів: прибрати?; (4) винятки архітектури (цикл `ImageSection.tsx` ↔ `Properties.tsx`) спливають
+  2026-11-13 — розв'язати цикл продуктовій сесії до того?
+- 2026-10-13 — Паралельні сесії ([[parallel-claude-sessions]]; архітектурна — це Codex, уточнено 2026-10-15): архітектурна й продуктова сесії працюють в одному
   `~/module.build-next`, а спільний checkout wiki стоїть на гілці `ingest/module-build-executable-architecture` — туди
   ж ліг і запис про лінійки. Давати кожній сесії окремий worktree (код і wiki) чи лишати спільний з правилом «лише свої
   файли»?
@@ -150,7 +158,8 @@ ingest: що вирішено — закреслюється з датою й л
 - 2026-10-13 — Повернута група й пароль: повернути групу (кут у Design або кутовою ручкою) і подивитись рамку; змінити
   пароль у меню акаунта на дашборді (`b0e5476`, `af7071f`). Уточнення 2026-10-13: після [[module-build-access-boundary]]
   (`d8290d4`) protected HTTP/new WS admission перевіряє DB session без очікування 5-хвилинного кешу.
-  Уже відкриті WS subscriptions не відкликаються миттєво; 5 хвилин не є їх гарантованим timeout.
+  Уже відкриті WS subscriptions не відкликаються миттєво; 5 хвилин не є їх гарантованим timeout. Оновлення 2026-10-15:
+  після `970ccd5` відкриті файли перевіряються кожні 2 с; текст діалогу виправлено на «вихід одразу» (`c69071d`).
   ~~UI policy active access чекала погодження.~~ Вирішено 2026-10-13: «Можемо зробити як у фігмі» —
   локальна IndexedDB-чернетка замість RAM-only, offline окремо від revoke, recovery після перевірки прав;
   [[module-build-active-access]]. Це ще не рішення щодо конфліктів offline edits із version restore.

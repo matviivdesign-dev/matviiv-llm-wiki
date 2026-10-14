@@ -1734,3 +1734,8 @@ Failed receipts, пізніші edits і save-only Retry без нового mer
 
 `067a7f9`: копія файлу як у Penpot з меню застосунків, головного меню й картки дашборду; живий дизайн без коментарів, бібліотеки, картинки Nodes; `duplicate.mjs` 10.
 Оновлено [[module-build]], [[module-build-log]], [[module-build-next]], [[module-build-rewrite-plan]], [[waiting]]; джерело — `raw/projects/penpot-ai/2026-10-15-duplicate-file.md`. `me.md` не змінено: дрібна функція того ж проєкту, запис про сесію вже там.
+
+## [2026-10-15] query | Чи ознайомився Claude з роботою Codex
+
+«а ти ознайомився зі всім що зробив codex?» — ні: «архітектурна сесія» виявилась Codex (26 комітів без підпису Claude). Огляд двома субагентами, відповідь збережено в [[2026-10-15-codex-work-review]]; виправлено застарілий текст діалогу пароля (`c69071d`).
+Оновлено [[parallel-claude-sessions]], [[waiting]] (передати Codex `58934d4`, ризики, 4 ГБ test-results, винятки до 2026-11-13), [[me]], [[module-build]], [[index]]; джерело — `raw/notes/2026-10-15-codex-work-review.md`.
