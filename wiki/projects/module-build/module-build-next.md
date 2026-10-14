@@ -5,6 +5,7 @@ created: 2026-10-11
 updated: 2026-10-14
 status: active
 sources:
+  - raw/notes/2026-10-14-module-build-1000-concurrent-users.md
   - raw/projects/penpot-ai/2026-10-14-intervening-save-implementation.md
   - raw/projects/penpot-ai/2026-10-14-lost-receipt-implementation.md
   - raw/projects/penpot-ai/2026-10-14-recovery-crash-implementation.md
@@ -75,6 +76,8 @@ tags: []
 «перенеси самостійно файли мої і продовжуй», «добре прдовжуй».
 
 ## Коротко
+
+Оновлення 2026-10-14: ціль 1000 одночасних користувачів зафіксована як capacity-дослідження, не як уже перевірений ліміт. Розрізнити сесії, активних редакторів у багатьох файлах і hot-document; узгодити SLO та навантажувати цільову конфігурацію. Поточні 8 synthetic clients не є доказом на 1000. [[2026-10-14-module-build-user-capacity]].
 
 Оновлення 2026-10-14: `c3bfbf3` — stale draft retry після lost receipt/SIGKILL приймає пізніші peer
 edits/deletion без snapshot replay/нових recovery-пар. 547 основних тестів + 46 PG, type/arch/docs — PASS.

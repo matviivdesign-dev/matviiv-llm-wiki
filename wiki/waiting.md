@@ -4,6 +4,7 @@ title: "Чекає на Богдана"
 created: 2026-10-12
 updated: 2026-10-14
 sources:
+  - raw/notes/2026-10-14-module-build-1000-concurrent-users.md
   - raw/projects/penpot-ai/2026-10-14-intervening-save-implementation.md
   - raw/projects/penpot-ai/2026-10-14-lost-receipt-implementation.md
   - raw/projects/penpot-ai/2026-10-14-recovery-crash-implementation.md
@@ -84,6 +85,12 @@ ingest: що вирішено — закреслюється з датою й л
   NFR/RPO/RTO/budget/conflict policy не обрані, питання лишаються відкритими.
   Уточнення 2026-10-14: [[2026-10-14-module-build-photo-performance]] — Богдан просить спершу дослідити
   доцільність масштабу pen.dev; 10k фото / 60 FPS не прийняті як вимога чи дозвіл на реалізацію.
+  Нове питання 2026-10-14: ціль стабільної роботи для 1000 одночасних користувачів. Потрібно визначити,
+  чи це відкриті сесії, активні редактори в багатьох файлах або редактори одного документа; погодити latency,
+  availability, error, RPO/RTO та межі ресурсів; потім перевірити навантаження на цільовій конфігурації.
+  Наявні 2–8 synthetic clients не доводять цю місткість. Початковий напрям — один сервер + PostgreSQL,
+  метрики й перевірений backup/restore; multi-server/LB після вимірів та рішення про Yjs Pub/Sub
+  або document sharding/ownership. Деталі: [[2026-10-14-module-build-user-capacity]].
 - 2026-10-13 — Паралельні сесії ([[parallel-claude-sessions]]): архітектурна й продуктова сесії працюють в одному
   `~/module.build-next`, а спільний checkout wiki стоїть на гілці `ingest/module-build-executable-architecture` — туди
   ж ліг і запис про лінійки. Давати кожній сесії окремий worktree (код і wiki) чи лишати спільний з правилом «лише свої

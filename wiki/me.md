@@ -6,6 +6,7 @@ updated: 2026-10-14
 sources:
   - raw/projects/penpot-ai/2026-10-14-intervening-save-implementation.md
   - raw/notes/2026-10-14-module-build-intervening-save.md
+  - raw/notes/2026-10-14-module-build-1000-concurrent-users.md
   - raw/projects/penpot-ai/2026-10-14-lost-receipt-implementation.md
   - raw/notes/2026-10-14-module-build-lost-receipt.md
   - raw/projects/penpot-ai/2026-10-14-recovery-crash-implementation.md
@@ -68,6 +69,11 @@ tags: []
 питання до wiki — [[questions]]; збережені відповіді — `answers/`.
 
 ## Зараз (2026-10-14)
+
+Ціль 1000 одночасних користувачів зафіксована як напрям для capacity-дослідження, не як перевірена місткість.
+Спершу визначити профілі (відкриті сесії, редактори в багатьох файлах, один hot file), SLO та тестувати на цільовій конфігурації.
+Поточний synthetic максимум — 8 клієнтів; один сервер + PostgreSQL для старту, multi-server координацію ще не обрано.
+[[2026-10-14-module-build-user-capacity]]; питання лишається у [[waiting]].
 
 Peer edits після lost receipt перевірено (`c3bfbf3`): 547 основних тестів + 46 PG, type/arch/docs.
 Stale draft без нових offline writes приймає новий стан; retry не повертає видалені фігури й не додає копій.

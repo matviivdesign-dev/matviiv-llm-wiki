@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-10-14
 sources:
+  - raw/notes/2026-10-14-module-build-1000-concurrent-users.md
   - raw/projects/penpot-ai/2026-10-14-intervening-save-implementation.md
   - raw/notes/2026-10-14-module-build-intervening-save.md
   - raw/projects/penpot-ai/2026-10-14-lost-receipt-implementation.md
@@ -113,6 +114,10 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-14] Ціль місткості 1000 одночасних користувачів
+
+Зафіксовано ціль як дослідницьку, не як підтверджену місткість. Наступне для цього питання: визначити профілі активності й SLO, потім навантажувально перевірити один сервер із реальною PostgreSQL/auth; кілька серверів потребуватимуть координації Yjs-документів і WebSocket маршрутизації. Деталі — [[2026-10-14-module-build-user-capacity]], питання у [[waiting]]. Джерело: `raw/notes/2026-10-14-module-build-1000-concurrent-users.md`.
 
 ## [2026-10-14] Stale retry зберігає нові peer edits і deletion
 
