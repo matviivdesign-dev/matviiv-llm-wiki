@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-10-14
 sources:
+  - raw/projects/penpot-ai/2026-10-14-live-retry-cycles-implementation.md
   - raw/notes/2026-10-14-module-build-live-retry-cycles.md
   - raw/projects/penpot-ai/2026-10-14-default-lifecycle-implementation.md
   - raw/notes/2026-10-14-module-build-default-lifecycle.md
@@ -102,6 +103,14 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-14] Live-server failure/retry — 36 циклів без restart між ними
+
+`b05c590`, план `f1c6fdb`: 543 тести/type/arch/docs і 36 циклів на чистій копії — PASS.
+Один server/anchor на шість циклів, 12 denied retries, receipts/reload й live/final counts;
+без накопичення tracked objects. Немає production cache/runtime changes, PG/browser не повторювали.
+Докази: `raw/projects/penpot-ai/2026-10-14-live-retry-cycles-implementation.md` і report/context/verification;
+[[module-build-executable-architecture]]. Старий failure не пояснений; далі запропоновано repeated owned-PG retry.
 
 ## [2026-10-14] Live-server failure/retry — план до коду
 

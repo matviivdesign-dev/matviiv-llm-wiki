@@ -5,6 +5,7 @@ created: 2026-10-11
 updated: 2026-10-14
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-10-14-live-retry-cycles-implementation.md
   - raw/projects/penpot-ai/2026-10-14-default-lifecycle-implementation.md
   - raw/projects/penpot-ai/2026-10-14-rapid-retry-implementation.md
   - raw/projects/penpot-ai/2026-10-14-checkpoint-retry-implementation.md
@@ -70,9 +71,14 @@ tags: []
 
 ## Коротко
 
+Оновлення 2026-10-14: `b05c590` — 36 failure/retry циклів на одному сервері в кожному child,
+без restart між шістьма циклами; drafts/receipts/reload/anchor і counts — PASS. Чиста копія:
+543 тести, type/arch/docs; runtime незмінний, кеш off. Далі запропоновано repeated owned-PG retry;
+[[module-build-executable-architecture]]. Старий intermittent failure не пояснений.
+
 Оновлення 2026-10-14: `84257b9` — default-runtime diagnostic, 529 тестів, type/arch/docs і 120 WS retry
 case на чистій копії пройшли без додаткових tracked objects. Історичний збій не відтворився, причина
-невідома; production packages незмінні, кеш off. Далі repeated failures на одному живому сервері;
+невідома; production packages незмінні, кеш off. Repeated live-server failures перевірено `b05c590` вище;
 [[module-build-executable-architecture]].
 
 Оновлення 2026-10-14: `dc6cadd` — Workspace Retry після cleanup старого WS і свіжої перевірки доступу;

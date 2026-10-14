@@ -1634,3 +1634,9 @@ Counts повернулись до baseline, старий all-object failure н�
 «далі» у `raw/notes/2026-10-14-module-build-live-retry-cycles.md`: один сервер/anchor, шість failure/retry циклів, receipts/unload/reload і точні live/final counts.
 Оновлено [[module-build-executable-architecture]], [[module-build-log]], [[me]], [[index]]; [[waiting]] переглянуто, NFR/budget/conflicts не обрано. Нових міжпроєктних decisions/themes немає.
 Без production cache, push/deploy/live DB/старого module.build; чужі edits зберігаємо. Scoped пошук оновимо з результатом.
+
+## [2026-10-14] ingest | module.build-next repeated live-server failure/retry
+
+`raw/projects/penpot-ai/2026-10-14-live-retry-cycles-implementation.md` і report/context/verification: `b05c590`, план `f1c6fdb`; чиста копія 543 тести/type/arch/docs, 36 циклів — PASS.
+Один server/anchor на шість циклів, drafts/receipts/reload/denial і live/final counts без накопичення; старий failure не пояснений, runtime/cache незмінні. Далі запропоновано repeated owned-PG retry.
+Оновлено [[module-build-executable-architecture]], хаби/журнал, [[me]], [[waiting]], [[index]]; нових міжпроєктних decisions/themes немає. Старі raw й чужі edits збережено; без push/deploy/live DB, scoped пошук matviiv-wiki.

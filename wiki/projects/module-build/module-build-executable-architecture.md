@@ -5,6 +5,9 @@ created: 2026-10-13
 updated: 2026-10-14
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-10-14-live-retry-cycles-report.json
+  - raw/projects/penpot-ai/2026-10-14-live-retry-cycles-context.json
+  - raw/projects/penpot-ai/2026-10-14-live-retry-cycles-implementation.md
   - raw/notes/2026-10-14-module-build-live-retry-cycles.md
   - raw/projects/penpot-ai/2026-10-14-default-lifecycle-implementation.md
   - raw/projects/penpot-ai/2026-10-14-default-lifecycle-report.json
@@ -72,11 +75,16 @@ tags: [architecture, testing]
 ---
 # module.build-next — виконувана архітектура
 
-У роботі 2026-10-14, план до коду: шість checkpoint failure/retry циклів на одному живому сервері,
-без restart; active anchor, reused/distinct files, denied retry, natural unload/reload, save receipts.
-Counts після кожного циклу порівнюємо з live baseline, після shutdown — з initial baseline;
-перший failure не ховаємо повторною перевіркою. Джерело: `raw/notes/2026-10-14-module-build-live-retry-cycles.md`.
-Розширення MB-LIFECYCLE-002 без shadow/production cache; результат ще не отримано.
+Перевірено 2026-10-14: repeated live-server failure/retry (`b05c590`, wiki-план `f1c6fdb`).
+Чиста копія: **543 тести**, type/arch/docs; **36 циклів / 6 children** на 1k/10k фігур.
+Кожен child тримає один сервер/anchor усі шість циклів: failure, Retry тієї самої чернетки,
+receipt, natural unload і fresh reload; 12 циклів також перевіряють denied retry перед дозволеним.
+Усі live counts повернулися до baseline 1/3/1/1, final — 0/1/0/0 (Server/Doc/provider/socket).
+Production packages/lockfile незмінні; немає shadow memo, production cache off. Це memory store,
+не PostgreSQL durability чи тривалий soak; старий intermittent failure досі не пояснений.
+Докази: `raw/projects/penpot-ai/2026-10-14-live-retry-cycles-implementation.md`, report/context/verification.
+Запропонований наступний зріз — repeated failure/retry на owned PostgreSQL, з rollback pair і receipts;
+існуючий RECOVERY-PG2 перевіряє один failure/retry. NFR/budget/conflicts — [[waiting]].
 
 Перевірено 2026-10-14: default-runtime lifecycle (`84257b9`, wiki-план `68ec092`). Чиста копія:
 **529 тестів**, type/arch/docs; **120 WS retry case / 20 children** на 1k/10k фігур зі звичайною
@@ -85,8 +93,8 @@ optional heap — тільки власного synthetic child; позитив�
 Докази: `raw/projects/penpot-ai/2026-10-14-default-lifecycle-implementation.md`, report/context/verification.
 Старий all-object failure **не відтворився, причина не встановлена**; це не runtime leak fix.
 Packages/lockfile незмінні, PG/browser цього разу не повторювали; production cache вимкнений.
-Далі — повторні checkpoint failure/retry на одному живому сервері без restart між циклами;
-normal unload/reload із anchor вже перевіряв MB-LIFECYCLE-002.
+Повторні checkpoint failure/retry без restart реалізовано наступним зрізом `b05c590` вище;
+normal unload/reload із anchor раніше перевіряв MB-LIFECYCLE-002.
 
 Реалізовано 2026-10-14: Workspace rapid Retry (`dc6cadd`, wiki-план `2407076`). Browser відтворив
 передчасне повернення canvas до cleanup старого socket. Retry тепер чекає cleanup, потім заново

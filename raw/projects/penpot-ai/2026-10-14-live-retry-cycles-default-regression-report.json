@@ -1,0 +1,604 @@
+{
+  "feature": "MB-WORKLOAD-003",
+  "method": "default-runtime-census-v1",
+  "schemaVersion": 1,
+  "productionEnabled": false,
+  "options": {
+    "profile": "quick",
+    "repeats": 1,
+    "snapshots": false,
+    "mode": "scenarios"
+  },
+  "startedAt": "2026-10-14T11:24:26.219Z",
+  "revision": "b05c590b7b91a08dca355b1bc6c0b007d4de95d5",
+  "workingTree": "clean",
+  "environment": {
+    "node": "v22.22.3",
+    "v8": "12.4.254.21-node.56",
+    "os": "darwin",
+    "release": "25.6.0",
+    "arch": "arm64",
+    "cpu": "Apple M2 Max",
+    "yjs": "13.6.33",
+    "hocuspocus": "4.7.0"
+  },
+  "limits": [
+    "Default compiler configuration, explicit GC and 1536 MiB old-space bound. PATH-only child environment, 180 s child deadline. No timing or production memory-budget claim.",
+    "Existing six real-loopback WS retry/shadow scenarios with synthetic auth/memory stores; server recreated between cases.",
+    "First mismatch stops that child and remains failed. Every planned child is reported, not rerun until green.",
+    "Constructor queries each trigger GC, so the four counts are not an atomic snapshot. Heap/RSS and constructor counts do not cover every resource or prove universal leak freedom.",
+    "Optional heap captures only this owned synthetic process immediately after first mismatch; snapshot collection can change reachability. Snapshots are local potentially large debug artifacts, not production/user-process dumps."
+  ],
+  "status": "passed",
+  "cases": [
+    {
+      "nodes": 1000,
+      "samples": [
+        {
+          "childPid": 45686,
+          "execArgv": [
+            "--expose-gc",
+            "--max-old-space-size=1536"
+          ],
+          "nodes": 1000,
+          "status": "passed",
+          "baseline": {
+            "objects": {
+              "servers": 0,
+              "documents": 1,
+              "providers": 0,
+              "sockets": 0
+            },
+            "heapUsedBytes": 11874728,
+            "rssBytes": 113803264
+          },
+          "scenarios": [
+            {
+              "result": {
+                "scenario": "kept",
+                "nodes": 1000,
+                "fixtureSha256": "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+                "correctness": "passed",
+                "failedAttemptApplied": false,
+                "draftPreserved": true,
+                "savedAndConverged": true,
+                "loads": 1,
+                "writerCalls": 2,
+                "checkpointCommits": 1,
+                "ttlMs": 30000,
+                "delayAfterFailureMs": 1.5715000000000146,
+                "attempts": [
+                  {
+                    "documentId": 1,
+                    "updateSha256": "82c67495b7dce009a96f032711e2d1534ad624673a8720c84627082430947acf",
+                    "beforeSha256": "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+                    "mergedSha256": "de977b5f087f5200b3bdba8b4bf3310d165e376471a33a3ab4f0156c87d3aea3",
+                    "sameDocumentAsFirst": false,
+                    "sameUpdateAsFirst": false,
+                    "sameBeforeAsFirst": false,
+                    "sameInputsAsFirst": false,
+                    "entryBefore": 0,
+                    "hit": false,
+                    "cacheAfter": {
+                      "entries": 1,
+                      "retainedBytes": 499070,
+                      "hits": 0,
+                      "misses": 1,
+                      "noops": 0,
+                      "bypasses": 0,
+                      "evictions": 0
+                    },
+                    "atMs": 138.800167
+                  },
+                  {
+                    "documentId": 1,
+                    "updateSha256": "82c67495b7dce009a96f032711e2d1534ad624673a8720c84627082430947acf",
+                    "beforeSha256": "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+                    "mergedSha256": "de977b5f087f5200b3bdba8b4bf3310d165e376471a33a3ab4f0156c87d3aea3",
+                    "sameDocumentAsFirst": true,
+                    "sameUpdateAsFirst": true,
+                    "sameBeforeAsFirst": true,
+                    "sameInputsAsFirst": true,
+                    "entryBefore": 1,
+                    "hit": true,
+                    "cacheAfter": {
+                      "entries": 1,
+                      "retainedBytes": 499070,
+                      "hits": 1,
+                      "misses": 1,
+                      "noops": 0,
+                      "bypasses": 0,
+                      "evictions": 0
+                    },
+                    "atMs": 161.56395899999995
+                  }
+                ],
+                "events": [
+                  {
+                    "documentId": 1,
+                    "kind": "transaction",
+                    "atMs": 161.70333399999993
+                  },
+                  {
+                    "documentId": 1,
+                    "kind": "destroy",
+                    "atMs": 215.18925000000002
+                  }
+                ],
+                "cacheAfterCleanup": {
+                  "entries": 0,
+                  "retainedBytes": 0,
+                  "hits": 1,
+                  "misses": 1,
+                  "noops": 0,
+                  "bypasses": 0,
+                  "evictions": 1
+                }
+              },
+              "after": {
+                "objects": {
+                  "servers": 0,
+                  "documents": 1,
+                  "providers": 0,
+                  "sockets": 0
+                },
+                "heapUsedBytes": 14285672,
+                "rssBytes": 126812160
+              }
+            },
+            {
+              "result": {
+                "scenario": "peer-edit",
+                "nodes": 1000,
+                "fixtureSha256": "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+                "correctness": "passed",
+                "failedAttemptApplied": false,
+                "draftPreserved": true,
+                "savedAndConverged": true,
+                "loads": 1,
+                "writerCalls": 2,
+                "checkpointCommits": 1,
+                "ttlMs": 30000,
+                "delayAfterFailureMs": 6.957458999999972,
+                "attempts": [
+                  {
+                    "documentId": 1,
+                    "updateSha256": "82c67495b7dce009a96f032711e2d1534ad624673a8720c84627082430947acf",
+                    "beforeSha256": "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+                    "mergedSha256": "de977b5f087f5200b3bdba8b4bf3310d165e376471a33a3ab4f0156c87d3aea3",
+                    "sameDocumentAsFirst": false,
+                    "sameUpdateAsFirst": false,
+                    "sameBeforeAsFirst": false,
+                    "sameInputsAsFirst": false,
+                    "entryBefore": 0,
+                    "hit": false,
+                    "cacheAfter": {
+                      "entries": 1,
+                      "retainedBytes": 499070,
+                      "hits": 0,
+                      "misses": 1,
+                      "noops": 0,
+                      "bypasses": 0,
+                      "evictions": 0
+                    },
+                    "atMs": 125.80883399999993
+                  },
+                  {
+                    "documentId": 1,
+                    "updateSha256": "82c67495b7dce009a96f032711e2d1534ad624673a8720c84627082430947acf",
+                    "beforeSha256": "ee49200c65c718a7ae9249d45036ddbd90cb547e16160beaad4bc25e4c5c4f43",
+                    "mergedSha256": "f993a8398f06ba836b15ffadf30834919b3c0f108f645926d51ffdf5a9577080",
+                    "sameDocumentAsFirst": true,
+                    "sameUpdateAsFirst": true,
+                    "sameBeforeAsFirst": false,
+                    "sameInputsAsFirst": false,
+                    "entryBefore": 0,
+                    "hit": false,
+                    "cacheAfter": {
+                      "entries": 1,
+                      "retainedBytes": 499101,
+                      "hits": 0,
+                      "misses": 2,
+                      "noops": 0,
+                      "bypasses": 0,
+                      "evictions": 1
+                    },
+                    "atMs": 163.948709
+                  }
+                ],
+                "events": [
+                  {
+                    "documentId": 1,
+                    "kind": "transaction",
+                    "atMs": 128.60912499999995
+                  },
+                  {
+                    "documentId": 1,
+                    "kind": "transaction",
+                    "atMs": 164.04575
+                  },
+                  {
+                    "documentId": 1,
+                    "kind": "destroy",
+                    "atMs": 220.03250000000003
+                  }
+                ],
+                "cacheAfterCleanup": {
+                  "entries": 0,
+                  "retainedBytes": 0,
+                  "hits": 0,
+                  "misses": 2,
+                  "noops": 0,
+                  "bypasses": 0,
+                  "evictions": 2
+                }
+              },
+              "after": {
+                "objects": {
+                  "servers": 0,
+                  "documents": 1,
+                  "providers": 0,
+                  "sockets": 0
+                },
+                "heapUsedBytes": 13646600,
+                "rssBytes": 133136384
+              }
+            },
+            {
+              "result": {
+                "scenario": "client-edit",
+                "nodes": 1000,
+                "fixtureSha256": "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+                "correctness": "passed",
+                "failedAttemptApplied": false,
+                "draftPreserved": true,
+                "savedAndConverged": true,
+                "loads": 1,
+                "writerCalls": 2,
+                "checkpointCommits": 1,
+                "ttlMs": 30000,
+                "delayAfterFailureMs": 0.04854199999999764,
+                "attempts": [
+                  {
+                    "documentId": 1,
+                    "updateSha256": "82c67495b7dce009a96f032711e2d1534ad624673a8720c84627082430947acf",
+                    "beforeSha256": "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+                    "mergedSha256": "de977b5f087f5200b3bdba8b4bf3310d165e376471a33a3ab4f0156c87d3aea3",
+                    "sameDocumentAsFirst": false,
+                    "sameUpdateAsFirst": false,
+                    "sameBeforeAsFirst": false,
+                    "sameInputsAsFirst": false,
+                    "entryBefore": 0,
+                    "hit": false,
+                    "cacheAfter": {
+                      "entries": 1,
+                      "retainedBytes": 499070,
+                      "hits": 0,
+                      "misses": 1,
+                      "noops": 0,
+                      "bypasses": 0,
+                      "evictions": 0
+                    },
+                    "atMs": 107.13145900000018
+                  },
+                  {
+                    "documentId": 1,
+                    "updateSha256": "1b41e211d5161831e341e2b07d60fd39d26821afefbdde16ceb3da6775fa0e75",
+                    "beforeSha256": "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+                    "mergedSha256": "4964e14d871e0905cee76a162d67e5eb4b1c23e0fcc7ad0b9af34f374d2244c5",
+                    "sameDocumentAsFirst": true,
+                    "sameUpdateAsFirst": false,
+                    "sameBeforeAsFirst": true,
+                    "sameInputsAsFirst": false,
+                    "entryBefore": 1,
+                    "hit": false,
+                    "cacheAfter": {
+                      "entries": 1,
+                      "retainedBytes": 499091,
+                      "hits": 0,
+                      "misses": 2,
+                      "noops": 0,
+                      "bypasses": 0,
+                      "evictions": 1
+                    },
+                    "atMs": 140.32783400000017
+                  }
+                ],
+                "events": [
+                  {
+                    "documentId": 1,
+                    "kind": "transaction",
+                    "atMs": 140.35804200000007
+                  },
+                  {
+                    "documentId": 1,
+                    "kind": "destroy",
+                    "atMs": 180.58400000000006
+                  }
+                ],
+                "cacheAfterCleanup": {
+                  "entries": 0,
+                  "retainedBytes": 0,
+                  "hits": 0,
+                  "misses": 2,
+                  "noops": 0,
+                  "bypasses": 0,
+                  "evictions": 2
+                }
+              },
+              "after": {
+                "objects": {
+                  "servers": 0,
+                  "documents": 1,
+                  "providers": 0,
+                  "sockets": 0
+                },
+                "heapUsedBytes": 14053552,
+                "rssBytes": 133349376
+              }
+            },
+            {
+              "result": {
+                "scenario": "unloaded",
+                "nodes": 1000,
+                "fixtureSha256": "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+                "correctness": "passed",
+                "failedAttemptApplied": false,
+                "draftPreserved": true,
+                "savedAndConverged": true,
+                "loads": 2,
+                "writerCalls": 2,
+                "checkpointCommits": 1,
+                "ttlMs": 30000,
+                "delayAfterFailureMs": 0.020666000000346685,
+                "attempts": [
+                  {
+                    "documentId": 1,
+                    "updateSha256": "82c67495b7dce009a96f032711e2d1534ad624673a8720c84627082430947acf",
+                    "beforeSha256": "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+                    "mergedSha256": "de977b5f087f5200b3bdba8b4bf3310d165e376471a33a3ab4f0156c87d3aea3",
+                    "sameDocumentAsFirst": false,
+                    "sameUpdateAsFirst": false,
+                    "sameBeforeAsFirst": false,
+                    "sameInputsAsFirst": false,
+                    "entryBefore": 0,
+                    "hit": false,
+                    "cacheAfter": {
+                      "entries": 1,
+                      "retainedBytes": 499070,
+                      "hits": 0,
+                      "misses": 1,
+                      "noops": 0,
+                      "bypasses": 0,
+                      "evictions": 0
+                    },
+                    "atMs": 104.93820800000003
+                  },
+                  {
+                    "documentId": 2,
+                    "updateSha256": "82c67495b7dce009a96f032711e2d1534ad624673a8720c84627082430947acf",
+                    "beforeSha256": "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+                    "mergedSha256": "de977b5f087f5200b3bdba8b4bf3310d165e376471a33a3ab4f0156c87d3aea3",
+                    "sameDocumentAsFirst": false,
+                    "sameUpdateAsFirst": true,
+                    "sameBeforeAsFirst": true,
+                    "sameInputsAsFirst": false,
+                    "entryBefore": 0,
+                    "hit": false,
+                    "cacheAfter": {
+                      "entries": 1,
+                      "retainedBytes": 499070,
+                      "hits": 0,
+                      "misses": 2,
+                      "noops": 0,
+                      "bypasses": 0,
+                      "evictions": 1
+                    },
+                    "atMs": 161.74266699999998
+                  }
+                ],
+                "events": [
+                  {
+                    "documentId": 1,
+                    "kind": "destroy",
+                    "atMs": 105.47800000000007
+                  },
+                  {
+                    "documentId": 2,
+                    "kind": "transaction",
+                    "atMs": 161.79075000000012
+                  },
+                  {
+                    "documentId": 2,
+                    "kind": "destroy",
+                    "atMs": 197.69399999999996
+                  }
+                ],
+                "cacheAfterCleanup": {
+                  "entries": 0,
+                  "retainedBytes": 0,
+                  "hits": 0,
+                  "misses": 2,
+                  "noops": 0,
+                  "bypasses": 0,
+                  "evictions": 2
+                }
+              },
+              "after": {
+                "objects": {
+                  "servers": 0,
+                  "documents": 1,
+                  "providers": 0,
+                  "sockets": 0
+                },
+                "heapUsedBytes": 14124048,
+                "rssBytes": 135626752
+              }
+            },
+            {
+              "result": {
+                "scenario": "expired",
+                "nodes": 1000,
+                "fixtureSha256": "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+                "correctness": "passed",
+                "failedAttemptApplied": false,
+                "draftPreserved": true,
+                "savedAndConverged": true,
+                "loads": 1,
+                "writerCalls": 2,
+                "checkpointCommits": 1,
+                "ttlMs": 100,
+                "delayAfterFailureMs": 131.133875,
+                "attempts": [
+                  {
+                    "documentId": 1,
+                    "updateSha256": "82c67495b7dce009a96f032711e2d1534ad624673a8720c84627082430947acf",
+                    "beforeSha256": "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+                    "mergedSha256": "de977b5f087f5200b3bdba8b4bf3310d165e376471a33a3ab4f0156c87d3aea3",
+                    "sameDocumentAsFirst": false,
+                    "sameUpdateAsFirst": false,
+                    "sameBeforeAsFirst": false,
+                    "sameInputsAsFirst": false,
+                    "entryBefore": 0,
+                    "hit": false,
+                    "cacheAfter": {
+                      "entries": 1,
+                      "retainedBytes": 499070,
+                      "hits": 0,
+                      "misses": 1,
+                      "noops": 0,
+                      "bypasses": 0,
+                      "evictions": 0
+                    },
+                    "atMs": 108.98691699999972
+                  },
+                  {
+                    "documentId": 1,
+                    "updateSha256": "82c67495b7dce009a96f032711e2d1534ad624673a8720c84627082430947acf",
+                    "beforeSha256": "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+                    "mergedSha256": "de977b5f087f5200b3bdba8b4bf3310d165e376471a33a3ab4f0156c87d3aea3",
+                    "sameDocumentAsFirst": true,
+                    "sameUpdateAsFirst": true,
+                    "sameBeforeAsFirst": true,
+                    "sameInputsAsFirst": true,
+                    "entryBefore": 0,
+                    "hit": false,
+                    "cacheAfter": {
+                      "entries": 1,
+                      "retainedBytes": 499070,
+                      "hits": 0,
+                      "misses": 2,
+                      "noops": 0,
+                      "bypasses": 0,
+                      "evictions": 1
+                    },
+                    "atMs": 279.414542
+                  }
+                ],
+                "events": [
+                  {
+                    "documentId": 1,
+                    "kind": "transaction",
+                    "atMs": 279.466625
+                  },
+                  {
+                    "documentId": 1,
+                    "kind": "destroy",
+                    "atMs": 325.61183299999993
+                  }
+                ],
+                "cacheAfterCleanup": {
+                  "entries": 0,
+                  "retainedBytes": 0,
+                  "hits": 0,
+                  "misses": 2,
+                  "noops": 0,
+                  "bypasses": 0,
+                  "evictions": 2
+                }
+              },
+              "after": {
+                "objects": {
+                  "servers": 0,
+                  "documents": 1,
+                  "providers": 0,
+                  "sockets": 0
+                },
+                "heapUsedBytes": 14278920,
+                "rssBytes": 137199616
+              }
+            },
+            {
+              "result": {
+                "scenario": "denied",
+                "nodes": 1000,
+                "fixtureSha256": "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+                "correctness": "passed",
+                "failedAttemptApplied": false,
+                "draftPreserved": true,
+                "savedAndConverged": false,
+                "loads": 1,
+                "writerCalls": 1,
+                "checkpointCommits": 0,
+                "ttlMs": 30000,
+                "delayAfterFailureMs": 0.007040999999844644,
+                "attempts": [
+                  {
+                    "documentId": 1,
+                    "updateSha256": "82c67495b7dce009a96f032711e2d1534ad624673a8720c84627082430947acf",
+                    "beforeSha256": "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+                    "mergedSha256": "de977b5f087f5200b3bdba8b4bf3310d165e376471a33a3ab4f0156c87d3aea3",
+                    "sameDocumentAsFirst": false,
+                    "sameUpdateAsFirst": false,
+                    "sameBeforeAsFirst": false,
+                    "sameInputsAsFirst": false,
+                    "entryBefore": 0,
+                    "hit": false,
+                    "cacheAfter": {
+                      "entries": 1,
+                      "retainedBytes": 499070,
+                      "hits": 0,
+                      "misses": 1,
+                      "noops": 0,
+                      "bypasses": 0,
+                      "evictions": 0
+                    },
+                    "atMs": 230.0925830000001
+                  }
+                ],
+                "events": [
+                  {
+                    "documentId": 1,
+                    "kind": "destroy",
+                    "atMs": 240.63241599999992
+                  }
+                ],
+                "cacheAfterCleanup": {
+                  "entries": 0,
+                  "retainedBytes": 0,
+                  "hits": 0,
+                  "misses": 1,
+                  "noops": 0,
+                  "bypasses": 0,
+                  "evictions": 1
+                }
+              },
+              "after": {
+                "objects": {
+                  "servers": 0,
+                  "documents": 1,
+                  "providers": 0,
+                  "sockets": 0
+                },
+                "heapUsedBytes": 14378704,
+                "rssBytes": 137527296
+              }
+            }
+          ],
+          "stderr": "(node:45686) ExperimentalWarning: v8.queryObjects() is an experimental feature and might change at any time\n(Use `node --trace-warnings ...` to show where the warning was created)\n[beforeSync] Recovery checkpoint failed\nclosing connection 5b7f06ee-8620-48b3-876f-97e1f4f70cd0 (while handling retry) because of exception Error: Recovery checkpoint failed\n    at Object.beforeSync (file:///private/tmp/module-build-live-retry-final.Az8uIN/checkout/packages/server/src/collaboration.ts:58:29)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async MessageReceiver.readSyncMessage (file:///private/tmp/module-build-live-retry-final.Az8uIN/checkout/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:251:19)\n    at async MessageReceiver.apply (file:///private/tmp/module-build-live-retry-final.Az8uIN/checkout/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:190:5)\n    at async Connection.processMessages (file:///private/tmp/module-build-live-retry-final.Az8uIN/checkout/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:460:6) {\n  code: 4408,\n  reason: 'mb:checkpoint-failed'\n}\n[beforeSync] Recovery checkpoint failed\nclosing connection cd1ba219-6733-4332-b71b-2f18a9352778 (while handling retry) because of exception Error: Recovery checkpoint failed\n    at Object.beforeSync (file:///private/tmp/module-build-live-retry-final.Az8uIN/checkout/packages/server/src/collaboration.ts:58:29)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async MessageReceiver.readSyncMessage (file:///private/tmp/module-build-live-retry-final.Az8uIN/checkout/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:251:19)\n    at async MessageReceiver.apply (file:///private/tmp/module-build-live-retry-final.Az8uIN/checkout/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:190:5)\n    at async Connection.processMessages (file:///private/tmp/module-build-live-retry-final.Az8uIN/checkout/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:460:6) {\n  code: 4408,\n  reason: 'mb:checkpoint-failed'\n}\n[beforeSync] Recovery checkpoint failed\nclosing connection fddc9d80-cebd-49d8-8447-de4314cea1a4 (while handling retry) because of exception Error: Recovery checkpoint failed\n    at Object.beforeSync (file:///private/tmp/module-build-live-retry-final.Az8uIN/checkout/packages/server/src/collaboration.ts:58:29)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async MessageReceiver.readSyncMessage (file:///private/tmp/module-build-live-retry-final.Az8uIN/checkout/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:251:19)\n    at async MessageReceiver.apply (file:///private/tmp/module-build-live-retry-final.Az8uIN/checkout/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:190:5)\n    at async Connection.processMessages (file:///private/tmp/module-build-live-retry-final.Az8uIN/checkout/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:460:6) {\n  code: 4408,\n  reason: 'mb:checkpoint-failed'\n}\n[beforeSync] Recovery checkpoint failed\nclosing connection fb4b4c2f-b17e-4a2d-9b3b-61bc26fe0989 (while handling retry) because of exception Error: Recovery checkpoint failed\n    at Object.beforeSync (file:///private/tmp/module-build-live-retry-final.Az8uIN/checkout/packages/server/src/collaboration.ts:58:29)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async MessageReceiver.readSyncMessage (file:///private/tmp/module-build-live-retry-final.Az8uIN/checkout/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:251:19)\n    at async MessageReceiver.apply (file:///private/tmp/module-build-live-retry-final.Az8uIN/checkout/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:190:5)\n    at async Connection.processMessages (file:///private/tmp/module-build-live-retry-final.Az8uIN/checkout/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:460:6) {\n  code: 4408,\n  reason: 'mb:checkpoint-failed'\n}\n[beforeSync] Recovery checkpoint failed\nclosing connection 7f625343-8692-4ab6-8b9e-6213276b8ad7 (while handling retry) because of exception Error: Recovery checkpoint failed\n    at Object.beforeSync (file:///private/tmp/module-build-live-retry-final.Az8uIN/checkout/packages/server/src/collaboration.ts:58:29)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async MessageReceiver.readSyncMessage (file:///private/tmp/module-build-live-retry-final.Az8uIN/checkout/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:251:19)\n    at async MessageReceiver.apply (file:///private/tmp/module-build-live-retry-final.Az8uIN/checkout/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:190:5)\n    at async Connection.processMessages (file:///private/tmp/module-build-live-retry-final.Az8uIN/checkout/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:460:6) {\n  code: 4408,\n  reason: 'mb:checkpoint-failed'\n}\n[beforeSync] Recovery checkpoint failed\nclosing connection 69e7eb45-0d18-40a6-b6b0-825d3f22bba6 (while handling retry) because of exception Error: Recovery checkpoint failed\n    at Object.beforeSync (file:///private/tmp/module-build-live-retry-final.Az8uIN/checkout/packages/server/src/collaboration.ts:58:29)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async MessageReceiver.readSyncMessage (file:///private/tmp/module-build-live-retry-final.Az8uIN/checkout/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:251:19)\n    at async MessageReceiver.apply (file:///private/tmp/module-build-live-retry-final.Az8uIN/checkout/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:190:5)\n    at async Connection.processMessages (file:///private/tmp/module-build-live-retry-final.Az8uIN/checkout/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:460:6) {\n  code: 4408,\n  reason: 'mb:checkpoint-failed'\n}\n[connected] mb:access-denied\n[beforeHandleMessage] mb:access-denied\nclosing connection 1ca11524-7a60-4240-92d4-bf773ed8c0a1 (while handling retry) because of exception Error: mb:access-denied\n    at failure (file:///private/tmp/module-build-live-retry-final.Az8uIN/checkout/packages/server/src/active-access.ts:19:25)\n    at verify (file:///private/tmp/module-build-live-retry-final.Az8uIN/checkout/packages/server/src/active-access.ts:39:24)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n"
+        }
+      ]
+    }
+  ],
+  "finishedAt": "2026-10-14T11:24:29.940Z"
+}

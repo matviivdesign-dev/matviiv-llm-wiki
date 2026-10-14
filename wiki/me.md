@@ -4,6 +4,7 @@ title: "Me"
 created: 2026-07-26
 updated: 2026-10-14
 sources:
+  - raw/projects/penpot-ai/2026-10-14-live-retry-cycles-implementation.md
   - raw/notes/2026-10-14-module-build-live-retry-cycles.md
   - raw/projects/penpot-ai/2026-10-14-default-lifecycle-implementation.md
   - raw/notes/2026-10-14-module-build-default-lifecycle.md
@@ -58,12 +59,14 @@ tags: []
 
 ## Зараз (2026-10-14)
 
-У роботі: repeated checkpoint failure/retry на одному живому сервері без restart,
-з active anchor і census після кожного циклу; [[module-build-executable-architecture]]. План зафіксовано до коду.
+Live-server failure/retry завершено (`b05c590`): 543 тести й 36 циклів на чистій копії,
+шість циклів на сервер без restart, чернетки/receipts/reload/anchor збережені, counts без накопичення.
+[[module-build-executable-architecture]]. Наступна пропозиція — repeated retry на owned PostgreSQL;
+production cache вимкнений, історичний intermittent failure досі не пояснений.
 
 Default-runtime перевірка завершена (`84257b9`): 529 тестів і 120 WS retry case на чистій копії,
 без додаткових tracked objects. Старий збій не повторився, причина не встановлена; кеш вимкнений.
-[[module-build-executable-architecture]]. Далі — повторні failure/retry на одному живому сервері.
+[[module-build-executable-architecture]]. Повторні failure/retry на одному сервері перевірено `b05c590` вище.
 
 Workspace rapid Retry виправлено (`dc6cadd`, план `2407076`): wait старого transport, свіжий доступ,
 одна спроба на повторні кліки, скасування при виході, та сама чернетка. Чиста копія: 517 тестів + 34 PG,

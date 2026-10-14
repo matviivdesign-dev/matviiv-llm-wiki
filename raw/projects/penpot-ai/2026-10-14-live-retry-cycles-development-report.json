@@ -1,0 +1,1984 @@
+{
+  "feature": "MB-LIFECYCLE-002",
+  "method": "live-server-retry-census-v1",
+  "schemaVersion": 1,
+  "productionEnabled": false,
+  "options": {
+    "profile": "full",
+    "repeats": 3,
+    "snapshots": true,
+    "mode": "live-retry"
+  },
+  "startedAt": "2026-10-14T11:22:04.534Z",
+  "revision": "84257b95d77c7e96b0d521ef2f91bffb97c9ffbb",
+  "workingTree": "dirty",
+  "environment": {
+    "node": "v22.22.3",
+    "v8": "12.4.254.21-node.56",
+    "os": "darwin",
+    "release": "25.6.0",
+    "arch": "arm64",
+    "cpu": "Apple M2 Max",
+    "yjs": "13.6.33",
+    "hocuspocus": "4.7.0"
+  },
+  "limits": [
+    "Default compiler configuration, explicit GC and 1536 MiB old-space bound. PATH-only child environment, 180 s child deadline. No timing or production memory-budget claim.",
+    "Six failure/retry cycles on one live server with an active anchor, reused/distinct files, denied retries and natural unload/reload. No shadow memo; synthetic auth/memory stores, not PostgreSQL durability, browser or a long-running soak.",
+    "First mismatch stops that child and remains failed. Every planned child is reported, not rerun until green.",
+    "Constructor queries each trigger GC, so the four counts are not an atomic snapshot. Heap/RSS and constructor counts do not cover every resource or prove universal leak freedom.",
+    "Optional heap captures only this owned synthetic process immediately after first mismatch; snapshot collection can change reachability. Snapshots are local potentially large debug artifacts, not production/user-process dumps."
+  ],
+  "status": "passed",
+  "cases": [
+    {
+      "nodes": 1000,
+      "samples": [
+        {
+          "childPid": 42370,
+          "execArgv": [
+            "--expose-gc",
+            "--max-old-space-size=1536"
+          ],
+          "nodes": 1000,
+          "status": "passed",
+          "initial": {
+            "objects": {
+              "servers": 0,
+              "documents": 1,
+              "providers": 0,
+              "sockets": 0
+            },
+            "heapUsedBytes": 11847200,
+            "rssBytes": 115310592
+          },
+          "serverStarts": 1,
+          "serverStops": 1,
+          "cycles": [
+            {
+              "cycle": 1,
+              "name": "reused",
+              "mode": "kept",
+              "correctness": "passed",
+              "writerCalls": 2,
+              "writerCompletions": 1,
+              "failedAttemptApplied": false,
+              "draftPreserved": true,
+              "savedAndReloaded": true,
+              "deniedRetry": false,
+              "loads": 2,
+              "receiptRevision": "ba78cb1b30c1521453173e4c61b536b9bb1abdb2908218789550610bc0c44200",
+              "storedRevision": "ba78cb1b30c1521453173e4c61b536b9bb1abdb2908218789550610bc0c44200",
+              "anchorValue": 1,
+              "liveDocuments": [
+                "anchor"
+              ],
+              "after": {
+                "objects": {
+                  "servers": 1,
+                  "documents": 3,
+                  "providers": 1,
+                  "sockets": 1
+                },
+                "heapUsedBytes": 13545696,
+                "rssBytes": 131891200
+              },
+              "serverStarts": 1,
+              "serverStops": 0
+            },
+            {
+              "cycle": 2,
+              "name": "file-2",
+              "mode": "unloaded",
+              "correctness": "passed",
+              "writerCalls": 2,
+              "writerCompletions": 1,
+              "failedAttemptApplied": false,
+              "draftPreserved": true,
+              "savedAndReloaded": true,
+              "deniedRetry": false,
+              "loads": 3,
+              "receiptRevision": "45a7c96fb963ed84c076d0514a0c8580ef921c9652ef282dbcdf8ac83519f261",
+              "storedRevision": "45a7c96fb963ed84c076d0514a0c8580ef921c9652ef282dbcdf8ac83519f261",
+              "anchorValue": 2,
+              "liveDocuments": [
+                "anchor"
+              ],
+              "after": {
+                "objects": {
+                  "servers": 1,
+                  "documents": 3,
+                  "providers": 1,
+                  "sockets": 1
+                },
+                "heapUsedBytes": 13518968,
+                "rssBytes": 132497408
+              },
+              "serverStarts": 1,
+              "serverStops": 0
+            },
+            {
+              "cycle": 3,
+              "name": "reused",
+              "mode": "denied",
+              "correctness": "passed",
+              "writerCalls": 2,
+              "writerCompletions": 1,
+              "failedAttemptApplied": false,
+              "draftPreserved": true,
+              "savedAndReloaded": true,
+              "deniedRetry": true,
+              "loads": 2,
+              "receiptRevision": "7aadbe6eaa317d696c23f691fe3bc1e2cf2aafdd6ae95e3f6aad13b152048178",
+              "storedRevision": "7aadbe6eaa317d696c23f691fe3bc1e2cf2aafdd6ae95e3f6aad13b152048178",
+              "anchorValue": 3,
+              "liveDocuments": [
+                "anchor"
+              ],
+              "after": {
+                "objects": {
+                  "servers": 1,
+                  "documents": 3,
+                  "providers": 1,
+                  "sockets": 1
+                },
+                "heapUsedBytes": 14137272,
+                "rssBytes": 134266880
+              },
+              "serverStarts": 1,
+              "serverStops": 0
+            },
+            {
+              "cycle": 4,
+              "name": "file-4",
+              "mode": "kept",
+              "correctness": "passed",
+              "writerCalls": 2,
+              "writerCompletions": 1,
+              "failedAttemptApplied": false,
+              "draftPreserved": true,
+              "savedAndReloaded": true,
+              "deniedRetry": false,
+              "loads": 2,
+              "receiptRevision": "98eb253a794aa6303b199b05652eecf1e0a9242eb6c362856baad2dc5213f115",
+              "storedRevision": "98eb253a794aa6303b199b05652eecf1e0a9242eb6c362856baad2dc5213f115",
+              "anchorValue": 4,
+              "liveDocuments": [
+                "anchor"
+              ],
+              "after": {
+                "objects": {
+                  "servers": 1,
+                  "documents": 3,
+                  "providers": 1,
+                  "sockets": 1
+                },
+                "heapUsedBytes": 14243552,
+                "rssBytes": 134266880
+              },
+              "serverStarts": 1,
+              "serverStops": 0
+            },
+            {
+              "cycle": 5,
+              "name": "reused",
+              "mode": "unloaded",
+              "correctness": "passed",
+              "writerCalls": 2,
+              "writerCompletions": 1,
+              "failedAttemptApplied": false,
+              "draftPreserved": true,
+              "savedAndReloaded": true,
+              "deniedRetry": false,
+              "loads": 3,
+              "receiptRevision": "61d231a817694e24a18992ad392d3fe6a8da4660839fc0734929244829be4f0b",
+              "storedRevision": "61d231a817694e24a18992ad392d3fe6a8da4660839fc0734929244829be4f0b",
+              "anchorValue": 5,
+              "liveDocuments": [
+                "anchor"
+              ],
+              "after": {
+                "objects": {
+                  "servers": 1,
+                  "documents": 3,
+                  "providers": 1,
+                  "sockets": 1
+                },
+                "heapUsedBytes": 14281864,
+                "rssBytes": 134430720
+              },
+              "serverStarts": 1,
+              "serverStops": 0
+            },
+            {
+              "cycle": 6,
+              "name": "file-6",
+              "mode": "denied",
+              "correctness": "passed",
+              "writerCalls": 2,
+              "writerCompletions": 1,
+              "failedAttemptApplied": false,
+              "draftPreserved": true,
+              "savedAndReloaded": true,
+              "deniedRetry": true,
+              "loads": 2,
+              "receiptRevision": "9f9b7d45b21c4c22c3b7d77613aee1c1bff5ad139de5e4a45dfb9f7a2165eaf5",
+              "storedRevision": "9f9b7d45b21c4c22c3b7d77613aee1c1bff5ad139de5e4a45dfb9f7a2165eaf5",
+              "anchorValue": 6,
+              "liveDocuments": [
+                "anchor"
+              ],
+              "after": {
+                "objects": {
+                  "servers": 1,
+                  "documents": 3,
+                  "providers": 1,
+                  "sockets": 1
+                },
+                "heapUsedBytes": 14325488,
+                "rssBytes": 134348800
+              },
+              "serverStarts": 1,
+              "serverStops": 0
+            }
+          ],
+          "checkpoints": [
+            {
+              "cycle": 1,
+              "file": "reused",
+              "beforeSha256": "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+              "mergedSha256": "ba78cb1b30c1521453173e4c61b536b9bb1abdb2908218789550610bc0c44200",
+              "outcome": "failed"
+            },
+            {
+              "cycle": 1,
+              "file": "reused",
+              "beforeSha256": "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+              "mergedSha256": "ba78cb1b30c1521453173e4c61b536b9bb1abdb2908218789550610bc0c44200",
+              "outcome": "completed"
+            },
+            {
+              "cycle": 2,
+              "file": "file-2",
+              "beforeSha256": "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+              "mergedSha256": "45a7c96fb963ed84c076d0514a0c8580ef921c9652ef282dbcdf8ac83519f261",
+              "outcome": "failed"
+            },
+            {
+              "cycle": 2,
+              "file": "file-2",
+              "beforeSha256": "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+              "mergedSha256": "45a7c96fb963ed84c076d0514a0c8580ef921c9652ef282dbcdf8ac83519f261",
+              "outcome": "completed"
+            },
+            {
+              "cycle": 3,
+              "file": "reused",
+              "beforeSha256": "ba78cb1b30c1521453173e4c61b536b9bb1abdb2908218789550610bc0c44200",
+              "mergedSha256": "7aadbe6eaa317d696c23f691fe3bc1e2cf2aafdd6ae95e3f6aad13b152048178",
+              "outcome": "failed"
+            },
+            {
+              "cycle": 3,
+              "file": "reused",
+              "beforeSha256": "ba78cb1b30c1521453173e4c61b536b9bb1abdb2908218789550610bc0c44200",
+              "mergedSha256": "7aadbe6eaa317d696c23f691fe3bc1e2cf2aafdd6ae95e3f6aad13b152048178",
+              "outcome": "completed"
+            },
+            {
+              "cycle": 4,
+              "file": "file-4",
+              "beforeSha256": "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+              "mergedSha256": "98eb253a794aa6303b199b05652eecf1e0a9242eb6c362856baad2dc5213f115",
+              "outcome": "failed"
+            },
+            {
+              "cycle": 4,
+              "file": "file-4",
+              "beforeSha256": "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+              "mergedSha256": "98eb253a794aa6303b199b05652eecf1e0a9242eb6c362856baad2dc5213f115",
+              "outcome": "completed"
+            },
+            {
+              "cycle": 5,
+              "file": "reused",
+              "beforeSha256": "7aadbe6eaa317d696c23f691fe3bc1e2cf2aafdd6ae95e3f6aad13b152048178",
+              "mergedSha256": "61d231a817694e24a18992ad392d3fe6a8da4660839fc0734929244829be4f0b",
+              "outcome": "failed"
+            },
+            {
+              "cycle": 5,
+              "file": "reused",
+              "beforeSha256": "7aadbe6eaa317d696c23f691fe3bc1e2cf2aafdd6ae95e3f6aad13b152048178",
+              "mergedSha256": "61d231a817694e24a18992ad392d3fe6a8da4660839fc0734929244829be4f0b",
+              "outcome": "completed"
+            },
+            {
+              "cycle": 6,
+              "file": "file-6",
+              "beforeSha256": "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+              "mergedSha256": "9f9b7d45b21c4c22c3b7d77613aee1c1bff5ad139de5e4a45dfb9f7a2165eaf5",
+              "outcome": "failed"
+            },
+            {
+              "cycle": 6,
+              "file": "file-6",
+              "beforeSha256": "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+              "mergedSha256": "9f9b7d45b21c4c22c3b7d77613aee1c1bff5ad139de5e4a45dfb9f7a2165eaf5",
+              "outcome": "completed"
+            }
+          ],
+          "fixtureSha256": "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+          "baseline": {
+            "objects": {
+              "servers": 1,
+              "documents": 3,
+              "providers": 1,
+              "sockets": 1
+            },
+            "heapUsedBytes": 13292864,
+            "rssBytes": 118980608
+          },
+          "progress": {
+            "name": "file-6",
+            "cycle": 6,
+            "mode": "denied",
+            "stage": "reload"
+          },
+          "afterShutdown": {
+            "objects": {
+              "servers": 0,
+              "documents": 1,
+              "providers": 0,
+              "sockets": 0
+            },
+            "heapUsedBytes": 14103488,
+            "rssBytes": 134299648
+          },
+          "stderr": "(node:42370) ExperimentalWarning: v8.queryObjects() is an experimental feature and might change at any time\n(Use `node --trace-warnings ...` to show where the warning was created)\n[beforeSync] Recovery checkpoint failed\nclosing connection 0cccac05-8c0c-424c-97c4-4754b275f5c2 (while handling reused) because of exception Error: Recovery checkpoint failed\n    at Object.beforeSync (file:///Users/bogdanmatviiv/module.build-next/packages/server/src/collaboration.ts:58:29)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async MessageReceiver.readSyncMessage (file:///Users/bogdanmatviiv/module.build-next/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:251:19)\n    at async MessageReceiver.apply (file:///Users/bogdanmatviiv/module.build-next/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:190:5)\n    at async Connection.processMessages (file:///Users/bogdanmatviiv/module.build-next/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:460:6) {\n  code: 4408,\n  reason: 'mb:checkpoint-failed'\n}\n[beforeSync] Recovery checkpoint failed\nclosing connection 31330b56-b3b2-48ad-ba4b-2f4e916fcf8a (while handling file-2) because of exception Error: Recovery checkpoint failed\n    at Object.beforeSync (file:///Users/bogdanmatviiv/module.build-next/packages/server/src/collaboration.ts:58:29)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async MessageReceiver.readSyncMessage (file:///Users/bogdanmatviiv/module.build-next/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:251:19)\n    at async MessageReceiver.apply (file:///Users/bogdanmatviiv/module.build-next/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:190:5)\n    at async Connection.processMessages (file:///Users/bogdanmatviiv/module.build-next/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:460:6) {\n  code: 4408,\n  reason: 'mb:checkpoint-failed'\n}\n[beforeSync] Recovery checkpoint failed\nclosing connection 56372712-3ed4-4cb7-91bc-b2cc03c36f6e (while handling reused) because of exception Error: Recovery checkpoint failed\n    at Object.beforeSync (file:///Users/bogdanmatviiv/module.build-next/packages/server/src/collaboration.ts:58:29)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async MessageReceiver.readSyncMessage (file:///Users/bogdanmatviiv/module.build-next/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:251:19)\n    at async MessageReceiver.apply (file:///Users/bogdanmatviiv/module.build-next/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:190:5)\n    at async Connection.processMessages (file:///Users/bogdanmatviiv/module.build-next/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:460:6) {\n  code: 4408,\n  reason: 'mb:checkpoint-failed'\n}\n[connected] mb:access-denied\n[beforeHandleMessage] mb:access-denied\nclosing connection 80b33d8c-eedb-4f74-a442-6288957068a2 (while handling reused) because of exception Error: mb:access-denied\n    at failure (file:///Users/bogdanmatviiv/module.build-next/packages/server/src/active-access.ts:19:25)\n    at verify (file:///Users/bogdanmatviiv/module.build-next/packages/server/src/active-access.ts:39:24)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n[beforeSync] Recovery checkpoint failed\nclosing connection 3a3da0ae-d251-48f8-b811-ef3a77c8cc5a (while handling file-4) because of exception Error: Recovery checkpoint failed\n    at Object.beforeSync (file:///Users/bogdanmatviiv/module.build-next/packages/server/src/collaboration.ts:58:29)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async MessageReceiver.readSyncMessage (file:///Users/bogdanmatviiv/module.build-next/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:251:19)\n    at async MessageReceiver.apply (file:///Users/bogdanmatviiv/module.build-next/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:190:5)\n    at async Connection.processMessages (file:///Users/bogdanmatviiv/module.build-next/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:460:6) {\n  code: 4408,\n  reason: 'mb:checkpoint-failed'\n}\n[beforeSync] Recovery checkpoint failed\nclosing connection 91c540c8-9315-4071-bea3-2d7911bef97a (while handling reused) because of exception Error: Recovery checkpoint failed\n    at Object.beforeSync (file:///Users/bogdanmatviiv/module.build-next/packages/server/src/collaboration.ts:58:29)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async MessageReceiver.readSyncMessage (file:///Users/bogdanmatviiv/module.build-next/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:251:19)\n    at async MessageReceiver.apply (file:///Users/bogdanmatviiv/module.build-next/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:190:5)\n    at async Connection.processMessages (file:///Users/bogdanmatviiv/module.build-next/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:460:6) {\n  code: 4408,\n  reason: 'mb:checkpoint-failed'\n}\n[beforeSync] Recovery checkpoint failed\nclosing connection 26e23f75-6e2c-4e01-aa9a-72a8104ecdef (while handling file-6) because of exception Error: Recovery checkpoint failed\n    at Object.beforeSync (file:///Users/bogdanmatviiv/module.build-next/packages/server/src/collaboration.ts:58:29)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async MessageReceiver.readSyncMessage (file:///Users/bogdanmatviiv/module.build-next/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:251:19)\n    at async MessageReceiver.apply (file:///Users/bogdanmatviiv/module.build-next/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:190:5)\n    at async Connection.processMessages (file:///Users/bogdanmatviiv/module.build-next/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:460:6) {\n  code: 4408,\n  reason: 'mb:checkpoint-failed'\n}\n[connected] mb:access-denied\n[beforeHandleMessage] mb:access-denied\nclosing connection 03aff207-4e8d-4919-9206-6288408cc271 (while handling file-6) because of exception Error: mb:access-denied\n    at failure (file:///Users/bogdanmatviiv/module.build-next/packages/server/src/active-access.ts:19:25)\n    at verify (file:///Users/bogdanmatviiv/module.build-next/packages/server/src/active-access.ts:39:24)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n"
+        },
+        {
+          "childPid": 42450,
+          "execArgv": [
+            "--expose-gc",
+            "--max-old-space-size=1536"
+          ],
+          "nodes": 1000,
+          "status": "passed",
+          "initial": {
+            "objects": {
+              "servers": 0,
+              "documents": 1,
+              "providers": 0,
+              "sockets": 0
+            },
+            "heapUsedBytes": 11846424,
+            "rssBytes": 113852416
+          },
+          "serverStarts": 1,
+          "serverStops": 1,
+          "cycles": [
+            {
+              "cycle": 1,
+              "name": "reused",
+              "mode": "kept",
+              "correctness": "passed",
+              "writerCalls": 2,
+              "writerCompletions": 1,
+              "failedAttemptApplied": false,
+              "draftPreserved": true,
+              "savedAndReloaded": true,
+              "deniedRetry": false,
+              "loads": 2,
+              "receiptRevision": "70a5ffff6108d0505c541383b23e14bab483b8598e0c6ab80cbd9925e3544928",
+              "storedRevision": "70a5ffff6108d0505c541383b23e14bab483b8598e0c6ab80cbd9925e3544928",
+              "anchorValue": 1,
+              "liveDocuments": [
+                "anchor"
+              ],
+              "after": {
+                "objects": {
+                  "servers": 1,
+                  "documents": 3,
+                  "providers": 1,
+                  "sockets": 1
+                },
+                "heapUsedBytes": 13556824,
+                "rssBytes": 127008768
+              },
+              "serverStarts": 1,
+              "serverStops": 0
+            },
+            {
+              "cycle": 2,
+              "name": "file-2",
+              "mode": "unloaded",
+              "correctness": "passed",
+              "writerCalls": 2,
+              "writerCompletions": 1,
+              "failedAttemptApplied": false,
+              "draftPreserved": true,
+              "savedAndReloaded": true,
+              "deniedRetry": false,
+              "loads": 3,
+              "receiptRevision": "7488ecf5de46d8f7129b280f5bd8a5e41fdb119dab743e14a0afcc9197c48177",
+              "storedRevision": "7488ecf5de46d8f7129b280f5bd8a5e41fdb119dab743e14a0afcc9197c48177",
+              "anchorValue": 2,
+              "liveDocuments": [
+                "anchor"
+              ],
+              "after": {
+                "objects": {
+                  "servers": 1,
+                  "documents": 3,
+                  "providers": 1,
+                  "sockets": 1
+                },
+                "heapUsedBytes": 13542088,
+                "rssBytes": 129122304
+              },
+              "serverStarts": 1,
+              "serverStops": 0
+            },
+            {
+              "cycle": 3,
+              "name": "reused",
+              "mode": "denied",
+              "correctness": "passed",
+              "writerCalls": 2,
+              "writerCompletions": 1,
+              "failedAttemptApplied": false,
+              "draftPreserved": true,
+              "savedAndReloaded": true,
+              "deniedRetry": true,
+              "loads": 2,
+              "receiptRevision": "c2b224b7c585883b0024dbdc81b19586fa15721a8345f251597418326feb95d4",
+              "storedRevision": "c2b224b7c585883b0024dbdc81b19586fa15721a8345f251597418326feb95d4",
+              "anchorValue": 3,
+              "liveDocuments": [
+                "anchor"
+              ],
+              "after": {
+                "objects": {
+                  "servers": 1,
+                  "documents": 3,
+                  "providers": 1,
+                  "sockets": 1
+                },
+                "heapUsedBytes": 14133032,
+                "rssBytes": 129859584
+              },
+              "serverStarts": 1,
+              "serverStops": 0
+            },
+            {
+              "cycle": 4,
+              "name": "file-4",
+              "mode": "kept",
+              "correctness": "passed",
+              "writerCalls": 2,
+              "writerCompletions": 1,
+              "failedAttemptApplied": false,
+              "draftPreserved": true,
+              "savedAndReloaded": true,
+              "deniedRetry": false,
+              "loads": 2,
+              "receiptRevision": "a17a36be62b86967ca2e31d15965ad5a234357435bf136a4f9ea5173244da25a",
+              "storedRevision": "a17a36be62b86967ca2e31d15965ad5a234357435bf136a4f9ea5173244da25a",
+              "anchorValue": 4,
+              "liveDocuments": [
+                "anchor"
+              ],
+              "after": {
+                "objects": {
+                  "servers": 1,
+                  "documents": 3,
+                  "providers": 1,
+                  "sockets": 1
+                },
+                "heapUsedBytes": 14220224,
+                "rssBytes": 130646016
+              },
+              "serverStarts": 1,
+              "serverStops": 0
+            },
+            {
+              "cycle": 5,
+              "name": "reused",
+              "mode": "unloaded",
+              "correctness": "passed",
+              "writerCalls": 2,
+              "writerCompletions": 1,
+              "failedAttemptApplied": false,
+              "draftPreserved": true,
+              "savedAndReloaded": true,
+              "deniedRetry": false,
+              "loads": 3,
+              "receiptRevision": "e7cfb5e03e7aed0dddde8ae6b12ef34834510821ba9cd5f8ca1960ded4e61514",
+              "storedRevision": "e7cfb5e03e7aed0dddde8ae6b12ef34834510821ba9cd5f8ca1960ded4e61514",
+              "anchorValue": 5,
+              "liveDocuments": [
+                "anchor"
+              ],
+              "after": {
+                "objects": {
+                  "servers": 1,
+                  "documents": 3,
+                  "providers": 1,
+                  "sockets": 1
+                },
+                "heapUsedBytes": 14273192,
+                "rssBytes": 130793472
+              },
+              "serverStarts": 1,
+              "serverStops": 0
+            },
+            {
+              "cycle": 6,
+              "name": "file-6",
+              "mode": "denied",
+              "correctness": "passed",
+              "writerCalls": 2,
+              "writerCompletions": 1,
+              "failedAttemptApplied": false,
+              "draftPreserved": true,
+              "savedAndReloaded": true,
+              "deniedRetry": true,
+              "loads": 2,
+              "receiptRevision": "e0cdd41b299ad8ac4ff657d40d924738fdde70c0940f4d6498fa9fb523375851",
+              "storedRevision": "e0cdd41b299ad8ac4ff657d40d924738fdde70c0940f4d6498fa9fb523375851",
+              "anchorValue": 6,
+              "liveDocuments": [
+                "anchor"
+              ],
+              "after": {
+                "objects": {
+                  "servers": 1,
+                  "documents": 3,
+                  "providers": 1,
+                  "sockets": 1
+                },
+                "heapUsedBytes": 14305192,
+                "rssBytes": 133169152
+              },
+              "serverStarts": 1,
+              "serverStops": 0
+            }
+          ],
+          "checkpoints": [
+            {
+              "cycle": 1,
+              "file": "reused",
+              "beforeSha256": "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+              "mergedSha256": "70a5ffff6108d0505c541383b23e14bab483b8598e0c6ab80cbd9925e3544928",
+              "outcome": "failed"
+            },
+            {
+              "cycle": 1,
+              "file": "reused",
+              "beforeSha256": "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+              "mergedSha256": "70a5ffff6108d0505c541383b23e14bab483b8598e0c6ab80cbd9925e3544928",
+              "outcome": "completed"
+            },
+            {
+              "cycle": 2,
+              "file": "file-2",
+              "beforeSha256": "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+              "mergedSha256": "7488ecf5de46d8f7129b280f5bd8a5e41fdb119dab743e14a0afcc9197c48177",
+              "outcome": "failed"
+            },
+            {
+              "cycle": 2,
+              "file": "file-2",
+              "beforeSha256": "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+              "mergedSha256": "7488ecf5de46d8f7129b280f5bd8a5e41fdb119dab743e14a0afcc9197c48177",
+              "outcome": "completed"
+            },
+            {
+              "cycle": 3,
+              "file": "reused",
+              "beforeSha256": "70a5ffff6108d0505c541383b23e14bab483b8598e0c6ab80cbd9925e3544928",
+              "mergedSha256": "c2b224b7c585883b0024dbdc81b19586fa15721a8345f251597418326feb95d4",
+              "outcome": "failed"
+            },
+            {
+              "cycle": 3,
+              "file": "reused",
+              "beforeSha256": "70a5ffff6108d0505c541383b23e14bab483b8598e0c6ab80cbd9925e3544928",
+              "mergedSha256": "c2b224b7c585883b0024dbdc81b19586fa15721a8345f251597418326feb95d4",
+              "outcome": "completed"
+            },
+            {
+              "cycle": 4,
+              "file": "file-4",
+              "beforeSha256": "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+              "mergedSha256": "a17a36be62b86967ca2e31d15965ad5a234357435bf136a4f9ea5173244da25a",
+              "outcome": "failed"
+            },
+            {
+              "cycle": 4,
+              "file": "file-4",
+              "beforeSha256": "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+              "mergedSha256": "a17a36be62b86967ca2e31d15965ad5a234357435bf136a4f9ea5173244da25a",
+              "outcome": "completed"
+            },
+            {
+              "cycle": 5,
+              "file": "reused",
+              "beforeSha256": "c2b224b7c585883b0024dbdc81b19586fa15721a8345f251597418326feb95d4",
+              "mergedSha256": "e7cfb5e03e7aed0dddde8ae6b12ef34834510821ba9cd5f8ca1960ded4e61514",
+              "outcome": "failed"
+            },
+            {
+              "cycle": 5,
+              "file": "reused",
+              "beforeSha256": "c2b224b7c585883b0024dbdc81b19586fa15721a8345f251597418326feb95d4",
+              "mergedSha256": "e7cfb5e03e7aed0dddde8ae6b12ef34834510821ba9cd5f8ca1960ded4e61514",
+              "outcome": "completed"
+            },
+            {
+              "cycle": 6,
+              "file": "file-6",
+              "beforeSha256": "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+              "mergedSha256": "e0cdd41b299ad8ac4ff657d40d924738fdde70c0940f4d6498fa9fb523375851",
+              "outcome": "failed"
+            },
+            {
+              "cycle": 6,
+              "file": "file-6",
+              "beforeSha256": "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+              "mergedSha256": "e0cdd41b299ad8ac4ff657d40d924738fdde70c0940f4d6498fa9fb523375851",
+              "outcome": "completed"
+            }
+          ],
+          "fixtureSha256": "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+          "baseline": {
+            "objects": {
+              "servers": 1,
+              "documents": 3,
+              "providers": 1,
+              "sockets": 1
+            },
+            "heapUsedBytes": 13334952,
+            "rssBytes": 117489664
+          },
+          "progress": {
+            "name": "file-6",
+            "cycle": 6,
+            "mode": "denied",
+            "stage": "reload"
+          },
+          "afterShutdown": {
+            "objects": {
+              "servers": 0,
+              "documents": 1,
+              "providers": 0,
+              "sockets": 0
+            },
+            "heapUsedBytes": 14095952,
+            "rssBytes": 132808704
+          },
+          "stderr": "(node:42450) ExperimentalWarning: v8.queryObjects() is an experimental feature and might change at any time\n(Use `node --trace-warnings ...` to show where the warning was created)\n[beforeSync] Recovery checkpoint failed\nclosing connection a1432a6c-a40d-492d-80f2-c45d689e07cc (while handling reused) because of exception Error: Recovery checkpoint failed\n    at Object.beforeSync (file:///Users/bogdanmatviiv/module.build-next/packages/server/src/collaboration.ts:58:29)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async MessageReceiver.readSyncMessage (file:///Users/bogdanmatviiv/module.build-next/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:251:19)\n    at async MessageReceiver.apply (file:///Users/bogdanmatviiv/module.build-next/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:190:5)\n    at async Connection.processMessages (file:///Users/bogdanmatviiv/module.build-next/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:460:6) {\n  code: 4408,\n  reason: 'mb:checkpoint-failed'\n}\n[beforeSync] Recovery checkpoint failed\nclosing connection d5edb442-488c-4b94-bb26-91fddaac2d78 (while handling file-2) because of exception Error: Recovery checkpoint failed\n    at Object.beforeSync (file:///Users/bogdanmatviiv/module.build-next/packages/server/src/collaboration.ts:58:29)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async MessageReceiver.readSyncMessage (file:///Users/bogdanmatviiv/module.build-next/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:251:19)\n    at async MessageReceiver.apply (file:///Users/bogdanmatviiv/module.build-next/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:190:5)\n    at async Connection.processMessages (file:///Users/bogdanmatviiv/module.build-next/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:460:6) {\n  code: 4408,\n  reason: 'mb:checkpoint-failed'\n}\n[beforeSync] Recovery checkpoint failed\nclosing connection 19b4e60f-1b93-4b32-9b19-2d063a265ce2 (while handling reused) because of exception Error: Recovery checkpoint failed\n    at Object.beforeSync (file:///Users/bogdanmatviiv/module.build-next/packages/server/src/collaboration.ts:58:29)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async MessageReceiver.readSyncMessage (file:///Users/bogdanmatviiv/module.build-next/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:251:19)\n    at async MessageReceiver.apply (file:///Users/bogdanmatviiv/module.build-next/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:190:5)\n    at async Connection.processMessages (file:///Users/bogdanmatviiv/module.build-next/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:460:6) {\n  code: 4408,\n  reason: 'mb:checkpoint-failed'\n}\n[connected] mb:access-denied\n[beforeHandleMessage] mb:access-denied\nclosing connection 6535525e-a1c7-4615-baec-590c8342f975 (while handling reused) because of exception Error: mb:access-denied\n    at failure (file:///Users/bogdanmatviiv/module.build-next/packages/server/src/active-access.ts:19:25)\n    at verify (file:///Users/bogdanmatviiv/module.build-next/packages/server/src/active-access.ts:39:24)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n[beforeSync] Recovery checkpoint failed\nclosing connection 1dcd7b59-3f51-4e10-9242-eb9fa3589bf9 (while handling file-4) because of exception Error: Recovery checkpoint failed\n    at Object.beforeSync (file:///Users/bogdanmatviiv/module.build-next/packages/server/src/collaboration.ts:58:29)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async MessageReceiver.readSyncMessage (file:///Users/bogdanmatviiv/module.build-next/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:251:19)\n    at async MessageReceiver.apply (file:///Users/bogdanmatviiv/module.build-next/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:190:5)\n    at async Connection.processMessages (file:///Users/bogdanmatviiv/module.build-next/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:460:6) {\n  code: 4408,\n  reason: 'mb:checkpoint-failed'\n}\n[beforeSync] Recovery checkpoint failed\nclosing connection 742df06c-2b51-4f1b-becb-4614c5895589 (while handling reused) because of exception Error: Recovery checkpoint failed\n    at Object.beforeSync (file:///Users/bogdanmatviiv/module.build-next/packages/server/src/collaboration.ts:58:29)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async MessageReceiver.readSyncMessage (file:///Users/bogdanmatviiv/module.build-next/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:251:19)\n    at async MessageReceiver.apply (file:///Users/bogdanmatviiv/module.build-next/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:190:5)\n    at async Connection.processMessages (file:///Users/bogdanmatviiv/module.build-next/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:460:6) {\n  code: 4408,\n  reason: 'mb:checkpoint-failed'\n}\n[beforeSync] Recovery checkpoint failed\nclosing connection 3b565ca2-af85-4844-b6a3-08b20787a230 (while handling file-6) because of exception Error: Recovery checkpoint failed\n    at Object.beforeSync (file:///Users/bogdanmatviiv/module.build-next/packages/server/src/collaboration.ts:58:29)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async MessageReceiver.readSyncMessage (file:///Users/bogdanmatviiv/module.build-next/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:251:19)\n    at async MessageReceiver.apply (file:///Users/bogdanmatviiv/module.build-next/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:190:5)\n    at async Connection.processMessages (file:///Users/bogdanmatviiv/module.build-next/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:460:6) {\n  code: 4408,\n  reason: 'mb:checkpoint-failed'\n}\n[connected] mb:access-denied\n[beforeHandleMessage] mb:access-denied\nclosing connection fedbfabf-180b-42a3-b1ec-e9b5af9f3971 (while handling file-6) because of exception Error: mb:access-denied\n    at failure (file:///Users/bogdanmatviiv/module.build-next/packages/server/src/active-access.ts:19:25)\n    at verify (file:///Users/bogdanmatviiv/module.build-next/packages/server/src/active-access.ts:39:24)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n"
+        },
+        {
+          "childPid": 42571,
+          "execArgv": [
+            "--expose-gc",
+            "--max-old-space-size=1536"
+          ],
+          "nodes": 1000,
+          "status": "passed",
+          "initial": {
+            "objects": {
+              "servers": 0,
+              "documents": 1,
+              "providers": 0,
+              "sockets": 0
+            },
+            "heapUsedBytes": 11847160,
+            "rssBytes": 115097600
+          },
+          "serverStarts": 1,
+          "serverStops": 1,
+          "cycles": [
+            {
+              "cycle": 1,
+              "name": "reused",
+              "mode": "kept",
+              "correctness": "passed",
+              "writerCalls": 2,
+              "writerCompletions": 1,
+              "failedAttemptApplied": false,
+              "draftPreserved": true,
+              "savedAndReloaded": true,
+              "deniedRetry": false,
+              "loads": 2,
+              "receiptRevision": "17a0f9519e1e152018b232f70ee31699de3aab02f4f2553ea6df70818fad9b91",
+              "storedRevision": "17a0f9519e1e152018b232f70ee31699de3aab02f4f2553ea6df70818fad9b91",
+              "anchorValue": 1,
+              "liveDocuments": [
+                "anchor"
+              ],
+              "after": {
+                "objects": {
+                  "servers": 1,
+                  "documents": 3,
+                  "providers": 1,
+                  "sockets": 1
+                },
+                "heapUsedBytes": 13651440,
+                "rssBytes": 129318912
+              },
+              "serverStarts": 1,
+              "serverStops": 0
+            },
+            {
+              "cycle": 2,
+              "name": "file-2",
+              "mode": "unloaded",
+              "correctness": "passed",
+              "writerCalls": 2,
+              "writerCompletions": 1,
+              "failedAttemptApplied": false,
+              "draftPreserved": true,
+              "savedAndReloaded": true,
+              "deniedRetry": false,
+              "loads": 3,
+              "receiptRevision": "b9cc5a2300b6edd4c9c39291c9c03264d906be912d4870c69297835a1e44e006",
+              "storedRevision": "b9cc5a2300b6edd4c9c39291c9c03264d906be912d4870c69297835a1e44e006",
+              "anchorValue": 2,
+              "liveDocuments": [
+                "anchor"
+              ],
+              "after": {
+                "objects": {
+                  "servers": 1,
+                  "documents": 3,
+                  "providers": 1,
+                  "sockets": 1
+                },
+                "heapUsedBytes": 13470032,
+                "rssBytes": 129744896
+              },
+              "serverStarts": 1,
+              "serverStops": 0
+            },
+            {
+              "cycle": 3,
+              "name": "reused",
+              "mode": "denied",
+              "correctness": "passed",
+              "writerCalls": 2,
+              "writerCompletions": 1,
+              "failedAttemptApplied": false,
+              "draftPreserved": true,
+              "savedAndReloaded": true,
+              "deniedRetry": true,
+              "loads": 2,
+              "receiptRevision": "8dff0c5385b609de03ef67e0b37adc3a6c9e72509b0638b16533a74f78e48c8a",
+              "storedRevision": "8dff0c5385b609de03ef67e0b37adc3a6c9e72509b0638b16533a74f78e48c8a",
+              "anchorValue": 3,
+              "liveDocuments": [
+                "anchor"
+              ],
+              "after": {
+                "objects": {
+                  "servers": 1,
+                  "documents": 3,
+                  "providers": 1,
+                  "sockets": 1
+                },
+                "heapUsedBytes": 14099136,
+                "rssBytes": 130793472
+              },
+              "serverStarts": 1,
+              "serverStops": 0
+            },
+            {
+              "cycle": 4,
+              "name": "file-4",
+              "mode": "kept",
+              "correctness": "passed",
+              "writerCalls": 2,
+              "writerCompletions": 1,
+              "failedAttemptApplied": false,
+              "draftPreserved": true,
+              "savedAndReloaded": true,
+              "deniedRetry": false,
+              "loads": 2,
+              "receiptRevision": "3e5d3df11fc4774415d02821b125cf7150c2a7722917e5827ca897b7276a8a21",
+              "storedRevision": "3e5d3df11fc4774415d02821b125cf7150c2a7722917e5827ca897b7276a8a21",
+              "anchorValue": 4,
+              "liveDocuments": [
+                "anchor"
+              ],
+              "after": {
+                "objects": {
+                  "servers": 1,
+                  "documents": 3,
+                  "providers": 1,
+                  "sockets": 1
+                },
+                "heapUsedBytes": 14197232,
+                "rssBytes": 131235840
+              },
+              "serverStarts": 1,
+              "serverStops": 0
+            },
+            {
+              "cycle": 5,
+              "name": "reused",
+              "mode": "unloaded",
+              "correctness": "passed",
+              "writerCalls": 2,
+              "writerCompletions": 1,
+              "failedAttemptApplied": false,
+              "draftPreserved": true,
+              "savedAndReloaded": true,
+              "deniedRetry": false,
+              "loads": 3,
+              "receiptRevision": "ba9cfe6dd6ae3ca7db0ba2f848996a45b129daa60c7c9010ceb8ec879230b019",
+              "storedRevision": "ba9cfe6dd6ae3ca7db0ba2f848996a45b129daa60c7c9010ceb8ec879230b019",
+              "anchorValue": 5,
+              "liveDocuments": [
+                "anchor"
+              ],
+              "after": {
+                "objects": {
+                  "servers": 1,
+                  "documents": 3,
+                  "providers": 1,
+                  "sockets": 1
+                },
+                "heapUsedBytes": 14244552,
+                "rssBytes": 132333568
+              },
+              "serverStarts": 1,
+              "serverStops": 0
+            },
+            {
+              "cycle": 6,
+              "name": "file-6",
+              "mode": "denied",
+              "correctness": "passed",
+              "writerCalls": 2,
+              "writerCompletions": 1,
+              "failedAttemptApplied": false,
+              "draftPreserved": true,
+              "savedAndReloaded": true,
+              "deniedRetry": true,
+              "loads": 2,
+              "receiptRevision": "21d49e3b8d0753a90f86b85002c9d9b846de002ccddd1ce47faa2dca469b1d22",
+              "storedRevision": "21d49e3b8d0753a90f86b85002c9d9b846de002ccddd1ce47faa2dca469b1d22",
+              "anchorValue": 6,
+              "liveDocuments": [
+                "anchor"
+              ],
+              "after": {
+                "objects": {
+                  "servers": 1,
+                  "documents": 3,
+                  "providers": 1,
+                  "sockets": 1
+                },
+                "heapUsedBytes": 14351264,
+                "rssBytes": 132464640
+              },
+              "serverStarts": 1,
+              "serverStops": 0
+            }
+          ],
+          "checkpoints": [
+            {
+              "cycle": 1,
+              "file": "reused",
+              "beforeSha256": "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+              "mergedSha256": "17a0f9519e1e152018b232f70ee31699de3aab02f4f2553ea6df70818fad9b91",
+              "outcome": "failed"
+            },
+            {
+              "cycle": 1,
+              "file": "reused",
+              "beforeSha256": "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+              "mergedSha256": "17a0f9519e1e152018b232f70ee31699de3aab02f4f2553ea6df70818fad9b91",
+              "outcome": "completed"
+            },
+            {
+              "cycle": 2,
+              "file": "file-2",
+              "beforeSha256": "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+              "mergedSha256": "b9cc5a2300b6edd4c9c39291c9c03264d906be912d4870c69297835a1e44e006",
+              "outcome": "failed"
+            },
+            {
+              "cycle": 2,
+              "file": "file-2",
+              "beforeSha256": "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+              "mergedSha256": "b9cc5a2300b6edd4c9c39291c9c03264d906be912d4870c69297835a1e44e006",
+              "outcome": "completed"
+            },
+            {
+              "cycle": 3,
+              "file": "reused",
+              "beforeSha256": "17a0f9519e1e152018b232f70ee31699de3aab02f4f2553ea6df70818fad9b91",
+              "mergedSha256": "8dff0c5385b609de03ef67e0b37adc3a6c9e72509b0638b16533a74f78e48c8a",
+              "outcome": "failed"
+            },
+            {
+              "cycle": 3,
+              "file": "reused",
+              "beforeSha256": "17a0f9519e1e152018b232f70ee31699de3aab02f4f2553ea6df70818fad9b91",
+              "mergedSha256": "8dff0c5385b609de03ef67e0b37adc3a6c9e72509b0638b16533a74f78e48c8a",
+              "outcome": "completed"
+            },
+            {
+              "cycle": 4,
+              "file": "file-4",
+              "beforeSha256": "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+              "mergedSha256": "3e5d3df11fc4774415d02821b125cf7150c2a7722917e5827ca897b7276a8a21",
+              "outcome": "failed"
+            },
+            {
+              "cycle": 4,
+              "file": "file-4",
+              "beforeSha256": "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+              "mergedSha256": "3e5d3df11fc4774415d02821b125cf7150c2a7722917e5827ca897b7276a8a21",
+              "outcome": "completed"
+            },
+            {
+              "cycle": 5,
+              "file": "reused",
+              "beforeSha256": "8dff0c5385b609de03ef67e0b37adc3a6c9e72509b0638b16533a74f78e48c8a",
+              "mergedSha256": "ba9cfe6dd6ae3ca7db0ba2f848996a45b129daa60c7c9010ceb8ec879230b019",
+              "outcome": "failed"
+            },
+            {
+              "cycle": 5,
+              "file": "reused",
+              "beforeSha256": "8dff0c5385b609de03ef67e0b37adc3a6c9e72509b0638b16533a74f78e48c8a",
+              "mergedSha256": "ba9cfe6dd6ae3ca7db0ba2f848996a45b129daa60c7c9010ceb8ec879230b019",
+              "outcome": "completed"
+            },
+            {
+              "cycle": 6,
+              "file": "file-6",
+              "beforeSha256": "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+              "mergedSha256": "21d49e3b8d0753a90f86b85002c9d9b846de002ccddd1ce47faa2dca469b1d22",
+              "outcome": "failed"
+            },
+            {
+              "cycle": 6,
+              "file": "file-6",
+              "beforeSha256": "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+              "mergedSha256": "21d49e3b8d0753a90f86b85002c9d9b846de002ccddd1ce47faa2dca469b1d22",
+              "outcome": "completed"
+            }
+          ],
+          "fixtureSha256": "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+          "baseline": {
+            "objects": {
+              "servers": 1,
+              "documents": 3,
+              "providers": 1,
+              "sockets": 1
+            },
+            "heapUsedBytes": 13293248,
+            "rssBytes": 118259712
+          },
+          "progress": {
+            "name": "file-6",
+            "cycle": 6,
+            "mode": "denied",
+            "stage": "reload"
+          },
+          "afterShutdown": {
+            "objects": {
+              "servers": 0,
+              "documents": 1,
+              "providers": 0,
+              "sockets": 0
+            },
+            "heapUsedBytes": 14142200,
+            "rssBytes": 132333568
+          },
+          "stderr": "(node:42571) ExperimentalWarning: v8.queryObjects() is an experimental feature and might change at any time\n(Use `node --trace-warnings ...` to show where the warning was created)\n[beforeSync] Recovery checkpoint failed\nclosing connection 564f9d85-395b-4f52-85f8-b936ab4ae89a (while handling reused) because of exception Error: Recovery checkpoint failed\n    at Object.beforeSync (file:///Users/bogdanmatviiv/module.build-next/packages/server/src/collaboration.ts:58:29)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async MessageReceiver.readSyncMessage (file:///Users/bogdanmatviiv/module.build-next/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:251:19)\n    at async MessageReceiver.apply (file:///Users/bogdanmatviiv/module.build-next/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:190:5)\n    at async Connection.processMessages (file:///Users/bogdanmatviiv/module.build-next/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:460:6) {\n  code: 4408,\n  reason: 'mb:checkpoint-failed'\n}\n[beforeSync] Recovery checkpoint failed\nclosing connection 7a78690d-7ecd-4e21-a821-b6a8c3714770 (while handling file-2) because of exception Error: Recovery checkpoint failed\n    at Object.beforeSync (file:///Users/bogdanmatviiv/module.build-next/packages/server/src/collaboration.ts:58:29)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async MessageReceiver.readSyncMessage (file:///Users/bogdanmatviiv/module.build-next/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:251:19)\n    at async MessageReceiver.apply (file:///Users/bogdanmatviiv/module.build-next/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:190:5)\n    at async Connection.processMessages (file:///Users/bogdanmatviiv/module.build-next/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:460:6) {\n  code: 4408,\n  reason: 'mb:checkpoint-failed'\n}\n[beforeSync] Recovery checkpoint failed\nclosing connection b3e41272-59a3-4f90-afc9-659862844909 (while handling reused) because of exception Error: Recovery checkpoint failed\n    at Object.beforeSync (file:///Users/bogdanmatviiv/module.build-next/packages/server/src/collaboration.ts:58:29)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async MessageReceiver.readSyncMessage (file:///Users/bogdanmatviiv/module.build-next/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:251:19)\n    at async MessageReceiver.apply (file:///Users/bogdanmatviiv/module.build-next/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:190:5)\n    at async Connection.processMessages (file:///Users/bogdanmatviiv/module.build-next/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:460:6) {\n  code: 4408,\n  reason: 'mb:checkpoint-failed'\n}\n[connected] mb:access-denied\n[beforeHandleMessage] mb:access-denied\nclosing connection a45fa3d5-34ce-45ec-b2bd-060321eca8d2 (while handling reused) because of exception Error: mb:access-denied\n    at failure (file:///Users/bogdanmatviiv/module.build-next/packages/server/src/active-access.ts:19:25)\n    at verify (file:///Users/bogdanmatviiv/module.build-next/packages/server/src/active-access.ts:39:24)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n[beforeSync] Recovery checkpoint failed\nclosing connection 1ffa2833-d79a-4789-8f32-c20363433e13 (while handling file-4) because of exception Error: Recovery checkpoint failed\n    at Object.beforeSync (file:///Users/bogdanmatviiv/module.build-next/packages/server/src/collaboration.ts:58:29)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async MessageReceiver.readSyncMessage (file:///Users/bogdanmatviiv/module.build-next/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:251:19)\n    at async MessageReceiver.apply (file:///Users/bogdanmatviiv/module.build-next/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:190:5)\n    at async Connection.processMessages (file:///Users/bogdanmatviiv/module.build-next/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:460:6) {\n  code: 4408,\n  reason: 'mb:checkpoint-failed'\n}\n[beforeSync] Recovery checkpoint failed\nclosing connection 2a0faf9e-4a4f-433d-a3af-9995d6b0992b (while handling reused) because of exception Error: Recovery checkpoint failed\n    at Object.beforeSync (file:///Users/bogdanmatviiv/module.build-next/packages/server/src/collaboration.ts:58:29)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async MessageReceiver.readSyncMessage (file:///Users/bogdanmatviiv/module.build-next/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:251:19)\n    at async MessageReceiver.apply (file:///Users/bogdanmatviiv/module.build-next/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:190:5)\n    at async Connection.processMessages (file:///Users/bogdanmatviiv/module.build-next/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:460:6) {\n  code: 4408,\n  reason: 'mb:checkpoint-failed'\n}\n[beforeSync] Recovery checkpoint failed\nclosing connection ee07b21a-1ba9-4060-9f40-30190b411971 (while handling file-6) because of exception Error: Recovery checkpoint failed\n    at Object.beforeSync (file:///Users/bogdanmatviiv/module.build-next/packages/server/src/collaboration.ts:58:29)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async MessageReceiver.readSyncMessage (file:///Users/bogdanmatviiv/module.build-next/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:251:19)\n    at async MessageReceiver.apply (file:///Users/bogdanmatviiv/module.build-next/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:190:5)\n    at async Connection.processMessages (file:///Users/bogdanmatviiv/module.build-next/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:460:6) {\n  code: 4408,\n  reason: 'mb:checkpoint-failed'\n}\n[connected] mb:access-denied\n[beforeHandleMessage] mb:access-denied\nclosing connection 6bf4facd-446a-4cd9-82b8-dd80f575ce59 (while handling file-6) because of exception Error: mb:access-denied\n    at failure (file:///Users/bogdanmatviiv/module.build-next/packages/server/src/active-access.ts:19:25)\n    at verify (file:///Users/bogdanmatviiv/module.build-next/packages/server/src/active-access.ts:39:24)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n"
+        }
+      ]
+    },
+    {
+      "nodes": 10000,
+      "samples": [
+        {
+          "childPid": 42680,
+          "execArgv": [
+            "--expose-gc",
+            "--max-old-space-size=1536"
+          ],
+          "nodes": 10000,
+          "status": "passed",
+          "initial": {
+            "objects": {
+              "servers": 0,
+              "documents": 1,
+              "providers": 0,
+              "sockets": 0
+            },
+            "heapUsedBytes": 11847336,
+            "rssBytes": 113803264
+          },
+          "serverStarts": 1,
+          "serverStops": 1,
+          "cycles": [
+            {
+              "cycle": 1,
+              "name": "reused",
+              "mode": "kept",
+              "correctness": "passed",
+              "writerCalls": 2,
+              "writerCompletions": 1,
+              "failedAttemptApplied": false,
+              "draftPreserved": true,
+              "savedAndReloaded": true,
+              "deniedRetry": false,
+              "loads": 2,
+              "receiptRevision": "3f1ae8a002390c0c506cef121d5a964de3d195027da94ef882f53293395bcff7",
+              "storedRevision": "3f1ae8a002390c0c506cef121d5a964de3d195027da94ef882f53293395bcff7",
+              "anchorValue": 1,
+              "liveDocuments": [
+                "anchor"
+              ],
+              "after": {
+                "objects": {
+                  "servers": 1,
+                  "documents": 3,
+                  "providers": 1,
+                  "sockets": 1
+                },
+                "heapUsedBytes": 13562600,
+                "rssBytes": 189071360
+              },
+              "serverStarts": 1,
+              "serverStops": 0
+            },
+            {
+              "cycle": 2,
+              "name": "file-2",
+              "mode": "unloaded",
+              "correctness": "passed",
+              "writerCalls": 2,
+              "writerCompletions": 1,
+              "failedAttemptApplied": false,
+              "draftPreserved": true,
+              "savedAndReloaded": true,
+              "deniedRetry": false,
+              "loads": 3,
+              "receiptRevision": "512c8cbddc6b72becb52ee4a082d09ba5747acd3930cc9aaaafa54e3dbaa6af3",
+              "storedRevision": "512c8cbddc6b72becb52ee4a082d09ba5747acd3930cc9aaaafa54e3dbaa6af3",
+              "anchorValue": 2,
+              "liveDocuments": [
+                "anchor"
+              ],
+              "after": {
+                "objects": {
+                  "servers": 1,
+                  "documents": 3,
+                  "providers": 1,
+                  "sockets": 1
+                },
+                "heapUsedBytes": 13488360,
+                "rssBytes": 191004672
+              },
+              "serverStarts": 1,
+              "serverStops": 0
+            },
+            {
+              "cycle": 3,
+              "name": "reused",
+              "mode": "denied",
+              "correctness": "passed",
+              "writerCalls": 2,
+              "writerCompletions": 1,
+              "failedAttemptApplied": false,
+              "draftPreserved": true,
+              "savedAndReloaded": true,
+              "deniedRetry": true,
+              "loads": 2,
+              "receiptRevision": "31c983b4cdaedca17707ee733e2a67c7a0be378362a685029857caff197d06dd",
+              "storedRevision": "31c983b4cdaedca17707ee733e2a67c7a0be378362a685029857caff197d06dd",
+              "anchorValue": 3,
+              "liveDocuments": [
+                "anchor"
+              ],
+              "after": {
+                "objects": {
+                  "servers": 1,
+                  "documents": 3,
+                  "providers": 1,
+                  "sockets": 1
+                },
+                "heapUsedBytes": 14030088,
+                "rssBytes": 204931072
+              },
+              "serverStarts": 1,
+              "serverStops": 0
+            },
+            {
+              "cycle": 4,
+              "name": "file-4",
+              "mode": "kept",
+              "correctness": "passed",
+              "writerCalls": 2,
+              "writerCompletions": 1,
+              "failedAttemptApplied": false,
+              "draftPreserved": true,
+              "savedAndReloaded": true,
+              "deniedRetry": false,
+              "loads": 2,
+              "receiptRevision": "9d4405e1f64ecc291155a6f7a827243ec22a2914fc34d457b086779a9eba7065",
+              "storedRevision": "9d4405e1f64ecc291155a6f7a827243ec22a2914fc34d457b086779a9eba7065",
+              "anchorValue": 4,
+              "liveDocuments": [
+                "anchor"
+              ],
+              "after": {
+                "objects": {
+                  "servers": 1,
+                  "documents": 3,
+                  "providers": 1,
+                  "sockets": 1
+                },
+                "heapUsedBytes": 14087064,
+                "rssBytes": 206618624
+              },
+              "serverStarts": 1,
+              "serverStops": 0
+            },
+            {
+              "cycle": 5,
+              "name": "reused",
+              "mode": "unloaded",
+              "correctness": "passed",
+              "writerCalls": 2,
+              "writerCompletions": 1,
+              "failedAttemptApplied": false,
+              "draftPreserved": true,
+              "savedAndReloaded": true,
+              "deniedRetry": false,
+              "loads": 3,
+              "receiptRevision": "d2f989986f42de8bf3af89a98a577f73c00f305675938d2c5384500cdce8aa5e",
+              "storedRevision": "d2f989986f42de8bf3af89a98a577f73c00f305675938d2c5384500cdce8aa5e",
+              "anchorValue": 5,
+              "liveDocuments": [
+                "anchor"
+              ],
+              "after": {
+                "objects": {
+                  "servers": 1,
+                  "documents": 3,
+                  "providers": 1,
+                  "sockets": 1
+                },
+                "heapUsedBytes": 14195608,
+                "rssBytes": 209977344
+              },
+              "serverStarts": 1,
+              "serverStops": 0
+            },
+            {
+              "cycle": 6,
+              "name": "file-6",
+              "mode": "denied",
+              "correctness": "passed",
+              "writerCalls": 2,
+              "writerCompletions": 1,
+              "failedAttemptApplied": false,
+              "draftPreserved": true,
+              "savedAndReloaded": true,
+              "deniedRetry": true,
+              "loads": 2,
+              "receiptRevision": "b1d040ce6e15fa1a1e062badab91020f9a74e896d7a59f09a5122f6115084879",
+              "storedRevision": "b1d040ce6e15fa1a1e062badab91020f9a74e896d7a59f09a5122f6115084879",
+              "anchorValue": 6,
+              "liveDocuments": [
+                "anchor"
+              ],
+              "after": {
+                "objects": {
+                  "servers": 1,
+                  "documents": 3,
+                  "providers": 1,
+                  "sockets": 1
+                },
+                "heapUsedBytes": 14183848,
+                "rssBytes": 211009536
+              },
+              "serverStarts": 1,
+              "serverStops": 0
+            }
+          ],
+          "checkpoints": [
+            {
+              "cycle": 1,
+              "file": "reused",
+              "beforeSha256": "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+              "mergedSha256": "3f1ae8a002390c0c506cef121d5a964de3d195027da94ef882f53293395bcff7",
+              "outcome": "failed"
+            },
+            {
+              "cycle": 1,
+              "file": "reused",
+              "beforeSha256": "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+              "mergedSha256": "3f1ae8a002390c0c506cef121d5a964de3d195027da94ef882f53293395bcff7",
+              "outcome": "completed"
+            },
+            {
+              "cycle": 2,
+              "file": "file-2",
+              "beforeSha256": "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+              "mergedSha256": "512c8cbddc6b72becb52ee4a082d09ba5747acd3930cc9aaaafa54e3dbaa6af3",
+              "outcome": "failed"
+            },
+            {
+              "cycle": 2,
+              "file": "file-2",
+              "beforeSha256": "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+              "mergedSha256": "512c8cbddc6b72becb52ee4a082d09ba5747acd3930cc9aaaafa54e3dbaa6af3",
+              "outcome": "completed"
+            },
+            {
+              "cycle": 3,
+              "file": "reused",
+              "beforeSha256": "3f1ae8a002390c0c506cef121d5a964de3d195027da94ef882f53293395bcff7",
+              "mergedSha256": "31c983b4cdaedca17707ee733e2a67c7a0be378362a685029857caff197d06dd",
+              "outcome": "failed"
+            },
+            {
+              "cycle": 3,
+              "file": "reused",
+              "beforeSha256": "3f1ae8a002390c0c506cef121d5a964de3d195027da94ef882f53293395bcff7",
+              "mergedSha256": "31c983b4cdaedca17707ee733e2a67c7a0be378362a685029857caff197d06dd",
+              "outcome": "completed"
+            },
+            {
+              "cycle": 4,
+              "file": "file-4",
+              "beforeSha256": "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+              "mergedSha256": "9d4405e1f64ecc291155a6f7a827243ec22a2914fc34d457b086779a9eba7065",
+              "outcome": "failed"
+            },
+            {
+              "cycle": 4,
+              "file": "file-4",
+              "beforeSha256": "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+              "mergedSha256": "9d4405e1f64ecc291155a6f7a827243ec22a2914fc34d457b086779a9eba7065",
+              "outcome": "completed"
+            },
+            {
+              "cycle": 5,
+              "file": "reused",
+              "beforeSha256": "31c983b4cdaedca17707ee733e2a67c7a0be378362a685029857caff197d06dd",
+              "mergedSha256": "d2f989986f42de8bf3af89a98a577f73c00f305675938d2c5384500cdce8aa5e",
+              "outcome": "failed"
+            },
+            {
+              "cycle": 5,
+              "file": "reused",
+              "beforeSha256": "31c983b4cdaedca17707ee733e2a67c7a0be378362a685029857caff197d06dd",
+              "mergedSha256": "d2f989986f42de8bf3af89a98a577f73c00f305675938d2c5384500cdce8aa5e",
+              "outcome": "completed"
+            },
+            {
+              "cycle": 6,
+              "file": "file-6",
+              "beforeSha256": "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+              "mergedSha256": "b1d040ce6e15fa1a1e062badab91020f9a74e896d7a59f09a5122f6115084879",
+              "outcome": "failed"
+            },
+            {
+              "cycle": 6,
+              "file": "file-6",
+              "beforeSha256": "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+              "mergedSha256": "b1d040ce6e15fa1a1e062badab91020f9a74e896d7a59f09a5122f6115084879",
+              "outcome": "completed"
+            }
+          ],
+          "fixtureSha256": "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+          "baseline": {
+            "objects": {
+              "servers": 1,
+              "documents": 3,
+              "providers": 1,
+              "sockets": 1
+            },
+            "heapUsedBytes": 13389840,
+            "rssBytes": 124698624
+          },
+          "progress": {
+            "name": "file-6",
+            "cycle": 6,
+            "mode": "denied",
+            "stage": "reload"
+          },
+          "afterShutdown": {
+            "objects": {
+              "servers": 0,
+              "documents": 1,
+              "providers": 0,
+              "sockets": 0
+            },
+            "heapUsedBytes": 13985856,
+            "rssBytes": 210763776
+          },
+          "stderr": "(node:42680) ExperimentalWarning: v8.queryObjects() is an experimental feature and might change at any time\n(Use `node --trace-warnings ...` to show where the warning was created)\n[beforeSync] Recovery checkpoint failed\nclosing connection 76f77f3c-41a7-476a-9aee-82bebe7d2689 (while handling reused) because of exception Error: Recovery checkpoint failed\n    at Object.beforeSync (file:///Users/bogdanmatviiv/module.build-next/packages/server/src/collaboration.ts:58:29)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async MessageReceiver.readSyncMessage (file:///Users/bogdanmatviiv/module.build-next/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:251:19)\n    at async MessageReceiver.apply (file:///Users/bogdanmatviiv/module.build-next/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:190:5)\n    at async Connection.processMessages (file:///Users/bogdanmatviiv/module.build-next/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:460:6) {\n  code: 4408,\n  reason: 'mb:checkpoint-failed'\n}\n[beforeSync] Recovery checkpoint failed\nclosing connection 07e85214-e76c-49d3-a260-809ab2ea3f8c (while handling file-2) because of exception Error: Recovery checkpoint failed\n    at Object.beforeSync (file:///Users/bogdanmatviiv/module.build-next/packages/server/src/collaboration.ts:58:29)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async MessageReceiver.readSyncMessage (file:///Users/bogdanmatviiv/module.build-next/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:251:19)\n    at async MessageReceiver.apply (file:///Users/bogdanmatviiv/module.build-next/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:190:5)\n    at async Connection.processMessages (file:///Users/bogdanmatviiv/module.build-next/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:460:6) {\n  code: 4408,\n  reason: 'mb:checkpoint-failed'\n}\n[beforeSync] Recovery checkpoint failed\nclosing connection 554caed3-0b83-480e-87b6-ebdad690357e (while handling reused) because of exception Error: Recovery checkpoint failed\n    at Object.beforeSync (file:///Users/bogdanmatviiv/module.build-next/packages/server/src/collaboration.ts:58:29)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async MessageReceiver.readSyncMessage (file:///Users/bogdanmatviiv/module.build-next/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:251:19)\n    at async MessageReceiver.apply (file:///Users/bogdanmatviiv/module.build-next/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:190:5)\n    at async Connection.processMessages (file:///Users/bogdanmatviiv/module.build-next/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:460:6) {\n  code: 4408,\n  reason: 'mb:checkpoint-failed'\n}\n[connected] mb:access-denied\n[beforeHandleMessage] mb:access-denied\nclosing connection c07aa5ff-38f9-46a9-9115-91820bbc9877 (while handling reused) because of exception Error: mb:access-denied\n    at failure (file:///Users/bogdanmatviiv/module.build-next/packages/server/src/active-access.ts:19:25)\n    at verify (file:///Users/bogdanmatviiv/module.build-next/packages/server/src/active-access.ts:39:24)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n[beforeSync] Recovery checkpoint failed\nclosing connection 807c6dbd-c76a-4b67-8349-1a63f65a105d (while handling file-4) because of exception Error: Recovery checkpoint failed\n    at Object.beforeSync (file:///Users/bogdanmatviiv/module.build-next/packages/server/src/collaboration.ts:58:29)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async MessageReceiver.readSyncMessage (file:///Users/bogdanmatviiv/module.build-next/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:251:19)\n    at async MessageReceiver.apply (file:///Users/bogdanmatviiv/module.build-next/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:190:5)\n    at async Connection.processMessages (file:///Users/bogdanmatviiv/module.build-next/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:460:6) {\n  code: 4408,\n  reason: 'mb:checkpoint-failed'\n}\n[beforeSync] Recovery checkpoint failed\nclosing connection 1e4f0386-acd9-41a2-a32d-fa02a48368a3 (while handling reused) because of exception Error: Recovery checkpoint failed\n    at Object.beforeSync (file:///Users/bogdanmatviiv/module.build-next/packages/server/src/collaboration.ts:58:29)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async MessageReceiver.readSyncMessage (file:///Users/bogdanmatviiv/module.build-next/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:251:19)\n    at async MessageReceiver.apply (file:///Users/bogdanmatviiv/module.build-next/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:190:5)\n    at async Connection.processMessages (file:///Users/bogdanmatviiv/module.build-next/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:460:6) {\n  code: 4408,\n  reason: 'mb:checkpoint-failed'\n}\n[beforeSync] Recovery checkpoint failed\nclosing connection 5b1a2fba-c476-4161-ac22-08e1508713cd (while handling file-6) because of exception Error: Recovery checkpoint failed\n    at Object.beforeSync (file:///Users/bogdanmatviiv/module.build-next/packages/server/src/collaboration.ts:58:29)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async MessageReceiver.readSyncMessage (file:///Users/bogdanmatviiv/module.build-next/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:251:19)\n    at async MessageReceiver.apply (file:///Users/bogdanmatviiv/module.build-next/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:190:5)\n    at async Connection.processMessages (file:///Users/bogdanmatviiv/module.build-next/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:460:6) {\n  code: 4408,\n  reason: 'mb:checkpoint-failed'\n}\n[connected] mb:access-denied\n[beforeHandleMessage] mb:access-denied\nclosing connection 276e1769-042b-47e1-a731-3e4fb7700665 (while handling file-6) because of exception Error: mb:access-denied\n    at failure (file:///Users/bogdanmatviiv/module.build-next/packages/server/src/active-access.ts:19:25)\n    at verify (file:///Users/bogdanmatviiv/module.build-next/packages/server/src/active-access.ts:39:24)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n"
+        },
+        {
+          "childPid": 42960,
+          "execArgv": [
+            "--expose-gc",
+            "--max-old-space-size=1536"
+          ],
+          "nodes": 10000,
+          "status": "passed",
+          "initial": {
+            "objects": {
+              "servers": 0,
+              "documents": 1,
+              "providers": 0,
+              "sockets": 0
+            },
+            "heapUsedBytes": 11847304,
+            "rssBytes": 115687424
+          },
+          "serverStarts": 1,
+          "serverStops": 1,
+          "cycles": [
+            {
+              "cycle": 1,
+              "name": "reused",
+              "mode": "kept",
+              "correctness": "passed",
+              "writerCalls": 2,
+              "writerCompletions": 1,
+              "failedAttemptApplied": false,
+              "draftPreserved": true,
+              "savedAndReloaded": true,
+              "deniedRetry": false,
+              "loads": 2,
+              "receiptRevision": "0ceef2fc23975cb99fb7e49599526327a3034fc416b7cd855dcab6fb52acee6b",
+              "storedRevision": "0ceef2fc23975cb99fb7e49599526327a3034fc416b7cd855dcab6fb52acee6b",
+              "anchorValue": 1,
+              "liveDocuments": [
+                "anchor"
+              ],
+              "after": {
+                "objects": {
+                  "servers": 1,
+                  "documents": 3,
+                  "providers": 1,
+                  "sockets": 1
+                },
+                "heapUsedBytes": 13565208,
+                "rssBytes": 177897472
+              },
+              "serverStarts": 1,
+              "serverStops": 0
+            },
+            {
+              "cycle": 2,
+              "name": "file-2",
+              "mode": "unloaded",
+              "correctness": "passed",
+              "writerCalls": 2,
+              "writerCompletions": 1,
+              "failedAttemptApplied": false,
+              "draftPreserved": true,
+              "savedAndReloaded": true,
+              "deniedRetry": false,
+              "loads": 3,
+              "receiptRevision": "6a0d11756f3e782fa250f504e03e42de82b3e9694fe67aef8ce98b860ae317ef",
+              "storedRevision": "6a0d11756f3e782fa250f504e03e42de82b3e9694fe67aef8ce98b860ae317ef",
+              "anchorValue": 2,
+              "liveDocuments": [
+                "anchor"
+              ],
+              "after": {
+                "objects": {
+                  "servers": 1,
+                  "documents": 3,
+                  "providers": 1,
+                  "sockets": 1
+                },
+                "heapUsedBytes": 13528840,
+                "rssBytes": 186957824
+              },
+              "serverStarts": 1,
+              "serverStops": 0
+            },
+            {
+              "cycle": 3,
+              "name": "reused",
+              "mode": "denied",
+              "correctness": "passed",
+              "writerCalls": 2,
+              "writerCompletions": 1,
+              "failedAttemptApplied": false,
+              "draftPreserved": true,
+              "savedAndReloaded": true,
+              "deniedRetry": true,
+              "loads": 2,
+              "receiptRevision": "9b92f6928dc38fd81c04657924f75c8d85b01c7114db34726284edf2a1e241ac",
+              "storedRevision": "9b92f6928dc38fd81c04657924f75c8d85b01c7114db34726284edf2a1e241ac",
+              "anchorValue": 3,
+              "liveDocuments": [
+                "anchor"
+              ],
+              "after": {
+                "objects": {
+                  "servers": 1,
+                  "documents": 3,
+                  "providers": 1,
+                  "sockets": 1
+                },
+                "heapUsedBytes": 14048880,
+                "rssBytes": 188727296
+              },
+              "serverStarts": 1,
+              "serverStops": 0
+            },
+            {
+              "cycle": 4,
+              "name": "file-4",
+              "mode": "kept",
+              "correctness": "passed",
+              "writerCalls": 2,
+              "writerCompletions": 1,
+              "failedAttemptApplied": false,
+              "draftPreserved": true,
+              "savedAndReloaded": true,
+              "deniedRetry": false,
+              "loads": 2,
+              "receiptRevision": "8d3ecf92adefd25d4a4371ad683c3e6a8a6eb4eeba50d887e622ff61801f655a",
+              "storedRevision": "8d3ecf92adefd25d4a4371ad683c3e6a8a6eb4eeba50d887e622ff61801f655a",
+              "anchorValue": 4,
+              "liveDocuments": [
+                "anchor"
+              ],
+              "after": {
+                "objects": {
+                  "servers": 1,
+                  "documents": 3,
+                  "providers": 1,
+                  "sockets": 1
+                },
+                "heapUsedBytes": 14137880,
+                "rssBytes": 200736768
+              },
+              "serverStarts": 1,
+              "serverStops": 0
+            },
+            {
+              "cycle": 5,
+              "name": "reused",
+              "mode": "unloaded",
+              "correctness": "passed",
+              "writerCalls": 2,
+              "writerCompletions": 1,
+              "failedAttemptApplied": false,
+              "draftPreserved": true,
+              "savedAndReloaded": true,
+              "deniedRetry": false,
+              "loads": 3,
+              "receiptRevision": "ed7eebd0f5d080882695f3aaff3199cd6bb7da4959d335e294ffa0a6fe17e3a4",
+              "storedRevision": "ed7eebd0f5d080882695f3aaff3199cd6bb7da4959d335e294ffa0a6fe17e3a4",
+              "anchorValue": 5,
+              "liveDocuments": [
+                "anchor"
+              ],
+              "after": {
+                "objects": {
+                  "servers": 1,
+                  "documents": 3,
+                  "providers": 1,
+                  "sockets": 1
+                },
+                "heapUsedBytes": 14150712,
+                "rssBytes": 210321408
+              },
+              "serverStarts": 1,
+              "serverStops": 0
+            },
+            {
+              "cycle": 6,
+              "name": "file-6",
+              "mode": "denied",
+              "correctness": "passed",
+              "writerCalls": 2,
+              "writerCompletions": 1,
+              "failedAttemptApplied": false,
+              "draftPreserved": true,
+              "savedAndReloaded": true,
+              "deniedRetry": true,
+              "loads": 2,
+              "receiptRevision": "01a12967669717b1015adaad286f957efa4ed0ce6ec0f11f86b1fbbfd3a89f91",
+              "storedRevision": "01a12967669717b1015adaad286f957efa4ed0ce6ec0f11f86b1fbbfd3a89f91",
+              "anchorValue": 6,
+              "liveDocuments": [
+                "anchor"
+              ],
+              "after": {
+                "objects": {
+                  "servers": 1,
+                  "documents": 3,
+                  "providers": 1,
+                  "sockets": 1
+                },
+                "heapUsedBytes": 14151408,
+                "rssBytes": 213565440
+              },
+              "serverStarts": 1,
+              "serverStops": 0
+            }
+          ],
+          "checkpoints": [
+            {
+              "cycle": 1,
+              "file": "reused",
+              "beforeSha256": "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+              "mergedSha256": "0ceef2fc23975cb99fb7e49599526327a3034fc416b7cd855dcab6fb52acee6b",
+              "outcome": "failed"
+            },
+            {
+              "cycle": 1,
+              "file": "reused",
+              "beforeSha256": "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+              "mergedSha256": "0ceef2fc23975cb99fb7e49599526327a3034fc416b7cd855dcab6fb52acee6b",
+              "outcome": "completed"
+            },
+            {
+              "cycle": 2,
+              "file": "file-2",
+              "beforeSha256": "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+              "mergedSha256": "6a0d11756f3e782fa250f504e03e42de82b3e9694fe67aef8ce98b860ae317ef",
+              "outcome": "failed"
+            },
+            {
+              "cycle": 2,
+              "file": "file-2",
+              "beforeSha256": "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+              "mergedSha256": "6a0d11756f3e782fa250f504e03e42de82b3e9694fe67aef8ce98b860ae317ef",
+              "outcome": "completed"
+            },
+            {
+              "cycle": 3,
+              "file": "reused",
+              "beforeSha256": "0ceef2fc23975cb99fb7e49599526327a3034fc416b7cd855dcab6fb52acee6b",
+              "mergedSha256": "9b92f6928dc38fd81c04657924f75c8d85b01c7114db34726284edf2a1e241ac",
+              "outcome": "failed"
+            },
+            {
+              "cycle": 3,
+              "file": "reused",
+              "beforeSha256": "0ceef2fc23975cb99fb7e49599526327a3034fc416b7cd855dcab6fb52acee6b",
+              "mergedSha256": "9b92f6928dc38fd81c04657924f75c8d85b01c7114db34726284edf2a1e241ac",
+              "outcome": "completed"
+            },
+            {
+              "cycle": 4,
+              "file": "file-4",
+              "beforeSha256": "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+              "mergedSha256": "8d3ecf92adefd25d4a4371ad683c3e6a8a6eb4eeba50d887e622ff61801f655a",
+              "outcome": "failed"
+            },
+            {
+              "cycle": 4,
+              "file": "file-4",
+              "beforeSha256": "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+              "mergedSha256": "8d3ecf92adefd25d4a4371ad683c3e6a8a6eb4eeba50d887e622ff61801f655a",
+              "outcome": "completed"
+            },
+            {
+              "cycle": 5,
+              "file": "reused",
+              "beforeSha256": "9b92f6928dc38fd81c04657924f75c8d85b01c7114db34726284edf2a1e241ac",
+              "mergedSha256": "ed7eebd0f5d080882695f3aaff3199cd6bb7da4959d335e294ffa0a6fe17e3a4",
+              "outcome": "failed"
+            },
+            {
+              "cycle": 5,
+              "file": "reused",
+              "beforeSha256": "9b92f6928dc38fd81c04657924f75c8d85b01c7114db34726284edf2a1e241ac",
+              "mergedSha256": "ed7eebd0f5d080882695f3aaff3199cd6bb7da4959d335e294ffa0a6fe17e3a4",
+              "outcome": "completed"
+            },
+            {
+              "cycle": 6,
+              "file": "file-6",
+              "beforeSha256": "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+              "mergedSha256": "01a12967669717b1015adaad286f957efa4ed0ce6ec0f11f86b1fbbfd3a89f91",
+              "outcome": "failed"
+            },
+            {
+              "cycle": 6,
+              "file": "file-6",
+              "beforeSha256": "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+              "mergedSha256": "01a12967669717b1015adaad286f957efa4ed0ce6ec0f11f86b1fbbfd3a89f91",
+              "outcome": "completed"
+            }
+          ],
+          "fixtureSha256": "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+          "baseline": {
+            "objects": {
+              "servers": 1,
+              "documents": 3,
+              "providers": 1,
+              "sockets": 1
+            },
+            "heapUsedBytes": 13398872,
+            "rssBytes": 125616128
+          },
+          "progress": {
+            "name": "file-6",
+            "cycle": 6,
+            "mode": "denied",
+            "stage": "reload"
+          },
+          "afterShutdown": {
+            "objects": {
+              "servers": 0,
+              "documents": 1,
+              "providers": 0,
+              "sockets": 0
+            },
+            "heapUsedBytes": 13947864,
+            "rssBytes": 213434368
+          },
+          "stderr": "(node:42960) ExperimentalWarning: v8.queryObjects() is an experimental feature and might change at any time\n(Use `node --trace-warnings ...` to show where the warning was created)\n[beforeSync] Recovery checkpoint failed\nclosing connection 0f662843-b3d0-45d6-9b2e-31447acaced9 (while handling reused) because of exception Error: Recovery checkpoint failed\n    at Object.beforeSync (file:///Users/bogdanmatviiv/module.build-next/packages/server/src/collaboration.ts:58:29)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async MessageReceiver.readSyncMessage (file:///Users/bogdanmatviiv/module.build-next/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:251:19)\n    at async MessageReceiver.apply (file:///Users/bogdanmatviiv/module.build-next/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:190:5)\n    at async Connection.processMessages (file:///Users/bogdanmatviiv/module.build-next/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:460:6) {\n  code: 4408,\n  reason: 'mb:checkpoint-failed'\n}\n[beforeSync] Recovery checkpoint failed\nclosing connection 2ae7655a-563f-41fd-99aa-912c7e04da70 (while handling file-2) because of exception Error: Recovery checkpoint failed\n    at Object.beforeSync (file:///Users/bogdanmatviiv/module.build-next/packages/server/src/collaboration.ts:58:29)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async MessageReceiver.readSyncMessage (file:///Users/bogdanmatviiv/module.build-next/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:251:19)\n    at async MessageReceiver.apply (file:///Users/bogdanmatviiv/module.build-next/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:190:5)\n    at async Connection.processMessages (file:///Users/bogdanmatviiv/module.build-next/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:460:6) {\n  code: 4408,\n  reason: 'mb:checkpoint-failed'\n}\n[beforeSync] Recovery checkpoint failed\nclosing connection c882c138-240d-474e-a3cd-e2ca86f4c8cc (while handling reused) because of exception Error: Recovery checkpoint failed\n    at Object.beforeSync (file:///Users/bogdanmatviiv/module.build-next/packages/server/src/collaboration.ts:58:29)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async MessageReceiver.readSyncMessage (file:///Users/bogdanmatviiv/module.build-next/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:251:19)\n    at async MessageReceiver.apply (file:///Users/bogdanmatviiv/module.build-next/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:190:5)\n    at async Connection.processMessages (file:///Users/bogdanmatviiv/module.build-next/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:460:6) {\n  code: 4408,\n  reason: 'mb:checkpoint-failed'\n}\n[connected] mb:access-denied\n[beforeHandleMessage] mb:access-denied\nclosing connection 116b9868-6be8-400b-847b-467354993fc6 (while handling reused) because of exception Error: mb:access-denied\n    at failure (file:///Users/bogdanmatviiv/module.build-next/packages/server/src/active-access.ts:19:25)\n    at verify (file:///Users/bogdanmatviiv/module.build-next/packages/server/src/active-access.ts:39:24)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n[beforeSync] Recovery checkpoint failed\nclosing connection f7a754ee-aa63-427d-8600-61b4a166ed10 (while handling file-4) because of exception Error: Recovery checkpoint failed\n    at Object.beforeSync (file:///Users/bogdanmatviiv/module.build-next/packages/server/src/collaboration.ts:58:29)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async MessageReceiver.readSyncMessage (file:///Users/bogdanmatviiv/module.build-next/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:251:19)\n    at async MessageReceiver.apply (file:///Users/bogdanmatviiv/module.build-next/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:190:5)\n    at async Connection.processMessages (file:///Users/bogdanmatviiv/module.build-next/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:460:6) {\n  code: 4408,\n  reason: 'mb:checkpoint-failed'\n}\n[beforeSync] Recovery checkpoint failed\nclosing connection a215da42-ef60-42be-9597-b136094858ce (while handling reused) because of exception Error: Recovery checkpoint failed\n    at Object.beforeSync (file:///Users/bogdanmatviiv/module.build-next/packages/server/src/collaboration.ts:58:29)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async MessageReceiver.readSyncMessage (file:///Users/bogdanmatviiv/module.build-next/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:251:19)\n    at async MessageReceiver.apply (file:///Users/bogdanmatviiv/module.build-next/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:190:5)\n    at async Connection.processMessages (file:///Users/bogdanmatviiv/module.build-next/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:460:6) {\n  code: 4408,\n  reason: 'mb:checkpoint-failed'\n}\n[beforeSync] Recovery checkpoint failed\nclosing connection 51a42d0c-a88f-4a72-910c-950a42061802 (while handling file-6) because of exception Error: Recovery checkpoint failed\n    at Object.beforeSync (file:///Users/bogdanmatviiv/module.build-next/packages/server/src/collaboration.ts:58:29)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async MessageReceiver.readSyncMessage (file:///Users/bogdanmatviiv/module.build-next/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:251:19)\n    at async MessageReceiver.apply (file:///Users/bogdanmatviiv/module.build-next/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:190:5)\n    at async Connection.processMessages (file:///Users/bogdanmatviiv/module.build-next/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:460:6) {\n  code: 4408,\n  reason: 'mb:checkpoint-failed'\n}\n[connected] mb:access-denied\n[beforeHandleMessage] mb:access-denied\nclosing connection aa1330bc-fe35-4708-98a1-ffe42fc245c6 (while handling file-6) because of exception Error: mb:access-denied\n    at failure (file:///Users/bogdanmatviiv/module.build-next/packages/server/src/active-access.ts:19:25)\n    at verify (file:///Users/bogdanmatviiv/module.build-next/packages/server/src/active-access.ts:39:24)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n"
+        },
+        {
+          "childPid": 43293,
+          "execArgv": [
+            "--expose-gc",
+            "--max-old-space-size=1536"
+          ],
+          "nodes": 10000,
+          "status": "passed",
+          "initial": {
+            "objects": {
+              "servers": 0,
+              "documents": 1,
+              "providers": 0,
+              "sockets": 0
+            },
+            "heapUsedBytes": 11847216,
+            "rssBytes": 115376128
+          },
+          "serverStarts": 1,
+          "serverStops": 1,
+          "cycles": [
+            {
+              "cycle": 1,
+              "name": "reused",
+              "mode": "kept",
+              "correctness": "passed",
+              "writerCalls": 2,
+              "writerCompletions": 1,
+              "failedAttemptApplied": false,
+              "draftPreserved": true,
+              "savedAndReloaded": true,
+              "deniedRetry": false,
+              "loads": 2,
+              "receiptRevision": "bb9c7b9dded1a3823ac7e2443e00c2d90603b345cc59e7c8203e6e5bb4535931",
+              "storedRevision": "bb9c7b9dded1a3823ac7e2443e00c2d90603b345cc59e7c8203e6e5bb4535931",
+              "anchorValue": 1,
+              "liveDocuments": [
+                "anchor"
+              ],
+              "after": {
+                "objects": {
+                  "servers": 1,
+                  "documents": 3,
+                  "providers": 1,
+                  "sockets": 1
+                },
+                "heapUsedBytes": 13682016,
+                "rssBytes": 187908096
+              },
+              "serverStarts": 1,
+              "serverStops": 0
+            },
+            {
+              "cycle": 2,
+              "name": "file-2",
+              "mode": "unloaded",
+              "correctness": "passed",
+              "writerCalls": 2,
+              "writerCompletions": 1,
+              "failedAttemptApplied": false,
+              "draftPreserved": true,
+              "savedAndReloaded": true,
+              "deniedRetry": false,
+              "loads": 3,
+              "receiptRevision": "d7df9a3aefdf748abad624b55f9569754bea7c41b95385998bbec0f165fe5d61",
+              "storedRevision": "d7df9a3aefdf748abad624b55f9569754bea7c41b95385998bbec0f165fe5d61",
+              "anchorValue": 2,
+              "liveDocuments": [
+                "anchor"
+              ],
+              "after": {
+                "objects": {
+                  "servers": 1,
+                  "documents": 3,
+                  "providers": 1,
+                  "sockets": 1
+                },
+                "heapUsedBytes": 13522448,
+                "rssBytes": 201555968
+              },
+              "serverStarts": 1,
+              "serverStops": 0
+            },
+            {
+              "cycle": 3,
+              "name": "reused",
+              "mode": "denied",
+              "correctness": "passed",
+              "writerCalls": 2,
+              "writerCompletions": 1,
+              "failedAttemptApplied": false,
+              "draftPreserved": true,
+              "savedAndReloaded": true,
+              "deniedRetry": true,
+              "loads": 2,
+              "receiptRevision": "1cf3e2dcf970335458a2639defd2520983918516a81bcf53bee426401dd64c26",
+              "storedRevision": "1cf3e2dcf970335458a2639defd2520983918516a81bcf53bee426401dd64c26",
+              "anchorValue": 3,
+              "liveDocuments": [
+                "anchor"
+              ],
+              "after": {
+                "objects": {
+                  "servers": 1,
+                  "documents": 3,
+                  "providers": 1,
+                  "sockets": 1
+                },
+                "heapUsedBytes": 14043080,
+                "rssBytes": 203522048
+              },
+              "serverStarts": 1,
+              "serverStops": 0
+            },
+            {
+              "cycle": 4,
+              "name": "file-4",
+              "mode": "kept",
+              "correctness": "passed",
+              "writerCalls": 2,
+              "writerCompletions": 1,
+              "failedAttemptApplied": false,
+              "draftPreserved": true,
+              "savedAndReloaded": true,
+              "deniedRetry": false,
+              "loads": 2,
+              "receiptRevision": "5fb44f37567bd901a7c55a4d26c63cce72e347a28ecee4347dcb78367bd78847",
+              "storedRevision": "5fb44f37567bd901a7c55a4d26c63cce72e347a28ecee4347dcb78367bd78847",
+              "anchorValue": 4,
+              "liveDocuments": [
+                "anchor"
+              ],
+              "after": {
+                "objects": {
+                  "servers": 1,
+                  "documents": 3,
+                  "providers": 1,
+                  "sockets": 1
+                },
+                "heapUsedBytes": 14108784,
+                "rssBytes": 208060416
+              },
+              "serverStarts": 1,
+              "serverStops": 0
+            },
+            {
+              "cycle": 5,
+              "name": "reused",
+              "mode": "unloaded",
+              "correctness": "passed",
+              "writerCalls": 2,
+              "writerCompletions": 1,
+              "failedAttemptApplied": false,
+              "draftPreserved": true,
+              "savedAndReloaded": true,
+              "deniedRetry": false,
+              "loads": 3,
+              "receiptRevision": "d5a12bf93d022fb8a4afdff415bcaeaf7d5d5856511deaf5ab89364b80598082",
+              "storedRevision": "d5a12bf93d022fb8a4afdff415bcaeaf7d5d5856511deaf5ab89364b80598082",
+              "anchorValue": 5,
+              "liveDocuments": [
+                "anchor"
+              ],
+              "after": {
+                "objects": {
+                  "servers": 1,
+                  "documents": 3,
+                  "providers": 1,
+                  "sockets": 1
+                },
+                "heapUsedBytes": 14145744,
+                "rssBytes": 212467712
+              },
+              "serverStarts": 1,
+              "serverStops": 0
+            },
+            {
+              "cycle": 6,
+              "name": "file-6",
+              "mode": "denied",
+              "correctness": "passed",
+              "writerCalls": 2,
+              "writerCompletions": 1,
+              "failedAttemptApplied": false,
+              "draftPreserved": true,
+              "savedAndReloaded": true,
+              "deniedRetry": true,
+              "loads": 2,
+              "receiptRevision": "71bee07b8396a004ee180e2d7ccb260f8e64a39fa62440a9fc8d76f3bad7b30a",
+              "storedRevision": "71bee07b8396a004ee180e2d7ccb260f8e64a39fa62440a9fc8d76f3bad7b30a",
+              "anchorValue": 6,
+              "liveDocuments": [
+                "anchor"
+              ],
+              "after": {
+                "objects": {
+                  "servers": 1,
+                  "documents": 3,
+                  "providers": 1,
+                  "sockets": 1
+                },
+                "heapUsedBytes": 14174008,
+                "rssBytes": 212762624
+              },
+              "serverStarts": 1,
+              "serverStops": 0
+            }
+          ],
+          "checkpoints": [
+            {
+              "cycle": 1,
+              "file": "reused",
+              "beforeSha256": "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+              "mergedSha256": "bb9c7b9dded1a3823ac7e2443e00c2d90603b345cc59e7c8203e6e5bb4535931",
+              "outcome": "failed"
+            },
+            {
+              "cycle": 1,
+              "file": "reused",
+              "beforeSha256": "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+              "mergedSha256": "bb9c7b9dded1a3823ac7e2443e00c2d90603b345cc59e7c8203e6e5bb4535931",
+              "outcome": "completed"
+            },
+            {
+              "cycle": 2,
+              "file": "file-2",
+              "beforeSha256": "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+              "mergedSha256": "d7df9a3aefdf748abad624b55f9569754bea7c41b95385998bbec0f165fe5d61",
+              "outcome": "failed"
+            },
+            {
+              "cycle": 2,
+              "file": "file-2",
+              "beforeSha256": "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+              "mergedSha256": "d7df9a3aefdf748abad624b55f9569754bea7c41b95385998bbec0f165fe5d61",
+              "outcome": "completed"
+            },
+            {
+              "cycle": 3,
+              "file": "reused",
+              "beforeSha256": "bb9c7b9dded1a3823ac7e2443e00c2d90603b345cc59e7c8203e6e5bb4535931",
+              "mergedSha256": "1cf3e2dcf970335458a2639defd2520983918516a81bcf53bee426401dd64c26",
+              "outcome": "failed"
+            },
+            {
+              "cycle": 3,
+              "file": "reused",
+              "beforeSha256": "bb9c7b9dded1a3823ac7e2443e00c2d90603b345cc59e7c8203e6e5bb4535931",
+              "mergedSha256": "1cf3e2dcf970335458a2639defd2520983918516a81bcf53bee426401dd64c26",
+              "outcome": "completed"
+            },
+            {
+              "cycle": 4,
+              "file": "file-4",
+              "beforeSha256": "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+              "mergedSha256": "5fb44f37567bd901a7c55a4d26c63cce72e347a28ecee4347dcb78367bd78847",
+              "outcome": "failed"
+            },
+            {
+              "cycle": 4,
+              "file": "file-4",
+              "beforeSha256": "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+              "mergedSha256": "5fb44f37567bd901a7c55a4d26c63cce72e347a28ecee4347dcb78367bd78847",
+              "outcome": "completed"
+            },
+            {
+              "cycle": 5,
+              "file": "reused",
+              "beforeSha256": "1cf3e2dcf970335458a2639defd2520983918516a81bcf53bee426401dd64c26",
+              "mergedSha256": "d5a12bf93d022fb8a4afdff415bcaeaf7d5d5856511deaf5ab89364b80598082",
+              "outcome": "failed"
+            },
+            {
+              "cycle": 5,
+              "file": "reused",
+              "beforeSha256": "1cf3e2dcf970335458a2639defd2520983918516a81bcf53bee426401dd64c26",
+              "mergedSha256": "d5a12bf93d022fb8a4afdff415bcaeaf7d5d5856511deaf5ab89364b80598082",
+              "outcome": "completed"
+            },
+            {
+              "cycle": 6,
+              "file": "file-6",
+              "beforeSha256": "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+              "mergedSha256": "71bee07b8396a004ee180e2d7ccb260f8e64a39fa62440a9fc8d76f3bad7b30a",
+              "outcome": "failed"
+            },
+            {
+              "cycle": 6,
+              "file": "file-6",
+              "beforeSha256": "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+              "mergedSha256": "71bee07b8396a004ee180e2d7ccb260f8e64a39fa62440a9fc8d76f3bad7b30a",
+              "outcome": "completed"
+            }
+          ],
+          "fixtureSha256": "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+          "baseline": {
+            "objects": {
+              "servers": 1,
+              "documents": 3,
+              "providers": 1,
+              "sockets": 1
+            },
+            "heapUsedBytes": 13357816,
+            "rssBytes": 126222336
+          },
+          "progress": {
+            "name": "file-6",
+            "cycle": 6,
+            "mode": "denied",
+            "stage": "reload"
+          },
+          "afterShutdown": {
+            "objects": {
+              "servers": 0,
+              "documents": 1,
+              "providers": 0,
+              "sockets": 0
+            },
+            "heapUsedBytes": 13963944,
+            "rssBytes": 212631552
+          },
+          "stderr": "(node:43293) ExperimentalWarning: v8.queryObjects() is an experimental feature and might change at any time\n(Use `node --trace-warnings ...` to show where the warning was created)\n[beforeSync] Recovery checkpoint failed\nclosing connection e4092542-5340-415d-8299-8f7856cb5256 (while handling reused) because of exception Error: Recovery checkpoint failed\n    at Object.beforeSync (file:///Users/bogdanmatviiv/module.build-next/packages/server/src/collaboration.ts:58:29)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async MessageReceiver.readSyncMessage (file:///Users/bogdanmatviiv/module.build-next/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:251:19)\n    at async MessageReceiver.apply (file:///Users/bogdanmatviiv/module.build-next/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:190:5)\n    at async Connection.processMessages (file:///Users/bogdanmatviiv/module.build-next/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:460:6) {\n  code: 4408,\n  reason: 'mb:checkpoint-failed'\n}\n[beforeSync] Recovery checkpoint failed\nclosing connection e38ba793-7575-4919-94c1-e5322b0e0693 (while handling file-2) because of exception Error: Recovery checkpoint failed\n    at Object.beforeSync (file:///Users/bogdanmatviiv/module.build-next/packages/server/src/collaboration.ts:58:29)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async MessageReceiver.readSyncMessage (file:///Users/bogdanmatviiv/module.build-next/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:251:19)\n    at async MessageReceiver.apply (file:///Users/bogdanmatviiv/module.build-next/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:190:5)\n    at async Connection.processMessages (file:///Users/bogdanmatviiv/module.build-next/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:460:6) {\n  code: 4408,\n  reason: 'mb:checkpoint-failed'\n}\n[beforeSync] Recovery checkpoint failed\nclosing connection ac3491e5-bce9-4397-abc7-7375d3cad81a (while handling reused) because of exception Error: Recovery checkpoint failed\n    at Object.beforeSync (file:///Users/bogdanmatviiv/module.build-next/packages/server/src/collaboration.ts:58:29)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async MessageReceiver.readSyncMessage (file:///Users/bogdanmatviiv/module.build-next/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:251:19)\n    at async MessageReceiver.apply (file:///Users/bogdanmatviiv/module.build-next/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:190:5)\n    at async Connection.processMessages (file:///Users/bogdanmatviiv/module.build-next/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:460:6) {\n  code: 4408,\n  reason: 'mb:checkpoint-failed'\n}\n[connected] mb:access-denied\n[beforeHandleMessage] mb:access-denied\nclosing connection ed024ed3-f613-45e7-9a00-17fe77bfc7e8 (while handling reused) because of exception Error: mb:access-denied\n    at failure (file:///Users/bogdanmatviiv/module.build-next/packages/server/src/active-access.ts:19:25)\n    at verify (file:///Users/bogdanmatviiv/module.build-next/packages/server/src/active-access.ts:39:24)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n[beforeSync] Recovery checkpoint failed\nclosing connection d2d7b493-18cd-4848-bf50-7ec3a68ba314 (while handling file-4) because of exception Error: Recovery checkpoint failed\n    at Object.beforeSync (file:///Users/bogdanmatviiv/module.build-next/packages/server/src/collaboration.ts:58:29)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async MessageReceiver.readSyncMessage (file:///Users/bogdanmatviiv/module.build-next/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:251:19)\n    at async MessageReceiver.apply (file:///Users/bogdanmatviiv/module.build-next/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:190:5)\n    at async Connection.processMessages (file:///Users/bogdanmatviiv/module.build-next/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:460:6) {\n  code: 4408,\n  reason: 'mb:checkpoint-failed'\n}\n[beforeSync] Recovery checkpoint failed\nclosing connection 9e239e3c-f5b6-4b92-a380-98d2b408f7a5 (while handling reused) because of exception Error: Recovery checkpoint failed\n    at Object.beforeSync (file:///Users/bogdanmatviiv/module.build-next/packages/server/src/collaboration.ts:58:29)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async MessageReceiver.readSyncMessage (file:///Users/bogdanmatviiv/module.build-next/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:251:19)\n    at async MessageReceiver.apply (file:///Users/bogdanmatviiv/module.build-next/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:190:5)\n    at async Connection.processMessages (file:///Users/bogdanmatviiv/module.build-next/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:460:6) {\n  code: 4408,\n  reason: 'mb:checkpoint-failed'\n}\n[beforeSync] Recovery checkpoint failed\nclosing connection 4692b3a9-98f8-422d-89e9-a2d74a652151 (while handling file-6) because of exception Error: Recovery checkpoint failed\n    at Object.beforeSync (file:///Users/bogdanmatviiv/module.build-next/packages/server/src/collaboration.ts:58:29)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async MessageReceiver.readSyncMessage (file:///Users/bogdanmatviiv/module.build-next/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:251:19)\n    at async MessageReceiver.apply (file:///Users/bogdanmatviiv/module.build-next/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:190:5)\n    at async Connection.processMessages (file:///Users/bogdanmatviiv/module.build-next/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:460:6) {\n  code: 4408,\n  reason: 'mb:checkpoint-failed'\n}\n[connected] mb:access-denied\n[beforeHandleMessage] mb:access-denied\nclosing connection 9163cb6e-1318-469b-9b56-110d34a28c27 (while handling file-6) because of exception Error: mb:access-denied\n    at failure (file:///Users/bogdanmatviiv/module.build-next/packages/server/src/active-access.ts:19:25)\n    at verify (file:///Users/bogdanmatviiv/module.build-next/packages/server/src/active-access.ts:39:24)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n"
+        }
+      ]
+    }
+  ],
+  "finishedAt": "2026-10-14T11:23:19.398Z"
+}

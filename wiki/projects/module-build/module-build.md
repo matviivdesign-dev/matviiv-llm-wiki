@@ -5,6 +5,7 @@ created: 2026-10-03
 updated: 2026-10-14
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-10-14-live-retry-cycles-implementation.md
   - raw/projects/penpot-ai/2026-10-14-default-lifecycle-implementation.md
   - raw/projects/penpot-ai/2026-10-14-rapid-retry-implementation.md
   - raw/notes/2026-10-14-module-build-user-capacity.md
@@ -204,10 +205,10 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
 
 ## Зараз (2026-10-14)
 
-Поточний архітектурний результат — `84257b9`: default-runtime census, 529 тестів, type/arch/docs
-і 120 WS retry case на чистій копії без додаткових tracked objects. Старий збій не відтворився,
-його причина невідома; runtime не змінювали, кеш off. Rapid Retry fix — попередній `dc6cadd`.
-[[module-build-executable-architecture]]. Далі — повторні failure/retry на одному живому сервері.
+Поточний архітектурний результат — `b05c590`: repeated failure/retry на одному живому сервері.
+Чиста копія: 543 тести, type/arch/docs; 36 циклів зі збереженою чернеткою, receipts/reload та без
+накопичення tracked objects. Runtime/залежності незмінні, кеш off; старий intermittent failure не пояснений.
+[[module-build-executable-architecture]]. Наступна пропозиція — repeated retry на owned PostgreSQL.
 
 2026-10-13: перший зріз [[module-build-executable-architecture]] реалізовано (`41dcce7`) після запису плану в wiki:
 dependency checks, контекст AI, generated docs і WS-пілот restore/reconnect; 342 тести та локальні checks пройдені.
@@ -222,7 +223,7 @@ retry; 356 тестів + 2 PostgreSQL-тести й ізольований brow
 
 - **Старий, на Penpot** — `~/module.build`, живий на :9001, `main` `31458c4` (2026-10-11), не запушений. З 2026-10-11 не
   змінюється; чекає рішення, з якого моменту отримує лише виправлення.
-- **Новий, свій** — `~/module.build-next`, локальний `main` до `84257b9` (2026-10-14), без remote: репозиторій на
+- **Новий, свій** — `~/module.build-next`, локальний `main` до `b05c590` (2026-10-14), без remote: репозиторій на
   GitHub не створено. Етапи [[module-build-rewrite-plan]] на 2026-10-13: 0 і 1 зроблено (2026-10-11); 2 майже все
   (лінійки, напрямні, сітки й повернута рамка групи — 2026-10-13, ніч; етап 2 закрито); 3 основне є (лишились документи як вкладення,
   бюджети ключа команди); 4 триває з 2026-10-12 — дошка на Excalidraw готова, Sitemap як у Relume, Nodes з ComfyUI, Pen 3D (сцени й 3D-шари),
@@ -253,7 +254,8 @@ Workload baseline `d17d12a`; retention виправлено `d6ef1c2`, one-serve
 36 сценаріїв; hits лише для незмінного документа, який тримає peer. Production cache вимкнений.
 Workspace rapid Retry виправлено `dc6cadd`: 517 тестів + 34 PG і browser на чистій копії.
 Default-runtime `84257b9`: 529 тестів і 120 retry case пройшли; старий retaining path не відтворено.
-Далі — repeated checkpoint failure/retry на одному живому сервері; це не виміряний reconnect speedup.
+Repeated live-server failure/retry завершено `b05c590`: 543 тести, 36 циклів без накопичення tracked objects.
+Далі запропоновано повторні failure/retry на owned PostgreSQL; це не виміряний reconnect speedup.
 Offline conflict policy й NFR — [[waiting]];
 [[module-build-executable-architecture]]. Продуктовий трек збережено нижче;
 паралельні зміни Sitemap не належать до архітектурного коміту.
