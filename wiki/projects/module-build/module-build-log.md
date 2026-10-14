@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-10-15
 sources:
+  - raw/projects/penpot-ai/2026-10-15-slides-zoom-lens-board-parity.md
   - raw/projects/penpot-ai/2026-10-15-sitemap-notes-spaces-server-fix.md
   - raw/notes/2026-10-14-module-build-1000-concurrent-users.md
   - raw/projects/penpot-ai/2026-10-14-intervening-save-implementation.md
@@ -115,6 +116,14 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-15] Slides, Z-лупа, дошка: решта старих перевірок
+
+`b1539bc`: Slides — `slides-more` 8 (порядок читання, кожна дошка малюється раз, клавіші в показі). `c6e5db6`: Z-лупа
+на дизайні й дошці на прохання Богдана (`zoom-lens` 12). `3f1052d`: дошка — + / − ×1.3, ⇧1 / ⇧2 з відступами Penpot,
+Zoom to fit з меню, Library; знайдено й виправлено зсув стрілками поза undo (⌘Z стирав останню фігуру) і першу
+сторінку після перезавантаження (тепер відкривається остання); `board-more` 17. Далі — Nodes. Джерело:
+`raw/projects/penpot-ai/2026-10-15-slides-zoom-lens-board-parity.md`.
 
 ## [2026-10-15] Баги з повідомлень Богдана: рамка при перетягуванні, іконка на картці
 

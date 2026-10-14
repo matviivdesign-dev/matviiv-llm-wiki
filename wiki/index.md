@@ -125,6 +125,7 @@ _Порожньо._
 ## Themes
 
 - [[parallel-claude-sessions]] — кілька агентів (Claude, Codex) паралельно над module.build в одних каталогах: спільні checkout, правила, плутанина
+- [[old-checks-find-bugs]] — перенос старих перевірок модулів щоразу знаходить справжні баги нового застосунку (Sitemap, Pen 3D, дошка)
 
 ## Decisions
 

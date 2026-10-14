@@ -1755,3 +1755,7 @@ Failed receipts, пізніші edits і save-only Retry без нового mer
 ## [2026-10-15] ingest | module.build-next — рамка при перетягуванні й іконка на картці
 
 Два баги з повідомлень Богдана: рамка відставала від фігури на кадр (`d661e02`), перо в чипі дизайн-файлу притискав чужий клас (`4ea3e87`). Оновлено [[module-build-log]]; джерело — `raw/projects/penpot-ai/2026-10-15-drag-box-and-chip-icon-bugs.md`. `me.md` не змінено: виправлення в тому ж проєкті.
+
+## [2026-10-15] ingest | module.build-next — Slides, Z-лупа і дошка дотягнуто до старого модуля
+
+`b1539bc` Slides (`slides-more` 8), `c6e5db6` Z-лупа на дизайні й дошці (`zoom-lens` 12), `3f1052d` дошка (`board-more` 17): + / −, ⇧1 / ⇧2, Zoom to fit, Library; зсув стрілками став кроком undo, файл відкривається на останній сторінці. Нова тема [[old-checks-find-bugs]]. Оновлено [[module-build]], [[module-build-log]], [[module-build-next]], [[module-build-rewrite-plan]], [[waiting]], [[index]]; джерело — `raw/projects/penpot-ai/2026-10-15-slides-zoom-lens-board-parity.md`. `me.md` перечитано, не змінено: продовження того ж продуктового треку.
