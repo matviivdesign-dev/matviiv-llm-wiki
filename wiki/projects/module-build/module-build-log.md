@@ -2,8 +2,9 @@
 type: journal
 title: "module.build — журнал"
 created: 2026-10-03
-updated: 2026-10-14
+updated: 2026-10-15
 sources:
+  - raw/projects/penpot-ai/2026-10-15-sitemap-notes-spaces-server-fix.md
   - raw/notes/2026-10-14-module-build-1000-concurrent-users.md
   - raw/projects/penpot-ai/2026-10-14-intervening-save-implementation.md
   - raw/notes/2026-10-14-module-build-intervening-save.md
@@ -114,6 +115,17 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-15] Sitemap дотягнуто: Z-лупа, нотатки, кілька мап; падіння dev-сервера виправлено
+
+Пункт 8 етапу 4, Sitemap. `cf83cfc`: `sitemap-more.mjs` 17 (старі перевірки, які новий уже проходить), Z-лупа з
+Nodes, переклад панелі Add. `a249924`: нотатки на полотні sitemap (рейка Move, Hand · Note; автор; ідуть Claude як
+`<context_notes>`) і кілька мап на сторінці (лінія «+ Add sitemap», смуга й Home кожної, Delete sitemap, Design за
+вибраною мапою, `"sitemap"` в операціях агента + `sitemaps` / `addSitemap` / `removeSitemap`); e2e
+`sitemap-tools` 14, `sitemap-spaces` 20; 578 unit. `58934d4`: `onStateless` більше не валить сервер, коли
+з'єднання закрилось під час перевірки доступу (знайдено цим e2e; код архітектурної сесії, їй надіслано повідомлення).
+Лишились контекстні файли (рішення в [[waiting]]). Далі — Pen 3D. Джерело:
+`raw/projects/penpot-ai/2026-10-15-sitemap-notes-spaces-server-fix.md`.
 
 ## [2026-10-14] Ціль місткості 1000 одночасних користувачів
 

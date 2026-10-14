@@ -1724,3 +1724,8 @@ Failed receipts, пізніші edits і save-only Retry без нового mer
 
 Зафіксовано, що 8 synthetic clients не доводять місткість до 1000. Описано різні профілі навантаження, потрібні SLO/метрики й поетапний тест на цільовій інфраструктурі.
 Стартовий напрям — один app + PostgreSQL; LB/multi-server після вимірів та рішення про Yjs Pub/Sub або sharding. [[2026-10-14-module-build-user-capacity]], [[waiting]]. Джерело: `raw/notes/2026-10-14-module-build-1000-concurrent-users.md`.
+
+## [2026-10-15] ingest | module.build-next — Sitemap дотягнуто до старого модуля; падіння dev-сервера
+
+`cf83cfc`, `a249924`: Z-лупа, нотатки на полотні sitemap (до Claude як context notes) і кілька мап на сторінці; e2e `sitemap-more` 17, `sitemap-tools` 14, `sitemap-spaces` 20, 578 unit. `58934d4`: `onStateless` більше не валить спільний сервер.
+Оновлено [[module-build]], [[module-build-log]], [[module-build-next]], [[module-build-rewrite-plan]], [[module-build-sitemap]], [[parallel-claude-sessions]], [[me]], [[waiting]]; джерело — `raw/projects/penpot-ai/2026-10-15-sitemap-notes-spaces-server-fix.md`.

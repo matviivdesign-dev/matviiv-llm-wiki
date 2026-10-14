@@ -2,8 +2,9 @@
 type: hub
 title: "Me"
 created: 2026-07-26
-updated: 2026-10-14
+updated: 2026-10-15
 sources:
+  - raw/projects/penpot-ai/2026-10-15-sitemap-notes-spaces-server-fix.md
   - raw/projects/penpot-ai/2026-10-14-intervening-save-implementation.md
   - raw/notes/2026-10-14-module-build-intervening-save.md
   - raw/notes/2026-10-14-module-build-1000-concurrent-users.md
@@ -170,7 +171,9 @@ MB-RESTORE-002 реалізовано (`b1a366c`): захист Undo після 
 391 тест + 2 PG, browser; невалідні пакети без запису, undo після observer error.
 Рішення про спосіб розробки — [[2026-10-13-executable-architecture]].
 Паралельно в тому ж коді продуктова сесія закрила лінійки, напрямні, сітки й повернуту рамку групи — етап 2 (ніч
-2026-10-13) — і додала зміну пароля; дві сесії в одному каталозі — [[parallel-claude-sessions]].
+2026-10-13) — і додала зміну пароля; 2026-10-15 дотягнула Sitemap до старого модуля (нотатки, кілька мап, Z-лупа),
+а її e2e знайшов падіння спільного dev-сервера в коді архітектурної сесії (виправлено `58934d4`); дві сесії в одному
+каталозі — [[parallel-claude-sessions]].
 
 Фактично весь час з 2026-10-03 іде в [[module-build]]: за десять днів зроблено редактор на Penpot із Claude-чатом і
 модулями, а з 2026-10-11 почато переписування у власний застосунок, який за два дні дійшов до етапу 4 плану.

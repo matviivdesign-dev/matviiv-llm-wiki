@@ -2,9 +2,10 @@
 type: project
 title: "module.build — Sitemap-сторінки (мапа сайту, як у Relume)"
 created: 2026-10-07
-updated: 2026-10-08
+updated: 2026-10-15
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-10-15-sitemap-notes-spaces-server-fix.md
   - raw/projects/penpot-ai/2026-10-07-icons-undo-z-session.md
   - raw/projects/penpot-ai/2026-10-07-night-hover-sitemap-image-chat-session.md
   - raw/projects/penpot-ai/2026-10-07-relume-sitemap-research.md
@@ -25,6 +26,13 @@ tags: []
 не малюють — на ній збирають структуру сайту: які сторінки, як вони вкладені, які секції на кожній і що в
 них сказано. Богдан: «це окремий кнвас де збираєтсья пама сайту і воно має працювати як Relume ai… Ти
 створюєш окрему логіку сторінок і логіку самих секцій у цій сторінці».
+
+## У новому застосунку (2026-10-15)
+
+У `~/module.build-next` Sitemap перенесено ([[module-build-next]]): перший зріз 2026-10-13 (`3392be6`), 2026-10-15 —
+Z-лупа, нотатки на полотні з автором (ідуть Claude як context notes) і кілька мап на одній сторінці зі своїми
+налаштуваннями й Home (`cf83cfc`, `a249924`). Не перенесено: контекстні файли (рішення в [[waiting]]). Джерело —
+`raw/projects/penpot-ai/2026-10-15-sitemap-notes-spaces-server-fix.md`. Нижче — старий модуль на Penpot.
 
 ## Статус (2026-10-07, ніч)
 

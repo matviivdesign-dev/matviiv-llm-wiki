@@ -2,9 +2,10 @@
 type: project
 title: "module.build-next — новий застосунок: що є на 2026-10-11"
 created: 2026-10-11
-updated: 2026-10-14
+updated: 2026-10-15
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-10-15-sitemap-notes-spaces-server-fix.md
   - raw/notes/2026-10-14-module-build-1000-concurrent-users.md
   - raw/projects/penpot-ai/2026-10-14-intervening-save-implementation.md
   - raw/projects/penpot-ai/2026-10-14-lost-receipt-implementation.md
@@ -506,6 +507,9 @@ delete, абзац, рух каретки, виділення вказівник
   Generate шле коротке повідомлення з запитом у блоці `<sitemap_request>`. Пастки: UndoManager треба створити до
   першого запису; меню всередині сторінки йшло під праву колонку — портал на body. Відкладено: кілька мап на
   сторінці, нотатки, контекстні файли, Z-лупа. Не перевірено на машині Богдана.
+  Дотягнуто 2026-10-15: Z-лупа (`cf83cfc`); нотатки на полотні (Note, N, з автором, ідуть Claude як context notes) і
+  кілька мап на сторінці (ключі `space:<id>`, `note:<id>`; лінія «+ Add sitemap», Delete sitemap, операції агента з
+  `"sitemap"`) — `a249924`. Лишились контекстні файли. Не перевірено на машині Богдана.
 - Nodes-сторінки (2026-10-13, ніч; коміт `1881d1c`; етап 4, пункт 4): четвертий вид сторінки й Nodes-файл (меню
   «New file ▾» дашборду, меню застосунків; перша сторінка «Nodes 1»): ноди Prompt, File, Image (FLUX.2 Klein 4B),
   Edit, Remove background (BiRefNet), Upscale (4x-UltraSharp) з типізованими портами, намальовані React Flow
@@ -805,6 +809,9 @@ delete, абзац, рух каретки, виділення вказівник
 | `text-range.mjs [email] [password]` | набір, виділення Shift+стрілками (рушій віддає абзац і зсуви), ⌘B / ⌘I / ⌘U лише на слово (спани розрізаються, виділення лишається), розмір із Design на виділення, перемикання назад зливає спани, без виділення — весь текст, undo по кроках; 13 перевірок |
 | `nodes.mjs [email] [password] [--run]` | Nodes-файл на його сторінці з рейкою, Prompt та Image з рейки з дротом, слова записані через мить, дріт рукою замінює вхідний, Delete і ⌘Z, завантаження у File збережене й віддане, локальне посилання відхилене, Remove background і Upscale з дротами після, петля відмовлена, кинута картинка робить File, ⋯ → Delete, read_document, перезавантаження; 18 перевірок, з `FLOW_RUN=1` ще дві на ComfyUI (Image 1024², Remove background → Upscale 2×) |
 | `sitemap.mjs [email] [password]` | Sitemap-сторінка: «+» у Pages, смуга Project і Home з підказкою, секції в один подих і Backspace, ↑, ⌘↵ і «+» під сторінкою, дроти, секція перетягнута на іншу сторінку і ⌘Z назад, сторінка в зону під іншою, Duplicate і Delete, Set as home page і ⌘Z, глобальний Navbar на двох сторінках, тег і кольори у Design, назва глобальної на обох, Try example, Generate питає над роботою, мапа підміни з п'яти сторінок (глобальні за назвою, старі сторінки зникли), піл 130%, перезавантаження; 26 перевірок |
+| `sitemap-more.mjs [email] [password]` | старі перевірки, які новий Sitemap уже проходив: панель Add (куди ляже, групи, пошук, Enter, «+» і лінія, Esc, клік по типу), виділена секція редагується кліком, підсвітка, перетягування за тіло, ⌘C ⌘V секції, ⌘X ⌘V сторінки з дітьми, Z-лупа, відмова в циклі, read_document, дизайн-сторінка після (2026-10-15); 17 перевірок |
+| `sitemap-tools.mjs [email] [password]` | рейка Move, Hand, Note; Hand панорамує й над сторінкою, V; нотатка серединою на клік, 240 завширшки, з текстом і автором, інструмент знову Move; тягнеться, ⌘Z; read_document і запит до Claude з `<context_notes>`; подвійний клік, Delete, N і Esc (2026-10-15); 14 перевірок |
+| `sitemap-spaces.mjs [email] [password]` | «+ Add sitemap» → «Sitemap 2» зі своєю смугою й Home нижче, Design з її налаштуваннями й власним брифом, секція в її Home, read_document з обома, `set` / `addPage` з `"sitemap"`, `sitemaps`, пошук назв, Home лишається нагорі, перезавантаження, меню смуг, Delete sitemap і ⌘Z, `addSitemap` / `removeSitemap`, Home порожніє лише у своїй мапі, мапа без сторінок отримує Home (2026-10-15); 20 перевірок |
 | `pen3d.mjs [email] [password]` | 3D-файл на сцені з в'юпортом, Objects, Box з рейки на підлозі, поля Design пишуть position / metal / size, W E R, Sun прибирає стандартне світло, перейменування й око, ⌘D / Delete / ⌘Z, клік по підлозі знімає вибір, Size 1920×1080 робить рамку, Fog / Lights only / Use this view, «+» → Scene 2, агент додає 4 об'єкти й дивиться, read_document, помилки scene3d, перезавантаження, мініатюра, New 3D file на дашборді (29) |
 | `pen3d-layers.mjs [email] [password]` | пікер із файлом і картинкою сцени, клік ставить шар 16:9 з PNG удвічі більшим, секція 3D scene, Transparent перезнімає прозору картинку, нова ширина → нова картинка, Edit view поверх шару й Done, Scene's view, layers3d files / add / list / set / refresh, зміна сцени в іншій вкладці перезнімає шари, перетягування з пікера, перезавантаження без зайвих знімків (24) |
 | `animate.mjs [email] [password]` | вкладка Animate: порожня без дошки, сцена з вибраного шару, Fade з меню зі смужкою, тривалість, play / pause / Esc, лінійка чіпляється за кінець блоку, властивості шару, перший ключ секундоміром і значення в інший момент, ⌘Z, пробіл, тривалість і loop сцени, stage 1920×1080 на сторінці й під час гри, агент stagger / list / момент / read_document, GIF експортовано, clear, перезавантаження (31) |
