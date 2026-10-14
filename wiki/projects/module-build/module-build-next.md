@@ -5,6 +5,7 @@ created: 2026-10-11
 updated: 2026-10-14
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-10-14-pg-retry-cycles-implementation.md
   - raw/projects/penpot-ai/2026-10-14-live-retry-cycles-implementation.md
   - raw/projects/penpot-ai/2026-10-14-default-lifecycle-implementation.md
   - raw/projects/penpot-ai/2026-10-14-rapid-retry-implementation.md
@@ -71,9 +72,14 @@ tags: []
 
 ## Коротко
 
+Оновлення 2026-10-14: `7d242d0` — repeated recovery на owned PostgreSQL: 12 циклів, rollback обох copies,
+4 denied retries, retained draft, DB receipt/reload і live anchor — PASS. Чиста копія: 543 основні тести
+та 36 PG, type/arch/docs. Runtime/cache незмінні; [[module-build-executable-architecture]]. Наступна пропозиція:
+save failure після успішної recovery-пари, без повторного merge на Retry.
+
 Оновлення 2026-10-14: `b05c590` — 36 failure/retry циклів на одному сервері в кожному child,
 без restart між шістьма циклами; drafts/receipts/reload/anchor і counts — PASS. Чиста копія:
-543 тести, type/arch/docs; runtime незмінний, кеш off. Далі запропоновано repeated owned-PG retry;
+543 тести, type/arch/docs; runtime незмінний, кеш off. Наступний owned-PG зріз завершено `7d242d0` вище;
 [[module-build-executable-architecture]]. Старий intermittent failure не пояснений.
 
 Оновлення 2026-10-14: `84257b9` — default-runtime diagnostic, 529 тестів, type/arch/docs і 120 WS retry

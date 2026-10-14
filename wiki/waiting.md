@@ -4,6 +4,7 @@ title: "Чекає на Богдана"
 created: 2026-10-12
 updated: 2026-10-14
 sources:
+  - raw/projects/penpot-ai/2026-10-14-pg-retry-cycles-implementation.md
   - raw/projects/penpot-ai/2026-10-14-live-retry-cycles-implementation.md
   - raw/projects/penpot-ai/2026-10-14-default-lifecycle-implementation.md
   - raw/projects/penpot-ai/2026-10-14-rapid-retry-implementation.md
@@ -67,6 +68,8 @@ ingest: що вирішено — закреслюється з датою й л
   retaining path невідомий. Це не рішення про cache budget/NFR чи дозвіл на production cache.
   Live-server `b05c590`: 36 failure/retry циклів без restart між шістьма циклами кожного child,
   drafts/receipts/reload й counts — PASS. Synthetic memory store не обирає NFR/budget і не закриває їх.
+  Owned-PG `7d242d0`: 12 repeated failure/retry циклів із rollback pair, DB receipts/reload й живим anchor;
+  543 основні тести + 36 PG. Це correctness, не latency/soak або вибір workload/NFR/budget; питання відкрите.
   Уточнення 2026-10-14: [[2026-10-14-module-build-photo-performance]] — Богдан просить спершу дослідити
   доцільність масштабу pen.dev; 10k фото / 60 FPS не прийняті як вимога чи дозвіл на реалізацію.
 - 2026-10-13 — Паралельні сесії ([[parallel-claude-sessions]]): архітектурна й продуктова сесії працюють в одному

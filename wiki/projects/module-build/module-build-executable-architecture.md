@@ -5,6 +5,9 @@ created: 2026-10-13
 updated: 2026-10-14
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-10-14-pg-retry-cycles-implementation.md
+  - raw/projects/penpot-ai/2026-10-14-pg-retry-cycles-report.json
+  - raw/projects/penpot-ai/2026-10-14-pg-retry-cycles-context.json
   - raw/notes/2026-10-14-module-build-pg-retry-cycles.md
   - raw/projects/penpot-ai/2026-10-14-live-retry-cycles-report.json
   - raw/projects/penpot-ai/2026-10-14-live-retry-cycles-context.json
@@ -76,10 +79,16 @@ tags: [architecture, testing]
 ---
 # module.build-next — виконувана архітектура
 
-У роботі 2026-10-14: repeated PostgreSQL failure/retry — план до коду,
-`raw/notes/2026-10-14-module-build-pg-retry-cycles.md`. Розширення existing access PG suite:
-1k/cookie та 10k/raw-token, по шість циклів на одному сервері з anchor; SQL rollback обох copies,
-denial/retained draft, verified DB receipt і fresh reload. Тільки owned disposable DB; результат ще не отримано.
+Перевірено 2026-10-14: repeated PostgreSQL failure/retry (`7d242d0`, wiki-план `a5664e7`).
+Чиста копія: **543 основні тести + 33 access / 3 persistence PG**, type/arch/docs — PASS.
+RECOVERY-PG4: 1k/cookie та 10k/raw-token, **12 циклів** на одному сервері; 12 фактичних SQL failures,
+4 denied retries, 12 цілих recovery-пар, жодного receipt mismatch чи anchor disconnect.
+Чернетка збережена, failed pair повністю відкочується, receipt звірено з DB до cleanup, fresh reload збігається.
+Докази: `raw/projects/penpot-ai/2026-10-14-pg-retry-cycles-implementation.md`, report/context/verification
+і development-attempts. Runtime/cache незмінні; failures стенда збережено, browser не повторювали.
+Це bounded correctness на owned PG, не soak/SLO чи checkpoint-to-document crash drill.
+Наступна пропозиція — failure document save після успішної recovery-пари: failed receipt і save-only Retry
+без повторного merge/нової пари. NFR/budget/conflicts — [[waiting]].
 
 Перевірено 2026-10-14: repeated live-server failure/retry (`b05c590`, wiki-план `f1c6fdb`).
 Чиста копія: **543 тести**, type/arch/docs; **36 циклів / 6 children** на 1k/10k фігур.
@@ -89,8 +98,8 @@ receipt, natural unload і fresh reload; 12 циклів також переві
 Production packages/lockfile незмінні; немає shadow memo, production cache off. Це memory store,
 не PostgreSQL durability чи тривалий soak; старий intermittent failure досі не пояснений.
 Докази: `raw/projects/penpot-ai/2026-10-14-live-retry-cycles-implementation.md`, report/context/verification.
-Запропонований наступний зріз — repeated failure/retry на owned PostgreSQL, з rollback pair і receipts;
-існуючий RECOVERY-PG2 перевіряє один failure/retry. NFR/budget/conflicts — [[waiting]].
+Наступний owned-PG зріз завершено 2026-10-14 у `7d242d0` вище: RECOVERY-PG4 доповнює
+одиночний RECOVERY-PG2 повторними failure/retry. NFR/budget/conflicts — [[waiting]].
 
 Перевірено 2026-10-14: default-runtime lifecycle (`84257b9`, wiki-план `68ec092`). Чиста копія:
 **529 тестів**, type/arch/docs; **120 WS retry case / 20 children** на 1k/10k фігур зі звичайною

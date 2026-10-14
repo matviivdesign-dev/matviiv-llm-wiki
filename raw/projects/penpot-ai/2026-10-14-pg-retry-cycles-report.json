@@ -1,0 +1,306 @@
+{
+  "date": "2026-10-14",
+  "revision": "7d242d08417076372995f699bee8fcc9c6e2bbfd",
+  "workingTree": "clean",
+  "checkout": "/private/tmp/module-build-pg-retry-final.qbpfNr/checkout",
+  "node": "v22.22.3",
+  "postgresImage": "postgres:17.6",
+  "command": "npm run test:access:postgres",
+  "exitCode": 0,
+  "summary": {
+    "workloads": 2,
+    "cycles": 12,
+    "sqlFailures": 12,
+    "beforeRowFailures": 6,
+    "preparedRowFailures": 6,
+    "membershipDeniedRetries": 4,
+    "newPairs": 12,
+    "recoveryRows": 24,
+    "receiptHashMismatches": 0,
+    "anchorDisconnects": 0
+  },
+  "reports": [
+    {
+      "nodes": 1000,
+      "transport": "cookie",
+      "fixtureSha256": "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+      "status": "passed",
+      "progress": {
+        "cycle": 6,
+        "stage": "fresh reload"
+      },
+      "cycles": [
+        {
+          "cycle": 1,
+          "file": "3ee8e9e2-0109-48b4-9e0b-e82ad0a6effb",
+          "mode": "kept",
+          "failBefore": true,
+          "faultHits": 1,
+          "previousCopies": 0,
+          "finalCopies": 2,
+          "deniedRetry": false,
+          "pairIds": [
+            "1893dfc3-d36b-4bbc-8039-5cb3ca15dd4b",
+            "9f621de8-235c-407a-8518-860fcc43cf8f"
+          ],
+          "beforeDigest": "fab98cae1c3da969de04edb78bcddccd402b97675620b85f49bce76059f43a24",
+          "savedDigest": "08339cabfcb65af64bc87319d85461f642b26f6574e48408f6a5969116c3c931",
+          "receiptRevision": "20f08fceb52cd0a93e5d0b2bff9c8f155ad5cc9c01888fd0abd64ed0fadd15dc",
+          "storedRevision": "20f08fceb52cd0a93e5d0b2bff9c8f155ad5cc9c01888fd0abd64ed0fadd15dc",
+          "anchorValue": "Still live at cycle 1",
+          "anchorDisconnects": 0,
+          "correctness": "passed"
+        },
+        {
+          "cycle": 2,
+          "file": "4462a6b9-32f9-4f71-a7ba-56c2aa8283b9",
+          "mode": "unloaded",
+          "failBefore": false,
+          "faultHits": 1,
+          "previousCopies": 0,
+          "finalCopies": 2,
+          "deniedRetry": false,
+          "pairIds": [
+            "c0d61fdd-32fe-4929-af55-af0a75500597",
+            "d1c05bb1-e5eb-43bf-9b77-e1e1fd99ac5c"
+          ],
+          "beforeDigest": "fab98cae1c3da969de04edb78bcddccd402b97675620b85f49bce76059f43a24",
+          "savedDigest": "759cb58e46a1e18def158633c35c373cff300d737cb4830a611ee7b428ec4e58",
+          "receiptRevision": "1635baa674cd6f513a7b70de951987c6033eb74f51c6c61745d6a762fb676b5d",
+          "storedRevision": "1635baa674cd6f513a7b70de951987c6033eb74f51c6c61745d6a762fb676b5d",
+          "anchorValue": "Still live at cycle 2",
+          "anchorDisconnects": 0,
+          "correctness": "passed"
+        },
+        {
+          "cycle": 3,
+          "file": "3ee8e9e2-0109-48b4-9e0b-e82ad0a6effb",
+          "mode": "denied",
+          "failBefore": true,
+          "faultHits": 1,
+          "previousCopies": 2,
+          "finalCopies": 4,
+          "deniedRetry": true,
+          "pairIds": [
+            "444cfae1-1f6c-4054-b231-0822a67269ef",
+            "f1a09e4d-47af-4434-aac1-339bd42b3a1c"
+          ],
+          "beforeDigest": "08339cabfcb65af64bc87319d85461f642b26f6574e48408f6a5969116c3c931",
+          "savedDigest": "777da4e049c565c0a394c55bf25ad445dee29cd597395802433cb7b29df9247e",
+          "receiptRevision": "7d04c963fa7e7ad5652c12d31e43d375ff897094ee55efb540f6cd3892dee4c4",
+          "storedRevision": "7d04c963fa7e7ad5652c12d31e43d375ff897094ee55efb540f6cd3892dee4c4",
+          "anchorValue": "Still live at cycle 3",
+          "anchorDisconnects": 0,
+          "correctness": "passed"
+        },
+        {
+          "cycle": 4,
+          "file": "4ad4f332-309a-4b44-9e61-d602e2b00d77",
+          "mode": "kept",
+          "failBefore": false,
+          "faultHits": 1,
+          "previousCopies": 0,
+          "finalCopies": 2,
+          "deniedRetry": false,
+          "pairIds": [
+            "1419ad0f-3439-4cb0-952e-e40ecc20a290",
+            "8367856d-679f-4292-90ad-26076abee31f"
+          ],
+          "beforeDigest": "fab98cae1c3da969de04edb78bcddccd402b97675620b85f49bce76059f43a24",
+          "savedDigest": "c8735b68946c0bee6f4ddf468e50c8db1b31e2b91f7823da265b064d4150d373",
+          "receiptRevision": "604d81bbd4af40eedd732154ddc87c6adfec86ac906e30d7b29c4d1d0c116e14",
+          "storedRevision": "604d81bbd4af40eedd732154ddc87c6adfec86ac906e30d7b29c4d1d0c116e14",
+          "anchorValue": "Still live at cycle 4",
+          "anchorDisconnects": 0,
+          "correctness": "passed"
+        },
+        {
+          "cycle": 5,
+          "file": "3ee8e9e2-0109-48b4-9e0b-e82ad0a6effb",
+          "mode": "unloaded",
+          "failBefore": true,
+          "faultHits": 1,
+          "previousCopies": 4,
+          "finalCopies": 6,
+          "deniedRetry": false,
+          "pairIds": [
+            "815cb3a4-e572-4575-9026-602a368e44e9",
+            "8a2ba773-5c4b-4cc8-a9d1-0450787c41b2"
+          ],
+          "beforeDigest": "777da4e049c565c0a394c55bf25ad445dee29cd597395802433cb7b29df9247e",
+          "savedDigest": "a2276aa348f15e8b9fc40a0344541870bef0aec56ce17710e0d60edd48433e43",
+          "receiptRevision": "9b4ba620b32b423c4f3e9f0fb2272d2cec7edb02c80c1daecbb02f07552534fd",
+          "storedRevision": "9b4ba620b32b423c4f3e9f0fb2272d2cec7edb02c80c1daecbb02f07552534fd",
+          "anchorValue": "Still live at cycle 5",
+          "anchorDisconnects": 0,
+          "correctness": "passed"
+        },
+        {
+          "cycle": 6,
+          "file": "94646a0b-5632-49df-84b2-7c9b326d79d7",
+          "mode": "denied",
+          "failBefore": false,
+          "faultHits": 1,
+          "previousCopies": 0,
+          "finalCopies": 2,
+          "deniedRetry": true,
+          "pairIds": [
+            "2bab6ceb-16ff-46c5-875e-831c778217d0",
+            "b8152d09-0d80-4d78-a9d6-4971906e66f0"
+          ],
+          "beforeDigest": "fab98cae1c3da969de04edb78bcddccd402b97675620b85f49bce76059f43a24",
+          "savedDigest": "af02e9dddc2ddc275821f34f826b16a55dbb3e7ea86e51c58c4611ea2bfbcfcd",
+          "receiptRevision": "c145f6cefd96a92a7b0fed4c0ff8e8b0d8fc7c590c3a4b21ec64a6eec4555da8",
+          "storedRevision": "c145f6cefd96a92a7b0fed4c0ff8e8b0d8fc7c590c3a4b21ec64a6eec4555da8",
+          "anchorValue": "Still live at cycle 6",
+          "anchorDisconnects": 0,
+          "correctness": "passed"
+        }
+      ]
+    },
+    {
+      "nodes": 10000,
+      "transport": "raw",
+      "fixtureSha256": "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+      "status": "passed",
+      "progress": {
+        "cycle": 6,
+        "stage": "fresh reload"
+      },
+      "cycles": [
+        {
+          "cycle": 1,
+          "file": "c6eefac7-4013-4dff-b0ed-be179847dfab",
+          "mode": "kept",
+          "failBefore": true,
+          "faultHits": 1,
+          "previousCopies": 0,
+          "finalCopies": 2,
+          "deniedRetry": false,
+          "pairIds": [
+            "60496e3b-9699-4903-acc7-1943fae46323",
+            "6a6fc6d2-7ca4-48cb-83ef-b8f1c0048447"
+          ],
+          "beforeDigest": "8dedad29df1180ff1b9740d5961764d51b377c14fbb8654d796db006e538ccfb",
+          "savedDigest": "101c9b5d0dcbf7025ddcfeb262f22d0ad4dc55b7d1502daf19fefaaa6bc8cb53",
+          "receiptRevision": "2b1f31e64f7ebc7c033e1ecf4ab3069d110128aa7791248e0786053f4e3a441c",
+          "storedRevision": "2b1f31e64f7ebc7c033e1ecf4ab3069d110128aa7791248e0786053f4e3a441c",
+          "anchorValue": "Still live at cycle 1",
+          "anchorDisconnects": 0,
+          "correctness": "passed"
+        },
+        {
+          "cycle": 2,
+          "file": "5122a1ae-63e3-41eb-b55c-4571ca9b1280",
+          "mode": "unloaded",
+          "failBefore": false,
+          "faultHits": 1,
+          "previousCopies": 0,
+          "finalCopies": 2,
+          "deniedRetry": false,
+          "pairIds": [
+            "2e940e40-42e2-4810-b077-800e98aeb96d",
+            "47af7023-50db-431d-8789-8a4944f1ef77"
+          ],
+          "beforeDigest": "8dedad29df1180ff1b9740d5961764d51b377c14fbb8654d796db006e538ccfb",
+          "savedDigest": "c4f2ca0e5098d6c1d68fc9ba3c03934a19dae4cdc87f1f9aea9019a72d89c105",
+          "receiptRevision": "524f8d3ca94a840861391b622a186e68451ee828212317c6718de1a6e271c60c",
+          "storedRevision": "524f8d3ca94a840861391b622a186e68451ee828212317c6718de1a6e271c60c",
+          "anchorValue": "Still live at cycle 2",
+          "anchorDisconnects": 0,
+          "correctness": "passed"
+        },
+        {
+          "cycle": 3,
+          "file": "c6eefac7-4013-4dff-b0ed-be179847dfab",
+          "mode": "denied",
+          "failBefore": true,
+          "faultHits": 1,
+          "previousCopies": 2,
+          "finalCopies": 4,
+          "deniedRetry": true,
+          "pairIds": [
+            "175d85b8-f374-4c61-87af-9155dcb6ffeb",
+            "601fcf66-2c1e-45ce-822f-7d066cf43368"
+          ],
+          "beforeDigest": "101c9b5d0dcbf7025ddcfeb262f22d0ad4dc55b7d1502daf19fefaaa6bc8cb53",
+          "savedDigest": "6070937552a52ab6521bdb5cc2ec9aa3b8090e0dd210fe2ff50816c2ac26301e",
+          "receiptRevision": "ecf567e2821e26431b599653b74aeec75de8bb98bdd3288b94da6dfac7b68bc2",
+          "storedRevision": "ecf567e2821e26431b599653b74aeec75de8bb98bdd3288b94da6dfac7b68bc2",
+          "anchorValue": "Still live at cycle 3",
+          "anchorDisconnects": 0,
+          "correctness": "passed"
+        },
+        {
+          "cycle": 4,
+          "file": "0f644565-0be2-4d41-b19e-039fcd6d3ea3",
+          "mode": "kept",
+          "failBefore": false,
+          "faultHits": 1,
+          "previousCopies": 0,
+          "finalCopies": 2,
+          "deniedRetry": false,
+          "pairIds": [
+            "5d781127-d39a-497f-984b-8338a2dabd8a",
+            "8691c10a-64c3-4325-bd30-e432234c8319"
+          ],
+          "beforeDigest": "8dedad29df1180ff1b9740d5961764d51b377c14fbb8654d796db006e538ccfb",
+          "savedDigest": "2b3b25211743bc3b9a5e76a1e5e1bb1d7441c2e81afce77312966ab37d8736b5",
+          "receiptRevision": "bd39bdd0ab5a87a011d107a52b93da81b09dfed8ccac74e7ee3f7e2e666d6501",
+          "storedRevision": "bd39bdd0ab5a87a011d107a52b93da81b09dfed8ccac74e7ee3f7e2e666d6501",
+          "anchorValue": "Still live at cycle 4",
+          "anchorDisconnects": 0,
+          "correctness": "passed"
+        },
+        {
+          "cycle": 5,
+          "file": "c6eefac7-4013-4dff-b0ed-be179847dfab",
+          "mode": "unloaded",
+          "failBefore": true,
+          "faultHits": 1,
+          "previousCopies": 4,
+          "finalCopies": 6,
+          "deniedRetry": false,
+          "pairIds": [
+            "ad19a1b3-67b9-4de8-8cb4-7da78a0e805b",
+            "ced3e5cf-caaa-407b-ae24-b755b70bf6e9"
+          ],
+          "beforeDigest": "6070937552a52ab6521bdb5cc2ec9aa3b8090e0dd210fe2ff50816c2ac26301e",
+          "savedDigest": "37164199cd3f2175cd7797d152dd0a4be4aebd9d49152a498597f9dcdc472001",
+          "receiptRevision": "4aeff4be951e2b773cd8a9b775491248c380904d648a72d0f62e71f8027046bc",
+          "storedRevision": "4aeff4be951e2b773cd8a9b775491248c380904d648a72d0f62e71f8027046bc",
+          "anchorValue": "Still live at cycle 5",
+          "anchorDisconnects": 0,
+          "correctness": "passed"
+        },
+        {
+          "cycle": 6,
+          "file": "f5e3d3e5-8751-4bb1-8cd3-20367a5fcbb6",
+          "mode": "denied",
+          "failBefore": false,
+          "faultHits": 1,
+          "previousCopies": 0,
+          "finalCopies": 2,
+          "deniedRetry": true,
+          "pairIds": [
+            "2cdef715-933d-4d82-9358-bd2ff6e7ce1e",
+            "3809a418-3456-4894-9347-64a7420650dc"
+          ],
+          "beforeDigest": "8dedad29df1180ff1b9740d5961764d51b377c14fbb8654d796db006e538ccfb",
+          "savedDigest": "fce86d24914cf2a71aafd191297fd490a6163d87bce57bf512612a20e9f7a0f1",
+          "receiptRevision": "21afbf32446b019343c1aeec970fd1c49df28e10dbe93f22a5d3ab7d2607ac8c",
+          "storedRevision": "21afbf32446b019343c1aeec970fd1c49df28e10dbe93f22a5d3ab7d2607ac8c",
+          "anchorValue": "Still live at cycle 6",
+          "anchorDisconnects": 0,
+          "correctness": "passed"
+        }
+      ]
+    }
+  ],
+  "limits": [
+    "Synthetic rectangle fixtures: 1k/cookie and 10k/raw-token, not all size/transport combinations.",
+    "Real production HTTP/session/WS/DB adapters on a single running local server; injected SQL trigger faults only in owned disposable DB.",
+    "One 6-cycle run per workload in this clean invocation, not a long-running soak or latency benchmark.",
+    "No browser/IDB, memory census, checkpoint-to-document crash gap, production data or deployment coverage."
+  ]
+}

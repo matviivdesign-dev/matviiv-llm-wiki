@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-10-14
 sources:
+  - raw/projects/penpot-ai/2026-10-14-pg-retry-cycles-implementation.md
   - raw/notes/2026-10-14-module-build-pg-retry-cycles.md
   - raw/projects/penpot-ai/2026-10-14-live-retry-cycles-implementation.md
   - raw/notes/2026-10-14-module-build-live-retry-cycles.md
@@ -104,6 +105,16 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-14] PostgreSQL repeated failure/retry — 12 циклів
+
+`7d242d0`, план `a5664e7`: чиста копія 543 основні тести + 33 access / 3 persistence PG, type/arch/docs — PASS.
+1k/cookie й 10k/raw-token, 12 SQL failures, 4 denied retries; rollback обох copies, retained draft,
+DB-matched receipt до cleanup, fresh reload та anchor без disconnect. Runtime/cache незмінні.
+Докази: `raw/projects/penpot-ai/2026-10-14-pg-retry-cycles-implementation.md`, report/context/verification
+і development-attempts; [[module-build-executable-architecture]]. Невдалі спроби стенда збережено;
+browser не повторювали, обидва owned контейнери/volumes прибрано, без live DB/push/deploy.
+Далі запропоновано save failure після успішного checkpoint і save-only Retry, без нового merge/pair.
 
 ## [2026-10-14] PostgreSQL repeated failure/retry — план до коду
 

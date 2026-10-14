@@ -1646,3 +1646,9 @@ Counts повернулись до baseline, старий all-object failure н�
 «Далі» у `raw/notes/2026-10-14-module-build-pg-retry-cycles.md`: owned PG, два workloads по шість циклів, SQL rollback pair, retained draft/access і receipt/reload.
 Оновлено [[module-build-executable-architecture]], [[module-build-log]], [[me]], [[index]]; [[waiting]] переглянуто, budget/NFR/conflicts не обрано. Нових міжпроєктних decisions/themes немає.
 Без production cache/push/deploy/live DB/старого module.build; чужі edits зберігаємо, scoped пошук оновимо з результатом.
+
+## [2026-10-14] ingest | module.build-next repeated PostgreSQL recovery
+
+`raw/projects/penpot-ai/2026-10-14-pg-retry-cycles-implementation.md` і report/context/verification/development-attempts: `7d242d0`, план `a5664e7`; 543 основні тести + 36 PG, type/arch/docs — PASS.
+12 циклів: SQL rollback pair, retained draft/access, DB receipts/reload й anchor без disconnect. Runtime/cache незмінні; далі запропоновано save failure після успішного checkpoint. Failures стенда збережено.
+Оновлено [[module-build-executable-architecture]], хаби/журнал, [[me]], [[waiting]], [[index]]; нових міжпроєктних decisions/themes немає. Старі raw/чужі edits збережено, без push/deploy/live DB; scoped пошук matviiv-wiki.

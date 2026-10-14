@@ -4,6 +4,7 @@ title: "Me"
 created: 2026-07-26
 updated: 2026-10-14
 sources:
+  - raw/projects/penpot-ai/2026-10-14-pg-retry-cycles-implementation.md
   - raw/notes/2026-10-14-module-build-pg-retry-cycles.md
   - raw/projects/penpot-ai/2026-10-14-live-retry-cycles-implementation.md
   - raw/notes/2026-10-14-module-build-live-retry-cycles.md
@@ -60,12 +61,14 @@ tags: []
 
 ## Зараз (2026-10-14)
 
-У роботі: repeated failure/retry на owned PostgreSQL, реальні sessions/store/checkpoint adapters;
-план перед кодом — [[module-build-executable-architecture]]. Production DB/cache не чіпаємо.
+Repeated failure/retry на owned PostgreSQL завершено (`7d242d0`): 543 основні тести + 36 PG,
+12 циклів із цілими recovery-парами, збереженою чернеткою, DB receipts/reload й активним anchor.
+[[module-build-executable-architecture]]. Далі запропоновано save failure після успішного checkpoint;
+runtime/cache незмінні, production DB не чіпали.
 
 Live-server failure/retry завершено (`b05c590`): 543 тести й 36 циклів на чистій копії,
 шість циклів на сервер без restart, чернетки/receipts/reload/anchor збережені, counts без накопичення.
-[[module-build-executable-architecture]]. Наступна пропозиція — repeated retry на owned PostgreSQL;
+[[module-build-executable-architecture]]. Наступний owned-PG зріз завершено `7d242d0` вище;
 production cache вимкнений, історичний intermittent failure досі не пояснений.
 
 Default-runtime перевірка завершена (`84257b9`): 529 тестів і 120 WS retry case на чистій копії,
