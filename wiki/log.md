@@ -1688,3 +1688,9 @@ Failed receipts, пізніші edits і save-only Retry без нового mer
 `raw/notes/2026-10-14-module-build-lost-receipt-probe.md`: два failures через document xmin при незмінних bytes/датах; commentsIndexedAt оновлюється у тому самому рядку.
 У [[module-build-executable-architecture]] уточнено measurement до правки тесту: окремий snapshot-update counter із позитивним контролем; strict bytes/metadata/pairs збережено.
 Не runtime bug fix і не zero auxiliary writes; першу невдалу спробу зберігаємо. Загальна policy, [[me]], [[waiting]], decisions/themes без нових рішень.
+
+## [2026-10-14] ingest | module.build-next commit без отриманого receipt
+
+`raw/projects/penpot-ai/2026-10-14-lost-receipt-implementation.md` і report/context/verification/development-attempts: `53a2984`, план `6bbf130`, probe `9645c1f`; 546 основних тестів + 44 PG, type/arch/docs — PASS.
+2 post-commit SIGKILL cases: fresh-process read, no-op snapshot без нових recovery-пар, пізніші edits/reload. Comment index оновлюється; initial xmin failure та negative control збережено. Runtime/cache незмінні; не DB/host crash чи RPO/RTO.
+Оновлено [[module-build-executable-architecture]], хаби/журнал, [[me]], [[waiting]], [[index]]; decisions/themes переглянуто, нових рішень немає. Raw/чужі edits/app збережено; без push/deploy/live DB; scoped пошук matviiv-wiki.

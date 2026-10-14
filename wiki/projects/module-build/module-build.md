@@ -5,6 +5,7 @@ created: 2026-10-03
 updated: 2026-10-14
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-10-14-lost-receipt-implementation.md
   - raw/projects/penpot-ai/2026-10-14-recovery-crash-implementation.md
   - raw/projects/penpot-ai/2026-10-14-post-checkpoint-save-implementation.md
   - raw/projects/penpot-ai/2026-10-14-pg-retry-cycles-implementation.md
@@ -208,11 +209,11 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
 
 ## Зараз (2026-10-14)
 
-Поточний архітектурний результат — `f5e08f1`: 4 SIGKILL cases між recovery і document commits.
-Чиста копія: 545 основних тестів + 42 PG, type/arch/docs. Копії цілі, unfinished save відкочується;
-новий процес читає last commit, History/draft recovery та receipt/reload перевірені.
+Поточний архітектурний результат — `53a2984`: SIGKILL після document commit, до доставки receipt.
+Чиста копія: 546 основних тестів + 44 PG, type/arch/docs. Fresh process читає commit; retained-draft retry
+не переписує snapshot і не додає recovery-пар; пізніші edits/reload перевірені. Comment index пишеться окремо.
 Runtime/кеш незмінні; [[module-build-executable-architecture]]. Не DB/host/disk crash чи всі crash windows.
-Далі запропоновано падіння після document commit, але до receipt; локальний app працює (2026-10-14).
+Локальний app працює (2026-10-14); NFR/RPO/RTO та conflict policy досі потребують рішення.
 
 2026-10-13: перший зріз [[module-build-executable-architecture]] реалізовано (`41dcce7`) після запису плану в wiki:
 dependency checks, контекст AI, generated docs і WS-пілот restore/reconnect; 342 тести та локальні checks пройдені.
@@ -227,7 +228,7 @@ retry; 356 тестів + 2 PostgreSQL-тести й ізольований brow
 
 - **Старий, на Penpot** — `~/module.build`, живий на :9001, `main` `31458c4` (2026-10-11), не запушений. З 2026-10-11 не
   змінюється; чекає рішення, з якого моменту отримує лише виправлення.
-- **Новий, свій** — `~/module.build-next`, локальний `main` до `f5e08f1` (2026-10-14), без remote: репозиторій на
+- **Новий, свій** — `~/module.build-next`, локальний `main` до `53a2984` (2026-10-14), без remote: репозиторій на
   GitHub не створено. Етапи [[module-build-rewrite-plan]] на 2026-10-13: 0 і 1 зроблено (2026-10-11); 2 майже все
   (лінійки, напрямні, сітки й повернута рамка групи — 2026-10-13, ніч; етап 2 закрито); 3 основне є (лишились документи як вкладення,
   бюджети ключа команди); 4 триває з 2026-10-12 — дошка на Excalidraw готова, Sitemap як у Relume, Nodes з ComfyUI, Pen 3D (сцени й 3D-шари),
@@ -262,7 +263,7 @@ Repeated live-server failure/retry завершено `b05c590`: 543 тести,
 Owned PostgreSQL зріз завершено `7d242d0`: 12 циклів, 543 основні тести + 36 PG; не reconnect speedup.
 Post-checkpoint save failure завершено `af22c76`: 544 основні тести + 38 PG, save-only Retry без повторного merge.
 Process crash до document commit перевірено `f5e08f1`: 4 cases, 545 основних тестів + 42 PG.
-Далі запропоновано іншу межу — document commit уже є, але receipt не дійшов; без автоматичного replay.
+Post-commit/lost-receipt зріз завершено `53a2984`: 546 основних тестів + 44 PG; no-op snapshot без нових пар.
 Offline conflict policy й NFR — [[waiting]];
 [[module-build-executable-architecture]]. Продуктовий трек збережено нижче;
 паралельні зміни Sitemap не належать до архітектурного коміту.

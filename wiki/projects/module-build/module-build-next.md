@@ -5,6 +5,7 @@ created: 2026-10-11
 updated: 2026-10-14
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-10-14-lost-receipt-implementation.md
   - raw/projects/penpot-ai/2026-10-14-recovery-crash-implementation.md
   - raw/projects/penpot-ai/2026-10-14-post-checkpoint-save-implementation.md
   - raw/projects/penpot-ai/2026-10-14-pg-retry-cycles-implementation.md
@@ -74,11 +75,16 @@ tags: []
 
 ## Коротко
 
+Оновлення 2026-10-14: `53a2984` — commit переживає SIGKILL до доставки receipt; fresh-process read,
+retained-draft retry без snapshot rewrites/нових recovery-пар і пізніші edits/reload — PASS.
+Чиста копія: 546 основних тестів + 44 PG, type/arch/docs. Comment index оновлюється — не zero SQL.
+Runtime/cache незмінні, app працює; [[module-build-executable-architecture]]. Не DB/host crash чи RPO/RTO.
+
 Оновлення 2026-10-14: `f5e08f1` — 4 SIGKILL cases між recovery/document commits; копії цілі,
 unfinished save відкочується. Fresh process читає last commit без auto replay; History/draft recovery,
 DB receipt і наступний process reload — PASS. Чиста копія: 545 основних тестів + 42 PG, type/arch/docs.
 Runtime/cache незмінні, локальний app працює; [[module-build-executable-architecture]]. Не DB/host/disk crash.
-Далі запропоновано crash після commit до receipt; не перевірено цим зрізом.
+Запропонований тоді crash після commit до receipt перевірено наступним зрізом `53a2984` вище.
 
 Оновлення 2026-10-14: `af22c76` — save failure після committed recovery-пари. На 1k/cookie та 10k/raw
 failed receipt не втрачає draft; Retry зберігає пізніші edits без повторного merge/нової пари.

@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-10-14
 sources:
+  - raw/projects/penpot-ai/2026-10-14-lost-receipt-implementation.md
   - raw/notes/2026-10-14-module-build-lost-receipt.md
   - raw/projects/penpot-ai/2026-10-14-recovery-crash-implementation.md
   - raw/notes/2026-10-14-module-build-recovery-crash.md
@@ -110,6 +111,17 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-14] Commit переживає втрату receipt і SIGKILL
+
+`53a2984`, план `6bbf130`, probe clarification `9645c1f`: чиста копія 546 основних тестів + 41 access /
+3 persistence PG, type/arch/docs — PASS. 1k/cookie й 10k/raw: committed дизайн у новому процесі,
+retained-draft retry без snapshot rewrites/нових recovery-пар, пізніші edits із новим receipt/reload.
+Positive-controlled counters: snapshot 2 → 2, по 3 comment-index UPDATEs; це не zero SQL.
+Negative control: 2 очікувані failures; initial document xmin failure збережено й пояснено index write.
+Runtime/cache незмінні, browser не повторювали, локальний app/чужі edits збережено; не DB/host crash чи RPO/RTO.
+Докази: `raw/projects/penpot-ai/2026-10-14-lost-receipt-implementation.md` і report/context/verification/
+development-attempts; [[module-build-executable-architecture]]. NFR/budget/conflicts лишаються відкритими.
 
 ## [2026-10-14] Commit без доставленого receipt — план до коду
 

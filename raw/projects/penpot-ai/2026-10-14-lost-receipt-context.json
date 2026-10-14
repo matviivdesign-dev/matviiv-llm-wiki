@@ -1,0 +1,1498 @@
+{
+  "date": "2026-10-14",
+  "revision": "53a29844dd7fc0530211201b0f082342d7f98b51",
+  "contexts": [
+    {
+      "revision": "53a29844dd7fc0530211201b0f082342d7f98b51",
+      "workingTree": "clean",
+      "contentSha256": "16953509ae5d3ac9baddb8d0616da49543223573481107e19fdcbd8c91aed565",
+      "fingerprintedFiles": [
+        "architecture/application-edits.test.ts",
+        "architecture/catalog.ts",
+        "architecture/checkpoint-retry.test.ts",
+        "architecture/checkpoint-reuse-benchmark.test.ts",
+        "architecture/default-lifecycle.test.ts",
+        "architecture/document-churn.test.ts",
+        "architecture/exceptions.ts",
+        "architecture/extract.ts",
+        "architecture/features/access-boundary.ts",
+        "architecture/features/active-access.ts",
+        "architecture/features/application-edits.ts",
+        "architecture/features/checkpoint-reuse.ts",
+        "architecture/features/document-churn.ts",
+        "architecture/features/durable-save.ts",
+        "architecture/features/lifecycle-retention.ts",
+        "architecture/features/local-drafts.ts",
+        "architecture/features/reconnect-profiling.ts",
+        "architecture/features/recovery-checkpoints.ts",
+        "architecture/features/restore-ordering.ts",
+        "architecture/features/restore-undo.ts",
+        "architecture/features/restore-version.ts",
+        "architecture/features/safe-batches.ts",
+        "architecture/features/schema-separation.ts",
+        "architecture/features/workload-measurements.ts",
+        "architecture/fixtures/capture-application-before.ts",
+        "architecture/lifecycle.test.ts",
+        "architecture/live-retry.test.ts",
+        "architecture/policy.test.ts",
+        "architecture/policy.ts",
+        "architecture/prepared-reuse.test.ts",
+        "architecture/reconnect-profiling.test.ts",
+        "architecture/restore-undo.test.ts",
+        "architecture/schema-separation.test.ts",
+        "architecture/system.ts",
+        "architecture/types.ts",
+        "architecture/views.ts",
+        "architecture/workload.test.ts",
+        "package-lock.json",
+        "package.json",
+        "packages/app/node_modules/better-auth/dist/client/react/index.d.mts",
+        "packages/app/src/agent/AgentTab.tsx",
+        "packages/app/src/agent/attachments.ts",
+        "packages/app/src/agent/bridge.ts",
+        "packages/app/src/agent/run.ts",
+        "packages/app/src/agent/settings.ts",
+        "packages/app/src/agent/system.ts",
+        "packages/app/src/agent/tools.ts",
+        "packages/app/src/api.ts",
+        "packages/app/src/auth-client.ts",
+        "packages/app/src/i18n/dictionary.ts",
+        "packages/app/src/i18n/drafts-uk.ts",
+        "packages/app/src/i18n/index.ts",
+        "packages/app/src/i18n/uk.ts",
+        "packages/app/src/main.tsx",
+        "packages/app/src/routes/Dashboard.tsx",
+        "packages/app/src/routes/FontsPage.tsx",
+        "packages/app/src/routes/IconsPage.tsx",
+        "packages/app/src/routes/ImportDialog.tsx",
+        "packages/app/src/routes/Login.tsx",
+        "packages/app/src/routes/PasswordDialog.tsx",
+        "packages/app/src/routes/Present.tsx",
+        "packages/app/src/routes/RefsPage.tsx",
+        "packages/app/src/routes/VersionView.tsx",
+        "packages/app/src/routes/Workspace.tsx",
+        "packages/app/src/routes/fontFile.ts",
+        "packages/app/src/styles.css",
+        "packages/app/src/ui/Drop.tsx",
+        "packages/app/src/ui/FontPicker.tsx",
+        "packages/app/src/ui/Menu.tsx",
+        "packages/app/src/ui/icons.tsx",
+        "packages/app/src/ui/theme.ts",
+        "packages/app/src/workspace/AnimateOverlay.tsx",
+        "packages/app/src/workspace/AnimateTab.tsx",
+        "packages/app/src/workspace/AssetsTab.tsx",
+        "packages/app/src/workspace/BoardPage.tsx",
+        "packages/app/src/workspace/BoardProperties.tsx",
+        "packages/app/src/workspace/Canvas.tsx",
+        "packages/app/src/workspace/ColorPopover.tsx",
+        "packages/app/src/workspace/Comments.tsx",
+        "packages/app/src/workspace/ComponentsTab.tsx",
+        "packages/app/src/workspace/CurvesWindow.tsx",
+        "packages/app/src/workspace/DocumentGate.tsx",
+        "packages/app/src/workspace/ExportDialog.tsx",
+        "packages/app/src/workspace/FindPanel.tsx",
+        "packages/app/src/workspace/FlowPage.tsx",
+        "packages/app/src/workspace/Grids.tsx",
+        "packages/app/src/workspace/Guides.tsx",
+        "packages/app/src/workspace/HistoryTab.tsx",
+        "packages/app/src/workspace/ImageSection.tsx",
+        "packages/app/src/workspace/Layers.tsx",
+        "packages/app/src/workspace/LibraryDocs.tsx",
+        "packages/app/src/workspace/People.tsx",
+        "packages/app/src/workspace/PixelGridBlock.tsx",
+        "packages/app/src/workspace/Properties.tsx",
+        "packages/app/src/workspace/PrototypeTab.tsx",
+        "packages/app/src/workspace/ScenePage.tsx",
+        "packages/app/src/workspace/ScenePicker.tsx",
+        "packages/app/src/workspace/SceneProperties.tsx",
+        "packages/app/src/workspace/SceneViewEdit.tsx",
+        "packages/app/src/workspace/SitemapPage.tsx",
+        "packages/app/src/workspace/SitemapProperties.tsx",
+        "packages/app/src/workspace/SlidesTab.tsx",
+        "packages/app/src/workspace/Timeline.tsx",
+        "packages/app/src/workspace/VariablesWindow.tsx",
+        "packages/app/src/workspace/animateExport.ts",
+        "packages/app/src/workspace/animateOps.ts",
+        "packages/app/src/workspace/animatePlayer.ts",
+        "packages/app/src/workspace/animateStore.ts",
+        "packages/app/src/workspace/assets.ts",
+        "packages/app/src/workspace/boardOps.ts",
+        "packages/app/src/workspace/boardPanel.ts",
+        "packages/app/src/workspace/document-access.ts",
+        "packages/app/src/workspace/draft-access.ts",
+        "packages/app/src/workspace/editor.ts",
+        "packages/app/src/workspace/engine.ts",
+        "packages/app/src/workspace/export.ts",
+        "packages/app/src/workspace/figmaBuild.ts",
+        "packages/app/src/workspace/figmaGradients.ts",
+        "packages/app/src/workspace/figmaPaste.ts",
+        "packages/app/src/workspace/figmaTypes.ts",
+        "packages/app/src/workspace/figmaWorker.ts",
+        "packages/app/src/workspace/gifenc.d.ts",
+        "packages/app/src/workspace/layers3d.ts",
+        "packages/app/src/workspace/local-draft.ts",
+        "packages/app/src/workspace/presence.ts",
+        "packages/app/src/workspace/render-wasm.d.ts",
+        "packages/app/src/workspace/renderers.ts",
+        "packages/app/src/workspace/save-state.test.ts",
+        "packages/app/src/workspace/save-state.ts",
+        "packages/app/src/workspace/scene3dView.ts",
+        "packages/app/src/workspace/sceneOps.ts",
+        "packages/app/src/workspace/siteOps.ts",
+        "packages/app/src/workspace/testHooks.ts",
+        "packages/app/src/workspace/thumbnail.ts",
+        "packages/app/src/workspace/tools.ts",
+        "packages/app/src/workspace/transport-close.ts",
+        "packages/app/src/workspace/useAnimate.tsx",
+        "packages/app/src/workspace/useDocument.ts",
+        "packages/app/src/workspace/view.ts",
+        "packages/app/src/workspace/viewPrefs.ts",
+        "packages/application/src/edit-session.ts",
+        "packages/application/src/index.ts",
+        "packages/bridge/src/figmaLink.ts",
+        "packages/bridge/src/main.ts",
+        "packages/canvas/src/driver.ts",
+        "packages/canvas/src/fallback-fonts.ts",
+        "packages/canvas/src/fonts.ts",
+        "packages/canvas/src/index.ts",
+        "packages/canvas/src/path.ts",
+        "packages/canvas/src/svg.ts",
+        "packages/canvas/src/uuid.ts",
+        "packages/model/src/access-protocol.ts",
+        "packages/model/src/animate.ts",
+        "packages/model/src/board-grids.ts",
+        "packages/model/src/boards.ts",
+        "packages/model/src/comments.ts",
+        "packages/model/src/components.ts",
+        "packages/model/src/context.ts",
+        "packages/model/src/distances.ts",
+        "packages/model/src/document.ts",
+        "packages/model/src/flow.ts",
+        "packages/model/src/geometry.ts",
+        "packages/model/src/grid.ts",
+        "packages/model/src/guides.ts",
+        "packages/model/src/history.ts",
+        "packages/model/src/image-adjust.ts",
+        "packages/model/src/index.ts",
+        "packages/model/src/node-tree.ts",
+        "packages/model/src/operation-draft.ts",
+        "packages/model/src/operation-plan.ts",
+        "packages/model/src/penpot-archive.ts",
+        "packages/model/src/penpot-import.ts",
+        "packages/model/src/prototype.ts",
+        "packages/model/src/recovery-protocol.ts",
+        "packages/model/src/save-protocol.ts",
+        "packages/model/src/scene.ts",
+        "packages/model/src/scene3d.ts",
+        "packages/model/src/search.ts",
+        "packages/model/src/sitemap.ts",
+        "packages/model/src/snap.ts",
+        "packages/model/src/structure.ts",
+        "packages/model/src/styles.ts",
+        "packages/model/src/text-content.ts",
+        "packages/model/src/text.ts",
+        "packages/model/src/types.ts",
+        "packages/model/src/variables.ts",
+        "packages/model/src/variants.ts",
+        "packages/model/src/versions.ts",
+        "packages/schema/src/design.ts",
+        "packages/schema/src/fonts.ts",
+        "packages/schema/src/index.ts",
+        "packages/schema/src/path.ts",
+        "packages/schema/src/uuid.ts",
+        "packages/server/node_modules/better-auth/dist/adapters/drizzle-adapter/index.d.mts",
+        "packages/server/node_modules/better-auth/dist/index.d.mts",
+        "packages/server/src/active-access.ts",
+        "packages/server/src/anthropic-fake.ts",
+        "packages/server/src/anthropic.ts",
+        "packages/server/src/api.ts",
+        "packages/server/src/assets.ts",
+        "packages/server/src/auth.ts",
+        "packages/server/src/chats.ts",
+        "packages/server/src/collaboration.test.ts",
+        "packages/server/src/collaboration.ts",
+        "packages/server/src/comments.ts",
+        "packages/server/src/db/auth-cli.config.ts",
+        "packages/server/src/db/auth-schema.ts",
+        "packages/server/src/db/index.ts",
+        "packages/server/src/db/schema.ts",
+        "packages/server/src/document-store.ts",
+        "packages/server/src/document-turns.ts",
+        "packages/server/src/documents.ts",
+        "packages/server/src/env.ts",
+        "packages/server/src/flow.ts",
+        "packages/server/src/fonts/gfonts.json",
+        "packages/server/src/fonts/index.ts",
+        "packages/server/src/fonts/team.ts",
+        "packages/server/src/http.ts",
+        "packages/server/src/import/archive.ts",
+        "packages/server/src/import/cli.ts",
+        "packages/server/src/import/font-faces.ts",
+        "packages/server/src/import/fonts.ts",
+        "packages/server/src/import/penpot-client.ts",
+        "packages/server/src/library.ts",
+        "packages/server/src/links.ts",
+        "packages/server/src/live-restore.ts",
+        "packages/server/src/main.ts",
+        "packages/server/src/persistence.test.ts",
+        "packages/server/src/persistence.ts",
+        "packages/server/src/recovery-checkpoints.ts",
+        "packages/server/src/request-policy.ts",
+        "packages/server/src/teams.ts",
+        "packages/server/src/transport-lifecycle.ts",
+        "packages/server/src/version-policy.ts",
+        "packages/server/src/versions.ts",
+        "packages/server/test/access.postgres.test.ts",
+        "packages/server/test/persistence.postgres.test.ts",
+        "scripts/architecture.ts",
+        "tsconfig.architecture.json",
+        "vitest.config.ts"
+      ],
+      "note": "Snapshot, not a live guarantee. Fingerprint covers listed source/policy/contract/test/config files; no secrets, node_modules or runtime state. Context edges are one hop around feature references, not all transitive effects.",
+      "policy": {
+        "ok": true,
+        "errors": []
+      },
+      "feature": {
+        "id": "MB-PERSISTENCE-001",
+        "title": "A saved status requires a committed document snapshot",
+        "status": "pilot",
+        "owner": "module.build maintainers",
+        "intent": "Never confuse collaboration sync with storage; recover a failed save without replaying restore or discarding later edits.",
+        "components": [
+          "app",
+          "server",
+          "model"
+        ],
+        "invariants": [
+          "All writes in one collaboration process share a per-file queue; snapshots are captured when the queued write executes.",
+          "The production adapter commits document bytes and file modification metadata in one PostgreSQL transaction with synchronous_commit=on; an unchanged confirmation is not an edit.",
+          "A receipt is sent only after the storage promise resolves, only on the authenticated connection's document. Deleted-file errors are not successful saves.",
+          "Client sync alone never means saved. A matching request id, unchanged local generation, connected/synced transport and no pending changes are all required.",
+          "Every Yjs update invalidates a prior receipt, including deletion-only changes. A reconnect requires a fresh receipt; failures/timeouts show save failed and allow retry.",
+          "Losing a receipt does not undo its committed snapshot. After process restart, unchanged reconfirmation preserves document bytes/modification metadata and recovery copies; later edits require a new matching receipt.",
+          "Restore distinguishes applied from saved. Retry flushes the current live state, never replays restore or creates another pre-restore backup.",
+          "Save-status changes preserve Editor identity and undo history. Product decisions about offline conflicts are not inferred from this protocol."
+        ],
+        "contracts": [
+          {
+            "file": "packages/model/src/save-protocol.ts",
+            "symbol": "SaveReply"
+          },
+          {
+            "file": "packages/server/src/persistence.ts",
+            "symbol": "createPersistence"
+          },
+          {
+            "file": "packages/server/src/document-store.ts",
+            "symbol": "createDocumentStore"
+          },
+          {
+            "file": "packages/server/src/live-restore.ts",
+            "symbol": "RestoreSaveError"
+          },
+          {
+            "file": "packages/app/src/workspace/save-state.ts",
+            "symbol": "SaveState"
+          }
+        ],
+        "flow": [
+          {
+            "id": "SAVE-TRACK",
+            "action": "Track every document update and transport readiness",
+            "implementation": {
+              "file": "packages/app/src/workspace/useDocument.ts",
+              "symbol": "SaveState"
+            }
+          },
+          {
+            "id": "SAVE-REQUEST",
+            "action": "Send a versioned save request on the authorized WS connection",
+            "implementation": {
+              "file": "packages/server/src/collaboration.ts",
+              "symbol": "onStateless"
+            }
+          },
+          {
+            "id": "SAVE-COMMIT",
+            "action": "Serialize and commit the current snapshot before replying",
+            "implementation": {
+              "file": "packages/server/src/document-store.ts",
+              "symbol": "synchronous_commit"
+            }
+          },
+          {
+            "id": "SAVE-UI",
+            "action": "Accept only the current receipt or offer a safe save retry",
+            "implementation": {
+              "file": "packages/app/src/routes/Workspace.tsx",
+              "symbol": "retrySave"
+            }
+          },
+          {
+            "id": "SAVE-RESTORE",
+            "action": "HTTP restore returns 200 for saved or 202 for applied but not saved",
+            "implementation": {
+              "file": "packages/server/src/api.ts",
+              "symbol": "done.saved ? 200 : 202"
+            }
+          }
+        ],
+        "acceptance": [
+          {
+            "id": "SAVE-AC1",
+            "claim": "Writes serialize, queued work captures fresh state, failures recover and deletion changes the receipt",
+            "test": "packages/server/src/persistence.test.ts"
+          },
+          {
+            "id": "SAVE-AC2",
+            "claim": "Client state rejects stale/late acknowledgements, separates sync from save, handles timeout, retry and reconnect",
+            "test": "packages/app/src/workspace/save-state.test.ts"
+          },
+          {
+            "id": "SAVE-AC3",
+            "claim": "Real WS replies wait for storage, report failure and cannot select another document",
+            "test": "packages/server/src/collaboration.test.ts"
+          },
+          {
+            "id": "SAVE-AC4",
+            "claim": "Failed server-only restore retains the live document; retry preserves newer edits",
+            "test": "packages/server/src/collaboration.test.ts"
+          },
+          {
+            "id": "SAVE-AC5",
+            "claim": "Recovery availability notices cannot acknowledge a pending/failed save or replace the fresh receipt required after retry",
+            "test": "packages/app/src/workspace/save-state.test.ts"
+          },
+          {
+            "id": "SAVE-AC6",
+            "claim": "An undelivered receipt remains unknown to the client; timeout/reconnect rejects the old reply and requires a fresh request after pending changes",
+            "test": "packages/app/src/workspace/save-state.test.ts"
+          },
+          {
+            "id": "SAVE-PG1",
+            "claim": "Real production PG adapter rolls back bytes if metadata fails, preserves modification time for no-op confirmations and rejects deleted files",
+            "test": "packages/server/test/persistence.postgres.test.ts"
+          },
+          {
+            "id": "SAVE-PG2",
+            "claim": "PG-backed WS restore failure and retry preserve later edits; a separate final synchronous checkpoint survives SIGKILL and loads through a fresh server",
+            "test": "packages/server/test/persistence.postgres.test.ts"
+          },
+          {
+            "id": "SAVE-PG3",
+            "claim": "Real-session post-checkpoint save failure returns no successful receipt; later save-only retry commits the current design and a no-op confirmation preserves modification metadata",
+            "test": "packages/server/test/access.postgres.test.ts"
+          },
+          {
+            "id": "SAVE-PG4",
+            "claim": "A killed collaboration process cannot acknowledge an uncommitted recovery edit; interrupted document transactions roll back and recovery receipts match bytes before graceful cleanup",
+            "test": "packages/server/test/access.postgres.test.ts"
+          },
+          {
+            "id": "SAVE-PG5",
+            "claim": "SIGKILL after commit before receipt delivery preserves the saved design; fresh-process retained-draft retry confirms without snapshot rewrites or new recovery copies, and later edits get a new DB-matched receipt",
+            "test": "packages/server/test/access.postgres.test.ts"
+          }
+        ],
+        "limitations": [
+          "SAVE-PG5 controls the send boundary at 1k/cookie and 10k/raw. A positive-controlled SQL trigger counts snapshot-column UPDATEs; bytes/timestamps/file xmin remain unchanged, while comment indexing still updates the physical document row. Not zero SQL, exactly-once operations, browser/IDB, DB/host crash or all windows.",
+          "npm test runs unit and loopback transport tests. npm run test:persistence:postgres separately creates an owned PostgreSQL 17.6 container, checks the real adapter and removes its test volume; CI includes both commands.",
+          "The persistence PG fixture contains relevant document/file constraints and injected auth, not the complete production schema. SAVE-PG3 uses the separate access PG suite with current full Drizzle schema and real sessions, not migration-history replay or a complete tenant audit.",
+          "Receipt covers the captured snapshot, not future edits or all peers' untransmitted changes. Guarantees assume one collaboration process, fsync-enabled PostgreSQL and reliable underlying storage; multi-process writers are not supported by this queue.",
+          "MB-OFFLINE-001 adds browser drafts, MB-RESTORE-002 undo invalidation and MB-RESTORE-003 backup/restore ordering. Off-host backup, disk-loss/HA proof, asset consistency, cross-DB/Yjs rollback and approved SLOs remain separate.",
+          "Legacy clients still conflate sync and saved; upgrading the server alone cannot repair their UI. Unknown protocol versions are ignored; a new client against an old server times out without claiming saved.",
+          "Optional comment indexing/autosave errors remain best effort. Save requests may time out conservatively during slow storage; retry persists current state. No automatic restore retry.",
+          "The additional local-only browser check packages/e2e/persistence.mjs exercises Workspace status, retry, Editor/undo identity and document-close/reconnect. It needs renderer artifacts and is not part of CI."
+        ]
+      },
+      "components": [
+        {
+          "id": "app",
+          "root": "packages/app",
+          "owner": "module.build maintainers",
+          "purpose": "React UI, editor composition and renderer adapter",
+          "allows": [
+            "application",
+            "model",
+            "canvas"
+          ],
+          "publicEntries": []
+        },
+        {
+          "id": "model",
+          "root": "packages/model",
+          "owner": "module.build maintainers",
+          "purpose": "Renderer-independent Yjs document and design operations",
+          "allows": [
+            "schema"
+          ],
+          "publicEntries": [
+            "src/index.ts"
+          ]
+        },
+        {
+          "id": "server",
+          "root": "packages/server",
+          "owner": "module.build maintainers",
+          "purpose": "HTTP/WS authorization, collaboration and persistence",
+          "allows": [
+            "model"
+          ],
+          "publicEntries": []
+        }
+      ],
+      "artifacts": [],
+      "references": [
+        "packages/app/src/routes/Workspace.tsx",
+        "packages/app/src/workspace/save-state.test.ts",
+        "packages/app/src/workspace/save-state.ts",
+        "packages/app/src/workspace/useDocument.ts",
+        "packages/model/src/save-protocol.ts",
+        "packages/server/src/api.ts",
+        "packages/server/src/collaboration.test.ts",
+        "packages/server/src/collaboration.ts",
+        "packages/server/src/document-store.ts",
+        "packages/server/src/live-restore.ts",
+        "packages/server/src/persistence.test.ts",
+        "packages/server/src/persistence.ts",
+        "packages/server/test/access.postgres.test.ts",
+        "packages/server/test/persistence.postgres.test.ts"
+      ],
+      "edges": [
+        {
+          "from": "packages/app/src/main.tsx",
+          "to": "packages/app/src/routes/Workspace.tsx",
+          "kind": "runtime"
+        },
+        {
+          "from": "packages/app/src/routes/Present.tsx",
+          "to": "packages/app/src/workspace/useDocument.ts",
+          "kind": "runtime"
+        },
+        {
+          "from": "packages/app/src/routes/Workspace.tsx",
+          "to": "packages/app/src/agent/AgentTab.tsx",
+          "kind": "runtime"
+        },
+        {
+          "from": "packages/app/src/routes/Workspace.tsx",
+          "to": "packages/app/src/api.ts",
+          "kind": "runtime"
+        },
+        {
+          "from": "packages/app/src/routes/Workspace.tsx",
+          "to": "packages/app/src/i18n/index.ts",
+          "kind": "runtime"
+        },
+        {
+          "from": "packages/app/src/routes/Workspace.tsx",
+          "to": "packages/app/src/ui/icons.tsx",
+          "kind": "runtime"
+        },
+        {
+          "from": "packages/app/src/routes/Workspace.tsx",
+          "to": "packages/app/src/ui/Menu.tsx",
+          "kind": "runtime"
+        },
+        {
+          "from": "packages/app/src/routes/Workspace.tsx",
+          "to": "packages/app/src/ui/theme.ts",
+          "kind": "runtime"
+        },
+        {
+          "from": "packages/app/src/routes/Workspace.tsx",
+          "to": "packages/app/src/workspace/AnimateOverlay.tsx",
+          "kind": "runtime"
+        },
+        {
+          "from": "packages/app/src/routes/Workspace.tsx",
+          "to": "packages/app/src/workspace/AnimateTab.tsx",
+          "kind": "runtime"
+        },
+        {
+          "from": "packages/app/src/routes/Workspace.tsx",
+          "to": "packages/app/src/workspace/AssetsTab.tsx",
+          "kind": "runtime"
+        },
+        {
+          "from": "packages/app/src/routes/Workspace.tsx",
+          "to": "packages/app/src/workspace/BoardPage.tsx",
+          "kind": "runtime"
+        },
+        {
+          "from": "packages/app/src/routes/Workspace.tsx",
+          "to": "packages/app/src/workspace/boardPanel.ts",
+          "kind": "type"
+        },
+        {
+          "from": "packages/app/src/routes/Workspace.tsx",
+          "to": "packages/app/src/workspace/BoardProperties.tsx",
+          "kind": "runtime"
+        },
+        {
+          "from": "packages/app/src/routes/Workspace.tsx",
+          "to": "packages/app/src/workspace/Canvas.tsx",
+          "kind": "runtime"
+        },
+        {
+          "from": "packages/app/src/routes/Workspace.tsx",
+          "to": "packages/app/src/workspace/Comments.tsx",
+          "kind": "runtime"
+        },
+        {
+          "from": "packages/app/src/routes/Workspace.tsx",
+          "to": "packages/app/src/workspace/ComponentsTab.tsx",
+          "kind": "runtime"
+        },
+        {
+          "from": "packages/app/src/routes/Workspace.tsx",
+          "to": "packages/app/src/workspace/DocumentGate.tsx",
+          "kind": "runtime"
+        },
+        {
+          "from": "packages/app/src/routes/Workspace.tsx",
+          "to": "packages/app/src/workspace/editor.ts",
+          "kind": "runtime"
+        },
+        {
+          "from": "packages/app/src/routes/Workspace.tsx",
+          "to": "packages/app/src/workspace/ExportDialog.tsx",
+          "kind": "runtime"
+        },
+        {
+          "from": "packages/app/src/routes/Workspace.tsx",
+          "to": "packages/app/src/workspace/FindPanel.tsx",
+          "kind": "runtime"
+        },
+        {
+          "from": "packages/app/src/routes/Workspace.tsx",
+          "to": "packages/app/src/workspace/FlowPage.tsx",
+          "kind": "runtime"
+        },
+        {
+          "from": "packages/app/src/routes/Workspace.tsx",
+          "to": "packages/app/src/workspace/Guides.tsx",
+          "kind": "runtime"
+        },
+        {
+          "from": "packages/app/src/routes/Workspace.tsx",
+          "to": "packages/app/src/workspace/HistoryTab.tsx",
+          "kind": "runtime"
+        },
+        {
+          "from": "packages/app/src/routes/Workspace.tsx",
+          "to": "packages/app/src/workspace/Layers.tsx",
+          "kind": "runtime"
+        },
+        {
+          "from": "packages/app/src/routes/Workspace.tsx",
+          "to": "packages/app/src/workspace/layers3d.ts",
+          "kind": "runtime"
+        },
+        {
+          "from": "packages/app/src/routes/Workspace.tsx",
+          "to": "packages/app/src/workspace/LibraryDocs.tsx",
+          "kind": "runtime"
+        },
+        {
+          "from": "packages/app/src/routes/Workspace.tsx",
+          "to": "packages/app/src/workspace/People.tsx",
+          "kind": "runtime"
+        },
+        {
+          "from": "packages/app/src/routes/Workspace.tsx",
+          "to": "packages/app/src/workspace/presence.ts",
+          "kind": "runtime"
+        },
+        {
+          "from": "packages/app/src/routes/Workspace.tsx",
+          "to": "packages/app/src/workspace/Properties.tsx",
+          "kind": "runtime"
+        },
+        {
+          "from": "packages/app/src/routes/Workspace.tsx",
+          "to": "packages/app/src/workspace/PrototypeTab.tsx",
+          "kind": "runtime"
+        },
+        {
+          "from": "packages/app/src/routes/Workspace.tsx",
+          "to": "packages/app/src/workspace/ScenePage.tsx",
+          "kind": "runtime"
+        },
+        {
+          "from": "packages/app/src/routes/Workspace.tsx",
+          "to": "packages/app/src/workspace/ScenePicker.tsx",
+          "kind": "runtime"
+        },
+        {
+          "from": "packages/app/src/routes/Workspace.tsx",
+          "to": "packages/app/src/workspace/SceneProperties.tsx",
+          "kind": "runtime"
+        },
+        {
+          "from": "packages/app/src/routes/Workspace.tsx",
+          "to": "packages/app/src/workspace/SceneViewEdit.tsx",
+          "kind": "runtime"
+        },
+        {
+          "from": "packages/app/src/routes/Workspace.tsx",
+          "to": "packages/app/src/workspace/SitemapPage.tsx",
+          "kind": "runtime"
+        },
+        {
+          "from": "packages/app/src/routes/Workspace.tsx",
+          "to": "packages/app/src/workspace/SitemapProperties.tsx",
+          "kind": "runtime"
+        },
+        {
+          "from": "packages/app/src/routes/Workspace.tsx",
+          "to": "packages/app/src/workspace/SlidesTab.tsx",
+          "kind": "runtime"
+        },
+        {
+          "from": "packages/app/src/routes/Workspace.tsx",
+          "to": "packages/app/src/workspace/thumbnail.ts",
+          "kind": "runtime"
+        },
+        {
+          "from": "packages/app/src/routes/Workspace.tsx",
+          "to": "packages/app/src/workspace/Timeline.tsx",
+          "kind": "runtime"
+        },
+        {
+          "from": "packages/app/src/routes/Workspace.tsx",
+          "to": "packages/app/src/workspace/tools.ts",
+          "kind": "runtime"
+        },
+        {
+          "from": "packages/app/src/routes/Workspace.tsx",
+          "to": "packages/app/src/workspace/useAnimate.tsx",
+          "kind": "runtime"
+        },
+        {
+          "from": "packages/app/src/routes/Workspace.tsx",
+          "to": "packages/app/src/workspace/useDocument.ts",
+          "kind": "runtime"
+        },
+        {
+          "from": "packages/app/src/routes/Workspace.tsx",
+          "to": "packages/app/src/workspace/VariablesWindow.tsx",
+          "kind": "runtime"
+        },
+        {
+          "from": "packages/app/src/routes/Workspace.tsx",
+          "to": "packages/app/src/workspace/view.ts",
+          "kind": "runtime"
+        },
+        {
+          "from": "packages/app/src/routes/Workspace.tsx",
+          "to": "packages/app/src/workspace/viewPrefs.ts",
+          "kind": "runtime"
+        },
+        {
+          "from": "packages/app/src/routes/Workspace.tsx",
+          "to": "packages/canvas/src/index.ts",
+          "kind": "type"
+        },
+        {
+          "from": "packages/app/src/routes/Workspace.tsx",
+          "to": "packages/model/src/index.ts",
+          "kind": "runtime"
+        },
+        {
+          "from": "packages/app/src/workspace/Comments.tsx",
+          "to": "packages/app/src/workspace/useDocument.ts",
+          "kind": "runtime"
+        },
+        {
+          "from": "packages/app/src/workspace/ComponentsTab.tsx",
+          "to": "packages/app/src/workspace/useDocument.ts",
+          "kind": "runtime"
+        },
+        {
+          "from": "packages/app/src/workspace/DocumentGate.tsx",
+          "to": "packages/app/src/workspace/useDocument.ts",
+          "kind": "type"
+        },
+        {
+          "from": "packages/app/src/workspace/LibraryDocs.tsx",
+          "to": "packages/app/src/workspace/useDocument.ts",
+          "kind": "runtime"
+        },
+        {
+          "from": "packages/app/src/workspace/save-state.ts",
+          "to": "packages/model/src/index.ts",
+          "kind": "runtime"
+        },
+        {
+          "from": "packages/app/src/workspace/useDocument.ts",
+          "to": "packages/app/src/workspace/document-access.ts",
+          "kind": "runtime"
+        },
+        {
+          "from": "packages/app/src/workspace/useDocument.ts",
+          "to": "packages/app/src/workspace/draft-access.ts",
+          "kind": "runtime"
+        },
+        {
+          "from": "packages/app/src/workspace/useDocument.ts",
+          "to": "packages/app/src/workspace/local-draft.ts",
+          "kind": "runtime"
+        },
+        {
+          "from": "packages/app/src/workspace/useDocument.ts",
+          "to": "packages/app/src/workspace/save-state.ts",
+          "kind": "runtime"
+        },
+        {
+          "from": "packages/app/src/workspace/useDocument.ts",
+          "to": "packages/app/src/workspace/transport-close.ts",
+          "kind": "runtime"
+        },
+        {
+          "from": "packages/app/src/workspace/useDocument.ts",
+          "to": "packages/model/src/index.ts",
+          "kind": "runtime"
+        },
+        {
+          "from": "packages/model/src/index.ts",
+          "to": "packages/model/src/save-protocol.ts",
+          "kind": "runtime"
+        },
+        {
+          "from": "packages/server/src/api.ts",
+          "to": "packages/server/src/anthropic.ts",
+          "kind": "runtime"
+        },
+        {
+          "from": "packages/server/src/api.ts",
+          "to": "packages/server/src/assets.ts",
+          "kind": "runtime"
+        },
+        {
+          "from": "packages/server/src/api.ts",
+          "to": "packages/server/src/auth.ts",
+          "kind": "runtime"
+        },
+        {
+          "from": "packages/server/src/api.ts",
+          "to": "packages/server/src/chats.ts",
+          "kind": "runtime"
+        },
+        {
+          "from": "packages/server/src/api.ts",
+          "to": "packages/server/src/comments.ts",
+          "kind": "runtime"
+        },
+        {
+          "from": "packages/server/src/api.ts",
+          "to": "packages/server/src/flow.ts",
+          "kind": "runtime"
+        },
+        {
+          "from": "packages/server/src/api.ts",
+          "to": "packages/server/src/fonts/team.ts",
+          "kind": "runtime"
+        },
+        {
+          "from": "packages/server/src/api.ts",
+          "to": "packages/server/src/import/archive.ts",
+          "kind": "runtime"
+        },
+        {
+          "from": "packages/server/src/api.ts",
+          "to": "packages/server/src/library.ts",
+          "kind": "runtime"
+        },
+        {
+          "from": "packages/server/src/api.ts",
+          "to": "packages/server/src/request-policy.ts",
+          "kind": "runtime"
+        },
+        {
+          "from": "packages/server/src/api.ts",
+          "to": "packages/server/src/teams.ts",
+          "kind": "runtime"
+        },
+        {
+          "from": "packages/server/src/api.ts",
+          "to": "packages/server/src/versions.ts",
+          "kind": "runtime"
+        },
+        {
+          "from": "packages/server/src/collaboration.ts",
+          "to": "packages/model/src/index.ts",
+          "kind": "runtime"
+        },
+        {
+          "from": "packages/server/src/collaboration.ts",
+          "to": "packages/server/src/active-access.ts",
+          "kind": "runtime"
+        },
+        {
+          "from": "packages/server/src/collaboration.ts",
+          "to": "packages/server/src/document-turns.ts",
+          "kind": "runtime"
+        },
+        {
+          "from": "packages/server/src/collaboration.ts",
+          "to": "packages/server/src/live-restore.ts",
+          "kind": "type"
+        },
+        {
+          "from": "packages/server/src/collaboration.ts",
+          "to": "packages/server/src/persistence.ts",
+          "kind": "runtime"
+        },
+        {
+          "from": "packages/server/src/collaboration.ts",
+          "to": "packages/server/src/recovery-checkpoints.ts",
+          "kind": "runtime"
+        },
+        {
+          "from": "packages/server/src/collaboration.ts",
+          "to": "packages/server/src/transport-lifecycle.ts",
+          "kind": "runtime"
+        },
+        {
+          "from": "packages/server/src/document-store.ts",
+          "to": "packages/server/src/db/index.ts",
+          "kind": "type"
+        },
+        {
+          "from": "packages/server/src/document-store.ts",
+          "to": "packages/server/src/db/schema.ts",
+          "kind": "runtime"
+        },
+        {
+          "from": "packages/server/src/documents.ts",
+          "to": "packages/server/src/collaboration.ts",
+          "kind": "runtime"
+        },
+        {
+          "from": "packages/server/src/http.ts",
+          "to": "packages/server/src/api.ts",
+          "kind": "runtime"
+        },
+        {
+          "from": "packages/server/src/live-restore.ts",
+          "to": "packages/model/src/index.ts",
+          "kind": "runtime"
+        },
+        {
+          "from": "packages/server/src/persistence.ts",
+          "to": "packages/model/src/index.ts",
+          "kind": "type"
+        },
+        {
+          "from": "packages/server/src/teams.ts",
+          "to": "packages/server/src/document-store.ts",
+          "kind": "runtime"
+        },
+        {
+          "from": "packages/server/src/versions.ts",
+          "to": "packages/server/src/live-restore.ts",
+          "kind": "runtime"
+        }
+      ],
+      "exceptions": []
+    },
+    {
+      "revision": "53a29844dd7fc0530211201b0f082342d7f98b51",
+      "workingTree": "clean",
+      "contentSha256": "a11c8df76ce0f3a233c0e693f332ea38256dd8b0f0b27aeb509bffae64c83b11",
+      "fingerprintedFiles": [
+        "architecture/application-edits.test.ts",
+        "architecture/catalog.ts",
+        "architecture/checkpoint-retry.test.ts",
+        "architecture/checkpoint-reuse-benchmark.test.ts",
+        "architecture/default-lifecycle.test.ts",
+        "architecture/document-churn.test.ts",
+        "architecture/exceptions.ts",
+        "architecture/extract.ts",
+        "architecture/features/access-boundary.ts",
+        "architecture/features/active-access.ts",
+        "architecture/features/application-edits.ts",
+        "architecture/features/checkpoint-reuse.ts",
+        "architecture/features/document-churn.ts",
+        "architecture/features/durable-save.ts",
+        "architecture/features/lifecycle-retention.ts",
+        "architecture/features/local-drafts.ts",
+        "architecture/features/reconnect-profiling.ts",
+        "architecture/features/recovery-checkpoints.ts",
+        "architecture/features/restore-ordering.ts",
+        "architecture/features/restore-undo.ts",
+        "architecture/features/restore-version.ts",
+        "architecture/features/safe-batches.ts",
+        "architecture/features/schema-separation.ts",
+        "architecture/features/workload-measurements.ts",
+        "architecture/fixtures/capture-application-before.ts",
+        "architecture/lifecycle.test.ts",
+        "architecture/live-retry.test.ts",
+        "architecture/policy.test.ts",
+        "architecture/policy.ts",
+        "architecture/prepared-reuse.test.ts",
+        "architecture/reconnect-profiling.test.ts",
+        "architecture/restore-undo.test.ts",
+        "architecture/schema-separation.test.ts",
+        "architecture/system.ts",
+        "architecture/types.ts",
+        "architecture/views.ts",
+        "architecture/workload.test.ts",
+        "package-lock.json",
+        "package.json",
+        "packages/app/node_modules/better-auth/dist/client/react/index.d.mts",
+        "packages/app/src/agent/AgentTab.tsx",
+        "packages/app/src/agent/attachments.ts",
+        "packages/app/src/agent/bridge.ts",
+        "packages/app/src/agent/run.ts",
+        "packages/app/src/agent/settings.ts",
+        "packages/app/src/agent/system.ts",
+        "packages/app/src/agent/tools.ts",
+        "packages/app/src/api.ts",
+        "packages/app/src/auth-client.ts",
+        "packages/app/src/i18n/dictionary.ts",
+        "packages/app/src/i18n/drafts-uk.ts",
+        "packages/app/src/i18n/index.ts",
+        "packages/app/src/i18n/uk.ts",
+        "packages/app/src/main.tsx",
+        "packages/app/src/routes/Dashboard.tsx",
+        "packages/app/src/routes/FontsPage.tsx",
+        "packages/app/src/routes/IconsPage.tsx",
+        "packages/app/src/routes/ImportDialog.tsx",
+        "packages/app/src/routes/Login.tsx",
+        "packages/app/src/routes/PasswordDialog.tsx",
+        "packages/app/src/routes/Present.tsx",
+        "packages/app/src/routes/RefsPage.tsx",
+        "packages/app/src/routes/VersionView.tsx",
+        "packages/app/src/routes/Workspace.tsx",
+        "packages/app/src/routes/fontFile.ts",
+        "packages/app/src/styles.css",
+        "packages/app/src/ui/Drop.tsx",
+        "packages/app/src/ui/FontPicker.tsx",
+        "packages/app/src/ui/Menu.tsx",
+        "packages/app/src/ui/icons.tsx",
+        "packages/app/src/ui/theme.ts",
+        "packages/app/src/workspace/AnimateOverlay.tsx",
+        "packages/app/src/workspace/AnimateTab.tsx",
+        "packages/app/src/workspace/AssetsTab.tsx",
+        "packages/app/src/workspace/BoardPage.tsx",
+        "packages/app/src/workspace/BoardProperties.tsx",
+        "packages/app/src/workspace/Canvas.tsx",
+        "packages/app/src/workspace/ColorPopover.tsx",
+        "packages/app/src/workspace/Comments.tsx",
+        "packages/app/src/workspace/ComponentsTab.tsx",
+        "packages/app/src/workspace/CurvesWindow.tsx",
+        "packages/app/src/workspace/DocumentGate.tsx",
+        "packages/app/src/workspace/ExportDialog.tsx",
+        "packages/app/src/workspace/FindPanel.tsx",
+        "packages/app/src/workspace/FlowPage.tsx",
+        "packages/app/src/workspace/Grids.tsx",
+        "packages/app/src/workspace/Guides.tsx",
+        "packages/app/src/workspace/HistoryTab.tsx",
+        "packages/app/src/workspace/ImageSection.tsx",
+        "packages/app/src/workspace/Layers.tsx",
+        "packages/app/src/workspace/LibraryDocs.tsx",
+        "packages/app/src/workspace/People.tsx",
+        "packages/app/src/workspace/PixelGridBlock.tsx",
+        "packages/app/src/workspace/Properties.tsx",
+        "packages/app/src/workspace/PrototypeTab.tsx",
+        "packages/app/src/workspace/ScenePage.tsx",
+        "packages/app/src/workspace/ScenePicker.tsx",
+        "packages/app/src/workspace/SceneProperties.tsx",
+        "packages/app/src/workspace/SceneViewEdit.tsx",
+        "packages/app/src/workspace/SitemapPage.tsx",
+        "packages/app/src/workspace/SitemapProperties.tsx",
+        "packages/app/src/workspace/SlidesTab.tsx",
+        "packages/app/src/workspace/Timeline.tsx",
+        "packages/app/src/workspace/VariablesWindow.tsx",
+        "packages/app/src/workspace/animateExport.ts",
+        "packages/app/src/workspace/animateOps.ts",
+        "packages/app/src/workspace/animatePlayer.ts",
+        "packages/app/src/workspace/animateStore.ts",
+        "packages/app/src/workspace/assets.ts",
+        "packages/app/src/workspace/boardOps.ts",
+        "packages/app/src/workspace/boardPanel.ts",
+        "packages/app/src/workspace/document-access.ts",
+        "packages/app/src/workspace/draft-access.ts",
+        "packages/app/src/workspace/editor.ts",
+        "packages/app/src/workspace/engine.ts",
+        "packages/app/src/workspace/export.ts",
+        "packages/app/src/workspace/figmaBuild.ts",
+        "packages/app/src/workspace/figmaGradients.ts",
+        "packages/app/src/workspace/figmaPaste.ts",
+        "packages/app/src/workspace/figmaTypes.ts",
+        "packages/app/src/workspace/figmaWorker.ts",
+        "packages/app/src/workspace/gifenc.d.ts",
+        "packages/app/src/workspace/layers3d.ts",
+        "packages/app/src/workspace/local-draft.ts",
+        "packages/app/src/workspace/presence.ts",
+        "packages/app/src/workspace/render-wasm.d.ts",
+        "packages/app/src/workspace/renderers.ts",
+        "packages/app/src/workspace/save-state.ts",
+        "packages/app/src/workspace/scene3dView.ts",
+        "packages/app/src/workspace/sceneOps.ts",
+        "packages/app/src/workspace/siteOps.ts",
+        "packages/app/src/workspace/testHooks.ts",
+        "packages/app/src/workspace/thumbnail.ts",
+        "packages/app/src/workspace/tools.ts",
+        "packages/app/src/workspace/transport-close.test.ts",
+        "packages/app/src/workspace/transport-close.ts",
+        "packages/app/src/workspace/useAnimate.tsx",
+        "packages/app/src/workspace/useDocument.ts",
+        "packages/app/src/workspace/view.ts",
+        "packages/app/src/workspace/viewPrefs.ts",
+        "packages/app/test/application.browser.test.ts",
+        "packages/application/src/edit-session.ts",
+        "packages/application/src/index.ts",
+        "packages/bridge/src/figmaLink.ts",
+        "packages/bridge/src/main.ts",
+        "packages/canvas/src/driver.ts",
+        "packages/canvas/src/fallback-fonts.ts",
+        "packages/canvas/src/fonts.ts",
+        "packages/canvas/src/index.ts",
+        "packages/canvas/src/path.ts",
+        "packages/canvas/src/svg.ts",
+        "packages/canvas/src/uuid.ts",
+        "packages/model/src/access-protocol.ts",
+        "packages/model/src/animate.ts",
+        "packages/model/src/board-grids.ts",
+        "packages/model/src/boards.ts",
+        "packages/model/src/comments.ts",
+        "packages/model/src/components.ts",
+        "packages/model/src/context.ts",
+        "packages/model/src/distances.ts",
+        "packages/model/src/document.ts",
+        "packages/model/src/flow.ts",
+        "packages/model/src/geometry.ts",
+        "packages/model/src/grid.ts",
+        "packages/model/src/guides.ts",
+        "packages/model/src/history.ts",
+        "packages/model/src/image-adjust.ts",
+        "packages/model/src/index.ts",
+        "packages/model/src/node-tree.ts",
+        "packages/model/src/operation-draft.ts",
+        "packages/model/src/operation-plan.ts",
+        "packages/model/src/penpot-archive.ts",
+        "packages/model/src/penpot-import.ts",
+        "packages/model/src/prototype.ts",
+        "packages/model/src/recovery-protocol.ts",
+        "packages/model/src/save-protocol.ts",
+        "packages/model/src/scene.ts",
+        "packages/model/src/scene3d.ts",
+        "packages/model/src/search.ts",
+        "packages/model/src/sitemap.ts",
+        "packages/model/src/snap.ts",
+        "packages/model/src/structure.ts",
+        "packages/model/src/styles.ts",
+        "packages/model/src/text-content.ts",
+        "packages/model/src/text.ts",
+        "packages/model/src/types.ts",
+        "packages/model/src/variables.ts",
+        "packages/model/src/variants.ts",
+        "packages/model/src/versions.ts",
+        "packages/schema/src/design.ts",
+        "packages/schema/src/fonts.ts",
+        "packages/schema/src/index.ts",
+        "packages/schema/src/path.ts",
+        "packages/schema/src/uuid.ts",
+        "packages/server/node_modules/better-auth/dist/adapters/drizzle-adapter/index.d.mts",
+        "packages/server/node_modules/better-auth/dist/index.d.mts",
+        "packages/server/src/active-access.ts",
+        "packages/server/src/anthropic-fake.ts",
+        "packages/server/src/anthropic.ts",
+        "packages/server/src/api.ts",
+        "packages/server/src/assets.ts",
+        "packages/server/src/auth.ts",
+        "packages/server/src/chats.ts",
+        "packages/server/src/collaboration.ts",
+        "packages/server/src/comments.ts",
+        "packages/server/src/db/auth-cli.config.ts",
+        "packages/server/src/db/auth-schema.ts",
+        "packages/server/src/db/index.ts",
+        "packages/server/src/db/schema.ts",
+        "packages/server/src/document-store.ts",
+        "packages/server/src/document-turns.ts",
+        "packages/server/src/documents.ts",
+        "packages/server/src/env.ts",
+        "packages/server/src/flow.ts",
+        "packages/server/src/fonts/gfonts.json",
+        "packages/server/src/fonts/index.ts",
+        "packages/server/src/fonts/team.ts",
+        "packages/server/src/http.ts",
+        "packages/server/src/import/archive.ts",
+        "packages/server/src/import/cli.ts",
+        "packages/server/src/import/font-faces.ts",
+        "packages/server/src/import/fonts.ts",
+        "packages/server/src/import/penpot-client.ts",
+        "packages/server/src/library.ts",
+        "packages/server/src/links.ts",
+        "packages/server/src/live-restore.ts",
+        "packages/server/src/main.ts",
+        "packages/server/src/persistence.ts",
+        "packages/server/src/recovery-checkpoint-equivalence.test.ts",
+        "packages/server/src/recovery-checkpoints.test.ts",
+        "packages/server/src/recovery-checkpoints.ts",
+        "packages/server/src/request-policy.ts",
+        "packages/server/src/teams.ts",
+        "packages/server/src/transport-lifecycle.ts",
+        "packages/server/src/version-policy.ts",
+        "packages/server/src/versions.ts",
+        "packages/server/test/access.postgres.test.ts",
+        "scripts/architecture.ts",
+        "tsconfig.architecture.json",
+        "vitest.config.ts"
+      ],
+      "note": "Snapshot, not a live guarantee. Fingerprint covers listed source/policy/contract/test/config files; no secrets, node_modules or runtime state. Context edges are one hop around feature references, not all transitive effects.",
+      "policy": {
+        "ok": true,
+        "errors": []
+      },
+      "feature": {
+        "id": "MB-RECOVERY-001",
+        "title": "Keep recovery copies before accepting initial sync changes",
+        "status": "pilot",
+        "owner": "module.build maintainers",
+        "intent": "Retain the server state and prepared merge result in existing History before accepting offline changes.",
+        "components": [
+          "server",
+          "model",
+          "app"
+        ],
+        "invariants": [
+          "Initial non-empty sync writes, including deletions, prepare two system versions in one synchronous DB commit before native apply. No-op initial sync and ordinary online writes do not create copies.",
+          "Copies represent the server-before state and a calculated result. They do not prove apply or document save; access loss/crash may occur after preparation. Normal save receipts remain independent.",
+          "Per-file turns serialize incoming WS handling and trusted direct transactions. Recheck access after preparation; denied/read-only connections cannot apply recovery writes.",
+          "Checkpoint failure pauses only its subscription and preserves the local draft. Explicit retry rechecks original identity/access. Never silently continue without copies.",
+          "Reuse system-version History/view/restore/pin and existing 7-day/50-entry retention; no new conflict policy or draft deletion.",
+          "Preparation optimizations preserve the normalized snapshot contract, including GC and unresolved updates; raw binary merging is not automatically equivalent to a scratch-document result.",
+          "Explicit UI retry waits for previous transport cleanup before fresh identity/file checks; duplicate clicks coalesce, and disposal or timeout cannot revive a suspended document.",
+          "Repeated PostgreSQL checkpoint failures roll back the complete pair without changing the live/saved design. Authorized retry of the retained draft creates exactly one before/prepared pair; its independent save receipt matches committed document bytes before cleanup.",
+          "A committed recovery pair is not a document-save acknowledgement. If the later document transaction fails, keep the applied live edits and prepared pair; save-only retry persists current state without another merge or pair.",
+          "After collaboration-process death before document commit, a fresh process loads the last committed document, not the prepared copy automatically. The pair remains available for explicit History restore or retained-draft reconnect; interrupted reconnect may add another pair."
+        ],
+        "contracts": [
+          {
+            "file": "packages/server/src/recovery-checkpoints.ts",
+            "symbol": "CheckpointWriter"
+          },
+          {
+            "file": "packages/model/src/recovery-protocol.ts",
+            "symbol": "CHECKPOINT_FAILED_REASON"
+          },
+          {
+            "file": "packages/app/src/workspace/transport-close.ts",
+            "symbol": "ClosingTransport"
+          }
+        ],
+        "flow": [
+          {
+            "id": "RECOVERY-TURN",
+            "action": "Serialize live document mutations while preparing",
+            "implementation": {
+              "file": "packages/server/src/document-turns.ts",
+              "symbol": "createDocumentTurns"
+            }
+          },
+          {
+            "id": "RECOVERY-PREPARE",
+            "action": "Calculate and store pre-merge/result snapshots before apply",
+            "implementation": {
+              "file": "packages/server/src/recovery-checkpoints.ts",
+              "symbol": "checkpointMerge"
+            }
+          },
+          {
+            "id": "RECOVERY-STORE",
+            "action": "Commit both existing system versions atomically",
+            "implementation": {
+              "file": "packages/server/src/recovery-checkpoints.ts",
+              "symbol": "createCheckpointStore"
+            }
+          },
+          {
+            "id": "RECOVERY-UI",
+            "action": "Expose failure/retry and refresh existing History",
+            "implementation": {
+              "file": "packages/app/src/workspace/DocumentGate.tsx",
+              "symbol": "checkpoint-failed"
+            }
+          },
+          {
+            "id": "RECOVERY-RETRY",
+            "action": "Wait for prior transport cleanup before fresh access verification and reattachment",
+            "implementation": {
+              "file": "packages/app/src/workspace/useDocument.ts",
+              "symbol": "waitForTransportClose"
+            }
+          }
+        ],
+        "acceptance": [
+          {
+            "id": "RECOVERY-AC1",
+            "claim": "Failed checkpoint blocks the incoming mutation",
+            "test": "packages/server/src/recovery-checkpoints.test.ts"
+          },
+          {
+            "id": "RECOVERY-AC2",
+            "claim": "Snapshots precede native apply and represent before/result",
+            "test": "packages/server/src/recovery-checkpoints.test.ts"
+          },
+          {
+            "id": "RECOVERY-AC3",
+            "claim": "No-op and online updates avoid copies; delete-only initial sync creates them",
+            "test": "packages/server/src/recovery-checkpoints.test.ts"
+          },
+          {
+            "id": "RECOVERY-AC4",
+            "claim": "Same-file peers/direct writes wait while another file progresses",
+            "test": "packages/server/src/recovery-checkpoints.test.ts"
+          },
+          {
+            "id": "RECOVERY-AC5",
+            "claim": "Revocation during preparation and read-only permissions prevent apply",
+            "test": "packages/server/src/recovery-checkpoints.test.ts"
+          },
+          {
+            "id": "RECOVERY-AC6",
+            "claim": "Normalized before/result bytes match the frozen 2af579f oracle across nested, concurrent, deleted, pending and GC histories",
+            "test": "packages/server/src/recovery-checkpoint-equivalence.test.ts"
+          },
+          {
+            "id": "RECOVERY-AC7",
+            "claim": "Truncated updates and writer rejection preserve live bytes, avoid invalid storage and clean scratch resources",
+            "test": "packages/server/src/recovery-checkpoint-equivalence.test.ts"
+          },
+          {
+            "id": "RECOVERY-AC8",
+            "claim": "Prepared bytes remove obsolete deleted/concurrent-loser payloads, while pending deletions still apply when their missing prefix arrives",
+            "test": "packages/server/src/recovery-checkpoint-equivalence.test.ts"
+          },
+          {
+            "id": "RECOVERY-AC9",
+            "claim": "Transport-close wait is bounded, abortable and removes listeners/timers on success, timeout or destruction",
+            "test": "packages/app/src/workspace/transport-close.test.ts"
+          },
+          {
+            "id": "RECOVERY-PG1",
+            "claim": "Real History endpoints preview, restore and pin the pair, preserving file privacy",
+            "test": "packages/server/test/access.postgres.test.ts"
+          },
+          {
+            "id": "RECOVERY-PG2",
+            "claim": "Failure of the second inserted row rolls back both copies and permits explicit retry",
+            "test": "packages/server/test/access.postgres.test.ts"
+          },
+          {
+            "id": "RECOVERY-PG3",
+            "claim": "Checkpoint writer requires an identity and forces transaction-local synchronous commit even with an async session default",
+            "test": "packages/server/test/access.postgres.test.ts"
+          },
+          {
+            "id": "RECOVERY-PG4",
+            "claim": "Repeated first/second-row SQL failures, membership denial and allowed retries preserve drafts, atomic pairs, DB-matched receipts, fresh reload and a live anchor on one server",
+            "test": "packages/server/test/access.postgres.test.ts"
+          },
+          {
+            "id": "RECOVERY-PG5",
+            "claim": "After checkpoint commit and live apply, SQL save failure rolls back document bytes/metadata, replies failed, and save-only retry preserves later peer/local edits without changing the pair",
+            "test": "packages/server/test/access.postgres.test.ts"
+          },
+          {
+            "id": "RECOVERY-PG6",
+            "claim": "SIGKILL after checkpoint commit before apply or during an uncommitted document save preserves the pair and last commit; fresh-process History restore or retained-draft reconnect gets a DB-matched receipt and another-process reload",
+            "test": "packages/server/test/access.postgres.test.ts"
+          },
+          {
+            "id": "RECOVERY-PG7",
+            "claim": "After document commit but before its receipt, SIGKILL and unchanged retained-draft reconnect preserve the original recovery pair without adding another",
+            "test": "packages/server/test/access.postgres.test.ts"
+          },
+          {
+            "id": "RECOVERY-BROWSER1",
+            "claim": "Workspace retains the draft on failure, verifies the original account on retry and refreshes History without stale-response overwrite",
+            "test": "packages/app/test/application.browser.test.ts"
+          },
+          {
+            "id": "RECOVERY-BROWSER2",
+            "claim": "Rapid repeated Retry waits for close, rechecks changed identity/access, retains drafts and cannot reconnect after unmount",
+            "test": "packages/app/test/application.browser.test.ts"
+          }
+        ],
+        "limitations": [
+          "One pair covers one initial-sync packet; imports can qualify too. Result copies may exist without apply, and interrupted retries can create duplicate pairs. Retention is per version, not pair-atomic or a permanent backup.",
+          "Single-process composition only: raw Y.Doc writes outside it and multi-server writers are not serialized. MB-RESTORE-003 orders backup/restore; cross-DB/Yjs rollback and offline conflict policy remain open.",
+          "DB statement/lock deadlines are settings, not an end-to-end latency SLO. Large document copy costs, resource limits, full offline startup, assets, release/migration/off-host recovery remain separate.",
+          "UI close waiting has a 10-second fail-closed deadline and depends on provider disconnect/destroy lifecycle. Browser close delivery is controlled for the race test; HTTP metadata is mocked, not real session evidence.",
+          "Repeated PG recovery covers six cycles each at 1k/cookie and 10k/raw-token with real adapters in an owned disposable database; synthetic rectangles and test-only trigger faults, not the complete transport/size matrix, browser/IDB, memory census, DB crash drill, long-running soak or production SLO.",
+          "Post-checkpoint save failure tests keep the process and clients alive. SQL rollback and later save retry do not establish recovery from process/DB death between checkpoint commit, live apply and document save.",
+          "RECOVERY-PG6 separately kills only owned collaboration children while PostgreSQL stays alive. Two controlled cut points at 1k/cookie/History and 10k/raw/draft are not every crash window, DB/host/disk loss, browser/IDB, multi-server recovery or an approved RPO/RTO."
+        ]
+      },
+      "components": [
+        {
+          "id": "app",
+          "root": "packages/app",
+          "owner": "module.build maintainers",
+          "purpose": "React UI, editor composition and renderer adapter",
+          "allows": [
+            "application",
+            "model",
+            "canvas"
+          ],
+          "publicEntries": []
+        },
+        {
+          "id": "model",
+          "root": "packages/model",
+          "owner": "module.build maintainers",
+          "purpose": "Renderer-independent Yjs document and design operations",
+          "allows": [
+            "schema"
+          ],
+          "publicEntries": [
+            "src/index.ts"
+          ]
+        },
+        {
+          "id": "server",
+          "root": "packages/server",
+          "owner": "module.build maintainers",
+          "purpose": "HTTP/WS authorization, collaboration and persistence",
+          "allows": [
+            "model"
+          ],
+          "publicEntries": []
+        }
+      ],
+      "artifacts": [],
+      "references": [
+        "packages/app/src/workspace/DocumentGate.tsx",
+        "packages/app/src/workspace/transport-close.test.ts",
+        "packages/app/src/workspace/transport-close.ts",
+        "packages/app/src/workspace/useDocument.ts",
+        "packages/app/test/application.browser.test.ts",
+        "packages/model/src/recovery-protocol.ts",
+        "packages/server/src/document-turns.ts",
+        "packages/server/src/recovery-checkpoint-equivalence.test.ts",
+        "packages/server/src/recovery-checkpoints.test.ts",
+        "packages/server/src/recovery-checkpoints.ts",
+        "packages/server/test/access.postgres.test.ts"
+      ],
+      "edges": [
+        {
+          "from": "packages/app/src/routes/Present.tsx",
+          "to": "packages/app/src/workspace/DocumentGate.tsx",
+          "kind": "runtime"
+        },
+        {
+          "from": "packages/app/src/routes/Present.tsx",
+          "to": "packages/app/src/workspace/useDocument.ts",
+          "kind": "runtime"
+        },
+        {
+          "from": "packages/app/src/routes/Workspace.tsx",
+          "to": "packages/app/src/workspace/DocumentGate.tsx",
+          "kind": "runtime"
+        },
+        {
+          "from": "packages/app/src/routes/Workspace.tsx",
+          "to": "packages/app/src/workspace/useDocument.ts",
+          "kind": "runtime"
+        },
+        {
+          "from": "packages/app/src/workspace/Comments.tsx",
+          "to": "packages/app/src/workspace/useDocument.ts",
+          "kind": "runtime"
+        },
+        {
+          "from": "packages/app/src/workspace/ComponentsTab.tsx",
+          "to": "packages/app/src/workspace/useDocument.ts",
+          "kind": "runtime"
+        },
+        {
+          "from": "packages/app/src/workspace/DocumentGate.tsx",
+          "to": "packages/app/src/i18n/index.ts",
+          "kind": "runtime"
+        },
+        {
+          "from": "packages/app/src/workspace/DocumentGate.tsx",
+          "to": "packages/app/src/workspace/useDocument.ts",
+          "kind": "type"
+        },
+        {
+          "from": "packages/app/src/workspace/LibraryDocs.tsx",
+          "to": "packages/app/src/workspace/useDocument.ts",
+          "kind": "runtime"
+        },
+        {
+          "from": "packages/app/src/workspace/useDocument.ts",
+          "to": "packages/app/src/workspace/document-access.ts",
+          "kind": "runtime"
+        },
+        {
+          "from": "packages/app/src/workspace/useDocument.ts",
+          "to": "packages/app/src/workspace/draft-access.ts",
+          "kind": "runtime"
+        },
+        {
+          "from": "packages/app/src/workspace/useDocument.ts",
+          "to": "packages/app/src/workspace/local-draft.ts",
+          "kind": "runtime"
+        },
+        {
+          "from": "packages/app/src/workspace/useDocument.ts",
+          "to": "packages/app/src/workspace/save-state.ts",
+          "kind": "runtime"
+        },
+        {
+          "from": "packages/app/src/workspace/useDocument.ts",
+          "to": "packages/app/src/workspace/transport-close.ts",
+          "kind": "runtime"
+        },
+        {
+          "from": "packages/app/src/workspace/useDocument.ts",
+          "to": "packages/model/src/index.ts",
+          "kind": "runtime"
+        },
+        {
+          "from": "packages/model/src/index.ts",
+          "to": "packages/model/src/recovery-protocol.ts",
+          "kind": "runtime"
+        },
+        {
+          "from": "packages/server/src/collaboration.ts",
+          "to": "packages/server/src/document-turns.ts",
+          "kind": "runtime"
+        },
+        {
+          "from": "packages/server/src/collaboration.ts",
+          "to": "packages/server/src/recovery-checkpoints.ts",
+          "kind": "runtime"
+        },
+        {
+          "from": "packages/server/src/documents.ts",
+          "to": "packages/server/src/recovery-checkpoints.ts",
+          "kind": "runtime"
+        },
+        {
+          "from": "packages/server/src/recovery-checkpoints.ts",
+          "to": "packages/server/src/db/index.ts",
+          "kind": "type"
+        },
+        {
+          "from": "packages/server/src/recovery-checkpoints.ts",
+          "to": "packages/server/src/db/schema.ts",
+          "kind": "runtime"
+        },
+        {
+          "from": "packages/server/src/recovery-checkpoints.ts",
+          "to": "packages/server/src/version-policy.ts",
+          "kind": "runtime"
+        }
+      ],
+      "exceptions": []
+    }
+  ]
+}

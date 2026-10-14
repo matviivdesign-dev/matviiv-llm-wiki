@@ -4,6 +4,7 @@ title: "Me"
 created: 2026-07-26
 updated: 2026-10-14
 sources:
+  - raw/projects/penpot-ai/2026-10-14-lost-receipt-implementation.md
   - raw/notes/2026-10-14-module-build-lost-receipt.md
   - raw/projects/penpot-ai/2026-10-14-recovery-crash-implementation.md
   - raw/notes/2026-10-14-module-build-recovery-crash.md
@@ -66,12 +67,14 @@ tags: []
 
 ## Зараз (2026-10-14)
 
-У роботі: document commit без доставленого receipt; план до коду в [[module-build-executable-architecture]].
-Перевірити crash/restart і безпечне повторне підтвердження, не змінюючи локальний app чи conflict policy.
+Lost receipt перевірено (`53a2984`): 546 основних тестів + 44 PG, type/arch/docs на чистій копії.
+Commit переживає SIGKILL до відповіді; retry не переписує snapshot і не додає recovery-пар.
+Службовий comment index оновлюється — не zero SQL. Runtime/cache/app незмінні;
+[[module-build-executable-architecture]]. NFR/RPO/RTO й conflict policy відкриті.
 
 Process crash перевірено (`f5e08f1`): 4 SIGKILL cases, 545 основних тестів + 42 PG, type/arch/docs.
 Recovery-копії цілі, last commit без auto replay; History/draft recovery і новий процес reload пройшли.
-[[module-build-executable-architecture]]. Не DB/host crash; далі запропоновано падіння після commit до receipt.
+[[module-build-executable-architecture]]. Не DB/host crash; post-commit/lost-receipt зріз завершено `53a2984` вище.
 Локальний app лишається запущеним, runtime/cache незмінні.
 
 Save failure після checkpoint перевірено (`af22c76`): 544 основні тести + 38 PG, type/arch/docs.

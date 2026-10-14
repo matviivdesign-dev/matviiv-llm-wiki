@@ -5,6 +5,11 @@ created: 2026-10-13
 updated: 2026-10-14
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-10-14-lost-receipt-implementation.md
+  - raw/projects/penpot-ai/2026-10-14-lost-receipt-report.json
+  - raw/projects/penpot-ai/2026-10-14-lost-receipt-context.json
+  - raw/projects/penpot-ai/2026-10-14-lost-receipt-verification.md
+  - raw/projects/penpot-ai/2026-10-14-lost-receipt-development-attempts.json
   - raw/notes/2026-10-14-module-build-lost-receipt-probe.md
   - raw/notes/2026-10-14-module-build-lost-receipt.md
   - raw/projects/penpot-ai/2026-10-14-recovery-crash-implementation.md
@@ -91,11 +96,17 @@ tags: [architecture, testing]
 ---
 # module.build-next — виконувана архітектура
 
-У роботі 2026-10-14: crash після document commit, до save receipt. План до коду —
-`raw/notes/2026-10-14-module-build-lost-receipt.md`: SIGKILL власному child, restart, no-op підтвердження
-без зміни document rows/recovery-пар, пізніші edits і свіжий receipt. Локальний app не чіпаємо.
-Уточнення probe: document xmin також змінює службовий comment index; snapshot writes рахуватимемо
-окремим test-only SQL trigger. Перший failure зберігаємо; runtime не змінюємо.
+Перевірено 2026-10-14: document commit без доставленого receipt (`53a2984`, wiki-план `6bbf130`).
+Чиста копія: **546 основних тестів + 41 access / 3 persistence PG**, type/arch/docs — PASS.
+SAVE-PG5 / RECOVERY-PG7: 1k/cookie й 10k/raw, SIGKILL після commit; новий процес читає збережений дизайн.
+Та сама draft підтверджує revision новими requests: 0 snapshot-column UPDATEs і 0 додаткових recovery-пар.
+Bytes/дати/file xmin/copies незмінні; пізніші edits отримують новий receipt і ще один process reload.
+Comment indexing усе ще пише у той самий document row: по 3 index UPDATEs, тому це не zero SQL.
+Перший xmin-witness failure збережено; уточнення `9645c1f` передувало зміні probe на counters із positive control.
+Negative control дав 2 очікувані failures; SAVE-AC6 перевіряє timeout/late reply, не browser/IDB.
+Докази: `raw/projects/penpot-ai/2026-10-14-lost-receipt-implementation.md` і report/context/verification/
+development-attempts. Runtime/cache незмінні, app працює. Не DB/host crash, exactly-once чи всі crash windows.
+NFR/RPO/RTO/budget/conflict policy лишаються у [[waiting]].
 
 Перевірено 2026-10-14: SIGKILL між recovery commit і document commit (`f5e08f1`, wiki-план `3ede151`).
 Чиста копія: **545 основних тестів + 39 access / 3 persistence PG**, type/arch/docs — PASS.
@@ -106,7 +117,8 @@ Draft reconnect додає ще одну пару, History — ні. Негат�
 Докази: `raw/projects/penpot-ai/2026-10-14-recovery-crash-implementation.md`, report/context/verification/
 development-attempts. Runtime/cache незмінні; локальний app працює. Browser не повторювали.
 Це crash collaboration process при живій PostgreSQL, не DB/host/disk loss, не всі crash windows чи RPO/RTO.
-Далі запропоновано commit-before-receipt crash; ще не перевірено. NFR/budget/conflicts — [[waiting]].
+Запропонований тоді commit-before-receipt crash перевірено наступним зрізом `53a2984` вище.
+NFR/budget/conflicts — [[waiting]].
 
 Перевірено 2026-10-14: save failure після успішної recovery-пари (`af22c76`, wiki-план `690866b`).
 Чиста копія: **544 основні тести + 35 access / 3 persistence PG**, type/arch/docs — PASS.

@@ -4,6 +4,7 @@ title: "Чекає на Богдана"
 created: 2026-10-12
 updated: 2026-10-14
 sources:
+  - raw/projects/penpot-ai/2026-10-14-lost-receipt-implementation.md
   - raw/projects/penpot-ai/2026-10-14-recovery-crash-implementation.md
   - raw/projects/penpot-ai/2026-10-14-post-checkpoint-save-implementation.md
   - raw/projects/penpot-ai/2026-10-14-pg-retry-cycles-implementation.md
@@ -75,6 +76,8 @@ ingest: що вирішено — закреслюється з датою й л
   Post-checkpoint `af22c76`: failed save і save-only Retry з пізнішими edits перевірені; 544 основні + 38 PG.
   Оновлення 2026-10-14, `f5e08f1`: 4 SIGKILL cases до document commit пройшли; 545 основних тестів + 42 PG.
   Дві контрольовані process cuts при живій DB не доводять DB/host/disk recovery чи всі crash windows.
+  Lost receipt `53a2984`: ще 2 post-commit SIGKILL cases, no-op snapshot/recovery pairs і пізніші edits/reload;
+  546 основних тестів + 44 PG. Comment index усе ще оновлюється; це не zero SQL, exactly-once чи SLO.
   NFR/RPO/RTO/budget/conflict policy не обрані, питання лишаються відкритими.
   Уточнення 2026-10-14: [[2026-10-14-module-build-photo-performance]] — Богдан просить спершу дослідити
   доцільність масштабу pen.dev; 10k фото / 60 FPS не прийняті як вимога чи дозвіл на реалізацію.
