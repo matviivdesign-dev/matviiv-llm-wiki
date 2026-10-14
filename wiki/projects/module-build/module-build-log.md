@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-10-14
 sources:
+  - raw/notes/2026-10-14-module-build-default-lifecycle.md
   - raw/projects/penpot-ai/2026-10-14-rapid-retry-implementation.md
   - raw/notes/2026-10-14-module-build-rapid-retry.md
   - raw/projects/penpot-ai/2026-10-14-checkpoint-retry-implementation.md
@@ -99,6 +100,12 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-14] Default runtime lifecycle — план до коду
+
+За «далі»: bounded default-V8 WS retry census, raw failures і за потреби synthetic heap paths;
+не міняти expected counts і не приховувати mismatch повторною перевіркою. Cache activation поза зрізом.
+[[module-build-executable-architecture]], `raw/notes/2026-10-14-module-build-default-lifecycle.md`.
 
 ## [2026-10-14] Workspace rapid Retry — гонку відтворено й виправлено
 

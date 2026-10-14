@@ -4,6 +4,7 @@ title: "Me"
 created: 2026-07-26
 updated: 2026-10-14
 sources:
+  - raw/notes/2026-10-14-module-build-default-lifecycle.md
   - raw/projects/penpot-ai/2026-10-14-rapid-retry-implementation.md
   - raw/notes/2026-10-14-module-build-rapid-retry.md
   - raw/projects/penpot-ai/2026-10-14-checkpoint-retry-implementation.md
@@ -54,6 +55,9 @@ tags: []
 питання до wiki — [[questions]]; збережені відповіді — `answers/`.
 
 ## Зараз (2026-10-14)
+
+За «далі» — перевірка default-runtime пам'яті після reconnect: відтворити census failure і знайти
+retaining path, без production cache. План у [[module-build-executable-architecture]].
 
 Workspace rapid Retry виправлено (`dc6cadd`, план `2407076`): wait старого transport, свіжий доступ,
 одна спроба на повторні кліки, скасування при виході, та сама чернетка. Чиста копія: 517 тестів + 34 PG,

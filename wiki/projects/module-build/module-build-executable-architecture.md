@@ -5,6 +5,7 @@ created: 2026-10-13
 updated: 2026-10-14
 status: active
 sources:
+  - raw/notes/2026-10-14-module-build-default-lifecycle.md
   - raw/projects/penpot-ai/2026-10-14-rapid-retry-implementation.md
   - raw/projects/penpot-ai/2026-10-14-rapid-retry-context.json
   - raw/projects/penpot-ai/2026-10-14-rapid-retry-verification.md
@@ -66,6 +67,10 @@ sources:
 tags: [architecture, testing]
 ---
 # module.build-next — виконувана архітектура
+
+У роботі 2026-10-14: default-runtime lifecycle після reconnect, без вимкнення фонової компіляції V8.
+План до коду: `raw/notes/2026-10-14-module-build-default-lifecycle.md`. Спершу census/retaining-path
+докази на власних synthetic children; кеш не вмикаємо й очікувані counts не послаблюємо.
 
 Реалізовано 2026-10-14: Workspace rapid Retry (`dc6cadd`, wiki-план `2407076`). Browser відтворив
 передчасне повернення canvas до cleanup старого socket. Retry тепер чекає cleanup, потім заново

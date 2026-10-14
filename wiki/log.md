@@ -1616,3 +1616,9 @@ Production cache не вмикаємо, shadow Y.Doc не додаємо; без
 `raw/projects/penpot-ai/2026-10-14-rapid-retry-implementation.md`, context/verification/screenshot: код `dc6cadd` після плану `2407076`; чиста копія 517 тестів + 34 PG, browser/type/arch/docs — PASS.
 Retry чекає cleanup, потім свіжий доступ; повторні кліки/unmount не відновлюють зайве підключення, чернетка збережена. Контрольований close, browser HTTP mocked; кеш вимкнений, default-runtime census і NFR відкриті.
 Оновлено [[module-build-executable-architecture]], хаби/журнал, [[me]], [[waiting]], [[index]]; decisions/themes переглянуто без нового міжпроєктного рішення. Старі raw й сторонні edits збережено, без push/deploy/live DB; пошук лише matviiv-wiki.
+
+## [2026-10-14] capture | module.build-next default runtime lifecycle перед кодом
+
+«далі» у `raw/notes/2026-10-14-module-build-default-lifecycle.md`: перевірити пам'ять після WS retry зі звичайною компіляцією V8, зберігати failures і відокремити retaining paths.
+Оновлено [[module-build-executable-architecture]], [[module-build-log]], [[me]], [[index]]; NFR/budget/conflicts у [[waiting]] без нового рішення. Нових міжпроєктних decisions/themes немає.
+Без production cache, послаблення counts, push/deploy/live DB/старого module.build; scoped пошук оновимо разом із результатом.
