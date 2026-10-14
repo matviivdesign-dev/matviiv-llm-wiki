@@ -5,6 +5,7 @@ created: 2026-10-13
 updated: 2026-10-14
 status: active
 sources:
+  - raw/notes/2026-10-14-module-build-live-retry-cycles.md
   - raw/projects/penpot-ai/2026-10-14-default-lifecycle-implementation.md
   - raw/projects/penpot-ai/2026-10-14-default-lifecycle-report.json
   - raw/projects/penpot-ai/2026-10-14-default-lifecycle-context.json
@@ -70,6 +71,12 @@ sources:
 tags: [architecture, testing]
 ---
 # module.build-next — виконувана архітектура
+
+У роботі 2026-10-14, план до коду: шість checkpoint failure/retry циклів на одному живому сервері,
+без restart; active anchor, reused/distinct files, denied retry, natural unload/reload, save receipts.
+Counts після кожного циклу порівнюємо з live baseline, після shutdown — з initial baseline;
+перший failure не ховаємо повторною перевіркою. Джерело: `raw/notes/2026-10-14-module-build-live-retry-cycles.md`.
+Розширення MB-LIFECYCLE-002 без shadow/production cache; результат ще не отримано.
 
 Перевірено 2026-10-14: default-runtime lifecycle (`84257b9`, wiki-план `68ec092`). Чиста копія:
 **529 тестів**, type/arch/docs; **120 WS retry case / 20 children** на 1k/10k фігур зі звичайною

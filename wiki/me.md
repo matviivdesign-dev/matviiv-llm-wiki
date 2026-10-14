@@ -4,6 +4,7 @@ title: "Me"
 created: 2026-07-26
 updated: 2026-10-14
 sources:
+  - raw/notes/2026-10-14-module-build-live-retry-cycles.md
   - raw/projects/penpot-ai/2026-10-14-default-lifecycle-implementation.md
   - raw/notes/2026-10-14-module-build-default-lifecycle.md
   - raw/projects/penpot-ai/2026-10-14-rapid-retry-implementation.md
@@ -56,6 +57,9 @@ tags: []
 питання до wiki — [[questions]]; збережені відповіді — `answers/`.
 
 ## Зараз (2026-10-14)
+
+У роботі: repeated checkpoint failure/retry на одному живому сервері без restart,
+з active anchor і census після кожного циклу; [[module-build-executable-architecture]]. План зафіксовано до коду.
 
 Default-runtime перевірка завершена (`84257b9`): 529 тестів і 120 WS retry case на чистій копії,
 без додаткових tracked objects. Старий збій не повторився, причина не встановлена; кеш вимкнений.
