@@ -1664,3 +1664,9 @@ Counts повернулись до baseline, старий all-object failure н�
 `raw/projects/penpot-ai/2026-10-14-post-checkpoint-save-implementation.md` і report/context/verification/development-attempts: `af22c76`, план `690866b`; 544 основні тести + 38 PG, type/arch/docs — PASS.
 Failed receipts, пізніші edits і save-only Retry без нового merge/pair перевірені; runtime/cache незмінні. Далі запропоновано process crash між checkpoint і document save; негативний контроль збережений.
 Оновлено [[module-build-executable-architecture]], хаби/журнал, [[me]], [[waiting]], [[index]]; нових decisions/themes немає. Старі raw/чужі edits збережено, без push/deploy/live DB; scoped пошук matviiv-wiki.
+
+## [2026-10-14] capture | module.build-next recovery crash перед кодом
+
+Підтверджений запит у `raw/notes/2026-10-14-module-build-recovery-crash.md`: два SIGKILL cut points, owned PG, новий процес і явне відновлення без auto replay.
+Оновлено [[module-build-executable-architecture]], [[module-build-log]], [[me]], [[index]]; [[waiting]]/decisions/themes переглянуто, нових продуктових чи міжпроєктних рішень немає.
+Локальний app/DB та чужі edits не чіпаємо; без push/deploy/cache. План і результат окремо, scoped пошук після результату.

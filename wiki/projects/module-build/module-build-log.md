@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-10-14
 sources:
+  - raw/notes/2026-10-14-module-build-recovery-crash.md
   - raw/projects/penpot-ai/2026-10-14-post-checkpoint-save-implementation.md
   - raw/notes/2026-10-14-module-build-post-checkpoint-save.md
   - raw/projects/penpot-ai/2026-10-14-pg-retry-cycles-implementation.md
@@ -107,6 +108,13 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-14] Process crash між checkpoint і save — план до коду
+
+Богдан підтвердив SIGKILL-перевірку. Два cut points, нові процеси та owned PG; last commit без auto replay,
+збережені recovery-пари, явний History restore або retained-draft reconnect, receipt/reload.
+`raw/notes/2026-10-14-module-build-recovery-crash.md`; [[module-build-executable-architecture]].
+Локальні застосунок/DB, production cache, conflict policy й чужі edits не змінюємо.
 
 ## [2026-10-14] Save failure після checkpoint — безпечний save-only Retry
 

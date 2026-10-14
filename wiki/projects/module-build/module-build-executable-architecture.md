@@ -5,6 +5,7 @@ created: 2026-10-13
 updated: 2026-10-14
 status: active
 sources:
+  - raw/notes/2026-10-14-module-build-recovery-crash.md
   - raw/projects/penpot-ai/2026-10-14-post-checkpoint-save-implementation.md
   - raw/projects/penpot-ai/2026-10-14-post-checkpoint-save-report.json
   - raw/projects/penpot-ai/2026-10-14-post-checkpoint-save-context.json
@@ -82,6 +83,10 @@ sources:
 tags: [architecture, testing]
 ---
 # module.build-next — виконувана архітектура
+
+У роботі 2026-10-14: SIGKILL між recovery commit і document commit; план до коду —
+`raw/notes/2026-10-14-module-build-recovery-crash.md`. Два cut points, новий процес без draft replay,
+History restore або retained-draft reconnect; лише owned PG/child processes. Локальний app не чіпаємо.
 
 Перевірено 2026-10-14: save failure після успішної recovery-пари (`af22c76`, wiki-план `690866b`).
 Чиста копія: **544 основні тести + 35 access / 3 persistence PG**, type/arch/docs — PASS.

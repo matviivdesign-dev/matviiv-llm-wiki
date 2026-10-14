@@ -4,6 +4,7 @@ title: "Me"
 created: 2026-07-26
 updated: 2026-10-14
 sources:
+  - raw/notes/2026-10-14-module-build-recovery-crash.md
   - raw/projects/penpot-ai/2026-10-14-post-checkpoint-save-implementation.md
   - raw/notes/2026-10-14-module-build-post-checkpoint-save.md
   - raw/projects/penpot-ai/2026-10-14-pg-retry-cycles-implementation.md
@@ -62,6 +63,9 @@ tags: []
 питання до wiki — [[questions]]; збережені відповіді — `answers/`.
 
 ## Зараз (2026-10-14)
+
+У роботі: process crash між recovery/document commits; план перед кодом у
+[[module-build-executable-architecture]]. SIGKILL тільки власному test child, локальний app лишається запущеним.
 
 Save failure після checkpoint перевірено (`af22c76`): 544 основні тести + 38 PG, type/arch/docs.
 Failed receipt чесний; Retry зберігає пізніші edits без повторного merge/pair. Runtime/cache незмінні.
