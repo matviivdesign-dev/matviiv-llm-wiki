@@ -1682,3 +1682,9 @@ Failed receipts, пізніші edits і save-only Retry без нового mer
 «роби далі» у `raw/notes/2026-10-14-module-build-lost-receipt.md`: document commit, утриманий receipt, SIGKILL, fresh-process read і no-op retry; лише owned PG/child.
 Оновлено [[module-build-executable-architecture]], [[module-build-log]], [[me]], [[index]]; [[waiting]]/decisions/themes переглянуто, нової conflict policy/NFR чи міжпроєктних рішень немає.
 Локальний app/DB та чужі edits зберігаємо; без push/deploy/cache. План окремо від результату; scoped пошук після результату.
+
+## [2026-10-14] capture | Уточнення SQL witness для lost receipt
+
+`raw/notes/2026-10-14-module-build-lost-receipt-probe.md`: два failures через document xmin при незмінних bytes/датах; commentsIndexedAt оновлюється у тому самому рядку.
+У [[module-build-executable-architecture]] уточнено measurement до правки тесту: окремий snapshot-update counter із позитивним контролем; strict bytes/metadata/pairs збережено.
+Не runtime bug fix і не zero auxiliary writes; першу невдалу спробу зберігаємо. Загальна policy, [[me]], [[waiting]], decisions/themes без нових рішень.
