@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-10-14
 sources:
+  - raw/notes/2026-10-14-module-build-intervening-save.md
   - raw/projects/penpot-ai/2026-10-14-lost-receipt-implementation.md
   - raw/notes/2026-10-14-module-build-lost-receipt.md
   - raw/projects/penpot-ai/2026-10-14-recovery-crash-implementation.md
@@ -111,6 +112,12 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-14] Lost receipt і нові peer edits — план до коду
+
+«бери далі»: stale draft reconnect після peer edit/deletion, новий revision без snapshot replay/нових пар;
+`raw/notes/2026-10-14-module-build-intervening-save.md`, [[module-build-executable-architecture]].
+Existing owned PG/child, negative control й clean checks; app/чужі edits зберігаємо, conflict policy не обираємо.
 
 ## [2026-10-14] Commit переживає втрату receipt і SIGKILL
 

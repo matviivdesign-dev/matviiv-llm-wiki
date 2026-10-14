@@ -1694,3 +1694,9 @@ Failed receipts, пізніші edits і save-only Retry без нового mer
 `raw/projects/penpot-ai/2026-10-14-lost-receipt-implementation.md` і report/context/verification/development-attempts: `53a2984`, план `6bbf130`, probe `9645c1f`; 546 основних тестів + 44 PG, type/arch/docs — PASS.
 2 post-commit SIGKILL cases: fresh-process read, no-op snapshot без нових recovery-пар, пізніші edits/reload. Comment index оновлюється; initial xmin failure та negative control збережено. Runtime/cache незмінні; не DB/host crash чи RPO/RTO.
 Оновлено [[module-build-executable-architecture]], хаби/журнал, [[me]], [[waiting]], [[index]]; decisions/themes переглянуто, нових рішень немає. Raw/чужі edits/app збережено; без push/deploy/live DB; scoped пошук matviiv-wiki.
+
+## [2026-10-14] capture | module.build-next retry після peer edits
+
+«бери далі» у `raw/notes/2026-10-14-module-build-intervening-save.md`: lost receipt/SIGKILL, нові peer edit/deletion до stale draft reconnect, DB-matched retry без snapshot replay/зайвих пар.
+Оновлено [[module-build-executable-architecture]], [[module-build-log]], [[me]], [[index]]; [[waiting]]/decisions/themes переглянуто, нових продуктових чи міжпроєктних рішень немає.
+План до коду; лише owned PG/children, app/чужі edits збережено, без push/deploy/cache/conflict policy. Scoped пошук після результату.

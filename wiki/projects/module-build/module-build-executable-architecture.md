@@ -5,6 +5,7 @@ created: 2026-10-13
 updated: 2026-10-14
 status: active
 sources:
+  - raw/notes/2026-10-14-module-build-intervening-save.md
   - raw/projects/penpot-ai/2026-10-14-lost-receipt-implementation.md
   - raw/projects/penpot-ai/2026-10-14-lost-receipt-report.json
   - raw/projects/penpot-ai/2026-10-14-lost-receipt-context.json
@@ -95,6 +96,10 @@ sources:
 tags: [architecture, testing]
 ---
 # module.build-next — виконувана архітектура
+
+У роботі 2026-10-14: lost receipt retry після peer edit/deletion, поки original draft відключена.
+План до коду — `raw/notes/2026-10-14-module-build-intervening-save.md`: stale draft має прийняти новий
+стан без resurrection/snapshot rewrite/зайвих recovery-пар. Без нової offline conflict policy.
 
 Перевірено 2026-10-14: document commit без доставленого receipt (`53a2984`, wiki-план `6bbf130`).
 Чиста копія: **546 основних тестів + 41 access / 3 persistence PG**, type/arch/docs — PASS.

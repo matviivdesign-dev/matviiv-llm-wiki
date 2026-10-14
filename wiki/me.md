@@ -4,6 +4,7 @@ title: "Me"
 created: 2026-07-26
 updated: 2026-10-14
 sources:
+  - raw/notes/2026-10-14-module-build-intervening-save.md
   - raw/projects/penpot-ai/2026-10-14-lost-receipt-implementation.md
   - raw/notes/2026-10-14-module-build-lost-receipt.md
   - raw/projects/penpot-ai/2026-10-14-recovery-crash-implementation.md
@@ -66,6 +67,9 @@ tags: []
 питання до wiki — [[questions]]; збережені відповіді — `answers/`.
 
 ## Зараз (2026-10-14)
+
+У роботі: повторне збереження після lost receipt, коли інший клієнт уже змінив/видалив фігури;
+[[module-build-executable-architecture]]. План до коду, без змін локального app чи conflict policy.
 
 Lost receipt перевірено (`53a2984`): 546 основних тестів + 44 PG, type/arch/docs на чистій копії.
 Commit переживає SIGKILL до відповіді; retry не переписує snapshot і не додає recovery-пар.
