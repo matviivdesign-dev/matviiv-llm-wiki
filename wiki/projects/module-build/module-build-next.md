@@ -5,6 +5,7 @@ created: 2026-10-11
 updated: 2026-10-14
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-10-14-default-lifecycle-implementation.md
   - raw/projects/penpot-ai/2026-10-14-rapid-retry-implementation.md
   - raw/projects/penpot-ai/2026-10-14-checkpoint-retry-implementation.md
   - raw/projects/penpot-ai/2026-10-14-checkpoint-reuse-implementation.md
@@ -69,9 +70,14 @@ tags: []
 
 ## Коротко
 
+Оновлення 2026-10-14: `84257b9` — default-runtime diagnostic, 529 тестів, type/arch/docs і 120 WS retry
+case на чистій копії пройшли без додаткових tracked objects. Історичний збій не відтворився, причина
+невідома; production packages незмінні, кеш off. Далі repeated failures на одному живому сервері;
+[[module-build-executable-architecture]].
+
 Оновлення 2026-10-14: `dc6cadd` — Workspace Retry після cleanup старого WS і свіжої перевірки доступу;
 подвійні кліки/unmount не створюють зайвих підключень, чернетка збережена. Чиста копія: 517 тестів + 34 PG,
-browser/type/arch/docs — PASS. Далі default-runtime lifecycle; [[module-build-executable-architecture]].
+browser/type/arch/docs — PASS. Default-runtime перевірка — вище; [[module-build-executable-architecture]].
 
 Оновлення 2026-10-14: `1e6c25e` — real-WS retry diagnostic, 508 тестів на чистій копії + type/arch/docs,
 36 сценаріїв. Незмінний документ з активним peer дає 6/6 shadow hits; edits/unload/expiry їх не дають,

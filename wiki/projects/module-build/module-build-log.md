@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-10-14
 sources:
+  - raw/projects/penpot-ai/2026-10-14-default-lifecycle-implementation.md
   - raw/notes/2026-10-14-module-build-default-lifecycle.md
   - raw/projects/penpot-ai/2026-10-14-rapid-retry-implementation.md
   - raw/notes/2026-10-14-module-build-rapid-retry.md
@@ -100,6 +101,14 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-14] Default runtime lifecycle — 120 сценаріїв без повторення збою
+
+План `68ec092`, код `84257b9`: окремий default-compiler census з first-failure report і optional synthetic heap.
+Чиста копія: 529 тестів, type/arch/docs; 120 retry case / 20 children на 1k/10k без додаткових tracked objects.
+Старий all-object failure не відтворився: не leak fix і не universal safety. Runtime/lockfile незмінні,
+PG/browser не повторювали; production cache off. Далі repeated failure/retry на одному живому сервері.
+[[module-build-executable-architecture]], `raw/projects/penpot-ai/2026-10-14-default-lifecycle-implementation.md`.
 
 ## [2026-10-14] Default runtime lifecycle — план до коду
 

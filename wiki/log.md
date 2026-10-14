@@ -1622,3 +1622,9 @@ Retry чекає cleanup, потім свіжий доступ; повторні
 «далі» у `raw/notes/2026-10-14-module-build-default-lifecycle.md`: перевірити пам'ять після WS retry зі звичайною компіляцією V8, зберігати failures і відокремити retaining paths.
 Оновлено [[module-build-executable-architecture]], [[module-build-log]], [[me]], [[index]]; NFR/budget/conflicts у [[waiting]] без нового рішення. Нових міжпроєктних decisions/themes немає.
 Без production cache, послаблення counts, push/deploy/live DB/старого module.build; scoped пошук оновимо разом із результатом.
+
+## [2026-10-14] ingest | module.build-next default runtime lifecycle
+
+`raw/projects/penpot-ai/2026-10-14-default-lifecycle-implementation.md` і report/context/verification: код `84257b9`, план `68ec092`; чиста копія 529 тестів, type/arch/docs, 120 retry case / 20 children — PASS.
+Counts повернулись до baseline, старий all-object failure не відтворився: причина невідома, runtime fix не заявлено. Кеш off, packages/lockfile незмінні; далі repeated failures на одному живому сервері.
+Оновлено [[module-build-executable-architecture]], хаби/журнал, [[me]], [[waiting]], [[index]]; decisions/themes без нового міжпроєктного рішення. Старі raw й сторонні edits збережено, без push/deploy/live DB; пошук лише matviiv-wiki.

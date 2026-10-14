@@ -4,6 +4,7 @@ title: "Me"
 created: 2026-07-26
 updated: 2026-10-14
 sources:
+  - raw/projects/penpot-ai/2026-10-14-default-lifecycle-implementation.md
   - raw/notes/2026-10-14-module-build-default-lifecycle.md
   - raw/projects/penpot-ai/2026-10-14-rapid-retry-implementation.md
   - raw/notes/2026-10-14-module-build-rapid-retry.md
@@ -56,12 +57,13 @@ tags: []
 
 ## Зараз (2026-10-14)
 
-За «далі» — перевірка default-runtime пам'яті після reconnect: відтворити census failure і знайти
-retaining path, без production cache. План у [[module-build-executable-architecture]].
+Default-runtime перевірка завершена (`84257b9`): 529 тестів і 120 WS retry case на чистій копії,
+без додаткових tracked objects. Старий збій не повторився, причина не встановлена; кеш вимкнений.
+[[module-build-executable-architecture]]. Далі — повторні failure/retry на одному живому сервері.
 
 Workspace rapid Retry виправлено (`dc6cadd`, план `2407076`): wait старого transport, свіжий доступ,
 одна спроба на повторні кліки, скасування при виході, та сама чернетка. Чиста копія: 517 тестів + 34 PG,
-browser/type/arch/docs — PASS; [[module-build-executable-architecture]]. Далі default-runtime lifecycle;
+browser/type/arch/docs — PASS; [[module-build-executable-architecture]]. Default-runtime зріз — вище;
 production cache вимкнений, speedup не обіцяємо.
 
 Real-WS retry diagnostic завершено (`1e6c25e`): 508 тестів на чистій копії, 36 сценаріїв; 6/6 hits

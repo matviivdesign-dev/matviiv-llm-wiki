@@ -5,6 +5,9 @@ created: 2026-10-13
 updated: 2026-10-14
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-10-14-default-lifecycle-implementation.md
+  - raw/projects/penpot-ai/2026-10-14-default-lifecycle-report.json
+  - raw/projects/penpot-ai/2026-10-14-default-lifecycle-context.json
   - raw/notes/2026-10-14-module-build-default-lifecycle.md
   - raw/projects/penpot-ai/2026-10-14-rapid-retry-implementation.md
   - raw/projects/penpot-ai/2026-10-14-rapid-retry-context.json
@@ -68,9 +71,15 @@ tags: [architecture, testing]
 ---
 # module.build-next — виконувана архітектура
 
-У роботі 2026-10-14: default-runtime lifecycle після reconnect, без вимкнення фонової компіляції V8.
-План до коду: `raw/notes/2026-10-14-module-build-default-lifecycle.md`. Спершу census/retaining-path
-докази на власних synthetic children; кеш не вмикаємо й очікувані counts не послаблюємо.
+Перевірено 2026-10-14: default-runtime lifecycle (`84257b9`, wiki-план `68ec092`). Чиста копія:
+**529 тестів**, type/arch/docs; **120 WS retry case / 20 children** на 1k/10k фігур зі звичайною
+компіляцією V8 — без додаткових tracked objects після cleanup. Перший mismatch тепер зберігається,
+optional heap — тільки власного synthetic child; позитивний контроль ловить навмисно утриманий Y.Doc.
+Докази: `raw/projects/penpot-ai/2026-10-14-default-lifecycle-implementation.md`, report/context/verification.
+Старий all-object failure **не відтворився, причина не встановлена**; це не runtime leak fix.
+Packages/lockfile незмінні, PG/browser цього разу не повторювали; production cache вимкнений.
+Далі — повторні checkpoint failure/retry на одному живому сервері без restart між циклами;
+normal unload/reload із anchor вже перевіряв MB-LIFECYCLE-002.
 
 Реалізовано 2026-10-14: Workspace rapid Retry (`dc6cadd`, wiki-план `2407076`). Browser відтворив
 передчасне повернення canvas до cleanup старого socket. Retry тепер чекає cleanup, потім заново
@@ -79,7 +88,7 @@ tags: [architecture, testing]
 193 модулі / 719 edges / 16 features / ті самі 2 exceptions. Докази:
 `raw/projects/penpot-ai/2026-10-14-rapid-retry-implementation.md`, context/verification і saved screenshot.
 Browser контролює доставлення native close, HTTP mocked; 10 s wait deadline — не SLO.
-Кеш вимкнений; **далі default-runtime lifecycle/census**, не обіцянка прискорення reconnect.
+Кеш вимкнений; default-runtime lifecycle досліджено наступним зрізом вище, без обіцянки прискорення reconnect.
 
 Реалізовано 2026-10-14: real-WS retry diagnostic (`1e6c25e`, wiki-план `55d4423`), продовження MB-WORKLOAD-003.
 Чиста копія: **508 тестів**, type/arch/docs; 36 контрольних сценаріїв на 1k/10k фігур пройшли.
@@ -104,7 +113,7 @@ Census у всіх 36 випадках повернувся до baseline, memo 
 компіляцію V8; попередні нестабільні counts і heap evidence збережені, очікувані counts не послаблено.
 Повний шлях одного default-runtime all-object failure не встановлений; production lifecycle не сертифіковано.
 Стенд чекає фізичного закриття socket перед retry: ранній connect може бути no-op. Це не UI fix.
-Запланований Workspace rapid Retry завершено `dc6cadd` вище; default-runtime lifecycle перед можливим кешем ще відкритий.
+Workspace rapid Retry завершено `dc6cadd`; `84257b9` вище додав default-runtime census, але історичний retaining path ще відкритий.
 PG/browser у цьому tooling-only зрізі не повторювали; global budget/NFR/conflict policy — [[waiting]].
 
 Реалізовано 2026-10-14: MB-WORKLOAD-003 (`fffd7e3`), після wiki-плану `0ac6e2c` — diagnostic-only

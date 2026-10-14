@@ -4,6 +4,7 @@ title: "Чекає на Богдана"
 created: 2026-10-12
 updated: 2026-10-14
 sources:
+  - raw/projects/penpot-ai/2026-10-14-default-lifecycle-implementation.md
   - raw/projects/penpot-ai/2026-10-14-rapid-retry-implementation.md
   - raw/projects/penpot-ai/2026-10-14-checkpoint-retry-implementation.md
   - raw/projects/penpot-ai/2026-10-14-checkpoint-reuse-implementation.md
@@ -61,6 +62,8 @@ ingest: що вирішено — закреслюється з датою й л
   без hits. Це не production frequency/speedup; global budget, default-runtime lifecycle і NFR не закриті.
   Rapid Retry `dc6cadd`: browser гонку cleanup виправлено, чернетка/access збережені; 517 тестів + 34 PG.
   Це correctness-зріз, не speedup, вибір NFR чи закриття default-runtime census; питання лишається відкритим.
+  Default-runtime `84257b9`: 120 retry case без додаткових tracked objects; старий failure не відтворився,
+  retaining path невідомий. Це не рішення про cache budget/NFR чи дозвіл на production cache.
   Уточнення 2026-10-14: [[2026-10-14-module-build-photo-performance]] — Богдан просить спершу дослідити
   доцільність масштабу pen.dev; 10k фото / 60 FPS не прийняті як вимога чи дозвіл на реалізацію.
 - 2026-10-13 — Паралельні сесії ([[parallel-claude-sessions]]): архітектурна й продуктова сесії працюють в одному
