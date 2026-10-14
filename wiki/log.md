@@ -1747,3 +1747,7 @@ Failed receipts, пізніші edits і save-only Retry без нового mer
 ## [2026-10-15] capture | Робота Codex: лишити, не розвивати, test-results видалено
 
 Богдан: «1-2 зроби 4 теж видали», «і повертайся до pen 3В». Рішення — [[2026-10-15-module-build-reliability-scope]]; `test-results/` (4 ГБ) видалено, незакомічене Codex лишається в дереві. Оновлено [[waiting]], [[index]]; джерело — `raw/notes/2026-10-15-codex-work-keep-and-pause.md`. `me.md` не змінено: рішення технічне, стан проєкту — у хабі.
+
+## [2026-10-15] ingest | module.build-next — Pen 3D дотягнуто до старого модуля
+
+`39d2d13`, `576502b`: відсутні поведінки старого Pen 3D, живе 3D у Present і скло на прозорому знімку; e2e `pen3d-more` 15, `pen3d-layers-more` 10, `pen3d-view` 6. Оновлено [[module-build]], [[module-build-log]], [[module-build-next]], [[module-build-rewrite-plan]], [[module-build-pen3d]], [[waiting]]; джерело — `raw/projects/penpot-ai/2026-10-15-pen3d-parity.md`. `me.md` не змінено: продовження того ж продуктового треку, яке вже описано.

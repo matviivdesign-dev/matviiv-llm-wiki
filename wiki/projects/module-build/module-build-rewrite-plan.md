@@ -5,6 +5,7 @@ created: 2026-10-11
 updated: 2026-10-15
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-10-15-pen3d-parity.md
   - raw/projects/penpot-ai/2026-10-15-duplicate-file.md
   - raw/projects/penpot-ai/2026-10-15-sitemap-notes-spaces-server-fix.md
   - raw/projects/penpot-ai/2026-10-13-module-tests-animate-nodes-parity.md
@@ -271,8 +272,8 @@ Skia у WebAssembly). Penpot лишається лише імпортером ф
    модель у документі з власним undo, в'юпорт зі старого `pen3d-app.js` без iframe (тіні, контактна тінь, нерухома
    картинка, гізмо), рейка й дерево Objects, Design для об'єкта й сцени, інструмент `scene3d`, картка 3D-файлу;
    3D-шари в дизайн-файлах (пікер, картинка-заливка, перезнімання при зміні розміру / вигляду / сцени, Edit view
-   поверх шару, `layers3d`); `pen3d.mjs` 29, `pen3d-layers.mjs` 24. Лишилось: живе 3D у Present, скло на прозорому
-   знімку, вікно Scene settings біля рейки.
+   поверх шару, `layers3d`); `pen3d.mjs` 29, `pen3d-layers.mjs` 24. 2026-10-15: живе 3D у Present і скло на прозорому знімку
+   (`576502b`); вікно Scene settings біля рейки — за задумом у вкладці Design.
 6. [x] Animate: блоки й ключові кадри, таймлайн, пресети, експорт MP4 / WebM / GIF. Зроблено 2026-10-13 (`a1ebb42`):
    модель зі старого `animate/model.js` на вузлах документа, плеєр через модифікатори рушія, вкладка Animate, таймлайн
    без бібліотеки, редактори плавності, stage, захоплення на полотні, інструмент `animation`, експорт через
@@ -295,7 +296,8 @@ Skia у WebAssembly). Penpot лишається лише імпортером ф
    скрипти (`animate-timeline` 34, `animate-stage` 16, `animate-curves` 13; разом 94 e2e-перевірки, `6777b8d`) і сім
    виправлень за старим модулем; Nodes — `nodes-view` 15 без ComfyUI (`9898aea`). 2026-10-15: Sitemap — `sitemap-more` 17,
    `sitemap-tools` 14, `sitemap-spaces` 20 (`cf83cfc`, `a249924`); контекст файлів чекає рішення про документи як
-   вкладення. Далі — Pen 3D, Slides, дошка.
+   вкладення. 2026-10-15: Pen 3D — `pen3d-more` 15, `pen3d-layers-more` 10, `pen3d-view` 6 (`39d2d13`, `576502b`).
+   Далі — Slides, дошка.
 
 ### Етап 5 — довгий хвіст до паритету (почато 2026-10-13, ранок)
 

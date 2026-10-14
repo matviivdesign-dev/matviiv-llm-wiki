@@ -2,7 +2,7 @@
 type: project
 title: "module.build — Pen 3D"
 created: 2026-10-07
-updated: 2026-10-13
+updated: 2026-10-15
 status: active
 sources:
   - raw/projects/penpot-ai/2026-10-07-pen3d-ai-session.md
@@ -35,6 +35,13 @@ tags: []
 `raw/projects/penpot-ai/2026-10-07-pen3d-view-live-session.md`.
 Дослідження аналогів і бібліотек — [[module-build-3d-research]]; рішення — [[module-build-decisions]];
 пастки — [[module-build-gotchas]]; тести — [[module-build-testing]].
+
+## У новому застосунку (2026-10-15)
+
+У `~/module.build-next` Pen 3D перенесено ([[module-build-next]]): сцени й 3D-шари 2026-10-13 (`c8764c2`,
+`4e10388`); 2026-10-15 дотягнуто до старого модуля — живе 3D у Present, скло на прозорому знімку, «Source missing»,
+решта старих поведінок (`39d2d13`, `576502b`). Не перенесено: режим Preview, перевірки швидкодії й GPU. Джерело —
+`raw/projects/penpot-ai/2026-10-15-pen3d-parity.md`. Нижче — старий модуль на Penpot.
 
 ## Що це
 
