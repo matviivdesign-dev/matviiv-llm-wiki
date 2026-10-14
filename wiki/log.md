@@ -1759,3 +1759,7 @@ Failed receipts, пізніші edits і save-only Retry без нового mer
 ## [2026-10-15] ingest | module.build-next — Slides, Z-лупа і дошка дотягнуто до старого модуля
 
 `b1539bc` Slides (`slides-more` 8), `c6e5db6` Z-лупа на дизайні й дошці (`zoom-lens` 12), `3f1052d` дошка (`board-more` 17): + / −, ⇧1 / ⇧2, Zoom to fit, Library; зсув стрілками став кроком undo, файл відкривається на останній сторінці. Нова тема [[old-checks-find-bugs]]. Оновлено [[module-build]], [[module-build-log]], [[module-build-next]], [[module-build-rewrite-plan]], [[waiting]], [[index]]; джерело — `raw/projects/penpot-ai/2026-10-15-slides-zoom-lens-board-parity.md`. `me.md` перечитано, не змінено: продовження того ж продуктового треку.
+
+## [2026-10-15] ingest | module.build-next — Make-файли (як Figma Make)
+
+`e1c1983`: тип файлу Make — чат з агентом, живий React у пісочниці, Code, інструмент `make`; права колонка прибрана на прохання Богдана. Нова сторінка [[module-build-make]]; оновлено [[module-build]], [[module-build-log]], [[waiting]]. me.md не змінено: це фіча проекту, «Зараз» Богдана вона не змінює. Джерело — `raw/projects/penpot-ai/2026-10-15-make-files-session.md`.

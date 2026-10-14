@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-10-15
 sources:
+  - raw/projects/penpot-ai/2026-10-15-make-files-session.md
   - raw/projects/penpot-ai/2026-10-15-slides-zoom-lens-board-parity.md
   - raw/projects/penpot-ai/2026-10-15-sitemap-notes-spaces-server-fix.md
   - raw/notes/2026-10-14-module-build-1000-concurrent-users.md
@@ -116,6 +117,14 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-15] Make-файли: робочий застосунок, як Figma Make
+
+На питання про Figma Code Layers — порада (шаблон 3D-шару, три етапи); потім Богдан: «зроби окремим моделем … чат ai і
+можливість створити робочий макет». `e1c1983`: тип файлу й сторінки Make — чат ліворуч, живий React у пісочниці до
+правого краю (права колонка прибрана на його прохання), Code з CodeMirror, інструмент `make` і `render_png` для агента.
+e2e `make.mjs` 23, чиста копія — typecheck, 582 тести, arch. Сторінка [[module-build-make]]. Джерело:
+`raw/projects/penpot-ai/2026-10-15-make-files-session.md`.
 
 ## [2026-10-15] Slides, Z-лупа, дошка: решта старих перевірок
 
