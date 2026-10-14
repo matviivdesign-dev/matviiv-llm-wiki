@@ -1751,3 +1751,7 @@ Failed receipts, пізніші edits і save-only Retry без нового mer
 ## [2026-10-15] ingest | module.build-next — Pen 3D дотягнуто до старого модуля
 
 `39d2d13`, `576502b`: відсутні поведінки старого Pen 3D, живе 3D у Present і скло на прозорому знімку; e2e `pen3d-more` 15, `pen3d-layers-more` 10, `pen3d-view` 6. Оновлено [[module-build]], [[module-build-log]], [[module-build-next]], [[module-build-rewrite-plan]], [[module-build-pen3d]], [[waiting]]; джерело — `raw/projects/penpot-ai/2026-10-15-pen3d-parity.md`. `me.md` не змінено: продовження того ж продуктового треку, яке вже описано.
+
+## [2026-10-15] ingest | module.build-next — рамка при перетягуванні й іконка на картці
+
+Два баги з повідомлень Богдана: рамка відставала від фігури на кадр (`d661e02`), перо в чипі дизайн-файлу притискав чужий клас (`4ea3e87`). Оновлено [[module-build-log]]; джерело — `raw/projects/penpot-ai/2026-10-15-drag-box-and-chip-icon-bugs.md`. `me.md` не змінено: виправлення в тому ж проєкті.
