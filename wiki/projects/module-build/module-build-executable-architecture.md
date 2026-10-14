@@ -5,6 +5,11 @@ created: 2026-10-13
 updated: 2026-10-14
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-10-14-intervening-save-implementation.md
+  - raw/projects/penpot-ai/2026-10-14-intervening-save-report.json
+  - raw/projects/penpot-ai/2026-10-14-intervening-save-context.json
+  - raw/projects/penpot-ai/2026-10-14-intervening-save-verification.md
+  - raw/projects/penpot-ai/2026-10-14-intervening-save-development-attempts.json
   - raw/notes/2026-10-14-module-build-intervening-save.md
   - raw/projects/penpot-ai/2026-10-14-lost-receipt-implementation.md
   - raw/projects/penpot-ai/2026-10-14-lost-receipt-report.json
@@ -97,9 +102,16 @@ tags: [architecture, testing]
 ---
 # module.build-next — виконувана архітектура
 
-У роботі 2026-10-14: lost receipt retry після peer edit/deletion, поки original draft відключена.
-План до коду — `raw/notes/2026-10-14-module-build-intervening-save.md`: stale draft має прийняти новий
-стан без resurrection/snapshot rewrite/зайвих recovery-пар. Без нової offline conflict policy.
+Перевірено 2026-10-14: retry після нових peer edits/deletion (`c3bfbf3`, wiki-план `c10ff9e`).
+Чиста копія: **547 основних тестів + 43 access / 3 persistence PG**, type/arch/docs — PASS.
+SAVE-PG6 / RECOVERY-PG8: після lost receipt/SIGKILL інший клієнт зберігає новий стан, стара draft
+без нових offline writes приймає його при reconnect. Retry підтверджує peer revision, не старий receipt.
+1k/cookie й 10k/raw: видалена peer фігура не повертається, snapshot counter 3 → 3, 0 нових recovery-пар.
+Пізніші edits/reload зберігають peer deletion; по 2 comment-index UPDATEs — не zero SQL.
+Negative control спіймав навмисний stale-field replay у двох cases; SAVE-AC7 відкидає superseded receipt.
+Докази: `raw/projects/penpot-ai/2026-10-14-intervening-save-implementation.md` і report/context/verification/
+development-attempts. Runtime/cache/app незмінні. Це ordered peer commit до reconnect, не concurrent
+same-field conflict policy чи browser/DB-host crash/SLO; відкриті рішення — [[waiting]].
 
 Перевірено 2026-10-14: document commit без доставленого receipt (`53a2984`, wiki-план `6bbf130`).
 Чиста копія: **546 основних тестів + 41 access / 3 persistence PG**, type/arch/docs — PASS.

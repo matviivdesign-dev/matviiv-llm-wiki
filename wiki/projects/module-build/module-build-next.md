@@ -5,6 +5,7 @@ created: 2026-10-11
 updated: 2026-10-14
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-10-14-intervening-save-implementation.md
   - raw/projects/penpot-ai/2026-10-14-lost-receipt-implementation.md
   - raw/projects/penpot-ai/2026-10-14-recovery-crash-implementation.md
   - raw/projects/penpot-ai/2026-10-14-post-checkpoint-save-implementation.md
@@ -74,6 +75,11 @@ tags: []
 «перенеси самостійно файли мої і продовжуй», «добре прдовжуй».
 
 ## Коротко
+
+Оновлення 2026-10-14: `c3bfbf3` — stale draft retry після lost receipt/SIGKILL приймає пізніші peer
+edits/deletion без snapshot replay/нових recovery-пар. 547 основних тестів + 46 PG, type/arch/docs — PASS.
+Returning draft без нових offline writes; не вибір conflict policy. Runtime/cache/app незмінні;
+[[module-build-executable-architecture]].
 
 Оновлення 2026-10-14: `53a2984` — commit переживає SIGKILL до доставки receipt; fresh-process read,
 retained-draft retry без snapshot rewrites/нових recovery-пар і пізніші edits/reload — PASS.

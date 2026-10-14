@@ -4,6 +4,7 @@ title: "Me"
 created: 2026-07-26
 updated: 2026-10-14
 sources:
+  - raw/projects/penpot-ai/2026-10-14-intervening-save-implementation.md
   - raw/notes/2026-10-14-module-build-intervening-save.md
   - raw/projects/penpot-ai/2026-10-14-lost-receipt-implementation.md
   - raw/notes/2026-10-14-module-build-lost-receipt.md
@@ -68,8 +69,9 @@ tags: []
 
 ## Зараз (2026-10-14)
 
-У роботі: повторне збереження після lost receipt, коли інший клієнт уже змінив/видалив фігури;
-[[module-build-executable-architecture]]. План до коду, без змін локального app чи conflict policy.
+Peer edits після lost receipt перевірено (`c3bfbf3`): 547 основних тестів + 46 PG, type/arch/docs.
+Stale draft без нових offline writes приймає новий стан; retry не повертає видалені фігури й не додає копій.
+[[module-build-executable-architecture]]. Runtime/cache/app незмінні, conflict policy ще відкрита.
 
 Lost receipt перевірено (`53a2984`): 546 основних тестів + 44 PG, type/arch/docs на чистій копії.
 Commit переживає SIGKILL до відповіді; retry не переписує snapshot і не додає recovery-пар.

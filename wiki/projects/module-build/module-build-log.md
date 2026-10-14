@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-10-14
 sources:
+  - raw/projects/penpot-ai/2026-10-14-intervening-save-implementation.md
   - raw/notes/2026-10-14-module-build-intervening-save.md
   - raw/projects/penpot-ai/2026-10-14-lost-receipt-implementation.md
   - raw/notes/2026-10-14-module-build-lost-receipt.md
@@ -112,6 +113,16 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-14] Stale retry зберігає нові peer edits і deletion
+
+`c3bfbf3`, план `c10ff9e`: чиста копія 547 основних тестів + 43 access / 3 persistence PG, type/arch/docs — PASS.
+1k/cookie й 10k/raw: після lost receipt/SIGKILL peer commit передує stale reconnect; retry підтверджує
+новий revision без resurrection/snapshot rewrite/нових пар. Пізніші edits і третій process reload перевірені.
+Snapshot counters 3 → 3, по 2 comment-index writes; negative control дав 2 очікувані failures, попередні 41 PASS.
+Runtime/cache/app незмінні, browser не повторювали; no new offline writes, не conflict policy чи SLO/RPO/RTO.
+Докази: `raw/projects/penpot-ai/2026-10-14-intervening-save-implementation.md` і report/context/verification/
+development-attempts; [[module-build-executable-architecture]]. Чужі edits збережені, без push/deploy/live DB.
 
 ## [2026-10-14] Lost receipt і нові peer edits — план до коду
 

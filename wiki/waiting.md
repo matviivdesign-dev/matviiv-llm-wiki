@@ -4,6 +4,7 @@ title: "Чекає на Богдана"
 created: 2026-10-12
 updated: 2026-10-14
 sources:
+  - raw/projects/penpot-ai/2026-10-14-intervening-save-implementation.md
   - raw/projects/penpot-ai/2026-10-14-lost-receipt-implementation.md
   - raw/projects/penpot-ai/2026-10-14-recovery-crash-implementation.md
   - raw/projects/penpot-ai/2026-10-14-post-checkpoint-save-implementation.md
@@ -46,6 +47,8 @@ ingest: що вирішено — закреслюється з датою й л
   Уточнення 2026-10-13: MB-RESTORE-002 (`b1a366c`) закрив stale Undo після reconnect, але не обрав цю policy.
   MB-RECOVERY-001 (`4aa3edb`) додав recovery copies перед merge; цей вибір досі не зроблено.
   MB-RESTORE-003 (`aa5a522`) упорядкував backup/restore щодо серверних записів; conflict policy не змінює.
+  `c3bfbf3` (2026-10-14) перевірив peer commit до stale retry без нових offline writes; concurrent
+  same-field edits/restore policy цим не обрані. 547 основних тестів + 46 PG не закривають це рішення.
 - 2026-10-13 — для production NFR визначити підтримувані розміри документів/кількість клієнтів,
   latency, доступність і допустиму втрату даних/час відновлення. Поки тільки вимірювання й correctness tests,
   без вигаданих SLO; [[module-build-executable-architecture]].

@@ -1700,3 +1700,9 @@ Failed receipts, пізніші edits і save-only Retry без нового mer
 «бери далі» у `raw/notes/2026-10-14-module-build-intervening-save.md`: lost receipt/SIGKILL, нові peer edit/deletion до stale draft reconnect, DB-matched retry без snapshot replay/зайвих пар.
 Оновлено [[module-build-executable-architecture]], [[module-build-log]], [[me]], [[index]]; [[waiting]]/decisions/themes переглянуто, нових продуктових чи міжпроєктних рішень немає.
 План до коду; лише owned PG/children, app/чужі edits збережено, без push/deploy/cache/conflict policy. Scoped пошук після результату.
+
+## [2026-10-14] ingest | module.build-next retry зберігає нові peer edits
+
+`raw/projects/penpot-ai/2026-10-14-intervening-save-implementation.md` і report/context/verification/development-attempts: `c3bfbf3`, план `c10ff9e`; 547 основних тестів + 46 PG, type/arch/docs — PASS.
+2 cases: peer commit після lost receipt/SIGKILL, до stale reconnect; новий revision без resurrection/snapshot rewrite/зайвих пар, пізніші edits/reload. Negative control спіймав 2 stale-field faults; no new offline writes, runtime/cache незмінні.
+Оновлено [[module-build-executable-architecture]], хаби/журнал, [[me]], [[waiting]], [[index]]; decisions/themes без нових рішень. Старі raw, app і чужі edits збережено; без push/deploy/live DB; scoped пошук matviiv-wiki.
