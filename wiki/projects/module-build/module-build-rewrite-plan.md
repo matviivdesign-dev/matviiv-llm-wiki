@@ -5,6 +5,7 @@ created: 2026-10-11
 updated: 2026-10-15
 status: active
 sources:
+  - raw/notes/2026-10-15-port-everything-100.md
   - raw/projects/penpot-ai/2026-10-15-tools-flake-library-placement.md
   - raw/projects/penpot-ai/2026-10-15-slides-zoom-lens-board-parity.md
   - raw/projects/penpot-ai/2026-10-15-pen3d-parity.md
@@ -352,6 +353,9 @@ Skia у WebAssembly). Penpot лишається лише імпортером ф
 - [ ] Старий module.build місяць лише на читання, потім вимкнути.
 
 ### Етап 7 — повна матриця Penpot (після переїзду)
+
+2026-10-15: звірку перенесено наперед, до етапу 6 — Богдан вирішив довести перенос до 100 % до переїзду
+([[2026-10-15-module-build-port-to-100]]); почато з клавіш, меню й панелей.
 
 - [ ] Матриця функцій з коду Penpot 2.18.3: 157 команд клавіатури, 54 пункти контекстного меню, 440 файлів
   інтерфейсу — колонки «є / ще ні / свідомо ні».

@@ -1771,3 +1771,7 @@ Failed receipts, пізніші edits і save-only Retry без нового mer
 ## [2026-10-15] query | Що з open source взяти, щоб збирати як Webflow або Framer
 
 Збережено [[2026-10-15-webflow-framer-builder]]: після Make — візуальні правки поверх коду з логікою Onlook (Apache-2.0); GrapesJS (BSD-3) лише для окремого не-React світу, Puck (MIT) — пізніше для секцій, Webstudio (AGPL) не вбудовувати. Оновлено [[waiting]], позначено зміну в [[2026-10-13-website-builder-for-module-build]], лінк із [[module-build-make]].
+
+## [2026-10-15] capture | module.build — перенос з Penpot до 100 % до переїзду
+
+Богдан: «нам потрібно заврешити перенос всього на 100%». Записано в `raw/notes/2026-10-15-port-everything-100.md`; рішення — [[2026-10-15-module-build-port-to-100]]: хвости й звірка з кодом Penpot зараз, етап 6 після. Закрито питання «що далі після етапу 4» у [[waiting]]; оновлено [[module-build]], [[module-build-rewrite-plan]], [[index]]. `me.md` перечитано, не змінено: рішення в межах того ж проекту.
