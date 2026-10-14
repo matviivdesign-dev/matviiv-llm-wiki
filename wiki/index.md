@@ -27,6 +27,7 @@ tags: []
 - [[2026-10-14-module-build-user-capacity]] — ціль 1000: визначити профілі й SLO, провести capacity-тести; готовність не підтверджена
 - [[2026-10-14-module-build-photo-performance]] — 10k фото / 60 FPS: можливість, веб-Figma та чи потрібен такий масштаб module
 - [[2026-10-13-website-builder-for-module-build]] — єдина система Sitemap, Website й агента як Aura: web-модель, GrapesJS, сценарії та пілот
+- [[2026-10-15-webflow-framer-builder]] — що з open source для збирання як Webflow / Framer: правки поверх Make з логікою Onlook, не GrapesJS
 - [[2026-10-12-module-build-overview]] — загальний огляд module.build: два етапи, стан етапів плану, продаж, сервер, що чекає
 - [[2026-10-13-progress-percent]] — скільки зроблено з плану переписування на 2026-10-13: ≈ 65–70 % до переїзду, ≈ 55 % з етапом 7
 - [[2026-10-13-raspberry-3d-for-module-build]] — малина raspberry.luruke.com: як зроблена, 5 речей, яких бракує Pen 3D, 3 шляхи до предметів, Meshy з фото
