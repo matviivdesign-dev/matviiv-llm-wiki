@@ -1712,3 +1712,9 @@ Failed receipts, пізніші edits і save-only Retry без нового mer
 Збережено [[2026-10-14-module-build-analysis]]: два застасунки, продуктовий трек (етапи 0–5 закриті, перерахунок ≈85–90 % до переїзду) і архітектурний (547 тестів + 46 PG без production/NFR).
 Блокери не в коді: 42 питання у [[waiting]], етап 6 не почато, обидва репо без remote і без робочих бекапів; запропоновано 5 кроків далі.
 Оновлено [[index]], хаб [[module-build]]; waiting/decisions/themes переглянуто, нових питань і міжпроєктних рішень нема. Пошук — для matviiv-wiki.
+
+## [2026-10-14] query | module.build — оцінка продукту
+
+Збережено [[2026-10-14-module-build-product-evaluation]]: feature completeness ~65 % план / 0 % матриця; UX pixel-parity не перевірено; performance 10k фото досліжено, не оптимізовано; collab core працює, production NFR відсутні; licensing MPL prep 0 %; етап 6 не стартував; дані без remote/бекапів.
+Унікальний диференціатор: AI-first (Claude typed tools). Топ-5 блокерів продуктових (не технічних) + 6 рекомендацій по пріоритету.
+Оновлено [[index]], хаб [[module-build]]; waiting/decisions/themes переглянуто, нових питань і міжпроєктних рішень нема. Пошук — для matviiv-wiki.

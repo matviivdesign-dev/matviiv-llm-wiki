@@ -246,6 +246,7 @@ retry; 356 тестів + 2 PostgreSQL-тести й ізольований brow
 Огляд проекту одним текстом — [[2026-10-12-module-build-overview]].
 Аналіз стану з наступними кроками — [[2026-10-14-module-build-analysis]] (2026-10-14): два треки, блокери не в коді,
 ризики, що запропоновано далі.
+Оцінка продукту (feature completeness, UX, performance, collab, licensing, GTM) — [[2026-10-14-module-build-product-evaluation]] (2026-10-14).
 Остання концепція — [[2026-10-13-website-builder-for-module-build]]: Sitemap, Website й агент як Aura в одній системі (пропозиція, 2026-10-13).
 Дослідження полотна — [[2026-10-14-module-build-photo-performance]]: 10k фото, веб-Figma й доцільність; спершу дослідити, реалізацію не почато.
 Останнє дослідження — [[2026-10-14-module-build-user-capacity]]: один сервер, початкова команда ~10, до 8 synthetic clients перевірено; production capacity не встановлена.
