@@ -1706,3 +1706,9 @@ Failed receipts, пізніші edits і save-only Retry без нового mer
 `raw/projects/penpot-ai/2026-10-14-intervening-save-implementation.md` і report/context/verification/development-attempts: `c3bfbf3`, план `c10ff9e`; 547 основних тестів + 46 PG, type/arch/docs — PASS.
 2 cases: peer commit після lost receipt/SIGKILL, до stale reconnect; новий revision без resurrection/snapshot rewrite/зайвих пар, пізніші edits/reload. Negative control спіймав 2 stale-field faults; no new offline writes, runtime/cache незмінні.
 Оновлено [[module-build-executable-architecture]], хаби/журнал, [[me]], [[waiting]], [[index]]; decisions/themes без нових рішень. Старі raw, app і чужі edits збережено; без push/deploy/live DB; scoped пошук matviiv-wiki.
+
+## [2026-10-14] query | module.build — аналіз проекту
+
+Збережено [[2026-10-14-module-build-analysis]]: два застасунки, продуктовий трек (етапи 0–5 закриті, перерахунок ≈85–90 % до переїзду) і архітектурний (547 тестів + 46 PG без production/NFR).
+Блокери не в коді: 42 питання у [[waiting]], етап 6 не почато, обидва репо без remote і без робочих бекапів; запропоновано 5 кроків далі.
+Оновлено [[index]], хаб [[module-build]]; waiting/decisions/themes переглянуто, нових питань і міжпроєктних рішень нема. Пошук — для matviiv-wiki.
