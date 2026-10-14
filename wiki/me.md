@@ -4,6 +4,7 @@ title: "Me"
 created: 2026-07-26
 updated: 2026-10-14
 sources:
+  - raw/notes/2026-10-14-module-build-pg-retry-cycles.md
   - raw/projects/penpot-ai/2026-10-14-live-retry-cycles-implementation.md
   - raw/notes/2026-10-14-module-build-live-retry-cycles.md
   - raw/projects/penpot-ai/2026-10-14-default-lifecycle-implementation.md
@@ -58,6 +59,9 @@ tags: []
 питання до wiki — [[questions]]; збережені відповіді — `answers/`.
 
 ## Зараз (2026-10-14)
+
+У роботі: repeated failure/retry на owned PostgreSQL, реальні sessions/store/checkpoint adapters;
+план перед кодом — [[module-build-executable-architecture]]. Production DB/cache не чіпаємо.
 
 Live-server failure/retry завершено (`b05c590`): 543 тести й 36 циклів на чистій копії,
 шість циклів на сервер без restart, чернетки/receipts/reload/anchor збережені, counts без накопичення.

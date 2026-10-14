@@ -5,6 +5,7 @@ created: 2026-10-13
 updated: 2026-10-14
 status: active
 sources:
+  - raw/notes/2026-10-14-module-build-pg-retry-cycles.md
   - raw/projects/penpot-ai/2026-10-14-live-retry-cycles-report.json
   - raw/projects/penpot-ai/2026-10-14-live-retry-cycles-context.json
   - raw/projects/penpot-ai/2026-10-14-live-retry-cycles-implementation.md
@@ -74,6 +75,11 @@ sources:
 tags: [architecture, testing]
 ---
 # module.build-next — виконувана архітектура
+
+У роботі 2026-10-14: repeated PostgreSQL failure/retry — план до коду,
+`raw/notes/2026-10-14-module-build-pg-retry-cycles.md`. Розширення existing access PG suite:
+1k/cookie та 10k/raw-token, по шість циклів на одному сервері з anchor; SQL rollback обох copies,
+denial/retained draft, verified DB receipt і fresh reload. Тільки owned disposable DB; результат ще не отримано.
 
 Перевірено 2026-10-14: repeated live-server failure/retry (`b05c590`, wiki-план `f1c6fdb`).
 Чиста копія: **543 тести**, type/arch/docs; **36 циклів / 6 children** на 1k/10k фігур.

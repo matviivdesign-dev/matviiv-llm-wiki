@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-10-14
 sources:
+  - raw/notes/2026-10-14-module-build-pg-retry-cycles.md
   - raw/projects/penpot-ai/2026-10-14-live-retry-cycles-implementation.md
   - raw/notes/2026-10-14-module-build-live-retry-cycles.md
   - raw/projects/penpot-ai/2026-10-14-default-lifecycle-implementation.md
@@ -103,6 +104,13 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-14] PostgreSQL repeated failure/retry — план до коду
+
+«Далі»: existing access PG suite, 1k/cookie й 10k/raw-token, по шість циклів без server restart;
+SQL rollback pair, retained draft/denial, receipt/DB hash, natural reload і live anchor.
+`raw/notes/2026-10-14-module-build-pg-retry-cycles.md`; [[module-build-executable-architecture]].
+Тільки disposable DB, без production cache/live data/старого module.build; результат ще не отримано.
 
 ## [2026-10-14] Live-server failure/retry — 36 циклів без restart між ними
 
