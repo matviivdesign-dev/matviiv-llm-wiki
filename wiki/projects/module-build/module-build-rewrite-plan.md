@@ -5,6 +5,7 @@ created: 2026-10-11
 updated: 2026-10-15
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-10-15-duplicate-file.md
   - raw/projects/penpot-ai/2026-10-15-sitemap-notes-spaces-server-fix.md
   - raw/projects/penpot-ai/2026-10-13-module-tests-animate-nodes-parity.md
   - raw/projects/penpot-ai/2026-10-13-group-frame-password-port.md
@@ -113,7 +114,7 @@ Skia у WebAssembly). Penpot лишається лише імпортером ф
   `docs/design-spec.md`; дашборд, ліва колонка з рейкою, права панель, капсули, згортання — один в один за
   специфікацією (Geist, токени, картки, іконки). Знахідка: `Canvas-3` — бренд-борд, не хром полотна; хром зібрано з
   макетів панелей. З макетів відкладено до своїх етапів: вкладка Deleted і шухляда бібліотек (немає кошика й
-  бібліотек), CONTEXT (етап 3), GUIDES/EXPORT, колір піксельної сітки, Globe/Comments, 3D/Nodes/Duplicate, сам чат у
+  бібліотек), CONTEXT (етап 3), GUIDES/EXPORT, колір піксельної сітки, Globe/Comments, 3D/Nodes/Duplicate (Duplicate file зроблено 2026-10-15, `067a7f9`), сам чат у
   вкладці Agent (намальований, не підключений). Світла тема — етап 5.
 - [ ] Дрібне: ~~лінійки відносно виділеної дошки~~ — зроблено 2026-10-13, ніч (`bcddb3a`: свої лінійки між панелями,
   відлік за правилом Penpot; рушієві `set_rulers_offsets` не знадобився); ~~зміна пароля~~ — зроблено 2026-10-13, ніч

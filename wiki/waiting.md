@@ -4,6 +4,7 @@ title: "Чекає на Богдана"
 created: 2026-10-12
 updated: 2026-10-15
 sources:
+  - raw/projects/penpot-ai/2026-10-15-duplicate-file.md
   - raw/notes/2026-10-14-module-build-1000-concurrent-users.md
   - raw/projects/penpot-ai/2026-10-14-intervening-save-implementation.md
   - raw/projects/penpot-ai/2026-10-14-lost-receipt-implementation.md
@@ -163,6 +164,8 @@ ingest: що вирішено — закреслюється з датою й л
 - 2026-10-15 — Sitemap: подивитись на своїй машині нотатку (N або кнопка на рейці, клік на полотні, автор унизу) і
   кілька мап (лінія «+» під останньою → «Sitemap 2», її бриф у Design, Delete sitemap у меню смуги, ⌘Z). Не
   перевірено у браузері Богдана.
+- 2026-10-15 — Duplicate file: спробувати з меню застосунків, головного меню й картки дашборду (`067a7f9`); копія
+  без коментарів оригіналу — як у Penpot; лишати так?
 
 ## module.build — старий, на Penpot (`~/module.build`)
 
