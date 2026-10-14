@@ -5,6 +5,11 @@ created: 2026-10-13
 updated: 2026-10-14
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-10-14-recovery-crash-implementation.md
+  - raw/projects/penpot-ai/2026-10-14-recovery-crash-report.json
+  - raw/projects/penpot-ai/2026-10-14-recovery-crash-context.json
+  - raw/projects/penpot-ai/2026-10-14-recovery-crash-verification.md
+  - raw/projects/penpot-ai/2026-10-14-recovery-crash-development-attempts.json
   - raw/notes/2026-10-14-module-build-recovery-crash.md
   - raw/projects/penpot-ai/2026-10-14-post-checkpoint-save-implementation.md
   - raw/projects/penpot-ai/2026-10-14-post-checkpoint-save-report.json
@@ -84,9 +89,16 @@ tags: [architecture, testing]
 ---
 # module.build-next — виконувана архітектура
 
-У роботі 2026-10-14: SIGKILL між recovery commit і document commit; план до коду —
-`raw/notes/2026-10-14-module-build-recovery-crash.md`. Два cut points, новий процес без draft replay,
-History restore або retained-draft reconnect; лише owned PG/child processes. Локальний app не чіпаємо.
+Перевірено 2026-10-14: SIGKILL між recovery commit і document commit (`f5e08f1`, wiki-план `3ede151`).
+Чиста копія: **545 основних тестів + 39 access / 3 persistence PG**, type/arch/docs — PASS.
+RECOVERY-PG6 / SAVE-PG4: 4 cases, два cut points — до apply і всередині unfinished save transaction.
+Recovery-пари цілі, document transaction відкочується; новий процес читає last commit без auto replay.
+1k/cookie відновлює через History, 10k/raw — через ту саму draft; receipt/DB і третій процес reload збігаються.
+Draft reconnect додає ще одну пару, History — ні. Негативний SIGTERM-контроль дав 4 очікувані failures.
+Докази: `raw/projects/penpot-ai/2026-10-14-recovery-crash-implementation.md`, report/context/verification/
+development-attempts. Runtime/cache незмінні; локальний app працює. Browser не повторювали.
+Це crash collaboration process при живій PostgreSQL, не DB/host/disk loss, не всі crash windows чи RPO/RTO.
+Далі запропоновано commit-before-receipt crash; ще не перевірено. NFR/budget/conflicts — [[waiting]].
 
 Перевірено 2026-10-14: save failure після успішної recovery-пари (`af22c76`, wiki-план `690866b`).
 Чиста копія: **544 основні тести + 35 access / 3 persistence PG**, type/arch/docs — PASS.
@@ -96,8 +108,8 @@ merge/pair; receipt збігається з DB, no-op metadata й fresh reload �
 SAVE-AC5: recovery notice не означає «saved» і не знімає failed status; Retry чекає свіжого receipt.
 Докази: `raw/projects/penpot-ai/2026-10-14-post-checkpoint-save-implementation.md` та report/context/
 verification/development-attempts. Негативний контроль дав 2 очікувані failures; runtime/cache незмінні.
-Browser не повторювали. Наступна пропозиція — process crash між checkpoint commit і document save:
-цей проміжок ще не перевірений аварійним restart. NFR/budget/conflicts — [[waiting]].
+Browser не повторювали. Запропонований тоді process crash перевірено у двох контрольованих точках
+наступним зрізом `f5e08f1` вище; не всі crash windows. NFR/budget/conflicts — [[waiting]].
 
 Перевірено 2026-10-14: repeated PostgreSQL failure/retry (`7d242d0`, wiki-план `a5664e7`).
 Чиста копія: **543 основні тести + 33 access / 3 persistence PG**, type/arch/docs — PASS.
@@ -108,7 +120,7 @@ RECOVERY-PG4: 1k/cookie та 10k/raw-token, **12 циклів** на одном�
 і development-attempts. Runtime/cache незмінні; failures стенда збережено, browser не повторювали.
 Це bounded correctness на owned PG, не soak/SLO чи checkpoint-to-document crash drill.
 Запропонований тоді save failure після recovery-пари перевірено наступним зрізом `af22c76` вище.
-Це не закриває checkpoint-to-document crash gap. NFR/budget/conflicts — [[waiting]].
+Цей історичний зріз не перевіряв crash; дві точки додано `f5e08f1` вище. NFR/budget/conflicts — [[waiting]].
 
 Перевірено 2026-10-14: repeated live-server failure/retry (`b05c590`, wiki-план `f1c6fdb`).
 Чиста копія: **543 тести**, type/arch/docs; **36 циклів / 6 children** на 1k/10k фігур.

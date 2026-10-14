@@ -1670,3 +1670,9 @@ Failed receipts, пізніші edits і save-only Retry без нового mer
 Підтверджений запит у `raw/notes/2026-10-14-module-build-recovery-crash.md`: два SIGKILL cut points, owned PG, новий процес і явне відновлення без auto replay.
 Оновлено [[module-build-executable-architecture]], [[module-build-log]], [[me]], [[index]]; [[waiting]]/decisions/themes переглянуто, нових продуктових чи міжпроєктних рішень немає.
 Локальний app/DB та чужі edits не чіпаємо; без push/deploy/cache. План і результат окремо, scoped пошук після результату.
+
+## [2026-10-14] ingest | module.build-next recovery після SIGKILL
+
+`raw/projects/penpot-ai/2026-10-14-recovery-crash-implementation.md` і report/context/verification/development-attempts: `f5e08f1`, план `3ede151`; 545 основних тестів + 42 PG, type/arch/docs — PASS.
+4 process crash cases: цілі recovery-пари, last commit без auto replay, явний History/draft recovery, DB receipt і новий процес reload. Runtime/cache незмінні; не DB/host/disk crash. Далі запропоновано commit-before-receipt crash.
+Оновлено [[module-build-executable-architecture]], хаби/журнал, [[me]], [[waiting]], [[index]]; decisions/themes переглянуто, нових рішень немає. Raw/чужі edits та локальний app збережено; без push/deploy/live DB; scoped пошук matviiv-wiki.

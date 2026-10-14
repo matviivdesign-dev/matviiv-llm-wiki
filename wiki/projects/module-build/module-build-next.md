@@ -5,6 +5,7 @@ created: 2026-10-11
 updated: 2026-10-14
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-10-14-recovery-crash-implementation.md
   - raw/projects/penpot-ai/2026-10-14-post-checkpoint-save-implementation.md
   - raw/projects/penpot-ai/2026-10-14-pg-retry-cycles-implementation.md
   - raw/projects/penpot-ai/2026-10-14-live-retry-cycles-implementation.md
@@ -73,10 +74,16 @@ tags: []
 
 ## Коротко
 
+Оновлення 2026-10-14: `f5e08f1` — 4 SIGKILL cases між recovery/document commits; копії цілі,
+unfinished save відкочується. Fresh process читає last commit без auto replay; History/draft recovery,
+DB receipt і наступний process reload — PASS. Чиста копія: 545 основних тестів + 42 PG, type/arch/docs.
+Runtime/cache незмінні, локальний app працює; [[module-build-executable-architecture]]. Не DB/host/disk crash.
+Далі запропоновано crash після commit до receipt; не перевірено цим зрізом.
+
 Оновлення 2026-10-14: `af22c76` — save failure після committed recovery-пари. На 1k/cookie та 10k/raw
 failed receipt не втрачає draft; Retry зберігає пізніші edits без повторного merge/нової пари.
 Чиста копія: 544 основні тести + 38 PG, type/arch/docs. Runtime/cache незмінні, browser не повторювали;
-[[module-build-executable-architecture]]. Далі запропоновано process crash між checkpoint і document save.
+[[module-build-executable-architecture]]. Запропоновані тоді process crash cases завершено `f5e08f1` вище.
 
 Оновлення 2026-10-14: `7d242d0` — repeated recovery на owned PostgreSQL: 12 циклів, rollback обох copies,
 4 denied retries, retained draft, DB receipt/reload і live anchor — PASS. Чиста копія: 543 основні тести

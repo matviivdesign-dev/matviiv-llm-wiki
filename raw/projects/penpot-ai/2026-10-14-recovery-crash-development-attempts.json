@@ -1,0 +1,263 @@
+{
+  "date": "2026-10-14",
+  "baseRevision": "af22c767a85964da22bd7d7d9bfde48db12f87c7",
+  "finalRevision": "f5e08f1b339b24848f67f3c42b60e45fca9fc61f",
+  "red": {
+    "exitCode": 1,
+    "change": "Deliberate SIGTERM instead of required SIGKILL; assertions unchanged",
+    "expectedFailures": 4,
+    "existingPassed": 35,
+    "reports": [
+      {
+        "nodes": 1000,
+        "cut": "before-apply",
+        "route": "history",
+        "transport": "cookie",
+        "fixtureSha256": "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+        "status": "failed",
+        "stage": "SIGKILL",
+        "error": "expected { code: null, signal: 'SIGTERM' } to deeply equal { code: null, signal: 'SIGKILL' }",
+        "pids": [
+          12831
+        ],
+        "crashSignal": "SIGTERM",
+        "pendingRequestId": "d661fd15-75ef-4a48-87e2-017a5a5d7d55",
+        "uncommittedBackend": 0,
+        "pairIds": [
+          "457cf53c-1397-4dcc-84be-96778cd2f90b",
+          "67192690-9e6b-440f-ae07-65f698514174"
+        ],
+        "pairsAfterRecovery": 0,
+        "beforeDigest": "fab98cae1c3da969de04edb78bcddccd402b97675620b85f49bce76059f43a24",
+        "preparedDigest": "f16e17f1bb2fd761cbe46a5a5e7aea4bbc828423f217f6bbca5544cb8655c768",
+        "savedDigest": "",
+        "receiptRevision": "",
+        "storedRevision": "",
+        "noAutoReplay": false,
+        "dbStayedAlive": false
+      },
+      {
+        "nodes": 1000,
+        "cut": "during-save",
+        "route": "history",
+        "transport": "cookie",
+        "fixtureSha256": "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+        "status": "failed",
+        "stage": "SIGKILL",
+        "error": "expected { code: null, signal: 'SIGTERM' } to deeply equal { code: null, signal: 'SIGKILL' }",
+        "pids": [
+          12900
+        ],
+        "crashSignal": "SIGTERM",
+        "pendingRequestId": "02aa53d0-f112-4aa7-a1d6-e8ad91c7213e",
+        "uncommittedBackend": 96,
+        "pairIds": [
+          "0f51f22e-a05f-4d49-bd28-139cd1995ce7",
+          "669c444b-bd38-4f9f-b2fd-1f565e722bf0"
+        ],
+        "pairsAfterRecovery": 0,
+        "beforeDigest": "fab98cae1c3da969de04edb78bcddccd402b97675620b85f49bce76059f43a24",
+        "preparedDigest": "f16e17f1bb2fd761cbe46a5a5e7aea4bbc828423f217f6bbca5544cb8655c768",
+        "savedDigest": "",
+        "receiptRevision": "",
+        "storedRevision": "",
+        "noAutoReplay": false,
+        "dbStayedAlive": false
+      },
+      {
+        "nodes": 10000,
+        "cut": "before-apply",
+        "route": "draft",
+        "transport": "raw",
+        "fixtureSha256": "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+        "status": "failed",
+        "stage": "SIGKILL",
+        "error": "expected { code: null, signal: 'SIGTERM' } to deeply equal { code: null, signal: 'SIGKILL' }",
+        "pids": [
+          13018
+        ],
+        "crashSignal": "SIGTERM",
+        "pendingRequestId": "9b6f5056-9f90-40a7-ab59-a2dd4b8c1ed6",
+        "uncommittedBackend": 0,
+        "pairIds": [
+          "399025bd-ad00-43ad-934b-d604b801d1ce",
+          "92f1d24c-c2b6-4d00-9096-3a7cae6e9d82"
+        ],
+        "pairsAfterRecovery": 0,
+        "beforeDigest": "8dedad29df1180ff1b9740d5961764d51b377c14fbb8654d796db006e538ccfb",
+        "preparedDigest": "3141d058063285700ffa93fb9cffce02f3c28cb15d87aa3fa005b78180ec6172",
+        "savedDigest": "",
+        "receiptRevision": "",
+        "storedRevision": "",
+        "noAutoReplay": false,
+        "dbStayedAlive": false
+      },
+      {
+        "nodes": 10000,
+        "cut": "during-save",
+        "route": "draft",
+        "transport": "raw",
+        "fixtureSha256": "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+        "status": "failed",
+        "stage": "SIGKILL",
+        "error": "expected { code: null, signal: 'SIGTERM' } to deeply equal { code: null, signal: 'SIGKILL' }",
+        "pids": [
+          13106
+        ],
+        "crashSignal": "SIGTERM",
+        "pendingRequestId": "4623e3f1-2bde-4565-8d75-f67349fa67b3",
+        "uncommittedBackend": 101,
+        "pairIds": [
+          "0253dd65-7146-487e-85c4-845490d8ae0d",
+          "aa2a2f7c-cf1c-4c51-be1d-8b927364bec0"
+        ],
+        "pairsAfterRecovery": 0,
+        "beforeDigest": "8dedad29df1180ff1b9740d5961764d51b377c14fbb8654d796db006e538ccfb",
+        "preparedDigest": "3141d058063285700ffa93fb9cffce02f3c28cb15d87aa3fa005b78180ec6172",
+        "savedDigest": "",
+        "receiptRevision": "",
+        "storedRevision": "",
+        "noAutoReplay": false,
+        "dbStayedAlive": false
+      }
+    ],
+    "outputTail": " failure is 202 and retry never repeats restore 285ms\n   ✓ RESTORE-ORDER-PG4 a queued HTTP request rechecks access before creating its backup 419ms\n\n⎯⎯⎯⎯⎯⎯⎯ Failed Tests 4 ⎯⎯⎯⎯⎯⎯⎯\n\n FAIL  packages/server/test/access.postgres.test.ts > RECOVERY-PG6 SAVE-PG4 1000/before-apply: SIGKILL preserves committed copies and explicit recovery survives another process\n FAIL  packages/server/test/access.postgres.test.ts > RECOVERY-PG6 SAVE-PG4 1000/during-save: SIGKILL preserves committed copies and explicit recovery survives another process\n FAIL  packages/server/test/access.postgres.test.ts > RECOVERY-PG6 SAVE-PG4 10000/before-apply: SIGKILL preserves committed copies and explicit recovery survives another process\n FAIL  packages/server/test/access.postgres.test.ts > RECOVERY-PG6 SAVE-PG4 10000/during-save: SIGKILL preserves committed copies and explicit recovery survives another process\nAssertionError: expected { code: null, signal: 'SIGTERM' } to deeply equal { code: null, signal: 'SIGKILL' }\n\n- Expected\n+ Received\n\n  {\n    \"code\": null,\n-   \"signal\": \"SIGKILL\",\n+   \"signal\": \"SIGTERM\",\n  }\n\n ❯ recoveryProcessCrash packages/server/test/access.postgres.test.ts:829:19\n    827|     report.stage = \"SIGKILL\";\n    828|     const death = await first.kill(); report.crashSignal = death.signa…\n    829|     expect(death).toEqual({ code: null, signal: \"SIGKILL\" });\n       |                   ^\n    830|     await eventually(() => { expect(c.socket.status).toBe(\"disconnecte…\n    831|     c.provider.detach(); c.socket.disconnect(); peer.provider.detach()…\n\n⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/4]⎯\n\n\n Test Files  1 failed (1)\n      Tests  4 failed | 35 passed (39)\n   Start at  15:31:11\n   Duration  49.88s (tests 98%, import 1%, transform 1%)\n\nRemoved the disposable test container and its test-data volume.\n",
+    "interpretation": "Negative control validates actual termination signal, not a discovered runtime defect or graceful-shutdown proof"
+  },
+  "green": {
+    "exitCode": 0,
+    "change": "SIGKILL via exact owned ChildProcess; bounded deadline cleanup",
+    "tests": 39,
+    "reports": [
+      {
+        "nodes": 1000,
+        "cut": "before-apply",
+        "route": "history",
+        "transport": "cookie",
+        "fixtureSha256": "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+        "status": "passed",
+        "stage": "third process reload",
+        "pids": [
+          15274,
+          15342,
+          15401
+        ],
+        "crashSignal": "SIGKILL",
+        "pendingRequestId": "165e41a3-9569-456b-b4f6-5da78de078df",
+        "uncommittedBackend": 0,
+        "pairIds": [
+          "aa256215-dcd1-412b-896b-20c065847bdf",
+          "da70f96b-8bed-40be-9fad-d85d0c22b46d"
+        ],
+        "pairsAfterRecovery": 1,
+        "beforeDigest": "fab98cae1c3da969de04edb78bcddccd402b97675620b85f49bce76059f43a24",
+        "preparedDigest": "f16e17f1bb2fd761cbe46a5a5e7aea4bbc828423f217f6bbca5544cb8655c768",
+        "savedDigest": "f16e17f1bb2fd761cbe46a5a5e7aea4bbc828423f217f6bbca5544cb8655c768",
+        "receiptRevision": "ce87049bb3a457f0aa2f39665babd188761fcfe2c38903e31e8fb40b535a8633",
+        "storedRevision": "ce87049bb3a457f0aa2f39665babd188761fcfe2c38903e31e8fb40b535a8633",
+        "noAutoReplay": true,
+        "dbStayedAlive": true
+      },
+      {
+        "nodes": 1000,
+        "cut": "during-save",
+        "route": "history",
+        "transport": "cookie",
+        "fixtureSha256": "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+        "status": "passed",
+        "stage": "third process reload",
+        "pids": [
+          15460,
+          15578,
+          15679
+        ],
+        "crashSignal": "SIGKILL",
+        "pendingRequestId": "370ce62b-e03a-483c-9870-c56ae6d3769a",
+        "uncommittedBackend": 99,
+        "pairIds": [
+          "c3364707-14a2-4783-a89b-874f12ebd72e",
+          "f26f1073-d658-4809-aab8-8b1298e524d4"
+        ],
+        "pairsAfterRecovery": 1,
+        "beforeDigest": "fab98cae1c3da969de04edb78bcddccd402b97675620b85f49bce76059f43a24",
+        "preparedDigest": "f16e17f1bb2fd761cbe46a5a5e7aea4bbc828423f217f6bbca5544cb8655c768",
+        "savedDigest": "f16e17f1bb2fd761cbe46a5a5e7aea4bbc828423f217f6bbca5544cb8655c768",
+        "receiptRevision": "bc799bdd9a353025bc74ed6abdd01bc9b705c9a9debbb9f3917ebab6bb4486a7",
+        "storedRevision": "bc799bdd9a353025bc74ed6abdd01bc9b705c9a9debbb9f3917ebab6bb4486a7",
+        "noAutoReplay": true,
+        "dbStayedAlive": true
+      },
+      {
+        "nodes": 10000,
+        "cut": "before-apply",
+        "route": "draft",
+        "transport": "raw",
+        "fixtureSha256": "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+        "status": "passed",
+        "stage": "third process reload",
+        "pids": [
+          15752,
+          15856,
+          15936
+        ],
+        "crashSignal": "SIGKILL",
+        "pendingRequestId": "39ccd094-8af6-4f36-b6b8-24c81d0a5bb2",
+        "uncommittedBackend": 0,
+        "pairIds": [
+          "6c5194c7-2ecf-4d9e-9870-1e765949adcc",
+          "df5e1513-4fd0-4a7d-af70-3ae041673e7d"
+        ],
+        "pairsAfterRecovery": 2,
+        "beforeDigest": "8dedad29df1180ff1b9740d5961764d51b377c14fbb8654d796db006e538ccfb",
+        "preparedDigest": "3141d058063285700ffa93fb9cffce02f3c28cb15d87aa3fa005b78180ec6172",
+        "savedDigest": "3141d058063285700ffa93fb9cffce02f3c28cb15d87aa3fa005b78180ec6172",
+        "receiptRevision": "7dbb998d72d6d5832d7de680d869032ae2fda912ba01f932ce02666f2407f119",
+        "storedRevision": "7dbb998d72d6d5832d7de680d869032ae2fda912ba01f932ce02666f2407f119",
+        "noAutoReplay": true,
+        "dbStayedAlive": true
+      },
+      {
+        "nodes": 10000,
+        "cut": "during-save",
+        "route": "draft",
+        "transport": "raw",
+        "fixtureSha256": "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+        "status": "passed",
+        "stage": "third process reload",
+        "pids": [
+          16004,
+          16135,
+          16212
+        ],
+        "crashSignal": "SIGKILL",
+        "pendingRequestId": "baee74db-7e3a-4bb7-bf3e-c660fba5dfc4",
+        "uncommittedBackend": 111,
+        "pairIds": [
+          "b655989f-02ab-48da-b339-89e75bc9e55b",
+          "b8469ce4-5048-4c3e-84c5-a026d8845d7f"
+        ],
+        "pairsAfterRecovery": 2,
+        "beforeDigest": "8dedad29df1180ff1b9740d5961764d51b377c14fbb8654d796db006e538ccfb",
+        "preparedDigest": "3141d058063285700ffa93fb9cffce02f3c28cb15d87aa3fa005b78180ec6172",
+        "savedDigest": "3141d058063285700ffa93fb9cffce02f3c28cb15d87aa3fa005b78180ec6172",
+        "receiptRevision": "d5d57b84743c859f7095982636d8beb95de26c54b4553e6cd714279120189fc0",
+        "storedRevision": "d5d57b84743c859f7095982636d8beb95de26c54b4553e6cd714279120189fc0",
+        "noAutoReplay": true,
+        "dbStayedAlive": true
+      }
+    ],
+    "outputTail": "Message (/Users/bogdanmatviiv/module.build-next/packages/server/src/collaboration.ts:43:13)\n    at Connection.processMessages (file:///Users/bogdanmatviiv/module.build-next/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:457:5)\n    at file:///Users/bogdanmatviiv/module.build-next/node_modules/@hocuspocus/server/dist/hocuspocus-server.esm.js:1056:4\n\n ✓ packages/server/test/access.postgres.test.ts (39 tests) 60342ms\n   ✓ ACTIVE-AC4 idle membership loss detaches only that document from a multiplexed socket 2272ms\n   ✓ RECOVERY-PG4 1000/cookie: repeated SQL failure, denied retry, receipt and reload on one server 4383ms\n   ✓ RECOVERY-PG4 10000/raw: repeated SQL failure, denied retry, receipt and reload on one server 23530ms\n   ✓ RECOVERY-PG5 SAVE-PG3 1000/cookie: committed checkpoint is not a save receipt; retry keeps later edits without another pair 930ms\n   ✓ RECOVERY-PG5 SAVE-PG3 10000/raw: committed checkpoint is not a save receipt; retry keeps later edits without another pair 3953ms\n   ✓ RECOVERY-PG6 SAVE-PG4 1000/before-apply: SIGKILL preserves committed copies and explicit recovery survives another process 3221ms\n   ✓ RECOVERY-PG6 SAVE-PG4 1000/during-save: SIGKILL preserves committed copies and explicit recovery survives another process 3119ms\n   ✓ RECOVERY-PG6 SAVE-PG4 10000/before-apply: SIGKILL preserves committed copies and explicit recovery survives another process 6521ms\n   ✓ RECOVERY-PG6 SAVE-PG4 10000/during-save: SIGKILL preserves committed copies and explicit recovery survives another process 6606ms\n   ✓ RESTORE-ORDER-PG2 session loss during backup prevents HTTP apply 328ms\n   ✓ RESTORE-ORDER-PG2 membership loss during backup prevents HTTP apply 411ms\n   ✓ RESTORE-ORDER-PG4 a queued HTTP request rechecks access before creating its backup 433ms\n\n Test Files  1 passed (1)\n      Tests  39 passed (39)\n   Start at  15:32:46\n   Duration  61.45s (tests 98%, import 1%, transform 1%)\n\nRemoved the disposable test container and its test-data volume.\n"
+  },
+  "developmentChecks": {
+    "exitCode": 0,
+    "output": "\n> module.build-next@0.0.0 test\n> vitest run\n\n\n RUN  v5.0.3 /Users/bogdanmatviiv/module.build-next\n\n\n Test Files  61 passed (61)\n      Tests  545 passed (545)\n   Start at  15:34:07\n   Duration  22.30s (tests 87%, import 9%, transform 4%)\n\n\n> module.build-next@0.0.0 typecheck\n> npm run typecheck --workspaces --if-present && tsc -p tsconfig.spikes.json && tsc -p tsconfig.architecture.json\n\n\n> @module-build/app@0.0.0 typecheck\n> tsc -p .\n\n\n> @module-build/application@0.0.0 typecheck\n> tsc -p .\n\n\n> @module-build/bridge@0.0.0 typecheck\n> tsc -p .\n\n\n> @module-build/canvas@0.0.0 typecheck\n> tsc -p .\n\n\n> @module-build/model@0.0.0 typecheck\n> tsc -p .\n\n\n> @module-build/schema@0.0.0 typecheck\n> tsc -p .\n\n\n> @module-build/server@0.0.0 typecheck\n> tsc -p .\n\n\n> module.build-next@0.0.0 arch:check\n> node scripts/architecture.ts check\n\nArchitecture OK: 193 modules, 719 local edges, 2 exact exceptions, 16 feature(s).\n\n> module.build-next@0.0.0 arch:docs\n> node scripts/architecture.ts docs --check\n\nGenerated architecture docs are current.\n"
+  },
+  "cleanRun": {
+    "exitCode": 0,
+    "newCases": 4,
+    "accessTests": 39,
+    "persistenceTests": 3,
+    "verificationFile": "raw/projects/penpot-ai/2026-10-14-recovery-crash-verification.md"
+  },
+  "note": "No production implementation changed. First failure evidence preserved; reports contain synthetic IDs only."
+}

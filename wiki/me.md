@@ -4,6 +4,7 @@ title: "Me"
 created: 2026-07-26
 updated: 2026-10-14
 sources:
+  - raw/projects/penpot-ai/2026-10-14-recovery-crash-implementation.md
   - raw/notes/2026-10-14-module-build-recovery-crash.md
   - raw/projects/penpot-ai/2026-10-14-post-checkpoint-save-implementation.md
   - raw/notes/2026-10-14-module-build-post-checkpoint-save.md
@@ -64,12 +65,14 @@ tags: []
 
 ## Зараз (2026-10-14)
 
-У роботі: process crash між recovery/document commits; план перед кодом у
-[[module-build-executable-architecture]]. SIGKILL тільки власному test child, локальний app лишається запущеним.
+Process crash перевірено (`f5e08f1`): 4 SIGKILL cases, 545 основних тестів + 42 PG, type/arch/docs.
+Recovery-копії цілі, last commit без auto replay; History/draft recovery і новий процес reload пройшли.
+[[module-build-executable-architecture]]. Не DB/host crash; далі запропоновано падіння після commit до receipt.
+Локальний app лишається запущеним, runtime/cache незмінні.
 
 Save failure після checkpoint перевірено (`af22c76`): 544 основні тести + 38 PG, type/arch/docs.
 Failed receipt чесний; Retry зберігає пізніші edits без повторного merge/pair. Runtime/cache незмінні.
-[[module-build-executable-architecture]]. Далі запропоновано process crash між checkpoint і document save.
+[[module-build-executable-architecture]]. Запропоновані process crash cases завершено `f5e08f1` вище.
 
 Repeated failure/retry на owned PostgreSQL завершено (`7d242d0`): 543 основні тести + 36 PG,
 12 циклів із цілими recovery-парами, збереженою чернеткою, DB receipts/reload й активним anchor.

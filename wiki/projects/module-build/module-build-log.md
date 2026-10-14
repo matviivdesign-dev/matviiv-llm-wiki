@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-10-14
 sources:
+  - raw/projects/penpot-ai/2026-10-14-recovery-crash-implementation.md
   - raw/notes/2026-10-14-module-build-recovery-crash.md
   - raw/projects/penpot-ai/2026-10-14-post-checkpoint-save-implementation.md
   - raw/notes/2026-10-14-module-build-post-checkpoint-save.md
@@ -108,6 +109,16 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-14] Recovery витримує SIGKILL до document commit
+
+`f5e08f1`, план `3ede151`: чиста копія 545 основних тестів + 39 access / 3 persistence PG, type/arch/docs — PASS.
+4 cases: before-apply і during-save; 1k/cookie/History та 10k/raw/draft. Committed pair збережена,
+unfinished transaction rollback, fresh process last commit без auto replay; recovery receipt/DB і третій process reload.
+Draft reconnect додає другу пару; History лишає одну. SIGTERM negative control: 4 failures, попередні 35 PASS.
+Runtime/cache незмінні, app/API не перезапускали; browser не повторювали. Не DB/host/disk crash чи RPO/RTO.
+Докази: `raw/projects/penpot-ai/2026-10-14-recovery-crash-implementation.md` і report/context/verification/
+development-attempts; [[module-build-executable-architecture]]. Далі запропоновано commit-before-receipt crash.
 
 ## [2026-10-14] Process crash між checkpoint і save — план до коду
 

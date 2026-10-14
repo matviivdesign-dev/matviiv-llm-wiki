@@ -4,6 +4,7 @@ title: "Чекає на Богдана"
 created: 2026-10-12
 updated: 2026-10-14
 sources:
+  - raw/projects/penpot-ai/2026-10-14-recovery-crash-implementation.md
   - raw/projects/penpot-ai/2026-10-14-post-checkpoint-save-implementation.md
   - raw/projects/penpot-ai/2026-10-14-pg-retry-cycles-implementation.md
   - raw/projects/penpot-ai/2026-10-14-live-retry-cycles-implementation.md
@@ -72,7 +73,9 @@ ingest: що вирішено — закреслюється з датою й л
   Owned-PG `7d242d0`: 12 repeated failure/retry циклів із rollback pair, DB receipts/reload й живим anchor;
   543 основні тести + 36 PG. Це correctness, не latency/soak або вибір workload/NFR/budget; питання відкрите.
   Post-checkpoint `af22c76`: failed save і save-only Retry з пізнішими edits перевірені; 544 основні + 38 PG.
-  Process crash між commits не перевірено; NFR/budget/conflict policy не обрані, питання лишаються відкритими.
+  Оновлення 2026-10-14, `f5e08f1`: 4 SIGKILL cases до document commit пройшли; 545 основних тестів + 42 PG.
+  Дві контрольовані process cuts при живій DB не доводять DB/host/disk recovery чи всі crash windows.
+  NFR/RPO/RTO/budget/conflict policy не обрані, питання лишаються відкритими.
   Уточнення 2026-10-14: [[2026-10-14-module-build-photo-performance]] — Богдан просить спершу дослідити
   доцільність масштабу pen.dev; 10k фото / 60 FPS не прийняті як вимога чи дозвіл на реалізацію.
 - 2026-10-13 — Паралельні сесії ([[parallel-claude-sessions]]): архітектурна й продуктова сесії працюють в одному
