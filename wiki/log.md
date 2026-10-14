@@ -1652,3 +1652,9 @@ Counts повернулись до baseline, старий all-object failure н�
 `raw/projects/penpot-ai/2026-10-14-pg-retry-cycles-implementation.md` і report/context/verification/development-attempts: `7d242d0`, план `a5664e7`; 543 основні тести + 36 PG, type/arch/docs — PASS.
 12 циклів: SQL rollback pair, retained draft/access, DB receipts/reload й anchor без disconnect. Runtime/cache незмінні; далі запропоновано save failure після успішного checkpoint. Failures стенда збережено.
 Оновлено [[module-build-executable-architecture]], хаби/журнал, [[me]], [[waiting]], [[index]]; нових міжпроєктних decisions/themes немає. Старі raw/чужі edits збережено, без push/deploy/live DB; scoped пошук matviiv-wiki.
+
+## [2026-10-14] capture | module.build-next save failure після checkpoint перед кодом
+
+«Наступне» у `raw/notes/2026-10-14-module-build-post-checkpoint-save.md`: owned PG, успішна recovery-пара, failed document save і безпечний save-only Retry з пізнішими edits.
+Оновлено [[module-build-executable-architecture]], [[module-build-log]], [[me]], [[index]]; [[waiting]]/decisions/themes переглянуто, нових продуктових чи міжпроєктних рішень немає.
+Без production cache/push/deploy/live DB/старого module.build; чужі edits зберігаємо, scoped пошук оновимо з результатом.

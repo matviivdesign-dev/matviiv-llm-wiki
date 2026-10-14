@@ -5,6 +5,7 @@ created: 2026-10-13
 updated: 2026-10-14
 status: active
 sources:
+  - raw/notes/2026-10-14-module-build-post-checkpoint-save.md
   - raw/projects/penpot-ai/2026-10-14-pg-retry-cycles-implementation.md
   - raw/projects/penpot-ai/2026-10-14-pg-retry-cycles-report.json
   - raw/projects/penpot-ai/2026-10-14-pg-retry-cycles-context.json
@@ -78,6 +79,11 @@ sources:
 tags: [architecture, testing]
 ---
 # module.build-next — виконувана архітектура
+
+У роботі 2026-10-14: document-save failure після успішної recovery-пари; план до коду —
+`raw/notes/2026-10-14-module-build-post-checkpoint-save.md`. Owned PostgreSQL, failed receipt,
+збережені пізніші edits, save-only Retry без повторного merge/pair, DB hash і fresh reload.
+Окремо SaveState regression; runtime змін наперед не припускаємо. Результату ще немає.
 
 Перевірено 2026-10-14: repeated PostgreSQL failure/retry (`7d242d0`, wiki-план `a5664e7`).
 Чиста копія: **543 основні тести + 33 access / 3 persistence PG**, type/arch/docs — PASS.

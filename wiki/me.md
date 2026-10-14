@@ -4,6 +4,7 @@ title: "Me"
 created: 2026-07-26
 updated: 2026-10-14
 sources:
+  - raw/notes/2026-10-14-module-build-post-checkpoint-save.md
   - raw/projects/penpot-ai/2026-10-14-pg-retry-cycles-implementation.md
   - raw/notes/2026-10-14-module-build-pg-retry-cycles.md
   - raw/projects/penpot-ai/2026-10-14-live-retry-cycles-implementation.md
@@ -60,6 +61,9 @@ tags: []
 питання до wiki — [[questions]]; збережені відповіді — `answers/`.
 
 ## Зараз (2026-10-14)
+
+У роботі: save failure після успішного checkpoint; план перед кодом у
+[[module-build-executable-architecture]]. Перевіряємо failed status і save-only Retry на owned PG.
 
 Repeated failure/retry на owned PostgreSQL завершено (`7d242d0`): 543 основні тести + 36 PG,
 12 циклів із цілими recovery-парами, збереженою чернеткою, DB receipts/reload й активним anchor.

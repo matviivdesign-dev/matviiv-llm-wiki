@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-10-14
 sources:
+  - raw/notes/2026-10-14-module-build-post-checkpoint-save.md
   - raw/projects/penpot-ai/2026-10-14-pg-retry-cycles-implementation.md
   - raw/notes/2026-10-14-module-build-pg-retry-cycles.md
   - raw/projects/penpot-ai/2026-10-14-live-retry-cycles-implementation.md
@@ -105,6 +106,13 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-14] Save failure після checkpoint — план до коду
+
+«Наступне»: реальна recovery-пара вже committed, document-store metadata failure відкидає bytes;
+failed receipt, пізніші edits і save-only Retry без нового merge/pair. Два owned-PG workloads і
+SaveState regression; `raw/notes/2026-10-14-module-build-post-checkpoint-save.md`.
+[[module-build-executable-architecture]]; без live DB, production cache або твердження про crash safety.
 
 ## [2026-10-14] PostgreSQL repeated failure/retry — 12 циклів
 
