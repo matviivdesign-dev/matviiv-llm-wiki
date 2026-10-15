@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-10-15
 sources:
+  - raw/projects/penpot-ai/2026-10-15-package21-components-libraries.md
   - raw/projects/penpot-ai/2026-10-15-package20-text.md
   - raw/projects/penpot-ai/2026-10-15-package19-layouts.md
   - raw/projects/penpot-ai/2026-10-15-package18-design-tab.md
@@ -137,6 +138,13 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-15] Пакет 21: компоненти, варіанти, бібліотеки
+
+`269d3b2` — секція компонента як у Penpot (пігулка, меню, панель swap, кілька копій, Update main у файл бібліотеки,
+анотації); `1ffd7c9` — діалог бібліотек (Publish / Unpublish з питаннями, Connect, Updates), мініатюри з файлом,
+бібліотечні компоненти як свої, перетягування ассетів у групи, помилки варіантів, експорт як у Penpot.
+Джерело — `raw/projects/penpot-ai/2026-10-15-package21-components-libraries.md`.
 
 ## [2026-10-15] Пакет 20: текст і типографія
 
