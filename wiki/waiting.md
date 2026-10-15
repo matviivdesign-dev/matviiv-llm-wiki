@@ -4,6 +4,7 @@ title: "Чекає на Богдана"
 created: 2026-10-12
 updated: 2026-10-15
 sources:
+  - raw/projects/penpot-ai/2026-10-15-package12-svg-dashboard-account.md
   - raw/projects/penpot-ai/2026-10-15-package12-nodes-menus-search-assets.md
   - raw/projects/penpot-ai/2026-10-15-pen-effects-layout-fields.md
   - raw/projects/penpot-ai/2026-10-15-pages-keys-toggles.md
@@ -52,6 +53,15 @@ ingest: що вирішено — закреслюється з датою й л
   з меню ассетів — Insert a copy, Apply to stroke (є «+» на картці й ⌥-клік); з меню порожнього полотна — Select all.
 - 2026-10-15 — меню «MCP server» старого модуля (Manage, статус) — переносити чи ні: новий застосунок має свій міст
   для агента. Джерело — `raw/projects/penpot-ai/2026-10-15-package12-nodes-menus-search-assets.md`.
+- 2026-10-15 — кінець пакета 12 ([[module-build-parity]], `raw/projects/penpot-ai/2026-10-15-package12-svg-dashboard-account.md`):
+  (1) підтвердити, що не переносимо вікно «What's new in Penpot 2.18» (рекламує Penpot Enterprise — SSO, права,
+  адмін-консоль, білінг, яких немає; «Version 2.18.3 notes» веде на сторінку релізу) і анкету онбордингу «Help us get
+  to know you» (відповіді йшли в аналітику Penpot); (2) права вкладка зветься «Code» (рішення дизайну), у старому
+  модулі — «Inspect»: лишити чи перейменувати; (3) у Drafts робочого акаунта ~25 тестових файлів від e2e, що падали
+  до прибирання («Components 05:22:35», «Layout …», «Tools …» тощо; частина, можливо, від Codex) — прибрати?
+  (4) шаблони Libraries & Templates: 9 з 13 — формат Penpot 1, сконвертовано один раз через бекенд старого модуля в
+  кеш сервера на цьому Mac; на іншому сервері вони не імпортуються — де тримати сконвертовані (у репозиторії ~38 МБ,
+  окремий реліз, не переносити)?
 
 - 2026-10-13 — [[2026-10-13-website-builder-for-module-build]]: запропоновано пілот Website-режиму на GrapesJS
   зі зв'язком із Sitemap. Богдан додав бажання агентної роботи як Aura; запропоновано спільну web-модель

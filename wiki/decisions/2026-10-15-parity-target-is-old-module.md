@@ -5,6 +5,7 @@ created: 2026-10-15
 updated: 2026-10-15
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-10-15-package12-svg-dashboard-account.md
   - raw/projects/penpot-ai/2026-10-15-package12-nodes-menus-search-assets.md
   - raw/notes/2026-10-15-port-everything-100.md
 tags: [module-build, parity, way-of-working]
@@ -32,3 +33,12 @@ tags: [module-build, parity, way-of-working]
 
 Менше переробок у фінальній звірці всіх 761 пункту; нові розбіжності — окремими пакетами, а не сюрпризами після
 «завершено». Перевірити на фінальній звірці: скільки розбіжностей знайде проба модуля, яких не знайшов код.
+
+## Як іде (2026-10-15, кінець пакета 12)
+
+Друга проба живого модуля знову знайшла те, чого не було в переліку пакетів: шрифти там — картка на шрифт (родини з
+одним першим словом разом), меню профілю інше (Help & Learning, Community, About module.build, About Penpot), Deleted —
+вкладка All Projects, а не пункт сайдбару; вставка SVG дала точну структуру шарів для звірки. Тобто проба окупається.
+Межа, що проступила: не переносимо те, що рекламує чужі платні функції (вікно новинок 2.18 про Penpot Enterprise) чи
+збирає дані для Penpot (анкета онбордингу), — на підтвердження в [[waiting]]. Джерело —
+`raw/projects/penpot-ai/2026-10-15-package12-svg-dashboard-account.md`.

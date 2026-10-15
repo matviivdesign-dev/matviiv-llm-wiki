@@ -1818,3 +1818,9 @@ Failed receipts, пізніші edits і save-only Retry без нового mer
 Сирий запис `raw/projects/penpot-ai/2026-10-15-package12-nodes-menus-search-assets.md`: сім комітів пакета 12 (до `652a166`),
 проба живого модуля (:9001). Оновлено parity, журнал і хаб проєкту, тему as-penpot-in-comment, me, waiting (2 нові
 питання); нове рішення [[2026-10-15-parity-target-is-old-module]].
+
+## [2026-10-15] ingest | module.build — пакет 12 закрито: SVG шарами, шрифти, dashboard, Your account
+
+Сирий запис `raw/projects/penpot-ai/2026-10-15-package12-svg-dashboard-account.md`: сім комітів (`d8ef908`…`7783fe6`),
+виправлена гонка масштабу рендера, шаблони Penpot 1 через бекенд старого модуля. Оновлено parity (12 ✅), журнал і хаб,
+me (1–12 з 13), waiting (4 нові питання), доповнено рішення [[2026-10-15-parity-target-is-old-module]].
