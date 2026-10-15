@@ -1880,3 +1880,9 @@ waiting); окреме рішення й тема не потрібні.
 Сирий запис `raw/projects/penpot-ai/2026-10-15-package24-history-comments-header.md` (`87fdf63`). Оновлено parity
 (24 ✅), журнал, хаб (Зараз, Наступний крок — пакет 25), me. Нових питань до Богдана нема; окреме рішення й тема не
 потрібні.
+
+## [2026-10-15] ingest | module.build — пакет 25: dashboard, команди, акаунт, бібліотеки
+
+Сирий запис `raw/projects/penpot-ai/2026-10-15-package25-dashboard-teams-account.md` (`d70d938`, `df66fcb`, `bb70732`,
+`5710352`). Оновлено parity (25 ✅), журнал, хаб (Зараз, Наступний крок — пакет 26), me; у waiting — питання про
+вікно About (версія, Source code, Licenses). Окреме рішення й тема не потрібні.

@@ -4,6 +4,7 @@ title: "Чекає на Богдана"
 created: 2026-10-12
 updated: 2026-10-15
 sources:
+  - raw/projects/penpot-ai/2026-10-15-package25-dashboard-teams-account.md
   - raw/projects/penpot-ai/2026-10-15-package12-svg-dashboard-account.md
   - raw/projects/penpot-ai/2026-10-15-package12-nodes-menus-search-assets.md
   - raw/projects/penpot-ai/2026-10-15-pen-effects-layout-fields.md
@@ -47,6 +48,9 @@ ingest: що вирішено — закреслюється з датою й л
 
 ## module.build — новий застосунок (`~/module.build-next`)
 
+- 2026-10-15 — пакет 25 ([[module-build-parity]], `raw/projects/penpot-ai/2026-10-15-package25-dashboard-teams-account.md`):
+  вікно About нового застосунку — чим бути рядку версії (git-хеш збірки? дата?) і куди вести «Source code» та
+  «Licenses» (публічного репозиторію нема; пор. питання 2026-10-10 про заглушку). Поки показує лише версію Penpot.
 - 2026-10-15 — пакет 12 переносу ([[module-build-parity]]): підтвердити зміни поведінки на Penpot-івські — подвійний
   клік у редагуванні контуру виходить (раніше ставив вузол); пошук у стилі Figma над полотном замінено пошуком шарів
   Penpot (лише сторінка, що відкрита); з головного меню прибрано Rename, New file, Duplicate, Zoom, список тем, Present;

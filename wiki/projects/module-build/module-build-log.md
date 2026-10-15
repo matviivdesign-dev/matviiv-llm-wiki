@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-10-15
 sources:
+  - raw/projects/penpot-ai/2026-10-15-package25-dashboard-teams-account.md
   - raw/projects/penpot-ai/2026-10-15-package24-history-comments-header.md
   - raw/projects/penpot-ai/2026-10-15-package23-prototype-inspect-viewer.md
   - raw/projects/penpot-ai/2026-10-15-package22-color-variables-svg.md
@@ -141,6 +142,14 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-15] Пакет 25: dashboard, команди, акаунт, бібліотеки
+
+`d70d938` (Recent, меню проєктів, Team up!, вибір файлів, глядач), `df66fcb` (Download files з бібліотеками,
+питання про бібліотеки, перенос між командами), `bb70732` (запрошення Penpot 2.18, фото, налаштування в акаунті),
+`5710352` (Sources окремим вікном, підтвердження й дерево бібліотек, адреса шрифту). Джерело —
+`raw/projects/penpot-ai/2026-10-15-package25-dashboard-teams-account.md`. У дереві з'явились нові незакомічені файли архітектурного треку (`vendor/render-wasm/`,
+`playwright.config.ts`, `scripts/render-artifacts.ts`) — не чіпав.
 
 ## [2026-10-15] Пакет 24: історія, версії, коментарі, шапка
 
