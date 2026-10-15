@@ -4,6 +4,9 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-10-15
 sources:
+  - raw/projects/penpot-ai/2026-10-15-parity-shortcuts.md
+  - raw/projects/penpot-ai/2026-10-15-parity-menus.md
+  - raw/projects/penpot-ai/2026-10-15-parity-panels.md
   - raw/projects/penpot-ai/2026-10-15-tools-flake-library-placement.md
   - raw/projects/penpot-ai/2026-10-15-make-files-session.md
   - raw/projects/penpot-ai/2026-10-15-slides-zoom-lens-board-parity.md
@@ -118,6 +121,13 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-15] Звірка з Penpot і мінімапа
+
+Три агенти звірили клавіші, меню й панелі Penpot 2.18.3 з застосунком: з 761 пункту 291 є (38 %), 121 частково,
+325 немає; пакети — [[module-build-parity]]. `138d313`: мінімапа зі старого модуля на дизайні, дошці й у Nodes
+(`minimap.mjs` 21). Агент у Nodes виявився не переносом: старий цього не вмів. Джерела —
+`raw/projects/penpot-ai/2026-10-15-parity-*.md`.
 
 ## [2026-10-15] Флакі tools.mjs знайдено; бібліотека дошки під пігулками
 

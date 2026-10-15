@@ -5,6 +5,9 @@ created: 2026-10-15
 updated: 2026-10-15
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-10-15-parity-shortcuts.md
+  - raw/projects/penpot-ai/2026-10-15-parity-menus.md
+  - raw/projects/penpot-ai/2026-10-15-parity-panels.md
   - raw/notes/2026-10-15-port-everything-100.md
 tags: [module-build]
 ---
@@ -33,4 +36,5 @@ tags: [module-build]
 
 ## Як пішло
 
-TBD — заповнюється, коли звірка й перенос дадуть результат.
+2026-10-15: звірка дала 761 пункт Penpot — 291 є повністю (38 %), 121 частково, 325 немає, 24 свідомо ні;
+список довший за відомі хвости, як і очікувалось. Пакети й прогрес — [[module-build-parity]].
