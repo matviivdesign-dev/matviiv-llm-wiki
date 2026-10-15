@@ -4,6 +4,7 @@ title: Перенос старих перевірок знаходить спр�
 created: 2026-10-15
 updated: 2026-10-15
 sources:
+  - raw/projects/penpot-ai/2026-10-15-grid-picker-palettes.md
   - raw/projects/penpot-ai/2026-10-13-module-tests-animate-nodes-parity.md
   - raw/projects/penpot-ai/2026-10-15-sitemap-notes-spaces-server-fix.md
   - raw/projects/penpot-ai/2026-10-15-pen3d-parity.md
@@ -30,6 +31,9 @@ e2e, менші за старі, і пункт 8 етапу 4 [[module-build-rew
   необроблена відмова перевірки доступу (`58934d4`;
   `raw/projects/penpot-ai/2026-10-15-sitemap-notes-spaces-server-fix.md`).
 - 2026-10-15 — Pen 3D: жива сцена в Present перестворювалась кожні ~1,5 с (`raw/projects/penpot-ai/2026-10-15-pen3d-parity.md`).
+- 2026-10-15 — Не стара перевірка, а характеризаційний тест архітектурного треку: перенос комірок сітки з Penpot додав
+  перестановку шарів у злитий крок, і тест показав давню ваду undo — пізніші зворотні операції йшли після ранніх
+  (`8a7ae28`; `raw/projects/penpot-ai/2026-10-15-grid-picker-palettes.md`, [[2026-10-15-recapture-fixture-on-intended-change]]).
 - 2026-10-15 — Дошка: зсув стрілками не був кроком undo — ⌘Z стирав останню фігуру; файл після перезавантаження завжди
   відкривався на першій сторінці (`raw/projects/penpot-ai/2026-10-15-slides-zoom-lens-board-parity.md`).
 

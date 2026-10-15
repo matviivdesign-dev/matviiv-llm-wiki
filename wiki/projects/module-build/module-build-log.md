@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-10-15
 sources:
+  - raw/projects/penpot-ai/2026-10-15-grid-picker-palettes.md
   - raw/projects/penpot-ai/2026-10-15-viewer.md
   - raw/projects/penpot-ai/2026-10-15-inspect-dashboard-export.md
   - raw/projects/penpot-ai/2026-10-15-pen-effects-layout-fields.md
@@ -127,6 +128,12 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-15] Перенос до 100 %: сітка на полотні, піпетка, палітри
+
+`8a7ae28` пакет 11: комірки сітки як у Penpot і редактор сітки на полотні з Grid cell; `8c932af` піпетка (Ramp /
+Harmony / HSVA, нещодавні кольори, бібліотеки) і палітри ⌥P / ⌥T; `021b7bb` Set as default для layout grids. Знайдено
+ваду undo злитих кроків; еталон характеризаційного тесту Codex для сітки знято наново. Джерело — `raw/projects/penpot-ai/2026-10-15-grid-picker-palettes.md`.
 
 ## [2026-10-15] Перенос до 100 %: перегляд як у Penpot
 

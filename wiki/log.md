@@ -1805,3 +1805,10 @@ Failed receipts, пізніші edits і save-only Retry без нового mer
 `raw/projects/penpot-ai/2026-10-15-viewer.md` → [[module-build-parity]] (пакет 10 ✅ `40845f2`), [[module-build-log]],
 [[module-build]], [[module-build-next]] (рядок `viewer.mjs`), [[waiting]] (перегляд тепер на 100 %), [[me]] (1–10 з 13).
 Нових рішень і тем нема: зміна масштабу перегляду — питання в [[waiting]], а не окреме рішення.
+
+## [2026-10-15] ingest | module.build: сітка на полотні, піпетка, палітри
+
+`raw/projects/penpot-ai/2026-10-15-grid-picker-palettes.md` → [[module-build-parity]] (пакет 11 ✅ `8a7ae28`, `8c932af`,
+`021b7bb`), [[module-build-log]], [[module-build]], [[module-build-next]] (рядки `grid-edit.mjs`, `color-picker.mjs`),
+[[waiting]] (розміщення в сітці, перезняття еталона), [[me]] (1–11 з 13); нове рішення
+[[2026-10-15-recapture-fixture-on-intended-change]], доповнено тему [[old-checks-find-bugs]].
