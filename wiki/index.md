@@ -2,7 +2,7 @@
 type: hub
 title: "Index"
 created: 2026-07-26
-updated: 2026-10-14
+updated: 2026-10-16
 sources: []
 tags: []
 ---
@@ -27,6 +27,8 @@ tags: []
 - [[2026-10-14-module-build-user-capacity]] — ціль 1000: визначити профілі й SLO, провести capacity-тести; готовність не підтверджена
 - [[2026-10-14-module-build-photo-performance]] — 10k фото / 60 FPS: можливість, веб-Figma та чи потрібен такий масштаб module
 - [[2026-10-13-website-builder-for-module-build]] — єдина система Sitemap, Website й агента як Aura: web-модель, GrapesJS, сценарії та пілот
+- [[2026-10-15-otie-competitors]] — що нового в конкурентів Otie: живого перекладу в нотатках ніхто не випустив, загроза — Subtitles
+- [[2026-10-16-vecturakit-grdb]] — VecturaKit і GRDB для Otie: GRDB брати, VecturaKit — лише ідею (macOS 15, без української)
 - [[2026-10-15-otie-also-recognize]] — чи «Також розпізнавати» в Otie нормальна фіча: так як у Azure/AWS/Google, 5 ризиків, покращення
 - [[2026-10-15-webflow-framer-builder]] — що з open source для збирання як Webflow / Framer: правки поверх Make з логікою Onlook, не GrapesJS
 - [[2026-10-12-module-build-overview]] — загальний огляд module.build: два етапи, стан етапів плану, продаж, сервер, що чекає
@@ -78,6 +80,8 @@ _Порожньо._
 - [[otie-log]] — журнал сесій Otie, найновіше зверху
 - [[otie-languages]] — мови розпізнавання й пари перекладу: «Також розпізнавати», вибір мови фрази, заміри на уроках
 - [[otie-performance]] — швидкодія: вкладки без перебудови (95 → 49 мс), орб на Core Animation (40–50 % → 0.1 % CPU)
+- [[otie-release]] — готовність до релізу 1.0: аудит, 29 блокерів, що закрито (автозбереження, git, ліцензія), що чекає рішень
+- [[otie-search]] — індекс сесій на GRDB, пошук за змістом (Qwen3-Embedding), чат по всій бібліотеці з посиланнями на миті
 
 ### module.build
 

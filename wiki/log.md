@@ -1869,3 +1869,12 @@ me (1–12 з 13), waiting (4 нові питання), доповнено рі�
 Сирий запис `raw/projects/otie/2026-10-15-languages-performance-session.md`. Нові сторінки [[otie-log]], [[otie-languages]],
 [[otie-performance]], відповідь [[2026-10-15-otie-also-recognize]]; оновлено хаб [[otie]], me, waiting (+5), index.
 Рішення не винесено (усе стосується одного проекту), теми нема (одне джерело). qmd не оновлено: гілка в worktree.
+
+## [2026-10-16] ingest | otie — конкуренти, аудит релізу, блокери, автозбереження, пошук по бібліотеці
+
+Сирі записи `raw/projects/otie/2026-10-15-competitors-research.md` і `raw/projects/otie/2026-10-16-release-audit-search-session.md`.
+Нові сторінки [[otie-release]], [[otie-search]], відповіді [[2026-10-15-otie-competitors]], [[2026-10-16-vecturakit-grdb]];
+оновлено хаб [[otie]], [[otie-log]], [[otie-languages]], тему [[parallel-claude-sessions]] (worktree для агентів, незлита гілка),
+me, waiting (+9 питань релізу, 1 закреслено), index. Окремих рішень у decisions/ нема: автозбереження, ліцензія й GRDB
+стосуються лише Otie (записані на сторінках проекту). qmd не оновлено: гілка в worktree; після merge — `qmd update` і
+`qmd context add` для `raw/projects/otie`, `wiki/projects/otie`.
