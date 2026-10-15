@@ -5,6 +5,8 @@ created: 2026-10-03
 updated: 2026-10-15
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-10-15-packages14-17-side-browser.md
+  - raw/notes/2026-10-15-side-browser-port.md
   - raw/projects/penpot-ai/2026-10-15-reaudit-module-features.md
   - raw/projects/penpot-ai/2026-10-15-package13-teams-share-account.md
   - raw/projects/penpot-ai/2026-10-15-package12-svg-dashboard-account.md
@@ -224,7 +226,8 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
 Продуктовий трек: перенос до 100 % ([[2026-10-15-module-build-port-to-100]]) — усі 13 пакетів [[module-build-parity]]
 зроблено (пакет 13 закрито `d726f1f`, 2026-10-15: команди й ролі, запрошення, посилання на перегляд, листи акаунта,
 зміна пошти, видалення акаунта, запит доступу). Повторна звірка зі старим модулем (2026-10-15, `d726f1f`) знайшла
-ще ~500 розбіжностей і 8 вад — нові пакети 14–28 у [[module-build-parity]]. Звірка з живим старим модулем: ціль —
+ще ~500 розбіжностей і 8 вад — нові пакети 14–28 у [[module-build-parity]]; 14–17 і бічний браузер зроблено
+(`d8e03fa`…`0cbbf58`, 2026-10-15). Звірка з живим старим модулем: ціль —
 він, не стоковий Penpot ([[2026-10-15-parity-target-is-old-module]]). Архітектурний трек (Codex) на паузі; його
 незакомічені зміни лежать у дереві.
 
@@ -272,8 +275,8 @@ retry; 356 тестів + 2 PostgreSQL-тести й ізольований brow
 
 ## Наступний крок (записано 2026-10-13, ніч, після рамки групи й зміни пароля)
 
-2026-10-15 (після повторної звірки): пакет 14 — вади, знайдені звіркою, далі пакети 15–28 [[module-build-parity]];
-питання — у [[waiting]].
+2026-10-15 (після `0cbbf58`): пакет 18 — вкладка Design для кількох шарів, далі 19–28 [[module-build-parity]];
+питання — у [[waiting]]. Бічний браузер у живому застосунку — після перезапуску мосту (`npm run dev:bridge`).
 
 Архітектурний трек на 2026-10-13: checks, restore/durable save, schema, shared application apply, safe batches
 та HTTP/new WS admission, active WS guards, чернетки, restore Undo, recovery copies і backup/restore ordering реалізовано локально.

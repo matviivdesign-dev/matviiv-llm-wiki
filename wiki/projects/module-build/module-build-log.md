@@ -4,6 +4,8 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-10-15
 sources:
+  - raw/projects/penpot-ai/2026-10-15-packages14-17-side-browser.md
+  - raw/notes/2026-10-15-side-browser-port.md
   - raw/projects/penpot-ai/2026-10-15-reaudit-module-features.md
   - raw/projects/penpot-ai/2026-10-15-package13-teams-share-account.md
   - raw/projects/penpot-ai/2026-10-15-package12-svg-dashboard-account.md
@@ -132,6 +134,13 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-15] Пакети 14–17 і бічний браузер
+
+`d8e03fa` — 8 вад зі звірки (Animate, вкладка Agent, «Make board page», Sitemap); `c0dac10` — ~30 клавіш старого модуля;
+`c66a1a7` — меню шару за правилами Penpot, Figma-клік по борду, меню масштабу, плавний зум, смуги прокрутки;
+`31f7c28` — панель шарів і сторінок, ширина лівої колонки; `0cbbf58` — бічний браузер повністю (рішення Богдана).
+Джерело — `raw/projects/penpot-ai/2026-10-15-packages14-17-side-browser.md`.
 
 ## [2026-10-15] Повторна звірка зі старим модулем: 2034 пункти, пакети 14–28
 
