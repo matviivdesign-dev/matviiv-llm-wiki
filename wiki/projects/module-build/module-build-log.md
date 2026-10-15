@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-10-15
 sources:
+  - raw/projects/penpot-ai/2026-10-15-multi-design-layer-menu.md
   - raw/projects/penpot-ai/2026-10-15-pages-keys-toggles.md
   - raw/notes/2026-10-15-verify-port-one-to-one.md
   - raw/projects/penpot-ai/2026-10-15-parity-shortcuts.md
@@ -123,6 +124,12 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-15] Перенос до 100 %: кілька шарів у Design, меню шарів і полотна
+
+`6ba975d` кілька шарів у Design (спільне, «Mixed», зміни в усі одним кроком; знайдено гонку виділення й клавіш),
+`3edc412` меню шару з панелі, підсвітка, зум, згортання; Copy as SVG / PNG / текст, Copy link, Select layer. Джерело —
+`raw/projects/penpot-ai/2026-10-15-multi-design-layer-menu.md`.
 
 ## [2026-10-15] Перенос до 100 %: сторінки, клавіші Penpot, перемикачі
 

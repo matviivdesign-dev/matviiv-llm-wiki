@@ -5,6 +5,7 @@ created: 2026-10-15
 updated: 2026-10-15
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-10-15-multi-design-layer-menu.md
   - raw/notes/2026-10-15-verify-port-one-to-one.md
   - raw/projects/penpot-ai/2026-10-15-pages-keys-toggles.md
   - raw/notes/2026-10-15-port-everything-100.md
@@ -41,9 +42,9 @@ tags: [module-build, parity]
    ⇧L — фіксація пропорцій, стиль ⌥⌘C ⌥⌘V, ⇧⌘V, текст на виділених шарах, Enter, Tab, Esc, ⌘Y, ⇧⌘A) і `5b7d05d`
    (прилипання ⌘\ ⇧⌘' ⇧⌘G «,», \ — сховати інтерфейс, ⇧⌘R, ⇧,, ⌥L ⌥I ⌥M, G V, G D). Лишились: ⌘H, ⇧T, ⇧⌥C, ⌥Q,
    «?», ⇧F, K, ⌥P ⌥T, G I / G C, клавіші контуру й grid (з їхніми пакетами), перегляду й dashboard.
-4. Кілька шарів у Design одночасно зі значеннями «Mixed».
-5. Меню шару в панелі шарів, підсвітка на полотні, zoom до шару, згорнути все; Copy as CSS / SVG / PNG / text,
-   посилання на фігуру.
+4. ✅ Кілька шарів у Design зі значеннями «Mixed» — `6ba975d` (лишились у Mixed поля тексту й секції одного шару).
+5. ✅ Меню шару в панелі шарів, підсвітка, зум до шару, згорнути все; Copy as SVG / PNG / text, Copy link, Select layer,
+   Rename, розкладка з меню — `3edc412` (Copy as CSS — з Inspect).
 6. Перо, олівець і редагування вузлів контуру; Flatten, Stroke to path.
 7. Ефекти: тінь drop/inner, приховати обведення / тінь / розмиття, порядок, dash/gap; поля розкладки, яких немає в
    панелі (margin, min/max, absolute, z-index).

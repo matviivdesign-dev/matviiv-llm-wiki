@@ -1787,3 +1787,7 @@ Failed receipts, пізніші edits і save-only Retry без нового mer
 ## [2026-10-15] ingest | module.build-next — сторінки, клавіші Penpot, перемикачі
 
 `2c87199`, `895df9d`, `5b7d05d` (джерело — `raw/projects/penpot-ai/2026-10-15-pages-keys-toggles.md`). Оновлено [[module-build-parity]], [[module-build-log]], [[waiting]] (підтвердити змінені клавіші). `me.md` перечитано, не змінено: той самий трек.
+
+## [2026-10-15] ingest | module.build-next — кілька шарів у Design, меню шарів і полотна
+
+`6ba975d`, `3edc412` (джерело — `raw/projects/penpot-ai/2026-10-15-multi-design-layer-menu.md`). Оновлено [[module-build-parity]], [[module-build-log]]. `me.md` перечитано, не змінено.
