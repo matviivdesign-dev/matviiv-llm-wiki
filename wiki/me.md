@@ -4,6 +4,8 @@ title: "Me"
 created: 2026-07-26
 updated: 2026-10-15
 sources:
+  - raw/notes/2026-10-15-huyml-reverse-engineering.md
+  - raw/notes/2026-10-15-lenval-reverse-engineering.md
   - raw/notes/2026-10-15-codex-work-review.md
   - raw/projects/penpot-ai/2026-10-15-sitemap-notes-spaces-server-fix.md
   - raw/projects/penpot-ai/2026-10-14-intervening-save-implementation.md
@@ -181,7 +183,8 @@ MB-RESTORE-002 реалізовано (`b1a366c`): захист Undo після 
 модулями, а з 2026-10-11 почато переписування у власний застосунок, який за два дні дійшов до етапу 4 плану.
 Особистих джерел (щоденник, нотатки, статті) у `raw/` немає, тому про мене поза роботою wiki нічого не знає:
 «Areas» і «Люди» порожні не через брак часу на запис, а через брак джерел; «Теми» з 2026-10-13 мають одну сторінку,
-і та — з робочих записів. Це питання стоїть у [[waiting]].
+і та — з робочих записів. (2026-10-15: тем уже три; [[premium-site-teardowns]] — про те, що я сам регулярно
+досліджую, а не про module.build, хоча джерела теж робочі.) Це питання стоїть у [[waiting]].
 
 ## Areas
 
@@ -211,6 +214,8 @@ TBD — у джерелах лише згадки колег по module.build �
 ## Теми
 
 - [[parallel-claude-sessions]] — кілька сесій Claude одночасно над module.build в одних каталогах (2026-10-09 → 13).
+- [[premium-site-teardowns]] — регулярні розбори чужих нагороджених сайтів (Webflow, Framer, 3D), щоб забрати прийоми;
+  останні — huyml.co і lenvalproperties.com (2026-10-15), для цього підключено REA.
 
 Кандидати без сторінок: робота ночами; рішення «переписати все», ухвалене після десяти днів надбудови над чужим кодом.
 

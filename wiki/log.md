@@ -2,8 +2,11 @@
 type: hub
 title: "Log"
 created: 2026-07-26
-updated: 2026-10-14
+updated: 2026-10-15
 sources:
+  - raw/notes/2026-10-15-huyml-reverse-engineering.md
+  - raw/notes/2026-10-15-lenval-reverse-engineering.md
+  - raw/notes/2026-10-15-rea-install.md
   - raw/notes/2026-10-14-module-build-1000-concurrent-users.md
   - raw/projects/matviiv-video/2026-09-29-build-session.md
   - raw/projects/matviiv-video/2026-09-29-ui-session.md
@@ -1779,3 +1782,7 @@ Failed receipts, пізніші edits і save-only Retry без нового mer
 ## [2026-10-15] ingest | module.build-next — звірка з Penpot (761 пункт) і мінімапа
 
 Три агенти звірили клавіші, меню й панелі Penpot 2.18.3 з застосунком: 291 є (38 %), 121 частково, 325 немає, 24 свідомо ні (`raw/projects/penpot-ai/2026-10-15-parity-*.md`). Нова сторінка [[module-build-parity]] з пакетами за порядком; мінімапа зі старого модуля — `138d313`. Оновлено [[module-build]], [[2026-10-15-module-build-port-to-100]], [[module-build-log]], [[index]]. `me.md` перечитано, не змінено: той самий продуктовий трек.
+
+## [2026-10-15] capture | Реверс huyml.co і lenvalproperties.com, REA
+
+Три raw-нотатки (`raw/notes/2026-10-15-{huyml,lenval}-reverse-engineering.md`, `2026-10-15-rea-install.md`) → відповіді [[2026-10-15-huyml-reverse-engineering]] і [[2026-10-15-lenval-reverse-engineering]], рішення [[2026-10-15-rea-install]], тема [[premium-site-teardowns]]. Позначено неточність про Slater у [[sondaven]], лінк із [[2026-10-15-webflow-framer-builder]]. `me.md`: додано тему. [[waiting]] не змінено — нових питань нема. qmd не оновлено: робота у worktree, переіндексувати після злиття гілки `ingest/site-reverse-engineering`.

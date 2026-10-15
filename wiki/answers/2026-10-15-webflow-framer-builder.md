@@ -6,6 +6,7 @@ updated: 2026-10-15
 sources:
   - raw/notes/2026-10-13-module-build-website-builder.md
   - raw/projects/penpot-ai/2026-10-15-make-files-session.md
+  - raw/notes/2026-10-15-huyml-reverse-engineering.md
 tags: [module-build, website-builder, make, onlook, grapesjs, puck, webstudio]
 ---
 # Що з open source взяти, щоб збирати сайти як у Webflow або Framer
@@ -64,6 +65,8 @@ rea.tools (REA, MIT) — не конструктор, а MCP для кодинг
 (статично й у браузері). Сам редактор Figma розбирати не можна: умови Figma, розділ 2.2, забороняють reverse
 engineering. Корисне легальне джерело — опублікований сайт Figma Sites: його HTML/CSS відкритий будь-якому браузеру
 (REA або наш Playwright покажуть, як auto layout і брейкпоінти стають CSS).
+Перевірено на Framer-сайті 2026-10-15 ([[2026-10-15-huyml-reverse-engineering]]): стеки → `flex` з `gap` і
+`place-content`, брейкпоінти → медіазапити з класами `hidden-*`; source maps віддають код компонентів.
 
 ## Figma Sites проти Webflow (питання Богдана, 2026-10-15)
 

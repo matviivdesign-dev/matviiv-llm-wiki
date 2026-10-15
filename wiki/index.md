@@ -2,7 +2,7 @@
 type: hub
 title: "Index"
 created: 2026-07-26
-updated: 2026-10-14
+updated: 2026-10-15
 sources: []
 tags: []
 ---
@@ -28,6 +28,8 @@ tags: []
 - [[2026-10-14-module-build-photo-performance]] — 10k фото / 60 FPS: можливість, веб-Figma та чи потрібен такий масштаб module
 - [[2026-10-13-website-builder-for-module-build]] — єдина система Sitemap, Website й агента як Aura: web-модель, GrapesJS, сценарії та пілот
 - [[2026-10-15-webflow-framer-builder]] — що з open source для збирання як Webflow / Framer: правки поверх Make з логікою Onlook, не GrapesJS
+- [[2026-10-15-huyml-reverse-engineering]] — як зроблений huyml.co: Framer, 3D-стрічка карток на three.js, CMS з прихованого DOM, source maps
+- [[2026-10-15-lenval-reverse-engineering]] — як зроблений lenvalproperties.com: Webflow, відео на WebCodecs, ескіз на геометрії, курсор-рідина
 - [[2026-10-12-module-build-overview]] — загальний огляд module.build: два етапи, стан етапів плану, продаж, сервер, що чекає
 - [[2026-10-13-progress-percent]] — скільки зроблено з плану переписування на 2026-10-13: ≈ 65–70 % до переїзду, ≈ 55 % з етапом 7
 - [[2026-10-13-raspberry-3d-for-module-build]] — малина raspberry.luruke.com: як зроблена, 5 речей, яких бракує Pen 3D, 3 шляхи до предметів, Meshy з фото
@@ -130,10 +132,11 @@ _Порожньо._
 
 - [[parallel-claude-sessions]] — кілька агентів (Claude, Codex) паралельно над module.build в одних каталогах: спільні checkout, правила, плутанина
 - [[old-checks-find-bugs]] — перенос старих перевірок модулів щоразу знаходить справжні баги нового застосунку (Sitemap, Pen 3D, дошка)
+- [[premium-site-teardowns]] — регулярні розбори чужих преміум-сайтів: конструктор лише оболонка, той самий стек, код читається
 
 ## Decisions
 
-_Порожньо._
+- [[2026-10-15-rea-install]] — REA (rea.tools) як MCP для реверсу в Claude Code і Codex; версія 6.5.0, бекапи .rea.backup
 
 ## Journal
 
