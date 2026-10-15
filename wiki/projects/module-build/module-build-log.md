@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-10-15
 sources:
+  - raw/projects/penpot-ai/2026-10-15-package23-prototype-inspect-viewer.md
   - raw/projects/penpot-ai/2026-10-15-package22-color-variables-svg.md
   - raw/projects/penpot-ai/2026-10-15-package21-components-libraries.md
   - raw/projects/penpot-ai/2026-10-15-package20-text.md
@@ -139,6 +140,13 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-15] Пакет 23: прототип, Inspect, перегляд
+
+`ba0484c` — взаємодії згорнуті в рядки з підсумком (як у Penpot), Relative to, Preserve scroll, маркер ручного оверлея
+й стрілки, що перенацілюються, на полотні; Inspect зі змінними, анотацією, експортом і режимом «лише перегляд»;
+перегляд із лого, кнопками дошок, меню й списком коментарів, входом для гостя. Джерело —
+`raw/projects/penpot-ai/2026-10-15-package23-prototype-inspect-viewer.md`.
 
 ## [2026-10-15] Пакет 22: колір, градієнти, змінні, атрибути SVG
 
