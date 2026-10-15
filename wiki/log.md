@@ -1791,3 +1791,7 @@ Failed receipts, пізніші edits і save-only Retry без нового mer
 ## [2026-10-15] ingest | module.build-next — кілька шарів у Design, меню шарів і полотна
 
 `6ba975d`, `3edc412` (джерело — `raw/projects/penpot-ai/2026-10-15-multi-design-layer-menu.md`). Оновлено [[module-build-parity]], [[module-build-log]]. `me.md` перечитано, не змінено.
+
+## [2026-10-15] ingest | module.build: перо, ефекти, поля борда й розкладки
+Пакети 6–7 переносу до 100 % (`d2c2915`, `12c0bb1`, `51f1f29`, `db2fff8`): raw `2026-10-15-pen-effects-layout-fields.md`,
+оновлено паритет, журнал, хаб, e2e-таблицю, `me.md`, `waiting.md`; нова тема [[as-penpot-in-comment-not-in-code]].

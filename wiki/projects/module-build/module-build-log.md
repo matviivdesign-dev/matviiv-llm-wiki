@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-10-15
 sources:
+  - raw/projects/penpot-ai/2026-10-15-pen-effects-layout-fields.md
   - raw/projects/penpot-ai/2026-10-15-multi-design-layer-menu.md
   - raw/projects/penpot-ai/2026-10-15-pages-keys-toggles.md
   - raw/notes/2026-10-15-verify-port-one-to-one.md
@@ -124,6 +125,14 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-15] Перенос до 100 %: перо, ефекти, поля борда й розкладки
+
+`d2c2915` перо, олівець і вузли контуру; `12c0bb1` ефекти (16 режимів, тінь drop / inner, «очі», пунктир, два
+розмиття); `51f1f29` пресети з пошуком, Fit content за межами Penpot, Show in view mode, проміжки й відступи, Layout
+element (absolute, z-index, margin, min / max), розрахунок розкладки як у Penpot; знайдено й виправлено Esc у меню, що
+знімав виділення; `db2fff8` порядок рядків перетягуванням і Show in exports. Джерело —
+`raw/projects/penpot-ai/2026-10-15-pen-effects-layout-fields.md`.
 
 ## [2026-10-15] Перенос до 100 %: кілька шарів у Design, меню шарів і полотна
 

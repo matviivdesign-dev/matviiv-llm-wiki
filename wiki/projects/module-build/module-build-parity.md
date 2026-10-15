@@ -5,6 +5,7 @@ created: 2026-10-15
 updated: 2026-10-15
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-10-15-pen-effects-layout-fields.md
   - raw/projects/penpot-ai/2026-10-15-multi-design-layer-menu.md
   - raw/notes/2026-10-15-verify-port-one-to-one.md
   - raw/projects/penpot-ai/2026-10-15-pages-keys-toggles.md
@@ -45,9 +46,13 @@ tags: [module-build, parity]
 4. ✅ Кілька шарів у Design зі значеннями «Mixed» — `6ba975d` (лишились у Mixed поля тексту й секції одного шару).
 5. ✅ Меню шару в панелі шарів, підсвітка, зум до шару, згорнути все; Copy as SVG / PNG / text, Copy link, Select layer,
    Rename, розкладка з меню — `3edc412` (Copy as CSS — з Inspect).
-6. Перо, олівець і редагування вузлів контуру; Flatten, Stroke to path.
-7. Ефекти: тінь drop/inner, приховати обведення / тінь / розмиття, порядок, dash/gap; поля розкладки, яких немає в
-   панелі (margin, min/max, absolute, z-index).
+6. ✅ Перо, олівець, редагування вузлів контуру — `d2c2915`. Лишились: злити / з'єднати / роз'єднати вузли (⌘J, J, K),
+   режими M / P, прилипання вузлів, Flatten, Stroke to path.
+7. ✅ Ефекти — `12c0bb1` (16 режимів накладання, тінь drop / inner, «очі», пунктир, два розмиття); поля борда й
+   розкладки — `51f1f29` (пресети з пошуком, Fit content, Show in view mode, проміжки й відступи як у Penpot, Layout
+   element: absolute, z-index, margin, min / max; розрахунок розкладки й grid над фігурами як у Penpot); порядок
+   заливок / обведень / тіней і Show in exports — `db2fff8` (усе 2026-10-15). Свідоме відхилення й питання —
+   у [[waiting]]. Fix when scrolling — з пакетом 10, параметри комірки grid — з 11.
 8. Inspect / код для розробників.
 9. Кошик на dashboard і організація файлів (перенести, кілька, pin, пошук по команді), експорт `.penpot`.
 10. Перегляд: клавіші, zoom, повний екран, режими взаємодій, прокрутка дошок.
@@ -58,6 +63,8 @@ tags: [module-build, parity]
 **Після пакетів** (Богдан, 2026-10-15: «після того як завершиш проходься по всьому функціоналу і порівнюй чи все
 переніс 1 в 1»): повторна звірка з кодом по всіх 761 пункту і перевірка руками — кожна функція в старому
 module.build на Penpot (:9001) і в новому застосунку поряд; розбіжності — новими пакетами.
+
+Урок звірки: «як у Penpot» у коментарі ще не означає так у коді — [[as-penpot-in-comment-not-in-code]].
 
 Поза паритетом: агент, що правитиме вузли Nodes, — старий модуль цього не вмів («You can't edit flows yet»), тож це
 нова функція, не перенос (2026-10-15).
