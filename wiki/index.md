@@ -70,6 +70,11 @@ _Порожньо._
 - [[matviiv-video-gotchas]] — технічні пастки: S3 checksum, Vercel symlink, Next 16, Cap-протокол, нотаризація
 - [[matviiv-video-open-issues]] — що лишилось: перший вхід у Supabase, Resend/SMTP, Google-вхід, DNS, CORS, HEVC
 
+### otie
+
+- [[otie]] — macOS-застосунок для живого перекладу системного звуку (Swift, MLX, 100 мов, EN→UK), форк live-translator
+- [[otie-promo-video]] — промо-ролик на 30 с з англійською озвучкою: сцени, Kokoro + GSAP + Playwright/ffmpeg, пастки
+
 ### module.build
 
 - [[module-build-active-access]] — guards, локальні чернетки, restore Undo і контрольні копії перед злиттям; retry та межі

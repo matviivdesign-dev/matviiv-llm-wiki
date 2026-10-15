@@ -4,6 +4,7 @@ title: "Чекає на Богдана"
 created: 2026-10-12
 updated: 2026-10-15
 sources:
+  - raw/projects/otie/2026-10-15-promo-video-session.md
   - raw/projects/penpot-ai/2026-10-15-package12-svg-dashboard-account.md
   - raw/projects/penpot-ai/2026-10-15-package12-nodes-menus-search-assets.md
   - raw/projects/penpot-ai/2026-10-15-pen-effects-layout-fields.md
@@ -271,6 +272,11 @@ ingest: що вирішено — закреслюється з датою й л
 
 ## Інші проекти
 
+- 2026-10-15 — [[otie]], промо-ролик ([[otie-promo-video]]):
+  (1) як вимовляється назва? У ролику звучить «Оу-ті» («Oh-tee»), бо написане «Otie» синтезатор читає як «Odie»;
+  (2) «FREE» у фінальних титрах взято з лендінгу. Otie справді буде безкоштовним?
+  (3) де використовувати ролик і чи потрібні інший голос, версія 9:16, субтитри, музика? Вихідники лежать у
+  тимчасовій папці сесії: переносити їх у постійне місце?
 - 2026-10-01 (за [[me]]) — [[matviiv-video]]: DNS/CORS і прод-гілка Vercel.
 
 ## Сама wiki
