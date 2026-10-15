@@ -5,6 +5,7 @@ created: 2026-10-15
 updated: 2026-10-15
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-10-15-package13-teams-share-account.md
   - raw/projects/penpot-ai/2026-10-15-package12-svg-dashboard-account.md
   - raw/projects/penpot-ai/2026-10-15-package12-nodes-menus-search-assets.md
   - raw/projects/penpot-ai/2026-10-15-grid-picker-palettes.md
@@ -82,8 +83,10 @@ tags: [module-build, parity]
     Variables); перейменування / завантаження родини шрифтів у старому модулі сховане — не потрібне. Свідомо не
     перенесено: вікно новинок 2.18 (реклама Penpot Enterprise), анкета онбордингу (аналітика Penpot), Subscription /
     Integrations — на підтвердження в [[waiting]]; Plugins і MCP server — теж там.
-13. Потребує сервера чи пошти: посилання на перегляд, ролі, запрошення, webhooks, сповіщення (разом з етапом 6);
-    з пакета 12 сюди перейшли зміна e-mail, видалення акаунта, сповіщення поштою, «Create new team».
+13. ✅ Сервер і пошта (2026-10-15): команди й ролі (owner / admin / editor / viewer), Personal Projects, Create new
+    team, меню команди, запрошення листом на 7 днів — `b603284`; Share prototypes, посилання на перегляд — `f3771f6`;
+    листи про коментарі, Notifications ▸ Email, Change email, Remove account, Request access — `d726f1f`. Webhooks не
+    перенесено: старий модуль їх не показує. Для деплою потрібен SMTP — питання в [[waiting]].
 
 **Після пакетів** (Богдан, 2026-10-15: «після того як завершиш проходься по всьому функціоналу і порівнюй чи все
 переніс 1 в 1»): повторна звірка з кодом по всіх 761 пункту і перевірка руками — кожна функція в старому

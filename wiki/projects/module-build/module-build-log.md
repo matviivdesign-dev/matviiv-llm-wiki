@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-10-15
 sources:
+  - raw/projects/penpot-ai/2026-10-15-package13-teams-share-account.md
   - raw/projects/penpot-ai/2026-10-15-package12-svg-dashboard-account.md
   - raw/projects/penpot-ai/2026-10-15-package12-nodes-menus-search-assets.md
   - raw/projects/penpot-ai/2026-10-15-grid-picker-palettes.md
@@ -130,6 +131,14 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-15] Перенос до 100 %: пакет 13 закрито — команди, запрошення, посилання на перегляд, листи
+
+`b603284` команди й ролі як у Penpot (Personal Projects, Create new team, меню команди, viewer лише читає й
+коментує, запрошення листом на 7 днів; пошта через SMTP або вихідну теку сервера); `f3771f6` Share prototypes —
+посилання на перегляд вибраних сторінок для людей поза командою; `d726f1f` листи про коментарі, Notifications ▸
+Email, Change email, Remove account, Request access (і виправлено діалоги профілю, що надсилали його форму). Webhooks
+не перенесено — старий модуль їх не показує. Джерело — `raw/projects/penpot-ai/2026-10-15-package13-teams-share-account.md`.
 
 ## [2026-10-15] Перенос до 100 %: пакет 12 закрито — SVG шарами, шрифти, dashboard, Your account
 
