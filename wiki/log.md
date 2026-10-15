@@ -1799,3 +1799,9 @@ Failed receipts, пізніші edits і save-only Retry без нового mer
 ## [2026-10-15] ingest | module.build: Inspect, кошик dashboard, PDF, .penpot
 Пакети 8–9 (`c1ddb8a`, `6586a2a`, `4b43a99`, `f4aea14`): raw `2026-10-15-inspect-dashboard-export.md`, паритет, журнал, хаб, `me.md`;
 нових питань до Богдана нема (`waiting.md` без змін), тема [[as-penpot-in-comment-not-in-code]] не доповнювалась.
+
+## [2026-10-15] ingest | module.build: перегляд як у Penpot
+
+`raw/projects/penpot-ai/2026-10-15-viewer.md` → [[module-build-parity]] (пакет 10 ✅ `40845f2`), [[module-build-log]],
+[[module-build]], [[module-build-next]] (рядок `viewer.mjs`), [[waiting]] (перегляд тепер на 100 %), [[me]] (1–10 з 13).
+Нових рішень і тем нема: зміна масштабу перегляду — питання в [[waiting]], а не окреме рішення.

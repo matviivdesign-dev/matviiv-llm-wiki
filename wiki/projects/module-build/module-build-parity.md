@@ -5,6 +5,7 @@ created: 2026-10-15
 updated: 2026-10-15
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-10-15-viewer.md
   - raw/projects/penpot-ai/2026-10-15-inspect-dashboard-export.md
   - raw/projects/penpot-ai/2026-10-15-pen-effects-layout-fields.md
   - raw/projects/penpot-ai/2026-10-15-multi-design-layer-menu.md
@@ -53,13 +54,16 @@ tags: [module-build, parity]
    розкладки — `51f1f29` (пресети з пошуком, Fit content, Show in view mode, проміжки й відступи як у Penpot, Layout
    element: absolute, z-index, margin, min / max; розрахунок розкладки й grid над фігурами як у Penpot); порядок
    заливок / обведень / тіней і Show in exports — `db2fff8` (усе 2026-10-15). Свідоме відхилення й питання —
-   у [[waiting]]. Fix when scrolling — з пакетом 10, параметри комірки grid — з 11.
+   у [[waiting]]. Fix when scrolling — зроблено з пакетом 10 (`40845f2`), параметри комірки grid — з 11.
 8. ✅ Inspect / код для розробників і Copy as CSS — `c1ddb8a` (генерація коду Penpot у моделі, Styles / Computed / Code).
 9. ✅ Кошик і організація dashboard — `6586a2a` (кошик на 7 днів, кілька файлів, Move to, перетягування на проєкт,
    Pin, Duplicate проєкту, пошук по команді, Libraries); Export boards as PDF — `4b43a99`; Download Penpot file
    (.penpot) — `f4aea14`, перевірено імпортом у справжній Penpot 2.18.3. Лишилось: перенос між командами (одна
    команда), шрифти — перейменувати й завантажити родину (з пакетом 12).
-10. Перегляд: клавіші, zoom, повний екран, режими взаємодій, прокрутка дошок.
+10. ✅ Перегляд як у Penpot — `40845f2` (2026-10-15): відкривається на 100 % і на вибраній дошці, F — fit / fill,
+    + − ⇧0, прокрутка великої дошки, клавіші перегляду, G I / G C з робочої області, мініатюри дощок, вибір сторінки,
+    режими показу взаємодій, меню масштабу, повний екран, Inspect з деревом шарів, Fix when scrolling. Змінено:
+    раніше перегляд завжди вміщував дошку (питання — у [[waiting]]). Лишилось: посилання на перегляд і вхід (етап 6).
 11. Grid layout на полотні; піпетка й палітри (недавні кольори, RGB/HSV, нижні палітри).
 12. Решта: панель клавіш (?), focus mode, ассети й компоненти, профіль, токени JSON, SVG як вектори.
 13. Потребує сервера чи пошти: посилання на перегляд, ролі, запрошення, webhooks, сповіщення (разом з етапом 6).
