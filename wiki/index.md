@@ -27,6 +27,7 @@ tags: []
 - [[2026-10-14-module-build-user-capacity]] — ціль 1000: визначити профілі й SLO, провести capacity-тести; готовність не підтверджена
 - [[2026-10-14-module-build-photo-performance]] — 10k фото / 60 FPS: можливість, веб-Figma та чи потрібен такий масштаб module
 - [[2026-10-13-website-builder-for-module-build]] — єдина система Sitemap, Website й агента як Aura: web-модель, GrapesJS, сценарії та пілот
+- [[2026-10-15-otie-also-recognize]] — чи «Також розпізнавати» в Otie нормальна фіча: так як у Azure/AWS/Google, 5 ризиків, покращення
 - [[2026-10-15-webflow-framer-builder]] — що з open source для збирання як Webflow / Framer: правки поверх Make з логікою Onlook, не GrapesJS
 - [[2026-10-12-module-build-overview]] — загальний огляд module.build: два етапи, стан етапів плану, продаж, сервер, що чекає
 - [[2026-10-13-progress-percent]] — скільки зроблено з плану переписування на 2026-10-13: ≈ 65–70 % до переїзду, ≈ 55 % з етапом 7
@@ -74,6 +75,9 @@ _Порожньо._
 
 - [[otie]] — macOS-застосунок для живого перекладу системного звуку (Swift, MLX, 100 мов, EN→UK), форк live-translator
 - [[otie-promo-video]] — промо-ролик на 30 с з англійською озвучкою: сцени, Kokoro + GSAP + Playwright/ffmpeg, пастки
+- [[otie-log]] — журнал сесій Otie, найновіше зверху
+- [[otie-languages]] — мови розпізнавання й пари перекладу: «Також розпізнавати», вибір мови фрази, заміри на уроках
+- [[otie-performance]] — швидкодія: вкладки без перебудови (95 → 49 мс), орб на Core Animation (40–50 % → 0.1 % CPU)
 
 ### module.build
 

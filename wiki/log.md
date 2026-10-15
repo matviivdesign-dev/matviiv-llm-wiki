@@ -1863,3 +1863,9 @@ me (1–12 з 13), waiting (4 нові питання), доповнено рі�
 Оновлено me (активні проекти, Зараз), waiting (+3 питання), index. Окремого рішення нема: стосується одного проекту.
 Теми нема: одне джерело. qmd не оновлено: гілка в окремому worktree, а колекція індексує основну копію.
 Після merge — `qmd update` і `qmd context add` для `raw/projects/otie` і `wiki/projects/otie`.
+
+## [2026-10-15] ingest | otie — мови в уроках, пари, швидкодія, орб на Core Animation
+
+Сирий запис `raw/projects/otie/2026-10-15-languages-performance-session.md`. Нові сторінки [[otie-log]], [[otie-languages]],
+[[otie-performance]], відповідь [[2026-10-15-otie-also-recognize]]; оновлено хаб [[otie]], me, waiting (+5), index.
+Рішення не винесено (усе стосується одного проекту), теми нема (одне джерело). qmd не оновлено: гілка в worktree.
