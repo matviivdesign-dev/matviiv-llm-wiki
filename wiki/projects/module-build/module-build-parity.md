@@ -5,6 +5,7 @@ created: 2026-10-15
 updated: 2026-10-15
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-10-15-inspect-dashboard-export.md
   - raw/projects/penpot-ai/2026-10-15-pen-effects-layout-fields.md
   - raw/projects/penpot-ai/2026-10-15-multi-design-layer-menu.md
   - raw/notes/2026-10-15-verify-port-one-to-one.md
@@ -53,8 +54,11 @@ tags: [module-build, parity]
    element: absolute, z-index, margin, min / max; розрахунок розкладки й grid над фігурами як у Penpot); порядок
    заливок / обведень / тіней і Show in exports — `db2fff8` (усе 2026-10-15). Свідоме відхилення й питання —
    у [[waiting]]. Fix when scrolling — з пакетом 10, параметри комірки grid — з 11.
-8. Inspect / код для розробників.
-9. Кошик на dashboard і організація файлів (перенести, кілька, pin, пошук по команді), експорт `.penpot`.
+8. ✅ Inspect / код для розробників і Copy as CSS — `c1ddb8a` (генерація коду Penpot у моделі, Styles / Computed / Code).
+9. ✅ Кошик і організація dashboard — `6586a2a` (кошик на 7 днів, кілька файлів, Move to, перетягування на проєкт,
+   Pin, Duplicate проєкту, пошук по команді, Libraries); Export boards as PDF — `4b43a99`; Download Penpot file
+   (.penpot) — `f4aea14`, перевірено імпортом у справжній Penpot 2.18.3. Лишилось: перенос між командами (одна
+   команда), шрифти — перейменувати й завантажити родину (з пакетом 12).
 10. Перегляд: клавіші, zoom, повний екран, режими взаємодій, прокрутка дошок.
 11. Grid layout на полотні; піпетка й палітри (недавні кольори, RGB/HSV, нижні палітри).
 12. Решта: панель клавіш (?), focus mode, ассети й компоненти, профіль, токени JSON, SVG як вектори.

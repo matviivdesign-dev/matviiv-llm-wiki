@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-10-15
 sources:
+  - raw/projects/penpot-ai/2026-10-15-inspect-dashboard-export.md
   - raw/projects/penpot-ai/2026-10-15-pen-effects-layout-fields.md
   - raw/projects/penpot-ai/2026-10-15-multi-design-layer-menu.md
   - raw/projects/penpot-ai/2026-10-15-pages-keys-toggles.md
@@ -125,6 +126,12 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-15] Перенос до 100 %: Inspect, кошик, PDF, .penpot
+
+`c1ddb8a` Inspect і Copy as CSS (генерація коду Penpot у моделі); `6586a2a` кошик і організація dashboard (знайдено
+меню картки, обрізане самою карткою); `4b43a99` Export boards as PDF; `f4aea14` Download Penpot file (.penpot) —
+імпортується в справжній Penpot 2.18.3. Джерело — `raw/projects/penpot-ai/2026-10-15-inspect-dashboard-export.md`.
 
 ## [2026-10-15] Перенос до 100 %: перо, ефекти, поля борда й розкладки
 
