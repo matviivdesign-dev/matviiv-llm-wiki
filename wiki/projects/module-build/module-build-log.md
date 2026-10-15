@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-10-15
 sources:
+  - raw/projects/penpot-ai/2026-10-15-package24-history-comments-header.md
   - raw/projects/penpot-ai/2026-10-15-package23-prototype-inspect-viewer.md
   - raw/projects/penpot-ai/2026-10-15-package22-color-variables-svg.md
   - raw/projects/penpot-ai/2026-10-15-package21-components-libraries.md
@@ -140,6 +141,12 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-15] Пакет 24: історія, версії, коментарі, шапка
+
+`87fdf63` — вкладка History з частинами History / Actions (кроки сесії словами Penpot, перехід до кроку, подробиці),
+фільтр версій за автором і права автора; Mentions і підтвердження видалення треду; назва проєкту веде в dashboard,
+Share запрошує до команди. Джерело — `raw/projects/penpot-ai/2026-10-15-package24-history-comments-header.md`.
 
 ## [2026-10-15] Пакет 23: прототип, Inspect, перегляд
 
