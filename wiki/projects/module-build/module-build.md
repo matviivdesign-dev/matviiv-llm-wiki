@@ -5,6 +5,7 @@ created: 2026-10-03
 updated: 2026-10-15
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-10-15-package12-nodes-menus-search-assets.md
   - raw/notes/2026-10-15-port-everything-100.md
   - raw/projects/penpot-ai/2026-10-15-slides-zoom-lens-board-parity.md
   - raw/projects/penpot-ai/2026-10-15-pen3d-parity.md
@@ -218,9 +219,10 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
 ## Зараз (2026-10-15)
 
 Продуктовий трек: перенос до 100 % ([[2026-10-15-module-build-port-to-100]]) — з 13 пакетів [[module-build-parity]]
-зроблено 1–11 (до `021b7bb`, 2026-10-15: мінімапа, сторінки, клавіші, кілька шарів, меню шарів, перо й вузли, ефекти,
-поля борда й розкладки, Inspect, кошик і організація dashboard, PDF, .penpot, перегляд як у Penpot, сітка на полотні,
-піпетка й палітри). Архітектурний трек (Codex) на паузі; його незакомічені зміни лежать у дереві.
+зроблено 1–11 (до `021b7bb`, 2026-10-15), пакет 12 іде: вузли контуру, меню фігури й головне меню Penpot, пошук шарів,
+ассети, Stroke to path, режим фокуса, панель клавіш (до `652a166`, 2026-10-15). Звірка з живим старим модулем: ціль —
+він, не стоковий Penpot ([[2026-10-15-parity-target-is-old-module]]). Архітектурний трек (Codex) на паузі; його
+незакомічені зміни лежать у дереві.
 
 Поточний архітектурний результат — `c3bfbf3`: lost receipt/SIGKILL і нові peer edits до stale draft reconnect.
 Чиста копія: 547 основних тестів + 46 PG, type/arch/docs. Retry приймає новий peer revision без повернення
@@ -266,9 +268,9 @@ retry; 356 тестів + 2 PostgreSQL-тести й ізольований brow
 
 ## Наступний крок (записано 2026-10-13, ніч, після рамки групи й зміни пароля)
 
-2026-10-15 (після `021b7bb`): пакет 12 з [[module-build-parity]] — решта: панель клавіш (?), focus mode, ассети й
-компоненти, профіль, токени JSON, SVG як вектори, ⌘H, ⇧T, ⌥Q, дії з вузлами контуру; далі 13 (сервер і пошта), потім
-звірка всього 1 в 1 зі старим модулем.
+2026-10-15 (після `652a166`): решта пакета 12 з [[module-build-parity]] — SVG як вектори, налаштування профілю,
+клавіші dashboard, шрифти, анкета онбордингу, вікно новинок, каруселька шаблонів; далі 13 (сервер і пошта), потім
+звірка всього 1 в 1 зі старим модулем (латка й живий модуль на :9001).
 
 Архітектурний трек на 2026-10-13: checks, restore/durable save, schema, shared application apply, safe batches
 та HTTP/new WS admission, active WS guards, чернетки, restore Undo, recovery copies і backup/restore ordering реалізовано локально.

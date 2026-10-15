@@ -4,6 +4,7 @@ title: «Як у Penpot» у коментарі не означає «як у Pe
 created: 2026-10-15
 updated: 2026-10-15
 sources:
+  - raw/projects/penpot-ai/2026-10-15-package12-nodes-menus-search-assets.md
   - raw/projects/penpot-ai/2026-10-15-pen-effects-layout-fields.md
   - raw/projects/penpot-ai/2026-10-15-pages-keys-toggles.md
   - raw/projects/penpot-ai/2026-10-15-parity-panels.md
@@ -26,8 +27,12 @@ tags: [module-build, parity]
   (`raw/projects/penpot-ai/2026-10-15-pages-keys-toggles.md`), потім знайдено ще гонку в перевішуванні обробника
   (`51f1f29`).
 
+- Навпаки теж буває: зроблено точно як у стоковому Penpot, а старий модуль змінив Penpot латкою — F у модулі
+  інструмент дошки, фокус на ⇧F; помітила це лише проба живого модуля
+  (`raw/projects/penpot-ai/2026-10-15-package12-nodes-menus-search-assets.md`, [[2026-10-15-parity-target-is-old-module]]).
+
 ## Що з цього випливає
 
-Звірку робити з кодом Penpot (кеш `~/.cache/penpot-frontend`), а не з пам'яті чи скриншота; «як у Penpot» у коментарі
+Звірку робити з кодом Penpot (кеш `~/.cache/penpot-frontend`) і латкою старого модуля, а спірне — пробою живого модуля, а не з пам'яті чи скриншота; «як у Penpot» у коментарі
 ставити лише після такої звірки. Повторна звірка всіх 761 пункту після пакетів (прохання Богдана) має перевіряти й
 те, що вже позначено «є».

@@ -1812,3 +1812,9 @@ Failed receipts, пізніші edits і save-only Retry без нового mer
 `021b7bb`), [[module-build-log]], [[module-build]], [[module-build-next]] (рядки `grid-edit.mjs`, `color-picker.mjs`),
 [[waiting]] (розміщення в сітці, перезняття еталона), [[me]] (1–11 з 13); нове рішення
 [[2026-10-15-recapture-fixture-on-intended-change]], доповнено тему [[old-checks-find-bugs]].
+
+## [2026-10-15] ingest | module.build — пакет 12: вузли, меню, пошук, ассети; звірка зі старим модулем
+
+Сирий запис `raw/projects/penpot-ai/2026-10-15-package12-nodes-menus-search-assets.md`: сім комітів пакета 12 (до `652a166`),
+проба живого модуля (:9001). Оновлено parity, журнал і хаб проєкту, тему as-penpot-in-comment, me, waiting (2 нові
+питання); нове рішення [[2026-10-15-parity-target-is-old-module]].
