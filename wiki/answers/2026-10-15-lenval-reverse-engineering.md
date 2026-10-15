@@ -12,6 +12,7 @@ tags: [reverse-engineering, webflow, webcodecs, webgl, three-js, gsap]
 Питання Богдана (2026-10-15): «зроби реверс інженіринг https://lenvalproperties.com/».
 Зібрано з `raw/notes/2026-10-15-lenval-reverse-engineering.md`: curl, byte-range запити, браузер.
 Тема — [[premium-site-teardowns]].
+Демо прийомів, відтворених з нуля (2026-10-15): https://claude.ai/artifact/TAh7GA3BZageGRVVufLWGX
 
 ## Відповідь
 

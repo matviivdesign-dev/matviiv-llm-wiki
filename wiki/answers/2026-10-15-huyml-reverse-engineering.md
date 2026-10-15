@@ -13,6 +13,7 @@ tags: [reverse-engineering, framer, webgl, three-js, gsap]
 Питання Богдана (2026-10-15): «https://rea.tools/ - а ти можеш реверс інженерію зробити з ось цим сайтом - https://huyml.co/».
 Зібрано з `raw/notes/2026-10-15-huyml-reverse-engineering.md`: curl, браузер, REA CLI, source maps.
 Інструмент — [[2026-10-15-rea-install]]. Тема — [[premium-site-teardowns]].
+Демо прийомів, відтворених з нуля (2026-10-15): https://claude.ai/artifact/TAh7GA3BZageGRVVufLWGX
 
 ## Відповідь
 
