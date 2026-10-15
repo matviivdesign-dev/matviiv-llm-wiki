@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-10-15
 sources:
+  - raw/projects/penpot-ai/2026-10-15-package19-layouts.md
   - raw/projects/penpot-ai/2026-10-15-package18-design-tab.md
   - raw/projects/penpot-ai/2026-10-15-packages14-17-side-browser.md
   - raw/notes/2026-10-15-side-browser-port.md
@@ -135,6 +136,12 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-15] Пакет 19: розкладки
+
+`42f1083` — Auto layout старого модуля (третій вид розкладки з Figma-контролами, позначка в `.penpot`), ручки
+padding / gap / margin на полотні, вставка у flex між шарами з лінією-індикатором, віджет обмежень Penpot, дрібне в
+сітках, scrub полів одним кроком. Джерело — `raw/projects/penpot-ai/2026-10-15-package19-layouts.md`.
 
 ## [2026-10-15] Пакет 18: вкладка Design для кількох шарів
 
