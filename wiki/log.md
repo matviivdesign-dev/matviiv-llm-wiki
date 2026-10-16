@@ -1929,3 +1929,9 @@ waiting); окреме рішення й тема не потрібні.
 
 `raw/projects/penpot-ai/2026-10-17-space-pan-after-click.md`: `36f1021` у `fix/space-pan`. Оновлено журнал, waiting (питання злиття). Тема [[old-checks-find-bugs]] уже має приклад
 першого дотику за сьогодні — окремо не доповнював. me.md — без змін.
+
+## [2026-10-17] ingest | module.build — Ponytail у Claude Code, не в Make
+
+`raw/projects/penpot-ai/2026-10-17-ponytail.md`: нове рішення [[2026-10-17-ponytail-in-claude-code-not-make]], журнал,
+waiting (до питання злиття `fix/space-pan` додано `c2ee4a2`). me.md — без змін (інструмент роботи, не зміна стану). qmd не
+оновлено: колекція індексує основний checkout wiki, а ця гілка в окремому worktree.

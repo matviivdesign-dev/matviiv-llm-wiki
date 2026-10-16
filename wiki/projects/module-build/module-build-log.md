@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-10-17
 sources:
+  - raw/projects/penpot-ai/2026-10-17-ponytail.md
   - raw/projects/penpot-ai/2026-10-17-space-pan-after-click.md
   - raw/projects/penpot-ai/2026-10-17-shader-layers-merge.md
   - raw/projects/penpot-ai/2026-10-17-shader-layers-drag-fixes.md
@@ -150,6 +151,14 @@ tags: []
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
 
+
+## [2026-10-17] Ponytail: у Claude Code, не в Make
+
+«можеш імплементувати на module build цей плагін» (github.com/DietrichGebert/ponytail): вбудовано в агента Make (рівні, Review /
+Audit, смуга з вартістю; e2e 11/11), але на «наскільки це доречно і безпечно» оцінка — правила суперечать Make, і Богдан
+сказав «постав у клод код … забери з make». Make прибрано (патч поза репо); Ponytail 5.3.1 стоїть у Claude Code в
+`~/module.build-next`, область local. Попутно `c2ee4a2` у `fix/space-pan`: e2e модулів чекав список без Shaders.
+Рішення — [[2026-10-17-ponytail-in-claude-code-not-make]]. Джерело — `raw/projects/penpot-ai/2026-10-17-ponytail.md`.
 
 ## [2026-10-17] Пробіл не панорамував після кліку по кнопці
 
