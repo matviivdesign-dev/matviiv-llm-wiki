@@ -1917,3 +1917,10 @@ waiting); окреме рішення й тема не потрібні.
 Capture та evidence: `raw/notes/2026-10-17-module-build-architecture-continuation.md`, `raw/notes/2026-10-17-module-build-release-security-shutdown.md`.
 Оновлено [[module-build-executable-architecture]], [[module-build]], [[me]], [[waiting]], [[index]]: 745 тестів, clean UI, scoped dependency fixes, startup/shutdown; не production certification.
 Нової міжпроєктної policy/теми немає: це виконання наявного рішення; pause 15.10 замінено новою командою, parity track не змінено. Пошук qmd ще не переіндексовано.
+
+## [2026-10-17] ingest | module.build — увесь залишок до 1 в 1 перевірено й зафіксовано
+
+Сирий запис `raw/projects/penpot-ai/2026-10-17-remaining-scope-audit.md` (дев'ять агентів, HEAD `c520fb5`): із 575
+відкритих пунктів звірки 2026-10-15 зроблено 350, лишилось 226; інвентар даних старого модуля для пакета 28. Нові сторінки
+[[module-build-remaining-scope]] (чек-лист за пакетами 26–29, план 28a–28h) і [[module-build-handoff]] (як іншій сесії
+продовжити). Оновлено хаб, parity, оцінку, me; у waiting — 11 рішень пакета 28. Рішення на кілька проєктів і нової теми нема.

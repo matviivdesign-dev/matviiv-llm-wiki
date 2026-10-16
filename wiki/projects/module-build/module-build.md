@@ -5,6 +5,7 @@ created: 2026-10-03
 updated: 2026-10-17
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-10-17-remaining-scope-audit.md
   - raw/notes/2026-10-17-module-build-architecture-continuation.md
   - raw/notes/2026-10-17-module-build-release-security-shutdown.md
   - raw/projects/penpot-ai/2026-10-15-package26-agent.md
@@ -298,7 +299,9 @@ drills. Черга — `module.build-next/docs/architecture/release-readiness.md
 
 2026-10-15 (після `bc367d5`): решта пакета 26 — курсори агента й рамкування варіантів; картинки, контури, булеві,
 SVG і веб-картинки для агента; підказки під тип файла й 3D-критик; контекст із кожним повідомленням; плаваючий чат.
-Далі 27–28 [[module-build-parity]]. Чи вести далі в режимі «бери наступне» — у [[waiting]];
+Далі 27–28 [[module-build-parity]]. 2026-10-17: увесь залишок перевірено по коду й зафіксовано —
+[[module-build-remaining-scope]] (226 пунктів, пакети 26–29, план імпорту), як продовжити іншій сесії —
+[[module-build-handoff]]. Чи вести далі в режимі «бери наступне» — у [[waiting]];
 питання — у [[waiting]]. Бічний браузер у живому застосунку — після перезапуску мосту (`npm run dev:bridge`).
 
 Архітектурний трек на 2026-10-13: checks, restore/durable save, schema, shared application apply, safe batches
@@ -335,6 +338,8 @@ Offline conflict policy й NFR — [[waiting]];
 
 ## Сторінки проєкту
 
+- [[module-build-remaining-scope]] — що лишилось до 1 в 1 (2026-10-17): 226 пунктів по пакетах 26–29, план імпорту 28a–28h
+- [[module-build-handoff]] — як іншій сесії продовжити перенос: де що, чужі зміни в дереві, тести, коміт без чужого, запис у wiki
 - [[module-build-executable-architecture]] — план, критерії готовності й результати перевірюваної архітектури нового застосунку
 - [[module-build-durable-save]] — наступний зріз: підтверджений запис, помилки БД, retry без повторного restore
 - [[module-build-schema-separation]] — модель без залежності від рендерера: контракт, перевірки й стан
