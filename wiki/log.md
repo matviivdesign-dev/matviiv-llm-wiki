@@ -1878,3 +1878,9 @@ me (1–12 з 13), waiting (4 нові питання), доповнено рі�
 me, waiting (+9 питань релізу, 1 закреслено), index. Окремих рішень у decisions/ нема: автозбереження, ліцензія й GRDB
 стосуються лише Otie (записані на сторінках проекту). qmd не оновлено: гілка в worktree; після merge — `qmd update` і
 `qmd context add` для `raw/projects/otie`, `wiki/projects/otie`.
+
+## [2026-10-16] ingest | otie — аудит на баги й безпеку перед продакшеном
+
+Сирий запис `raw/projects/otie/2026-10-16-production-audit.md`. Оновлено [[otie-release]] (аудит, беклог, виправлено
+хибне твердження про тернарні `Text`), [[otie-log]], хаб [[otie]], me, waiting (+3: ключ Gemini, стара копія, дозвіл Orca),
+index. Рішень у decisions/ нема (лише Otie); теми нема — «свіжий код з High-багами при зелених тестах» поки в одному проекті.

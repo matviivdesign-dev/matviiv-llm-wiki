@@ -40,6 +40,7 @@ sources:
   - raw/notes/2026-10-13-module-build-active-access.md
   - raw/projects/penpot-ai/2026-10-13-access-boundary-implementation.md
   - raw/projects/otie/2026-10-16-release-audit-search-session.md
+  - raw/projects/otie/2026-10-16-production-audit.md
 tags: []
 ---
 # Чекає на Богдана
@@ -297,6 +298,13 @@ ingest: що вирішено — закреслюється з датою й л
   (7) OpenAI та Anthropic у налаштуваннях: сховати чи доробити?
   (8) чи стає репозиторій Otie публічним?
   (9) бібліотечний чат у хмарному режимі шле в Gemini уривки з кількох сесій одразу — прийнятно, чи лише локально?
+- 2026-10-16 — [[otie]], аудит на баги й безпеку ([[otie-release]]):
+  (1) перевипустити ключ Gemini в Google AI Studio і вставити новий в Otie: старий лежав відкритим текстом у
+  `~/Library/Caches/design.matviiv.otie/Cache.db` (кеш стерто, але ключ був на диску).
+  (2) стара копія в `/Applications` (3 жовтня) досі запущена поруч із новою: її код ще пише ключ у кеш і не бере замок
+  однієї копії — закрити її і поставити нову збірку (те саме, що питання 2026-10-15 (2)).
+  (3) Orca не читає дерево доступності Otie («AX reads blocked») — перемкнути Orca Computer Use у «Системні
+  налаштування → Приватність і безпека → Доступність», щоб перевірити підписи VoiceOver наживо.
 - 2026-10-01 (за [[me]]) — [[matviiv-video]]: DNS/CORS і прод-гілка Vercel.
 
 ## Сама wiki
