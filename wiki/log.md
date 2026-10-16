@@ -1884,3 +1884,10 @@ me, waiting (+9 питань релізу, 1 закреслено), index. Ок�
 Сирий запис `raw/projects/otie/2026-10-16-production-audit.md`. Оновлено [[otie-release]] (аудит, беклог, виправлено
 хибне твердження про тернарні `Text`), [[otie-log]], хаб [[otie]], me, waiting (+3: ключ Gemini, стара копія, дозвіл Orca),
 index. Рішень у decisions/ нема (лише Otie); теми нема — «свіжий код з High-багами при зелених тестах» поки в одному проекті.
+
+## [2026-10-16] ingest | otie — полювання на баги, пісочниця, App Store
+
+Сирий запис `raw/projects/otie/2026-10-16-evening-bughunt-sandbox-appstore.md`. Нова сторінка [[otie-app-store]], рішення [[2026-10-16-otie-app-store-sandbox]], тема
+[[green-tests-miss-what-a-hunt-finds]] (вже два джерела Otie). Оновлено хаб [[otie]], [[otie-log]], [[otie-release]],
+[[otie-search]], me, waiting (+2 блоки: App Store і 14 питань агентів; 2 закреслено, 1 частково), index. qmd не
+оновлено: гілка в worktree; після merge — `qmd update`.
