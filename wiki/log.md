@@ -1905,3 +1905,8 @@ waiting); окреме рішення й тема не потрібні.
 `raw/projects/penpot-ai/2026-10-16-shader-layers.md`: гілка `feat/shader-layer` (`56bbc4b`, `0a6829d`), не в `main`. Оновлено журнал,
 хаб, пастки, відповідь, me, waiting (злиття, перевірка в Arc, що далі). Окрема сторінка в decisions не потрібна: рішення стосується лише module.build.
 
+## [2026-10-16] ingest | module.build — шейдерні шари: покращення й ⌘Z 3D-шарів
+
+`raw/projects/penpot-ai/2026-10-16-shader-layers-improvements.md`: `820e31c`…`17f1ab6` у гілці `feat/shader-layer`. Оновлено журнал, хаб, module-build-next, пастки, відповідь, waiting
+(лишки шейдерів; прибирання ресурсів на сервері). Нової теми чи рішення нема: той самий проект, те саме джерело.
+

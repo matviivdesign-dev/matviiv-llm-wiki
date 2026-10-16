@@ -5,6 +5,7 @@ created: 2026-10-11
 updated: 2026-10-16
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-10-16-shader-layers-improvements.md
   - raw/projects/penpot-ai/2026-10-16-shader-layers.md
   - raw/projects/penpot-ai/2026-10-15-inspect-dashboard-export.md
   - raw/projects/penpot-ai/2026-10-15-pen-effects-layout-fields.md
@@ -576,6 +577,9 @@ delete, абзац, рух каретки, виділення вказівник
   кладе шар із картинкою WebGPU-ефекту бібліотеки `shaders` (MIT, рушій shaders.com) — `shaderLayers.ts`,
   `shaderModel.ts`, `ShaderSection.tsx`, `ShaderLive.tsx`, `ShaderPlay.tsx`; секція Shader, Play на полотні, живі в
   Present (`Live3dLayers` планує і їх); модуль Shaders. Подробиці — `raw/projects/penpot-ai/2026-10-16-shader-layers.md`.
+  Далі того ж дня (`820e31c`…`17f1ab6`): WebP і пам'ять картинок, картка вибору з мініатюрами (`ShaderPicker.tsx`), 13 пресетів
+  (`shaderPresets.ts`), стос ефектів, своя картинка як шар і форма з шару сторінки (`shaderShapes.ts`, `sdfField.ts`), інструмент
+  агента `shaders` (`shaderAgent.ts`); 3D-шари: ⌘Z тепер перемальовує — `raw/projects/penpot-ai/2026-10-16-shader-layers-improvements.md`.
 - Slides (2026-10-13, ніч; коміт `282f16d`; етап 4, пункт 7): вкладка Presentation лівої панелі — дошки верхнього рівня
   як слайди в порядку читання (`slidesOf`, спільна з Present), картинки з рушія (`renderShapePixels`, по три, спершу
   видимі) в IndexedDB `mb-slides` з відбитком піддерева дошки, тож після перезавантаження вони одразу є і

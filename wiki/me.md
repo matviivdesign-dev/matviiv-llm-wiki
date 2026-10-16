@@ -4,6 +4,7 @@ title: "Me"
 created: 2026-07-26
 updated: 2026-10-16
 sources:
+  - raw/projects/penpot-ai/2026-10-16-shader-layers-improvements.md
   - raw/projects/penpot-ai/2026-10-16-shader-layers.md
   - raw/articles/2026-10-16-shaders-com.md
   - raw/notes/2026-10-15-codex-work-review.md
@@ -75,7 +76,8 @@ tags: []
 ## Зараз (2026-10-16)
 
 2026-10-16: попросив розібрати shaders.com «в рамках module build» і того ж дня — вбудувати їхній рушій: у
-[[module-build-next]] є шейдерні шари (кнопка ✦ Shader, Play, живі в Present), гілка не в `main` —
+[[module-build-next]] є шейдерні шари (кнопка ✦ Shader, Play, живі в Present; на «Роби» — вибір із мініатюрами, пресети,
+стос ефектів, фото й логотипи, інструмент агента), гілка не в `main` —
 [[2026-10-16-shaders-com-for-module-build]]. Чужі продукти як мірило для module.build — повторюваний патерн,
 [[outside-product-as-yardstick]].
 
