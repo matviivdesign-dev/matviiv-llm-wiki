@@ -6,6 +6,7 @@ updated: 2026-10-17
 status: active
 sources:
   - raw/projects/penpot-ai/2026-10-17-ponytail.md
+  - raw/projects/penpot-ai/2026-10-17-ponytail-wiki.md
 tags: [module-build, claude-code, tooling]
 ---
 
@@ -15,7 +16,9 @@ tags: [module-build, claude-code, tooling]
 ## Що вирішено
 
 - Ponytail («найменша зміна, що повністю працює», review / audit / debt, band із вартістю) — інструмент для того, хто
-  пише код module.build: стоїть у Claude Code в `~/module.build-next`, область `local` (2026-10-17, v5.3.1).
+  пише код module.build: стоїть у Claude Code в `~/module.build-next` і в `~/matviiv-llm-wiki` (звідки Богдан теж веде
+  module.build), область `local` (2026-10-17, v5.3.1). Review / audit із сесії wiki — з назвою теки:
+  «/ponytail-audit ~/module.build-next».
 - В агенті Make його немає: зроблене (рівні, Review / Audit, смуга) прибрано, патч збережено поза репо.
 
 ## Чому

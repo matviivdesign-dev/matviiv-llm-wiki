@@ -1935,3 +1935,8 @@ waiting); окреме рішення й тема не потрібні.
 `raw/projects/penpot-ai/2026-10-17-ponytail.md`: нове рішення [[2026-10-17-ponytail-in-claude-code-not-make]], журнал,
 waiting (до питання злиття `fix/space-pan` додано `c2ee4a2`). me.md — без змін (інструмент роботи, не зміна стану). qmd не
 оновлено: колекція індексує основний checkout wiki, а ця гілка в окремому worktree.
+
+## [2026-10-17] capture | Ponytail і в сесіях з wiki
+
+`raw/projects/penpot-ai/2026-10-17-ponytail-wiki.md`: Ponytail поставлено ще й у `~/matviiv-llm-wiki` (local). Оновлено рішення
+[[2026-10-17-ponytail-in-claude-code-not-make]]. me.md — без змін.
