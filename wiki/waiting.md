@@ -2,8 +2,10 @@
 type: hub
 title: "Чекає на Богдана"
 created: 2026-10-12
-updated: 2026-10-15
+updated: 2026-10-17
 sources:
+  - raw/notes/2026-10-17-module-build-architecture-continuation.md
+  - raw/notes/2026-10-17-module-build-release-security-shutdown.md
   - raw/projects/penpot-ai/2026-10-15-package26-agent.md
   - raw/projects/penpot-ai/2026-10-15-package25-dashboard-teams-account.md
   - raw/projects/penpot-ai/2026-10-15-package12-svg-dashboard-account.md
@@ -48,6 +50,13 @@ ingest: що вирішено — закреслюється з датою й л
 Джерела: хаби проектів, [[module-build-rewrite-plan]], [[module-build-open-issues]], [[me]].
 
 ## module.build — новий застосунок (`~/module.build-next`)
+
+- 2026-10-17 — архітектурний трек відновлено: дозвіл працювати послідовно локально отримано
+  (`raw/notes/2026-10-17-module-build-architecture-continuation.md`); це не дозвіл на push/deploy.
+  Перед зміною offline/restore поведінки лишається вибір: обидві версії + ручний вибір,
+  автоматичний CRDT merge чи restored version основна + offline recovery copy. Старе питання 13.10 нижче не закрито.
+  Для цілі 1000 users потрібні частка активних редакторів і максимум редакторів одного файла;
+  SLO/RPO/RTO та бюджет ще не визначені. Нові тести не підміняють ці рішення.
 
 - 2026-10-15 — пакет 26 ([[module-build-parity]], `raw/projects/penpot-ai/2026-10-15-package26-agent.md`): решту
   (курсори агента й рамкування варіантів; картинки, контури, булеві, SVG і веб-картинки для агента; підказки під тип

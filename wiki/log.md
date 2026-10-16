@@ -1725,6 +1725,18 @@ Failed receipts, пізніші edits і save-only Retry без нового mer
 Зафіксовано, що 8 synthetic clients не доводять місткість до 1000. Описано різні профілі навантаження, потрібні SLO/метрики й поетапний тест на цільовій інфраструктурі.
 Стартовий напрям — один app + PostgreSQL; LB/multi-server після вимірів та рішення про Yjs Pub/Sub або sharding. [[2026-10-14-module-build-user-capacity]], [[waiting]]. Джерело: `raw/notes/2026-10-14-module-build-1000-concurrent-users.md`.
 
+## [2026-10-14] ingest | module.build-next — JS/TS lint у CI
+
+Додано MB-LINT-001: 395 файлів без lint-помилок; локально 550 основних і 46 PostgreSQL тестів пройшли. Крок CI підготовлений, ще не запушений.
+Оновлено [[module-build-executable-architecture]] та [[index]]; джерело — `raw/notes/2026-10-14-module-build-ci-lint.md`.
+`me.md` не потребує змін: це технічна перевірка поточного проєкту; нових особистих фактів або питань до власника немає. Пошуковий індекс у цій задачі не оновлювався.
+
+## [2026-10-14] ingest | module.build-next — браузерний CI та visual snapshots
+
+MB-UI-CI-001: renderer із перевіркою хешів, окремий Linux ARM64 UI-job, Workspace-регресія та 4 visual-еталони. Локальний контейнерний прогін і 554 основні тести пройшли; негативні visual-контролі спрацювали.
+Оновлено [[module-build-executable-architecture]] та [[index]]; джерело — `raw/notes/2026-10-14-module-build-browser-ci.md`. Зміни не запушені, remote CI/merge enforcement не підтверджено.
+Нових особистих фактів чи питань немає, тому `me.md`/`waiting.md` незмінні. Пошуковий індекс не оновлювався.
+
 ## [2026-10-15] ingest | module.build-next — Sitemap дотягнуто до старого модуля; падіння dev-сервера
 
 `cf83cfc`, `a249924`: Z-лупа, нотатки на полотні sitemap (до Claude як context notes) і кілька мап на сторінці; e2e `sitemap-more` 17, `sitemap-tools` 14, `sitemap-spaces` 20, 578 unit. `58934d4`: `onStateless` більше не валить спільний сервер.
@@ -1899,3 +1911,9 @@ waiting); окреме рішення й тема не потрібні.
 
 Відповідь збережено: [[2026-10-17-module-build-remaining-estimate]] — ~90 % пунктів звірки (за зусиллями ~75–80 %),
 ~17–26 год роботи до «перенесено 1 в 1» (решта 26, 27, 28, фінальна звірка); етап 6 (переїзд) окремо. Хаб посилається.
+
+## [2026-10-17] ingest | module.build — відновлення архітектури, release/security/shutdown
+
+Capture та evidence: `raw/notes/2026-10-17-module-build-architecture-continuation.md`, `raw/notes/2026-10-17-module-build-release-security-shutdown.md`.
+Оновлено [[module-build-executable-architecture]], [[module-build]], [[me]], [[waiting]], [[index]]: 745 тестів, clean UI, scoped dependency fixes, startup/shutdown; не production certification.
+Нової міжпроєктної policy/теми немає: це виконання наявного рішення; pause 15.10 замінено новою командою, parity track не змінено. Пошук qmd ще не переіндексовано.

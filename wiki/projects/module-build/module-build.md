@@ -5,6 +5,8 @@ created: 2026-10-03
 updated: 2026-10-17
 status: active
 sources:
+  - raw/notes/2026-10-17-module-build-architecture-continuation.md
+  - raw/notes/2026-10-17-module-build-release-security-shutdown.md
   - raw/projects/penpot-ai/2026-10-15-package26-agent.md
   - raw/projects/penpot-ai/2026-10-15-package25-dashboard-teams-account.md
   - raw/projects/penpot-ai/2026-10-15-package24-history-comments-header.md
@@ -230,7 +232,11 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
   [[module-build-setup]]). Рішення про сервер не прийнято — TBD. 2026-10-09 Богдан: «Можеш все фіксанути. І
   підготувати продукт до проду і спільного використання» — де й як саме сервер, ще TBD.
 
-## Зараз (2026-10-15)
+## Зараз (2026-10-17)
+
+Архітектурний трек відновлено новою командою 17.10: release/security CI, startup validation і shutdown;
+745 тестів, clean-container UI пройшли. [[module-build-executable-architecture]] містить актуальні докази
+та межі; push/deploy і повна production-готовність не підтверджені. Продуктовий стан нижче — зріз 15.10.
 
 Продуктовий трек: перенос до 100 % ([[2026-10-15-module-build-port-to-100]]) — усі 13 пакетів [[module-build-parity]]
 зроблено (пакет 13 закрито `d726f1f`, 2026-10-15: команди й ролі, запрошення, посилання на перегляд, листи акаунта,
@@ -238,10 +244,10 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
 ще ~500 розбіжностей і 8 вад — нові пакети 14–28 у [[module-build-parity]]; 14–25, 26a–26g і бічний браузер
 зроблено (`d8e03fa`…`bc367d5`, 2026-10-15); далі — решта 26 (курсори агента, картинки/SVG/контури для агента,
 підказки під тип файла, плаваючий чат), потім 27–28. Звірка з живим старим модулем: ціль —
-він, не стоковий Penpot ([[2026-10-15-parity-target-is-old-module]]). Архітектурний трек (Codex) на паузі; його
-незакомічені зміни лежать у дереві.
+він, не стоковий Penpot ([[2026-10-15-parity-target-is-old-module]]). На 15.10 архітектурний трек (Codex) був на паузі;
+17.10 відновлено, див. вище; локальні зміни лежать у дереві.
 
-Поточний архітектурний результат — `c3bfbf3`: lost receipt/SIGKILL і нові peer edits до stale draft reconnect.
+Архітектурний результат на 14.10 — `c3bfbf3`: lost receipt/SIGKILL і нові peer edits до stale draft reconnect.
 Чиста копія: 547 основних тестів + 46 PG, type/arch/docs. Retry приймає новий peer revision без повернення
 видалених фігур/snapshot replay/нових recovery-пар. Returning draft без нових offline writes; не conflict policy.
 Runtime/кеш незмінні; [[module-build-executable-architecture]]. Не DB/host/disk crash чи всі crash windows.
@@ -286,6 +292,9 @@ retry; 356 тестів + 2 PostgreSQL-тести й ізольований brow
 переїзду — [[2026-10-17-module-build-remaining-estimate]] (2026-10-17: ~90 % пунктів, ~17–26 год роботи без етапу 6).
 
 ## Наступний крок (записано 2026-10-13, ніч, після рамки групи й зміни пароля)
+
+Архітектура, 17.10: full-stack browser із реальною session/DB, runtime security, readiness і deployment
+drills. Черга — `module.build-next/docs/architecture/release-readiness.md`; рішення про SLO/conflicts — [[waiting]].
 
 2026-10-15 (після `bc367d5`): решта пакета 26 — курсори агента й рамкування варіантів; картинки, контури, булеві,
 SVG і веб-картинки для агента; підказки під тип файла й 3D-критик; контекст із кожним повідомленням; плаваючий чат.

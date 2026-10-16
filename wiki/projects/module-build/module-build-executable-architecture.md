@@ -2,9 +2,14 @@
 type: project
 title: "module.build-next — виконувана архітектура"
 created: 2026-10-13
-updated: 2026-10-14
+updated: 2026-10-17
 status: active
 sources:
+  - raw/notes/2026-10-17-module-build-final-regressions.md
+  - raw/notes/2026-10-17-module-build-architecture-continuation.md
+  - raw/notes/2026-10-17-module-build-release-security-shutdown.md
+  - raw/notes/2026-10-14-module-build-browser-ci.md
+  - raw/notes/2026-10-14-module-build-ci-lint.md
   - raw/projects/penpot-ai/2026-10-14-intervening-save-implementation.md
   - raw/projects/penpot-ai/2026-10-14-intervening-save-report.json
   - raw/projects/penpot-ai/2026-10-14-intervening-save-context.json
@@ -101,6 +106,47 @@ sources:
 tags: [architecture, testing]
 ---
 # module.build-next — виконувана архітектура
+
+### Продовження 2026-10-17: release, security і shutdown
+
+За новою командою Богдана трек відновлено після паузи 15.10. Джерела:
+`raw/notes/2026-10-17-module-build-architecture-continuation.md` і
+`raw/notes/2026-10-17-module-build-release-security-shutdown.md`; код `c520fb5` + локальні зміни.
+
+- **Build/CI:** production smoke готового dist, immutable Actions, timeout/concurrency; clean ARM64
+  container пройшов build, Workspace, smoke і 4 незмінені visual-еталони. Виправлено EACCES font-copy.
+- **Security:** Gitleaks history/tree та negative control; high/critical dependency gate. Після scoped
+  оновлень npm audit: 0 high/critical, 7 moderate + 4 low — не нуль вразливостей.
+- **Startup/shutdown:** production config validation; один SIGINT/SIGTERM owner, HTTP/maintenance →
+  documents → DB, deadline/failure exit 1. Child signals і real document-server store barrier перевірено.
+- **Результат:** 745 основних тестів / 93 файли, type/lint/arch checks; 43 access + 3 persistence PG
+  після config і повторно після shutdown wiring. 285 модулів / 1164 edges / 2 exceptions / 22 features.
+  Фінальна перевірка: `raw/notes/2026-10-17-module-build-final-regressions.md`.
+
+Початкові 5 failures збережено в evidence; worker limit 2 не доводить усунення історичного retention.
+Remote CI/required checks/deploy не запускалися. Static browser smoke не є full-stack session/DB тестом;
+shutdown deadline не обіцяє нуль втрат при SIGKILL. Далі: full-stack browser, runtime security,
+readiness/metrics, migration/rollback, backup/restore. Повний список і команди —
+`module.build-next/docs/architecture/release-readiness.md`; продуктові рішення — [[waiting]].
+
+Перевірено локально 2026-10-14: **MB-UI-CI-001 — браузерний CI та візуальні еталони**.
+Окремий job `ui`: зафіксований Linux ARM64/Chromium, hash-checked renderer із репозиторію,
+наявні Workspace UI/offline/recovery/undo-тести та 4 скріншоти входу/реєстрації у light/dark.
+Чиста ізольована копія: встановлення залежностей, відновлення рендера, Workspace і всі visual comparisons — PASS.
+554 основні тести, lint/type/arch/docs — PASS. Навмисний зсув форми й відсутній еталон відхилені;
+оновлення еталонів у CI заборонено. Screenshots/trace/diff-звіти в Actions зберігаються 7 днів.
+Команда локального повторення: `npm run test:ui:container`; еталони переглянуто вручну.
+Зміни ще не запушені; це не віддалений CI-run чи required merge check. Renderer не перебудовувався
+з вихідного коду; visual coverage поки лише 4 стани форм, без mobile/canvas pixel parity.
+Джерело: `raw/notes/2026-10-14-module-build-browser-ci.md`.
+
+Перевірено локально 2026-10-14: **MB-LINT-001 — JS/TS lint gate**. `npm run lint` перевіряє
+395 файлів, 0 помилок і попереджень. У CI додано крок **Lint JS/TS code** після `npm ci`.
+Правила ловлять вибрані помилки в коді; vendor/generated виключені, inline suppression заборонено.
+550 основних тестів (з них 3 нові lint-регресії), 3 persistence + 43 access PostgreSQL, type/arch/docs — PASS.
+Це локальні незапушені зміни поверх `c3bfbf3`, не доказ віддаленого запуску чи блокування merge.
+Formatting, React Hooks, type-aware lint і security scanning — поза цією ітерацією.
+Джерело: `raw/notes/2026-10-14-module-build-ci-lint.md`.
 
 Перевірено 2026-10-14: retry після нових peer edits/deletion (`c3bfbf3`, wiki-план `c10ff9e`).
 Чиста копія: **547 основних тестів + 43 access / 3 persistence PG**, type/arch/docs — PASS.

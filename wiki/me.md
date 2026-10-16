@@ -2,8 +2,10 @@
 type: hub
 title: "Me"
 created: 2026-07-26
-updated: 2026-10-15
+updated: 2026-10-17
 sources:
+  - raw/notes/2026-10-17-module-build-architecture-continuation.md
+  - raw/notes/2026-10-17-module-build-release-security-shutdown.md
   - raw/notes/2026-10-15-codex-work-review.md
   - raw/projects/penpot-ai/2026-10-15-sitemap-notes-spaces-server-fix.md
   - raw/projects/penpot-ai/2026-10-14-intervening-save-implementation.md
@@ -70,7 +72,12 @@ tags: []
 Хаб персональної wiki. Оновлюється після кожного ingest. Що чекає на мої рішення — [[waiting]]; контрольні
 питання до wiki — [[questions]]; збережені відповіді — `answers/`.
 
-## Зараз (2026-10-15)
+## Зараз (2026-10-17)
+
+2026-10-17: новою командою відновлено архітектурний трек [[module-build-executable-architecture]]:
+послідовно закривати локальні задачі. Release/security CI, production config і shutdown реалізовано;
+745 тестів пройшли. Це не завершення всього production-плану чи дозвіл на push/deploy.
+Пауза 15.10 нижче — історичний стан; продуктовий перенос залишається окремим треком.
 
 2026-10-15: архітектурний трек (Codex) на паузі; головна робота — перенести [[module-build-next]] з Penpot до 100 %
 ([[2026-10-15-module-build-port-to-100]]): усі 13 пакетів зроблено (13 закрито `d726f1f`); повторна звірка зі старим модулем знайшла ще ~500 розбіжностей — пакети 14–28 ([[module-build-parity]]), 14–25, більша частина 26 (агент як у старому модулі, 26a–26g — `bc367d5`) і бічний браузер зроблено (2026-10-15); еталон — сам
