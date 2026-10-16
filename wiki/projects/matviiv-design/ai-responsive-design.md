@@ -1,3 +1,13 @@
+---
+type: project
+title: "Стаття: AI і адаптивність сайтів"
+created: 2026-09-12
+updated: 2026-09-12
+status: active
+sources:
+  - raw/projects/matviiv-design/seo/ai-responsive-design/brief.md
+tags: []
+---
 # Стаття: AI і адаптивність сайтів
 
 Перша стаття для [[matviiv-design]], пробний прогін конвеєра [[seo-content-pipeline]]. Тема від Богдана (2026-09-12): «веб-адаптивність і як AI вплинув на адаптивність сайтів».

@@ -1,3 +1,15 @@
+---
+type: project
+title: "Matviiv Recorder"
+created: 2026-09-30
+updated: 2026-10-02
+status: active
+sources:
+  - raw/projects/matviiv-video/2026-10-01-auth-timeline-session.md
+  - raw/projects/matviiv-video/2026-10-01-supabase-session.md
+  - raw/projects/matviiv-video/2026-10-02-security-session.md
+tags: []
+---
 # Matviiv Recorder
 
 Десктопна програма запису екрана для [[matviiv-video]]: відкритий (AGPLv3) форк

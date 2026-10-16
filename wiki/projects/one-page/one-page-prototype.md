@@ -1,3 +1,13 @@
+---
+type: project
+title: "one-page: прототип головної — розбір"
+created: 2026-09-30
+updated: 2026-09-30
+status: active
+sources:
+  - raw/projects/one-page/homepage-prototype.md
+tags: []
+---
 # one-page: прототип головної — розбір
 
 Розбір прототипу до задачі 2 у [[one-page]]. Джерело: `raw/projects/one-page/homepage-prototype.md`

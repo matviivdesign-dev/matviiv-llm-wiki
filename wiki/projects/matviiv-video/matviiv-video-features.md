@@ -1,3 +1,16 @@
+---
+type: project
+title: "matviiv-video — функції"
+created: 2026-09-30
+updated: 2026-10-02
+status: active
+sources:
+  - raw/projects/matviiv-video/2026-09-29-ui-session.md
+  - raw/projects/matviiv-video/2026-10-01-auth-timeline-session.md
+  - raw/projects/matviiv-video/2026-10-01-design-v5-session.md
+  - raw/projects/matviiv-video/2026-10-02-security-session.md
+tags: []
+---
 # matviiv-video — функції
 
 Повний перелік станом на 2026-09-30. Хаб: [[matviiv-video]].

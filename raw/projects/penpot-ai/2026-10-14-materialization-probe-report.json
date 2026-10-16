@@ -1,0 +1,212 @@
+{
+  "kind": "exploratory-live-materialization-probe-not-adoption-evidence",
+  "baseline": "4a01a274049e0a7ad80da42b85eb9a88ceb618e1",
+  "environment": {
+    "node": "v22.22.3",
+    "os": "darwin",
+    "release": "25.6.0",
+    "cpu": "Apple M2 Max"
+  },
+  "counterexample": {
+    "inputPayloadBytes": 65553,
+    "beforeBytes": 65590,
+    "binaryMergedBytes": 65594,
+    "normalizedBytes": 37,
+    "visibleJsonEqual": true,
+    "binaryRetainsDeletedPayload": true,
+    "normalizedRetainsDeletedPayload": false
+  },
+  "workload": {
+    "nodes": 10000,
+    "clients": 2
+  },
+  "updateBytes": 20,
+  "normalizedBytes": 2514408,
+  "samples": [
+    {
+      "round": 1,
+      "variant": "baseline",
+      "totalMs": 164.21166700000003,
+      "containsMs": 2.9585000000001855,
+      "encodeBeforeMs": 31.242833999999675,
+      "seedApplyMs": 95.18629099999998,
+      "updateApplyMs": 0.07762500000035288,
+      "encodeMergedMs": 34.71758399999999,
+      "cleanupMs": 0.023290999999971973,
+      "outputBytes": 2514408,
+      "byteEquivalent": true
+    },
+    {
+      "round": 1,
+      "variant": "merge-normalize",
+      "totalMs": 209.70183300000008,
+      "containsMs": 2.9007910000000265,
+      "encodeBeforeMs": 32.65683399999989,
+      "binaryMergeMs": 60.32425000000012,
+      "normalizeApplyMs": 82.56270799999993,
+      "encodeMergedMs": 31.22545799999989,
+      "cleanupMs": 0.026124999999865395,
+      "outputBytes": 2514408,
+      "byteEquivalent": true
+    },
+    {
+      "round": 1,
+      "variant": "binary-only",
+      "totalMs": 93.26745899999969,
+      "containsMs": 2.837167000000136,
+      "encodeBeforeMs": 30.645332999999937,
+      "binaryMergeMs": 59.77191700000003,
+      "outputBytes": 2514410,
+      "byteEquivalent": false
+    },
+    {
+      "round": 2,
+      "variant": "binary-only",
+      "totalMs": 97.3810840000001,
+      "containsMs": 2.8377089999999043,
+      "encodeBeforeMs": 30.20616599999994,
+      "binaryMergeMs": 64.32091700000001,
+      "outputBytes": 2514410,
+      "byteEquivalent": false
+    },
+    {
+      "round": 2,
+      "variant": "merge-normalize",
+      "totalMs": 209.58958299999995,
+      "containsMs": 2.895542000000205,
+      "encodeBeforeMs": 31.673415999999634,
+      "binaryMergeMs": 60.965000000000146,
+      "normalizeApplyMs": 84.23120900000004,
+      "encodeMergedMs": 29.79300000000012,
+      "cleanupMs": 0.026499999999941792,
+      "outputBytes": 2514408,
+      "byteEquivalent": true
+    },
+    {
+      "round": 2,
+      "variant": "baseline",
+      "totalMs": 161.38512500000024,
+      "containsMs": 2.8813749999999345,
+      "encodeBeforeMs": 31.267125000000306,
+      "seedApplyMs": 92.3835409999997,
+      "updateApplyMs": 0.0854589999999007,
+      "encodeMergedMs": 34.73670800000036,
+      "cleanupMs": 0.025916999999935797,
+      "outputBytes": 2514408,
+      "byteEquivalent": true
+    },
+    {
+      "round": 3,
+      "variant": "baseline",
+      "totalMs": 164.63908300000003,
+      "containsMs": 2.9905829999997877,
+      "encodeBeforeMs": 31.577250000000276,
+      "seedApplyMs": 94.13858399999981,
+      "updateApplyMs": 0.0703750000002401,
+      "encodeMergedMs": 35.83070799999996,
+      "cleanupMs": 0.030249999999796273,
+      "outputBytes": 2514408,
+      "byteEquivalent": true
+    },
+    {
+      "round": 3,
+      "variant": "merge-normalize",
+      "totalMs": 207.24387500000012,
+      "containsMs": 2.8882920000000922,
+      "encodeBeforeMs": 31.69004199999972,
+      "binaryMergeMs": 59.227957999999944,
+      "normalizeApplyMs": 84.53254200000038,
+      "encodeMergedMs": 28.88304100000005,
+      "cleanupMs": 0.020666999999775726,
+      "outputBytes": 2514408,
+      "byteEquivalent": true
+    },
+    {
+      "round": 3,
+      "variant": "binary-only",
+      "totalMs": 94.57600000000002,
+      "containsMs": 2.9057920000000195,
+      "encodeBeforeMs": 30.899582999999893,
+      "binaryMergeMs": 60.757082999999966,
+      "outputBytes": 2514410,
+      "byteEquivalent": false
+    },
+    {
+      "round": 4,
+      "variant": "binary-only",
+      "totalMs": 96.62687499999993,
+      "containsMs": 2.898834000000079,
+      "encodeBeforeMs": 33.009250000000065,
+      "binaryMergeMs": 60.709249999999884,
+      "outputBytes": 2514410,
+      "byteEquivalent": false
+    },
+    {
+      "round": 4,
+      "variant": "merge-normalize",
+      "totalMs": 209.43762499999957,
+      "containsMs": 2.896208999999999,
+      "encodeBeforeMs": 30.587957999999617,
+      "binaryMergeMs": 62.00500000000011,
+      "normalizeApplyMs": 85.21366699999999,
+      "encodeMergedMs": 28.707916000000296,
+      "cleanupMs": 0.025583999999980733,
+      "outputBytes": 2514408,
+      "byteEquivalent": true
+    },
+    {
+      "round": 4,
+      "variant": "baseline",
+      "totalMs": 160.6284169999999,
+      "containsMs": 2.9489169999997102,
+      "encodeBeforeMs": 29.931166000000303,
+      "seedApplyMs": 91.53891699999986,
+      "updateApplyMs": 0.07133299999986775,
+      "encodeMergedMs": 36.11970900000051,
+      "cleanupMs": 0.01716599999963364,
+      "outputBytes": 2514408,
+      "byteEquivalent": true
+    },
+    {
+      "round": 5,
+      "variant": "baseline",
+      "totalMs": 160.47079200000007,
+      "containsMs": 2.784125000000131,
+      "encodeBeforeMs": 30.416167000000314,
+      "seedApplyMs": 91.80633299999954,
+      "updateApplyMs": 0.0788750000001528,
+      "encodeMergedMs": 35.361291999999594,
+      "cleanupMs": 0.022792000000663393,
+      "outputBytes": 2514408,
+      "byteEquivalent": true
+    },
+    {
+      "round": 5,
+      "variant": "merge-normalize",
+      "totalMs": 204.94679199999973,
+      "containsMs": 2.866707999999562,
+      "encodeBeforeMs": 31.164542000000438,
+      "binaryMergeMs": 60.58495800000037,
+      "normalizeApplyMs": 82.4933749999991,
+      "encodeMergedMs": 27.81487500000003,
+      "cleanupMs": 0.021125000000211003,
+      "outputBytes": 2514408,
+      "byteEquivalent": true
+    },
+    {
+      "round": 5,
+      "variant": "binary-only",
+      "totalMs": 93.35141600000043,
+      "containsMs": 2.8997500000004948,
+      "encodeBeforeMs": 30.47400000000016,
+      "binaryMergeMs": 59.970124999999825,
+      "outputBytes": 2514410,
+      "byteEquivalent": false
+    }
+  ],
+  "limits": [
+    "Synthetic 10k/2 live beforeSync, one excluded warmup and five trials per variant; forced GC between micro trials.",
+    "Timings include scratch cleanup, exclude comparison/verification and writer. Medians are not additive or ordinary reconnect latency.",
+    "Binary-only is semantically unqualified: matching visible JSON does not establish normalized recovery representation."
+  ]
+}

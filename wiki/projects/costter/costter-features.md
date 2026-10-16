@@ -1,3 +1,12 @@
+---
+type: project
+title: "costter — фічі"
+created: 2026-07-27
+updated: 2026-07-27
+status: active
+sources: []
+tags: []
+---
 # costter — фічі
 
 Детальний перелік можливостей станом на 2026-07-27. Хаб: [[costter]].

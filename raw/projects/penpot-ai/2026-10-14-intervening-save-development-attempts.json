@@ -1,0 +1,187 @@
+{
+  "date": "2026-10-14",
+  "baseRevision": "53a29844dd7fc0530211201b0f082342d7f98b51",
+  "resultRevision": "c3bfbf3a8215fc0dea4cb5580861c1be5a2006ee",
+  "wikiPlan": "c10ff9e",
+  "command": "npm run test:access:postgres",
+  "scope": "Development checkout. No production runtime changes.",
+  "attempts": [
+    {
+      "kind": "negative-control",
+      "modification": "After stale-draft sync the new test branch deliberately sets width back to 123 instead of the peer's 321. Test-only assertion witness, not a discovered production defect or a policy for genuine new offline edits.",
+      "exitCode": 1,
+      "expectedFailures": 2,
+      "priorTestsPassed": 41,
+      "reports": [
+        {
+          "nodes": 1000,
+          "transport": "cookie",
+          "fixtureSha256": "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+          "status": "failed",
+          "stage": "stale draft reconnect and confirmation",
+          "error": "expected 123 to be 321 // Object.is equality",
+          "pids": [
+            80745,
+            80827
+          ],
+          "lostRequestId": "a87f8730-4ca1-4337-8258-78665fd31128",
+          "heldRevision": "8fd4ddb1a527a39a817177c33bbd78cc4db9a79bd24e513f10d939cf5914c421",
+          "retryRequestIds": [],
+          "retryRevision": "",
+          "laterRevision": "",
+          "crashSignal": "SIGKILL",
+          "pairIds": [
+            "e26e0076-bb8e-46ca-9b23-9b062b3a0691",
+            "f69463ea-d07f-41fa-a80d-3e08b7530c9f"
+          ],
+          "extraPairs": -1,
+          "noOpSnapshotUnchanged": false,
+          "committedBeforeKill": true,
+          "dbStayedAlive": true,
+          "probePositiveControl": true,
+          "committedSnapshotWrites": 2,
+          "confirmedSnapshotWrites": 0,
+          "auxiliaryIndexWrites": 0,
+          "committedDigest": "0556ee307f1f07a97843f6697064a356ad5413401cab3e3df7007f56d2f3e438",
+          "laterDigest": "",
+          "freshProcessDigest": "0556ee307f1f07a97843f6697064a356ad5413401cab3e3df7007f56d2f3e438",
+          "interveningPeer": true,
+          "peerRevision": "df84bf4d4ff625755780d0ff466cda7aaf7dadab150f187c36348a272f49acad",
+          "peerDigest": "78416b1b92b86127161cf1b2e66548999176f4b3e81481e826340e844bcb32ef",
+          "staleDraftVerified": true,
+          "confirmationBaselineWrites": 3
+        },
+        {
+          "nodes": 10000,
+          "transport": "raw",
+          "fixtureSha256": "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+          "status": "failed",
+          "stage": "stale draft reconnect and confirmation",
+          "error": "expected 123 to be 321 // Object.is equality",
+          "pids": [
+            81169,
+            81265
+          ],
+          "lostRequestId": "8185f075-648f-427d-b0b5-1153224e97db",
+          "heldRevision": "f44953b1508dad3bf870a852ab9219633620cb7083d89c7af11cc315fe4da528",
+          "retryRequestIds": [],
+          "retryRevision": "",
+          "laterRevision": "",
+          "crashSignal": "SIGKILL",
+          "pairIds": [
+            "2bf6447f-5bb8-41b5-ba31-c95508e19033",
+            "fc9921c3-6444-4d00-af66-3feef2a5a924"
+          ],
+          "extraPairs": -1,
+          "noOpSnapshotUnchanged": false,
+          "committedBeforeKill": true,
+          "dbStayedAlive": true,
+          "probePositiveControl": true,
+          "committedSnapshotWrites": 2,
+          "confirmedSnapshotWrites": 0,
+          "auxiliaryIndexWrites": 0,
+          "committedDigest": "c285f8aff8952a544aac06a1294d0729c71658d70f3aa47393dde50e17325974",
+          "laterDigest": "",
+          "freshProcessDigest": "c285f8aff8952a544aac06a1294d0729c71658d70f3aa47393dde50e17325974",
+          "interveningPeer": true,
+          "peerRevision": "fdcc3b7365e04c691914f034cd53dce24748ebd542c17186df6672a63169691e",
+          "peerDigest": "4600c9c7737f2645f415e075ecfc71fbf03b8088923907b8304de56706b14db8",
+          "staleDraftVerified": true,
+          "confirmationBaselineWrites": 3
+        }
+      ],
+      "failureOutput": "388ms\n\n⎯⎯⎯⎯⎯⎯⎯ Failed Tests 2 ⎯⎯⎯⎯⎯⎯⎯\n\n FAIL  packages/server/test/access.postgres.test.ts > SAVE-PG6 RECOVERY-PG8 1000/cookie: stale draft retry preserves intervening peer edits and deletion after lost receipt and SIGKILL\n FAIL  packages/server/test/access.postgres.test.ts > SAVE-PG6 RECOVERY-PG8 10000/raw: stale draft retry preserves intervening peer edits and deletion after lost receipt and SIGKILL\nAssertionError: expected 123 to be 321 // Object.is equality\n\n- Expected\n+ Received\n\n- 321\n+ 123\n\n ❯ committedWithoutReceipt packages/server/test/access.postgres.test.ts:1009:82\n    1007|     if (interveningPeer) {\n    1008|       draft.getMap<Y.Map<unknown>>(\"nodes\").get(nodeId(0))!.set(\"width…\n    1009|       expect(draft.getMap<Y.Map<unknown>>(\"nodes\").get(nodeId(0))!.get…\n       |                                                                                  ^\n    1010|       expect(draft.getMap(\"nodes\").has(nodeId(4))).toBe(false);\n    1011|       expect(designDigest(draft)).toBe(report.peerDigest); expect(desi…\n\n⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/2]⎯\n\n\n Test Files  1 failed (1)\n      Tests  2 failed | 41 passed (43)\n   Start at  16:25:35\n   Duration  89.03s (tests 99%, import 1%, transform 1%)\n\nRemoved the disposable test container and its test-data volume.\n"
+    },
+    {
+      "kind": "unmodified-production-path",
+      "modification": "Removed only the one test-only stale-field write. All expectations unchanged.",
+      "exitCode": 0,
+      "testsPassed": 43,
+      "reports": [
+        {
+          "nodes": 1000,
+          "transport": "cookie",
+          "fixtureSha256": "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+          "status": "passed",
+          "stage": "third process reload",
+          "pids": [
+            83847,
+            83908,
+            83985
+          ],
+          "lostRequestId": "0eb66436-3b43-4450-8944-bf277312fd8c",
+          "heldRevision": "38d6bc0753cd4801dc73617177c8396e4b1427ee7a6ab41275563e6fa80c312d",
+          "retryRequestIds": [
+            "40cc68b1-8920-447b-aaac-3a6368263b48",
+            "b2f58dd3-79be-4bde-81dd-4da9cea8a6fd"
+          ],
+          "retryRevision": "f2c94a82346465875ac73dc0a3ae51f7c5dfb26737a3882af27cb197458e618b",
+          "laterRevision": "107a441afb2ba5f62920fbf8e11d78a107320cb13a3131676b29b842f35a6f2f",
+          "crashSignal": "SIGKILL",
+          "pairIds": [
+            "024c5ff7-82de-4727-86ca-c535290de33c",
+            "ae4dc765-b450-4f05-bb30-46d8d0140b44"
+          ],
+          "extraPairs": 0,
+          "noOpSnapshotUnchanged": true,
+          "committedBeforeKill": true,
+          "dbStayedAlive": true,
+          "probePositiveControl": true,
+          "committedSnapshotWrites": 2,
+          "confirmedSnapshotWrites": 3,
+          "auxiliaryIndexWrites": 2,
+          "committedDigest": "0556ee307f1f07a97843f6697064a356ad5413401cab3e3df7007f56d2f3e438",
+          "laterDigest": "d22271bfd17ad90310cdb36e76dd4dc7aa5cd085915c1a376c0a63333fdd5382",
+          "freshProcessDigest": "0556ee307f1f07a97843f6697064a356ad5413401cab3e3df7007f56d2f3e438",
+          "interveningPeer": true,
+          "peerRevision": "f2c94a82346465875ac73dc0a3ae51f7c5dfb26737a3882af27cb197458e618b",
+          "peerDigest": "78416b1b92b86127161cf1b2e66548999176f4b3e81481e826340e844bcb32ef",
+          "staleDraftVerified": true,
+          "confirmationBaselineWrites": 3
+        },
+        {
+          "nodes": 10000,
+          "transport": "raw",
+          "fixtureSha256": "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+          "status": "passed",
+          "stage": "third process reload",
+          "pids": [
+            84333,
+            84420,
+            84537
+          ],
+          "lostRequestId": "a1d59fd3-9619-4ce8-8239-35f33ef332fd",
+          "heldRevision": "b46a01fa01513787918db8074f6ffb66d00479de3246bc5b398efae075d921a7",
+          "retryRequestIds": [
+            "376cb6db-90f6-421b-b7a8-16feb904e3e8",
+            "d85712e4-a415-4f96-9031-900cfddc8f6b"
+          ],
+          "retryRevision": "08ca54e10ebb8a850b4058b452c27cfb826ba659139299f08d84f7a412434e57",
+          "laterRevision": "a41be3b36d3483efc18770a7d81464b860c81cc87f044e899b70724917d3e03a",
+          "crashSignal": "SIGKILL",
+          "pairIds": [
+            "03ce5d27-e197-4454-a201-a603255f62f7",
+            "dc25152c-346f-455f-9158-d13e031d93ad"
+          ],
+          "extraPairs": 0,
+          "noOpSnapshotUnchanged": true,
+          "committedBeforeKill": true,
+          "dbStayedAlive": true,
+          "probePositiveControl": true,
+          "committedSnapshotWrites": 2,
+          "confirmedSnapshotWrites": 3,
+          "auxiliaryIndexWrites": 2,
+          "committedDigest": "c285f8aff8952a544aac06a1294d0729c71658d70f3aa47393dde50e17325974",
+          "laterDigest": "b8d43b34cfd83b44cc1af40cdc9e1bbfe36ca000b7a568ff773c40bbf3fe5085",
+          "freshProcessDigest": "c285f8aff8952a544aac06a1294d0729c71658d70f3aa47393dde50e17325974",
+          "interveningPeer": true,
+          "peerRevision": "08ca54e10ebb8a850b4058b452c27cfb826ba659139299f08d84f7a412434e57",
+          "peerDigest": "4600c9c7737f2645f415e075ecfc71fbf03b8088923907b8304de56706b14db8",
+          "staleDraftVerified": true,
+          "confirmationBaselineWrites": 3
+        }
+      ],
+      "summary": " Test Files  1 passed (1)\n      Tests  43 passed (43)\n   Start at  16:27:15\n   Duration  82.69s (tests 99%, import 1%)\n\nRemoved the disposable test container and its test-data volume.\n"
+    }
+  ]
+}

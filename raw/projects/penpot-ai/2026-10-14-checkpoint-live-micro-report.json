@@ -1,0 +1,154 @@
+{
+  "kind": "exploratory-live-store-microbenchmark-not-adoption-evidence",
+  "baseline": "2af579fd56f5903ce9cf1d19211e1d168e564afa",
+  "node": "v22.22.3",
+  "updateBytes": 20,
+  "correctness": "byte-equivalent",
+  "samples": [
+    {
+      "round": 1,
+      "variant": "baseline",
+      "totalMs": 136.43008299999974,
+      "containsMs": 2.6360829999998714,
+      "encodeBeforeMs": 29.08704200000011,
+      "seedApplyMs": 76.00416700000005,
+      "updateApplyMs": 0.20891600000004473,
+      "encodeMergedMs": 28.472249999999804
+    },
+    {
+      "round": 1,
+      "variant": "one-transaction",
+      "totalMs": 138.75720899999988,
+      "containsMs": 2.6283339999999953,
+      "encodeBeforeMs": 29.576582999999573,
+      "combinedApplyMs": 78.37437500000033,
+      "encodeMergedMs": 28.158707999999933
+    },
+    {
+      "round": 1,
+      "variant": "small-new-clock",
+      "totalMs": 150.54666599999973,
+      "containsMs": 0.1064579999997477,
+      "encodeBeforeMs": 32.62175000000025,
+      "seedApplyMs": 89.08979199999976,
+      "updateApplyMs": 0.0915829999999005,
+      "encodeMergedMs": 28.620250000000397
+    },
+    {
+      "round": 2,
+      "variant": "small-new-clock",
+      "totalMs": 139.71329200000037,
+      "containsMs": 0.18299999999999272,
+      "encodeBeforeMs": 33.50700000000006,
+      "seedApplyMs": 78.71191700000008,
+      "updateApplyMs": 0.0933749999999236,
+      "encodeMergedMs": 27.196500000000015
+    },
+    {
+      "round": 2,
+      "variant": "one-transaction",
+      "totalMs": 138.77020800000037,
+      "containsMs": 2.514708000000155,
+      "encodeBeforeMs": 29.545292000000245,
+      "combinedApplyMs": 78.69024999999965,
+      "encodeMergedMs": 27.996708000000126
+    },
+    {
+      "round": 2,
+      "variant": "baseline",
+      "totalMs": 139.59654200000023,
+      "containsMs": 2.5478750000002037,
+      "encodeBeforeMs": 31.82074999999986,
+      "seedApplyMs": 77.2852499999999,
+      "updateApplyMs": 0.06608400000004622,
+      "encodeMergedMs": 27.864000000000033
+    },
+    {
+      "round": 3,
+      "variant": "baseline",
+      "totalMs": 137.76029100000005,
+      "containsMs": 4.335207999999966,
+      "encodeBeforeMs": 30.01891700000033,
+      "seedApplyMs": 76.14762500000006,
+      "updateApplyMs": 0.12783300000000963,
+      "encodeMergedMs": 27.11516699999993
+    },
+    {
+      "round": 3,
+      "variant": "one-transaction",
+      "totalMs": 135.0207089999999,
+      "containsMs": 2.608249999999771,
+      "encodeBeforeMs": 30.134084000000257,
+      "combinedApplyMs": 75.61870799999997,
+      "encodeMergedMs": 26.64883299999974
+    },
+    {
+      "round": 3,
+      "variant": "small-new-clock",
+      "totalMs": 137.32012499999973,
+      "containsMs": 0.11308299999973315,
+      "encodeBeforeMs": 33.185667000000194,
+      "seedApplyMs": 75.45929100000012,
+      "updateApplyMs": 0.06416699999999764,
+      "encodeMergedMs": 28.486625000000004
+    },
+    {
+      "round": 4,
+      "variant": "small-new-clock",
+      "totalMs": 138.75162500000033,
+      "containsMs": 0.09895800000003874,
+      "encodeBeforeMs": 32.021875000000364,
+      "seedApplyMs": 79.19012499999963,
+      "updateApplyMs": 0.08275000000003274,
+      "encodeMergedMs": 27.34420799999998
+    },
+    {
+      "round": 4,
+      "variant": "one-transaction",
+      "totalMs": 143.24254100000007,
+      "containsMs": 2.7679159999997864,
+      "encodeBeforeMs": 30.31129200000032,
+      "combinedApplyMs": 79.20474999999988,
+      "encodeMergedMs": 30.94512500000019
+    },
+    {
+      "round": 4,
+      "variant": "baseline",
+      "totalMs": 137.291917,
+      "containsMs": 2.591625000000022,
+      "encodeBeforeMs": 29.111583000000337,
+      "seedApplyMs": 74.91899999999987,
+      "updateApplyMs": 0.07658399999991161,
+      "encodeMergedMs": 30.580124999999953
+    },
+    {
+      "round": 5,
+      "variant": "baseline",
+      "totalMs": 137.68183399999998,
+      "containsMs": 2.592583999999988,
+      "encodeBeforeMs": 29.262166000000434,
+      "seedApplyMs": 77.19641700000011,
+      "updateApplyMs": 0.08645799999976589,
+      "encodeMergedMs": 28.53099999999995
+    },
+    {
+      "round": 5,
+      "variant": "one-transaction",
+      "totalMs": 136.4399999999996,
+      "containsMs": 2.7036669999997684,
+      "encodeBeforeMs": 29.602082999999766,
+      "combinedApplyMs": 76.07591700000012,
+      "encodeMergedMs": 28.046540999999706
+    },
+    {
+      "round": 5,
+      "variant": "small-new-clock",
+      "totalMs": 137.9295000000002,
+      "containsMs": 0.1062500000007276,
+      "encodeBeforeMs": 32.77337499999976,
+      "seedApplyMs": 77.8135000000002,
+      "updateApplyMs": 0.06658299999980954,
+      "encodeMergedMs": 27.156458999999813
+    }
+  ]
+}

@@ -1,3 +1,12 @@
+---
+type: project
+title: "SEO-контент для matviiv.design — конвеєр"
+created: 2026-09-12
+updated: 2026-09-12
+status: active
+sources: []
+tags: []
+---
 # SEO-контент для matviiv.design — конвеєр
 
 Як пишуться статті для [[matviiv-design]]. Зафіксовано за брейнштормом 2026-09-12 і пробним прогоном веб-дослідника.

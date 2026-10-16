@@ -1,3 +1,11 @@
+---
+type: hub
+title: "Analysis — індекс"
+created: 2026-09-30
+updated: 2026-09-30
+sources: []
+tags: []
+---
 # Analysis — індекс
 
 Аналіз технічної реалізації зовнішніх проєктів.

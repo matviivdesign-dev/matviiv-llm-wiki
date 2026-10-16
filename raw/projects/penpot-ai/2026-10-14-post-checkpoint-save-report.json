@@ -1,0 +1,75 @@
+{
+  "date": "2026-10-14",
+  "revision": "af22c767a85964da22bd7d7d9bfde48db12f87c7",
+  "workingTree": "clean",
+  "checkout": "/private/tmp/module-build-post-checkpoint-final.vZBAU2/checkout",
+  "node": "v22.22.3",
+  "postgresImage": "postgres:17.6",
+  "command": "npm run test:access:postgres",
+  "exitCode": 0,
+  "summary": {
+    "workloads": 2,
+    "explicitFailedReceipts": 4,
+    "witnessedSqlFailures": 4,
+    "retainedPairs": 2,
+    "extraPairsOnRetry": 0,
+    "saveOnlyMutations": 0,
+    "receiptHashMismatches": 0,
+    "anchorDisconnects": 0
+  },
+  "reports": [
+    {
+      "nodes": 1000,
+      "transport": "cookie",
+      "fixtureSha256": "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+      "status": "passed",
+      "stage": "fresh reload",
+      "failedRequestIds": [
+        "95e46a47-4bd6-43c2-9775-d0933e81750f",
+        "a9ef34f7-5636-401d-b102-4b4f018ec3b4"
+      ],
+      "pairIds": [
+        "609811b0-9dc6-43f6-9b10-f1f88c269339",
+        "c71f94af-0dda-4dc6-8381-45be22824972"
+      ],
+      "sqlFaultHits": 2,
+      "beforeDigest": "fab98cae1c3da969de04edb78bcddccd402b97675620b85f49bce76059f43a24",
+      "preparedDigest": "f16e17f1bb2fd761cbe46a5a5e7aea4bbc828423f217f6bbca5544cb8655c768",
+      "savedDigest": "29d09b3bfcad6d084e0894534f2e59c60ac09cfc3b583717cad14a444511682e",
+      "receiptRevision": "bbcefc2bd1a5bce5a343df35614bd7a7cf8f43b3a6bd55281361a67ad577959b",
+      "storedRevision": "bbcefc2bd1a5bce5a343df35614bd7a7cf8f43b3a6bd55281361a67ad577959b",
+      "saveOnlyMutations": 0,
+      "anchorDisconnects": 0
+    },
+    {
+      "nodes": 10000,
+      "transport": "raw",
+      "fixtureSha256": "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+      "status": "passed",
+      "stage": "fresh reload",
+      "failedRequestIds": [
+        "a69583b9-1cc6-4e65-9564-24d9ac9a2214",
+        "66d7afc6-c621-4830-9cca-5e2c8efe2c81"
+      ],
+      "pairIds": [
+        "30c50bc8-5de4-4e19-8c6d-2919d90a0e69",
+        "e7326ac0-14f2-48bf-82fd-aa930cf708d6"
+      ],
+      "sqlFaultHits": 2,
+      "beforeDigest": "8dedad29df1180ff1b9740d5961764d51b377c14fbb8654d796db006e538ccfb",
+      "preparedDigest": "3141d058063285700ffa93fb9cffce02f3c28cb15d87aa3fa005b78180ec6172",
+      "savedDigest": "6a6e88fd7776e6d0f86a9543317e760ae55a1cacd2430be8f574bfbf2ebb11b8",
+      "receiptRevision": "991c41b4f8f1f50a5b324942dfdad07638d160ca3844f101c6fe2fc68994cd08",
+      "storedRevision": "991c41b4f8f1f50a5b324942dfdad07638d160ca3844f101c6fe2fc68994cd08",
+      "saveOnlyMutations": 0,
+      "anchorDisconnects": 0
+    }
+  ],
+  "limits": [
+    "Synthetic 1k/cookie and 10k/raw-token fixtures, not the full size/transport matrix.",
+    "Process, clients and database remain alive; not a checkpoint-to-document crash drill.",
+    "SQL witness delta may include a debounced background save, not one event per explicit request.",
+    "SaveState unit regression is separate from real-session PostgreSQL/WS tests; no new browser UI/IDB run.",
+    "Correctness, not reconnect speedup, soak, memory census or approved workload/NFR/cache limits."
+  ]
+}

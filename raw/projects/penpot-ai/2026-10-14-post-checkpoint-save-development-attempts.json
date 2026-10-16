@@ -1,0 +1,113 @@
+{
+  "date": "2026-10-14",
+  "baseRevision": "7d242d08417076372995f699bee8fcc9c6e2bbfd",
+  "scope": "Working checkout; new uncommitted scenario, then SQL fault enabled. Not clean-commit evidence.",
+  "negativeControl": {
+    "command": "npm run test:access:postgres",
+    "exitCode": 1,
+    "setup": "armPostCheckpointSaveFault was intentionally empty. Expected failed receipt, received successful save with revision.",
+    "expectedFailures": 2,
+    "existingTestsPassed": 33,
+    "productionDefect": false,
+    "reports": [
+      {
+        "nodes": 1000,
+        "transport": "cookie",
+        "fixtureSha256": "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+        "status": "failed",
+        "stage": "first failed save",
+        "error": "expected { type: 'document-save', …(4) } to deeply equal { type: 'document-save', …(3) }",
+        "failedRequestIds": [],
+        "pairIds": [
+          "bed5d8c6-d95f-45ba-9320-3710fe33859b",
+          "dbd05262-10ca-4305-b85f-fde941942d26"
+        ],
+        "sqlFaultHits": 0,
+        "beforeDigest": "fab98cae1c3da969de04edb78bcddccd402b97675620b85f49bce76059f43a24",
+        "preparedDigest": "f16e17f1bb2fd761cbe46a5a5e7aea4bbc828423f217f6bbca5544cb8655c768",
+        "savedDigest": "",
+        "receiptRevision": "",
+        "storedRevision": "",
+        "saveOnlyMutations": 0,
+        "anchorDisconnects": 0
+      },
+      {
+        "nodes": 10000,
+        "transport": "raw",
+        "fixtureSha256": "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+        "status": "failed",
+        "stage": "first failed save",
+        "error": "expected { type: 'document-save', …(4) } to deeply equal { type: 'document-save', …(3) }",
+        "failedRequestIds": [],
+        "pairIds": [
+          "3f3823d6-a841-4816-838f-c4605deb843c",
+          "724fd294-8295-4bd1-87df-4c503040229e"
+        ],
+        "sqlFaultHits": 0,
+        "beforeDigest": "8dedad29df1180ff1b9740d5961764d51b377c14fbb8654d796db006e538ccfb",
+        "preparedDigest": "3141d058063285700ffa93fb9cffce02f3c28cb15d87aa3fa005b78180ec6172",
+        "savedDigest": "",
+        "receiptRevision": "",
+        "storedRevision": "",
+        "saveOnlyMutations": 0,
+        "anchorDisconnects": 0
+      }
+    ],
+    "failureExcerpt": " FAIL  packages/server/test/access.postgres.test.ts > RECOVERY-PG5 SAVE-PG3 1000/cookie: committed checkpoint is not a save receipt; retry keeps later edits without another pair\nAssertionError: expected { type: 'document-save', …(4) } to deeply equal { type: 'document-save', …(3) }\n\n- Expected\n+ Received\n\n  {\n    \"protocol\": 1,\n    \"requestId\": \"7af67544-cc7f-43c9-98fc-22159c1551f0\",\n-   \"status\": \"failed\",\n+   \"revision\": \"600fe3f6946417b154597fdff429a407f1122d73a68cb593cfa883ce9c63e2cf\",\n+   \"status\": \"saved\",\n    \"type\": \"document-save\",\n  }\n\n ❯ save packages/server/test/access.postgres.test.ts:619:19\n    617|     const replies = c.replies.filter(r => r.requestId === requestId); …\n    618|     const reply = replies[0]!;\n    619|     expect(reply).toEqual({ type: \"document-save\", protocol: 1, reques…\n       |                   ^\n    620|       ...(status === \"saved\" ? { revision: sha256((await record(file))…\n    621|     if (status === \"failed\") report.failedRequestIds.push(requestId);\n ❯ postCheckpointSaveFailure packages/server/test/access.postgres.test.ts:666:41\n\n⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/2]⎯\n\n FAIL  packages/server/test/access.postgres.test.ts > RECOVERY-PG5 SAVE-PG3 10000/raw: committed checkpoint is not a save receipt; retry keeps later edits without another pair\nAssertionError: expected { type: 'document-save', …(4) } to deeply equal { type: 'document-save', …(3) }\n\n- Expected\n+ Received\n\n  {\n    \"protocol\": 1,\n    \"requestId\": \"edb87ea9-96a6-42d1-bb47-75e828711ec0\",\n-   \"status\": \"failed\",\n+   \"revision\": \"c3ea2f3027423c9763e04259586503b6b00d6653f98111beb168b67faacbf585\",\n+   \"status\": \"saved\",\n    \"type\": \"document-save\",\n  }\n\n ❯ save packages/server/test/access.postgres.test.ts:619:19\n    617|     const replies = c.replies.filter(r => r.requestId === requestId); …\n    618|     const reply = replies[0]!;\n    619|     expect(reply).toEqual({ type: \"document-save\", protocol: 1, reques…\n       |                   ^\n    620|       ...(status === \"saved\" ? { revision: sha256((await record(file))…\n    621|     if (status === \"failed\") report.failedRequestIds.push(requestId);\n ❯ postCheckpointSaveFailure packages/server/test/access.postgres.test.ts:666:41\n\n⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/2]⎯\n\n\n Test Files  1 failed (1)\n      Tests  2 failed | 33 passed (35)\n   Start at  15:04:26\n   Duration  38.67s (tests 98%, import 2%, transform 1%)\n\nRemoved the disposable test container and its test-data volume.\n",
+    "outputNote": "Excerpt contains both new failures and suite summary; unrelated expected access-denial stderr omitted."
+  },
+  "enabledFault": {
+    "command": "npm run test:access:postgres",
+    "exitCode": 0,
+    "testsPassed": 35,
+    "reports": [
+      {
+        "nodes": 1000,
+        "transport": "cookie",
+        "fixtureSha256": "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+        "status": "passed",
+        "stage": "fresh reload",
+        "failedRequestIds": [
+          "9d8f3756-d85d-4e32-a1f9-4bd29b5fa529",
+          "69113012-7cc0-49f4-b035-6aa982e4e297"
+        ],
+        "pairIds": [
+          "d83d1867-4878-4a93-b420-263cd4d45c2b",
+          "ef274414-71c9-4789-b430-a5913c297ed7"
+        ],
+        "sqlFaultHits": 2,
+        "beforeDigest": "fab98cae1c3da969de04edb78bcddccd402b97675620b85f49bce76059f43a24",
+        "preparedDigest": "f16e17f1bb2fd761cbe46a5a5e7aea4bbc828423f217f6bbca5544cb8655c768",
+        "savedDigest": "29d09b3bfcad6d084e0894534f2e59c60ac09cfc3b583717cad14a444511682e",
+        "receiptRevision": "0bcc7db409ccbbe69971b95421119b714557c9769cae5de4d481de8513cc0c88",
+        "storedRevision": "0bcc7db409ccbbe69971b95421119b714557c9769cae5de4d481de8513cc0c88",
+        "saveOnlyMutations": 0,
+        "anchorDisconnects": 0
+      },
+      {
+        "nodes": 10000,
+        "transport": "raw",
+        "fixtureSha256": "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+        "status": "passed",
+        "stage": "fresh reload",
+        "failedRequestIds": [
+          "ec278f39-2073-410f-a9dd-47e1135c8b76",
+          "0619a0ba-4dd7-428b-bd54-247f4702f71d"
+        ],
+        "pairIds": [
+          "1d2e13cf-b12a-4c05-81a6-156b455f980a",
+          "fde16afc-3308-47ad-86ae-5b3c1a29aedd"
+        ],
+        "sqlFaultHits": 2,
+        "beforeDigest": "8dedad29df1180ff1b9740d5961764d51b377c14fbb8654d796db006e538ccfb",
+        "preparedDigest": "3141d058063285700ffa93fb9cffce02f3c28cb15d87aa3fa005b78180ec6172",
+        "savedDigest": "6a6e88fd7776e6d0f86a9543317e760ae55a1cacd2430be8f574bfbf2ebb11b8",
+        "receiptRevision": "07e00aec4670e92a8a3184fb5e61397385a37fc972cdecf0209525fec2243f8d",
+        "storedRevision": "07e00aec4670e92a8a3184fb5e61397385a37fc972cdecf0209525fec2243f8d",
+        "saveOnlyMutations": 0,
+        "anchorDisconnects": 0
+      }
+    ],
+    "change": "Reused restore_controls.fail_save in the owned DB. Runtime untouched; assertions unchanged."
+  }
+}

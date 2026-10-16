@@ -1,3 +1,11 @@
+---
+type: pattern
+title: "Footer Logo Particle Interaction"
+created: 2026-09-30
+updated: 2026-09-30
+sources: []
+tags: []
+---
 # Footer Logo Particle Interaction
 
 **Категорія:** Графіка / Canvas / Інтерактивність

@@ -1,0 +1,93 @@
+{
+  "date": "2026-10-14",
+  "revision": "c3bfbf3a8215fc0dea4cb5580861c1be5a2006ee",
+  "cleanClone": "/private/tmp/module-build-peer-retry-final.NitUax/checkout",
+  "node": "22.22.3",
+  "suite": "test:access:postgres",
+  "suiteTestsPassed": 43,
+  "newCases": [
+    {
+      "nodes": 1000,
+      "transport": "cookie",
+      "fixtureSha256": "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+      "status": "passed",
+      "stage": "third process reload",
+      "pids": [
+        89103,
+        89164,
+        89234
+      ],
+      "lostRequestId": "d1679c04-1cf3-4995-a46c-96e10c4132a5",
+      "heldRevision": "f33e84d0615ad1c7e40743c042c9ae4c7f1ff4f3e5d9fd16799b5d39e223f048",
+      "retryRequestIds": [
+        "5a2c7540-ce87-43f7-8743-1f2f2beabdfb",
+        "99bf7f66-12a4-4013-b116-b86d200d9c87"
+      ],
+      "retryRevision": "37804ba0d07644a44a275417cee4addb9dff8a67b707dd83d021bdf86fad8a61",
+      "laterRevision": "901921f991489675567d4410306396e360e09a462c7da3630662b87a73c6c7cb",
+      "crashSignal": "SIGKILL",
+      "pairIds": [
+        "18e8bfbb-7a68-4945-bcd4-e8c7e7a87cc0",
+        "28048a5b-f4b2-46d6-bd34-644de3f48194"
+      ],
+      "extraPairs": 0,
+      "noOpSnapshotUnchanged": true,
+      "committedBeforeKill": true,
+      "dbStayedAlive": true,
+      "probePositiveControl": true,
+      "committedSnapshotWrites": 2,
+      "confirmedSnapshotWrites": 3,
+      "auxiliaryIndexWrites": 2,
+      "committedDigest": "0556ee307f1f07a97843f6697064a356ad5413401cab3e3df7007f56d2f3e438",
+      "laterDigest": "d22271bfd17ad90310cdb36e76dd4dc7aa5cd085915c1a376c0a63333fdd5382",
+      "freshProcessDigest": "0556ee307f1f07a97843f6697064a356ad5413401cab3e3df7007f56d2f3e438",
+      "interveningPeer": true,
+      "peerRevision": "37804ba0d07644a44a275417cee4addb9dff8a67b707dd83d021bdf86fad8a61",
+      "peerDigest": "78416b1b92b86127161cf1b2e66548999176f4b3e81481e826340e844bcb32ef",
+      "staleDraftVerified": true,
+      "confirmationBaselineWrites": 3
+    },
+    {
+      "nodes": 10000,
+      "transport": "raw",
+      "fixtureSha256": "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+      "status": "passed",
+      "stage": "third process reload",
+      "pids": [
+        89554,
+        89633,
+        89730
+      ],
+      "lostRequestId": "1d7a6bed-3efb-4c6b-8f10-72555f4beaa2",
+      "heldRevision": "fdff692f22515792a24c07de24050704c4f083f52bb58cd8018fa18e902d8fad",
+      "retryRequestIds": [
+        "09904972-8536-4034-8435-03fc0af38b02",
+        "babb834a-1a1b-462b-97cb-24399e81a582"
+      ],
+      "retryRevision": "17f510a8fb157293a78ad72e250d668144694475efa21282b2541545a91ec5f1",
+      "laterRevision": "df0bf715183d625a1fb134b3378edd46176cdeef08b3dc879afb6976b1ac59fd",
+      "crashSignal": "SIGKILL",
+      "pairIds": [
+        "3c2c67bf-0f77-4c1b-9416-43bc0876932c",
+        "ad52ed09-30de-44d9-acef-9c55aa81cc6b"
+      ],
+      "extraPairs": 0,
+      "noOpSnapshotUnchanged": true,
+      "committedBeforeKill": true,
+      "dbStayedAlive": true,
+      "probePositiveControl": true,
+      "committedSnapshotWrites": 2,
+      "confirmedSnapshotWrites": 3,
+      "auxiliaryIndexWrites": 2,
+      "committedDigest": "c285f8aff8952a544aac06a1294d0729c71658d70f3aa47393dde50e17325974",
+      "laterDigest": "b8d43b34cfd83b44cc1af40cdc9e1bbfe36ca000b7a568ff773c40bbf3fe5085",
+      "freshProcessDigest": "c285f8aff8952a544aac06a1294d0729c71658d70f3aa47393dde50e17325974",
+      "interveningPeer": true,
+      "peerRevision": "17f510a8fb157293a78ad72e250d668144694475efa21282b2541545a91ec5f1",
+      "peerDigest": "4600c9c7737f2645f415e075ecfc71fbf03b8088923907b8304de56706b14db8",
+      "staleDraftVerified": true,
+      "confirmationBaselineWrites": 3
+    }
+  ],
+  "limits": "Ordered peer commit before reconnect with no new offline writes; not a concurrent same-field policy, all schedules, browser/IDB, DB/host crash, HA or SLO. Snapshot counters compare against confirmationBaselineWrites (peer commit), not the earlier committedSnapshotWrites. Comment-index writes remain."
+}

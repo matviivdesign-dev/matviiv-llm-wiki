@@ -1,3 +1,11 @@
+---
+type: pattern
+title: "ComfyUI — продукт-шоти на брендовому фоні (Fluxo tools)"
+created: 2026-09-30
+updated: 2026-09-30
+sources: []
+tags: []
+---
 # ComfyUI — продукт-шоти на брендовому фоні (Fluxo tools)
 
 **Категорія:** AI-генерація / ComfyUI / FLUX

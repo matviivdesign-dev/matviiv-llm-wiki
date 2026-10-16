@@ -1,3 +1,12 @@
+---
+type: project
+title: "one-page"
+created: 2026-09-30
+updated: 2026-09-30
+status: active
+sources: []
+tags: []
+---
 # one-page
 
 Onepage GmbH — платформа-конструктор сайтів, де класичний білдер поєднано з вайб-кодингом:

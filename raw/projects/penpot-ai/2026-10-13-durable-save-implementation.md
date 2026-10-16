@@ -1,0 +1,37 @@
+# module.build-next — durable-save implementation and evidence
+
+Date: 2026-10-13. Source: implementation session authorized by Bogdan's «тоді бери в роботу наступний кроу».
+Plan was captured in raw/notes/2026-10-13-module-build-durable-save.md and committed to wiki as 4e2e094 before code changes.
+Implementation: /Users/bogdanmatviiv/module.build-next, commit 2d1b991 (Require durable document receipts and safely retry failed saves), parent 9898aea. The parallel product session's changes were preserved and not included. No push, PR or deployment.
+
+## What changed
+
+- Feature MB-PERSISTENCE-001 registers intent, invariants, flow, contract references, six acceptance IDs and explicit limitations. RESTORE-AC6 was deliberately strengthened from fault characterization to an applied/not-saved rejection. Before implementation the strengthened test failed because the old helper resolved 1 instead of rejecting.
+- model/save-protocol.ts: bounded, versioned save requests/replies. A saved receipt identifies the SHA256 of a committed Yjs snapshot; request IDs correlate responses. Requests cannot select a different file; the target comes from the authenticated WS connection. Read-only connections cannot request a write receipt.
+- server/persistence.ts: a per-file serial queue shared by normal debounced storage, explicit receipt requests and restore. It captures the snapshot when the write runs, not when enqueued. Errors reject without poisoning the next write. Delete-only updates change the snapshot even when the Yjs state vector stays unchanged.
+- server/document-store.ts: the production PostgreSQL adapter is independently testable. Document bytes and file modification metadata commit in one transaction with SET LOCAL synchronous_commit=on. No-op confirmations leave modified_at unchanged. Deleted-file/FK errors are no longer swallowed into success.
+- live-restore.ts now explicitly awaits persistence and reports RestoreSaveError with applied=true and changed count after a failed commit. Hocuspocus direct disconnect uses unloadImmediately=false: forced disconnect could otherwise unload a failed, server-only restore. Failure retains the live state for a later save retry.
+- HTTP restore returns 200 with saved=true, or 202 with applied=true/saved=false. Backup still happens before apply. Retry is a normal save of the current document; it does not repeat restore or create another pre-restore backup.
+- app/save-state.ts and useDocument.ts separate sync from durability. Statuses: connecting, saving, saved, save failed, offline. A matching response is accepted only while connected/synced, without pending changes or a newer local update generation. Timeouts and old/disconnected replies cannot claim saved. Retry is explicit; another edit or reconnect also requests a new receipt.
+- Workspace shows a persistent error warning with Retry saving; History distinguishes an applied-but-unsaved restore. English/Ukrainian strings are present. Editor identity and undo are stable across save-status updates; pages/selection memoization also uses the document rather than the entire changing status object.
+- Actual browser testing caught an additional Hocuspocus behavior: CLOSE can close just a document without closing its multiplexed WebSocket, and synced=false is not emitted by the provider. The hook now handles onClose explicitly as well as onDisconnect, resetting synced/status. The test separately closes the test server's TCP sockets to model process/network loss, then reconnects to a fresh server.
+
+## Executed verification
+
+Node v22.22.3 throughout. Main checkout: 356 tests in 37 files; typecheck, arch:check, generated-doc drift check and git diff --check passed. Architecture: 167 production modules, 661 local edges, unchanged 14 exact exceptions, 2 features. No new architecture exception was introduced.
+
+Clean detached clone of exactly 2d1b991 at /tmp/module-build-save-check.dR3iOh: npm ci --no-audit --no-fund installed 523 packages; npm run typecheck, npm test (356), npm run arch:check, npm run arch:docs -- --check and npm run test:persistence:postgres (2) all passed. No .env, live DB or renderer binaries were needed for these checks. This is local clean-checkout evidence, not a remote CI run.
+
+The separate PostgreSQL runner creates a unique labelled postgres:17.6 container on an ephemeral loopback-only port and checks both its identity label and endpoint before DB writes/kill. It never reads DATABASE_URL or .env. SAVE-PG1 uses the real adapter and relevant production document/file columns/FK: metadata failure rolls back document bytes, a repeated unchanged confirmation preserves modified_at, deleted files reject. SAVE-PG2 checks WS restore failure, peers seeing applied state while DB retains the older state, later edit, safe retry, and reload. After stopping clients/app, a separate final checkpoint is committed with the session default synchronous_commit=off (a trigger requires on inside the adapter transaction); that checkpoint survives PostgreSQL SIGKILL/restart and loads through a new server/provider. The independent final checkpoint prevents shutdown writes from concealing a non-durable acknowledgement. All test containers and their anonymous test-data volumes were removed; existing app/DB containers were not reused or restarted by the tests.
+
+Local browser command npm run test:persistence:browser passed against the actual Workspace/useDocument, an isolated WS server/store and mocked HTTP metadata. It verifies saved, failed-save warning, Retry saving, later committed position, stable Editor/undo identity, document CLOSE, transport loss and reconnect. No browser runtime errors. Screenshots were visually inspected; the final run's files are under /var/folders/yn/p9h_nkp53k3f9hkd0bbz2qnc0000gn/T/module-build-save-ui-5Ia61L/{save-failed,saved}.png. These are temporary test artifacts, not durable project documentation.
+
+CI configuration now includes the disposable PostgreSQL suite. Browser check remains local-only because renderer artifacts are untracked. There is still no configured remote/required merge check. No fresh dependency-security audit was performed in this slice.
+
+## Remaining scope
+
+This confirms the single collaboration-server storage path under the tested local PostgreSQL setup, not full production durability/HA. The fixture is not the full production schema or a migration test. It does not prove real HTTP/session/tenant isolation, atomic backup+restore under simultaneous edits/restores, offline-conflict policy or offline undo invalidation, browser-persisted recovery after closing unsaved tabs, assets, off-host backup/restore, disk loss, multi-process writers, migrations/rollback, or approved production SLOs.
+
+An acknowledgement covers its snapshot, not future or untransmitted edits from other clients. Underlying PostgreSQL/fsync/storage guarantees remain assumptions of the production contract. Old clients still show sync as saved until upgraded. Optional comment indexing/autosave remains best effort. Debounce 1500 ms, acknowledgement timeout 15 s, and existing server maxDebounce 10000 ms are settings, not performance commitments.
+
+Next architectural slice remains shared schema/helpers and renderer-independent application capabilities, using the same intent → constraints → AC → contracts → tests → code cycle. Offline and production NFR decisions remain in wiki/waiting.md; no new product decision was inferred.

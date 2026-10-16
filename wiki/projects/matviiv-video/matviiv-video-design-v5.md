@@ -1,3 +1,14 @@
+---
+type: project
+title: "matviiv-video — редизайн v5"
+created: 2026-10-01
+updated: 2026-10-01
+status: active
+sources:
+  - raw/projects/matviiv-video/2026-09-30-editor-and-redesign-session.md
+  - raw/projects/matviiv-video/2026-10-01-design-v5-session.md
+tags: []
+---
 # matviiv-video — редизайн v5
 
 Хаб: [[matviiv-video]]. Джерело: `raw/projects/matviiv-video/2026-09-30-editor-and-redesign-session.md`.

@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "feature": "MB-LIFECYCLE-001",
+  "startedAt": "2026-10-13T20:20:57.410Z",
+  "options": {
+    "profile": "quick",
+    "repeats": 3
+  },
+  "revision": "d17d12a007ad24ef5458ac11eafaac51ec43928f",
+  "workingTree": "dirty",
+  "environment": {
+    "node": "v22.22.3",
+    "os": "darwin",
+    "release": "25.6.0",
+    "arch": "arm64",
+    "cpuModel": "Apple M2 Max",
+    "yjs": "13.6.33",
+    "hocuspocus": "4.7.0",
+    "crossws": "0.4.15"
+  },
+  "limits": [
+    "Synthetic loopback server/clients, memory auth/storage and correctness assertions from MB-WORKLOAD-001. No live data, .env, renderer, HTTP/DB auth or PostgreSQL.",
+    "One fresh child per workload, repeated lifecycles in that child, no warmup exclusion. Native signal handlers disabled. Minimal child environment, 1536 MiB old space and 180 second deadline.",
+    "Node 22 experimental v8.queryObjects counts after full GC; compare baseline (may include dependency prototypes). Heap/RSS are observations, not thresholds or proof of all resources being released.",
+    "Counts include server, Y.Doc and provider/socket instances only. This is not a production per-file leak or sustained capacity/SLO test."
+  ],
+  "status": "failed",
+  "cases": [
+    {
+      "workload": {
+        "rounds": 10,
+        "storageDelayMs": 10,
+        "timeoutMs": 15000,
+        "nodes": 1000,
+        "clients": 2
+      },
+      "childPid": 91984,
+      "status": "failed",
+      "baseline": {
+        "objects": {
+          "servers": 0,
+          "documents": 1,
+          "providers": 0,
+          "sockets": 0
+        },
+        "heapUsedBytes": 11706128,
+        "rssBytes": 112476160
+      },
+      "samples": [
+        {
+          "cycle": 1,
+          "correctness": "passed",
+          "fixtureSha256": "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+          "objects": {
+            "servers": 1,
+            "documents": 4,
+            "providers": 1,
+            "sockets": 1
+          },
+          "heapUsedBytes": 28561880,
+          "rssBytes": 159662080
+        },
+        {
+          "cycle": 2,
+          "correctness": "passed",
+          "fixtureSha256": "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+          "objects": {
+            "servers": 2,
+            "documents": 7,
+            "providers": 2,
+            "sockets": 2
+          },
+          "heapUsedBytes": 43916072,
+          "rssBytes": 189317120
+        },
+        {
+          "cycle": 3,
+          "correctness": "passed",
+          "fixtureSha256": "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+          "objects": {
+            "servers": 3,
+            "documents": 10,
+            "providers": 3,
+            "sockets": 3
+          },
+          "heapUsedBytes": 60137936,
+          "rssBytes": 236077056
+        }
+      ]
+    }
+  ],
+  "error": "Lifecycle object counts did not return to baseline",
+  "finishedAt": "2026-10-13T20:21:02.316Z"
+}

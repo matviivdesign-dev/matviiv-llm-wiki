@@ -1,3 +1,18 @@
+---
+type: project
+title: "matviiv-video"
+created: 2026-09-30
+updated: 2026-10-02
+status: active
+sources:
+  - raw/projects/matviiv-video/2026-09-29-build-session.md
+  - raw/projects/matviiv-video/2026-09-30-editor-and-redesign-session.md
+  - raw/projects/matviiv-video/2026-10-01-auth-timeline-session.md
+  - raw/projects/matviiv-video/2026-10-01-design-v5-session.md
+  - raw/projects/matviiv-video/2026-10-01-supabase-session.md
+  - raw/projects/matviiv-video/2026-10-02-security-session.md
+tags: []
+---
 # matviiv-video
 
 Власний відеохостинг замість підписки Vimeo: Богдан завантажує й записує відео, зберігає

@@ -1,3 +1,11 @@
+---
+type: analysis
+title: "Son Daven — технічний аналіз"
+created: 2026-09-30
+updated: 2026-09-30
+sources: []
+tags: []
+---
 # Son Daven — технічний аналіз
 
 **URL:** https://sondaven.com/

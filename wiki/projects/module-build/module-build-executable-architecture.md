@@ -1,0 +1,532 @@
+---
+type: project
+title: "module.build-next — виконувана архітектура"
+created: 2026-10-13
+updated: 2026-10-14
+status: active
+sources:
+  - raw/projects/penpot-ai/2026-10-14-intervening-save-implementation.md
+  - raw/projects/penpot-ai/2026-10-14-intervening-save-report.json
+  - raw/projects/penpot-ai/2026-10-14-intervening-save-context.json
+  - raw/projects/penpot-ai/2026-10-14-intervening-save-verification.md
+  - raw/projects/penpot-ai/2026-10-14-intervening-save-development-attempts.json
+  - raw/notes/2026-10-14-module-build-intervening-save.md
+  - raw/projects/penpot-ai/2026-10-14-lost-receipt-implementation.md
+  - raw/projects/penpot-ai/2026-10-14-lost-receipt-report.json
+  - raw/projects/penpot-ai/2026-10-14-lost-receipt-context.json
+  - raw/projects/penpot-ai/2026-10-14-lost-receipt-verification.md
+  - raw/projects/penpot-ai/2026-10-14-lost-receipt-development-attempts.json
+  - raw/notes/2026-10-14-module-build-lost-receipt-probe.md
+  - raw/notes/2026-10-14-module-build-lost-receipt.md
+  - raw/projects/penpot-ai/2026-10-14-recovery-crash-implementation.md
+  - raw/projects/penpot-ai/2026-10-14-recovery-crash-report.json
+  - raw/projects/penpot-ai/2026-10-14-recovery-crash-context.json
+  - raw/projects/penpot-ai/2026-10-14-recovery-crash-verification.md
+  - raw/projects/penpot-ai/2026-10-14-recovery-crash-development-attempts.json
+  - raw/notes/2026-10-14-module-build-recovery-crash.md
+  - raw/projects/penpot-ai/2026-10-14-post-checkpoint-save-implementation.md
+  - raw/projects/penpot-ai/2026-10-14-post-checkpoint-save-report.json
+  - raw/projects/penpot-ai/2026-10-14-post-checkpoint-save-context.json
+  - raw/notes/2026-10-14-module-build-post-checkpoint-save.md
+  - raw/projects/penpot-ai/2026-10-14-pg-retry-cycles-implementation.md
+  - raw/projects/penpot-ai/2026-10-14-pg-retry-cycles-report.json
+  - raw/projects/penpot-ai/2026-10-14-pg-retry-cycles-context.json
+  - raw/notes/2026-10-14-module-build-pg-retry-cycles.md
+  - raw/projects/penpot-ai/2026-10-14-live-retry-cycles-report.json
+  - raw/projects/penpot-ai/2026-10-14-live-retry-cycles-context.json
+  - raw/projects/penpot-ai/2026-10-14-live-retry-cycles-implementation.md
+  - raw/notes/2026-10-14-module-build-live-retry-cycles.md
+  - raw/projects/penpot-ai/2026-10-14-default-lifecycle-implementation.md
+  - raw/projects/penpot-ai/2026-10-14-default-lifecycle-report.json
+  - raw/projects/penpot-ai/2026-10-14-default-lifecycle-context.json
+  - raw/notes/2026-10-14-module-build-default-lifecycle.md
+  - raw/projects/penpot-ai/2026-10-14-rapid-retry-implementation.md
+  - raw/projects/penpot-ai/2026-10-14-rapid-retry-context.json
+  - raw/projects/penpot-ai/2026-10-14-rapid-retry-verification.md
+  - raw/notes/2026-10-14-module-build-rapid-retry.md
+  - raw/projects/penpot-ai/2026-10-14-checkpoint-retry-implementation.md
+  - raw/projects/penpot-ai/2026-10-14-checkpoint-retry-report.json
+  - raw/projects/penpot-ai/2026-10-14-checkpoint-retry-context.json
+  - raw/projects/penpot-ai/2026-10-14-checkpoint-retry-census-failures.json
+  - raw/notes/2026-10-14-module-build-ws-retry.md
+  - raw/projects/penpot-ai/2026-10-14-checkpoint-reuse-implementation.md
+  - raw/projects/penpot-ai/2026-10-14-checkpoint-reuse-report.json
+  - raw/projects/penpot-ai/2026-10-14-checkpoint-reuse-context.json
+  - raw/notes/2026-10-14-module-build-checkpoint-reuse.md
+  - raw/projects/penpot-ai/2026-10-14-materialization-investigation.md
+  - raw/projects/penpot-ai/2026-10-14-materialization-comparison-report.json
+  - raw/notes/2026-10-14-module-build-checkpoint-materialization.md
+  - raw/projects/penpot-ai/2026-10-14-checkpoint-preparation-experiment.md
+  - raw/projects/penpot-ai/2026-10-14-checkpoint-comparison-report.json
+  - raw/notes/2026-10-14-module-build-checkpoint-preparation.md
+  - raw/projects/penpot-ai/2026-10-14-reconnect-profiling-implementation.md
+  - raw/projects/penpot-ai/2026-10-14-reconnect-profile-report.json
+  - raw/projects/penpot-ai/2026-10-14-reconnect-workload-report.json
+  - raw/notes/2026-10-14-module-build-reconnect-profiling.md
+  - raw/projects/penpot-ai/2026-10-13-document-churn-implementation.md
+  - raw/projects/penpot-ai/2026-10-13-document-churn-report.json
+  - raw/projects/penpot-ai/2026-10-13-churn-lifecycle-report.json
+  - raw/projects/penpot-ai/2026-10-13-churn-workload-report.json
+  - raw/projects/penpot-ai/2026-10-13-churn-profiling-summary.json
+  - raw/notes/2026-10-13-module-build-document-churn.md
+  - raw/projects/penpot-ai/2026-10-13-lifecycle-retention-implementation.md
+  - raw/projects/penpot-ai/2026-10-13-lifecycle-retention-before.json
+  - raw/projects/penpot-ai/2026-10-13-lifecycle-retention-after.json
+  - raw/projects/penpot-ai/2026-10-13-lifecycle-workload-after.json
+  - raw/notes/2026-10-13-module-build-lifecycle-retention.md
+  - raw/projects/penpot-ai/2026-10-13-workload-measurements-implementation.md
+  - raw/projects/penpot-ai/2026-10-13-workload-measurements-report.json
+  - raw/notes/2026-10-13-module-build-workload-measurements.md
+  - raw/projects/penpot-ai/2026-10-13-restore-ordering-implementation.md
+  - raw/notes/2026-10-13-module-build-restore-ordering.md
+  - raw/projects/penpot-ai/2026-10-13-merge-checkpoints-implementation.md
+  - raw/notes/2026-10-13-module-build-merge-checkpoints.md
+  - raw/projects/penpot-ai/2026-10-13-restore-undo-implementation.md
+  - raw/notes/2026-10-13-module-build-restore-undo.md
+  - raw/projects/penpot-ai/2026-10-13-local-drafts-implementation.md
+  - raw/notes/2026-10-13-module-build-local-drafts.md
+  - raw/notes/2026-10-13-module-build-active-access.md
+  - raw/projects/penpot-ai/2026-10-13-access-boundary-implementation.md
+  - raw/notes/2026-10-13-module-build-access-boundary.md
+  - raw/projects/penpot-ai/2026-10-13-safe-batches-implementation.md
+  - raw/notes/2026-10-13-module-build-safe-batches.md
+  - raw/projects/penpot-ai/2026-10-13-application-edits-implementation.md
+  - raw/notes/2026-10-13-module-build-application-edits.md
+  - raw/projects/penpot-ai/2026-10-13-schema-separation-implementation.md
+  - raw/notes/2026-10-13-module-build-schema-separation.md
+  - raw/projects/penpot-ai/2026-10-13-durable-save-implementation.md
+  - raw/notes/2026-10-13-module-build-durable-save.md
+  - raw/projects/penpot-ai/2026-10-13-executable-architecture-pilot.md
+  - raw/notes/2026-10-13-module-build-executable-architecture.md
+tags: [architecture, testing]
+---
+# module.build-next — виконувана архітектура
+
+Перевірено 2026-10-14: retry після нових peer edits/deletion (`c3bfbf3`, wiki-план `c10ff9e`).
+Чиста копія: **547 основних тестів + 43 access / 3 persistence PG**, type/arch/docs — PASS.
+SAVE-PG6 / RECOVERY-PG8: після lost receipt/SIGKILL інший клієнт зберігає новий стан, стара draft
+без нових offline writes приймає його при reconnect. Retry підтверджує peer revision, не старий receipt.
+1k/cookie й 10k/raw: видалена peer фігура не повертається, snapshot counter 3 → 3, 0 нових recovery-пар.
+Пізніші edits/reload зберігають peer deletion; по 2 comment-index UPDATEs — не zero SQL.
+Negative control спіймав навмисний stale-field replay у двох cases; SAVE-AC7 відкидає superseded receipt.
+Докази: `raw/projects/penpot-ai/2026-10-14-intervening-save-implementation.md` і report/context/verification/
+development-attempts. Runtime/cache/app незмінні. Це ordered peer commit до reconnect, не concurrent
+same-field conflict policy чи browser/DB-host crash/SLO; відкриті рішення — [[waiting]].
+
+Перевірено 2026-10-14: document commit без доставленого receipt (`53a2984`, wiki-план `6bbf130`).
+Чиста копія: **546 основних тестів + 41 access / 3 persistence PG**, type/arch/docs — PASS.
+SAVE-PG5 / RECOVERY-PG7: 1k/cookie й 10k/raw, SIGKILL після commit; новий процес читає збережений дизайн.
+Та сама draft підтверджує revision новими requests: 0 snapshot-column UPDATEs і 0 додаткових recovery-пар.
+Bytes/дати/file xmin/copies незмінні; пізніші edits отримують новий receipt і ще один process reload.
+Comment indexing усе ще пише у той самий document row: по 3 index UPDATEs, тому це не zero SQL.
+Перший xmin-witness failure збережено; уточнення `9645c1f` передувало зміні probe на counters із positive control.
+Negative control дав 2 очікувані failures; SAVE-AC6 перевіряє timeout/late reply, не browser/IDB.
+Докази: `raw/projects/penpot-ai/2026-10-14-lost-receipt-implementation.md` і report/context/verification/
+development-attempts. Runtime/cache незмінні, app працює. Не DB/host crash, exactly-once чи всі crash windows.
+NFR/RPO/RTO/budget/conflict policy лишаються у [[waiting]].
+
+Перевірено 2026-10-14: SIGKILL між recovery commit і document commit (`f5e08f1`, wiki-план `3ede151`).
+Чиста копія: **545 основних тестів + 39 access / 3 persistence PG**, type/arch/docs — PASS.
+RECOVERY-PG6 / SAVE-PG4: 4 cases, два cut points — до apply і всередині unfinished save transaction.
+Recovery-пари цілі, document transaction відкочується; новий процес читає last commit без auto replay.
+1k/cookie відновлює через History, 10k/raw — через ту саму draft; receipt/DB і третій процес reload збігаються.
+Draft reconnect додає ще одну пару, History — ні. Негативний SIGTERM-контроль дав 4 очікувані failures.
+Докази: `raw/projects/penpot-ai/2026-10-14-recovery-crash-implementation.md`, report/context/verification/
+development-attempts. Runtime/cache незмінні; локальний app працює. Browser не повторювали.
+Це crash collaboration process при живій PostgreSQL, не DB/host/disk loss, не всі crash windows чи RPO/RTO.
+Запропонований тоді commit-before-receipt crash перевірено наступним зрізом `53a2984` вище.
+NFR/budget/conflicts — [[waiting]].
+
+Перевірено 2026-10-14: save failure після успішної recovery-пари (`af22c76`, wiki-план `690866b`).
+Чиста копія: **544 основні тести + 35 access / 3 persistence PG**, type/arch/docs — PASS.
+RECOVERY-PG5 / SAVE-PG3: 1k/cookie й 10k/raw-token, 4 failed receipts без revision; DB bytes/metadata
+відкочуються, а live edits і пара збережені. Save-only Retry записує пізніші local/peer edits без нового
+merge/pair; receipt збігається з DB, no-op metadata й fresh reload перевірені. Anchor без disconnect.
+SAVE-AC5: recovery notice не означає «saved» і не знімає failed status; Retry чекає свіжого receipt.
+Докази: `raw/projects/penpot-ai/2026-10-14-post-checkpoint-save-implementation.md` та report/context/
+verification/development-attempts. Негативний контроль дав 2 очікувані failures; runtime/cache незмінні.
+Browser не повторювали. Запропонований тоді process crash перевірено у двох контрольованих точках
+наступним зрізом `f5e08f1` вище; не всі crash windows. NFR/budget/conflicts — [[waiting]].
+
+Перевірено 2026-10-14: repeated PostgreSQL failure/retry (`7d242d0`, wiki-план `a5664e7`).
+Чиста копія: **543 основні тести + 33 access / 3 persistence PG**, type/arch/docs — PASS.
+RECOVERY-PG4: 1k/cookie та 10k/raw-token, **12 циклів** на одному сервері; 12 фактичних SQL failures,
+4 denied retries, 12 цілих recovery-пар, жодного receipt mismatch чи anchor disconnect.
+Чернетка збережена, failed pair повністю відкочується, receipt звірено з DB до cleanup, fresh reload збігається.
+Докази: `raw/projects/penpot-ai/2026-10-14-pg-retry-cycles-implementation.md`, report/context/verification
+і development-attempts. Runtime/cache незмінні; failures стенда збережено, browser не повторювали.
+Це bounded correctness на owned PG, не soak/SLO чи checkpoint-to-document crash drill.
+Запропонований тоді save failure після recovery-пари перевірено наступним зрізом `af22c76` вище.
+Цей історичний зріз не перевіряв crash; дві точки додано `f5e08f1` вище. NFR/budget/conflicts — [[waiting]].
+
+Перевірено 2026-10-14: repeated live-server failure/retry (`b05c590`, wiki-план `f1c6fdb`).
+Чиста копія: **543 тести**, type/arch/docs; **36 циклів / 6 children** на 1k/10k фігур.
+Кожен child тримає один сервер/anchor усі шість циклів: failure, Retry тієї самої чернетки,
+receipt, natural unload і fresh reload; 12 циклів також перевіряють denied retry перед дозволеним.
+Усі live counts повернулися до baseline 1/3/1/1, final — 0/1/0/0 (Server/Doc/provider/socket).
+Production packages/lockfile незмінні; немає shadow memo, production cache off. Це memory store,
+не PostgreSQL durability чи тривалий soak; старий intermittent failure досі не пояснений.
+Докази: `raw/projects/penpot-ai/2026-10-14-live-retry-cycles-implementation.md`, report/context/verification.
+Наступний owned-PG зріз завершено 2026-10-14 у `7d242d0` вище: RECOVERY-PG4 доповнює
+одиночний RECOVERY-PG2 повторними failure/retry. NFR/budget/conflicts — [[waiting]].
+
+Перевірено 2026-10-14: default-runtime lifecycle (`84257b9`, wiki-план `68ec092`). Чиста копія:
+**529 тестів**, type/arch/docs; **120 WS retry case / 20 children** на 1k/10k фігур зі звичайною
+компіляцією V8 — без додаткових tracked objects після cleanup. Перший mismatch тепер зберігається,
+optional heap — тільки власного synthetic child; позитивний контроль ловить навмисно утриманий Y.Doc.
+Докази: `raw/projects/penpot-ai/2026-10-14-default-lifecycle-implementation.md`, report/context/verification.
+Старий all-object failure **не відтворився, причина не встановлена**; це не runtime leak fix.
+Packages/lockfile незмінні, PG/browser цього разу не повторювали; production cache вимкнений.
+Повторні checkpoint failure/retry без restart реалізовано наступним зрізом `b05c590` вище;
+normal unload/reload із anchor раніше перевіряв MB-LIFECYCLE-002.
+
+Реалізовано 2026-10-14: Workspace rapid Retry (`dc6cadd`, wiki-план `2407076`). Browser відтворив
+передчасне повернення canvas до cleanup старого socket. Retry тепер чекає cleanup, потім заново
+перевіряє акаунт/доступ; подвійний клік дає одну спробу, unmount скасовує wait, чернетка зберігається.
+Чиста копія: **517 тестів + 31 access / 3 persistence PG**, browser/type/arch/docs — PASS;
+193 модулі / 719 edges / 16 features / ті самі 2 exceptions. Докази:
+`raw/projects/penpot-ai/2026-10-14-rapid-retry-implementation.md`, context/verification і saved screenshot.
+Browser контролює доставлення native close, HTTP mocked; 10 s wait deadline — не SLO.
+Кеш вимкнений; default-runtime lifecycle досліджено наступним зрізом вище, без обіцянки прискорення reconnect.
+
+Реалізовано 2026-10-14: real-WS retry diagnostic (`1e6c25e`, wiki-план `55d4423`), продовження MB-WORKLOAD-003.
+Чиста копія: **508 тестів**, type/arch/docs; 36 контрольних сценаріїв на 1k/10k фігур пройшли.
+Production cache вимкнений; production packages/lockfile незмінні. Докази й межі:
+`raw/projects/penpot-ai/2026-10-14-checkpoint-retry-implementation.md`, report/context/failure JSON.
+
+### Реальні WS retry: результат 2026-10-14
+
+| Умова повтору після невдалого checkpoint | Результат шести повторів |
+|---|---|
+| Інший клієнт тримає документ, змін немає | 6/6 shadow cache hits, усі writer повторно викликані |
+| Інший клієнт або локальна чернетка змінилися | 0 hits; актуальні bytes готуються заново |
+| Останній клієнт пішов, документ природно unload/reload | 0 hits; новий server Y.Doc, два load |
+| Минув тестовий TTL | 0 hits, навіть за однакових inputs |
+| На повторі немає доступу | Другий writer не викликаний, чернетка збережена |
+
+Усі 36 failed attempts не застосували offline edit; 30 дозволених retry отримали save receipt і збіглися
+з peers/memory store. Це synthetic auth/storage, **не PostgreSQL commits і не прискорення reconnect**:
+shadow memo дублює preparation. Реальна частота корисних retry невідома.
+
+Census у всіх 36 випадках повернувся до baseline, memo bytes — 0. Non-timing children ізолюють фонову
+компіляцію V8; попередні нестабільні counts і heap evidence збережені, очікувані counts не послаблено.
+Повний шлях одного default-runtime all-object failure не встановлений; production lifecycle не сертифіковано.
+Стенд чекає фізичного закриття socket перед retry: ранній connect може бути no-op. Це не UI fix.
+Workspace rapid Retry завершено `dc6cadd`; `84257b9` вище додав default-runtime census, але історичний retaining path ще відкритий.
+PG/browser у цьому tooling-only зрізі не повторювали; global budget/NFR/conflict policy — [[waiting]].
+
+Реалізовано 2026-10-14: MB-WORKLOAD-003 (`fffd7e3`), після wiki-плану `0ac6e2c` — diagnostic-only
+прототип повторного використання готових recovery bytes. Чиста копія: 493 тести, type/arch/docs;
+16 features, ті самі 2 exceptions. Production cache **не ввімкнено**, packages/lockfile не змінено.
+Докази: `raw/projects/penpot-ai/2026-10-14-checkpoint-reuse-implementation.md` і raw JSON.
+
+### Prepared reuse: результат 2026-10-14
+
+Один entry з exact document/update/before key, приватними копіями, weak document reference й expiry.
+Експериментальні 8 MiB / 30 s — межа retained payload на один екземпляр, не всього сервера/пікової пам'яті.
+Кожна спроба знову викликає writer; зміни/destroy/dispose/expiry скидають entry. Авторизація й receipt не кешуються.
+
+П'ять alternating A/B пар на розмір у чистих children; **тільки підготовка + no-I/O writer**, не reconnect:
+
+| Фігур | Cold baseline → prototype, median ms | Однаковий failed retry, median ms | Змінний стан, median per-pair mean ms |
+|---|---|---|---|
+| 1k | 20,99 → 21,38 | 17,12 → 7,65 | 23,54 → 23,29 |
+| 10k | 131,21 → 131,99 | 143,60 → 36,92 | 158,43 → 156,95 |
+
+Кожен identical retry швидший (5/5 для кожного розміру), але healthy changes мають **0 hits**;
+невеликі різниці їхніх медіан не є доказом прискорення. Усі output bytes збігаються з normalization oracle.
+20 окремих lifecycle cycles: Y.Doc census повертається до 0, retainedBytes після cleanup — 0.
+26 нових тестів включають TTL/cap, pending/delete changes, already-open transaction, weak ownership,
+late writers, normalized GC history та регресію Buffer.slice. Не доказ усіх production memory гарантій.
+
+Запланований тут WS retry виконано `1e6c25e` вище: opportunity є лише за відповідних незмінних inputs
+і збереженого entry; natural unload змінює identity. Production frequency досі невідома.
+Production adoption потребує ownership/global budget, owned PG/access/browser
+і lifecycle перевірок та NFR-рішення; у цьому tooling-only зрізі PG/browser не повторювали. [[waiting]].
+
+Результат 2026-10-14 після wiki-плану `b84f51f`: обидва materialization-кандидати відхилено.
+Binary merge не зберігає normalized representation; merge + normalization не прискорює reconnect.
+У `main` прийнято тільки 3 додаткові тести й RECOVERY-AC8 (`9eb9635`): видалений/програний у конфлікті
+вміст та відкладені видалення. Чиста копія: 467 тестів, type/arch/docs; 15 features, ті самі 2 exceptions.
+Runtime не змінено, PG/browser не повторювали для tests/spec/docs-only результату. Повні докази:
+`raw/projects/penpot-ai/2026-10-14-materialization-investigation.md`.
+
+### Materialization: перевірка двох альтернатив 2026-10-14
+
+У конкретному delete-only прикладі видимий JSON однаковий, але binary merge лишає старий payload:
+65 594 bytes проти 37 bytes normalized result. Це порушення нашого контракту, не поломка Yjs merge чи
+гарантія безпечного стирання: before-копія й History навмисно зберігають старі стани. Другий кандидат
+пройшов 467 тестів, але clean alternating A/B (по 5 пар, 30 samples + 30 excluded warmups) дав:
+
+| Фігури/клієнти | Baseline `4a01a27`, reconnect median ms | Merge + normalize `e07df25`, median ms | Повільніших пар |
+|---|---|---|---|
+| 1k/2 | 67,6 | 77,0 | 4/5 |
+| 10k/2 | 325,0 | 396,6 | 4/5 |
+| 10k/8 | 404,8 | 505,3 | 5/5 |
+
+Synthetic Node/loopback/memory store, не production SLO або пояснення історичної регресії. Raw samples,
+ranges, scripts і rejected patches збережено. Запланований після цього bounded reuse перевірено у
+діагностичному прототипі вище; production cache не реалізовано.
+
+Результат 2026-10-14 після wiki-плану `ef5d28c`: об'єднання двох scratch-транзакцій перевірено й
+відхилено — повторний A/B не підтвердив прискорення. У `main` прийнято лише 14 додаткових тестів
+сумісності recovery-копій і AC6/AC7 (`4a01a27`); production runtime не змінено. Чиста копія: 464 тести,
+type/arch/docs; 192 modules, 718 edges, 15 features, ті самі 2 exceptions. Обидві копії й safety незмінні.
+Джерело: `raw/projects/penpot-ai/2026-10-14-checkpoint-preparation-experiment.md`.
+
+### Checkpoint preparation: відхилений кандидат 2026-10-14
+
+П'ять пар на профіль, порядок AB/BA, окремі чисті checkout baseline `2af579f` і candidate `e4d623f`;
+30 measured samples + 30 excluded warmups пройшли correctness. Звичайний стенд без profiler:
+
+| Фігури/клієнти | Baseline reconnect, медіана [min–max], ms | Кандидат, медіана [min–max], ms |
+|---|---|---|
+| 1k/2 | 66,7 [41,0–70,3] | 71,4 [65,8–72,7] |
+| 10k/2 | 327,6 [268,9–350,0] | 341,6 [312,6–357,8] |
+| 10k/8 | 375,9 [327,9–435,9] | 410,7 [334,6–429,6] |
+
+Усі три медіани кандидата гірші, знаки парних різниць змішані: користь не доведено, не універсальний
+доказ уповільнення. Кандидат залишився лише в тимчасовій копії й raw patch, не в основному runtime.
+Повне копіювання/матеріалізацію досліджено наступним зрізом вище: raw binary merge нееквівалентний,
+а merge + normalization не дав виграшу. GC/pending-state/validation гарантії не послаблено.
+PG/browser не повторювали: фінальний зріз — лише tests/spec/docs, кандидат відхилений до цього gate.
+Synthetic Node/loopback з memory store не визначає production latency/SLO чи причину старої регресії.
+
+Реалізовано 2026-10-14: MB-WORKLOAD-002 (`2af579f`), wiki-план `3b6da81` до коду — точні reconnect
+spans, окремо sync/checkpoint/save та GC. Чиста копія: 450 тестів, type/arch/docs; 15 features і ті самі
+2 exceptions; 9 diagnostic + 9 ordinary samples пройдені. Найбільший виміряний блок — підготовка recovery-копій.
+Production runtime не змінювався; це вимірювання, не прискорення. Версіонування відкладено.
+
+### Reconnect: що виміряно 2026-10-14
+
+`npm run bench:reconnect -- --profile full --repeats 3`; медіани трьох повторів, wall ms:
+
+| Фігури/клієнти | Reconnect | Підготовка копій | Sync-відповідь сервер / клієнт | Save receipt | GC overlap |
+|---|---|---|---|---|---|
+| 1k/2 | 67,8 | 26,0 | 6,0 / 5,8 | 16,6 | 8,2 |
+| 10k/2 | 350,3 | 157,9 | 72,4 / 63,8 | 39,2 | 34,0 |
+| 10k/8 | 410,8 | 215,0 | 71,7 / 69,3 | 38,1 | 56,3 |
+
+Це synthetic Node/loopback, memory auth/store й штучні 10 ms запису, не browser/DB/WAN/SLO.
+GC уже накладається на інші інтервали; вкладені spans і медіани не підсумовуються. Raw timestamps
+виключають verification/cleanup; невіднесений залишок показано окремо. No-op reconnect: 18,4 / 42,6 / 40,7 ms.
+Окремий звичайний стенд дав reconnect 68,4 / 359,1 / 413,7 ms; це не парний A/B і не доказ speedup.
+
+Експерименти зі скороченням scratch-транзакцій та binary merge/normalization завершено вище: виграшу
+без зміни гарантій немає. Наступний reuse-прототип описано вище; production користь ще не доведена.
+Прискорення й історична причина регресії не доведені. Для цього profiling-зрізу PG/browser не перезапускали:
+packages і lockfile не змінювались. Повні межі, перевірки та JSON —
+`raw/projects/penpot-ai/2026-10-14-reconnect-profiling-implementation.md`.
+
+Реалізовано 2026-10-13: MB-LIFECYCLE-002 (`9c8df30`), wiki-план `9832450` до коду. Один сервер/anchor,
+natural unload/reload і saved-state verification; 15 document cycles без додаткових tracked objects.
+Чиста копія: 443 тести + 34 PG, browser/type/arch/docs; 14 features, ті самі 2 exceptions.
+Scope тимчасових snapshot docs у стенді виправлено; CPU/GC дані не означають production speedup.
+
+Реалізовано 2026-10-13: MB-LIFECYCLE-001 (`d6ef1c2`), wiki-план `be01932` до коду. Після native
+store/unload закривається транспортний heartbeat, який утримував знищені сервери й callback state.
+Чиста копія: 440 тестів + 34 PG, browser/type/arch/docs, 15 lifecycle cycles і 9 workload samples.
+13 features, ті самі 2 exceptions. Це shutdown cleanup, не доказ відсутності всіх production leaks.
+
+Реалізовано 2026-10-13: MB-WORKLOAD-001 (`d17d12a`), wiki-план `b44a5b7` до коду — reproducible synthetic
+WS workloads 1k/10k фігур, 2/8 клієнтів, correctness і JSON-вимірювання. Чиста копія: 435 тестів + 34 PG,
+browser/type/arch/docs; 9 measured samples пройшли, 12 features / ті самі 2 exceptions.
+Memory storage/auth fixtures — не PostgreSQL/WAN/SLO доказ. Retention досліджено наступним зрізом `d6ef1c2` вище.
+
+Реалізовано 2026-10-13: MB-RESTORE-003 (`aa5a522`), wiki-план `bb5e15a` до коду — одна per-file черга
+для backup, restore та спроби збереження, з повторною перевіркою доступу. Чиста копія: 426 тестів +
+31 access/History + 3 persistence PG, browser/type/arch/docs пройдені. 11 features, ті самі 2 exceptions.
+Це ordering проти конкурентних записів, не спільна ACID transaction PostgreSQL/Yjs чи conflict policy.
+
+Реалізовано 2026-10-13: MB-RECOVERY-001 (`4aa3edb`), wiki-план `881dae9` до коду — пара recovery-копій
+у наявній History перед прийняттям initial-sync змін. Збій призупиняє sync і зберігає чернетку для retry.
+Чиста копія: 422 тести + 26 access/History + 3 persistence PG, browser/type/arch/docs пройдені.
+10 features, ті самі 2 exceptions. Prepared result не є підтвердженням завершеної синхронізації.
+
+Реалізовано 2026-10-13: MB-RESTORE-002 (`b1a366c`), wiki-план `61e4911` до коду — захист Undo після
+restore/reconnect. Чиста копія: 415 тестів + 23 access + 3 persistence PG, browser/type/arch/docs пройдені.
+9 features, ті самі 2 exceptions. CRDT conflict policy не змінено; чернетки не видаляються.
+
+Реалізовано 2026-10-13: [[module-build-active-access]], MB-ACCESS-002 + MB-OFFLINE-001 (`970ccd5`);
+active guards і локальні чернетки, перевірено на чистій копії. Повна offline/Figma parity не заявлена.
+
+Реалізовано 2026-10-13: [[module-build-access-boundary]] (`d8290d4`) — HTTP/new WS session/file access;
+393 основні + 15 access + 2 persistence PG тести, type/arch/docs і окремий browser пройдені.
+
+Реалізовано 2026-10-13: [[module-build-safe-batches]] (`9efd444`) — rejection-before-write й надійне undo.
+
+Узгоджений підхід і план для [[module-build-next]], батьківський хаб [[module-build]]. Джерело —
+`raw/notes/2026-10-13-module-build-executable-architecture.md`: скріншоти, обговорення, перевірка коду і дозвіл
+Богдана «бери в роботу і імплементовуй але перед тим зафіксуй все у wiki». Рішення про спосіб роботи —
+[[2026-10-13-executable-architecture]].
+
+## Мета
+
+Зменшити drift, дублювання й ручне збирання контексту: вимоги пов'язуються з правилами, контрактами, тестами
+та кодом. Задумана модель, фактичний dependency graph і runtime evidence зберігаються окремо.
+Автоматизація доводить конкретні перевірені властивості, не «ідеальність» усієї архітектури.
+
+## Форма в репозиторії
+
+- `architecture/system.ts`: чинні компоненти, ownership, public entry points і дозволені залежності.
+- Feature/flow/capability/NFR записи: сталі ID, intent, AC, контракти, affected components, tests, status.
+- `arch:check`: imports/exports, cycles, точні тимчасові exceptions з owner/review date.
+- `arch:context -- <feature>`: релевантний граф, правила, capabilities, файли, тести й ревізія коду.
+- `arch:docs`: generated views; `--check` виявляє drift. Контракти посилаються на code, не копіюють всі типи.
+- CI: structural checks, contract/model tests, isolated transport tests; release evidence окремо.
+
+Робочий цикл: intent → impact → architecture delta → invariants/NFR → AC → contracts → failing tests → code →
+static checks → runtime evidence → актуалізація моделі.
+
+## Порядок реалізації
+
+| Крок | Обсяг | Стан на 2026-10-13 |
+|---|---|---|
+| 1 | Current package graph, dependency-cruiser, exact baseline, локальна команда й CI | Реалізовано локально; remote required checks ще немає |
+| 2 | Пілот version restore: feature spec, real WS clients, reconnect, persistence seam | Реалізовано й перевірено; production durability не доведено |
+| 3 | Виділення schema та renderer-independent application capabilities | Schema `0372472`; shared apply `a7d23c4` — [[module-build-application-edits]]. Інші capabilities Editor ще в app |
+| 4 | Edit/agent/import/render flows, server auth, інші NFR та migrations | Safe batches, HTTP/new/active WS, чернетки, restore Undo, recovery copies і backup/restore ordering реалізовано; інші flows/NFR/migrations лишаються |
+| 5 | Відтворюваний WASM/DB release, backups, remote required checks | Окрема operational перевірка |
+
+## Обмеження, які обов'язково враховуємо
+
+- Registry metadata не забезпечує permission/undo: server HTTP/WS enforcement і поведінкові тести потрібні окремо.
+- Поточний Editor залежить від renderer; application має отримувати ports, не імпортувати UI.
+- Undo grouping і Yjs transaction — різні поняття. Restore компенсується backup, не звичайним editor undo.
+- Reconnect без offline writes не скасовує restore. Конфліктні offline writes не обіцяємо автоматично відкинути.
+- Sync не означає durable save. Окремі crash/restart, assets consistency, backup restore і saved-state contract.
+- Versioning документів/API/tools, старі вкладки, migrations і rollback входять до наступних зрізів.
+- Нові винятки чи послаблення правил потребують явного review; baseline не генерується мовчки.
+- NFR мають workload/environment/measurement і погоджені пороги; невідомі production цілі не вигадуємо.
+- Context pack — snapshot, прив'язаний до коду; документація генерується з правил і extracted facts.
+- Нові абстракції вводяться лише на перевірених сценаріях, без великого перенесення всього застосунку.
+
+## Готовність першої ітерації
+
+1. Перевірка проходить на baseline, але ловить нове forbidden edge і cycle; має негативні regression fixtures.
+2. Усі feature/flow/test references існують; невідомий feature ID не дає порожнього «успішного» context.
+3. Generated docs детерміновані, drift перевіряється командою.
+4. Restore доходить до двох клієнтів; stale reconnect без offline edits не повертає старий стан;
+   comments залишаються; повторний restore не змінює дизайн; редагування після reconnect працює.
+5. Transport/persistence тести ізольовані від live app/особистої БД; Postgres durability не приписується mock store.
+6. Typecheck і релевантні тести пройдені, конкретні результати записані нижче після реалізації.
+
+## Результат
+
+Попереднє доповнення `9c8df30`: `npm run bench:churn -- --profile full --repeats 5` — 1k/2, 10k/2, 10k/8.
+Сервер і маленький anchor лишаються відкритими; target файли редагуються, отримують save receipts,
+природно вивантажуються після останнього клієнта й завантажуються у свіжий provider. Два storage loads
+на цикл, persisted semantic equality, reused/distinct names і новий saved edit anchor перевірено.
+
+Усі 15 циклів: census `{servers:1, documents:3, providers:1, sockets:1}` — live baseline; один із трьох
+Y.Doc counts є library prototype, решта два — серверний і клієнтський anchor. Після shutdown знову
+`{0,1,0,0}`. Heap між циклами 12,90–13,66 MiB — спостереження, не CI threshold. Окремий старий
+server-lifecycle режим теж пройшов 9 full-profile циклів. Це bounded stress, не довготривалий soak,
+browser/IDB чи доказ звільнення всіх native resources.
+
+У старому timing harness fixture/decode/backup/pair docs утримувались до кінця. Окремий forced-GC probe
+показав перед reconnect 7 → 4 Y.Doc counts, перед фінальною verification 9 → 4; після cleanup обидва
+варіанти повертаються до 1 prototype. `withSnapshot` / `fixtureSnapshot` звільняють тимчасові документи
+після використання, включно з помилками. `measurementMethod: scoped-snapshots-v2` явно відділяє нові
+вимірювання від старих: runtime/dependencies/fixtures/correctness незмінні, production оптимізації немає.
+Докази й commands — `raw/projects/penpot-ai/2026-10-13-document-churn-implementation.md`, JSON sources.
+
+9 measured samples + 9 warmups пройшли. Нові reconnect medians: 64,3 / 336,8 / 407,2 ms для
+1k/2 / 10k/2 / 10k/8. Нижчий live heap не дав стабільного прискорення: в окремих clean CPU profiles
+10k/2 reconnect 380,5 → 508,1 ms, 10k/8 346,8 → 347,4 ms. GC — лише частина витрат; помітні Yjs
+delete-set scans у server/provider sync encoding. Один profile не доводить причину історичної регресії;
+її **не встановлено**, production fix цього зрізу немає.
+
+Заплановане тут вимірювання sync/checkpoint/save виконано `2af579f` вище; GC/verification відділено.
+Подальший кандидат batching відхилено. Не змінювати CRDT/checkpoint semantics за припущенням.
+Production NFR, offline conflict policy й release gates лишаються відкритими, [[waiting]].
+
+Попереднє доповнення `d6ef1c2`: heap snapshot показав `heartbeat timer → adapter hooks → Server → callbacks`.
+Новий regression спершу впав: після трьох циклів залишались 3 сервери й 9 додаткових документів.
+Виправлення — `onDestroy` і один перевірюваний compatibility adapter до приватного crossws API;
+Hocuspocus зафіксовано на тій самій 4.7.0. Це явний борг для review при upgrade, не новий transport.
+
+`npm run bench:lifecycle -- --profile full --repeats 5`: усі 15 циклів (1k/2, 10k/2, 10k/8) повертають
+кількість server/document/provider/socket об'єктів до baseline. Heap після GC — 13–14 MiB;
+порівняння однакових трьох quick cycles: 57,35 → 13,50 MiB. Byte threshold у CI не вигадано.
+Докази/команди/межі — `raw/projects/penpot-ai/2026-10-13-lifecycle-retention-implementation.md` і три JSON sources.
+У timing rerun correctness пройшла, але reconnect medians 10k/2 та 10k/8 виросли до 350/330 ms;
+загального прискорення не заявлено. Document lifecycles і CPU/GC досліджено наступним зрізом вище;
+погоджені NFR/conflict policy — [[waiting]].
+
+Попереднє доповнення `d17d12a`: `npm run bench:collaboration -- --profile full`, по три вимірювання на workload,
+кожне в окремому процесі з warmup. Повні raw samples/hash/environment —
+`raw/projects/penpot-ai/2026-10-13-workload-measurements-report.json`; пояснення й verification —
+`raw/projects/penpot-ai/2026-10-13-workload-measurements-implementation.md`.
+
+Локальні медіани, ms; прості фігури, memory store з 10 ms delay, не production latency:
+
+| Фігури / клієнти | Initial sync + save barriers | Restore + queued writes | Reconnect + save |
+|---|---:|---:|---:|
+| 1 000 / 2 | 83,5 | 61,9 | 64,8 |
+| 10 000 / 2 | 563,0 | 254,5 | 154,5 |
+| 10 000 / 8 | 1 692,0 | 256,6 | 169,8 |
+
+У baseline `d17d12a` найдовша з цих фаз — initial sync; після cleanup/GC лишалась додаткова heap-пам'ять.
+На той момент retaining paths не досліджували; fresh children лише ізолювали повтори. Оновлення
+`d6ef1c2` вище встановило й прибрало destroyed-server root; це не per-file/browser leak diagnosis.
+
+Попереднє доповнення `aa5a522`: точна копія стану перед кожним restore, без проміжної чужої правки;
+повторний доступ після черги й backup. Backup failure не застосовує restore; save failure після apply
+лишає 202 і retry поточного стану. Реальний HTTP/PG тест відтворив стару гонку на `4aa3edb` і пройшов
+на виправленні. Докази: `raw/projects/penpot-ai/2026-10-13-restore-ordering-implementation.md`.
+Single-process, без rollback довільного apply error; вже передані дані не відкликаються. Вимірювання
+великих документів/конкурентних клієнтів додано вище; production workload/SLO й offline conflict policy — [[waiting]].
+
+Попереднє доповнення `4aa3edb`: атомарний DB commit копій server-before/prepared-result до native apply;
+per-file черга incoming/direct writes і повторна перевірка доступу. History дозволяє перегляд, restore,
+збереження з назвою; live refresh захищений від запізнілих HTTP-відповідей. Невдале копіювання не приймає
+зміну й не стирає локальну чернетку. Звичайні online edits і no-op reconnect не створюють копій.
+Докази: `raw/projects/penpot-ai/2026-10-13-merge-checkpoints-implementation.md`.
+Одна пара — один initial-sync пакет; повтори можуть дублювати пари. Чинні 7 днів / 50 system entries,
+не permanent backup. Черга single-process; backup/restore ordering додано в `aa5a522` вище,
+але cross-store rollback не обіцяється. Conflict policy й production NFR — [[waiting]], цими кроками не обрані.
+
+Попереднє доповнення `b1a366c`: revision у Yjs зберігається разом із restore; model/editor перевіряють її
+перед Undo/Redo/cancel/новими кроками й очищують старі side histories та pending renderer work. Звичайний
+reconnect і restore без змін зберігають Undo, нові дії після restore скасовуються. Пропущений або запізнілий
+transient notice більше не є єдиним захистом. До реалізації відтворено 5 failing regressions.
+Докази: `raw/projects/penpot-ai/2026-10-13-restore-undo-implementation.md`. Не покриває всі вже запущені
+async gestures, standalone side stores поза Editor або старі сервери без revision. Політика конфліктів — [[waiting]].
+
+2026-10-13: план закомічено в wiki (`ce7d07d`) **перед кодом**; перша ітерація — code commit `41dcce7`.
+Джерело результатів: `raw/projects/penpot-ai/2026-10-13-executable-architecture-pilot.md`.
+
+- 5 компонентів; 14 точних винятків із review date 2026-11-13; 2 явно описані локальні WASM-artifact imports.
+- `arch:check`, generated docs з drift-check, context pack із ревізією й hash, правила роботи в `AGENTS.md`.
+- Пілот `MB-RESTORE-001`: 6 AC, 5 transport/helper tests; ще 7 regression tests самої архітектурної перевірки.
+- Чиста ізольована копія без БД/WASM: **337 тестів**, typecheck, arch/doc checks пройдені.
+  Спільне дерево після паралельного `f97be79`: **342 тести**, ті самі checks пройдені; 162 модулі / 646 edges.
+- Новий цикл GuidesSection↔Properties був спійманий і зник у паралельних змінах без нового винятку.
+- CI workflow додано, але remote CI / required checks не запускались і не налаштовані. Push/deploy не було.
+
+На `41dcce7` відтворено ризик: store може впасти, хоча peers уже бачать restore і helper повертає результат.
+Історичний `RESTORE-AC6` документував проблему; у `2d1b991` його посилено: applied-but-not-saved — явна помилка.
+Postgres durability, справжню HTTP/session/tenant isolation і offline-конфлікти цей пілот не сертифікує.
+`npm audit` показує 18 advisories (6 high); remediation не входила до цього зрізу.
+
+2026-10-13: [[module-build-durable-save]] реалізовано (`2d1b991`) після wiki-плану `4e2e094`.
+356 тестів + 2 PostgreSQL-тести, browser failure/retry/reconnect, type/arch/docs checks пройдені; 14 exceptions без змін.
+Single-server commit contract перевірено локально, production HA/recovery не оголошено готовими.
+2026-10-13: [[module-build-schema-separation]] реалізовано (`0372472`) після wiki-плану `e7d11dd`.
+Model без canvas/DOM; чиста копія: 361 тест + 2 PG і type/arch/docs checks пройдені. 14 → 2 exceptions,
+браузерний Workspace save/retry/reconnect пройшов.
+2026-10-13: [[module-build-application-edits]] реалізовано (`a7d23c4`) після wiki-плану `a334c2a`:
+спільний UI/AI apply без renderer; чиста копія — 375 тестів + 2 PG, type/arch/docs checks; окремий browser
+UI/agent/layout/boolean/undo/save пройшов. 2 exceptions без змін. Тоді failed batches могли лишати зміни без undo.
+2026-10-13: [[module-build-safe-batches]] (`9efd444`) після wiki-плану `0887d62` закрив цей model-batch дефект:
+чиста копія — 391 тест + 2 PG, type/arch/docs; browser rejected/partial/observer error + undo пройшов.
+5 features, ті самі 2 exceptions. Whole-step/AI atomicity не обіцяється.
+2026-10-13: [[module-build-access-boundary]] (`d8290d4`), wiki-план `54f22ab`: fresh DB sessions,
+chat/file isolation, Origin/UUID guards. Чиста копія — 393 + 15 access + 2 persistence PG; browser пройшов.
+6 features, ті самі 2 exceptions. Далі — active WS revocation; offline/NFR — [[waiting]]. Roadmap не закрито.
+
+2026-10-13: [[module-build-active-access]] (`970ccd5`), wiki-план `0317dd5`: current active access, idle guards,
+user/file IndexedDB journal, explicit recovery, окремий local/server saved. Чиста копія — 403 тести,
+23 access + 2 persistence PG; browser/type/arch/docs пройшли. 8 features, ті самі 2 exceptions. Offline/restore conflicts,
+cold startup, production/NFR і ширший security audit залишаються поза цим зрізом.

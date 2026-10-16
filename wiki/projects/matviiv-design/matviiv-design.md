@@ -1,3 +1,12 @@
+---
+type: project
+title: "matviiv.design"
+created: 2026-09-12
+updated: 2026-09-12
+status: active
+sources: []
+tags: []
+---
 # matviiv.design
 
 Особистий сайт-портфоліо Богдана. Позиціонування з копірайту сайту: «Digital Designer & Web Developer — I design and build complete digital products — corporate sites, landing pages, and online stores — from design to backend». Читач — замовник сайту; друга аудиторія — колеги-дизайнери й розробники.

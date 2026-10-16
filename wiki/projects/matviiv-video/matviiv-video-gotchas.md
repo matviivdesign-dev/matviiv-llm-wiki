@@ -1,3 +1,14 @@
+---
+type: project
+title: "matviiv-video — технічні пастки"
+created: 2026-09-30
+updated: 2026-10-02
+status: active
+sources:
+  - raw/projects/matviiv-video/2026-10-01-supabase-session.md
+  - raw/projects/matviiv-video/2026-10-02-security-session.md
+tags: []
+---
 # matviiv-video — технічні пастки
 
 Хаб: [[matviiv-video]]. Те, на чому спотикались під час побудови, і як обійшли —

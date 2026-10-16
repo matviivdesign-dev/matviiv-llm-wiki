@@ -1,0 +1,619 @@
+{
+  "schemaVersion": 1,
+  "feature": "MB-WORKLOAD-001",
+  "startedAt": "2026-10-13T20:48:26.716Z",
+  "revision": "9c8df3067181064f4b9d2b8d9bc2834964df746f",
+  "workingTree": "clean",
+  "fixture": "simple-rect-v1",
+  "measurementMethod": "scoped-snapshots-v2",
+  "options": {
+    "profile": "full",
+    "repeats": 3
+  },
+  "environment": {
+    "node": "v22.22.3",
+    "os": "darwin",
+    "release": "25.6.0",
+    "arch": "arm64",
+    "cpuModel": "Apple M2 Max",
+    "logicalCpus": 12,
+    "totalMemoryBytes": 103079215104,
+    "yjs": "13.6.33",
+    "hocuspocus": "4.7.0"
+  },
+  "limits": [
+    "Synthetic simple rectangles; no assets/text/renderer, production files, WAN, HTTP auth or PostgreSQL.",
+    "Server and clients share a Node process/event loop. RSS/CPU include both, fixtures and verification; not server capacity.",
+    "maxRssKiB includes this child's warmup; rssBytes/heapUsedBytes are sampled before cleanup. Post-cleanup heap is recorded, not treated as proof of leak or reclamation.",
+    "Memory auth/store fixtures and configured artificial store delay. Initial sync includes per-client save barriers; restore includes a controlled backup pause and queued-write convergence.",
+    "Every measured repetition owns a fresh child and one same-workload warmup. Raw samples and count/min/median/max; no p95/p99 or approved SLO/pass threshold.",
+    "Parent bounds each child to 1536 MiB V8 old space and 180 seconds. Harness safety caps are not production resource policies.",
+    "scoped-snapshots-v2 releases fixture/verification Y.Docs after use. This changes harness allocation lifetimes versus earlier reports, not production code; timings are not a like-for-like production speedup."
+  ],
+  "status": "passed",
+  "cases": [
+    {
+      "workload": {
+        "rounds": 10,
+        "storageDelayMs": 10,
+        "timeoutMs": 15000,
+        "nodes": 1000,
+        "clients": 2
+      },
+      "warmupRunsPerSample": 1,
+      "status": "passed",
+      "samples": [
+        {
+          "correctness": "passed",
+          "fixtureSha256": "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+          "fixtureBytes": 249518,
+          "savedBytes": 249672,
+          "checkpointBytes": 499342,
+          "restoreBackups": 1,
+          "checkpointPairs": 1,
+          "storeCalls": 6,
+          "timingsMs": {
+            "build": 7.147790999999984,
+            "encode": 8.024209000000042,
+            "decode": 16.014917000000082,
+            "initialSync": 94.74954200000002,
+            "burstConvergence": 2.6989580000000615,
+            "restoreAndQueuedWrites": 61.68120800000008,
+            "reconnect": 64.30233399999997,
+            "noopReconnect": 19.60220800000002,
+            "explicitSave": 15.351957999999968
+          },
+          "totalMs": 369.50816700000007,
+          "cpuMs": {
+            "user": 773.266,
+            "system": 16.951
+          },
+          "processMemory": {
+            "heapAtStartBytes": 18306096,
+            "rssBytes": 199835648,
+            "heapUsedBytes": 31905880,
+            "maxRssKiB": 195424
+          },
+          "eventLoopMs": {
+            "samples": 24,
+            "mean": 15.448576,
+            "max": 35.553279
+          },
+          "childPid": 27662,
+          "afterCleanupHeapBytes": 14020952
+        },
+        {
+          "correctness": "passed",
+          "fixtureSha256": "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+          "fixtureBytes": 249518,
+          "savedBytes": 249671,
+          "checkpointBytes": 499340,
+          "restoreBackups": 1,
+          "checkpointPairs": 1,
+          "storeCalls": 6,
+          "timingsMs": {
+            "build": 7.814040999999975,
+            "encode": 7.625084000000015,
+            "decode": 15.669083,
+            "initialSync": 94.07579199999998,
+            "burstConvergence": 2.616792000000032,
+            "restoreAndQueuedWrites": 61.1288330000001,
+            "reconnect": 71.24616700000001,
+            "noopReconnect": 14.763084000000163,
+            "explicitSave": 13.94941700000004
+          },
+          "totalMs": 374.398958,
+          "cpuMs": {
+            "user": 751.486,
+            "system": 17.454
+          },
+          "processMemory": {
+            "heapAtStartBytes": 18389600,
+            "rssBytes": 206340096,
+            "heapUsedBytes": 69755000,
+            "maxRssKiB": 201504
+          },
+          "eventLoopMs": {
+            "samples": 24,
+            "mean": 15.698773333333333,
+            "max": 38.731775
+          },
+          "childPid": 27691,
+          "afterCleanupHeapBytes": 14085272
+        },
+        {
+          "correctness": "passed",
+          "fixtureSha256": "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+          "fixtureBytes": 249518,
+          "savedBytes": 249672,
+          "checkpointBytes": 499341,
+          "restoreBackups": 1,
+          "checkpointPairs": 1,
+          "storeCalls": 6,
+          "timingsMs": {
+            "build": 7.136499999999955,
+            "encode": 7.951125000000047,
+            "decode": 14.106833000000051,
+            "initialSync": 91.03029099999992,
+            "burstConvergence": 4.77333299999998,
+            "restoreAndQueuedWrites": 68.01345800000001,
+            "reconnect": 39.50020800000004,
+            "noopReconnect": 15.339416999999912,
+            "explicitSave": 14.79037500000004
+          },
+          "totalMs": 329.82166700000016,
+          "cpuMs": {
+            "user": 561.172,
+            "system": 14.094
+          },
+          "processMemory": {
+            "heapAtStartBytes": 18307288,
+            "rssBytes": 199245824,
+            "heapUsedBytes": 56944088,
+            "maxRssKiB": 194848
+          },
+          "eventLoopMs": {
+            "samples": 23,
+            "mean": 14.423262608695651,
+            "max": 33.275903
+          },
+          "childPid": 27805,
+          "afterCleanupHeapBytes": 14100784
+        }
+      ],
+      "summary": {
+        "timingsMs": {
+          "build": {
+            "count": 3,
+            "min": 7.136499999999955,
+            "median": 7.147790999999984,
+            "max": 7.814040999999975
+          },
+          "encode": {
+            "count": 3,
+            "min": 7.625084000000015,
+            "median": 7.951125000000047,
+            "max": 8.024209000000042
+          },
+          "decode": {
+            "count": 3,
+            "min": 14.106833000000051,
+            "median": 15.669083,
+            "max": 16.014917000000082
+          },
+          "initialSync": {
+            "count": 3,
+            "min": 91.03029099999992,
+            "median": 94.07579199999998,
+            "max": 94.74954200000002
+          },
+          "burstConvergence": {
+            "count": 3,
+            "min": 2.616792000000032,
+            "median": 2.6989580000000615,
+            "max": 4.77333299999998
+          },
+          "restoreAndQueuedWrites": {
+            "count": 3,
+            "min": 61.1288330000001,
+            "median": 61.68120800000008,
+            "max": 68.01345800000001
+          },
+          "reconnect": {
+            "count": 3,
+            "min": 39.50020800000004,
+            "median": 64.30233399999997,
+            "max": 71.24616700000001
+          },
+          "noopReconnect": {
+            "count": 3,
+            "min": 14.763084000000163,
+            "median": 15.339416999999912,
+            "max": 19.60220800000002
+          },
+          "explicitSave": {
+            "count": 3,
+            "min": 13.94941700000004,
+            "median": 14.79037500000004,
+            "max": 15.351957999999968
+          }
+        },
+        "totalMs": {
+          "count": 3,
+          "min": 329.82166700000016,
+          "median": 369.50816700000007,
+          "max": 374.398958
+        }
+      }
+    },
+    {
+      "workload": {
+        "rounds": 10,
+        "storageDelayMs": 10,
+        "timeoutMs": 15000,
+        "nodes": 10000,
+        "clients": 2
+      },
+      "warmupRunsPerSample": 1,
+      "status": "passed",
+      "samples": [
+        {
+          "correctness": "passed",
+          "fixtureSha256": "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+          "fixtureBytes": 2514258,
+          "savedBytes": 2514411,
+          "checkpointBytes": 5028820,
+          "restoreBackups": 1,
+          "checkpointPairs": 1,
+          "storeCalls": 6,
+          "timingsMs": {
+            "build": 60.69291599999997,
+            "encode": 25.245458999999755,
+            "decode": 86.7556669999999,
+            "initialSync": 581.5991250000002,
+            "burstConvergence": 5.113125000000309,
+            "restoreAndQueuedWrites": 271.34225000000015,
+            "reconnect": 336.75041599999986,
+            "noopReconnect": 39.97337500000003,
+            "explicitSave": 35.03945799999974
+          },
+          "totalMs": 2008.6395000000002,
+          "cpuMs": {
+            "user": 3912.906,
+            "system": 109.619
+          },
+          "processMemory": {
+            "heapAtStartBytes": 13683176,
+            "rssBytes": 723451904,
+            "heapUsedBytes": 264064688,
+            "maxRssKiB": 717440
+          },
+          "eventLoopMs": {
+            "samples": 29,
+            "mean": 69.439488,
+            "max": 328.990719
+          },
+          "childPid": 27816,
+          "afterCleanupHeapBytes": 14034144
+        },
+        {
+          "correctness": "passed",
+          "fixtureSha256": "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+          "fixtureBytes": 2514258,
+          "savedBytes": 2514405,
+          "checkpointBytes": 5028809,
+          "restoreBackups": 1,
+          "checkpointPairs": 1,
+          "storeCalls": 6,
+          "timingsMs": {
+            "build": 61.18208300000015,
+            "encode": 26.23933399999987,
+            "decode": 90.02958399999989,
+            "initialSync": 560.971458,
+            "burstConvergence": 6.089375000000018,
+            "restoreAndQueuedWrites": 243.98575000000028,
+            "reconnect": 348.32820800000036,
+            "noopReconnect": 43.60949999999957,
+            "explicitSave": 37.37029199999961
+          },
+          "totalMs": 1982.8557499999997,
+          "cpuMs": {
+            "user": 3668.055,
+            "system": 119.857
+          },
+          "processMemory": {
+            "heapAtStartBytes": 13656600,
+            "rssBytes": 704315392,
+            "heapUsedBytes": 365207048,
+            "maxRssKiB": 687920
+          },
+          "eventLoopMs": {
+            "samples": 29,
+            "mean": 68.48723862068967,
+            "max": 293.863423
+          },
+          "childPid": 27912,
+          "afterCleanupHeapBytes": 14043264
+        },
+        {
+          "correctness": "passed",
+          "fixtureSha256": "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+          "fixtureBytes": 2514258,
+          "savedBytes": 2514405,
+          "checkpointBytes": 5028808,
+          "restoreBackups": 1,
+          "checkpointPairs": 1,
+          "storeCalls": 6,
+          "timingsMs": {
+            "build": 54.23295800000005,
+            "encode": 24.89483300000029,
+            "decode": 86.80529100000012,
+            "initialSync": 569.9238750000004,
+            "burstConvergence": 5.580541999999696,
+            "restoreAndQueuedWrites": 286.34825,
+            "reconnect": 164.10029200000008,
+            "noopReconnect": 43.437374999999975,
+            "explicitSave": 37.84879100000035
+          },
+          "totalMs": 1778.9497500000002,
+          "cpuMs": {
+            "user": 3194.983,
+            "system": 119.723
+          },
+          "processMemory": {
+            "heapAtStartBytes": 13649648,
+            "rssBytes": 734150656,
+            "heapUsedBytes": 429055312,
+            "maxRssKiB": 716944
+          },
+          "eventLoopMs": {
+            "samples": 28,
+            "mean": 63.68168228571428,
+            "max": 245.891071
+          },
+          "childPid": 27989,
+          "afterCleanupHeapBytes": 14028712
+        }
+      ],
+      "summary": {
+        "timingsMs": {
+          "build": {
+            "count": 3,
+            "min": 54.23295800000005,
+            "median": 60.69291599999997,
+            "max": 61.18208300000015
+          },
+          "encode": {
+            "count": 3,
+            "min": 24.89483300000029,
+            "median": 25.245458999999755,
+            "max": 26.23933399999987
+          },
+          "decode": {
+            "count": 3,
+            "min": 86.7556669999999,
+            "median": 86.80529100000012,
+            "max": 90.02958399999989
+          },
+          "initialSync": {
+            "count": 3,
+            "min": 560.971458,
+            "median": 569.9238750000004,
+            "max": 581.5991250000002
+          },
+          "burstConvergence": {
+            "count": 3,
+            "min": 5.113125000000309,
+            "median": 5.580541999999696,
+            "max": 6.089375000000018
+          },
+          "restoreAndQueuedWrites": {
+            "count": 3,
+            "min": 243.98575000000028,
+            "median": 271.34225000000015,
+            "max": 286.34825
+          },
+          "reconnect": {
+            "count": 3,
+            "min": 164.10029200000008,
+            "median": 336.75041599999986,
+            "max": 348.32820800000036
+          },
+          "noopReconnect": {
+            "count": 3,
+            "min": 39.97337500000003,
+            "median": 43.437374999999975,
+            "max": 43.60949999999957
+          },
+          "explicitSave": {
+            "count": 3,
+            "min": 35.03945799999974,
+            "median": 37.37029199999961,
+            "max": 37.84879100000035
+          }
+        },
+        "totalMs": {
+          "count": 3,
+          "min": 1778.9497500000002,
+          "median": 1982.8557499999997,
+          "max": 2008.6395000000002
+        }
+      }
+    },
+    {
+      "workload": {
+        "rounds": 10,
+        "storageDelayMs": 10,
+        "timeoutMs": 15000,
+        "nodes": 10000,
+        "clients": 8
+      },
+      "warmupRunsPerSample": 1,
+      "status": "passed",
+      "samples": [
+        {
+          "correctness": "passed",
+          "fixtureSha256": "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+          "fixtureBytes": 2514258,
+          "savedBytes": 2514652,
+          "checkpointBytes": 5029301,
+          "restoreBackups": 1,
+          "checkpointPairs": 1,
+          "storeCalls": 12,
+          "timingsMs": {
+            "build": 49.93983300000036,
+            "encode": 26.016083000000435,
+            "decode": 82.63583300000028,
+            "initialSync": 1606.915333,
+            "burstConvergence": 10.3545409999997,
+            "restoreAndQueuedWrites": 242.90941600000042,
+            "reconnect": 407.1754579999997,
+            "noopReconnect": 41.72125000000051,
+            "explicitSave": 37.82458299999962
+          },
+          "totalMs": 3493.122875,
+          "cpuMs": {
+            "user": 5898.462,
+            "system": 257.016
+          },
+          "processMemory": {
+            "heapAtStartBytes": 14372840,
+            "rssBytes": 1178910720,
+            "heapUsedBytes": 886958088,
+            "maxRssKiB": 1151280
+          },
+          "eventLoopMs": {
+            "samples": 47,
+            "mean": 74.49499778723404,
+            "max": 743.964671
+          },
+          "childPid": 28104,
+          "afterCleanupHeapBytes": 14623800
+        },
+        {
+          "correctness": "passed",
+          "fixtureSha256": "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+          "fixtureBytes": 2514258,
+          "savedBytes": 2514649,
+          "checkpointBytes": 5029296,
+          "restoreBackups": 1,
+          "checkpointPairs": 1,
+          "storeCalls": 12,
+          "timingsMs": {
+            "build": 80.22674999999936,
+            "encode": 51.19837499999994,
+            "decode": 108.25945800000045,
+            "initialSync": 1587.2551249999997,
+            "burstConvergence": 9.692917000000307,
+            "restoreAndQueuedWrites": 220.18245899999965,
+            "reconnect": 400.92625000000044,
+            "noopReconnect": 37.15358399999968,
+            "explicitSave": 34.7816670000002
+          },
+          "totalMs": 3514.4481669999996,
+          "cpuMs": {
+            "user": 5797.686,
+            "system": 250.068
+          },
+          "processMemory": {
+            "heapAtStartBytes": 14408264,
+            "rssBytes": 1176371200,
+            "heapUsedBytes": 885745224,
+            "maxRssKiB": 1148800
+          },
+          "eventLoopMs": {
+            "samples": 46,
+            "mean": 76.5464932173913,
+            "max": 743.440383
+          },
+          "childPid": 28479,
+          "afterCleanupHeapBytes": 14635784
+        },
+        {
+          "correctness": "passed",
+          "fixtureSha256": "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+          "fixtureBytes": 2514258,
+          "savedBytes": 2514649,
+          "checkpointBytes": 5029295,
+          "restoreBackups": 1,
+          "checkpointPairs": 1,
+          "storeCalls": 12,
+          "timingsMs": {
+            "build": 52.181249999999636,
+            "encode": 33.62587499999972,
+            "decode": 94.12137499999972,
+            "initialSync": 1630.9143329999997,
+            "burstConvergence": 10.439416000000165,
+            "restoreAndQueuedWrites": 238.35383399999955,
+            "reconnect": 412.5466669999996,
+            "noopReconnect": 37.69604199999958,
+            "explicitSave": 33.15712499999972
+          },
+          "totalMs": 3521.4108340000002,
+          "cpuMs": {
+            "user": 5929.146,
+            "system": 255.896
+          },
+          "processMemory": {
+            "heapAtStartBytes": 14395960,
+            "rssBytes": 1184104448,
+            "heapUsedBytes": 892233432,
+            "maxRssKiB": 1156352
+          },
+          "eventLoopMs": {
+            "samples": 45,
+            "mean": 78.48108942222223,
+            "max": 724.041727
+          },
+          "childPid": 28635,
+          "afterCleanupHeapBytes": 14709008
+        }
+      ],
+      "summary": {
+        "timingsMs": {
+          "build": {
+            "count": 3,
+            "min": 49.93983300000036,
+            "median": 52.181249999999636,
+            "max": 80.22674999999936
+          },
+          "encode": {
+            "count": 3,
+            "min": 26.016083000000435,
+            "median": 33.62587499999972,
+            "max": 51.19837499999994
+          },
+          "decode": {
+            "count": 3,
+            "min": 82.63583300000028,
+            "median": 94.12137499999972,
+            "max": 108.25945800000045
+          },
+          "initialSync": {
+            "count": 3,
+            "min": 1587.2551249999997,
+            "median": 1606.915333,
+            "max": 1630.9143329999997
+          },
+          "burstConvergence": {
+            "count": 3,
+            "min": 9.692917000000307,
+            "median": 10.3545409999997,
+            "max": 10.439416000000165
+          },
+          "restoreAndQueuedWrites": {
+            "count": 3,
+            "min": 220.18245899999965,
+            "median": 238.35383399999955,
+            "max": 242.90941600000042
+          },
+          "reconnect": {
+            "count": 3,
+            "min": 400.92625000000044,
+            "median": 407.1754579999997,
+            "max": 412.5466669999996
+          },
+          "noopReconnect": {
+            "count": 3,
+            "min": 37.15358399999968,
+            "median": 37.69604199999958,
+            "max": 41.72125000000051
+          },
+          "explicitSave": {
+            "count": 3,
+            "min": 33.15712499999972,
+            "median": 34.7816670000002,
+            "max": 37.82458299999962
+          }
+        },
+        "totalMs": {
+          "count": 3,
+          "min": 3493.122875,
+          "median": 3514.4481669999996,
+          "max": 3521.4108340000002
+        }
+      }
+    }
+  ],
+  "finishedAt": "2026-10-13T20:49:06.639Z"
+}

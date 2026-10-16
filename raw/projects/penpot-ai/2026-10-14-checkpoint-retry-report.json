@@ -1,0 +1,3412 @@
+{
+  "feature": "MB-WORKLOAD-003",
+  "method": "ws-retry-shadow-v1",
+  "schemaVersion": 1,
+  "productionEnabled": false,
+  "options": {
+    "profile": "full",
+    "repeats": 3
+  },
+  "startedAt": "2026-10-13T22:43:33.642Z",
+  "revision": "1e6c25e920a2d8a1746761777c059d7ea7e45c9e",
+  "workingTree": "clean",
+  "environment": {
+    "node": "v22.22.3",
+    "os": "darwin",
+    "release": "25.6.0",
+    "arch": "arm64",
+    "cpu": "Apple M2 Max",
+    "yjs": "13.6.33",
+    "hocuspocus": "4.7.0"
+  },
+  "limits": [
+    "Actual production WS composition/normalization with loopback providers, synthetic authorization and memory storage. Shadow memo observes each real writer entry; it never replaces or skips the original preparation/writer.",
+    "Duplicated shadow preparation/hash checks perturb time and allocation. Timestamps describe event order/delay only, not reconnect performance, acceleration, CPU attribution or SLO.",
+    "Six controlled cases per fresh bounded child, no excluded warmup: kept peer, peer edit, draft edit, natural last-client unload/reload, expiry delay, denied retry. No forced unload, document pin or invented production hit rate.",
+    "Same retained client Y.Doc and explicit detach/re-attach; not the actual React Workspace, HTTP preflight, IndexedDB or browser. Denial uses a synthetic current-access callback, not real sessions/PostgreSQL.",
+    "Shadow memo uses the existing 8 MiB per-instance payload cap and 30 s TTL, shortened to 100 ms only for the expiry case with at least 130 ms deliberate delay. No approved production limits/global budget.",
+    "Inputs are recorded as document IDs and SHA-256 hashes; actual shadow-vs-production snapshots are compared byte-for-byte. Identical inputs and retained cache availability are distinct observations.",
+    "Tracked Server/Y.Doc/provider/socket counts after GC must return to the fresh child baseline after each case. Non-timing children use --no-concurrent-recompilation to exclude transient V8 compiler roots; this does not establish default-runtime or universal lifecycle safety.",
+    "PATH-only child environment, 1536 MiB old-space, 180 s deadline; 10000 ms scenario waits, 16 writer records/256 transaction events. No live data, .env, external services, DB or renderer artifacts."
+  ],
+  "status": "passed",
+  "cases": [
+    {
+      "nodes": 1000,
+      "samples": [
+        {
+          "childPid": 92269,
+          "execArgv": [
+            "--expose-gc",
+            "--max-old-space-size=1536",
+            "--no-concurrent-recompilation"
+          ],
+          "baseline": {
+            "objects": {
+              "servers": 0,
+              "documents": 1,
+              "providers": 0,
+              "sockets": 0
+            },
+            "heapUsedBytes": 11817520,
+            "rssBytes": 115081216
+          },
+          "scenarios": [
+            {
+              "result": {
+                "scenario": "kept",
+                "nodes": 1000,
+                "fixtureSha256": "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+                "correctness": "passed",
+                "failedAttemptApplied": false,
+                "draftPreserved": true,
+                "savedAndConverged": true,
+                "loads": 1,
+                "writerCalls": 2,
+                "checkpointCommits": 1,
+                "ttlMs": 30000,
+                "delayAfterFailureMs": 1.9110420000000659,
+                "attempts": [
+                  {
+                    "documentId": 1,
+                    "updateSha256": "82c67495b7dce009a96f032711e2d1534ad624673a8720c84627082430947acf",
+                    "beforeSha256": "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+                    "mergedSha256": "de977b5f087f5200b3bdba8b4bf3310d165e376471a33a3ab4f0156c87d3aea3",
+                    "sameDocumentAsFirst": false,
+                    "sameUpdateAsFirst": false,
+                    "sameBeforeAsFirst": false,
+                    "sameInputsAsFirst": false,
+                    "entryBefore": 0,
+                    "hit": false,
+                    "cacheAfter": {
+                      "entries": 1,
+                      "retainedBytes": 499070,
+                      "hits": 0,
+                      "misses": 1,
+                      "noops": 0,
+                      "bypasses": 0,
+                      "evictions": 0
+                    },
+                    "atMs": 338.271208
+                  },
+                  {
+                    "documentId": 1,
+                    "updateSha256": "82c67495b7dce009a96f032711e2d1534ad624673a8720c84627082430947acf",
+                    "beforeSha256": "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+                    "mergedSha256": "de977b5f087f5200b3bdba8b4bf3310d165e376471a33a3ab4f0156c87d3aea3",
+                    "sameDocumentAsFirst": true,
+                    "sameUpdateAsFirst": true,
+                    "sameBeforeAsFirst": true,
+                    "sameInputsAsFirst": true,
+                    "entryBefore": 1,
+                    "hit": true,
+                    "cacheAfter": {
+                      "entries": 1,
+                      "retainedBytes": 499070,
+                      "hits": 1,
+                      "misses": 1,
+                      "noops": 0,
+                      "bypasses": 0,
+                      "evictions": 0
+                    },
+                    "atMs": 366.97375
+                  }
+                ],
+                "events": [
+                  {
+                    "documentId": 1,
+                    "kind": "transaction",
+                    "atMs": 367.11795800000004
+                  },
+                  {
+                    "documentId": 1,
+                    "kind": "destroy",
+                    "atMs": 441.66837499999997
+                  }
+                ],
+                "cacheAfterCleanup": {
+                  "entries": 0,
+                  "retainedBytes": 0,
+                  "hits": 1,
+                  "misses": 1,
+                  "noops": 0,
+                  "bypasses": 0,
+                  "evictions": 1
+                }
+              },
+              "after": {
+                "objects": {
+                  "servers": 0,
+                  "documents": 1,
+                  "providers": 0,
+                  "sockets": 0
+                },
+                "heapUsedBytes": 14233304,
+                "rssBytes": 127254528
+              }
+            },
+            {
+              "result": {
+                "scenario": "peer-edit",
+                "nodes": 1000,
+                "fixtureSha256": "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+                "correctness": "passed",
+                "failedAttemptApplied": false,
+                "draftPreserved": true,
+                "savedAndConverged": true,
+                "loads": 1,
+                "writerCalls": 2,
+                "checkpointCommits": 1,
+                "ttlMs": 30000,
+                "delayAfterFailureMs": 32.703874999999925,
+                "attempts": [
+                  {
+                    "documentId": 1,
+                    "updateSha256": "82c67495b7dce009a96f032711e2d1534ad624673a8720c84627082430947acf",
+                    "beforeSha256": "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+                    "mergedSha256": "de977b5f087f5200b3bdba8b4bf3310d165e376471a33a3ab4f0156c87d3aea3",
+                    "sameDocumentAsFirst": false,
+                    "sameUpdateAsFirst": false,
+                    "sameBeforeAsFirst": false,
+                    "sameInputsAsFirst": false,
+                    "entryBefore": 0,
+                    "hit": false,
+                    "cacheAfter": {
+                      "entries": 1,
+                      "retainedBytes": 499070,
+                      "hits": 0,
+                      "misses": 1,
+                      "noops": 0,
+                      "bypasses": 0,
+                      "evictions": 0
+                    },
+                    "atMs": 258.890625
+                  },
+                  {
+                    "documentId": 1,
+                    "updateSha256": "82c67495b7dce009a96f032711e2d1534ad624673a8720c84627082430947acf",
+                    "beforeSha256": "ee49200c65c718a7ae9249d45036ddbd90cb547e16160beaad4bc25e4c5c4f43",
+                    "mergedSha256": "f993a8398f06ba836b15ffadf30834919b3c0f108f645926d51ffdf5a9577080",
+                    "sameDocumentAsFirst": true,
+                    "sameUpdateAsFirst": true,
+                    "sameBeforeAsFirst": false,
+                    "sameInputsAsFirst": false,
+                    "entryBefore": 0,
+                    "hit": false,
+                    "cacheAfter": {
+                      "entries": 1,
+                      "retainedBytes": 499101,
+                      "hits": 0,
+                      "misses": 2,
+                      "noops": 0,
+                      "bypasses": 0,
+                      "evictions": 1
+                    },
+                    "atMs": 358.95225000000005
+                  }
+                ],
+                "events": [
+                  {
+                    "documentId": 1,
+                    "kind": "transaction",
+                    "atMs": 262.121167
+                  },
+                  {
+                    "documentId": 1,
+                    "kind": "transaction",
+                    "atMs": 358.99775
+                  },
+                  {
+                    "documentId": 1,
+                    "kind": "destroy",
+                    "atMs": 404.68158399999993
+                  }
+                ],
+                "cacheAfterCleanup": {
+                  "entries": 0,
+                  "retainedBytes": 0,
+                  "hits": 0,
+                  "misses": 2,
+                  "noops": 0,
+                  "bypasses": 0,
+                  "evictions": 2
+                }
+              },
+              "after": {
+                "objects": {
+                  "servers": 0,
+                  "documents": 1,
+                  "providers": 0,
+                  "sockets": 0
+                },
+                "heapUsedBytes": 13628296,
+                "rssBytes": 130826240
+              }
+            },
+            {
+              "result": {
+                "scenario": "client-edit",
+                "nodes": 1000,
+                "fixtureSha256": "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+                "correctness": "passed",
+                "failedAttemptApplied": false,
+                "draftPreserved": true,
+                "savedAndConverged": true,
+                "loads": 1,
+                "writerCalls": 2,
+                "checkpointCommits": 1,
+                "ttlMs": 30000,
+                "delayAfterFailureMs": 2.941291999999976,
+                "attempts": [
+                  {
+                    "documentId": 1,
+                    "updateSha256": "82c67495b7dce009a96f032711e2d1534ad624673a8720c84627082430947acf",
+                    "beforeSha256": "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+                    "mergedSha256": "de977b5f087f5200b3bdba8b4bf3310d165e376471a33a3ab4f0156c87d3aea3",
+                    "sameDocumentAsFirst": false,
+                    "sameUpdateAsFirst": false,
+                    "sameBeforeAsFirst": false,
+                    "sameInputsAsFirst": false,
+                    "entryBefore": 0,
+                    "hit": false,
+                    "cacheAfter": {
+                      "entries": 1,
+                      "retainedBytes": 499070,
+                      "hits": 0,
+                      "misses": 1,
+                      "noops": 0,
+                      "bypasses": 0,
+                      "evictions": 0
+                    },
+                    "atMs": 303.515042
+                  },
+                  {
+                    "documentId": 1,
+                    "updateSha256": "1b41e211d5161831e341e2b07d60fd39d26821afefbdde16ceb3da6775fa0e75",
+                    "beforeSha256": "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+                    "mergedSha256": "4964e14d871e0905cee76a162d67e5eb4b1c23e0fcc7ad0b9af34f374d2244c5",
+                    "sameDocumentAsFirst": true,
+                    "sameUpdateAsFirst": false,
+                    "sameBeforeAsFirst": true,
+                    "sameInputsAsFirst": false,
+                    "entryBefore": 1,
+                    "hit": false,
+                    "cacheAfter": {
+                      "entries": 1,
+                      "retainedBytes": 499091,
+                      "hits": 0,
+                      "misses": 2,
+                      "noops": 0,
+                      "bypasses": 0,
+                      "evictions": 1
+                    },
+                    "atMs": 359.5905419999999
+                  }
+                ],
+                "events": [
+                  {
+                    "documentId": 1,
+                    "kind": "transaction",
+                    "atMs": 359.6284999999998
+                  },
+                  {
+                    "documentId": 1,
+                    "kind": "destroy",
+                    "atMs": 414.6930419999999
+                  }
+                ],
+                "cacheAfterCleanup": {
+                  "entries": 0,
+                  "retainedBytes": 0,
+                  "hits": 0,
+                  "misses": 2,
+                  "noops": 0,
+                  "bypasses": 0,
+                  "evictions": 2
+                }
+              },
+              "after": {
+                "objects": {
+                  "servers": 0,
+                  "documents": 1,
+                  "providers": 0,
+                  "sockets": 0
+                },
+                "heapUsedBytes": 14079416,
+                "rssBytes": 131956736
+              }
+            },
+            {
+              "result": {
+                "scenario": "unloaded",
+                "nodes": 1000,
+                "fixtureSha256": "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+                "correctness": "passed",
+                "failedAttemptApplied": false,
+                "draftPreserved": true,
+                "savedAndConverged": true,
+                "loads": 2,
+                "writerCalls": 2,
+                "checkpointCommits": 1,
+                "ttlMs": 30000,
+                "delayAfterFailureMs": 0.03150000000005093,
+                "attempts": [
+                  {
+                    "documentId": 1,
+                    "updateSha256": "82c67495b7dce009a96f032711e2d1534ad624673a8720c84627082430947acf",
+                    "beforeSha256": "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+                    "mergedSha256": "de977b5f087f5200b3bdba8b4bf3310d165e376471a33a3ab4f0156c87d3aea3",
+                    "sameDocumentAsFirst": false,
+                    "sameUpdateAsFirst": false,
+                    "sameBeforeAsFirst": false,
+                    "sameInputsAsFirst": false,
+                    "entryBefore": 0,
+                    "hit": false,
+                    "cacheAfter": {
+                      "entries": 1,
+                      "retainedBytes": 499070,
+                      "hits": 0,
+                      "misses": 1,
+                      "noops": 0,
+                      "bypasses": 0,
+                      "evictions": 0
+                    },
+                    "atMs": 210.4152079999999
+                  },
+                  {
+                    "documentId": 2,
+                    "updateSha256": "82c67495b7dce009a96f032711e2d1534ad624673a8720c84627082430947acf",
+                    "beforeSha256": "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+                    "mergedSha256": "de977b5f087f5200b3bdba8b4bf3310d165e376471a33a3ab4f0156c87d3aea3",
+                    "sameDocumentAsFirst": false,
+                    "sameUpdateAsFirst": true,
+                    "sameBeforeAsFirst": true,
+                    "sameInputsAsFirst": false,
+                    "entryBefore": 0,
+                    "hit": false,
+                    "cacheAfter": {
+                      "entries": 1,
+                      "retainedBytes": 499070,
+                      "hits": 0,
+                      "misses": 2,
+                      "noops": 0,
+                      "bypasses": 0,
+                      "evictions": 1
+                    },
+                    "atMs": 275.16420800000014
+                  }
+                ],
+                "events": [
+                  {
+                    "documentId": 1,
+                    "kind": "destroy",
+                    "atMs": 210.90462500000012
+                  },
+                  {
+                    "documentId": 2,
+                    "kind": "transaction",
+                    "atMs": 275.20229100000006
+                  },
+                  {
+                    "documentId": 2,
+                    "kind": "destroy",
+                    "atMs": 330.24416599999995
+                  }
+                ],
+                "cacheAfterCleanup": {
+                  "entries": 0,
+                  "retainedBytes": 0,
+                  "hits": 0,
+                  "misses": 2,
+                  "noops": 0,
+                  "bypasses": 0,
+                  "evictions": 2
+                }
+              },
+              "after": {
+                "objects": {
+                  "servers": 0,
+                  "documents": 1,
+                  "providers": 0,
+                  "sockets": 0
+                },
+                "heapUsedBytes": 14144128,
+                "rssBytes": 132694016
+              }
+            },
+            {
+              "result": {
+                "scenario": "expired",
+                "nodes": 1000,
+                "fixtureSha256": "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+                "correctness": "passed",
+                "failedAttemptApplied": false,
+                "draftPreserved": true,
+                "savedAndConverged": true,
+                "loads": 1,
+                "writerCalls": 2,
+                "checkpointCommits": 1,
+                "ttlMs": 100,
+                "delayAfterFailureMs": 130.9151670000001,
+                "attempts": [
+                  {
+                    "documentId": 1,
+                    "updateSha256": "82c67495b7dce009a96f032711e2d1534ad624673a8720c84627082430947acf",
+                    "beforeSha256": "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+                    "mergedSha256": "de977b5f087f5200b3bdba8b4bf3310d165e376471a33a3ab4f0156c87d3aea3",
+                    "sameDocumentAsFirst": false,
+                    "sameUpdateAsFirst": false,
+                    "sameBeforeAsFirst": false,
+                    "sameInputsAsFirst": false,
+                    "entryBefore": 0,
+                    "hit": false,
+                    "cacheAfter": {
+                      "entries": 1,
+                      "retainedBytes": 499070,
+                      "hits": 0,
+                      "misses": 1,
+                      "noops": 0,
+                      "bypasses": 0,
+                      "evictions": 0
+                    },
+                    "atMs": 246.74416599999995
+                  },
+                  {
+                    "documentId": 1,
+                    "updateSha256": "82c67495b7dce009a96f032711e2d1534ad624673a8720c84627082430947acf",
+                    "beforeSha256": "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+                    "mergedSha256": "de977b5f087f5200b3bdba8b4bf3310d165e376471a33a3ab4f0156c87d3aea3",
+                    "sameDocumentAsFirst": true,
+                    "sameUpdateAsFirst": true,
+                    "sameBeforeAsFirst": true,
+                    "sameInputsAsFirst": true,
+                    "entryBefore": 0,
+                    "hit": false,
+                    "cacheAfter": {
+                      "entries": 1,
+                      "retainedBytes": 499070,
+                      "hits": 0,
+                      "misses": 2,
+                      "noops": 0,
+                      "bypasses": 0,
+                      "evictions": 1
+                    },
+                    "atMs": 410.37883299999976
+                  }
+                ],
+                "events": [
+                  {
+                    "documentId": 1,
+                    "kind": "transaction",
+                    "atMs": 410.40995799999973
+                  },
+                  {
+                    "documentId": 1,
+                    "kind": "destroy",
+                    "atMs": 472.0464999999999
+                  }
+                ],
+                "cacheAfterCleanup": {
+                  "entries": 0,
+                  "retainedBytes": 0,
+                  "hits": 0,
+                  "misses": 2,
+                  "noops": 0,
+                  "bypasses": 0,
+                  "evictions": 2
+                }
+              },
+              "after": {
+                "objects": {
+                  "servers": 0,
+                  "documents": 1,
+                  "providers": 0,
+                  "sockets": 0
+                },
+                "heapUsedBytes": 14305536,
+                "rssBytes": 134987776
+              }
+            },
+            {
+              "result": {
+                "scenario": "denied",
+                "nodes": 1000,
+                "fixtureSha256": "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+                "correctness": "passed",
+                "failedAttemptApplied": false,
+                "draftPreserved": true,
+                "savedAndConverged": false,
+                "loads": 1,
+                "writerCalls": 1,
+                "checkpointCommits": 0,
+                "ttlMs": 30000,
+                "delayAfterFailureMs": 0.006624999999985448,
+                "attempts": [
+                  {
+                    "documentId": 1,
+                    "updateSha256": "82c67495b7dce009a96f032711e2d1534ad624673a8720c84627082430947acf",
+                    "beforeSha256": "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+                    "mergedSha256": "de977b5f087f5200b3bdba8b4bf3310d165e376471a33a3ab4f0156c87d3aea3",
+                    "sameDocumentAsFirst": false,
+                    "sameUpdateAsFirst": false,
+                    "sameBeforeAsFirst": false,
+                    "sameInputsAsFirst": false,
+                    "entryBefore": 0,
+                    "hit": false,
+                    "cacheAfter": {
+                      "entries": 1,
+                      "retainedBytes": 499070,
+                      "hits": 0,
+                      "misses": 1,
+                      "noops": 0,
+                      "bypasses": 0,
+                      "evictions": 0
+                    },
+                    "atMs": 251.99354200000016
+                  }
+                ],
+                "events": [
+                  {
+                    "documentId": 1,
+                    "kind": "destroy",
+                    "atMs": 264.6339170000001
+                  }
+                ],
+                "cacheAfterCleanup": {
+                  "entries": 0,
+                  "retainedBytes": 0,
+                  "hits": 0,
+                  "misses": 1,
+                  "noops": 0,
+                  "bypasses": 0,
+                  "evictions": 1
+                }
+              },
+              "after": {
+                "objects": {
+                  "servers": 0,
+                  "documents": 1,
+                  "providers": 0,
+                  "sockets": 0
+                },
+                "heapUsedBytes": 14360696,
+                "rssBytes": 135086080
+              }
+            }
+          ]
+        },
+        {
+          "childPid": 92361,
+          "execArgv": [
+            "--expose-gc",
+            "--max-old-space-size=1536",
+            "--no-concurrent-recompilation"
+          ],
+          "baseline": {
+            "objects": {
+              "servers": 0,
+              "documents": 1,
+              "providers": 0,
+              "sockets": 0
+            },
+            "heapUsedBytes": 11817880,
+            "rssBytes": 115621888
+          },
+          "scenarios": [
+            {
+              "result": {
+                "scenario": "kept",
+                "nodes": 1000,
+                "fixtureSha256": "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+                "correctness": "passed",
+                "failedAttemptApplied": false,
+                "draftPreserved": true,
+                "savedAndConverged": true,
+                "loads": 1,
+                "writerCalls": 2,
+                "checkpointCommits": 1,
+                "ttlMs": 30000,
+                "delayAfterFailureMs": 1.4189999999999827,
+                "attempts": [
+                  {
+                    "documentId": 1,
+                    "updateSha256": "82c67495b7dce009a96f032711e2d1534ad624673a8720c84627082430947acf",
+                    "beforeSha256": "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+                    "mergedSha256": "de977b5f087f5200b3bdba8b4bf3310d165e376471a33a3ab4f0156c87d3aea3",
+                    "sameDocumentAsFirst": false,
+                    "sameUpdateAsFirst": false,
+                    "sameBeforeAsFirst": false,
+                    "sameInputsAsFirst": false,
+                    "entryBefore": 0,
+                    "hit": false,
+                    "cacheAfter": {
+                      "entries": 1,
+                      "retainedBytes": 499070,
+                      "hits": 0,
+                      "misses": 1,
+                      "noops": 0,
+                      "bypasses": 0,
+                      "evictions": 0
+                    },
+                    "atMs": 291.044625
+                  },
+                  {
+                    "documentId": 1,
+                    "updateSha256": "82c67495b7dce009a96f032711e2d1534ad624673a8720c84627082430947acf",
+                    "beforeSha256": "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+                    "mergedSha256": "de977b5f087f5200b3bdba8b4bf3310d165e376471a33a3ab4f0156c87d3aea3",
+                    "sameDocumentAsFirst": true,
+                    "sameUpdateAsFirst": true,
+                    "sameBeforeAsFirst": true,
+                    "sameInputsAsFirst": true,
+                    "entryBefore": 1,
+                    "hit": true,
+                    "cacheAfter": {
+                      "entries": 1,
+                      "retainedBytes": 499070,
+                      "hits": 1,
+                      "misses": 1,
+                      "noops": 0,
+                      "bypasses": 0,
+                      "evictions": 0
+                    },
+                    "atMs": 318.606
+                  }
+                ],
+                "events": [
+                  {
+                    "documentId": 1,
+                    "kind": "transaction",
+                    "atMs": 318.682458
+                  },
+                  {
+                    "documentId": 1,
+                    "kind": "destroy",
+                    "atMs": 391.71287499999994
+                  }
+                ],
+                "cacheAfterCleanup": {
+                  "entries": 0,
+                  "retainedBytes": 0,
+                  "hits": 1,
+                  "misses": 1,
+                  "noops": 0,
+                  "bypasses": 0,
+                  "evictions": 1
+                }
+              },
+              "after": {
+                "objects": {
+                  "servers": 0,
+                  "documents": 1,
+                  "providers": 0,
+                  "sockets": 0
+                },
+                "heapUsedBytes": 14189904,
+                "rssBytes": 126681088
+              }
+            },
+            {
+              "result": {
+                "scenario": "peer-edit",
+                "nodes": 1000,
+                "fixtureSha256": "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+                "correctness": "passed",
+                "failedAttemptApplied": false,
+                "draftPreserved": true,
+                "savedAndConverged": true,
+                "loads": 1,
+                "writerCalls": 2,
+                "checkpointCommits": 1,
+                "ttlMs": 30000,
+                "delayAfterFailureMs": 7.109916999999996,
+                "attempts": [
+                  {
+                    "documentId": 1,
+                    "updateSha256": "82c67495b7dce009a96f032711e2d1534ad624673a8720c84627082430947acf",
+                    "beforeSha256": "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+                    "mergedSha256": "de977b5f087f5200b3bdba8b4bf3310d165e376471a33a3ab4f0156c87d3aea3",
+                    "sameDocumentAsFirst": false,
+                    "sameUpdateAsFirst": false,
+                    "sameBeforeAsFirst": false,
+                    "sameInputsAsFirst": false,
+                    "entryBefore": 0,
+                    "hit": false,
+                    "cacheAfter": {
+                      "entries": 1,
+                      "retainedBytes": 499070,
+                      "hits": 0,
+                      "misses": 1,
+                      "noops": 0,
+                      "bypasses": 0,
+                      "evictions": 0
+                    },
+                    "atMs": 259.0507909999999
+                  },
+                  {
+                    "documentId": 1,
+                    "updateSha256": "82c67495b7dce009a96f032711e2d1534ad624673a8720c84627082430947acf",
+                    "beforeSha256": "ee49200c65c718a7ae9249d45036ddbd90cb547e16160beaad4bc25e4c5c4f43",
+                    "mergedSha256": "f993a8398f06ba836b15ffadf30834919b3c0f108f645926d51ffdf5a9577080",
+                    "sameDocumentAsFirst": true,
+                    "sameUpdateAsFirst": true,
+                    "sameBeforeAsFirst": false,
+                    "sameInputsAsFirst": false,
+                    "entryBefore": 0,
+                    "hit": false,
+                    "cacheAfter": {
+                      "entries": 1,
+                      "retainedBytes": 499101,
+                      "hits": 0,
+                      "misses": 2,
+                      "noops": 0,
+                      "bypasses": 0,
+                      "evictions": 1
+                    },
+                    "atMs": 339.90374999999995
+                  }
+                ],
+                "events": [
+                  {
+                    "documentId": 1,
+                    "kind": "transaction",
+                    "atMs": 263.030166
+                  },
+                  {
+                    "documentId": 1,
+                    "kind": "transaction",
+                    "atMs": 339.96516599999995
+                  },
+                  {
+                    "documentId": 1,
+                    "kind": "destroy",
+                    "atMs": 384.2567079999999
+                  }
+                ],
+                "cacheAfterCleanup": {
+                  "entries": 0,
+                  "retainedBytes": 0,
+                  "hits": 0,
+                  "misses": 2,
+                  "noops": 0,
+                  "bypasses": 0,
+                  "evictions": 2
+                }
+              },
+              "after": {
+                "objects": {
+                  "servers": 0,
+                  "documents": 1,
+                  "providers": 0,
+                  "sockets": 0
+                },
+                "heapUsedBytes": 13641640,
+                "rssBytes": 131792896
+              }
+            },
+            {
+              "result": {
+                "scenario": "client-edit",
+                "nodes": 1000,
+                "fixtureSha256": "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+                "correctness": "passed",
+                "failedAttemptApplied": false,
+                "draftPreserved": true,
+                "savedAndConverged": true,
+                "loads": 1,
+                "writerCalls": 2,
+                "checkpointCommits": 1,
+                "ttlMs": 30000,
+                "delayAfterFailureMs": 0.07533300000022791,
+                "attempts": [
+                  {
+                    "documentId": 1,
+                    "updateSha256": "82c67495b7dce009a96f032711e2d1534ad624673a8720c84627082430947acf",
+                    "beforeSha256": "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+                    "mergedSha256": "de977b5f087f5200b3bdba8b4bf3310d165e376471a33a3ab4f0156c87d3aea3",
+                    "sameDocumentAsFirst": false,
+                    "sameUpdateAsFirst": false,
+                    "sameBeforeAsFirst": false,
+                    "sameInputsAsFirst": false,
+                    "entryBefore": 0,
+                    "hit": false,
+                    "cacheAfter": {
+                      "entries": 1,
+                      "retainedBytes": 499070,
+                      "hits": 0,
+                      "misses": 1,
+                      "noops": 0,
+                      "bypasses": 0,
+                      "evictions": 0
+                    },
+                    "atMs": 256.54037500000004
+                  },
+                  {
+                    "documentId": 1,
+                    "updateSha256": "1b41e211d5161831e341e2b07d60fd39d26821afefbdde16ceb3da6775fa0e75",
+                    "beforeSha256": "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+                    "mergedSha256": "4964e14d871e0905cee76a162d67e5eb4b1c23e0fcc7ad0b9af34f374d2244c5",
+                    "sameDocumentAsFirst": true,
+                    "sameUpdateAsFirst": false,
+                    "sameBeforeAsFirst": true,
+                    "sameInputsAsFirst": false,
+                    "entryBefore": 1,
+                    "hit": false,
+                    "cacheAfter": {
+                      "entries": 1,
+                      "retainedBytes": 499091,
+                      "hits": 0,
+                      "misses": 2,
+                      "noops": 0,
+                      "bypasses": 0,
+                      "evictions": 1
+                    },
+                    "atMs": 309.538
+                  }
+                ],
+                "events": [
+                  {
+                    "documentId": 1,
+                    "kind": "transaction",
+                    "atMs": 309.5754999999999
+                  },
+                  {
+                    "documentId": 1,
+                    "kind": "destroy",
+                    "atMs": 360.2342090000002
+                  }
+                ],
+                "cacheAfterCleanup": {
+                  "entries": 0,
+                  "retainedBytes": 0,
+                  "hits": 0,
+                  "misses": 2,
+                  "noops": 0,
+                  "bypasses": 0,
+                  "evictions": 2
+                }
+              },
+              "after": {
+                "objects": {
+                  "servers": 0,
+                  "documents": 1,
+                  "providers": 0,
+                  "sockets": 0
+                },
+                "heapUsedBytes": 14097576,
+                "rssBytes": 133136384
+              }
+            },
+            {
+              "result": {
+                "scenario": "unloaded",
+                "nodes": 1000,
+                "fixtureSha256": "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+                "correctness": "passed",
+                "failedAttemptApplied": false,
+                "draftPreserved": true,
+                "savedAndConverged": true,
+                "loads": 2,
+                "writerCalls": 2,
+                "checkpointCommits": 1,
+                "ttlMs": 30000,
+                "delayAfterFailureMs": 0.0282919999999649,
+                "attempts": [
+                  {
+                    "documentId": 1,
+                    "updateSha256": "82c67495b7dce009a96f032711e2d1534ad624673a8720c84627082430947acf",
+                    "beforeSha256": "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+                    "mergedSha256": "de977b5f087f5200b3bdba8b4bf3310d165e376471a33a3ab4f0156c87d3aea3",
+                    "sameDocumentAsFirst": false,
+                    "sameUpdateAsFirst": false,
+                    "sameBeforeAsFirst": false,
+                    "sameInputsAsFirst": false,
+                    "entryBefore": 0,
+                    "hit": false,
+                    "cacheAfter": {
+                      "entries": 1,
+                      "retainedBytes": 499070,
+                      "hits": 0,
+                      "misses": 1,
+                      "noops": 0,
+                      "bypasses": 0,
+                      "evictions": 0
+                    },
+                    "atMs": 212.98020799999995
+                  },
+                  {
+                    "documentId": 2,
+                    "updateSha256": "82c67495b7dce009a96f032711e2d1534ad624673a8720c84627082430947acf",
+                    "beforeSha256": "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+                    "mergedSha256": "de977b5f087f5200b3bdba8b4bf3310d165e376471a33a3ab4f0156c87d3aea3",
+                    "sameDocumentAsFirst": false,
+                    "sameUpdateAsFirst": true,
+                    "sameBeforeAsFirst": true,
+                    "sameInputsAsFirst": false,
+                    "entryBefore": 0,
+                    "hit": false,
+                    "cacheAfter": {
+                      "entries": 1,
+                      "retainedBytes": 499070,
+                      "hits": 0,
+                      "misses": 2,
+                      "noops": 0,
+                      "bypasses": 0,
+                      "evictions": 1
+                    },
+                    "atMs": 274.78595799999994
+                  }
+                ],
+                "events": [
+                  {
+                    "documentId": 1,
+                    "kind": "destroy",
+                    "atMs": 213.5054580000001
+                  },
+                  {
+                    "documentId": 2,
+                    "kind": "transaction",
+                    "atMs": 274.8322079999998
+                  },
+                  {
+                    "documentId": 2,
+                    "kind": "destroy",
+                    "atMs": 332.1410000000001
+                  }
+                ],
+                "cacheAfterCleanup": {
+                  "entries": 0,
+                  "retainedBytes": 0,
+                  "hits": 0,
+                  "misses": 2,
+                  "noops": 0,
+                  "bypasses": 0,
+                  "evictions": 2
+                }
+              },
+              "after": {
+                "objects": {
+                  "servers": 0,
+                  "documents": 1,
+                  "providers": 0,
+                  "sockets": 0
+                },
+                "heapUsedBytes": 14140312,
+                "rssBytes": 133234688
+              }
+            },
+            {
+              "result": {
+                "scenario": "expired",
+                "nodes": 1000,
+                "fixtureSha256": "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+                "correctness": "passed",
+                "failedAttemptApplied": false,
+                "draftPreserved": true,
+                "savedAndConverged": true,
+                "loads": 1,
+                "writerCalls": 2,
+                "checkpointCommits": 1,
+                "ttlMs": 100,
+                "delayAfterFailureMs": 131.69304199999988,
+                "attempts": [
+                  {
+                    "documentId": 1,
+                    "updateSha256": "82c67495b7dce009a96f032711e2d1534ad624673a8720c84627082430947acf",
+                    "beforeSha256": "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+                    "mergedSha256": "de977b5f087f5200b3bdba8b4bf3310d165e376471a33a3ab4f0156c87d3aea3",
+                    "sameDocumentAsFirst": false,
+                    "sameUpdateAsFirst": false,
+                    "sameBeforeAsFirst": false,
+                    "sameInputsAsFirst": false,
+                    "entryBefore": 0,
+                    "hit": false,
+                    "cacheAfter": {
+                      "entries": 1,
+                      "retainedBytes": 499070,
+                      "hits": 0,
+                      "misses": 1,
+                      "noops": 0,
+                      "bypasses": 0,
+                      "evictions": 0
+                    },
+                    "atMs": 249.7412919999997
+                  },
+                  {
+                    "documentId": 1,
+                    "updateSha256": "82c67495b7dce009a96f032711e2d1534ad624673a8720c84627082430947acf",
+                    "beforeSha256": "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+                    "mergedSha256": "de977b5f087f5200b3bdba8b4bf3310d165e376471a33a3ab4f0156c87d3aea3",
+                    "sameDocumentAsFirst": true,
+                    "sameUpdateAsFirst": true,
+                    "sameBeforeAsFirst": true,
+                    "sameInputsAsFirst": true,
+                    "entryBefore": 0,
+                    "hit": false,
+                    "cacheAfter": {
+                      "entries": 1,
+                      "retainedBytes": 499070,
+                      "hits": 0,
+                      "misses": 2,
+                      "noops": 0,
+                      "bypasses": 0,
+                      "evictions": 1
+                    },
+                    "atMs": 414.43895799999973
+                  }
+                ],
+                "events": [
+                  {
+                    "documentId": 1,
+                    "kind": "transaction",
+                    "atMs": 414.487083
+                  },
+                  {
+                    "documentId": 1,
+                    "kind": "destroy",
+                    "atMs": 477.1512499999999
+                  }
+                ],
+                "cacheAfterCleanup": {
+                  "entries": 0,
+                  "retainedBytes": 0,
+                  "hits": 0,
+                  "misses": 2,
+                  "noops": 0,
+                  "bypasses": 0,
+                  "evictions": 2
+                }
+              },
+              "after": {
+                "objects": {
+                  "servers": 0,
+                  "documents": 1,
+                  "providers": 0,
+                  "sockets": 0
+                },
+                "heapUsedBytes": 14294872,
+                "rssBytes": 133758976
+              }
+            },
+            {
+              "result": {
+                "scenario": "denied",
+                "nodes": 1000,
+                "fixtureSha256": "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+                "correctness": "passed",
+                "failedAttemptApplied": false,
+                "draftPreserved": true,
+                "savedAndConverged": false,
+                "loads": 1,
+                "writerCalls": 1,
+                "checkpointCommits": 0,
+                "ttlMs": 30000,
+                "delayAfterFailureMs": 0.007416000000375789,
+                "attempts": [
+                  {
+                    "documentId": 1,
+                    "updateSha256": "82c67495b7dce009a96f032711e2d1534ad624673a8720c84627082430947acf",
+                    "beforeSha256": "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+                    "mergedSha256": "de977b5f087f5200b3bdba8b4bf3310d165e376471a33a3ab4f0156c87d3aea3",
+                    "sameDocumentAsFirst": false,
+                    "sameUpdateAsFirst": false,
+                    "sameBeforeAsFirst": false,
+                    "sameInputsAsFirst": false,
+                    "entryBefore": 0,
+                    "hit": false,
+                    "cacheAfter": {
+                      "entries": 1,
+                      "retainedBytes": 499070,
+                      "hits": 0,
+                      "misses": 1,
+                      "noops": 0,
+                      "bypasses": 0,
+                      "evictions": 0
+                    },
+                    "atMs": 241.69412499999999
+                  }
+                ],
+                "events": [
+                  {
+                    "documentId": 1,
+                    "kind": "destroy",
+                    "atMs": 254.26158399999986
+                  }
+                ],
+                "cacheAfterCleanup": {
+                  "entries": 0,
+                  "retainedBytes": 0,
+                  "hits": 0,
+                  "misses": 1,
+                  "noops": 0,
+                  "bypasses": 0,
+                  "evictions": 1
+                }
+              },
+              "after": {
+                "objects": {
+                  "servers": 0,
+                  "documents": 1,
+                  "providers": 0,
+                  "sockets": 0
+                },
+                "heapUsedBytes": 14346320,
+                "rssBytes": 133808128
+              }
+            }
+          ]
+        },
+        {
+          "childPid": 92443,
+          "execArgv": [
+            "--expose-gc",
+            "--max-old-space-size=1536",
+            "--no-concurrent-recompilation"
+          ],
+          "baseline": {
+            "objects": {
+              "servers": 0,
+              "documents": 1,
+              "providers": 0,
+              "sockets": 0
+            },
+            "heapUsedBytes": 11817864,
+            "rssBytes": 114655232
+          },
+          "scenarios": [
+            {
+              "result": {
+                "scenario": "kept",
+                "nodes": 1000,
+                "fixtureSha256": "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+                "correctness": "passed",
+                "failedAttemptApplied": false,
+                "draftPreserved": true,
+                "savedAndConverged": true,
+                "loads": 1,
+                "writerCalls": 2,
+                "checkpointCommits": 1,
+                "ttlMs": 30000,
+                "delayAfterFailureMs": 1.4142500000000382,
+                "attempts": [
+                  {
+                    "documentId": 1,
+                    "updateSha256": "82c67495b7dce009a96f032711e2d1534ad624673a8720c84627082430947acf",
+                    "beforeSha256": "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+                    "mergedSha256": "de977b5f087f5200b3bdba8b4bf3310d165e376471a33a3ab4f0156c87d3aea3",
+                    "sameDocumentAsFirst": false,
+                    "sameUpdateAsFirst": false,
+                    "sameBeforeAsFirst": false,
+                    "sameInputsAsFirst": false,
+                    "entryBefore": 0,
+                    "hit": false,
+                    "cacheAfter": {
+                      "entries": 1,
+                      "retainedBytes": 499070,
+                      "hits": 0,
+                      "misses": 1,
+                      "noops": 0,
+                      "bypasses": 0,
+                      "evictions": 0
+                    },
+                    "atMs": 287.81887500000005
+                  },
+                  {
+                    "documentId": 1,
+                    "updateSha256": "82c67495b7dce009a96f032711e2d1534ad624673a8720c84627082430947acf",
+                    "beforeSha256": "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+                    "mergedSha256": "de977b5f087f5200b3bdba8b4bf3310d165e376471a33a3ab4f0156c87d3aea3",
+                    "sameDocumentAsFirst": true,
+                    "sameUpdateAsFirst": true,
+                    "sameBeforeAsFirst": true,
+                    "sameInputsAsFirst": true,
+                    "entryBefore": 1,
+                    "hit": true,
+                    "cacheAfter": {
+                      "entries": 1,
+                      "retainedBytes": 499070,
+                      "hits": 1,
+                      "misses": 1,
+                      "noops": 0,
+                      "bypasses": 0,
+                      "evictions": 0
+                    },
+                    "atMs": 317.759958
+                  }
+                ],
+                "events": [
+                  {
+                    "documentId": 1,
+                    "kind": "transaction",
+                    "atMs": 317.86858300000006
+                  },
+                  {
+                    "documentId": 1,
+                    "kind": "destroy",
+                    "atMs": 392.183708
+                  }
+                ],
+                "cacheAfterCleanup": {
+                  "entries": 0,
+                  "retainedBytes": 0,
+                  "hits": 1,
+                  "misses": 1,
+                  "noops": 0,
+                  "bypasses": 0,
+                  "evictions": 1
+                }
+              },
+              "after": {
+                "objects": {
+                  "servers": 0,
+                  "documents": 1,
+                  "providers": 0,
+                  "sockets": 0
+                },
+                "heapUsedBytes": 14196960,
+                "rssBytes": 125566976
+              }
+            },
+            {
+              "result": {
+                "scenario": "peer-edit",
+                "nodes": 1000,
+                "fixtureSha256": "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+                "correctness": "passed",
+                "failedAttemptApplied": false,
+                "draftPreserved": true,
+                "savedAndConverged": true,
+                "loads": 1,
+                "writerCalls": 2,
+                "checkpointCommits": 1,
+                "ttlMs": 30000,
+                "delayAfterFailureMs": 33.631167000000005,
+                "attempts": [
+                  {
+                    "documentId": 1,
+                    "updateSha256": "82c67495b7dce009a96f032711e2d1534ad624673a8720c84627082430947acf",
+                    "beforeSha256": "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+                    "mergedSha256": "de977b5f087f5200b3bdba8b4bf3310d165e376471a33a3ab4f0156c87d3aea3",
+                    "sameDocumentAsFirst": false,
+                    "sameUpdateAsFirst": false,
+                    "sameBeforeAsFirst": false,
+                    "sameInputsAsFirst": false,
+                    "entryBefore": 0,
+                    "hit": false,
+                    "cacheAfter": {
+                      "entries": 1,
+                      "retainedBytes": 499070,
+                      "hits": 0,
+                      "misses": 1,
+                      "noops": 0,
+                      "bypasses": 0,
+                      "evictions": 0
+                    },
+                    "atMs": 251.481
+                  },
+                  {
+                    "documentId": 1,
+                    "updateSha256": "82c67495b7dce009a96f032711e2d1534ad624673a8720c84627082430947acf",
+                    "beforeSha256": "ee49200c65c718a7ae9249d45036ddbd90cb547e16160beaad4bc25e4c5c4f43",
+                    "mergedSha256": "f993a8398f06ba836b15ffadf30834919b3c0f108f645926d51ffdf5a9577080",
+                    "sameDocumentAsFirst": true,
+                    "sameUpdateAsFirst": true,
+                    "sameBeforeAsFirst": false,
+                    "sameInputsAsFirst": false,
+                    "entryBefore": 0,
+                    "hit": false,
+                    "cacheAfter": {
+                      "entries": 1,
+                      "retainedBytes": 499101,
+                      "hits": 0,
+                      "misses": 2,
+                      "noops": 0,
+                      "bypasses": 0,
+                      "evictions": 1
+                    },
+                    "atMs": 351.75866700000006
+                  }
+                ],
+                "events": [
+                  {
+                    "documentId": 1,
+                    "kind": "transaction",
+                    "atMs": 255.61141700000007
+                  },
+                  {
+                    "documentId": 1,
+                    "kind": "transaction",
+                    "atMs": 351.80125
+                  },
+                  {
+                    "documentId": 1,
+                    "kind": "destroy",
+                    "atMs": 394.5453749999999
+                  }
+                ],
+                "cacheAfterCleanup": {
+                  "entries": 0,
+                  "retainedBytes": 0,
+                  "hits": 0,
+                  "misses": 2,
+                  "noops": 0,
+                  "bypasses": 0,
+                  "evictions": 2
+                }
+              },
+              "after": {
+                "objects": {
+                  "servers": 0,
+                  "documents": 1,
+                  "providers": 0,
+                  "sockets": 0
+                },
+                "heapUsedBytes": 13628952,
+                "rssBytes": 129335296
+              }
+            },
+            {
+              "result": {
+                "scenario": "client-edit",
+                "nodes": 1000,
+                "fixtureSha256": "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+                "correctness": "passed",
+                "failedAttemptApplied": false,
+                "draftPreserved": true,
+                "savedAndConverged": true,
+                "loads": 1,
+                "writerCalls": 2,
+                "checkpointCommits": 1,
+                "ttlMs": 30000,
+                "delayAfterFailureMs": 1.0496670000002268,
+                "attempts": [
+                  {
+                    "documentId": 1,
+                    "updateSha256": "82c67495b7dce009a96f032711e2d1534ad624673a8720c84627082430947acf",
+                    "beforeSha256": "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+                    "mergedSha256": "de977b5f087f5200b3bdba8b4bf3310d165e376471a33a3ab4f0156c87d3aea3",
+                    "sameDocumentAsFirst": false,
+                    "sameUpdateAsFirst": false,
+                    "sameBeforeAsFirst": false,
+                    "sameInputsAsFirst": false,
+                    "entryBefore": 0,
+                    "hit": false,
+                    "cacheAfter": {
+                      "entries": 1,
+                      "retainedBytes": 499070,
+                      "hits": 0,
+                      "misses": 1,
+                      "noops": 0,
+                      "bypasses": 0,
+                      "evictions": 0
+                    },
+                    "atMs": 253.13154099999974
+                  },
+                  {
+                    "documentId": 1,
+                    "updateSha256": "1b41e211d5161831e341e2b07d60fd39d26821afefbdde16ceb3da6775fa0e75",
+                    "beforeSha256": "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+                    "mergedSha256": "4964e14d871e0905cee76a162d67e5eb4b1c23e0fcc7ad0b9af34f374d2244c5",
+                    "sameDocumentAsFirst": true,
+                    "sameUpdateAsFirst": false,
+                    "sameBeforeAsFirst": true,
+                    "sameInputsAsFirst": false,
+                    "entryBefore": 1,
+                    "hit": false,
+                    "cacheAfter": {
+                      "entries": 1,
+                      "retainedBytes": 499091,
+                      "hits": 0,
+                      "misses": 2,
+                      "noops": 0,
+                      "bypasses": 0,
+                      "evictions": 1
+                    },
+                    "atMs": 303.26820799999996
+                  }
+                ],
+                "events": [
+                  {
+                    "documentId": 1,
+                    "kind": "transaction",
+                    "atMs": 303.3030829999998
+                  },
+                  {
+                    "documentId": 1,
+                    "kind": "destroy",
+                    "atMs": 352.57833299999993
+                  }
+                ],
+                "cacheAfterCleanup": {
+                  "entries": 0,
+                  "retainedBytes": 0,
+                  "hits": 0,
+                  "misses": 2,
+                  "noops": 0,
+                  "bypasses": 0,
+                  "evictions": 2
+                }
+              },
+              "after": {
+                "objects": {
+                  "servers": 0,
+                  "documents": 1,
+                  "providers": 0,
+                  "sockets": 0
+                },
+                "heapUsedBytes": 14073992,
+                "rssBytes": 130793472
+              }
+            },
+            {
+              "result": {
+                "scenario": "unloaded",
+                "nodes": 1000,
+                "fixtureSha256": "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+                "correctness": "passed",
+                "failedAttemptApplied": false,
+                "draftPreserved": true,
+                "savedAndConverged": true,
+                "loads": 2,
+                "writerCalls": 2,
+                "checkpointCommits": 1,
+                "ttlMs": 30000,
+                "delayAfterFailureMs": 0.027625000000170985,
+                "attempts": [
+                  {
+                    "documentId": 1,
+                    "updateSha256": "82c67495b7dce009a96f032711e2d1534ad624673a8720c84627082430947acf",
+                    "beforeSha256": "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+                    "mergedSha256": "de977b5f087f5200b3bdba8b4bf3310d165e376471a33a3ab4f0156c87d3aea3",
+                    "sameDocumentAsFirst": false,
+                    "sameUpdateAsFirst": false,
+                    "sameBeforeAsFirst": false,
+                    "sameInputsAsFirst": false,
+                    "entryBefore": 0,
+                    "hit": false,
+                    "cacheAfter": {
+                      "entries": 1,
+                      "retainedBytes": 499070,
+                      "hits": 0,
+                      "misses": 1,
+                      "noops": 0,
+                      "bypasses": 0,
+                      "evictions": 0
+                    },
+                    "atMs": 214.96058300000004
+                  },
+                  {
+                    "documentId": 2,
+                    "updateSha256": "82c67495b7dce009a96f032711e2d1534ad624673a8720c84627082430947acf",
+                    "beforeSha256": "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+                    "mergedSha256": "de977b5f087f5200b3bdba8b4bf3310d165e376471a33a3ab4f0156c87d3aea3",
+                    "sameDocumentAsFirst": false,
+                    "sameUpdateAsFirst": true,
+                    "sameBeforeAsFirst": true,
+                    "sameInputsAsFirst": false,
+                    "entryBefore": 0,
+                    "hit": false,
+                    "cacheAfter": {
+                      "entries": 1,
+                      "retainedBytes": 499070,
+                      "hits": 0,
+                      "misses": 2,
+                      "noops": 0,
+                      "bypasses": 0,
+                      "evictions": 1
+                    },
+                    "atMs": 277.8541659999996
+                  }
+                ],
+                "events": [
+                  {
+                    "documentId": 1,
+                    "kind": "destroy",
+                    "atMs": 215.44395799999984
+                  },
+                  {
+                    "documentId": 2,
+                    "kind": "transaction",
+                    "atMs": 277.88762499999984
+                  },
+                  {
+                    "documentId": 2,
+                    "kind": "destroy",
+                    "atMs": 338.05929100000003
+                  }
+                ],
+                "cacheAfterCleanup": {
+                  "entries": 0,
+                  "retainedBytes": 0,
+                  "hits": 0,
+                  "misses": 2,
+                  "noops": 0,
+                  "bypasses": 0,
+                  "evictions": 2
+                }
+              },
+              "after": {
+                "objects": {
+                  "servers": 0,
+                  "documents": 1,
+                  "providers": 0,
+                  "sockets": 0
+                },
+                "heapUsedBytes": 14143544,
+                "rssBytes": 131825664
+              }
+            },
+            {
+              "result": {
+                "scenario": "expired",
+                "nodes": 1000,
+                "fixtureSha256": "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+                "correctness": "passed",
+                "failedAttemptApplied": false,
+                "draftPreserved": true,
+                "savedAndConverged": true,
+                "loads": 1,
+                "writerCalls": 2,
+                "checkpointCommits": 1,
+                "ttlMs": 100,
+                "delayAfterFailureMs": 131.18724999999995,
+                "attempts": [
+                  {
+                    "documentId": 1,
+                    "updateSha256": "82c67495b7dce009a96f032711e2d1534ad624673a8720c84627082430947acf",
+                    "beforeSha256": "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+                    "mergedSha256": "de977b5f087f5200b3bdba8b4bf3310d165e376471a33a3ab4f0156c87d3aea3",
+                    "sameDocumentAsFirst": false,
+                    "sameUpdateAsFirst": false,
+                    "sameBeforeAsFirst": false,
+                    "sameInputsAsFirst": false,
+                    "entryBefore": 0,
+                    "hit": false,
+                    "cacheAfter": {
+                      "entries": 1,
+                      "retainedBytes": 499070,
+                      "hits": 0,
+                      "misses": 1,
+                      "noops": 0,
+                      "bypasses": 0,
+                      "evictions": 0
+                    },
+                    "atMs": 251.364333
+                  },
+                  {
+                    "documentId": 1,
+                    "updateSha256": "82c67495b7dce009a96f032711e2d1534ad624673a8720c84627082430947acf",
+                    "beforeSha256": "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+                    "mergedSha256": "de977b5f087f5200b3bdba8b4bf3310d165e376471a33a3ab4f0156c87d3aea3",
+                    "sameDocumentAsFirst": true,
+                    "sameUpdateAsFirst": true,
+                    "sameBeforeAsFirst": true,
+                    "sameInputsAsFirst": true,
+                    "entryBefore": 0,
+                    "hit": false,
+                    "cacheAfter": {
+                      "entries": 1,
+                      "retainedBytes": 499070,
+                      "hits": 0,
+                      "misses": 2,
+                      "noops": 0,
+                      "bypasses": 0,
+                      "evictions": 1
+                    },
+                    "atMs": 415.1484169999999
+                  }
+                ],
+                "events": [
+                  {
+                    "documentId": 1,
+                    "kind": "transaction",
+                    "atMs": 415.187958
+                  },
+                  {
+                    "documentId": 1,
+                    "kind": "destroy",
+                    "atMs": 494.583083
+                  }
+                ],
+                "cacheAfterCleanup": {
+                  "entries": 0,
+                  "retainedBytes": 0,
+                  "hits": 0,
+                  "misses": 2,
+                  "noops": 0,
+                  "bypasses": 0,
+                  "evictions": 2
+                }
+              },
+              "after": {
+                "objects": {
+                  "servers": 0,
+                  "documents": 1,
+                  "providers": 0,
+                  "sockets": 0
+                },
+                "heapUsedBytes": 14296456,
+                "rssBytes": 132825088
+              }
+            },
+            {
+              "result": {
+                "scenario": "denied",
+                "nodes": 1000,
+                "fixtureSha256": "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+                "correctness": "passed",
+                "failedAttemptApplied": false,
+                "draftPreserved": true,
+                "savedAndConverged": false,
+                "loads": 1,
+                "writerCalls": 1,
+                "checkpointCommits": 0,
+                "ttlMs": 30000,
+                "delayAfterFailureMs": 0.006041999999979453,
+                "attempts": [
+                  {
+                    "documentId": 1,
+                    "updateSha256": "82c67495b7dce009a96f032711e2d1534ad624673a8720c84627082430947acf",
+                    "beforeSha256": "8bb123fb670cfd8f189d381c6e8bca3984d372c77a9f369fdc06409c204a7f5a",
+                    "mergedSha256": "de977b5f087f5200b3bdba8b4bf3310d165e376471a33a3ab4f0156c87d3aea3",
+                    "sameDocumentAsFirst": false,
+                    "sameUpdateAsFirst": false,
+                    "sameBeforeAsFirst": false,
+                    "sameInputsAsFirst": false,
+                    "entryBefore": 0,
+                    "hit": false,
+                    "cacheAfter": {
+                      "entries": 1,
+                      "retainedBytes": 499070,
+                      "hits": 0,
+                      "misses": 1,
+                      "noops": 0,
+                      "bypasses": 0,
+                      "evictions": 0
+                    },
+                    "atMs": 252.08629099999962
+                  }
+                ],
+                "events": [
+                  {
+                    "documentId": 1,
+                    "kind": "destroy",
+                    "atMs": 263.6914999999999
+                  }
+                ],
+                "cacheAfterCleanup": {
+                  "entries": 0,
+                  "retainedBytes": 0,
+                  "hits": 0,
+                  "misses": 1,
+                  "noops": 0,
+                  "bypasses": 0,
+                  "evictions": 1
+                }
+              },
+              "after": {
+                "objects": {
+                  "servers": 0,
+                  "documents": 1,
+                  "providers": 0,
+                  "sockets": 0
+                },
+                "heapUsedBytes": 14360760,
+                "rssBytes": 132923392
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodes": 10000,
+      "samples": [
+        {
+          "childPid": 92579,
+          "execArgv": [
+            "--expose-gc",
+            "--max-old-space-size=1536",
+            "--no-concurrent-recompilation"
+          ],
+          "baseline": {
+            "objects": {
+              "servers": 0,
+              "documents": 1,
+              "providers": 0,
+              "sockets": 0
+            },
+            "heapUsedBytes": 11817920,
+            "rssBytes": 113721344
+          },
+          "scenarios": [
+            {
+              "result": {
+                "scenario": "kept",
+                "nodes": 10000,
+                "fixtureSha256": "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+                "correctness": "passed",
+                "failedAttemptApplied": false,
+                "draftPreserved": true,
+                "savedAndConverged": true,
+                "loads": 1,
+                "writerCalls": 2,
+                "checkpointCommits": 1,
+                "ttlMs": 30000,
+                "delayAfterFailureMs": 0.03399999999987813,
+                "attempts": [
+                  {
+                    "documentId": 1,
+                    "updateSha256": "82c67495b7dce009a96f032711e2d1534ad624673a8720c84627082430947acf",
+                    "beforeSha256": "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+                    "mergedSha256": "401fe2d6a26bd04c6e1a1c2c9189e5e5deceb29b10e6dd54975fb5b66bd51edd",
+                    "sameDocumentAsFirst": false,
+                    "sameUpdateAsFirst": false,
+                    "sameBeforeAsFirst": false,
+                    "sameInputsAsFirst": false,
+                    "entryBefore": 0,
+                    "hit": false,
+                    "cacheAfter": {
+                      "entries": 1,
+                      "retainedBytes": 5028550,
+                      "hits": 0,
+                      "misses": 1,
+                      "noops": 0,
+                      "bypasses": 0,
+                      "evictions": 0
+                    },
+                    "atMs": 835.7105839999999
+                  },
+                  {
+                    "documentId": 1,
+                    "updateSha256": "82c67495b7dce009a96f032711e2d1534ad624673a8720c84627082430947acf",
+                    "beforeSha256": "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+                    "mergedSha256": "401fe2d6a26bd04c6e1a1c2c9189e5e5deceb29b10e6dd54975fb5b66bd51edd",
+                    "sameDocumentAsFirst": true,
+                    "sameUpdateAsFirst": true,
+                    "sameBeforeAsFirst": true,
+                    "sameInputsAsFirst": true,
+                    "entryBefore": 1,
+                    "hit": true,
+                    "cacheAfter": {
+                      "entries": 1,
+                      "retainedBytes": 5028550,
+                      "hits": 1,
+                      "misses": 1,
+                      "noops": 0,
+                      "bypasses": 0,
+                      "evictions": 0
+                    },
+                    "atMs": 978.300334
+                  }
+                ],
+                "events": [
+                  {
+                    "documentId": 1,
+                    "kind": "transaction",
+                    "atMs": 978.424959
+                  },
+                  {
+                    "documentId": 1,
+                    "kind": "destroy",
+                    "atMs": 1362.554125
+                  }
+                ],
+                "cacheAfterCleanup": {
+                  "entries": 0,
+                  "retainedBytes": 0,
+                  "hits": 1,
+                  "misses": 1,
+                  "noops": 0,
+                  "bypasses": 0,
+                  "evictions": 1
+                }
+              },
+              "after": {
+                "objects": {
+                  "servers": 0,
+                  "documents": 1,
+                  "providers": 0,
+                  "sockets": 0
+                },
+                "heapUsedBytes": 13358440,
+                "rssBytes": 193232896
+              }
+            },
+            {
+              "result": {
+                "scenario": "peer-edit",
+                "nodes": 10000,
+                "fixtureSha256": "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+                "correctness": "passed",
+                "failedAttemptApplied": false,
+                "draftPreserved": true,
+                "savedAndConverged": true,
+                "loads": 1,
+                "writerCalls": 2,
+                "checkpointCommits": 1,
+                "ttlMs": 30000,
+                "delayAfterFailureMs": 82.9877919999999,
+                "attempts": [
+                  {
+                    "documentId": 1,
+                    "updateSha256": "82c67495b7dce009a96f032711e2d1534ad624673a8720c84627082430947acf",
+                    "beforeSha256": "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+                    "mergedSha256": "401fe2d6a26bd04c6e1a1c2c9189e5e5deceb29b10e6dd54975fb5b66bd51edd",
+                    "sameDocumentAsFirst": false,
+                    "sameUpdateAsFirst": false,
+                    "sameBeforeAsFirst": false,
+                    "sameInputsAsFirst": false,
+                    "entryBefore": 0,
+                    "hit": false,
+                    "cacheAfter": {
+                      "entries": 1,
+                      "retainedBytes": 5028550,
+                      "hits": 0,
+                      "misses": 1,
+                      "noops": 0,
+                      "bypasses": 0,
+                      "evictions": 0
+                    },
+                    "atMs": 836.0024589999998
+                  },
+                  {
+                    "documentId": 1,
+                    "updateSha256": "82c67495b7dce009a96f032711e2d1534ad624673a8720c84627082430947acf",
+                    "beforeSha256": "3d1e00f3d27d1770a2f757752a6ee09de6caa7a9f8aa9f7620ee2bdc3f736e84",
+                    "mergedSha256": "ef1fc5bcd1237fcda2ce80138a7bd4cfe1ca22c4cd51f7f7bb79ffcb981197df",
+                    "sameDocumentAsFirst": true,
+                    "sameUpdateAsFirst": true,
+                    "sameBeforeAsFirst": false,
+                    "sameInputsAsFirst": false,
+                    "entryBefore": 0,
+                    "hit": false,
+                    "cacheAfter": {
+                      "entries": 1,
+                      "retainedBytes": 5028581,
+                      "hits": 0,
+                      "misses": 2,
+                      "noops": 0,
+                      "bypasses": 0,
+                      "evictions": 1
+                    },
+                    "atMs": 1300.9973340000001
+                  }
+                ],
+                "events": [
+                  {
+                    "documentId": 1,
+                    "kind": "transaction",
+                    "atMs": 842.208584
+                  },
+                  {
+                    "documentId": 1,
+                    "kind": "transaction",
+                    "atMs": 1301.0571249999998
+                  },
+                  {
+                    "documentId": 1,
+                    "kind": "destroy",
+                    "atMs": 1640.6643750000003
+                  }
+                ],
+                "cacheAfterCleanup": {
+                  "entries": 0,
+                  "retainedBytes": 0,
+                  "hits": 0,
+                  "misses": 2,
+                  "noops": 0,
+                  "bypasses": 0,
+                  "evictions": 2
+                }
+              },
+              "after": {
+                "objects": {
+                  "servers": 0,
+                  "documents": 1,
+                  "providers": 0,
+                  "sockets": 0
+                },
+                "heapUsedBytes": 13575888,
+                "rssBytes": 196444160
+              }
+            },
+            {
+              "result": {
+                "scenario": "client-edit",
+                "nodes": 10000,
+                "fixtureSha256": "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+                "correctness": "passed",
+                "failedAttemptApplied": false,
+                "draftPreserved": true,
+                "savedAndConverged": true,
+                "loads": 1,
+                "writerCalls": 2,
+                "checkpointCommits": 1,
+                "ttlMs": 30000,
+                "delayAfterFailureMs": 0.20499999999992724,
+                "attempts": [
+                  {
+                    "documentId": 1,
+                    "updateSha256": "82c67495b7dce009a96f032711e2d1534ad624673a8720c84627082430947acf",
+                    "beforeSha256": "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+                    "mergedSha256": "401fe2d6a26bd04c6e1a1c2c9189e5e5deceb29b10e6dd54975fb5b66bd51edd",
+                    "sameDocumentAsFirst": false,
+                    "sameUpdateAsFirst": false,
+                    "sameBeforeAsFirst": false,
+                    "sameInputsAsFirst": false,
+                    "entryBefore": 0,
+                    "hit": false,
+                    "cacheAfter": {
+                      "entries": 1,
+                      "retainedBytes": 5028550,
+                      "hits": 0,
+                      "misses": 1,
+                      "noops": 0,
+                      "bypasses": 0,
+                      "evictions": 0
+                    },
+                    "atMs": 885.3741250000003
+                  },
+                  {
+                    "documentId": 1,
+                    "updateSha256": "1b41e211d5161831e341e2b07d60fd39d26821afefbdde16ceb3da6775fa0e75",
+                    "beforeSha256": "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+                    "mergedSha256": "98444074798ed53ac5028727c1cd22d81fb591857de1794d7bcf43ffa0589143",
+                    "sameDocumentAsFirst": true,
+                    "sameUpdateAsFirst": false,
+                    "sameBeforeAsFirst": true,
+                    "sameInputsAsFirst": false,
+                    "entryBefore": 1,
+                    "hit": false,
+                    "cacheAfter": {
+                      "entries": 1,
+                      "retainedBytes": 5028571,
+                      "hits": 0,
+                      "misses": 2,
+                      "noops": 0,
+                      "bypasses": 0,
+                      "evictions": 1
+                    },
+                    "atMs": 1217.3375829999995
+                  }
+                ],
+                "events": [
+                  {
+                    "documentId": 1,
+                    "kind": "transaction",
+                    "atMs": 1217.4482499999995
+                  },
+                  {
+                    "documentId": 1,
+                    "kind": "destroy",
+                    "atMs": 1572.3204159999996
+                  }
+                ],
+                "cacheAfterCleanup": {
+                  "entries": 0,
+                  "retainedBytes": 0,
+                  "hits": 0,
+                  "misses": 2,
+                  "noops": 0,
+                  "bypasses": 0,
+                  "evictions": 2
+                }
+              },
+              "after": {
+                "objects": {
+                  "servers": 0,
+                  "documents": 1,
+                  "providers": 0,
+                  "sockets": 0
+                },
+                "heapUsedBytes": 14033744,
+                "rssBytes": 201359360
+              }
+            },
+            {
+              "result": {
+                "scenario": "unloaded",
+                "nodes": 10000,
+                "fixtureSha256": "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+                "correctness": "passed",
+                "failedAttemptApplied": false,
+                "draftPreserved": true,
+                "savedAndConverged": true,
+                "loads": 2,
+                "writerCalls": 2,
+                "checkpointCommits": 1,
+                "ttlMs": 30000,
+                "delayAfterFailureMs": 0.048916000000645,
+                "attempts": [
+                  {
+                    "documentId": 1,
+                    "updateSha256": "82c67495b7dce009a96f032711e2d1534ad624673a8720c84627082430947acf",
+                    "beforeSha256": "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+                    "mergedSha256": "401fe2d6a26bd04c6e1a1c2c9189e5e5deceb29b10e6dd54975fb5b66bd51edd",
+                    "sameDocumentAsFirst": false,
+                    "sameUpdateAsFirst": false,
+                    "sameBeforeAsFirst": false,
+                    "sameInputsAsFirst": false,
+                    "entryBefore": 0,
+                    "hit": false,
+                    "cacheAfter": {
+                      "entries": 1,
+                      "retainedBytes": 5028550,
+                      "hits": 0,
+                      "misses": 1,
+                      "noops": 0,
+                      "bypasses": 0,
+                      "evictions": 0
+                    },
+                    "atMs": 895.2808329999998
+                  },
+                  {
+                    "documentId": 2,
+                    "updateSha256": "82c67495b7dce009a96f032711e2d1534ad624673a8720c84627082430947acf",
+                    "beforeSha256": "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+                    "mergedSha256": "401fe2d6a26bd04c6e1a1c2c9189e5e5deceb29b10e6dd54975fb5b66bd51edd",
+                    "sameDocumentAsFirst": false,
+                    "sameUpdateAsFirst": true,
+                    "sameBeforeAsFirst": true,
+                    "sameInputsAsFirst": false,
+                    "entryBefore": 0,
+                    "hit": false,
+                    "cacheAfter": {
+                      "entries": 1,
+                      "retainedBytes": 5028550,
+                      "hits": 0,
+                      "misses": 2,
+                      "noops": 0,
+                      "bypasses": 0,
+                      "evictions": 1
+                    },
+                    "atMs": 1529.2804999999998
+                  }
+                ],
+                "events": [
+                  {
+                    "documentId": 1,
+                    "kind": "destroy",
+                    "atMs": 895.8985419999999
+                  },
+                  {
+                    "documentId": 2,
+                    "kind": "transaction",
+                    "atMs": 1529.3702080000003
+                  },
+                  {
+                    "documentId": 2,
+                    "kind": "destroy",
+                    "atMs": 1832.1177080000007
+                  }
+                ],
+                "cacheAfterCleanup": {
+                  "entries": 0,
+                  "retainedBytes": 0,
+                  "hits": 0,
+                  "misses": 2,
+                  "noops": 0,
+                  "bypasses": 0,
+                  "evictions": 2
+                }
+              },
+              "after": {
+                "objects": {
+                  "servers": 0,
+                  "documents": 1,
+                  "providers": 0,
+                  "sockets": 0
+                },
+                "heapUsedBytes": 14022752,
+                "rssBytes": 205832192
+              }
+            },
+            {
+              "result": {
+                "scenario": "expired",
+                "nodes": 10000,
+                "fixtureSha256": "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+                "correctness": "passed",
+                "failedAttemptApplied": false,
+                "draftPreserved": true,
+                "savedAndConverged": true,
+                "loads": 1,
+                "writerCalls": 2,
+                "checkpointCommits": 1,
+                "ttlMs": 100,
+                "delayAfterFailureMs": 130.33245799999895,
+                "attempts": [
+                  {
+                    "documentId": 1,
+                    "updateSha256": "82c67495b7dce009a96f032711e2d1534ad624673a8720c84627082430947acf",
+                    "beforeSha256": "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+                    "mergedSha256": "401fe2d6a26bd04c6e1a1c2c9189e5e5deceb29b10e6dd54975fb5b66bd51edd",
+                    "sameDocumentAsFirst": false,
+                    "sameUpdateAsFirst": false,
+                    "sameBeforeAsFirst": false,
+                    "sameInputsAsFirst": false,
+                    "entryBefore": 0,
+                    "hit": false,
+                    "cacheAfter": {
+                      "entries": 1,
+                      "retainedBytes": 5028550,
+                      "hits": 0,
+                      "misses": 1,
+                      "noops": 0,
+                      "bypasses": 0,
+                      "evictions": 0
+                    },
+                    "atMs": 947.3490000000002
+                  },
+                  {
+                    "documentId": 1,
+                    "updateSha256": "82c67495b7dce009a96f032711e2d1534ad624673a8720c84627082430947acf",
+                    "beforeSha256": "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+                    "mergedSha256": "401fe2d6a26bd04c6e1a1c2c9189e5e5deceb29b10e6dd54975fb5b66bd51edd",
+                    "sameDocumentAsFirst": true,
+                    "sameUpdateAsFirst": true,
+                    "sameBeforeAsFirst": true,
+                    "sameInputsAsFirst": true,
+                    "entryBefore": 0,
+                    "hit": false,
+                    "cacheAfter": {
+                      "entries": 1,
+                      "retainedBytes": 5028550,
+                      "hits": 0,
+                      "misses": 2,
+                      "noops": 0,
+                      "bypasses": 0,
+                      "evictions": 1
+                    },
+                    "atMs": 1340.4439590000002
+                  }
+                ],
+                "events": [
+                  {
+                    "documentId": 1,
+                    "kind": "transaction",
+                    "atMs": 1340.530667000001
+                  },
+                  {
+                    "documentId": 1,
+                    "kind": "destroy",
+                    "atMs": 1703.5842920000014
+                  }
+                ],
+                "cacheAfterCleanup": {
+                  "entries": 0,
+                  "retainedBytes": 0,
+                  "hits": 0,
+                  "misses": 2,
+                  "noops": 0,
+                  "bypasses": 0,
+                  "evictions": 2
+                }
+              },
+              "after": {
+                "objects": {
+                  "servers": 0,
+                  "documents": 1,
+                  "providers": 0,
+                  "sockets": 0
+                },
+                "heapUsedBytes": 14152848,
+                "rssBytes": 208928768
+              }
+            },
+            {
+              "result": {
+                "scenario": "denied",
+                "nodes": 10000,
+                "fixtureSha256": "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+                "correctness": "passed",
+                "failedAttemptApplied": false,
+                "draftPreserved": true,
+                "savedAndConverged": false,
+                "loads": 1,
+                "writerCalls": 1,
+                "checkpointCommits": 0,
+                "ttlMs": 30000,
+                "delayAfterFailureMs": 0.009250000000974978,
+                "attempts": [
+                  {
+                    "documentId": 1,
+                    "updateSha256": "82c67495b7dce009a96f032711e2d1534ad624673a8720c84627082430947acf",
+                    "beforeSha256": "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+                    "mergedSha256": "401fe2d6a26bd04c6e1a1c2c9189e5e5deceb29b10e6dd54975fb5b66bd51edd",
+                    "sameDocumentAsFirst": false,
+                    "sameUpdateAsFirst": false,
+                    "sameBeforeAsFirst": false,
+                    "sameInputsAsFirst": false,
+                    "entryBefore": 0,
+                    "hit": false,
+                    "cacheAfter": {
+                      "entries": 1,
+                      "retainedBytes": 5028550,
+                      "hits": 0,
+                      "misses": 1,
+                      "noops": 0,
+                      "bypasses": 0,
+                      "evictions": 0
+                    },
+                    "atMs": 840.9712080000008
+                  }
+                ],
+                "events": [
+                  {
+                    "documentId": 1,
+                    "kind": "destroy",
+                    "atMs": 882.6075000000001
+                  }
+                ],
+                "cacheAfterCleanup": {
+                  "entries": 0,
+                  "retainedBytes": 0,
+                  "hits": 0,
+                  "misses": 1,
+                  "noops": 0,
+                  "bypasses": 0,
+                  "evictions": 1
+                }
+              },
+              "after": {
+                "objects": {
+                  "servers": 0,
+                  "documents": 1,
+                  "providers": 0,
+                  "sockets": 0
+                },
+                "heapUsedBytes": 14168552,
+                "rssBytes": 209027072
+              }
+            }
+          ]
+        },
+        {
+          "childPid": 92814,
+          "execArgv": [
+            "--expose-gc",
+            "--max-old-space-size=1536",
+            "--no-concurrent-recompilation"
+          ],
+          "baseline": {
+            "objects": {
+              "servers": 0,
+              "documents": 1,
+              "providers": 0,
+              "sockets": 0
+            },
+            "heapUsedBytes": 11818136,
+            "rssBytes": 115343360
+          },
+          "scenarios": [
+            {
+              "result": {
+                "scenario": "kept",
+                "nodes": 10000,
+                "fixtureSha256": "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+                "correctness": "passed",
+                "failedAttemptApplied": false,
+                "draftPreserved": true,
+                "savedAndConverged": true,
+                "loads": 1,
+                "writerCalls": 2,
+                "checkpointCommits": 1,
+                "ttlMs": 30000,
+                "delayAfterFailureMs": 1.6737920000000486,
+                "attempts": [
+                  {
+                    "documentId": 1,
+                    "updateSha256": "82c67495b7dce009a96f032711e2d1534ad624673a8720c84627082430947acf",
+                    "beforeSha256": "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+                    "mergedSha256": "401fe2d6a26bd04c6e1a1c2c9189e5e5deceb29b10e6dd54975fb5b66bd51edd",
+                    "sameDocumentAsFirst": false,
+                    "sameUpdateAsFirst": false,
+                    "sameBeforeAsFirst": false,
+                    "sameInputsAsFirst": false,
+                    "entryBefore": 0,
+                    "hit": false,
+                    "cacheAfter": {
+                      "entries": 1,
+                      "retainedBytes": 5028550,
+                      "hits": 0,
+                      "misses": 1,
+                      "noops": 0,
+                      "bypasses": 0,
+                      "evictions": 0
+                    },
+                    "atMs": 877.1577910000001
+                  },
+                  {
+                    "documentId": 1,
+                    "updateSha256": "82c67495b7dce009a96f032711e2d1534ad624673a8720c84627082430947acf",
+                    "beforeSha256": "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+                    "mergedSha256": "401fe2d6a26bd04c6e1a1c2c9189e5e5deceb29b10e6dd54975fb5b66bd51edd",
+                    "sameDocumentAsFirst": true,
+                    "sameUpdateAsFirst": true,
+                    "sameBeforeAsFirst": true,
+                    "sameInputsAsFirst": true,
+                    "entryBefore": 1,
+                    "hit": true,
+                    "cacheAfter": {
+                      "entries": 1,
+                      "retainedBytes": 5028550,
+                      "hits": 1,
+                      "misses": 1,
+                      "noops": 0,
+                      "bypasses": 0,
+                      "evictions": 0
+                    },
+                    "atMs": 1077.980875
+                  }
+                ],
+                "events": [
+                  {
+                    "documentId": 1,
+                    "kind": "transaction",
+                    "atMs": 1078.1352080000001
+                  },
+                  {
+                    "documentId": 1,
+                    "kind": "destroy",
+                    "atMs": 1417.7532079999999
+                  }
+                ],
+                "cacheAfterCleanup": {
+                  "entries": 0,
+                  "retainedBytes": 0,
+                  "hits": 1,
+                  "misses": 1,
+                  "noops": 0,
+                  "bypasses": 0,
+                  "evictions": 1
+                }
+              },
+              "after": {
+                "objects": {
+                  "servers": 0,
+                  "documents": 1,
+                  "providers": 0,
+                  "sockets": 0
+                },
+                "heapUsedBytes": 13394344,
+                "rssBytes": 193331200
+              }
+            },
+            {
+              "result": {
+                "scenario": "peer-edit",
+                "nodes": 10000,
+                "fixtureSha256": "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+                "correctness": "passed",
+                "failedAttemptApplied": false,
+                "draftPreserved": true,
+                "savedAndConverged": true,
+                "loads": 1,
+                "writerCalls": 2,
+                "checkpointCommits": 1,
+                "ttlMs": 30000,
+                "delayAfterFailureMs": 67.4167080000002,
+                "attempts": [
+                  {
+                    "documentId": 1,
+                    "updateSha256": "82c67495b7dce009a96f032711e2d1534ad624673a8720c84627082430947acf",
+                    "beforeSha256": "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+                    "mergedSha256": "401fe2d6a26bd04c6e1a1c2c9189e5e5deceb29b10e6dd54975fb5b66bd51edd",
+                    "sameDocumentAsFirst": false,
+                    "sameUpdateAsFirst": false,
+                    "sameBeforeAsFirst": false,
+                    "sameInputsAsFirst": false,
+                    "entryBefore": 0,
+                    "hit": false,
+                    "cacheAfter": {
+                      "entries": 1,
+                      "retainedBytes": 5028550,
+                      "hits": 0,
+                      "misses": 1,
+                      "noops": 0,
+                      "bypasses": 0,
+                      "evictions": 0
+                    },
+                    "atMs": 886.9075830000002
+                  },
+                  {
+                    "documentId": 1,
+                    "updateSha256": "82c67495b7dce009a96f032711e2d1534ad624673a8720c84627082430947acf",
+                    "beforeSha256": "3d1e00f3d27d1770a2f757752a6ee09de6caa7a9f8aa9f7620ee2bdc3f736e84",
+                    "mergedSha256": "ef1fc5bcd1237fcda2ce80138a7bd4cfe1ca22c4cd51f7f7bb79ffcb981197df",
+                    "sameDocumentAsFirst": true,
+                    "sameUpdateAsFirst": true,
+                    "sameBeforeAsFirst": false,
+                    "sameInputsAsFirst": false,
+                    "entryBefore": 0,
+                    "hit": false,
+                    "cacheAfter": {
+                      "entries": 1,
+                      "retainedBytes": 5028581,
+                      "hits": 0,
+                      "misses": 2,
+                      "noops": 0,
+                      "bypasses": 0,
+                      "evictions": 1
+                    },
+                    "atMs": 1248.149625
+                  }
+                ],
+                "events": [
+                  {
+                    "documentId": 1,
+                    "kind": "transaction",
+                    "atMs": 892.3083330000004
+                  },
+                  {
+                    "documentId": 1,
+                    "kind": "transaction",
+                    "atMs": 1248.207042
+                  },
+                  {
+                    "documentId": 1,
+                    "kind": "destroy",
+                    "atMs": 1596.4945420000004
+                  }
+                ],
+                "cacheAfterCleanup": {
+                  "entries": 0,
+                  "retainedBytes": 0,
+                  "hits": 0,
+                  "misses": 2,
+                  "noops": 0,
+                  "bypasses": 0,
+                  "evictions": 2
+                }
+              },
+              "after": {
+                "objects": {
+                  "servers": 0,
+                  "documents": 1,
+                  "providers": 0,
+                  "sockets": 0
+                },
+                "heapUsedBytes": 13585560,
+                "rssBytes": 212598784
+              }
+            },
+            {
+              "result": {
+                "scenario": "client-edit",
+                "nodes": 10000,
+                "fixtureSha256": "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+                "correctness": "passed",
+                "failedAttemptApplied": false,
+                "draftPreserved": true,
+                "savedAndConverged": true,
+                "loads": 1,
+                "writerCalls": 2,
+                "checkpointCommits": 1,
+                "ttlMs": 30000,
+                "delayAfterFailureMs": 2.1307919999999285,
+                "attempts": [
+                  {
+                    "documentId": 1,
+                    "updateSha256": "82c67495b7dce009a96f032711e2d1534ad624673a8720c84627082430947acf",
+                    "beforeSha256": "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+                    "mergedSha256": "401fe2d6a26bd04c6e1a1c2c9189e5e5deceb29b10e6dd54975fb5b66bd51edd",
+                    "sameDocumentAsFirst": false,
+                    "sameUpdateAsFirst": false,
+                    "sameBeforeAsFirst": false,
+                    "sameInputsAsFirst": false,
+                    "entryBefore": 0,
+                    "hit": false,
+                    "cacheAfter": {
+                      "entries": 1,
+                      "retainedBytes": 5028550,
+                      "hits": 0,
+                      "misses": 1,
+                      "noops": 0,
+                      "bypasses": 0,
+                      "evictions": 0
+                    },
+                    "atMs": 856.5788339999999
+                  },
+                  {
+                    "documentId": 1,
+                    "updateSha256": "1b41e211d5161831e341e2b07d60fd39d26821afefbdde16ceb3da6775fa0e75",
+                    "beforeSha256": "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+                    "mergedSha256": "98444074798ed53ac5028727c1cd22d81fb591857de1794d7bcf43ffa0589143",
+                    "sameDocumentAsFirst": true,
+                    "sameUpdateAsFirst": false,
+                    "sameBeforeAsFirst": true,
+                    "sameInputsAsFirst": false,
+                    "entryBefore": 1,
+                    "hit": false,
+                    "cacheAfter": {
+                      "entries": 1,
+                      "retainedBytes": 5028571,
+                      "hits": 0,
+                      "misses": 2,
+                      "noops": 0,
+                      "bypasses": 0,
+                      "evictions": 1
+                    },
+                    "atMs": 1146.6060420000003
+                  }
+                ],
+                "events": [
+                  {
+                    "documentId": 1,
+                    "kind": "transaction",
+                    "atMs": 1146.7246670000004
+                  },
+                  {
+                    "documentId": 1,
+                    "kind": "destroy",
+                    "atMs": 1494.5109169999996
+                  }
+                ],
+                "cacheAfterCleanup": {
+                  "entries": 0,
+                  "retainedBytes": 0,
+                  "hits": 0,
+                  "misses": 2,
+                  "noops": 0,
+                  "bypasses": 0,
+                  "evictions": 2
+                }
+              },
+              "after": {
+                "objects": {
+                  "servers": 0,
+                  "documents": 1,
+                  "providers": 0,
+                  "sockets": 0
+                },
+                "heapUsedBytes": 13954496,
+                "rssBytes": 213336064
+              }
+            },
+            {
+              "result": {
+                "scenario": "unloaded",
+                "nodes": 10000,
+                "fixtureSha256": "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+                "correctness": "passed",
+                "failedAttemptApplied": false,
+                "draftPreserved": true,
+                "savedAndConverged": true,
+                "loads": 2,
+                "writerCalls": 2,
+                "checkpointCommits": 1,
+                "ttlMs": 30000,
+                "delayAfterFailureMs": 0.048166999999921245,
+                "attempts": [
+                  {
+                    "documentId": 1,
+                    "updateSha256": "82c67495b7dce009a96f032711e2d1534ad624673a8720c84627082430947acf",
+                    "beforeSha256": "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+                    "mergedSha256": "401fe2d6a26bd04c6e1a1c2c9189e5e5deceb29b10e6dd54975fb5b66bd51edd",
+                    "sameDocumentAsFirst": false,
+                    "sameUpdateAsFirst": false,
+                    "sameBeforeAsFirst": false,
+                    "sameInputsAsFirst": false,
+                    "entryBefore": 0,
+                    "hit": false,
+                    "cacheAfter": {
+                      "entries": 1,
+                      "retainedBytes": 5028550,
+                      "hits": 0,
+                      "misses": 1,
+                      "noops": 0,
+                      "bypasses": 0,
+                      "evictions": 0
+                    },
+                    "atMs": 677.7305420000002
+                  },
+                  {
+                    "documentId": 2,
+                    "updateSha256": "82c67495b7dce009a96f032711e2d1534ad624673a8720c84627082430947acf",
+                    "beforeSha256": "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+                    "mergedSha256": "401fe2d6a26bd04c6e1a1c2c9189e5e5deceb29b10e6dd54975fb5b66bd51edd",
+                    "sameDocumentAsFirst": false,
+                    "sameUpdateAsFirst": true,
+                    "sameBeforeAsFirst": true,
+                    "sameInputsAsFirst": false,
+                    "entryBefore": 0,
+                    "hit": false,
+                    "cacheAfter": {
+                      "entries": 1,
+                      "retainedBytes": 5028550,
+                      "hits": 0,
+                      "misses": 2,
+                      "noops": 0,
+                      "bypasses": 0,
+                      "evictions": 1
+                    },
+                    "atMs": 1317.036
+                  }
+                ],
+                "events": [
+                  {
+                    "documentId": 1,
+                    "kind": "destroy",
+                    "atMs": 679.1834170000002
+                  },
+                  {
+                    "documentId": 2,
+                    "kind": "transaction",
+                    "atMs": 1317.1179170000005
+                  },
+                  {
+                    "documentId": 2,
+                    "kind": "destroy",
+                    "atMs": 1643.348167
+                  }
+                ],
+                "cacheAfterCleanup": {
+                  "entries": 0,
+                  "retainedBytes": 0,
+                  "hits": 0,
+                  "misses": 2,
+                  "noops": 0,
+                  "bypasses": 0,
+                  "evictions": 2
+                }
+              },
+              "after": {
+                "objects": {
+                  "servers": 0,
+                  "documents": 1,
+                  "providers": 0,
+                  "sockets": 0
+                },
+                "heapUsedBytes": 14054688,
+                "rssBytes": 213909504
+              }
+            },
+            {
+              "result": {
+                "scenario": "expired",
+                "nodes": 10000,
+                "fixtureSha256": "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+                "correctness": "passed",
+                "failedAttemptApplied": false,
+                "draftPreserved": true,
+                "savedAndConverged": true,
+                "loads": 1,
+                "writerCalls": 2,
+                "checkpointCommits": 1,
+                "ttlMs": 100,
+                "delayAfterFailureMs": 131.33808300000055,
+                "attempts": [
+                  {
+                    "documentId": 1,
+                    "updateSha256": "82c67495b7dce009a96f032711e2d1534ad624673a8720c84627082430947acf",
+                    "beforeSha256": "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+                    "mergedSha256": "401fe2d6a26bd04c6e1a1c2c9189e5e5deceb29b10e6dd54975fb5b66bd51edd",
+                    "sameDocumentAsFirst": false,
+                    "sameUpdateAsFirst": false,
+                    "sameBeforeAsFirst": false,
+                    "sameInputsAsFirst": false,
+                    "entryBefore": 0,
+                    "hit": false,
+                    "cacheAfter": {
+                      "entries": 1,
+                      "retainedBytes": 5028550,
+                      "hits": 0,
+                      "misses": 1,
+                      "noops": 0,
+                      "bypasses": 0,
+                      "evictions": 0
+                    },
+                    "atMs": 877.3506249999991
+                  },
+                  {
+                    "documentId": 1,
+                    "updateSha256": "82c67495b7dce009a96f032711e2d1534ad624673a8720c84627082430947acf",
+                    "beforeSha256": "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+                    "mergedSha256": "401fe2d6a26bd04c6e1a1c2c9189e5e5deceb29b10e6dd54975fb5b66bd51edd",
+                    "sameDocumentAsFirst": true,
+                    "sameUpdateAsFirst": true,
+                    "sameBeforeAsFirst": true,
+                    "sameInputsAsFirst": true,
+                    "entryBefore": 0,
+                    "hit": false,
+                    "cacheAfter": {
+                      "entries": 1,
+                      "retainedBytes": 5028550,
+                      "hits": 0,
+                      "misses": 2,
+                      "noops": 0,
+                      "bypasses": 0,
+                      "evictions": 1
+                    },
+                    "atMs": 1285.876209
+                  }
+                ],
+                "events": [
+                  {
+                    "documentId": 1,
+                    "kind": "transaction",
+                    "atMs": 1285.9308340000007
+                  },
+                  {
+                    "documentId": 1,
+                    "kind": "destroy",
+                    "atMs": 1678.5201670000006
+                  }
+                ],
+                "cacheAfterCleanup": {
+                  "entries": 0,
+                  "retainedBytes": 0,
+                  "hits": 0,
+                  "misses": 2,
+                  "noops": 0,
+                  "bypasses": 0,
+                  "evictions": 2
+                }
+              },
+              "after": {
+                "objects": {
+                  "servers": 0,
+                  "documents": 1,
+                  "providers": 0,
+                  "sockets": 0
+                },
+                "heapUsedBytes": 14125296,
+                "rssBytes": 214368256
+              }
+            },
+            {
+              "result": {
+                "scenario": "denied",
+                "nodes": 10000,
+                "fixtureSha256": "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+                "correctness": "passed",
+                "failedAttemptApplied": false,
+                "draftPreserved": true,
+                "savedAndConverged": false,
+                "loads": 1,
+                "writerCalls": 1,
+                "checkpointCommits": 0,
+                "ttlMs": 30000,
+                "delayAfterFailureMs": 0.031541999998808024,
+                "attempts": [
+                  {
+                    "documentId": 1,
+                    "updateSha256": "82c67495b7dce009a96f032711e2d1534ad624673a8720c84627082430947acf",
+                    "beforeSha256": "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+                    "mergedSha256": "401fe2d6a26bd04c6e1a1c2c9189e5e5deceb29b10e6dd54975fb5b66bd51edd",
+                    "sameDocumentAsFirst": false,
+                    "sameUpdateAsFirst": false,
+                    "sameBeforeAsFirst": false,
+                    "sameInputsAsFirst": false,
+                    "entryBefore": 0,
+                    "hit": false,
+                    "cacheAfter": {
+                      "entries": 1,
+                      "retainedBytes": 5028550,
+                      "hits": 0,
+                      "misses": 1,
+                      "noops": 0,
+                      "bypasses": 0,
+                      "evictions": 0
+                    },
+                    "atMs": 888.2980000000007
+                  }
+                ],
+                "events": [
+                  {
+                    "documentId": 1,
+                    "kind": "destroy",
+                    "atMs": 930.610791000001
+                  }
+                ],
+                "cacheAfterCleanup": {
+                  "entries": 0,
+                  "retainedBytes": 0,
+                  "hits": 0,
+                  "misses": 1,
+                  "noops": 0,
+                  "bypasses": 0,
+                  "evictions": 1
+                }
+              },
+              "after": {
+                "objects": {
+                  "servers": 0,
+                  "documents": 1,
+                  "providers": 0,
+                  "sockets": 0
+                },
+                "heapUsedBytes": 14175320,
+                "rssBytes": 214876160
+              }
+            }
+          ]
+        },
+        {
+          "childPid": 93105,
+          "execArgv": [
+            "--expose-gc",
+            "--max-old-space-size=1536",
+            "--no-concurrent-recompilation"
+          ],
+          "baseline": {
+            "objects": {
+              "servers": 0,
+              "documents": 1,
+              "providers": 0,
+              "sockets": 0
+            },
+            "heapUsedBytes": 11818016,
+            "rssBytes": 116113408
+          },
+          "scenarios": [
+            {
+              "result": {
+                "scenario": "kept",
+                "nodes": 10000,
+                "fixtureSha256": "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+                "correctness": "passed",
+                "failedAttemptApplied": false,
+                "draftPreserved": true,
+                "savedAndConverged": true,
+                "loads": 1,
+                "writerCalls": 2,
+                "checkpointCommits": 1,
+                "ttlMs": 30000,
+                "delayAfterFailureMs": 0.027082999999947788,
+                "attempts": [
+                  {
+                    "documentId": 1,
+                    "updateSha256": "82c67495b7dce009a96f032711e2d1534ad624673a8720c84627082430947acf",
+                    "beforeSha256": "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+                    "mergedSha256": "401fe2d6a26bd04c6e1a1c2c9189e5e5deceb29b10e6dd54975fb5b66bd51edd",
+                    "sameDocumentAsFirst": false,
+                    "sameUpdateAsFirst": false,
+                    "sameBeforeAsFirst": false,
+                    "sameInputsAsFirst": false,
+                    "entryBefore": 0,
+                    "hit": false,
+                    "cacheAfter": {
+                      "entries": 1,
+                      "retainedBytes": 5028550,
+                      "hits": 0,
+                      "misses": 1,
+                      "noops": 0,
+                      "bypasses": 0,
+                      "evictions": 0
+                    },
+                    "atMs": 916.674292
+                  },
+                  {
+                    "documentId": 1,
+                    "updateSha256": "82c67495b7dce009a96f032711e2d1534ad624673a8720c84627082430947acf",
+                    "beforeSha256": "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+                    "mergedSha256": "401fe2d6a26bd04c6e1a1c2c9189e5e5deceb29b10e6dd54975fb5b66bd51edd",
+                    "sameDocumentAsFirst": true,
+                    "sameUpdateAsFirst": true,
+                    "sameBeforeAsFirst": true,
+                    "sameInputsAsFirst": true,
+                    "entryBefore": 1,
+                    "hit": true,
+                    "cacheAfter": {
+                      "entries": 1,
+                      "retainedBytes": 5028550,
+                      "hits": 1,
+                      "misses": 1,
+                      "noops": 0,
+                      "bypasses": 0,
+                      "evictions": 0
+                    },
+                    "atMs": 1071.427209
+                  }
+                ],
+                "events": [
+                  {
+                    "documentId": 1,
+                    "kind": "transaction",
+                    "atMs": 1071.571375
+                  },
+                  {
+                    "documentId": 1,
+                    "kind": "destroy",
+                    "atMs": 1415.5258750000003
+                  }
+                ],
+                "cacheAfterCleanup": {
+                  "entries": 0,
+                  "retainedBytes": 0,
+                  "hits": 1,
+                  "misses": 1,
+                  "noops": 0,
+                  "bypasses": 0,
+                  "evictions": 1
+                }
+              },
+              "after": {
+                "objects": {
+                  "servers": 0,
+                  "documents": 1,
+                  "providers": 0,
+                  "sockets": 0
+                },
+                "heapUsedBytes": 13417368,
+                "rssBytes": 188792832
+              }
+            },
+            {
+              "result": {
+                "scenario": "peer-edit",
+                "nodes": 10000,
+                "fixtureSha256": "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+                "correctness": "passed",
+                "failedAttemptApplied": false,
+                "draftPreserved": true,
+                "savedAndConverged": true,
+                "loads": 1,
+                "writerCalls": 2,
+                "checkpointCommits": 1,
+                "ttlMs": 30000,
+                "delayAfterFailureMs": 63.188416999999845,
+                "attempts": [
+                  {
+                    "documentId": 1,
+                    "updateSha256": "82c67495b7dce009a96f032711e2d1534ad624673a8720c84627082430947acf",
+                    "beforeSha256": "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+                    "mergedSha256": "401fe2d6a26bd04c6e1a1c2c9189e5e5deceb29b10e6dd54975fb5b66bd51edd",
+                    "sameDocumentAsFirst": false,
+                    "sameUpdateAsFirst": false,
+                    "sameBeforeAsFirst": false,
+                    "sameInputsAsFirst": false,
+                    "entryBefore": 0,
+                    "hit": false,
+                    "cacheAfter": {
+                      "entries": 1,
+                      "retainedBytes": 5028550,
+                      "hits": 0,
+                      "misses": 1,
+                      "noops": 0,
+                      "bypasses": 0,
+                      "evictions": 0
+                    },
+                    "atMs": 908.1627079999998
+                  },
+                  {
+                    "documentId": 1,
+                    "updateSha256": "82c67495b7dce009a96f032711e2d1534ad624673a8720c84627082430947acf",
+                    "beforeSha256": "3d1e00f3d27d1770a2f757752a6ee09de6caa7a9f8aa9f7620ee2bdc3f736e84",
+                    "mergedSha256": "ef1fc5bcd1237fcda2ce80138a7bd4cfe1ca22c4cd51f7f7bb79ffcb981197df",
+                    "sameDocumentAsFirst": true,
+                    "sameUpdateAsFirst": true,
+                    "sameBeforeAsFirst": false,
+                    "sameInputsAsFirst": false,
+                    "entryBefore": 0,
+                    "hit": false,
+                    "cacheAfter": {
+                      "entries": 1,
+                      "retainedBytes": 5028581,
+                      "hits": 0,
+                      "misses": 2,
+                      "noops": 0,
+                      "bypasses": 0,
+                      "evictions": 1
+                    },
+                    "atMs": 1315.988958
+                  }
+                ],
+                "events": [
+                  {
+                    "documentId": 1,
+                    "kind": "transaction",
+                    "atMs": 914.2895830000002
+                  },
+                  {
+                    "documentId": 1,
+                    "kind": "transaction",
+                    "atMs": 1316.045333
+                  },
+                  {
+                    "documentId": 1,
+                    "kind": "destroy",
+                    "atMs": 1632.9763329999996
+                  }
+                ],
+                "cacheAfterCleanup": {
+                  "entries": 0,
+                  "retainedBytes": 0,
+                  "hits": 0,
+                  "misses": 2,
+                  "noops": 0,
+                  "bypasses": 0,
+                  "evictions": 2
+                }
+              },
+              "after": {
+                "objects": {
+                  "servers": 0,
+                  "documents": 1,
+                  "providers": 0,
+                  "sockets": 0
+                },
+                "heapUsedBytes": 13572464,
+                "rssBytes": 196673536
+              }
+            },
+            {
+              "result": {
+                "scenario": "client-edit",
+                "nodes": 10000,
+                "fixtureSha256": "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+                "correctness": "passed",
+                "failedAttemptApplied": false,
+                "draftPreserved": true,
+                "savedAndConverged": true,
+                "loads": 1,
+                "writerCalls": 2,
+                "checkpointCommits": 1,
+                "ttlMs": 30000,
+                "delayAfterFailureMs": 0.1364579999999478,
+                "attempts": [
+                  {
+                    "documentId": 1,
+                    "updateSha256": "82c67495b7dce009a96f032711e2d1534ad624673a8720c84627082430947acf",
+                    "beforeSha256": "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+                    "mergedSha256": "401fe2d6a26bd04c6e1a1c2c9189e5e5deceb29b10e6dd54975fb5b66bd51edd",
+                    "sameDocumentAsFirst": false,
+                    "sameUpdateAsFirst": false,
+                    "sameBeforeAsFirst": false,
+                    "sameInputsAsFirst": false,
+                    "entryBefore": 0,
+                    "hit": false,
+                    "cacheAfter": {
+                      "entries": 1,
+                      "retainedBytes": 5028550,
+                      "hits": 0,
+                      "misses": 1,
+                      "noops": 0,
+                      "bypasses": 0,
+                      "evictions": 0
+                    },
+                    "atMs": 896.7737909999996
+                  },
+                  {
+                    "documentId": 1,
+                    "updateSha256": "1b41e211d5161831e341e2b07d60fd39d26821afefbdde16ceb3da6775fa0e75",
+                    "beforeSha256": "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+                    "mergedSha256": "98444074798ed53ac5028727c1cd22d81fb591857de1794d7bcf43ffa0589143",
+                    "sameDocumentAsFirst": true,
+                    "sameUpdateAsFirst": false,
+                    "sameBeforeAsFirst": true,
+                    "sameInputsAsFirst": false,
+                    "entryBefore": 1,
+                    "hit": false,
+                    "cacheAfter": {
+                      "entries": 1,
+                      "retainedBytes": 5028571,
+                      "hits": 0,
+                      "misses": 2,
+                      "noops": 0,
+                      "bypasses": 0,
+                      "evictions": 1
+                    },
+                    "atMs": 1221.0270410000003
+                  }
+                ],
+                "events": [
+                  {
+                    "documentId": 1,
+                    "kind": "transaction",
+                    "atMs": 1221.125833
+                  },
+                  {
+                    "documentId": 1,
+                    "kind": "destroy",
+                    "atMs": 1558.8345829999998
+                  }
+                ],
+                "cacheAfterCleanup": {
+                  "entries": 0,
+                  "retainedBytes": 0,
+                  "hits": 0,
+                  "misses": 2,
+                  "noops": 0,
+                  "bypasses": 0,
+                  "evictions": 2
+                }
+              },
+              "after": {
+                "objects": {
+                  "servers": 0,
+                  "documents": 1,
+                  "providers": 0,
+                  "sockets": 0
+                },
+                "heapUsedBytes": 14074056,
+                "rssBytes": 206143488
+              }
+            },
+            {
+              "result": {
+                "scenario": "unloaded",
+                "nodes": 10000,
+                "fixtureSha256": "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+                "correctness": "passed",
+                "failedAttemptApplied": false,
+                "draftPreserved": true,
+                "savedAndConverged": true,
+                "loads": 2,
+                "writerCalls": 2,
+                "checkpointCommits": 1,
+                "ttlMs": 30000,
+                "delayAfterFailureMs": 0.04874999999992724,
+                "attempts": [
+                  {
+                    "documentId": 1,
+                    "updateSha256": "82c67495b7dce009a96f032711e2d1534ad624673a8720c84627082430947acf",
+                    "beforeSha256": "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+                    "mergedSha256": "401fe2d6a26bd04c6e1a1c2c9189e5e5deceb29b10e6dd54975fb5b66bd51edd",
+                    "sameDocumentAsFirst": false,
+                    "sameUpdateAsFirst": false,
+                    "sameBeforeAsFirst": false,
+                    "sameInputsAsFirst": false,
+                    "entryBefore": 0,
+                    "hit": false,
+                    "cacheAfter": {
+                      "entries": 1,
+                      "retainedBytes": 5028550,
+                      "hits": 0,
+                      "misses": 1,
+                      "noops": 0,
+                      "bypasses": 0,
+                      "evictions": 0
+                    },
+                    "atMs": 787.6667499999994
+                  },
+                  {
+                    "documentId": 2,
+                    "updateSha256": "82c67495b7dce009a96f032711e2d1534ad624673a8720c84627082430947acf",
+                    "beforeSha256": "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+                    "mergedSha256": "401fe2d6a26bd04c6e1a1c2c9189e5e5deceb29b10e6dd54975fb5b66bd51edd",
+                    "sameDocumentAsFirst": false,
+                    "sameUpdateAsFirst": true,
+                    "sameBeforeAsFirst": true,
+                    "sameInputsAsFirst": false,
+                    "entryBefore": 0,
+                    "hit": false,
+                    "cacheAfter": {
+                      "entries": 1,
+                      "retainedBytes": 5028550,
+                      "hits": 0,
+                      "misses": 2,
+                      "noops": 0,
+                      "bypasses": 0,
+                      "evictions": 1
+                    },
+                    "atMs": 1320.3568340000002
+                  }
+                ],
+                "events": [
+                  {
+                    "documentId": 1,
+                    "kind": "destroy",
+                    "atMs": 789.0969999999998
+                  },
+                  {
+                    "documentId": 2,
+                    "kind": "transaction",
+                    "atMs": 1321.1462499999998
+                  },
+                  {
+                    "documentId": 2,
+                    "kind": "destroy",
+                    "atMs": 1624.2137089999997
+                  }
+                ],
+                "cacheAfterCleanup": {
+                  "entries": 0,
+                  "retainedBytes": 0,
+                  "hits": 0,
+                  "misses": 2,
+                  "noops": 0,
+                  "bypasses": 0,
+                  "evictions": 2
+                }
+              },
+              "after": {
+                "objects": {
+                  "servers": 0,
+                  "documents": 1,
+                  "providers": 0,
+                  "sockets": 0
+                },
+                "heapUsedBytes": 14027256,
+                "rssBytes": 206192640
+              }
+            },
+            {
+              "result": {
+                "scenario": "expired",
+                "nodes": 10000,
+                "fixtureSha256": "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+                "correctness": "passed",
+                "failedAttemptApplied": false,
+                "draftPreserved": true,
+                "savedAndConverged": true,
+                "loads": 1,
+                "writerCalls": 2,
+                "checkpointCommits": 1,
+                "ttlMs": 100,
+                "delayAfterFailureMs": 131.57270900000003,
+                "attempts": [
+                  {
+                    "documentId": 1,
+                    "updateSha256": "82c67495b7dce009a96f032711e2d1534ad624673a8720c84627082430947acf",
+                    "beforeSha256": "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+                    "mergedSha256": "401fe2d6a26bd04c6e1a1c2c9189e5e5deceb29b10e6dd54975fb5b66bd51edd",
+                    "sameDocumentAsFirst": false,
+                    "sameUpdateAsFirst": false,
+                    "sameBeforeAsFirst": false,
+                    "sameInputsAsFirst": false,
+                    "entryBefore": 0,
+                    "hit": false,
+                    "cacheAfter": {
+                      "entries": 1,
+                      "retainedBytes": 5028550,
+                      "hits": 0,
+                      "misses": 1,
+                      "noops": 0,
+                      "bypasses": 0,
+                      "evictions": 0
+                    },
+                    "atMs": 844.187167
+                  },
+                  {
+                    "documentId": 1,
+                    "updateSha256": "82c67495b7dce009a96f032711e2d1534ad624673a8720c84627082430947acf",
+                    "beforeSha256": "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+                    "mergedSha256": "401fe2d6a26bd04c6e1a1c2c9189e5e5deceb29b10e6dd54975fb5b66bd51edd",
+                    "sameDocumentAsFirst": true,
+                    "sameUpdateAsFirst": true,
+                    "sameBeforeAsFirst": true,
+                    "sameInputsAsFirst": true,
+                    "entryBefore": 0,
+                    "hit": false,
+                    "cacheAfter": {
+                      "entries": 1,
+                      "retainedBytes": 5028550,
+                      "hits": 0,
+                      "misses": 2,
+                      "noops": 0,
+                      "bypasses": 0,
+                      "evictions": 1
+                    },
+                    "atMs": 1322.289084
+                  }
+                ],
+                "events": [
+                  {
+                    "documentId": 1,
+                    "kind": "transaction",
+                    "atMs": 1322.4587090000005
+                  },
+                  {
+                    "documentId": 1,
+                    "kind": "destroy",
+                    "atMs": 1672.5182920000007
+                  }
+                ],
+                "cacheAfterCleanup": {
+                  "entries": 0,
+                  "retainedBytes": 0,
+                  "hits": 0,
+                  "misses": 2,
+                  "noops": 0,
+                  "bypasses": 0,
+                  "evictions": 2
+                }
+              },
+              "after": {
+                "objects": {
+                  "servers": 0,
+                  "documents": 1,
+                  "providers": 0,
+                  "sockets": 0
+                },
+                "heapUsedBytes": 14156584,
+                "rssBytes": 209027072
+              }
+            },
+            {
+              "result": {
+                "scenario": "denied",
+                "nodes": 10000,
+                "fixtureSha256": "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+                "correctness": "passed",
+                "failedAttemptApplied": false,
+                "draftPreserved": true,
+                "savedAndConverged": false,
+                "loads": 1,
+                "writerCalls": 1,
+                "checkpointCommits": 0,
+                "ttlMs": 30000,
+                "delayAfterFailureMs": 1.106541000001016,
+                "attempts": [
+                  {
+                    "documentId": 1,
+                    "updateSha256": "82c67495b7dce009a96f032711e2d1534ad624673a8720c84627082430947acf",
+                    "beforeSha256": "1b48fd5d28a5bffb3cd056edefbf47c931f1b18c9a913eacb167d408ec8e5257",
+                    "mergedSha256": "401fe2d6a26bd04c6e1a1c2c9189e5e5deceb29b10e6dd54975fb5b66bd51edd",
+                    "sameDocumentAsFirst": false,
+                    "sameUpdateAsFirst": false,
+                    "sameBeforeAsFirst": false,
+                    "sameInputsAsFirst": false,
+                    "entryBefore": 0,
+                    "hit": false,
+                    "cacheAfter": {
+                      "entries": 1,
+                      "retainedBytes": 5028550,
+                      "hits": 0,
+                      "misses": 1,
+                      "noops": 0,
+                      "bypasses": 0,
+                      "evictions": 0
+                    },
+                    "atMs": 841.1222500000003
+                  }
+                ],
+                "events": [
+                  {
+                    "documentId": 1,
+                    "kind": "destroy",
+                    "atMs": 883.4513330000009
+                  }
+                ],
+                "cacheAfterCleanup": {
+                  "entries": 0,
+                  "retainedBytes": 0,
+                  "hits": 0,
+                  "misses": 1,
+                  "noops": 0,
+                  "bypasses": 0,
+                  "evictions": 1
+                }
+              },
+              "after": {
+                "objects": {
+                  "servers": 0,
+                  "documents": 1,
+                  "providers": 0,
+                  "sockets": 0
+                },
+                "heapUsedBytes": 14187104,
+                "rssBytes": 209174528
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "finishedAt": "2026-10-13T22:44:23.818Z"
+}
