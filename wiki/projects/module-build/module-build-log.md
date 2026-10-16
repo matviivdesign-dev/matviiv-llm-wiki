@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-10-16
 sources:
+  - raw/projects/penpot-ai/2026-10-16-shader-layers-paste-code-motion.md
   - raw/projects/penpot-ai/2026-10-16-shader-layers-improvements.md
   - raw/projects/penpot-ai/2026-10-16-shader-layers.md
   - raw/articles/2026-10-16-shaders-com.md
@@ -146,6 +147,13 @@ tags: []
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
 
+
+## [2026-10-16] Шейдерні шари: вставка зі shaders.com, код для сайту, рух на полотні
+
+«Роби далі»: `ab1c64b` — ⌘V JSON шарів shaders.com стає шейдерним шаром (чужі адреси рушій не завантажує); Code дає
+React / Vue / Svelte / Solid / JS / JSON генераторами бібліотеки з вимкненою телеметрією і файли для сайту; ефекти рухаються
+на полотні без Play (View ▸ перемикач), де це не спотворює макет. e2e 65/65 двічі, paste-svg / structure / svg-attrs /
+figma-paste; в Arc не перевірено. Джерело — `raw/projects/penpot-ai/2026-10-16-shader-layers-paste-code-motion.md`.
 
 ## [2026-10-16] Шейдерні шари: WebP, вибір із картинками, стос, фото й логотипи, агент; ⌘Z 3D-шарів
 

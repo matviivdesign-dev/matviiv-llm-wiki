@@ -1910,3 +1910,7 @@ waiting); окреме рішення й тема не потрібні.
 `raw/projects/penpot-ai/2026-10-16-shader-layers-improvements.md`: `820e31c`…`17f1ab6` у гілці `feat/shader-layer`. Оновлено журнал, хаб, module-build-next, пастки, відповідь, waiting
 (лишки шейдерів; прибирання ресурсів на сервері). Нової теми чи рішення нема: той самий проект, те саме джерело.
 
+## [2026-10-16] ingest | module.build — шейдерні шари: вставка, код, рух на полотні
+
+`raw/projects/penpot-ai/2026-10-16-shader-layers-paste-code-motion.md`: `ab1c64b`. Оновлено журнал, хаб, module-build-next, waiting (закреслено лишки шейдерів). Нового рішення чи теми нема.
+

@@ -4,6 +4,7 @@ title: "Me"
 created: 2026-07-26
 updated: 2026-10-16
 sources:
+  - raw/projects/penpot-ai/2026-10-16-shader-layers-paste-code-motion.md
   - raw/projects/penpot-ai/2026-10-16-shader-layers-improvements.md
   - raw/projects/penpot-ai/2026-10-16-shader-layers.md
   - raw/articles/2026-10-16-shaders-com.md

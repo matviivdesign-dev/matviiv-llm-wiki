@@ -6,6 +6,7 @@ updated: 2026-10-16
 sources:
   - raw/articles/2026-10-16-shaders-com.md
   - raw/projects/penpot-ai/2026-10-16-shader-layers.md
+  - raw/projects/penpot-ai/2026-10-16-shader-layers-paste-code-motion.md
   - raw/projects/penpot-ai/2026-10-16-shader-layers-improvements.md
 tags: [module-build, shaders, webgpu, effects, research]
 ---
