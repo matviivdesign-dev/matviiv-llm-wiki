@@ -2,12 +2,13 @@
 type: project
 title: "Otie — готовність до релізу 1.0"
 created: 2026-10-16
-updated: 2026-10-16
+updated: 2026-10-17
 status: active
 sources:
   - raw/projects/otie/2026-10-16-release-audit-search-session.md
   - raw/projects/otie/2026-10-16-production-audit.md
   - raw/projects/otie/2026-10-16-evening-bughunt-sandbox-appstore.md
+  - raw/projects/otie/2026-10-17-hunts-2-3-appstore-prep.md
 tags: [release, audit, security, licensing]
 ---
 # Otie — готовність до релізу 1.0
@@ -19,6 +20,9 @@ tags: [release, audit, security, licensing]
 
 ## Зараз (2026-10-16, `4e793f1`, не запушено)
 
+- **Оновлення 2026-10-17 (`24ecd83`):** раунди 2 і 3 полювання на баги — ще ~45 виправлень, разом із
+  відомими, що лишались (великі бібліотеки, аудіопотік, VoiceOver, закріплення моделей, сміттєві підсумки); 554 тести,
+  0 падінь. Лишилось: зсув мікрофона в збереженому m4a (до 2 с); перевірки наживо.
 - **Оновлення 2026-10-16, вечір (`57f8d2a`):** беклог нижче виконано; полювання на баги агентами — 56 виправлень у
   першому раунді (зокрема хмара зупиняється одразу після перемикання на Mac, жодних завантажень без кнопки); пісочниця й
   згода на хмару — [[otie-app-store]]; 467 тестів, 0 падінь.
