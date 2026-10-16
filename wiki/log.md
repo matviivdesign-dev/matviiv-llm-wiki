@@ -1924,3 +1924,8 @@ waiting); окреме рішення й тема не потрібні.
 
 `raw/projects/penpot-ai/2026-10-17-shader-layers-merge.md`: код — `main` = `c520fb5`, робота архітектурного треку перенесена поверх; wiki `main` наздогнав гілки (290 комітів).
 Оновлено waiting (закреслено питання злиття), хаб, module-build-next, журнал, тему [[parallel-claude-sessions]]. me.md — без змін.
+
+## [2026-10-17] ingest | module.build — пробіл після кліку по кнопці
+
+`raw/projects/penpot-ai/2026-10-17-space-pan-after-click.md`: `36f1021` у `fix/space-pan`. Оновлено журнал, waiting (питання злиття). Тема [[old-checks-find-bugs]] уже має приклад
+першого дотику за сьогодні — окремо не доповнював. me.md — без змін.

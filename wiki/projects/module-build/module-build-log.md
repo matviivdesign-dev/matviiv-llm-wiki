@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-10-17
 sources:
+  - raw/projects/penpot-ai/2026-10-17-space-pan-after-click.md
   - raw/projects/penpot-ai/2026-10-17-shader-layers-merge.md
   - raw/projects/penpot-ai/2026-10-17-shader-layers-drag-fixes.md
   - raw/projects/penpot-ai/2026-10-16-shader-layers-paste-code-motion.md
@@ -149,6 +150,13 @@ tags: []
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
 
+
+## [2026-10-17] Пробіл не панорамував після кліку по кнопці
+
+«чому робіл [пробіл] не працює для перетягування» + скріншот із рамкою фокусу на Hand: клікнута кнопка лишала фокус, Chrome
+показував її `:focus-visible` після будь-якої клавіші, і полотно віддавало їй пробіл — відпущений пробіл натискав кнопку (✦ Shader
+ставив ще шар). `36f1021` у гілці `fix/space-pan`, у `main` не злито. e2e 70/70 двічі, клавіатурні e2e зелені.
+Джерело — `raw/projects/penpot-ai/2026-10-17-space-pan-after-click.md`.
 
 ## [2026-10-17] Шейдерні шари злито в main
 
