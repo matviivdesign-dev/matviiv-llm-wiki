@@ -2,8 +2,10 @@
 type: journal
 title: "module.build — журнал"
 created: 2026-10-03
-updated: 2026-10-15
+updated: 2026-10-16
 sources:
+  - raw/projects/penpot-ai/2026-10-16-shader-layers.md
+  - raw/articles/2026-10-16-shaders-com.md
   - raw/projects/penpot-ai/2026-10-15-package25-dashboard-teams-account.md
   - raw/projects/penpot-ai/2026-10-15-package24-history-comments-header.md
   - raw/projects/penpot-ai/2026-10-15-package23-prototype-inspect-viewer.md
@@ -142,6 +144,16 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+
+## [2026-10-16] Шейдерні шари: кнопка Shader, рушій shaders.com, Play і Present
+
+Після розбору shaders.com ([[2026-10-16-shaders-com-for-module-build]]) Богдан попросив кнопку, що створює шейдерну
+область. Гілка `feat/shader-layer` у worktree `~/module.build-next-shader`: `56bbc4b` (кнопка ✦ Shader на Rail,
+шар-прямокутник із картинкою WebGPU-ефекту бібліотеки `shaders` 4.0.4 MIT, секція Shader у Design, модуль Shaders),
+`0a6829d` (Play поверх полотна, живий ефект у Present). Не злито в `main`: там 82 незакомічені файли архітектурного
+треку, 4 перетинаються. Перевірки: e2e shader-layers 26/26, pen3d-layers і pen3d-view, 54 unit-тести, typecheck,
+arch:check без нових винятків — на справжньому GPU; в Arc не перевірено. Джерело — `raw/projects/penpot-ai/2026-10-16-shader-layers.md`.
 
 ## [2026-10-15] Пакет 26a–26g: агент як у старому модулі
 

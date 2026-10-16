@@ -2,8 +2,10 @@
 type: hub
 title: "Чекає на Богдана"
 created: 2026-10-12
-updated: 2026-10-15
+updated: 2026-10-16
 sources:
+  - raw/projects/penpot-ai/2026-10-16-shader-layers.md
+  - raw/articles/2026-10-16-shaders-com.md
   - raw/projects/penpot-ai/2026-10-15-package26-agent.md
   - raw/projects/penpot-ai/2026-10-15-package25-dashboard-teams-account.md
   - raw/projects/penpot-ai/2026-10-15-package12-svg-dashboard-account.md
@@ -49,6 +51,15 @@ ingest: що вирішено — закреслюється з датою й л
 
 ## module.build — новий застосунок (`~/module.build-next`)
 
+- 2026-10-16 — шейдерні шари ([[2026-10-16-shaders-com-for-module-build]], `raw/projects/penpot-ai/2026-10-16-shader-layers.md`):
+  гілка `feat/shader-layer` (`56bbc4b`, `0a6829d`) не злита в `main`, бо в `~/module.build-next` 82 незакомічені
+  файли архітектурного треку, 4 перетинаються (`Canvas.tsx`, `layers3d.ts`, `package-lock.json`,
+  `docs/architecture/generated.md`). Чекати їхнього коміту і тоді зливати — чи інакше?
+- 2026-10-16 — шейдерні шари: подивитись у своєму Arc на http://127.0.0.1:5175 (Vite з worktree; вхід окремо) —
+  кнопка ✦ Shader, секція Shader, Play, Present. Що далі: інструмент для агента, стос ефектів (фільтри, маски, blend),
+  вставка JSON із shaders.com, експорт коду для сайту — що з цього і коли?
+- 2026-10-16 — посилання shaders.com/design-editor/5492a72f…: що саме в цьому проекті подобається? Без входу його не
+  видно; потрібен JSON шарів (Copy в редакторі), посилання на прев'ю або підключене розширення Chrome.
 - 2026-10-15 — пакет 26 ([[module-build-parity]], `raw/projects/penpot-ai/2026-10-15-package26-agent.md`): решту
   (курсори агента й рамкування варіантів; картинки, контури, булеві, SVG і веб-картинки для агента; підказки під тип
   файла й 3D-критик; плаваючий чат), потім 27–28 — вести далі в режимі «бери наступне» (остання сесія тривала ~8

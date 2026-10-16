@@ -2,9 +2,11 @@
 type: project
 title: "module.build"
 created: 2026-10-03
-updated: 2026-10-15
+updated: 2026-10-16
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-10-16-shader-layers.md
+  - raw/articles/2026-10-16-shaders-com.md
   - raw/projects/penpot-ai/2026-10-15-package26-agent.md
   - raw/projects/penpot-ai/2026-10-15-package25-dashboard-teams-account.md
   - raw/projects/penpot-ai/2026-10-15-package24-history-comments-header.md
@@ -230,7 +232,11 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
   [[module-build-setup]]). Рішення про сервер не прийнято — TBD. 2026-10-09 Богдан: «Можеш все фіксанути. І
   підготувати продукт до проду і спільного використання» — де й як саме сервер, ще TBD.
 
-## Зараз (2026-10-15)
+## Зараз (2026-10-16)
+
+2026-10-16: шейдерні шари — кнопка ✦ Shader на Rail, ефекти бібліотеки shaders.com (MIT, WebGPU), Play на полотні й живі в
+Present; гілка `feat/shader-layer` (`56bbc4b`, `0a6829d`), не в `main` (чекає на коміти архітектурного треку) — [[module-build-log]],
+[[2026-10-16-shaders-com-for-module-build]], [[waiting]].
 
 Продуктовий трек: перенос до 100 % ([[2026-10-15-module-build-port-to-100]]) — усі 13 пакетів [[module-build-parity]]
 зроблено (пакет 13 закрито `d726f1f`, 2026-10-15: команди й ролі, запрошення, посилання на перегляд, листи акаунта,
@@ -281,7 +287,8 @@ retry; 356 тестів + 2 PostgreSQL-тести й ізольований brow
 Оцінка продукту (feature completeness, UX, performance, collab, licensing, GTM) — [[2026-10-14-module-build-product-evaluation]] (2026-10-14).
 Остання концепція — [[2026-10-13-website-builder-for-module-build]]: Sitemap, Website й агент як Aura в одній системі (пропозиція, 2026-10-13).
 Дослідження полотна — [[2026-10-14-module-build-photo-performance]]: 10k фото, веб-Figma й доцільність; спершу дослідити, реалізацію не почато.
-Останнє дослідження — [[2026-10-14-module-build-user-capacity]]: ціль 1000 одночасних користувачів потребує визначення профілів і SLO та навантажувального тесту; поточні перевірки до 8 клієнтів її не підтверджують.
+Останнє дослідження — [[2026-10-16-shaders-com-for-module-build]] (2026-10-16): як працює shaders.com і що взяти — шейдерний шар, зроблено того ж дня.
+Дослідження місткості — [[2026-10-14-module-build-user-capacity]]: ціль 1000 одночасних користувачів потребує визначення профілів і SLO та навантажувального тесту; поточні перевірки до 8 клієнтів її не підтверджують.
 Прогрес у відсотках на 2026-10-13 — [[2026-10-13-progress-percent]].
 
 ## Наступний крок (записано 2026-10-13, ніч, після рамки групи й зміни пароля)

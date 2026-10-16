@@ -2,8 +2,10 @@
 type: hub
 title: "Me"
 created: 2026-07-26
-updated: 2026-10-15
+updated: 2026-10-16
 sources:
+  - raw/projects/penpot-ai/2026-10-16-shader-layers.md
+  - raw/articles/2026-10-16-shaders-com.md
   - raw/notes/2026-10-15-codex-work-review.md
   - raw/projects/penpot-ai/2026-10-15-sitemap-notes-spaces-server-fix.md
   - raw/projects/penpot-ai/2026-10-14-intervening-save-implementation.md
@@ -70,7 +72,12 @@ tags: []
 Хаб персональної wiki. Оновлюється після кожного ingest. Що чекає на мої рішення — [[waiting]]; контрольні
 питання до wiki — [[questions]]; збережені відповіді — `answers/`.
 
-## Зараз (2026-10-15)
+## Зараз (2026-10-16)
+
+2026-10-16: попросив розібрати shaders.com «в рамках module build» і того ж дня — вбудувати їхній рушій: у
+[[module-build-next]] є шейдерні шари (кнопка ✦ Shader, Play, живі в Present), гілка не в `main` —
+[[2026-10-16-shaders-com-for-module-build]]. Чужі продукти як мірило для module.build — повторюваний патерн,
+[[outside-product-as-yardstick]].
 
 2026-10-15: архітектурний трек (Codex) на паузі; головна робота — перенести [[module-build-next]] з Penpot до 100 %
 ([[2026-10-15-module-build-port-to-100]]): усі 13 пакетів зроблено (13 закрито `d726f1f`); повторна звірка зі старим модулем знайшла ще ~500 розбіжностей — пакети 14–28 ([[module-build-parity]]), 14–25, більша частина 26 (агент як у старому модулі, 26a–26g — `bc367d5`) і бічний браузер зроблено (2026-10-15); еталон — сам

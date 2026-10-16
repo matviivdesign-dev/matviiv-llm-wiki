@@ -21,6 +21,7 @@ tags: []
 
 Збережені відповіді: огляди, порівняння, синтез. Нова відповідь — нова сторінка з датою.
 
+- [[2026-10-16-shaders-com-for-module-build]] — як працює shaders.com (MIT-рушій WebGPU + редактор) і що взяти: шейдерний шар, зроблено того ж дня
 - [[2026-10-14-module-build-product-evaluation]] — оцінка продукту module.build: feature completeness, UX, performance, collab, licensing, blockers, roadmap
 - [[2026-10-15-codex-work-review]] — що зробив Codex у module.build-next (26 комітів, lint/CI), що це змінює для продукту, ризики
 - [[2026-10-14-module-build-analysis]] — аналіз module.build: два треки, ≈85–90 % до переїзду, блокери не в коді, ризики й 5 кроків
@@ -130,6 +131,7 @@ _Порожньо._
 
 ## Themes
 
+- [[outside-product-as-yardstick]] — чужий продукт як мірило: розбір → «що треба module.build» → рішення частіше зависає у waiting
 - [[parallel-claude-sessions]] — кілька агентів (Claude, Codex) паралельно над module.build в одних каталогах: спільні checkout, правила, плутанина
 - [[as-penpot-in-comment-not-in-code]] — «як у Penpot» у коментарі бувало наближенням; звірка з кодом Penpot знаходить розбіжності
 - [[old-checks-find-bugs]] — перенос старих перевірок модулів щоразу знаходить справжні баги нового застосунку (Sitemap, Pen 3D, дошка)

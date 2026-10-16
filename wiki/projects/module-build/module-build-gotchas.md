@@ -2,9 +2,10 @@
 type: project
 title: "module.build — пастки"
 created: 2026-10-03
-updated: 2026-10-11
+updated: 2026-10-16
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-10-16-shader-layers.md
   - raw/projects/penpot-ai/2026-10-03-build-session.md
   - raw/projects/penpot-ai/2026-10-04-audit-stickies-dashboard-session.md
   - raw/projects/penpot-ai/2026-10-04-load-perf-fonts-wasm-session.md
@@ -857,3 +858,18 @@ tags: []
 минуло; на SVG Option посеред руху рухав і оригінал, і копію. Виправлено в нашій збірці Penpot (`move-duplicate`,
 `duplicate-takes-over` у `transforms.cljs`), тест `alt-duplicate.mjs`: до 0/4 на ривку, після 40/40. Коміти `78c613a` +
 `31458c4`.
+
+## Шейдерні шари й WebGPU (2026-10-16, новий застосунок)
+
+- **WebGPU-canvas читається лише в тому завданні, де намальований кадр.** Після `await` з очікуванням GPU копія
+  (`drawImage`, `getImageData`) порожня. Знімок: `renderFrame({ waitForGpu: false })` і копія одразу.
+- **Рушій shaders сам розтягує canvas на 100 % батьківського блоку й малює лише видимий.** Для знімка — прозорий блок
+  потрібного розміру в межах вікна, під усім; розмір обмежений вікном.
+- **SwiftShader-WebGPU губить пристрій на шейдерах бібліотеки.** Headless-тести шейдерних шарів — лише з
+  `--enable-unsafe-webgpu --use-angle=metal --enable-gpu` (справжній GPU). Без `--enable-unsafe-webgpu` headless
+  Chromium не дає адаптера, а на `data:`-сторінці `navigator.gpu` нема (не безпечний контекст).
+- **⌘Z повертає старий `meta` разом зі старим хешем картинки, а саму картинку (записану поза undo) — ні.** Хеш
+  рахувати лише поруч зі своїм asset (`meta.shader.picture`). У 3D-шарів (`meta.scene3d.hash`) та сама схема —
+  імовірно та сама вада (неперевірено).
+- **Worktree-фронтенд проти живого сервера:** сервер довіряє лише Origin :5173, тож Vite на іншому порту підміняє
+  Origin у проксі (локальний конфіг, не в git) — `raw/projects/penpot-ai/2026-10-16-shader-layers.md`.
