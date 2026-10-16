@@ -2,7 +2,7 @@
 type: hub
 title: "Index"
 created: 2026-07-26
-updated: 2026-10-14
+updated: 2026-10-17
 sources: []
 tags: []
 ---
@@ -96,6 +96,7 @@ _Порожньо._
 - [[module-build-open-issues]] — старий застосунок: ризики, знайдене аудитами й не виправлене, обмеження, ідеї
 - [[module-build-architecture]] — старий застосунок: nginx-інжект, SES-пісочниця, міст Claude Code, розкладка, WebGL-хук, модулі
 - [[module-build-architecture-audit]] — аудит 2026-10-09: 11 головних ризиків, проблеми по шарах, що виправлено
+- [[module-build-next-audit]] — аудит Ponytail `~/module.build-next` 2026-10-17: 40 знахідок (безпека, втрата роботи, швидкість), перевірки, межі
 - [[module-build-features]] — старий застосунок: повний перелік функцій чату й переробленого інтерфейсу
 - [[module-build-setup]] — Docker/Colima, compose, nginx, launchd, команди; оцінка сервера й вартість утримання (2026-10-07)
 - [[module-build-testing]] — headless-тести на `lib.mjs`, прогін на WebGL, черга тестів, що реально перевірено

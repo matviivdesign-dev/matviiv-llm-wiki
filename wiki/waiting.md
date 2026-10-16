@@ -7,6 +7,7 @@ sources:
   - raw/projects/penpot-ai/2026-10-17-remaining-scope-audit.md
   - raw/notes/2026-10-17-module-build-architecture-continuation.md
   - raw/notes/2026-10-17-module-build-release-security-shutdown.md
+  - raw/projects/penpot-ai/2026-10-17-module-build-next-audit.md
   - raw/projects/penpot-ai/2026-10-15-package26-agent.md
   - raw/projects/penpot-ai/2026-10-15-package25-dashboard-teams-account.md
   - raw/projects/penpot-ai/2026-10-15-package12-svg-dashboard-account.md
@@ -52,6 +53,11 @@ ingest: що вирішено — закреслюється з датою й л
 
 ## module.build — новий застосунок (`~/module.build-next`)
 
+- 2026-10-17 — аудит [[module-build-next-audit]] (40 знахідок, `raw/projects/penpot-ai/2026-10-17-module-build-next-audit.md`):
+  (1) що виправляти й на якому треку — продуктова сесія чи архітектурний трек; аудит пропонував передати звіт сесії
+  архітектури, 38 і 39 стосуються її змін у дереві; (2) коли сервер вийде в інтернет — до того закрити 1, 22, 2, 3
+  (вердикт аудиту); (3) 30 — чи потрібна агенту окрема історія undo: `AgentTab.tsx:6` хоче кроки Claude в undo;
+  (4) 19 — спайки видалити чи лишити як запис (`docs/decisions.md` каже лишити).
 - 2026-10-17 — пакет 28, перенос даних старого модуля ([[module-build-remaining-scope]], інвентар — розділ «Package 28»
   `raw/projects/penpot-ai/2026-10-17-remaining-scope-audit.md`; розгортає питання (6) від 2026-10-15 нижче). 28a–28f
   робляться без рішень. Рішення: (1) переносити дані взагалі — пропозиція: так, усе, що у файлах, і скриптом решту;

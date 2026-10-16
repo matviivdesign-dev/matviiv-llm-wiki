@@ -2,8 +2,9 @@
 type: journal
 title: "module.build — журнал"
 created: 2026-10-03
-updated: 2026-10-15
+updated: 2026-10-17
 sources:
+  - raw/projects/penpot-ai/2026-10-17-module-build-next-audit.md
   - raw/projects/penpot-ai/2026-10-15-package25-dashboard-teams-account.md
   - raw/projects/penpot-ai/2026-10-15-package24-history-comments-header.md
   - raw/projects/penpot-ai/2026-10-15-package23-prototype-inspect-viewer.md
@@ -142,6 +143,13 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-17] Аудит Ponytail усього репо (два проходи)
+
+Сесія Claude `a1b2d107`, HEAD `c520fb5` + незакомічені зміни інших сесій; код не змінювався. 40 знахідок і 38 дрібніших
+— [[module-build-next-audit]], джерело `raw/projects/penpot-ai/2026-10-17-module-build-next-audit.md`. Перевірки:
+typecheck зелений, тести 727/729 → 729/729, причину flake `CHURN-AC4` знайдено (знахідка 38). Посеред аудиту
+архітектурний трек правив `ci.yml`, lint і config; п'ять агентів другого проходу раз упали на оплаті API й перезапущені.
 
 ## [2026-10-15] Пакет 26a–26g: агент як у старому модулі
 

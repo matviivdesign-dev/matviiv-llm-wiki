@@ -1924,3 +1924,8 @@ Capture та evidence: `raw/notes/2026-10-17-module-build-architecture-continuat
 відкритих пунктів звірки 2026-10-15 зроблено 350, лишилось 226; інвентар даних старого модуля для пакета 28. Нові сторінки
 [[module-build-remaining-scope]] (чек-лист за пакетами 26–29, план 28a–28h) і [[module-build-handoff]] (як іншій сесії
 продовжити). Оновлено хаб, parity, оцінку, me; у waiting — 11 рішень пакета 28. Рішення на кілька проєктів і нової теми нема.
+
+## [2026-10-17] ingest | module.build-next: аудит Ponytail усього репо
+
+Джерело `raw/projects/penpot-ai/2026-10-17-module-build-next-audit.md` (обидва звіти й дев'ять звітів агентів дослівно), сторінка [[module-build-next-audit]] (40 знахідок таблицею, перевірки, сумніви).
+Оновлено [[module-build]], [[module-build-log]], [[parallel-claude-sessions]], [[me]], [[waiting]] (4 питання), [[index]]. Нового рішення нема: аудит нічого не вирішує, лише пропонує.

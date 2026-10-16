@@ -8,6 +8,7 @@ sources:
   - raw/projects/penpot-ai/2026-10-17-remaining-scope-audit.md
   - raw/notes/2026-10-17-module-build-architecture-continuation.md
   - raw/notes/2026-10-17-module-build-release-security-shutdown.md
+  - raw/projects/penpot-ai/2026-10-17-module-build-next-audit.md
   - raw/projects/penpot-ai/2026-10-15-package26-agent.md
   - raw/projects/penpot-ai/2026-10-15-package25-dashboard-teams-account.md
   - raw/projects/penpot-ai/2026-10-15-package24-history-comments-header.md
@@ -239,6 +240,9 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
 745 тестів, clean-container UI пройшли. [[module-build-executable-architecture]] містить актуальні докази
 та межі; push/deploy і повна production-готовність не підтверджені. Продуктовий стан нижче — зріз 15.10.
 
+Аудит Ponytail усього репо (2026-10-17, `c520fb5` + робоче дерево) — [[module-build-next-audit]]: 40 знахідок,
+перед виходом в інтернет закрити 1, 22, 2, 3. На ~02:50 1, 21, 22, 23 не виправлені; 2 — частково (MB-CONFIG-001).
+
 Продуктовий трек: перенос до 100 % ([[2026-10-15-module-build-port-to-100]]) — усі 13 пакетів [[module-build-parity]]
 зроблено (пакет 13 закрито `d726f1f`, 2026-10-15: команди й ролі, запрошення, посилання на перегляд, листи акаунта,
 зміна пошти, видалення акаунта, запит доступу). Повторна звірка зі старим модулем (2026-10-15, `d726f1f`) знайшла
@@ -340,6 +344,7 @@ Offline conflict policy й NFR — [[waiting]];
 
 - [[module-build-remaining-scope]] — що лишилось до 1 в 1 (2026-10-17): 226 пунктів по пакетах 26–29, план імпорту 28a–28h
 - [[module-build-handoff]] — як іншій сесії продовжити перенос: де що, чужі зміни в дереві, тести, коміт без чужого, запис у wiki
+- [[module-build-next-audit]] — аудит усього `~/module.build-next` (2026-10-17): 40 знахідок за рівнями, перевірки, що не читали
 - [[module-build-executable-architecture]] — план, критерії готовності й результати перевірюваної архітектури нового застосунку
 - [[module-build-durable-save]] — наступний зріз: підтверджений запис, помилки БД, retry без повторного restore
 - [[module-build-schema-separation]] — модель без залежності від рендерера: контракт, перевірки й стан
