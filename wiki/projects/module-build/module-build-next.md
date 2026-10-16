@@ -2,9 +2,10 @@
 type: project
 title: "module.build-next — новий застосунок: що є на 2026-10-11"
 created: 2026-10-11
-updated: 2026-10-16
+updated: 2026-10-17
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-10-17-shader-layers-drag-fixes.md
   - raw/projects/penpot-ai/2026-10-16-shader-layers-paste-code-motion.md
   - raw/projects/penpot-ai/2026-10-16-shader-layers-improvements.md
   - raw/projects/penpot-ai/2026-10-16-shader-layers.md
@@ -582,6 +583,8 @@ delete, абзац, рух каретки, виділення вказівник
   (`shaderPresets.ts`), стос ефектів, своя картинка як шар і форма з шару сторінки (`shaderShapes.ts`, `sdfField.ts`), інструмент
   агента `shaders` (`shaderAgent.ts`); `ab1c64b`: вставка JSON зі shaders.com, Code для сайту (`ShaderCode.tsx`), рух на полотні
   (`ShaderCanvasLive.tsx`, View ▸ перемикач); 3D-шари: ⌘Z тепер перемальовує — `raw/projects/penpot-ai/2026-10-16-shader-layers-improvements.md`.
+  2026-10-17 `c520fb5`: рух на полотні ховається на час перетягування і не ховається від змін документа (проп видно одразу),
+  повторний клік кнопки — крок убік — `raw/projects/penpot-ai/2026-10-17-shader-layers-drag-fixes.md`.
 - Slides (2026-10-13, ніч; коміт `282f16d`; етап 4, пункт 7): вкладка Presentation лівої панелі — дошки верхнього рівня
   як слайди в порядку читання (`slidesOf`, спільна з Present), картинки з рушія (`renderShapePixels`, по три, спершу
   видимі) в IndexedDB `mb-slides` з відбитком піддерева дошки, тож після перезавантаження вони одразу є і

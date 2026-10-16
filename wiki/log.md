@@ -1914,3 +1914,8 @@ waiting); окреме рішення й тема не потрібні.
 
 `raw/projects/penpot-ai/2026-10-16-shader-layers-paste-code-motion.md`: `ab1c64b`. Оновлено журнал, хаб, module-build-next, waiting (закреслено лишки шейдерів). Нового рішення чи теми нема.
 
+
+## [2026-10-17] ingest | module.build — шейдерні шари: баги першого користування
+
+`raw/projects/penpot-ai/2026-10-17-shader-layers-drag-fixes.md`: `c520fb5`. Оновлено журнал, хаб, module-build-next, waiting (нове питання: що ще забаговано), тему
+[[old-checks-find-bugs]] (приклад: зелені e2e не ходили посеред жесту). me.md перечитано — без змін (робочий баг-фікс).
