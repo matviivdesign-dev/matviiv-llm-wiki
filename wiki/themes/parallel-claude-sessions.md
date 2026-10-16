@@ -2,8 +2,9 @@
 type: theme
 title: Кілька агентів (сесії Claude і Codex) паралельно над одним проектом
 created: 2026-10-13
-updated: 2026-10-15
+updated: 2026-10-17
 sources:
+  - raw/projects/penpot-ai/2026-10-17-shader-layers-merge.md
   - raw/projects/penpot-ai/2026-10-09-penpot-2.18.3-upgrade.md
   - raw/projects/penpot-ai/2026-10-09-architecture-fixes-session.md
   - raw/projects/penpot-ai/2026-10-11-option-drag-duplicate.md
@@ -29,6 +30,10 @@ tags: [module-build, workflow]
   незакомічених змін (правило в `CLAUDE.md` wiki і в пам'яті Claude).
 
 ## Приклади з джерел
+
+- 2026-10-17 — злиття шейдерних шарів у `main` під незакоміченою роботою Codex (82 рядки `git status`, 4 файли
+  перетинались): чекати їхнього коміту не стали — резервна копія, пробне накладання, stash → fast-forward → pop, конфлікт
+  лише в згенерованому файлі; їхні правки звірено до рядка (`raw/projects/penpot-ai/2026-10-17-shader-layers-merge.md`).
 
 - 2026-10-09 — Богдан: «Подивись який аудит паралельна сесія робила? Вона пропонувала покращення до того що є»
   (`raw/projects/penpot-ai/2026-10-09-penpot-2.18.3-upgrade.md`).

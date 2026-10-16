@@ -5,6 +5,7 @@ created: 2026-10-11
 updated: 2026-10-17
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-10-17-shader-layers-merge.md
   - raw/projects/penpot-ai/2026-10-17-shader-layers-drag-fixes.md
   - raw/projects/penpot-ai/2026-10-16-shader-layers-paste-code-motion.md
   - raw/projects/penpot-ai/2026-10-16-shader-layers-improvements.md
@@ -575,7 +576,7 @@ delete, абзац, рух каретки, виділення вказівник
   capture); форма, надіслана в рушій під модифікатором, лишає стару картинку (`suspend` / `resume` навколо flush
   канвасу; канвас не шле форму за зміною лише `meta`); чорна смуга на знімках — композитинг headless Chromium, пікселі
   рушія правильні. Відкладено: живі 3D-шари у сцені, прекомпозиція. Не перевірено на машині Богдана.
-- Шейдерні шари (2026-10-16; гілка `feat/shader-layer`, `56bbc4b`, `0a6829d`; не в `main`): кнопка ✦ Shader на Rail
+- Шейдерні шари (2026-10-16; гілка `feat/shader-layer`, `56bbc4b`…`c520fb5`; у `main` з 2026-10-17, fast-forward — `raw/projects/penpot-ai/2026-10-17-shader-layers-merge.md`): кнопка ✦ Shader на Rail
   кладе шар із картинкою WebGPU-ефекту бібліотеки `shaders` (MIT, рушій shaders.com) — `shaderLayers.ts`,
   `shaderModel.ts`, `ShaderSection.tsx`, `ShaderLive.tsx`, `ShaderPlay.tsx`; секція Shader, Play на полотні, живі в
   Present (`Live3dLayers` планує і їх); модуль Shaders. Подробиці — `raw/projects/penpot-ai/2026-10-16-shader-layers.md`.

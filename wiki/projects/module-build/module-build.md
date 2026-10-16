@@ -5,6 +5,7 @@ created: 2026-10-03
 updated: 2026-10-17
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-10-17-shader-layers-merge.md
   - raw/projects/penpot-ai/2026-10-17-shader-layers-drag-fixes.md
   - raw/projects/penpot-ai/2026-10-16-shader-layers-paste-code-motion.md
   - raw/projects/penpot-ai/2026-10-16-shader-layers-improvements.md
@@ -239,7 +240,7 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
 
 2026-10-16: шейдерні шари — кнопка ✦ Shader на Rail, ефекти бібліотеки shaders.com (MIT, WebGPU), Play на полотні й живі в
 Present, вибір із мініатюрами й 13 пресетів, стос ефектів, своя картинка й форма з логотипа, інструмент агента, вставка зі shaders.com, код для сайту, рух на полотні;
-3D-шари: ⌘Z виправлено (`17f1ab6`); 2026-10-17 виправлено баги, які Богдан знайшов при першому дотику (перетягування, повзунок; `c520fb5`); гілка `feat/shader-layer` (`56bbc4b`…`c520fb5`), не в `main` (чекає на коміти архітектурного треку) — [[module-build-log]],
+3D-шари: ⌘Z виправлено (`17f1ab6`); 2026-10-17 виправлено баги, які Богдан знайшов при першому дотику (перетягування, повзунок; `c520fb5`); гілка `feat/shader-layer` (`56bbc4b`…`c520fb5`) злита в `main` 2026-10-17 (fast-forward, незакомічена робота архітектурного треку перенесена поверх) — [[module-build-log]],
 [[2026-10-16-shaders-com-for-module-build]], [[waiting]].
 
 Продуктовий трек: перенос до 100 % ([[2026-10-15-module-build-port-to-100]]) — усі 13 пакетів [[module-build-parity]]

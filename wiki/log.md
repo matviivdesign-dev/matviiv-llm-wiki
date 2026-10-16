@@ -1919,3 +1919,8 @@ waiting); окреме рішення й тема не потрібні.
 
 `raw/projects/penpot-ai/2026-10-17-shader-layers-drag-fixes.md`: `c520fb5`. Оновлено журнал, хаб, module-build-next, waiting (нове питання: що ще забаговано), тему
 [[old-checks-find-bugs]] (приклад: зелені e2e не ходили посеред жесту). me.md перечитано — без змін (робочий баг-фікс).
+
+## [2026-10-17] ingest | module.build — шейдерні шари злито в main
+
+`raw/projects/penpot-ai/2026-10-17-shader-layers-merge.md`: код — `main` = `c520fb5`, робота архітектурного треку перенесена поверх; wiki `main` наздогнав гілки (290 комітів).
+Оновлено waiting (закреслено питання злиття), хаб, module-build-next, журнал, тему [[parallel-claude-sessions]]. me.md — без змін.

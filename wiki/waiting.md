@@ -4,6 +4,7 @@ title: "Чекає на Богдана"
 created: 2026-10-12
 updated: 2026-10-17
 sources:
+  - raw/projects/penpot-ai/2026-10-17-shader-layers-merge.md
   - raw/projects/penpot-ai/2026-10-17-shader-layers-drag-fixes.md
   - raw/projects/penpot-ai/2026-10-16-shader-layers-paste-code-motion.md
   - raw/projects/penpot-ai/2026-10-16-shader-layers-improvements.md
@@ -54,10 +55,12 @@ ingest: що вирішено — закреслюється з датою й л
 
 ## module.build — новий застосунок (`~/module.build-next`)
 
-- 2026-10-16 — шейдерні шари ([[2026-10-16-shaders-com-for-module-build]], `raw/projects/penpot-ai/2026-10-16-shader-layers.md`):
+- ~~2026-10-16 — шейдерні шари ([[2026-10-16-shaders-com-for-module-build]], `raw/projects/penpot-ai/2026-10-16-shader-layers.md`):
   гілка `feat/shader-layer` (`56bbc4b`, `0a6829d`) не злита в `main`, бо в `~/module.build-next` 82 незакомічені
   файли архітектурного треку, 4 перетинаються (`Canvas.tsx`, `layers3d.ts`, `package-lock.json`,
-  `docs/architecture/generated.md`). Чекати їхнього коміту і тоді зливати — чи інакше?
+  `docs/architecture/generated.md`). Чекати їхнього коміту і тоді зливати — чи інакше?~~ — 2026-10-17 «можеш це все
+  злити?»: `main` = `c520fb5` (fast-forward), незакомічена робота архітектурного треку перенесена поверх без втрат
+  (резервна копія `refs/backup/arch-wip-2026-10-17`) — `raw/projects/penpot-ai/2026-10-17-shader-layers-merge.md`.
 - 2026-10-16 — шейдерні шари: подивитись у своєму Arc на http://127.0.0.1:5175 (Vite з worktree; вхід окремо) —
   кнопка ✦ Shader, секція Shader, Play, Present. ~~Що далі: інструмент для агента, стос ефектів (фільтри, маски, blend)~~ —
   зроблено 2026-10-16 на «Роби» (`003a5fc`, `56fd383`, разом із вибором із мініатюрами, пресетами, фото й логотипами).

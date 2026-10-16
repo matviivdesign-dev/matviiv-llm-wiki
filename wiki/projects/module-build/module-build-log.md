@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-10-17
 sources:
+  - raw/projects/penpot-ai/2026-10-17-shader-layers-merge.md
   - raw/projects/penpot-ai/2026-10-17-shader-layers-drag-fixes.md
   - raw/projects/penpot-ai/2026-10-16-shader-layers-paste-code-motion.md
   - raw/projects/penpot-ai/2026-10-16-shader-layers-improvements.md
@@ -148,6 +149,13 @@ tags: []
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
 
+
+## [2026-10-17] Шейдерні шари злито в main
+
+«можеш це все злити?»: `main` module.build-next fast-forward до `c520fb5`. Незакомічену роботу архітектурного треку (82 рядки
+`git status`, без руху з 2026-10-15) перенесено поверх: резервна копія, пробне накладання, stash → ff → pop; конфлікт лише в
+`generated.md` (перегенеровано). typecheck, arch:check, vitest 65, e2e шейдерів на :5173 — 68/68. Wiki `main` (останнє злиття
+2026-10-04) наздогнав `ingest/shaders-com` — 290 комітів. Без push. Джерело — `raw/projects/penpot-ai/2026-10-17-shader-layers-merge.md`.
 
 ## [2026-10-17] Шейдерні шари: баги першого користування
 
