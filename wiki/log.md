@@ -2009,3 +2009,9 @@ Frontmatter/new links/sources/raw immutability/append-only log/whitespace пер
 `f42848b`: runbook і synthetic 0001/0002 rollback/retry; 775 основних + 11 migration/inventory PG, lint/type/arch/docs PASS. Джерела: `raw/notes/2026-10-17-module-build-adoption-preparation-plan.md`, `raw/notes/2026-10-17-module-build-adoption-preparation-result.md`.
 Оновлено architecture/hub/project log/me/waiting/index; на реальних даних нічого не запускали, runtime незмінний. Окремий дозвіл на disposable restore/adoption очікується; owners/rollout не погоджені. Без push/deploy; нової міжпроєктної decision/theme немає.
 Frontmatter/new links/sources/raw immutability/append-only log/whitespace перевірено; qmd refresh пропущено через сторонні git-pull commands, індекс може відставати.
+
+## [2026-10-17] ingest | module.build — approved real-copy adoption rehearsal
+
+Дозвіл/докази: `raw/notes/2026-10-17-module-build-adoption-rehearsal-approval.md`, `raw/notes/2026-10-17-module-build-adoption-rehearsal-result.md`. На `f42848b` новий restore пройшов stamp rollback/adoption/0001–0002/repeat checks; старі 26 таблиць/202 колонки збережено, grants порожні.
+Оновлено architecture/hub/project log/me/waiting/index; дозвіл на rehearsal закрито. Original DB не підключали, retained bytes незмінні, temporary DB прибрано. Owners/rollout відкриті; runtime і app suites незмінні, без push/deploy, нової міжпроєктної decision/theme немає.
+Початковий one-off comparison failure збережено; frontmatter/new links/sources/raw immutability/append-only log/whitespace перевірено. qmd refresh пропущено через сторонні git-pull commands, індекс може відставати.

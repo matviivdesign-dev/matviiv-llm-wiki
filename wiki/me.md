@@ -4,6 +4,7 @@ title: "Me"
 created: 2026-07-26
 updated: 2026-10-17
 sources:
+  - raw/notes/2026-10-17-module-build-adoption-rehearsal-result.md
   - raw/notes/2026-10-17-module-build-adoption-preparation-result.md
   - raw/notes/2026-10-17-module-build-shader-media-implementation.md
   - raw/notes/2026-10-17-module-build-schema-provenance-result.md
@@ -90,13 +91,13 @@ tags: []
 
 ## Зараз (2026-10-17)
 
-17.10, `f42848b`: підготовлено контрольовану migration/adoption rehearsal; synthetic rollback/retry
-перевірено, 775 основних + 11 migration/inventory PG PASS. Реальні дані не мігрували;
-дозвіл на репетицію лише на новому restore — [[waiting]], деталі — [[module-build-executable-architecture]].
+17.10, на `f42848b`: дозволену migration/adoption rehearsal на новому restore реальної копії завершено.
+26 старих таблиць / 202 колонки збережено; stamp rollback і repeat apply пройшли, нові grants відсутні.
+Оригінал/retained capture незмінні. Owners 42 ресурсів і rollout gates — [[waiting]], докази — [[module-build-executable-architecture]].
 
 17.10, `f8662a6`: shader extraction виправлено; preview не відкриває старі кадри.
 775 основних + 71 PostgreSQL тест пройшли; scan копії підтвердив 42 assets для ownership review,
-31 orphan file і 4 580 rows без відомих зв'язків. Оригінал/права незмінні; далі owners review та approved adoption rehearsal:
+31 orphan file і 4 580 rows без відомих зв'язків. Оригінал/права незмінні; adoption rehearsal завершена вище, owners review залишається:
 [[waiting]], [[module-build-executable-architecture]].
 
 17.10, `191d749` локально: погоджено приватність картинок документа й custom fonts; реалізовано ownership + fresh access,

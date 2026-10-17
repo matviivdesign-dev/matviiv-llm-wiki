@@ -5,6 +5,8 @@ created: 2026-10-13
 updated: 2026-10-17
 status: active
 sources:
+  - raw/notes/2026-10-17-module-build-adoption-rehearsal-result.md
+  - raw/notes/2026-10-17-module-build-adoption-rehearsal-approval.md
   - raw/notes/2026-10-17-module-build-adoption-preparation-result.md
   - raw/notes/2026-10-17-module-build-adoption-preparation-plan.md
   - raw/notes/2026-10-17-module-build-shader-media-implementation.md
@@ -132,13 +134,22 @@ tags: [architecture, testing]
 
 ### Приватні картинки й custom fonts — 2026-10-17
 
+**Approved real-copy rehearsal завершено 17.10 на `f42848b`:** на новому disposable restore прийнято
+0000 і застосовано 0001/0002. Stamp rollback, exact journal, repeat check/apply та catalog comparison
+з fresh install пройшли. Старі дані **26 таблиць / 202 колонок** незмінні; нові ownership/job tables порожні.
+SELECT-only inventory: 3 tracked / 0 pending; **42 needs-review / 4 580 unreferenced / 31 orphan files**
+залишилися, права не призначали. Dump/assets незмінні, тимчасові DB прибрано; оригінал не підключали.
+Перша діагностична спроба зупинилася до stamp через Result/Array comparison; виправлено лише one-off скрипт.
+Докази: `raw/notes/2026-10-17-module-build-adoption-rehearsal-result.md`. Це не rollout або app compatibility;
+далі незалежне підтвердження owners і окремі backup/cache/deployment gates — [[waiting]].
+
 **Підготовка adoption, 17.10, `f42848b` локально:** runbook відокремлює дозвіл на journal stamp від
 ordinary migrations і реального rollout. Нові synthetic PG тести підтвердили відмову exact untracked
 baseline та спільний rollback реальних 0001/0002 після збою в 0002; explicit retry зберіг старі поля
 всіх 26 таблиць, нові ownership/job tables порожні. **775 основних + 11 migration/inventory PG**,
-lint/type/arch/docs PASS. Runtime не змінено; реальну копію не мігрували, stamp ще не тестували.
+lint/type/arch/docs PASS. На момент підготовки runtime не змінено, реальну копію не мігрували, stamp ще не тестували.
 Докази/початкові помилки fixture: `raw/notes/2026-10-17-module-build-adoption-preparation-result.md`.
-Подальша репетиція на новому restore потребує окремого дозволу — [[waiting]].
+Дозвіл і виконану пізніше репетицію зафіксовано вище; дозволу на оригінальний rollout немає — [[waiting]].
 
 **Shader references виправлено 17.10, `f8662a6` локально:** current/recent pictures тепер враховуються
 у документах і retained History. Move переносить лише source-owned ресурси; metadata не розширює preview.
@@ -146,7 +157,7 @@ lint/type/arch/docs PASS. Runtime не змінено; реальну копію
 3 persistence PG**, lint/type/arch/docs — PASS. Повторний SELECT-only scan збереженої копії підтвердив
 саме 15 додаткових assets: **42 needs-review / 4 580 unreferenced**, 96 refs; дані/bytes незмінні.
 Оригінал не підключали, реальні grants/journal не писали. Browser shader Undo/export parity не перевірено.
-Далі — reviewed adoption rehearsal на копії та незалежний ownership review; [[waiting]].
+Заплановану adoption rehearsal виконано пізніше (вище); незалежний ownership review залишається — [[waiting]].
 Докази: `raw/notes/2026-10-17-module-build-shader-media-implementation.md`.
 
 **Наступна перевірка 17.10, лише збережена копія:** inspected schema збігається з frozen `0000`:
@@ -158,7 +169,7 @@ lint/type/arch/docs PASS. Runtime не змінено; реальну копію
 Приватний worksheet збережено: 0 approved owners. Незалежного provenance у DB/assets capture немає;
 зовнішні archives/logs/live Penpot не перевіряли. План і докази: `raw/notes/2026-10-17-module-build-schema-provenance-result.md`.
 Запланований тоді tests-first облік shader current/recent/history завершено у `f8662a6` вище.
-Перевірка owners і погоджена baseline adoption/0001–0002 репетиція на копії залишаються; [[waiting]].
+Заплановану baseline adoption/0001–0002 репетицію завершено пізніше (вище); перевірка owners залишається — [[waiting]].
 
 **Оновлено пізніше 17.10:** після дозволу Богдана зроблено й перевірено окрему копію локальних DB + assets.
 26 таблиць збігаються за кількістю/відбитками рядків; 4 691 файл (222 МБ) — за SHA-256.

@@ -4,6 +4,8 @@ title: "Чекає на Богдана"
 created: 2026-10-12
 updated: 2026-10-17
 sources:
+  - raw/notes/2026-10-17-module-build-adoption-rehearsal-result.md
+  - raw/notes/2026-10-17-module-build-adoption-rehearsal-approval.md
   - raw/notes/2026-10-17-module-build-adoption-preparation-result.md
   - raw/notes/2026-10-17-module-build-shader-media-implementation.md
   - raw/notes/2026-10-17-module-build-schema-provenance-result.md
@@ -66,17 +68,18 @@ ingest: що вирішено — закреслюється з датою й л
 
 ## module.build — новий застосунок (`~/module.build-next`)
 
-- 2026-10-17 — **погодити репетицію journal adoption + 0001/0002 лише на новому disposable restore
-  збереженого `local-media-copy-Ge2G92`?** Runbook і synthetic rollback/retry готові (`f42848b`).
-  Не оригінальна DB; без grants, зміни retained capture, запуску app з реальними акаунтами чи deploy.
-  Реальний journal stamp ще не виконували. Джерело: `raw/notes/2026-10-17-module-build-adoption-preparation-result.md`;
-  [[module-build-executable-architecture]]. Owners 42 ресурсів потребують окремого підтвердження.
+- 2026-10-17 — ~~погодити journal adoption + 0001/0002 лише на новому disposable restore?~~
+  **Вирішено й виконано 17.10:** «давай»; stamp/upgrade/repeat checks пройшли на копії `local-media-copy-Ge2G92`.
+  26 старих таблиць / 202 колонки незмінні; grants порожні, оригінал не підключали, temporary DB прибрано.
+  Дозвіл: `raw/notes/2026-10-17-module-build-adoption-rehearsal-approval.md`; докази:
+  `raw/notes/2026-10-17-module-build-adoption-rehearsal-result.md`, [[module-build-executable-architecture]].
+  Owners 42 ресурсів, оригінальний rollout/cache cutover/deploy потребують окремого погодження.
 - 2026-10-17 — legacy media rollout: ~~дозвіл на окрему копію локальної бази та assets для scan~~.
   **Вирішено пізніше 17.10:** «давай»; копію створено/відновлено, SELECT-only scan виконано без міграції оригіналу.
   Пізніша перевірка копії: baseline catalog збігається, а review уточнено до **42 assets / 6 файлів**
   (ще 15 — shader recent pictures); **4 580** rows без відомих зв'язків. Потрібні незалежні import/upload
   докази або явне asset-by-asset рішення власника; у наявному capture їх немає, 0 grants approved.
-  31 orphan file не видаляти. План reviewed mapping/baseline adoption rehearsal підготовлено, не виконано.
+  31 orphan file не видаляти. Baseline adoption rehearsal виконано пізніше 17.10 (вище); reviewed mapping ще не погоджено.
   Джерело уточнення: `raw/notes/2026-10-17-module-build-schema-provenance-result.md`.
   Технічний пропуск shader refs закрито `f8662a6`: повторний scan підтвердив ті самі 42 кандидати,
   але не їхніх owners; `raw/notes/2026-10-17-module-build-shader-media-implementation.md`.

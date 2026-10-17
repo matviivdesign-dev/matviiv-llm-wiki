@@ -5,6 +5,7 @@ created: 2026-10-03
 updated: 2026-10-17
 status: active
 sources:
+  - raw/notes/2026-10-17-module-build-adoption-rehearsal-result.md
   - raw/notes/2026-10-17-module-build-adoption-preparation-result.md
   - raw/notes/2026-10-17-module-build-shader-media-implementation.md
   - raw/notes/2026-10-17-module-build-schema-provenance-result.md
@@ -250,13 +251,14 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
 
 ## Зараз (2026-10-17)
 
-17.10, `f42848b`: підготовлено migration/adoption runbook і перевірено rollback/retry 0001/0002
-на штучних даних; 775 основних + 11 migration/inventory PG PASS. Реальна копія ще не мігрована;
-дозвіл на окрему репетицію — [[waiting]], докази — [[module-build-executable-architecture]].
+17.10, на `f42848b`: після дозволу виконано adoption + 0001/0002 на новому restore реальної копії.
+26 старих таблиць / 202 колонки збережено; stamp rollback і повторний запуск пройшли, нові grants відсутні.
+Оригінал/retained capture незмінні, тимчасові DB прибрано. Далі owners review і rollout gates:
+[[waiting]], [[module-build-executable-architecture]].
 
 17.10, `f8662a6`: виправлено пропуск shader current/recent pictures без розширення guest preview.
 775 основних + 71 PostgreSQL тест пройшли; scan копії підтвердив 42 assets для review, 4 580 без відомих
-зв'язків, 31 файл без DB row. Baseline збігається, journal/owners ще не погоджені; оригінал і права незмінні.
+зв'язків, 31 файл без DB row. Baseline збігається; journal adoption на копії виконано пізніше (вище), owners ще не погоджені.
 Докази й межі: [[module-build-executable-architecture]], [[waiting]].
 
 17.10, `191d749`: погоджено й реалізовано локальний зріз private media — серверні ownership/access checks для картинок
@@ -339,9 +341,9 @@ retry; 356 тестів + 2 PostgreSQL-тести й ізольований brow
 після узгодження targets. Черга — `module.build-next/docs/architecture/release-readiness.md`; рішення — [[waiting]].
 17.10 invite-only (`d986c18`) і server-protected preview (`8eb3fd4`) реалізовані локально.
 Private media policy погоджено й реалізовано локально; інвентаризаційний інструмент готовий (`744e5da`).
-Scan, schema comparison і shader extraction fix (`f8662a6`) виконано пізніше 17.10. Далі —
-незалежна перевірка owners, погодження підготовленої adoption rehearsal (`f42848b`) і rollout legacy ownership/cache
-та безпечне представлення embedded SVG/plugin content. Докази й обмеження — [[module-build-executable-architecture]].
+Scan, schema comparison, shader extraction fix (`f8662a6`) і погоджену adoption rehearsal на копії виконано 17.10.
+Далі — незалежна перевірка owners, rollout legacy ownership/cache та безпечне представлення embedded SVG/plugin
+content. Докази й обмеження — [[module-build-executable-architecture]].
 
 2026-10-15 (після `bc367d5`): решта пакета 26 — курсори агента й рамкування варіантів; картинки, контури, булеві,
 SVG і веб-картинки для агента; підказки під тип файла й 3D-критик; контекст із кожним повідомленням; плаваючий чат.

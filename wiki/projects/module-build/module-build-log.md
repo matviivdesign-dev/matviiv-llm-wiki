@@ -4,6 +4,8 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-10-17
 sources:
+  - raw/notes/2026-10-17-module-build-adoption-rehearsal-result.md
+  - raw/notes/2026-10-17-module-build-adoption-rehearsal-approval.md
   - raw/notes/2026-10-17-module-build-adoption-preparation-result.md
   - raw/notes/2026-10-17-module-build-adoption-preparation-plan.md
   - raw/notes/2026-10-17-module-build-shader-media-implementation.md
@@ -162,6 +164,18 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-17] Погоджена adoption rehearsal на копії реальних даних
+
+На `f42848b`: після явного «давай» новий disposable restore пройшов baseline catalog/data gates,
+stamp rollback control, committed stamp 0000, actual 0001/0002 і repeat check/apply.
+Старі 26 таблиць / 202 колонки незмінні, public/journal schema збігається з fresh install; нові grants/jobs порожні.
+SELECT-only inventory: 42 review / 4 580 unreferenced / 31 orphan; лише schema/journal warnings зникли.
+Першу спробу зупинив Result/Array prototype mismatch до stamp; окремий виправлений запуск пройшов.
+Оригінал не підключали, retained dump/assets незмінні, обидва temporary containers прибрано; runtime не змінено.
+Дозвіл/докази: `raw/notes/2026-10-17-module-build-adoption-rehearsal-approval.md`,
+`raw/notes/2026-10-17-module-build-adoption-rehearsal-result.md`; [[module-build-executable-architecture]].
+Owners/original rollout/cache/deploy не погоджені. Без повторного запуску app suites і без push/deploy.
 
 ## [2026-10-17] Підготовка baseline adoption і synthetic upgrade rollback
 
