@@ -5,6 +5,7 @@ created: 2026-10-03
 updated: 2026-10-17
 status: active
 sources:
+  - raw/notes/2026-10-17-module-build-auth-shutdown-result.md
   - raw/notes/2026-10-17-module-build-pool-shutdown-result.md
   - raw/notes/2026-10-17-module-build-multidoc-shutdown-result.md
   - raw/notes/2026-10-17-module-build-debounce-shutdown-result.md
@@ -259,9 +260,13 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
 
 ## Зараз (2026-10-17)
 
+17.10, `4bdc515`: shutdown відхиляє edit із незавершеною перевіркою доступу; late allow не оживляє handler.
+797 основних + 13 full-stack тестів PASS, runtime незмінний. Далі — authorization SQL до deadline;
+докази/межі — [[module-build-executable-architecture]], owners — [[waiting]].
+
 17.10, `d940800`: queued save при зайнятих 10 DB connections перевірено на release/deadline,
 795 основних + 5 PostgreSQL тестів PASS. Direct-input тест, не full-stack; runtime незмінний.
-Далі authorization-pending WS — [[module-build-executable-architecture]]; owners — [[waiting]].
+Authorization-pending/release gate закрито пізніше `4bdc515` — [[module-build-executable-architecture]]; owners — [[waiting]].
 
 17.10, `40b5b8a`: два документи зберігаються навіть під час блокування третього при shutdown;
 обидва commits пережили його timeout і restart. 794 основні + 12 full-stack тести PASS, runtime незмінний.
@@ -386,7 +391,7 @@ Owner review відкладено 17.10 за командою перейти д�
 In-flight HTTP shutdown gate закрито `eb36b2c`, storage failure/timeout — `1b168a2`.
 WS edit, вже в SQL, закрито `c3c5a8c`; pre-store/forced debounce flush — `502701f`.
 Три документи/один blocked writer — `40b5b8a`; direct-input pool saturation — `d940800`.
-Далі — WS повідомлення, яке чекає DB-backed authorization під час shutdown.
+Authorization-pending/release — `4bdc515`. Далі — утримати authorization SQL до shutdown deadline.
 Rollout ownership/cache й embedded SVG/plugin content лишаються окремими задачами;
 докази й обмеження — [[module-build-executable-architecture]].
 

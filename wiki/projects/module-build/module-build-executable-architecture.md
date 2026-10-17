@@ -5,6 +5,8 @@ created: 2026-10-13
 updated: 2026-10-17
 status: active
 sources:
+  - raw/notes/2026-10-17-module-build-auth-shutdown-result.md
+  - raw/notes/2026-10-17-module-build-auth-shutdown-plan.md
   - raw/notes/2026-10-17-module-build-pool-shutdown-result.md
   - raw/notes/2026-10-17-module-build-pool-shutdown-plan.md
   - raw/notes/2026-10-17-module-build-multidoc-shutdown-result.md
@@ -148,6 +150,16 @@ tags: [architecture, testing]
 ---
 # module.build-next — виконувана архітектура
 
+### Authorization-pending shutdown — 2026-10-17
+
+`4bdc515` локально: SHUTDOWN-AC12 — browser edit під час blocked session SELECT не отримує
+acceptance/saved; native close передує DB release, exit 0 і fresh reload зберігають попередні bytes/timestamps.
+AC13 окремо доводить відхилення конкретного WS handler до late allow/denial; live/in-memory state незмінний.
+**797 основних + 13 full-stack тестів**, build/type/lint/arch/docs PASS; runtime незмінний, test DB прибрано.
+DB check може бути спільним для idle/inbound; isolated authorizer не замінює PG evidence.
+Скасування guard не доводить скасування SQL. Далі — утримати authorization SQL до shutdown deadline.
+Докази: `raw/notes/2026-10-17-module-build-auth-shutdown-result.md`; owners — [[waiting]].
+
 ### Pool-saturated shutdown — 2026-10-17
 
 `d940800` локально: SHUTDOWN-AC11 — усі 10 connections реального production pool зайняті,
@@ -156,7 +168,7 @@ native save чекає до SQL. Release → commit/exit 0; deadline → exit 1 
 **795 основних + 5 PostgreSQL тестів**, type/lint/arch/docs PASS. Початкову typecheck-помилку
 тестової типізації виправлено й збережено в доказах; runtime незмінний, обидві test DB прибрано.
 Це direct-input/minimal-schema тест, не HTTP/auth/main.ts/browser receipts чи доказ місткості.
-Далі — WS повідомлення, яке ще чекає перевірки доступу в DB під час shutdown.
+Запланований authorization-pending/release gate закрито пізніше `4bdc515` (вище).
 Докази: `raw/notes/2026-10-17-module-build-pool-shutdown-result.md`; owners — [[waiting]].
 
 ### Multi-document shutdown — 2026-10-17

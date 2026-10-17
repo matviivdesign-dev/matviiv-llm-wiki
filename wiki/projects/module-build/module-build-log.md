@@ -4,6 +4,8 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-10-17
 sources:
+  - raw/notes/2026-10-17-module-build-auth-shutdown-result.md
+  - raw/notes/2026-10-17-module-build-auth-shutdown-plan.md
   - raw/notes/2026-10-17-module-build-pool-shutdown-result.md
   - raw/notes/2026-10-17-module-build-pool-shutdown-plan.md
   - raw/notes/2026-10-17-module-build-multidoc-shutdown-result.md
@@ -180,6 +182,15 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-17] Authorization-pending shutdown gate
+
+`4bdc515`: browser edit/blocked session SELECT → native close → DB release без acceptance/save;
+попередній стан пережив restart. Окремий native test відхиляє late allow/denial після close.
+797 основних + 13 full-stack тестів, build/type/lint/arch/docs PASS. Runtime незмінний, test DB прибрано.
+Далі — authorization SQL утримувати до deadline. Без real data/grants/push/deploy, owners відкладено.
+Джерела: `raw/notes/2026-10-17-module-build-auth-shutdown-plan.md`,
+`raw/notes/2026-10-17-module-build-auth-shutdown-result.md`; [[module-build-executable-architecture]].
 
 ## [2026-10-17] Pool-saturated shutdown gate
 

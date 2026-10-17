@@ -4,6 +4,7 @@ title: "Me"
 created: 2026-07-26
 updated: 2026-10-17
 sources:
+  - raw/notes/2026-10-17-module-build-auth-shutdown-result.md
   - raw/notes/2026-10-17-module-build-pool-shutdown-result.md
   - raw/notes/2026-10-17-module-build-multidoc-shutdown-result.md
   - raw/notes/2026-10-17-module-build-debounce-shutdown-result.md
@@ -99,8 +100,12 @@ tags: []
 
 ## Зараз (2026-10-17)
 
+17.10, `4bdc515`: незавершена перевірка доступу не дозволяє правці пройти після shutdown close.
+797 основних + 13 full-stack тестів PASS; runtime незмінний. Далі — authorization SQL до deadline;
+[[module-build-executable-architecture]], owners відкладено — [[waiting]].
+
 17.10, `d940800`: queued save при зайнятому DB pool перевірено через окремий процес;
-795 основних + 5 PostgreSQL тестів PASS, runtime незмінний. Далі authorization-pending WS —
+795 основних + 5 PostgreSQL тестів PASS, runtime незмінний. Authorization-pending/release закрито пізніше `4bdc515` —
 [[module-build-executable-architecture]]; owners відкладено — [[waiting]].
 
 17.10, `40b5b8a`: перевірено незалежне збереження трьох документів під час shutdown, зокрема

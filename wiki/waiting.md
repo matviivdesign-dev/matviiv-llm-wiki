@@ -4,6 +4,7 @@ title: "Чекає на Богдана"
 created: 2026-10-12
 updated: 2026-10-17
 sources:
+  - raw/notes/2026-10-17-module-build-auth-shutdown-result.md
   - raw/notes/2026-10-17-module-build-pool-shutdown-result.md
   - raw/notes/2026-10-17-module-build-multidoc-shutdown-result.md
   - raw/notes/2026-10-17-module-build-debounce-shutdown-result.md
@@ -84,6 +85,7 @@ ingest: що вирішено — закреслюється з датою й л
   WS shutdown gate (`c3c5a8c`, 17.10): 9 full-stack cases; debounce gate закрито пізніше (`502701f`, 10 cases).
   Multi-document gate (`40b5b8a`, 17.10): 12 cases, healthy commits пережили blocked writer timeout/restart.
   Pool gate (`d940800`, 17.10): 5 persistence cases, queued save release/deadline і fresh-process reload PASS.
+  Authorization-pending/release (`4bdc515`, 17.10): 13 full-stack cases; guard late allow/denial окремо перевірено.
   Ці synthetic перевірки не змінюють відкладені owner decisions і не створюють grants.
   `module.build-next/test-results/ownership-review-pO8wuZ/review.html` (42 previews, 6 файлів, 2 команди).
   Вказати номери → дозволена команда → підстава; сумнівні залишити закритими. JSON прив’язаний до hashes,
