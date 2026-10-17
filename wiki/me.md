@@ -4,6 +4,7 @@ title: "Me"
 created: 2026-07-26
 updated: 2026-10-17
 sources:
+  - raw/notes/2026-10-17-module-build-auth-deadline-result.md
   - raw/notes/2026-10-17-module-build-auth-shutdown-result.md
   - raw/notes/2026-10-17-module-build-pool-shutdown-result.md
   - raw/notes/2026-10-17-module-build-multidoc-shutdown-result.md
@@ -100,8 +101,12 @@ tags: []
 
 ## Зараз (2026-10-17)
 
+17.10, `caf1004`: shutdown deadline під заблокованим auth SQL перевірено: exit 1, без хибного saved,
+попередній стан пережив restart. 797 основних + 14 full-stack тестів PASS; runtime незмінний.
+Далі — authenticated HTTP work за зайнятим DB pool; [[module-build-executable-architecture]], [[waiting]].
+
 17.10, `4bdc515`: незавершена перевірка доступу не дозволяє правці пройти після shutdown close.
-797 основних + 13 full-stack тестів PASS; runtime незмінний. Далі — authorization SQL до deadline;
+797 основних + 13 full-stack тестів PASS; runtime незмінний. Deadline gate закрито пізніше `caf1004`;
 [[module-build-executable-architecture]], owners відкладено — [[waiting]].
 
 17.10, `d940800`: queued save при зайнятому DB pool перевірено через окремий процес;

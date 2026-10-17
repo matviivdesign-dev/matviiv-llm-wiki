@@ -4,6 +4,8 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-10-17
 sources:
+  - raw/notes/2026-10-17-module-build-auth-deadline-result.md
+  - raw/notes/2026-10-17-module-build-auth-deadline-plan.md
   - raw/notes/2026-10-17-module-build-auth-shutdown-result.md
   - raw/notes/2026-10-17-module-build-auth-shutdown-plan.md
   - raw/notes/2026-10-17-module-build-pool-shutdown-result.md
@@ -182,6 +184,15 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-17] Authorization deadline gate
+
+`caf1004`: session SELECT лишається заблокованим після native close аж до database-phase timeout/exit 1.
+Немає хибного acceptance/saved; попередні bytes/timestamps пережили fresh-process/browser reload.
+797 основних + 14 full-stack тестів, build/type/lint/arch/docs PASS. Runtime незмінний, test DB прибрано.
+Далі — authenticated HTTP work за зайнятим DB pool. Без real data/grants/push/deploy, owners відкладено.
+Джерела: `raw/notes/2026-10-17-module-build-auth-deadline-plan.md`,
+`raw/notes/2026-10-17-module-build-auth-deadline-result.md`; [[module-build-executable-architecture]].
 
 ## [2026-10-17] Authorization-pending shutdown gate
 

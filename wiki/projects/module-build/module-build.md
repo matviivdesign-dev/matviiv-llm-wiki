@@ -5,6 +5,7 @@ created: 2026-10-03
 updated: 2026-10-17
 status: active
 sources:
+  - raw/notes/2026-10-17-module-build-auth-deadline-result.md
   - raw/notes/2026-10-17-module-build-auth-shutdown-result.md
   - raw/notes/2026-10-17-module-build-pool-shutdown-result.md
   - raw/notes/2026-10-17-module-build-multidoc-shutdown-result.md
@@ -260,8 +261,12 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
 
 ## Зараз (2026-10-17)
 
+17.10, `caf1004`: заблокована перевірка доступу до shutdown deadline → exit 1 без хибного saved;
+попередній документ пережив restart. 797 основних + 14 full-stack тестів PASS, runtime незмінний.
+Далі — authenticated HTTP work за зайнятим DB pool; [[module-build-executable-architecture]], [[waiting]].
+
 17.10, `4bdc515`: shutdown відхиляє edit із незавершеною перевіркою доступу; late allow не оживляє handler.
-797 основних + 13 full-stack тестів PASS, runtime незмінний. Далі — authorization SQL до deadline;
+797 основних + 13 full-stack тестів PASS, runtime незмінний. Deadline gate закрито пізніше `caf1004`;
 докази/межі — [[module-build-executable-architecture]], owners — [[waiting]].
 
 17.10, `d940800`: queued save при зайнятих 10 DB connections перевірено на release/deadline,
@@ -391,7 +396,8 @@ Owner review відкладено 17.10 за командою перейти д�
 In-flight HTTP shutdown gate закрито `eb36b2c`, storage failure/timeout — `1b168a2`.
 WS edit, вже в SQL, закрито `c3c5a8c`; pre-store/forced debounce flush — `502701f`.
 Три документи/один blocked writer — `40b5b8a`; direct-input pool saturation — `d940800`.
-Authorization-pending/release — `4bdc515`. Далі — утримати authorization SQL до shutdown deadline.
+Authorization-pending/release — `4bdc515`; deadline — `caf1004`.
+Далі — authenticated HTTP work за повністю зайнятим DB pool, включно з shutdown; це не load/SLO claim.
 Rollout ownership/cache й embedded SVG/plugin content лишаються окремими задачами;
 докази й обмеження — [[module-build-executable-architecture]].
 

@@ -2069,3 +2069,9 @@ Frontmatter/new links/sources/raw immutability/append-only log/whitespace пер
 `4bdc515`: blocked session check/browser edit і native late allow/denial, 797 основних + 13 full-stack тестів, build/type/lint/arch/docs PASS. Джерела: `raw/notes/2026-10-17-module-build-auth-shutdown-plan.md`, `raw/notes/2026-10-17-module-build-auth-shutdown-result.md`.
 Оновлено architecture/hub/project log/me/waiting/index; runtime/real data/grants незмінні, owned container/volume прибрано. Без push/deploy, нової міжпроєктної decision/theme немає; owners відкладені. Далі authorization SQL до deadline; guard cancellation не означає SQL cancellation.
 Frontmatter/new links/sources/raw immutability/append-only log/whitespace перевірено; qmd refresh пропущено через сторонні git-pull hooks, індекс може відставати.
+
+## [2026-10-17] ingest | module.build — authorization deadline
+
+`caf1004`: blocked session SELECT до database deadline/exit 1, без хибного saved, prior state пережив restart. 797 основних + 14 full-stack тестів, build/type/lint/arch/docs PASS. Джерела: `raw/notes/2026-10-17-module-build-auth-deadline-plan.md`, `raw/notes/2026-10-17-module-build-auth-deadline-result.md`.
+Оновлено architecture/hub/project log/me/waiting/index; runtime/real data/grants незмінні, owned container/volume прибрано. Без push/deploy, нової міжпроєктної decision/theme немає; owners відкладені, далі authenticated HTTP за зайнятим DB pool.
+Frontmatter/new links/sources/raw immutability/append-only log/whitespace перевірено; qmd refresh пропущено через сторонні git-pull hooks, індекс може відставати.

@@ -5,6 +5,8 @@ created: 2026-10-13
 updated: 2026-10-17
 status: active
 sources:
+  - raw/notes/2026-10-17-module-build-auth-deadline-result.md
+  - raw/notes/2026-10-17-module-build-auth-deadline-plan.md
   - raw/notes/2026-10-17-module-build-auth-shutdown-result.md
   - raw/notes/2026-10-17-module-build-auth-shutdown-plan.md
   - raw/notes/2026-10-17-module-build-pool-shutdown-result.md
@@ -150,6 +152,16 @@ tags: [architecture, testing]
 ---
 # module.build-next — виконувана архітектура
 
+### Authorization deadline — 2026-10-17
+
+`caf1004` локально: SHUTDOWN-AC14 утримує session SELECT до завершення actual main.ts.
+Після native close SQL ще заблокований; незмінний deadline → database-phase timeout/exit 1.
+Немає acceptance/saved для правки; точні попередні bytes/timestamps і x=80 пережили fresh reload.
+**797 основних + 14 full-stack тестів**, build/type/lint/arch/docs PASS; runtime незмінний, test DB прибрано.
+Це bounded failure, не SQL cancellation чи автоматичне відновлення чернетки.
+Далі — authenticated HTTP work за зайнятим DB pool; не capacity target.
+Докази: `raw/notes/2026-10-17-module-build-auth-deadline-result.md`; owners — [[waiting]].
+
 ### Authorization-pending shutdown — 2026-10-17
 
 `4bdc515` локально: SHUTDOWN-AC12 — browser edit під час blocked session SELECT не отримує
@@ -157,7 +169,7 @@ acceptance/saved; native close передує DB release, exit 0 і fresh reload
 AC13 окремо доводить відхилення конкретного WS handler до late allow/denial; live/in-memory state незмінний.
 **797 основних + 13 full-stack тестів**, build/type/lint/arch/docs PASS; runtime незмінний, test DB прибрано.
 DB check може бути спільним для idle/inbound; isolated authorizer не замінює PG evidence.
-Скасування guard не доводить скасування SQL. Далі — утримати authorization SQL до shutdown deadline.
+Скасування guard не доводить скасування SQL. Запланований deadline gate закрито пізніше `caf1004` (вище).
 Докази: `raw/notes/2026-10-17-module-build-auth-shutdown-result.md`; owners — [[waiting]].
 
 ### Pool-saturated shutdown — 2026-10-17
