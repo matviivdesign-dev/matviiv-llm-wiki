@@ -5,6 +5,8 @@ created: 2026-10-03
 updated: 2026-10-17
 status: active
 sources:
+  - raw/notes/2026-10-17-module-build-private-media-implementation.md
+  - raw/notes/2026-10-17-module-build-private-media-plan.md
   - raw/notes/2026-10-17-module-build-preview-refresh-implementation.md
   - raw/notes/2026-10-17-module-build-protected-preview-implementation.md
   - raw/notes/2026-10-17-module-build-invite-registration-implementation.md
@@ -243,6 +245,12 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
 
 ## Зараз (2026-10-17)
 
+17.10, `191d749`: погоджено й реалізовано локальний зріз private media — серверні ownership/access checks для картинок
+і custom fonts, selected-page preview scope, захист export, provenance при upload/import/move.
+Перед production потрібні legacy ownership bindings, migration 0002 і cache cutover; без push/deploy.
+771 основний тест, 58 access PG, 8 migration PG, backup/persistence, 4 full-stack і pinned UI пройшли.
+Контракт і межі перевірок — [[module-build-executable-architecture]].
+
 17.10, `2210186` локально: виправлено preview-навігацію після видалення слайда/зміни доступних сторінок і очищення
 thumbnail URL; 4 full-stack, 770 основних і pinned UI пройшли. Докази — [[module-build-executable-architecture]].
 
@@ -316,8 +324,8 @@ retry; 356 тестів + 2 PostgreSQL-тести й ізольований brow
 Архітектура, 17.10: deployment/legacy migration/off-host restore, monitoring, ширша security matrix та workload
 після узгодження targets. Черга — `module.build-next/docs/architecture/release-readiness.md`; рішення — [[waiting]].
 17.10 invite-only (`d986c18`) і server-protected preview (`8eb3fd4`) реалізовані локально.
-Наступні межі preview: приватна доставка media та безпечне представлення embedded SVG/plugin content.
-Рішення щодо старих прямих asset/font URL — [[waiting]]; докази й обмеження — [[module-build-executable-architecture]].
+Private media policy погоджено й реалізовано локально; далі — контрольований rollout legacy ownership/cache
+та безпечне представлення embedded SVG/plugin content. Докази й обмеження — [[module-build-executable-architecture]].
 
 2026-10-15 (після `bc367d5`): решта пакета 26 — курсори агента й рамкування варіантів; картинки, контури, булеві,
 SVG і веб-картинки для агента; підказки під тип файла й 3D-критик; контекст із кожним повідомленням; плаваючий чат.

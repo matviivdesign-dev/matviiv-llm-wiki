@@ -4,6 +4,8 @@ title: "Чекає на Богдана"
 created: 2026-10-12
 updated: 2026-10-17
 sources:
+  - raw/notes/2026-10-17-module-build-private-media-implementation.md
+  - raw/notes/2026-10-17-module-build-private-media-plan.md
   - raw/notes/2026-10-17-module-build-preview-refresh-implementation.md
   - raw/notes/2026-10-17-module-build-protected-preview-implementation.md
   - raw/notes/2026-10-17-module-build-invite-registration-implementation.md
@@ -58,15 +60,12 @@ ingest: що вирішено — закреслюється з датою й л
 
 ## module.build — новий застосунок (`~/module.build-next`)
 
-- 2026-10-17 — protected preview: закрити також старі прямі URL на картинки/шрифти перевіркою доступу
-  (змінить роботу скопійованих anonymous URL), чи поки обмежити лише документ і залишити media public-by-id?
-  Рекомендований напрям — приватність; уже отримані/закешовані bytes відкликати неможливо. Питання поставлено,
-  відповіді на час запису немає. Контекст — [[module-build-executable-architecture]], джерело
-  `raw/notes/2026-10-17-module-build-invite-registration-implementation.md`. **Оновлення 17.10:** документний preview
-  уже захищено локально (`8eb3fd4`), public media policy навмисно не змінено; питання лишається відкритим.
-  Докази/межі: `raw/notes/2026-10-17-module-build-protected-preview-implementation.md`.
-  Продовження 17.10 виправило refresh/navigation і thumbnail cleanup, але не змінює це відкрите рішення:
-  `raw/notes/2026-10-17-module-build-preview-refresh-implementation.md`.
+- 2026-10-17 — ~~залишати старі прямі URL на картинки/custom fonts публічними чи закрити перевіркою доступу?~~
+  **Вирішено 17.10:** після пояснення про картинки всередині документа Богдан погодив приватну доставку:
+  «окей давай робити». План — `raw/notes/2026-10-17-module-build-private-media-plan.md`;
+  реалізація й межі — [[module-build-executable-architecture]]. Public catalogue/UI fonts не закриваємо.
+  Перед production потрібні окремі перевірені ownership bindings для legacy assets, migration 0002 і cache cutover.
+  Уже доставлені/закешовані bytes відкликати неможливо; дозволу на live migration/deploy цей крок не дає.
 - 2026-10-17 — runtime security після локальних fixes ([[module-build-executable-architecture]]):
   ~~signup лише для запрошеної команди чи public signup? Як має працювати sharing?~~
   **Вирішено 17.10:** реєстрація лише за запрошенням; sharing як у Figma — file access і окремий

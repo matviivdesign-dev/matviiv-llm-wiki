@@ -4,6 +4,8 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-10-17
 sources:
+  - raw/notes/2026-10-17-module-build-private-media-implementation.md
+  - raw/notes/2026-10-17-module-build-private-media-plan.md
   - raw/notes/2026-10-17-module-build-preview-refresh-implementation.md
   - raw/notes/2026-10-17-module-build-protected-preview-implementation.md
   - raw/notes/2026-10-17-module-build-invite-registration-implementation.md
@@ -150,6 +152,17 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-17] Приватні картинки документа й custom fonts
+
+`191d749` локально: trusted resource provenance, fresh access і selected-page media scope, export guard,
+upload/import/move bindings, migration 0002. MB-MEDIA-001 / AC1–9. Пройшли 771 основний тест, 58 access PG,
+8 migration PG, 1 backup, 3 persistence PG, 4 full-stack та pinned UI; snapshots незмінні.
+Tests-first public reads і проміжні test-fixture failures збережені в capture; жодних послаблень access expectations.
+Рішення про private media погоджено — [[waiting]]. Legacy adoption/cache cutover, nonatomic transfer та workload
+межі — [[module-build-executable-architecture]]. Без push/deploy/live migration; чужі правки не включено.
+План: `raw/notes/2026-10-17-module-build-private-media-plan.md`;
+докази: `raw/notes/2026-10-17-module-build-private-media-implementation.md`.
 
 ## [2026-10-17] Preview refresh/navigation і thumbnail lifecycle
 

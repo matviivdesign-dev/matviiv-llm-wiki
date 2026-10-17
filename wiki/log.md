@@ -1973,3 +1973,9 @@ Public media policy й embedded compatibility лишаються відкрит�
 Код `2210186` локально: видалений слайд/scope reset, thumbnail URL cleanup, PREVIEW-AC6. До fix новий browser case падав; після — 4 full-stack, 770 основних і pinned UI PASS, snapshots незмінні.
 План і результат: `raw/notes/2026-10-17-module-build-preview-refresh-plan.md`, `raw/notes/2026-10-17-module-build-preview-refresh-implementation.md`; оновлено architecture/hub/project log/me/waiting/index. Нової міжпроєктної decision/theme немає.
 Public media policy лишається відкритою; без push/deploy. qmd refresh пропущено через сторонні custom git-pull commands, індекс може відставати.
+
+## [2026-10-17] ingest | module.build — private document media
+
+`191d749` локально: ownership, selected-page binary scope, export guard і migration 0002; 771 основний тест, 58 access PG, 8 migration PG, backup/persistence, 4 full-stack і pinned UI пройшли. Capture: `raw/notes/2026-10-17-module-build-private-media-implementation.md`, план: `raw/notes/2026-10-17-module-build-private-media-plan.md`.
+Оновлено architecture/hub/project log/me/waiting/index; рішення media policy погоджене, legacy ownership/cache rollout лишається окремим. Початкові failures і межі записано; без push/deploy, нової міжпроєктної decision/theme немає.
+qmd refresh пропущено через сторонні custom git-pull commands: індекс може відставати. Frontmatter, нові links/sources, raw immutability і diff whitespace перевірено.

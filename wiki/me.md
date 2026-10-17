@@ -4,6 +4,8 @@ title: "Me"
 created: 2026-07-26
 updated: 2026-10-17
 sources:
+  - raw/notes/2026-10-17-module-build-private-media-implementation.md
+  - raw/notes/2026-10-17-module-build-private-media-plan.md
   - raw/notes/2026-10-17-module-build-preview-refresh-implementation.md
   - raw/notes/2026-10-17-module-build-protected-preview-implementation.md
   - raw/notes/2026-10-17-module-build-invite-registration-implementation.md
@@ -83,13 +85,18 @@ tags: []
 
 ## Зараз (2026-10-17)
 
+17.10, `191d749` локально: погоджено приватність картинок документа й custom fonts; реалізовано ownership + fresh access,
+обмеження binary для preview, захист export і перенесення ресурсів. [[module-build-executable-architecture]].
+771 основний тест, PG/full-stack і pinned UI пройшли. Старе питання media policy закрите у [[waiting]];
+legacy ownership/cache cutover та deployment ще окремі.
+
 17.10, `2210186` локально: preview не застрягає на видаленому слайді, скидає navigation scope й звільняє thumbnail URL;
 4 full-stack, 770 основних і pinned UI пройшли — [[module-build-executable-architecture]]. Media policy не змінено.
 
 17.10: після invite-only (`d986c18`) реалізовано protected preview (`8eb3fd4`) — сервер віддає лише вибрані
 сторінки без source WS/history; 770 основних, 52 access PG, 3 persistence PG, 4 full-stack і pinned UI пройшли.
 [[module-build-executable-architecture]] містить межі й початкові timing failures. Без push/deploy;
-доля старих прямих media URL — [[waiting]], повна сумісність embedded content ще не закрита.
+доля старих прямих media URL згодом вирішена на користь приватності (вище); повна сумісність embedded content ще не закрита.
 
 2026-10-17: новою командою відновлено архітектурний трек [[module-build-executable-architecture]]:
 послідовно закривати локальні задачі. Додано full-stack, readiness, versioned migrations, backup drill і runtime fixes;

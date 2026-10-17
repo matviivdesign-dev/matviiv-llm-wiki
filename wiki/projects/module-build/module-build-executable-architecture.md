@@ -5,6 +5,8 @@ created: 2026-10-13
 updated: 2026-10-17
 status: active
 sources:
+  - raw/notes/2026-10-17-module-build-private-media-implementation.md
+  - raw/notes/2026-10-17-module-build-private-media-plan.md
   - raw/notes/2026-10-17-module-build-preview-refresh-implementation.md
   - raw/notes/2026-10-17-module-build-preview-refresh-plan.md
   - raw/notes/2026-10-17-module-build-protected-preview-implementation.md
@@ -118,6 +120,30 @@ tags: [architecture, testing]
 ---
 # module.build-next — виконувана архітектура
 
+### Приватні картинки й custom fonts — 2026-10-17
+
+Після пояснення про картинки всередині документа Богдан погодив закриття старих anonymous URL.
+План перед кодом: `raw/notes/2026-10-17-module-build-private-media-plan.md`. Контракт **MB-MEDIA-001**, MEDIA-AC1–9.
+Код **`191d749` локально**, без push/deploy. Пройшли: **771 основний тест, 58 access PG, 8 migration PG,
+1 backup, 3 persistence PG, 4 full-stack**, type/lint/arch/docs і pinned UI; snapshots незмінні.
+Tests-first відтворили public reads; проміжні SQL-binding/PNG-fixture failures та межі доказів збережено:
+`raw/notes/2026-10-17-module-build-private-media-implementation.md`.
+
+- Asset UUID сам по собі не дає доступу. Сервер перевіряє свіжу сесію, поточне членство команди
+  та підтверджене походження ресурсу; UUID у редагованому документі чи профілі не створює ownership.
+- Preview отримує лише картинки та конкретні custom-font variants вибраних сторінок, що належать команді файла.
+  Переданий share scope звужує доступ навіть за наявності member cookie; raw font asset не є обходом.
+- Upload/import записують provenance. Export окремо перевіряє право на binary; authorized move переносить
+  лише ресурси з підтвердженим source ownership. Публічні catalogue/UI fonts лишаються публічними.
+- Приватні відповіді — `no-store`; viewer передає scope явно. Міграція `0002_private_media.sql` додає
+  `asset_teams` і `assets.uploaded_by`, але не вигадує власника для legacy assets.
+
+Межі: чинна гранулярність доступу — команда, не нові per-file ACL. Legacy assets без ownership закриті:
+перед rollout потрібні контрольовані bindings, міграція й перевірка старих кешів. Уже отримані bytes не відкликати.
+Cross-team clipboard UUID не переносить право: потрібен reupload або authorized move. Перенесення ресурсів і файла
+не є однією транзакцією; grants можуть лишитися після наступної помилки move. Перевірка preview для кожного
+binary будує актуальну проєкцію — capacity/revocation SLO не виміряно. Live migration/deploy не виконано.
+
 ### Protected preview — реалізовано локально 2026-10-17
 
 Продовження 17.10, **`2210186` локально**: viewer переходить із видаленого активного слайда на доступний; зміна selected pages
@@ -140,10 +166,11 @@ tags: [architecture, testing]
   Початкові три recovery timeout/freshness failures та один browser saved-status timeout збережено в джерелі;
   послідовні прогони пройшли без зміни deadlines/assertions. Причину всіх timing-збоїв не оголошено закритою.
 
-Межі: старі public asset/font URL не змінено — [[waiting]]. Уже доставлені bytes не відкликаються;
+Межі цього історичного зрізу: старі public asset/font URL тоді не змінювали; наступний MB-MEDIA-001 вище закриває їх.
+Уже доставлені bytes не відкликаються;
 selected-page scope включає hidden layers, Inspect toggle не є DRM. Raw SVG/plugin/3D/shader payloads не
 передаються довільно: є compatibility notice, повна legacy-паритетність не заявлена. Safe embedded rendering,
-приватна доставка media й workload budgets — подальша робота, не приховано за словом «захищений».
+workload budgets — подальша робота, не приховано за словом «захищений».
 
 ### Рішення про доступ — 2026-10-17, після `f898290`
 
