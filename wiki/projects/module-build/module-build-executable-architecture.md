@@ -5,6 +5,7 @@ created: 2026-10-13
 updated: 2026-10-17
 status: active
 sources:
+  - raw/notes/2026-10-17-module-build-invite-registration-implementation.md
   - raw/notes/2026-10-17-module-build-invite-only-figma-sharing.md
   - raw/notes/2026-10-17-module-build-release-gates-commit.md
   - raw/notes/2026-10-17-module-build-http-close-verification.md
@@ -124,9 +125,14 @@ file/page/frame link працює в межах прав на файл, а proto
 План реалізації: серверний invite gate; окремі file permissions та preview/prototype permissions.
 Обмежений preview не має передавати гостю весь Yjs source. Ширші права, отримані іншим способом,
 не відкликаються самим preview-посиланням. Гостьовий перегляд не означає відкриту реєстрацію.
-**Ще не реалізовано:** runtime на `f898290` має відкритий signup і whole-document share sync.
-Спершу tests для token/email/expiry/revocation і обходу прямим API; далі ізоляція preview payload,
-недоступних сторінок/metadata/assets та відкликання link. Інші продуктові питання — [[waiting]].
+**Оновлення 17.10, `d986c18` локально:** invite-only signup реалізовано на сервері, включно з прямим auth API;
+прийняття запрошення транзакційне й одноразове. Без запрошення UI пояснює обмеження; наявний вхід працює.
+До виправлення три нові PG тести падали; після — 48 access PG, 764 основні тести, 3 full-stack та CI-container
+production/Workspace/visual перевірки пройшли. Джерело: `raw/notes/2026-10-17-module-build-invite-registration-implementation.md`.
+Signup і вступ до команди — окремі кроки. Bootstrap першого owner, SMTP і AI spending цим не вирішено.
+**Ще не реалізовано:** server-protected preview; whole-document share sync лишається. Наступне — ізоляція
+payload/history/metadata і page-scoped comments, закриття source WS для preview token та revocation checks.
+Прямі asset/font URL зараз публічні; чи міняти також старі URL — питання сумісності у [[waiting]]. Без push/deploy.
 
 ### Продовження 2026-10-17: full-stack, migrations, recovery і runtime security
 

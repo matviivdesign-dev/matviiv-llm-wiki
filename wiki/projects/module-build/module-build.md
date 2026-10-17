@@ -5,6 +5,7 @@ created: 2026-10-03
 updated: 2026-10-17
 status: active
 sources:
+  - raw/notes/2026-10-17-module-build-invite-registration-implementation.md
   - raw/notes/2026-10-17-module-build-invite-only-figma-sharing.md
   - raw/notes/2026-10-17-module-build-release-gates-commit.md
   - raw/notes/2026-10-17-module-build-http-close-verification.md
@@ -240,8 +241,8 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
 
 ## Зараз (2026-10-17)
 
-Рішення після `f898290`: реєстрація лише за запрошенням; sharing як у Figma — file access окремо
-від prototype-only. Ще не реалізовано; [[module-build-executable-architecture]].
+17.10, `d986c18` локально: реєстрація лише за запрошенням уже реалізована й перевірена.
+Sharing як у Figma — file access окремо від prototype-only — ще попереду; [[module-build-executable-architecture]].
 
 Архітектурний трек, 17.10 (`f898290`, локально): full-stack/readiness, міграції, backup drill і runtime security додано до release/shutdown;
 764 тести, 56 PG перевірок і 3 full-stack scenarios пройшли. [[module-build-executable-architecture]] містить докази
@@ -308,8 +309,9 @@ retry; 356 тестів + 2 PostgreSQL-тести й ізольований brow
 
 Архітектура, 17.10: deployment/legacy migration/off-host restore, monitoring, ширша security matrix та workload
 після узгодження targets. Черга — `module.build-next/docs/architecture/release-readiness.md`; рішення — [[waiting]].
-Після відповіді цього дня найближчий кодовий зріз: invite-only signup, потім окремий server-protected preview;
-file/page navigation не підміняє preview permissions.
+17.10 invite-only signup завершено локально (`d986c18`): серверний gate, одноразове транзакційне прийняття,
+PG/full-stack/UI перевірки. Далі server-protected preview; file/page navigation не підміняє permissions.
+Рішення щодо старих прямих asset/font URL — [[waiting]]; докази — [[module-build-executable-architecture]].
 
 2026-10-15 (після `bc367d5`): решта пакета 26 — курсори агента й рамкування варіантів; картинки, контури, булеві,
 SVG і веб-картинки для агента; підказки під тип файла й 3D-критик; контекст із кожним повідомленням; плаваючий чат.

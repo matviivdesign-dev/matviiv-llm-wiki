@@ -4,6 +4,7 @@ title: "Log"
 created: 2026-07-26
 updated: 2026-10-17
 sources:
+  - raw/notes/2026-10-17-module-build-invite-registration-implementation.md
   - raw/notes/2026-10-17-module-build-invite-only-figma-sharing.md
   - raw/notes/2026-10-17-module-build-release-gates-commit.md
   - raw/notes/2026-10-17-module-build-continue-until-complete.md
@@ -1952,3 +1953,9 @@ Audit #39 закрито локально, #38 не оголошено повн�
 Capture: `raw/notes/2026-10-17-module-build-invite-only-figma-sharing.md`; invite-only погоджено, Figma file navigation відокремлено від prototype-only за офіційною документацією.
 Оновлено [[module-build-executable-architecture]], [[module-build]], журнал, [[me]], [[waiting]], [[index]]. Це план доступу, не виконана зміна runtime; міжпроєктної policy/нової теми немає.
 qmd refresh лишається невиконаним через сторонні custom update commands (див. попередній ingest); код застосунку не змінювався.
+
+## [2026-10-17] ingest | module.build — invite-only runtime
+
+Код `d986c18` локально: signup gate + atomic accept; 764 основні, 48 PG, 3 full-stack і pinned UI пройшли. Capture: `raw/notes/2026-10-17-module-build-invite-registration-implementation.md`.
+Оновлено architecture/hub/log/me/waiting/index; preview не закрито, запитано policy старих public media URL. Міжпроєктної decision/нової theme немає; без push/deploy.
+qmd refresh не виконано через описані вище сторонні custom update commands; це не заважає файловій wiki, але пошуковий індекс може відставати.

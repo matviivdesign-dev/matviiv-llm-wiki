@@ -4,6 +4,7 @@ title: "Чекає на Богдана"
 created: 2026-10-12
 updated: 2026-10-17
 sources:
+  - raw/notes/2026-10-17-module-build-invite-registration-implementation.md
   - raw/notes/2026-10-17-module-build-invite-only-figma-sharing.md
   - raw/notes/2026-10-17-module-build-recovery-runtime-gates.md
   - raw/projects/penpot-ai/2026-10-17-remaining-scope-audit.md
@@ -55,11 +56,16 @@ ingest: що вирішено — закреслюється з датою й л
 
 ## module.build — новий застосунок (`~/module.build-next`)
 
+- 2026-10-17 — protected preview: закрити також старі прямі URL на картинки/шрифти перевіркою доступу
+  (змінить роботу скопійованих anonymous URL), чи поки обмежити лише документ і залишити media public-by-id?
+  Рекомендований напрям — приватність; уже отримані/закешовані bytes відкликати неможливо. Питання поставлено,
+  відповіді на час запису немає. Контекст — [[module-build-executable-architecture]], джерело
+  `raw/notes/2026-10-17-module-build-invite-registration-implementation.md`. Invite-only вже у `d986c18` локально.
 - 2026-10-17 — runtime security після локальних fixes ([[module-build-executable-architecture]]):
   ~~signup лише для запрошеної команди чи public signup? Як має працювати sharing?~~
   **Вирішено 17.10:** реєстрація лише за запрошенням; sharing як у Figma — file access і окремий
   prototype-only access, не page navigation як security boundary. План/межі — [[module-build-executable-architecture]],
-  джерело `raw/notes/2026-10-17-module-build-invite-only-figma-sharing.md`; реалізація ще попереду.
+  джерело `raw/notes/2026-10-17-module-build-invite-only-figma-sharing.md`; invite-only реалізовано `d986c18`, preview ще попереду.
   Це не окреме рішення про право кожного запрошеного витрачати спільний AI key.
   Off-host backup потребує вибору storage, key custody, retention
   та дозволу на live restore drill; локальний synthetic drill цього не замінює.

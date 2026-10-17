@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-10-17
 sources:
+  - raw/notes/2026-10-17-module-build-invite-registration-implementation.md
   - raw/notes/2026-10-17-module-build-invite-only-figma-sharing.md
   - raw/notes/2026-10-17-module-build-release-gates-commit.md
   - raw/notes/2026-10-17-module-build-http-close-verification.md
@@ -147,6 +148,13 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-17] Invite-only реалізовано й перевірено
+
+`d986c18` локально: server account-write gate, UI запрошення, транзакційне одноразове прийняття.
+764 основні, 48 access PG, 3 full-stack та pinned-container UI перевірки пройшли; snapshots не оновлювали.
+Preview лишається наступним зрізом; рішення про старі public media URL — [[waiting]]. Без push/deploy.
+Джерело `raw/notes/2026-10-17-module-build-invite-registration-implementation.md`; [[module-build-executable-architecture]].
 
 ## [2026-10-17] Реєстрація за запрошенням і sharing як у Figma
 
