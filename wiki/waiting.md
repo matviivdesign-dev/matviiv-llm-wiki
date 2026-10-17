@@ -4,6 +4,7 @@ title: "Чекає на Богдана"
 created: 2026-10-12
 updated: 2026-10-17
 sources:
+  - raw/notes/2026-10-17-module-build-shutdown-faults-result.md
   - raw/notes/2026-10-17-module-build-inflight-shutdown-result.md
   - raw/notes/2026-10-17-module-build-backup-preflight-result.md
   - raw/notes/2026-10-17-module-build-owner-review-result.md
@@ -75,6 +76,7 @@ ingest: що вирішено — закреслюється з датою й л
   **Відкладено пізніше 17.10:** Богдан «переходь до наступної задачі»; без approvals/grants,
   продовжено незалежні synthetic backup checks (`c96115f`). Це не блокер всього архітектурного треку.
   Пізніше додано in-flight shutdown gate (`eb36b2c`), без owner approvals чи звернень до real data.
+  Storage-fault gate також закрито (`1b168a2`, 17.10): 7 full-stack cases; це не змінює відкладені owner decisions.
   `module.build-next/test-results/ownership-review-pO8wuZ/review.html` (42 previews, 6 файлів, 2 команди).
   Вказати номери → дозволена команда → підстава; сумнівні залишити закритими. JSON прив’язаний до hashes,
   усі рішення зараз null. 11 matches із архівами не є дозволом. «Далі» не означає approve-all.

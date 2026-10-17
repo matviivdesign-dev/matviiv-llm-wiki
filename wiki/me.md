@@ -4,6 +4,7 @@ title: "Me"
 created: 2026-07-26
 updated: 2026-10-17
 sources:
+  - raw/notes/2026-10-17-module-build-shutdown-faults-result.md
   - raw/notes/2026-10-17-module-build-inflight-shutdown-result.md
   - raw/notes/2026-10-17-module-build-backup-preflight-result.md
   - raw/notes/2026-10-17-module-build-owner-review-result.md
@@ -94,9 +95,13 @@ tags: []
 
 ## Зараз (2026-10-17)
 
+17.10, `1b168a2`: перевірено SQL failure/timeout під час shutdown — чесний exit 1, попередні дані
+й recovery versions збережені. 793 основні + 7 full-stack тести PASS; runtime незмінний.
+Далі pending WS edits — [[module-build-executable-architecture]]; owners відкладені — [[waiting]].
+
 17.10, `eb36b2c`: додано автоматичну перевірку штатного shutdown під час незавершеного PG commit.
 793 тести + 5 full-stack cases PASS; runtime вже витримав сценарій, реальні дані/права незмінні.
-[[module-build-executable-architecture]]; далі failure/timeout drain, owner review відкладено — [[waiting]].
+[[module-build-executable-architecture]]; запланований failure/timeout drain закрито пізніше (`1b168a2`, вище).
 
 17.10, `c96115f`: перейшли від відкладеного owner review до backup preflight: неповні/пошкоджені копії
 зупиняються до target writes у synthetic drill. 793 тести + PG drill PASS; реальні дані/права незмінні.

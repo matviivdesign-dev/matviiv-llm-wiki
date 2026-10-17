@@ -2033,3 +2033,9 @@ Frontmatter/new links/sources/raw immutability/append-only log/whitespace пер
 `5bbc61b` + `eb36b2c`: SIGTERM дочекався admitted restore/PG commit; 793 тести + 5 full-stack cases, фінальні type/lint/arch/docs PASS. Джерела: `raw/notes/2026-10-17-module-build-inflight-shutdown-plan.md`, `raw/notes/2026-10-17-module-build-inflight-shutdown-result.md`.
 Оновлено architecture/hub/project log/me/waiting/index; початковий fixture typecheck failure і виправлення збережено. Runtime/original data/grants незмінні, temporary containers/volumes прибрано; без push/deploy, нової міжпроєктної decision/theme немає.
 Frontmatter/new links/sources/raw immutability/append-only log/whitespace перевірено; qmd refresh пропущено через сторонні git-pull commands, індекс може відставати.
+
+## [2026-10-17] ingest | module.build — shutdown storage faults
+
+`1b168a2`: SQL rejection/blocked save дають exit 1 без saved; committed data/recovery збережені. 793 основні + 7 full-stack тести, type/lint/arch/docs PASS. План/докази: `raw/notes/2026-10-17-module-build-shutdown-faults-plan.md`, `raw/notes/2026-10-17-module-build-shutdown-faults-result.md`.
+Оновлено architecture/hub/project log/me/waiting/index. Початковий run 6 PASS/1 FAIL і виправлення TCP probe задокументовано; runtime/real data/grants незмінні, owned containers/volumes прибрано. Без push/deploy, нової міжпроєктної decision/theme немає; owners відкладено.
+Frontmatter/new links/sources/raw immutability/append-only log/whitespace перевірено; qmd refresh пропущено через сторонні git-pull hooks, індекс може відставати.

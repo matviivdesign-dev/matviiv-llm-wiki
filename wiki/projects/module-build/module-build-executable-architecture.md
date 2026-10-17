@@ -5,6 +5,8 @@ created: 2026-10-13
 updated: 2026-10-17
 status: active
 sources:
+  - raw/notes/2026-10-17-module-build-shutdown-faults-result.md
+  - raw/notes/2026-10-17-module-build-shutdown-faults-plan.md
   - raw/notes/2026-10-17-module-build-inflight-shutdown-result.md
   - raw/notes/2026-10-17-module-build-inflight-shutdown-plan.md
   - raw/notes/2026-10-17-module-build-backup-preflight-result.md
@@ -138,6 +140,17 @@ tags: [architecture, testing]
 ---
 # module.build-next — виконувана архітектура
 
+### Shutdown storage faults — 2026-10-17
+
+`1b168a2` локально: SHUTDOWN-AC6 додає SQL rejection і blocked save до actual main.ts/PG/browser gate.
+В обох випадках немає saved acknowledgement; чинний десятисекундний deadline завершує процес кодом 1
+(documents / http-and-maintenance). Last-committed bytes/timestamps і recovery versions збережені,
+новий процес/чистий браузер читає попередній стан. Runtime незмінний; це не гарантія порятунку незбережених змін.
+**793 основні + 7 full-stack тести**, type/lint/arch/docs PASS. Початковий run: 6 PASS/1 FAIL через TCP
+ECONNRESET у success control; артефакти збережені, probe тепер чекає саме ECONNREFUSED без довшого deadline.
+Докази: `raw/notes/2026-10-17-module-build-shutdown-faults-result.md`.
+Далі — pending WebSocket edits під час shutdown; owners відкладені, реальні дані/права незмінні — [[waiting]].
+
 ### In-flight shutdown — 2026-10-17
 
 `5bbc61b` + `eb36b2c` локально: SHUTDOWN-AC5 перевіряє actual main.ts під SIGTERM, коли admitted HTTP
@@ -146,8 +159,8 @@ restore чекає на commit у PostgreSQL. Нові HTTP-з’єднання 
 **793 основні тести**, 5 full-stack cases двічі, фінальні type/lint/arch/docs PASS. Початковий typecheck
 виявив необов’язковий порт у fixture; додано явну перевірку. Докази й межі:
 `raw/notes/2026-10-17-module-build-inflight-shutdown-result.md`.
-Це один контрольований HTTP drain, не всі WS edits, DB failure чи supervisor/deploy. Наступний gate —
-помилка/timeout storage під час shutdown; owner review лишається відкладеним, без grants — [[waiting]].
+Це один контрольований HTTP drain, не всі WS edits чи supervisor/deploy. Запланований тоді gate
+помилки/timeout storage закрито пізніше 17.10 (`1b168a2`, вище); owner review відкладено — [[waiting]].
 
 ### Backup restore preflight — 2026-10-17
 

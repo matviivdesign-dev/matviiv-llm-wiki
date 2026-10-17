@@ -4,6 +4,8 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-10-17
 sources:
+  - raw/notes/2026-10-17-module-build-shutdown-faults-result.md
+  - raw/notes/2026-10-17-module-build-shutdown-faults-plan.md
   - raw/notes/2026-10-17-module-build-inflight-shutdown-result.md
   - raw/notes/2026-10-17-module-build-inflight-shutdown-plan.md
   - raw/notes/2026-10-17-module-build-backup-preflight-result.md
@@ -170,6 +172,15 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-17] Shutdown storage-fault gate
+
+`1b168a2`: SQL rejection і blocked save у actual main.ts/PG/browser завершилися кодом 1 без saved;
+last-committed bytes/timestamps і recovery versions збереглися після restart. Runtime не змінено.
+793 основні + 7 full-stack тести, type/lint/arch/docs PASS. Initial run 6 PASS/1 FAIL: ECONNRESET у
+success-control probe; failure evidence збережено, probe виправлено без retries/довшого deadline.
+Контейнери/volumes прибрано; без real data/grants/push/deploy. Далі WS pending edits, owners відкладено.
+Джерела: `raw/notes/2026-10-17-module-build-shutdown-faults-{plan,result}.md`; [[module-build-executable-architecture]].
 
 ## [2026-10-17] In-flight HTTP shutdown gate
 

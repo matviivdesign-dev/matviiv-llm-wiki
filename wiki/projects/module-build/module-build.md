@@ -5,6 +5,7 @@ created: 2026-10-03
 updated: 2026-10-17
 status: active
 sources:
+  - raw/notes/2026-10-17-module-build-shutdown-faults-result.md
   - raw/notes/2026-10-17-module-build-inflight-shutdown-result.md
   - raw/notes/2026-10-17-module-build-backup-preflight-result.md
   - raw/notes/2026-10-17-module-build-owner-review-result.md
@@ -254,6 +255,10 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
 
 ## Зараз (2026-10-17)
 
+17.10, `1b168a2`: shutdown при SQL rejection/blocked save завершується кодом 1 без хибного saved;
+попередні committed data/recovery versions витримали restart. 793 основні + 7 full-stack тести PASS.
+Runtime незмінний; межі доказу — [[module-build-executable-architecture]], owners відкладені — [[waiting]].
+
 17.10, `eb36b2c`: actual main.ts дочекався admitted restore/PG commit під SIGTERM, exit 0,
 чистий браузер прочитав результат. 793 тести + 5 full-stack cases PASS; runtime незмінний.
 [[module-build-executable-architecture]]; owner review відкладено — [[waiting]].
@@ -358,7 +363,8 @@ retry; 356 тестів + 2 PostgreSQL-тести й ізольований brow
 Private media policy погоджено й реалізовано локально; інвентаризаційний інструмент готовий (`744e5da`).
 Scan, schema comparison, shader extraction fix (`f8662a6`) і погоджену adoption rehearsal на копії виконано 17.10.
 Owner review відкладено 17.10 за командою перейти далі, без grants. Backup preflight закрито `c96115f`;
-in-flight HTTP shutdown gate закрито `eb36b2c`. Далі — storage failure/timeout під час shutdown.
+In-flight HTTP shutdown gate закрито `eb36b2c`, storage failure/timeout — `1b168a2`.
+Далі — pending WebSocket edits під час shutdown, окремо від HTTP restore.
 Rollout ownership/cache й embedded SVG/plugin content лишаються окремими задачами;
 докази й обмеження — [[module-build-executable-architecture]].
 
