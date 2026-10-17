@@ -5,6 +5,7 @@ created: 2026-10-03
 updated: 2026-10-17
 status: active
 sources:
+  - raw/notes/2026-10-17-module-build-backup-preflight-result.md
   - raw/notes/2026-10-17-module-build-owner-review-result.md
   - raw/notes/2026-10-17-module-build-adoption-rehearsal-result.md
   - raw/notes/2026-10-17-module-build-adoption-preparation-result.md
@@ -252,6 +253,10 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
 
 ## Зараз (2026-10-17)
 
+17.10, `c96115f`: backup preflight відхиляє неповні копії й hard links до target writes.
+793 основні тести + owned PG drill із 6 negative cases PASS; [[module-build-executable-architecture]].
+42 owner decisions відкладено за командою перейти далі, без нових дозволів; [[waiting]].
+
 17.10: готовий приватний список 42 ресурсів із картинками й candidate team/file labels (6 файлів / 2 команди).
 11 збігів із локальними архівами не доводять ownership; 0 approvals/grants. Потрібні рішення власника:
 [[waiting]], докази й шлях до списку — [[module-build-executable-architecture]].
@@ -347,8 +352,10 @@ retry; 356 тестів + 2 PostgreSQL-тести й ізольований brow
 17.10 invite-only (`d986c18`) і server-protected preview (`8eb3fd4`) реалізовані локально.
 Private media policy погоджено й реалізовано локально; інвентаризаційний інструмент готовий (`744e5da`).
 Scan, schema comparison, shader extraction fix (`f8662a6`) і погоджену adoption rehearsal на копії виконано 17.10.
-Далі — незалежна перевірка owners, rollout legacy ownership/cache та безпечне представлення embedded SVG/plugin
-content. Докази й обмеження — [[module-build-executable-architecture]].
+Owner review відкладено 17.10 за командою перейти далі, без grants. Backup preflight закрито `c96115f`;
+наступний незалежний локальний gate — in-flight graceful shutdown із actual main.ts/PG.
+Rollout ownership/cache й embedded SVG/plugin content лишаються окремими задачами;
+докази й обмеження — [[module-build-executable-architecture]].
 
 2026-10-15 (після `bc367d5`): решта пакета 26 — курсори агента й рамкування варіантів; картинки, контури, булеві,
 SVG і веб-картинки для агента; підказки під тип файла й 3D-критик; контекст із кожним повідомленням; плаваючий чат.

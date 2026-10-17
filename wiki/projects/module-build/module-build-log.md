@@ -4,6 +4,8 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-10-17
 sources:
+  - raw/notes/2026-10-17-module-build-backup-preflight-result.md
+  - raw/notes/2026-10-17-module-build-backup-preflight-plan.md
   - raw/notes/2026-10-17-module-build-owner-review-result.md
   - raw/notes/2026-10-17-module-build-owner-review-plan.md
   - raw/notes/2026-10-17-module-build-adoption-rehearsal-result.md
@@ -166,6 +168,16 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-17] Backup restore preflight
+
+`c96115f` локально: hard links і неповний bundle з matching manifest відхиляються; 6 negative variants
+у PG drill не створили target DB/files, повна копія відновилась. 21 focused / 793 основні тести,
+1 PG drill, lint/type/arch/docs PASS; початкові 16 failures збережено в джерелі.
+План/докази: `raw/notes/2026-10-17-module-build-backup-preflight-plan.md`,
+`raw/notes/2026-10-17-module-build-backup-preflight-result.md`.
+Owner review відкладено за командою перейти далі; без original DB, grants, push/deploy.
+Temporary synthetic PG/volume прибрано; це не production CLI/off-host backup.
 
 ## [2026-10-17] Приватний owner-review packet
 

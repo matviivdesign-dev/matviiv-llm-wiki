@@ -5,6 +5,8 @@ created: 2026-10-13
 updated: 2026-10-17
 status: active
 sources:
+  - raw/notes/2026-10-17-module-build-backup-preflight-result.md
+  - raw/notes/2026-10-17-module-build-backup-preflight-plan.md
   - raw/notes/2026-10-17-module-build-owner-review-result.md
   - raw/notes/2026-10-17-module-build-owner-review-plan.md
   - raw/notes/2026-10-17-module-build-adoption-rehearsal-result.md
@@ -133,6 +135,17 @@ sources:
 tags: [architecture, testing]
 ---
 # module.build-next — виконувана архітектура
+
+### Backup restore preflight — 2026-10-17
+
+`c96115f` локально: перевірка копії відхиляє hard links і неповний склад навіть за правильних hashes.
+Owned PG drill перевіряє 6 відмов **до створення target DB/копіювання файлів**, а потім успішне
+відновлення повного SQL+disk bundle. 21 focused / **793 основні тести**, 1 PG drill, lint/type/arch/docs PASS.
+Початкові 16 failing tests збережено в доказах; джерело:
+`raw/notes/2026-10-17-module-build-backup-preflight-result.md`.
+Це tooling/test gate, не production restore CLI, off-host backup чи cross-store atomicity.
+За командою «переходь до наступної задачі» owner review відкладено без grants; реальні дані не чіпали.
+Наступний незалежний локальний gate — in-flight graceful shutdown із actual main.ts/PG; рішення — [[waiting]].
 
 ### Приватні картинки й custom fonts — 2026-10-17
 

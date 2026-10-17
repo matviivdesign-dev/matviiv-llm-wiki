@@ -4,6 +4,7 @@ title: "Me"
 created: 2026-07-26
 updated: 2026-10-17
 sources:
+  - raw/notes/2026-10-17-module-build-backup-preflight-result.md
   - raw/notes/2026-10-17-module-build-owner-review-result.md
   - raw/notes/2026-10-17-module-build-adoption-rehearsal-result.md
   - raw/notes/2026-10-17-module-build-adoption-preparation-result.md
@@ -91,6 +92,10 @@ tags: []
 питання до wiki — [[questions]]; збережені відповіді — `answers/`.
 
 ## Зараз (2026-10-17)
+
+17.10, `c96115f`: перейшли від відкладеного owner review до backup preflight: неповні/пошкоджені копії
+зупиняються до target writes у synthetic drill. 793 тести + PG drill PASS; реальні дані/права незмінні.
+[[module-build-executable-architecture]], [[waiting]].
 
 17.10: підготовлено приватний offline список 42 media-ресурсів із прев’ю та командами-кандидатами.
 11 byte matches із локальними архівами — не ownership proof; 0 grants. Потрібне моє рішення за точними

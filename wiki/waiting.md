@@ -4,6 +4,7 @@ title: "Чекає на Богдана"
 created: 2026-10-12
 updated: 2026-10-17
 sources:
+  - raw/notes/2026-10-17-module-build-backup-preflight-result.md
   - raw/notes/2026-10-17-module-build-owner-review-result.md
   - raw/notes/2026-10-17-module-build-adoption-rehearsal-result.md
   - raw/notes/2026-10-17-module-build-adoption-rehearsal-approval.md
@@ -70,6 +71,8 @@ ingest: що вирішено — закреслюється з датою й л
 ## module.build — новий застосунок (`~/module.build-next`)
 
 - 2026-10-17 — **підтвердити доступ для точних номерів із приватного списку 42 ресурсів**:
+  **Відкладено пізніше 17.10:** Богдан «переходь до наступної задачі»; без approvals/grants,
+  продовжено незалежні synthetic backup checks (`c96115f`). Це не блокер всього архітектурного треку.
   `module.build-next/test-results/ownership-review-pO8wuZ/review.html` (42 previews, 6 файлів, 2 команди).
   Вказати номери → дозволена команда → підстава; сумнівні залишити закритими. JSON прив’язаний до hashes,
   усі рішення зараз null. 11 matches із архівами не є дозволом. «Далі» не означає approve-all.

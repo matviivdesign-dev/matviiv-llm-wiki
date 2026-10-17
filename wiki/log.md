@@ -2021,3 +2021,9 @@ Frontmatter/new links/sources/raw immutability/append-only log/whitespace пер
 Джерела: `raw/notes/2026-10-17-module-build-owner-review-plan.md`, `raw/notes/2026-10-17-module-build-owner-review-result.md`. 42 offline previews, 6 files/2 teams; 11 archive byte matches, 0 owner approvals/grants. Chromium report QA пройшло; tracked runtime незмінний.
 Оновлено architecture/hub/project log/me/waiting/index. Private reports поза Git; restored metadata read-only, original/capture незмінні, temporary DB прибрано. Потрібні точні owner decisions; без push/deploy, нової міжпроєктної decision/theme немає.
 Frontmatter/new links/sources/raw immutability/append-only log/whitespace перевірено. qmd refresh пропущено через сторонні git-pull commands, індекс може відставати.
+
+## [2026-10-17] ingest | module.build — backup restore preflight
+
+`c96115f`: 793 основні тести + 1 owned PG drill із 6 відмовами до target writes; hard links та неповні bundles закрито. Джерела: `raw/notes/2026-10-17-module-build-backup-preflight-plan.md`, `raw/notes/2026-10-17-module-build-backup-preflight-result.md`.
+Оновлено architecture/hub/project log/me/waiting/index. Owner review відкладено за командою перейти далі; grants/original DB незмінні. Synthetic container/volume прибрано; без push/deploy, нової міжпроєктної decision/theme немає.
+Frontmatter/new links/sources/raw immutability/append-only log/whitespace перевірено; qmd refresh пропущено через сторонні git-pull commands, індекс може відставати.
