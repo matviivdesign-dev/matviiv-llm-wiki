@@ -5,6 +5,7 @@ created: 2026-10-03
 updated: 2026-10-17
 status: active
 sources:
+  - raw/notes/2026-10-17-module-build-debounce-shutdown-result.md
   - raw/notes/2026-10-17-module-build-ws-shutdown-result.md
   - raw/notes/2026-10-17-module-build-shutdown-faults-result.md
   - raw/notes/2026-10-17-module-build-inflight-shutdown-result.md
@@ -256,6 +257,10 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
 
 ## Зараз (2026-10-17)
 
+17.10, `502701f`: перевірено shutdown після WS acceptance до SQL attempt і forced debounce flush.
+794 основні + 10 full-stack тести PASS; runtime незмінний. Далі multi-document drain;
+докази/межі — [[module-build-executable-architecture]], owners відкладено — [[waiting]].
+
 17.10, `c3c5a8c`: pending WS edit витримує shutdown/restart після commit; при deadline лишається
 попередній записаний стан без хибного saved. 793 основні + 9 full-stack тести PASS, runtime незмінний.
 Докази/межі — [[module-build-executable-architecture]]; owners відкладені — [[waiting]].
@@ -369,7 +374,8 @@ Private media policy погоджено й реалізовано локальн
 Scan, schema comparison, shader extraction fix (`f8662a6`) і погоджену adoption rehearsal на копії виконано 17.10.
 Owner review відкладено 17.10 за командою перейти далі, без grants. Backup preflight закрито `c96115f`;
 In-flight HTTP shutdown gate закрито `eb36b2c`, storage failure/timeout — `1b168a2`.
-WS edit, вже в SQL, закрито `c3c5a8c`. Далі — accepted update у debounce до початку запису.
+WS edit, вже в SQL, закрито `c3c5a8c`; pre-store/forced debounce flush — `502701f`.
+Далі — одночасне завершення кількох документів, включно з одним заблокованим записом.
 Rollout ownership/cache й embedded SVG/plugin content лишаються окремими задачами;
 докази й обмеження — [[module-build-executable-architecture]].
 

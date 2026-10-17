@@ -5,6 +5,8 @@ created: 2026-10-13
 updated: 2026-10-17
 status: active
 sources:
+  - raw/notes/2026-10-17-module-build-debounce-shutdown-result.md
+  - raw/notes/2026-10-17-module-build-debounce-shutdown-plan.md
   - raw/notes/2026-10-17-module-build-ws-shutdown-result.md
   - raw/notes/2026-10-17-module-build-ws-shutdown-plan.md
   - raw/notes/2026-10-17-module-build-shutdown-faults-result.md
@@ -142,6 +144,17 @@ tags: [architecture, testing]
 ---
 # module.build-next — виконувана архітектура
 
+### Pre-store debounce shutdown — 2026-10-17
+
+`502701f` локально: SHUTDOWN-AC8 перевіряє прийнятий browser WS edit без SQL INSERT attempt
+безпосередньо перед SIGTERM; далі blocked write → commit → exit 0 → fresh-browser x=81.
+AC9 окремо доводить native forced flush з незмінним fake clock; це in-memory/direct test, не PG.
+**794 основні + 10 full-stack тести**, build/type/lint/arch/docs PASS; runtime незмінний.
+Початковий AC9 timeout збережено: fake clock блокував zero-delay unload; виконується лише turn 0ms,
+без очікування debounce/довших deadlines. SQL witness і сигнал не атомарні — не всі interleavings доведено.
+Докази: `raw/notes/2026-10-17-module-build-debounce-shutdown-result.md`.
+Далі — кілька відкритих документів, зокрема один blocked writer; owners відкладено — [[waiting]].
+
 ### Pending WebSocket shutdown — 2026-10-17
 
 `c3c5a8c` локально: SHUTDOWN-AC7 перевіряє реальне browser key-edit, вже заблоковане на PG commit.
@@ -152,7 +165,7 @@ Unlock дає exit 0 і новий стан у чистому браузері; 
 Початкові 2 failures збережено: тест помилково вимагав physical socket close до commit;
 розділено protocol CLOSE/transport close, додано positive receipt control без довших deadlines/retries.
 Докази: `raw/notes/2026-10-17-module-build-ws-shutdown-result.md`.
-Далі — accepted WS update у debounce до початку SQL; owners відкладено — [[waiting]].
+Запланований pre-store gate закрито пізніше 17.10 (`502701f`, вище); owners відкладено — [[waiting]].
 
 ### Shutdown storage faults — 2026-10-17
 

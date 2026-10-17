@@ -4,6 +4,8 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-10-17
 sources:
+  - raw/notes/2026-10-17-module-build-debounce-shutdown-result.md
+  - raw/notes/2026-10-17-module-build-debounce-shutdown-plan.md
   - raw/notes/2026-10-17-module-build-ws-shutdown-result.md
   - raw/notes/2026-10-17-module-build-ws-shutdown-plan.md
   - raw/notes/2026-10-17-module-build-shutdown-faults-result.md
@@ -174,6 +176,16 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-17] Pre-store debounce shutdown gate
+
+`502701f`: accepted WS edit/no INSERT witness перед SIGTERM, commit/restart; окремий native test
+доводить forced flush без просування debounce clock. 794 основні + 10 full-stack тести,
+build/type/lint/arch/docs PASS; runtime незмінний. Initial focused 10 PASS/1 timeout збережено:
+після виправлення fake-clock zero-delay unload — 11/11 PASS, без довших deadlines/retries.
+Owned container/volume прибрано; real data/grants незмінні, без push/deploy. Далі multi-document drain.
+Джерела: `raw/notes/2026-10-17-module-build-debounce-shutdown-plan.md`,
+`raw/notes/2026-10-17-module-build-debounce-shutdown-result.md`; [[module-build-executable-architecture]].
 
 ## [2026-10-17] Pending WebSocket shutdown gate
 

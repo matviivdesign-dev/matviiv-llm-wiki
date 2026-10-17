@@ -2045,3 +2045,9 @@ Frontmatter/new links/sources/raw immutability/append-only log/whitespace пер
 `c3c5a8c`: pending WS commit/deadline gate, 793 основні + 9 full-stack тести, build/type/lint/arch/docs PASS. Джерела: `raw/notes/2026-10-17-module-build-ws-shutdown-plan.md`, `raw/notes/2026-10-17-module-build-ws-shutdown-result.md`; початкові 2 failures й уточнення subscription/transport close збережено.
 Оновлено architecture/hub/project log/me/waiting/index; runtime/real data/grants незмінні, owned containers/volumes прибрано. Без push/deploy, нової міжпроєктної decision/theme немає; owners відкладені, далі pre-store debounce.
 Frontmatter/new links/sources/raw immutability/append-only log/whitespace перевірено; qmd refresh пропущено через сторонні git-pull hooks, індекс може відставати.
+
+## [2026-10-17] ingest | module.build — pre-store debounce shutdown
+
+`502701f`: accepted/pre-SQL signal gate + frozen-clock native flush, 794 основні + 10 full-stack тести, build/type/lint/arch/docs PASS. Джерела: `raw/notes/2026-10-17-module-build-debounce-shutdown-plan.md`, `raw/notes/2026-10-17-module-build-debounce-shutdown-result.md`; initial AC9 timeout/zero-delay correction збережено.
+Оновлено architecture/hub/project log/me/waiting/index; runtime/real data/grants незмінні, owned container/volume прибрано. Без push/deploy, нової міжпроєктної decision/theme немає; owners відкладені, далі multi-document drain.
+Frontmatter/new links/sources/raw immutability/append-only log/whitespace перевірено; qmd refresh пропущено через сторонні git-pull hooks, індекс може відставати.

@@ -4,6 +4,7 @@ title: "Me"
 created: 2026-07-26
 updated: 2026-10-17
 sources:
+  - raw/notes/2026-10-17-module-build-debounce-shutdown-result.md
   - raw/notes/2026-10-17-module-build-ws-shutdown-result.md
   - raw/notes/2026-10-17-module-build-shutdown-faults-result.md
   - raw/notes/2026-10-17-module-build-inflight-shutdown-result.md
@@ -96,8 +97,12 @@ tags: []
 
 ## Зараз (2026-10-17)
 
+17.10, `502701f`: shutdown pre-store/forced debounce flush перевірено; 794 основні + 10 full-stack
+тести PASS, runtime незмінний. Далі кілька документів — [[module-build-executable-architecture]];
+owners лишаються відкладеними — [[waiting]].
+
 17.10, `c3c5a8c`: pending WS edits перевірено на commit/deadline під час shutdown;
-793 основні + 9 full-stack тести PASS, runtime незмінний. Далі pre-store debounce —
+793 основні + 9 full-stack тести PASS, runtime незмінний. Запланований pre-store gate закрито пізніше (`502701f`) —
 [[module-build-executable-architecture]], owners відкладені — [[waiting]].
 
 17.10, `1b168a2`: перевірено SQL failure/timeout під час shutdown — чесний exit 1, попередні дані
