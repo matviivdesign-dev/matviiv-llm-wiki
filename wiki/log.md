@@ -2027,3 +2027,9 @@ Frontmatter/new links/sources/raw immutability/append-only log/whitespace пер
 `c96115f`: 793 основні тести + 1 owned PG drill із 6 відмовами до target writes; hard links та неповні bundles закрито. Джерела: `raw/notes/2026-10-17-module-build-backup-preflight-plan.md`, `raw/notes/2026-10-17-module-build-backup-preflight-result.md`.
 Оновлено architecture/hub/project log/me/waiting/index. Owner review відкладено за командою перейти далі; grants/original DB незмінні. Synthetic container/volume прибрано; без push/deploy, нової міжпроєктної decision/theme немає.
 Frontmatter/new links/sources/raw immutability/append-only log/whitespace перевірено; qmd refresh пропущено через сторонні git-pull commands, індекс може відставати.
+
+## [2026-10-17] ingest | module.build — in-flight shutdown
+
+`5bbc61b` + `eb36b2c`: SIGTERM дочекався admitted restore/PG commit; 793 тести + 5 full-stack cases, фінальні type/lint/arch/docs PASS. Джерела: `raw/notes/2026-10-17-module-build-inflight-shutdown-plan.md`, `raw/notes/2026-10-17-module-build-inflight-shutdown-result.md`.
+Оновлено architecture/hub/project log/me/waiting/index; початковий fixture typecheck failure і виправлення збережено. Runtime/original data/grants незмінні, temporary containers/volumes прибрано; без push/deploy, нової міжпроєктної decision/theme немає.
+Frontmatter/new links/sources/raw immutability/append-only log/whitespace перевірено; qmd refresh пропущено через сторонні git-pull commands, індекс може відставати.

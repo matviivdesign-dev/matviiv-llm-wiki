@@ -4,6 +4,8 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-10-17
 sources:
+  - raw/notes/2026-10-17-module-build-inflight-shutdown-result.md
+  - raw/notes/2026-10-17-module-build-inflight-shutdown-plan.md
   - raw/notes/2026-10-17-module-build-backup-preflight-result.md
   - raw/notes/2026-10-17-module-build-backup-preflight-plan.md
   - raw/notes/2026-10-17-module-build-owner-review-result.md
@@ -168,6 +170,16 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-17] In-flight HTTP shutdown gate
+
+`5bbc61b` + `eb36b2c`: actual main.ts під SIGTERM дочекався заблокованого PG commit admitted restore,
+повернув saved, exit 0; новий процес/браузер прочитав результат. Runtime незмінний.
+793 тести, 5 full-stack cases двічі, фінальні type/lint/arch/docs PASS. Початковий typecheck failure
+у fixture port і передчасний запис про його успіх виправлено та збережено в доказах.
+Джерела: `raw/notes/2026-10-17-module-build-inflight-shutdown-plan.md`,
+`raw/notes/2026-10-17-module-build-inflight-shutdown-result.md`.
+Owned containers/volumes прибрано; no original data/grants/push/deploy. Далі failed/timed-out storage drain.
 
 ## [2026-10-17] Backup restore preflight
 

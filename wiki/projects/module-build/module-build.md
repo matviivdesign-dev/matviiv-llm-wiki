@@ -5,6 +5,7 @@ created: 2026-10-03
 updated: 2026-10-17
 status: active
 sources:
+  - raw/notes/2026-10-17-module-build-inflight-shutdown-result.md
   - raw/notes/2026-10-17-module-build-backup-preflight-result.md
   - raw/notes/2026-10-17-module-build-owner-review-result.md
   - raw/notes/2026-10-17-module-build-adoption-rehearsal-result.md
@@ -253,6 +254,10 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
 
 ## Зараз (2026-10-17)
 
+17.10, `eb36b2c`: actual main.ts дочекався admitted restore/PG commit під SIGTERM, exit 0,
+чистий браузер прочитав результат. 793 тести + 5 full-stack cases PASS; runtime незмінний.
+[[module-build-executable-architecture]]; owner review відкладено — [[waiting]].
+
 17.10, `c96115f`: backup preflight відхиляє неповні копії й hard links до target writes.
 793 основні тести + owned PG drill із 6 negative cases PASS; [[module-build-executable-architecture]].
 42 owner decisions відкладено за командою перейти далі, без нових дозволів; [[waiting]].
@@ -353,7 +358,7 @@ retry; 356 тестів + 2 PostgreSQL-тести й ізольований brow
 Private media policy погоджено й реалізовано локально; інвентаризаційний інструмент готовий (`744e5da`).
 Scan, schema comparison, shader extraction fix (`f8662a6`) і погоджену adoption rehearsal на копії виконано 17.10.
 Owner review відкладено 17.10 за командою перейти далі, без grants. Backup preflight закрито `c96115f`;
-наступний незалежний локальний gate — in-flight graceful shutdown із actual main.ts/PG.
+in-flight HTTP shutdown gate закрито `eb36b2c`. Далі — storage failure/timeout під час shutdown.
 Rollout ownership/cache й embedded SVG/plugin content лишаються окремими задачами;
 докази й обмеження — [[module-build-executable-architecture]].
 

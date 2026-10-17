@@ -5,6 +5,8 @@ created: 2026-10-13
 updated: 2026-10-17
 status: active
 sources:
+  - raw/notes/2026-10-17-module-build-inflight-shutdown-result.md
+  - raw/notes/2026-10-17-module-build-inflight-shutdown-plan.md
   - raw/notes/2026-10-17-module-build-backup-preflight-result.md
   - raw/notes/2026-10-17-module-build-backup-preflight-plan.md
   - raw/notes/2026-10-17-module-build-owner-review-result.md
@@ -136,6 +138,17 @@ tags: [architecture, testing]
 ---
 # module.build-next — виконувана архітектура
 
+### In-flight shutdown — 2026-10-17
+
+`5bbc61b` + `eb36b2c` локально: SHUTDOWN-AC5 перевіряє actual main.ts під SIGTERM, коли admitted HTTP
+restore чекає на commit у PostgreSQL. Нові HTTP-з’єднання вже закриті, процес чекає; після unlock —
+200/saved, exit 0 і правильний стан у новому процесі/чистому браузері. Runtime змін не потребував.
+**793 основні тести**, 5 full-stack cases двічі, фінальні type/lint/arch/docs PASS. Початковий typecheck
+виявив необов’язковий порт у fixture; додано явну перевірку. Докази й межі:
+`raw/notes/2026-10-17-module-build-inflight-shutdown-result.md`.
+Це один контрольований HTTP drain, не всі WS edits, DB failure чи supervisor/deploy. Наступний gate —
+помилка/timeout storage під час shutdown; owner review лишається відкладеним, без grants — [[waiting]].
+
 ### Backup restore preflight — 2026-10-17
 
 `c96115f` локально: перевірка копії відхиляє hard links і неповний склад навіть за правильних hashes.
@@ -145,7 +158,7 @@ Owned PG drill перевіряє 6 відмов **до створення targe
 `raw/notes/2026-10-17-module-build-backup-preflight-result.md`.
 Це tooling/test gate, не production restore CLI, off-host backup чи cross-store atomicity.
 За командою «переходь до наступної задачі» owner review відкладено без grants; реальні дані не чіпали.
-Наступний незалежний локальний gate — in-flight graceful shutdown із actual main.ts/PG; рішення — [[waiting]].
+Запланований тут in-flight HTTP shutdown gate виконано пізніше 17.10 (вище); рішення — [[waiting]].
 
 ### Приватні картинки й custom fonts — 2026-10-17
 
