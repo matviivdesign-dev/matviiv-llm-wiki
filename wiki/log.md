@@ -1897,3 +1897,9 @@ index. Рішень у decisions/ нема (лише Otie); теми нема �
 Сирий запис `raw/projects/otie/2026-10-17-hunts-2-3-appstore-prep.md`. Оновлено хаб [[otie]], [[otie-log]], [[otie-release]], [[otie-app-store]], [[otie-search]],
 тему [[green-tests-miss-what-a-hunt-finds]] (третій приклад; прибрано зайві зворотні скісні риски в шляхах), me, waiting (+1 блок,
 9 пунктів; push — вирішено «поки ні»). Нових сторінок і рішень нема. qmd не оновлено: гілка в worktree.
+
+## [2026-10-18] ingest | otie — Налаштування, рядок меню, «Подяки», сповіщення, пам'ять
+
+Сирий запис `raw/projects/otie/2026-10-18-settings-notifications-session.md`. Нові сторінки [[otie-notifications]] і тема [[claude-design-mockups-to-code]]
+(3 джерела). Оновлено хаб [[otie]], [[otie-log]], me, waiting (+1 блок, 9 пунктів; 1 закреслено), index. Рішення не
+заводив — стосується одного проекту. qmd не оновлено: гілка в worktree.
