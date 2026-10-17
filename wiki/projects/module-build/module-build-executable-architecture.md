@@ -5,6 +5,8 @@ created: 2026-10-13
 updated: 2026-10-17
 status: active
 sources:
+  - raw/notes/2026-10-17-module-build-preview-refresh-implementation.md
+  - raw/notes/2026-10-17-module-build-preview-refresh-plan.md
   - raw/notes/2026-10-17-module-build-protected-preview-implementation.md
   - raw/notes/2026-10-17-module-build-protected-preview-plan.md
   - raw/notes/2026-10-17-module-build-invite-registration-implementation.md
@@ -118,6 +120,13 @@ tags: [architecture, testing]
 
 ### Protected preview — реалізовано локально 2026-10-17
 
+Продовження 17.10, **`2210186` локально**: viewer переходить із видаленого активного слайда на доступний; зміна selected pages
+створює нову navigation scope. При закритті viewer звільняються його thumbnail blob URL; failed refresh
+прибирає canvas, Reload повторно перевіряє доступ. **PREVIEW-AC6** додано до виконуваної архітектури.
+Новий browser case спочатку впав на видаленому слайді, після виправлення всі 4 full-stack пройшли (38.3 с).
+770 unit/contract, lint/type/arch/docs і pinned UI пройшли; snapshots незмінні. Докази й межі —
+`raw/notes/2026-10-17-module-build-preview-refresh-implementation.md`; це не memory budget для довго відкритого viewer.
+
 **`8eb3fd4`**, без push/deploy. План до коду — `raw/notes/2026-10-17-module-build-protected-preview-plan.md`;
 реалізація й докази — `raw/notes/2026-10-17-module-build-protected-preview-implementation.md`.
 
@@ -126,7 +135,7 @@ tags: [architecture, testing]
 - Коментарі обмежені page/thread/frame; session/link/permission перевіряються знову після очікування document turn.
   Відкликане посилання не допускає queued mutation. Ширші права учасника через звичайний доступ збережені.
 - Viewer опитує HTTP без source WS/draft journal; відмова/помилка очищає перегляд. 2 с interval / 10 с deadline —
-  параметри реалізації, не production SLO. MB-PREVIEW-001 зв'язує правила, контракт і п'ять AC з тестами.
+  параметри реалізації, не production SLO. MB-PREVIEW-001 спочатку зв'язував п'ять AC; продовження 17.10 додало AC6.
 - Пройшли: **770 unit/contract, 52 access PG, 3 persistence PG, 4 full-stack**, type/lint/arch/docs і pinned UI.
   Початкові три recovery timeout/freshness failures та один browser saved-status timeout збережено в джерелі;
   послідовні прогони пройшли без зміни deadlines/assertions. Причину всіх timing-збоїв не оголошено закритою.

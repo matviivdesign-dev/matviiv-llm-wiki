@@ -4,6 +4,7 @@ title: "Log"
 created: 2026-07-26
 updated: 2026-10-17
 sources:
+  - raw/notes/2026-10-17-module-build-preview-refresh-implementation.md
   - raw/notes/2026-10-17-module-build-protected-preview-implementation.md
   - raw/notes/2026-10-17-module-build-invite-registration-implementation.md
   - raw/notes/2026-10-17-module-build-invite-only-figma-sharing.md
@@ -1966,3 +1967,9 @@ qmd refresh не виконано через описані вище сторо�
 Код `8eb3fd4` локально: server-side selected-page DTO, source WS denial, scoped comments/revocation; 770 основних, 52 access PG, 3 persistence PG, 4 full-stack і pinned UI пройшли. Початкові failures збережено в capture.
 План — `raw/notes/2026-10-17-module-build-protected-preview-plan.md`, результат — `raw/notes/2026-10-17-module-build-protected-preview-implementation.md`; оновлено architecture/hub/log/me/waiting/index. Нової міжпроєктної decision/theme немає: реалізація погодженого доступу.
 Public media policy й embedded compatibility лишаються відкритими; без push/deploy. qmd refresh пропущено через сторонні custom git-pull commands, пошуковий індекс може відставати.
+
+## [2026-10-17] ingest | module.build — preview refresh/navigation
+
+Код `2210186` локально: видалений слайд/scope reset, thumbnail URL cleanup, PREVIEW-AC6. До fix новий browser case падав; після — 4 full-stack, 770 основних і pinned UI PASS, snapshots незмінні.
+План і результат: `raw/notes/2026-10-17-module-build-preview-refresh-plan.md`, `raw/notes/2026-10-17-module-build-preview-refresh-implementation.md`; оновлено architecture/hub/project log/me/waiting/index. Нової міжпроєктної decision/theme немає.
+Public media policy лишається відкритою; без push/deploy. qmd refresh пропущено через сторонні custom git-pull commands, індекс може відставати.

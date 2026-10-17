@@ -4,6 +4,7 @@ title: "Me"
 created: 2026-07-26
 updated: 2026-10-17
 sources:
+  - raw/notes/2026-10-17-module-build-preview-refresh-implementation.md
   - raw/notes/2026-10-17-module-build-protected-preview-implementation.md
   - raw/notes/2026-10-17-module-build-invite-registration-implementation.md
   - raw/notes/2026-10-17-module-build-invite-only-figma-sharing.md
@@ -81,6 +82,9 @@ tags: []
 питання до wiki — [[questions]]; збережені відповіді — `answers/`.
 
 ## Зараз (2026-10-17)
+
+17.10, `2210186` локально: preview не застрягає на видаленому слайді, скидає navigation scope й звільняє thumbnail URL;
+4 full-stack, 770 основних і pinned UI пройшли — [[module-build-executable-architecture]]. Media policy не змінено.
 
 17.10: після invite-only (`d986c18`) реалізовано protected preview (`8eb3fd4`) — сервер віддає лише вибрані
 сторінки без source WS/history; 770 основних, 52 access PG, 3 persistence PG, 4 full-stack і pinned UI пройшли.

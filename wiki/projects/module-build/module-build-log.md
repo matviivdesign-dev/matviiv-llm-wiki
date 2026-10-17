@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-10-17
 sources:
+  - raw/notes/2026-10-17-module-build-preview-refresh-implementation.md
   - raw/notes/2026-10-17-module-build-protected-preview-implementation.md
   - raw/notes/2026-10-17-module-build-invite-registration-implementation.md
   - raw/notes/2026-10-17-module-build-invite-only-figma-sharing.md
@@ -149,6 +150,15 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-17] Preview refresh/navigation і thumbnail lifecycle
+
+`2210186` локально: fallback після видалення активного слайда, свіжа navigation scope при зміні сторінок,
+revoke thumbnail URL при unmount. Новий browser case спочатку відтворив зависання; після fix 4 full-stack,
+770 основних, lint/type/arch/docs і pinned UI пройшли. PREVIEW-AC6; snapshots незмінні, без push/deploy.
+План і докази — `raw/notes/2026-10-17-module-build-preview-refresh-plan.md`,
+`raw/notes/2026-10-17-module-build-preview-refresh-implementation.md`; [[module-build-executable-architecture]].
+Media policy у [[waiting]] лишається відкритою; long-lived-view memory budget не заявлено виконаним.
 
 ## [2026-10-17] Protected preview реалізовано й перевірено
 

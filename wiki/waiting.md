@@ -4,6 +4,7 @@ title: "Чекає на Богдана"
 created: 2026-10-12
 updated: 2026-10-17
 sources:
+  - raw/notes/2026-10-17-module-build-preview-refresh-implementation.md
   - raw/notes/2026-10-17-module-build-protected-preview-implementation.md
   - raw/notes/2026-10-17-module-build-invite-registration-implementation.md
   - raw/notes/2026-10-17-module-build-invite-only-figma-sharing.md
@@ -64,6 +65,8 @@ ingest: що вирішено — закреслюється з датою й л
   `raw/notes/2026-10-17-module-build-invite-registration-implementation.md`. **Оновлення 17.10:** документний preview
   уже захищено локально (`8eb3fd4`), public media policy навмисно не змінено; питання лишається відкритим.
   Докази/межі: `raw/notes/2026-10-17-module-build-protected-preview-implementation.md`.
+  Продовження 17.10 виправило refresh/navigation і thumbnail cleanup, але не змінює це відкрите рішення:
+  `raw/notes/2026-10-17-module-build-preview-refresh-implementation.md`.
 - 2026-10-17 — runtime security після локальних fixes ([[module-build-executable-architecture]]):
   ~~signup лише для запрошеної команди чи public signup? Як має працювати sharing?~~
   **Вирішено 17.10:** реєстрація лише за запрошенням; sharing як у Figma — file access і окремий

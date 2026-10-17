@@ -5,6 +5,7 @@ created: 2026-10-03
 updated: 2026-10-17
 status: active
 sources:
+  - raw/notes/2026-10-17-module-build-preview-refresh-implementation.md
   - raw/notes/2026-10-17-module-build-protected-preview-implementation.md
   - raw/notes/2026-10-17-module-build-invite-registration-implementation.md
   - raw/notes/2026-10-17-module-build-invite-only-figma-sharing.md
@@ -241,6 +242,9 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
   підготувати продукт до проду і спільного використання» — де й як саме сервер, ще TBD.
 
 ## Зараз (2026-10-17)
+
+17.10, `2210186` локально: виправлено preview-навігацію після видалення слайда/зміни доступних сторінок і очищення
+thumbnail URL; 4 full-stack, 770 основних і pinned UI пройшли. Докази — [[module-build-executable-architecture]].
 
 17.10, `8eb3fd4` локально: після invite-only (`d986c18`) реалізовано server-protected preview вибраних сторінок,
 без source WS/history. 770 основних, 52 access PG, 3 persistence PG, 4 full-stack і pinned UI пройшли;
