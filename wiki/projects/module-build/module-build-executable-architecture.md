@@ -5,6 +5,11 @@ created: 2026-10-13
 updated: 2026-10-17
 status: active
 sources:
+  - raw/notes/2026-10-17-module-build-release-gates-commit.md
+  - raw/notes/2026-10-17-module-build-http-close-verification.md
+  - raw/notes/2026-10-17-module-build-continue-until-complete.md
+  - raw/notes/2026-10-17-module-build-fullstack-readiness.md
+  - raw/notes/2026-10-17-module-build-recovery-runtime-gates.md
   - raw/notes/2026-10-17-module-build-final-regressions.md
   - raw/notes/2026-10-17-module-build-architecture-continuation.md
   - raw/notes/2026-10-17-module-build-release-security-shutdown.md
@@ -106,6 +111,36 @@ sources:
 tags: [architecture, testing]
 ---
 # module.build-next — виконувана архітектура
+
+### Продовження 2026-10-17: full-stack, migrations, recovery і runtime security
+
+За командою працювати послідовно виконано наступні локальні зрізи. Джерело:
+`raw/notes/2026-10-17-module-build-recovery-runtime-gates.md`; попередній browser/readiness етап —
+`raw/notes/2026-10-17-module-build-fullstack-readiness.md`. Код: `c520fb5` + локальні зміни до коміту.
+
+Фінал цього продовження: **`f898290`**, локально, без push/deploy. Чиста копія staged inputs пройшла
+npm ci/lint/type/arch/docs і 764 тести; повторно 45 access + 3 persistence PG та 3 full-stack сценарії.
+Джерело: `raw/notes/2026-10-17-module-build-release-gates-commit.md`. Чужі незавершені правки не включено.
+
+- **Full-stack:** built UI → справжня session/HTTP/WS → PostgreSQL → SIGTERM/restart → чистий browser reload;
+  foreign tenant і revoked session відхиляються. `/ready` 503 при paused DB, `/health` лишається 200.
+- **Міграції:** committed baseline + additive `flow_jobs`, explicit CLI, hash/history guard, session lock,
+  transactional apply. Сім PG сценаріїв включають upgrade зі збереженням даних і rollback після збою.
+- **Відновлення:** synthetic SQL + файли/конфіг відновлюються в окрему DB; Yjs/recovery/ownership/asset bytes
+  та SHA256 inventory збігаються. Це локальний drill, не налаштований off-host backup чи виміряний RTO.
+- **Безпека:** відтворено й закрито чужий Flow job polling; SVG assets не виконують scripts; binary uploads
+  обмежені під час читання; `npm start` примусово production. Signup/share policy та загальні resource limits відкриті.
+- **Докази цього зрізу:** 761 tests / 98 files; 45 access + 3 persistence + 7 migration + 1 backup PG;
+  3 full-stack scenarios. Type/lint/architecture/docs і secret scan/control PASS. 27 features, 2 старі exceptions.
+
+Прогони окремі, не capacity test. 7 moderate + 4 low dependency entries залишаються; reviewed usage не є
+загальним прийняттям ризику. Не виконано live DB adoption/rollback, off-host backup, remote CI/deploy,
+production monitoring чи SLO. Runtime security details і release queue — у `module.build-next/docs/architecture/`.
+Продуктові рішення — тільки [[waiting]]. Історичні failures нижче не приховано; новий аудит — [[module-build-next-audit]].
+
+Наступний зріз цього дня: `destroy()` тепер чекає HTTP close разом із native shutdown. Regression до fix
+падав; після — **764 тести / 98 файлів PASS**, type/lint/arch/docs PASS. Проте видалення diagnostic sleeps
+дало нові census failures, тому повний #38 не закрито. Деталі: `raw/notes/2026-10-17-module-build-http-close-verification.md`.
 
 ### Продовження 2026-10-17: release, security і shutdown
 

@@ -4,6 +4,9 @@ title: "module.build-next — аудит Ponytail (2026-10-17)"
 created: 2026-10-17
 updated: 2026-10-17
 sources:
+  - raw/notes/2026-10-17-module-build-release-gates-commit.md
+  - raw/notes/2026-10-17-module-build-recovery-runtime-gates.md
+  - raw/notes/2026-10-17-module-build-http-close-verification.md
   - raw/projects/penpot-ai/2026-10-17-module-build-next-audit.md
 tags: [module-build, audit, security]
 ---
@@ -122,3 +125,22 @@ tags: [module-build, audit, security]
   - `Workspace.tsx`, Timeline, нутрощі `figmaBuild`, більшу частину Properties, Layers, GridEditor, PathEditor;
   - у моделі: `animate.ts`, `code-gen.ts`, `styles.ts`, `variants.ts`, `prototype.ts`, `make.ts`;
   - конфіг Caddy.
+
+## Оновлення після snapshot — 2026-10-17, архітектурний трек
+
+Докази: `raw/notes/2026-10-17-module-build-recovery-runtime-gates.md` та
+`raw/notes/2026-10-17-module-build-http-close-verification.md`; стан — [[module-build-executable-architecture]].
+Початкові findings вище залишено як snapshot, не переписано заднім числом.
+
+- #1: direct SVG script execution відтворено браузером, після sandbox CSP/nosniff script заблоковано,
+  image decode працює. Public visibility незмінна; кешовані старі responses потребують deployment плану.
+- #2: npm start примусово production до імпорту main; перевірено missing config та NODE_ENV override.
+  Це не перевірка реального TLS/proxy/deployment чи захист довільного ручного запуску main.ts.
+- #22: binary upload caps застосовуються до stream, oversized photo 413 перевірено. JSON/text/slow requests
+  та загальні resource budgets не закриті.
+- #38: premature HTTP completion підтверджено й виправлено. Але HTTP barrier без diagnostic sleep все ще
+  дає count failures; твердження snapshot про повністю встановлену причину flake наразі не підтверджене.
+- #39: lint config і потрібні source fixes разом у `f898290`; exact staged copy пройшла fresh npm ci,
+  lint/type/arch/docs і 764 тести. Remote CI цього коміту ще не запускали.
+- Dependency review: 0 high/critical, 7 moderate + 4 low. Твердження старого звіту «жодна не досяжна»
+  не є прийнятим security verdict: reviewed paths мають межі, KaTeX compatibility upgrade відкритий.

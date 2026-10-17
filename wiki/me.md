@@ -4,6 +4,9 @@ title: "Me"
 created: 2026-07-26
 updated: 2026-10-17
 sources:
+  - raw/notes/2026-10-17-module-build-release-gates-commit.md
+  - raw/notes/2026-10-17-module-build-http-close-verification.md
+  - raw/notes/2026-10-17-module-build-recovery-runtime-gates.md
   - raw/projects/penpot-ai/2026-10-17-remaining-scope-audit.md
   - raw/notes/2026-10-17-module-build-architecture-continuation.md
   - raw/notes/2026-10-17-module-build-release-security-shutdown.md
@@ -77,8 +80,8 @@ tags: []
 ## Зараз (2026-10-17)
 
 2026-10-17: новою командою відновлено архітектурний трек [[module-build-executable-architecture]]:
-послідовно закривати локальні задачі. Release/security CI, production config і shutdown реалізовано;
-745 тестів пройшли. Це не завершення всього production-плану чи дозвіл на push/deploy.
+послідовно закривати локальні задачі. Додано full-stack, readiness, versioned migrations, backup drill і runtime fixes;
+`f898290` локально: 764 тести, 56 PG перевірок і 3 full-stack scenarios пройшли окремими прогонами. Це не production certification чи дозвіл на push/deploy.
 Пауза 15.10 нижче — історичний стан; продуктовий перенос залишається окремим треком.
 
 2026-10-17: аудит усього [[module-build-next]] — [[module-build-next-audit]]: 40 знахідок, з них must — безпека

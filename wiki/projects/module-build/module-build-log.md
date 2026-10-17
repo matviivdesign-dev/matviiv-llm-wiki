@@ -4,6 +4,9 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-10-17
 sources:
+  - raw/notes/2026-10-17-module-build-release-gates-commit.md
+  - raw/notes/2026-10-17-module-build-http-close-verification.md
+  - raw/notes/2026-10-17-module-build-recovery-runtime-gates.md
   - raw/projects/penpot-ai/2026-10-17-module-build-next-audit.md
   - raw/projects/penpot-ai/2026-10-15-package25-dashboard-teams-account.md
   - raw/projects/penpot-ai/2026-10-15-package24-history-comments-header.md
@@ -143,6 +146,13 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-17] Архітектура: full-stack, recovery і runtime gates
+
+[[module-build-executable-architecture]]: міграції, backup drill, readiness, real-browser durable restart,
+Flow ownership, SVG sandbox, bounded binary uploads, forced production start і HTTP-close barrier.
+Коміт `f898290` локально: 764 тести на чистій staged-копії; PG/browser evidence та негативні lifecycle experiments у raw notes цього дня.
+Не production certification; policies/off-host/deployment лишаються відкритими у [[waiting]].
 
 ## [2026-10-17] Аудит Ponytail усього репо (два проходи)
 

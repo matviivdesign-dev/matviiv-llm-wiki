@@ -2,8 +2,13 @@
 type: hub
 title: "Log"
 created: 2026-07-26
-updated: 2026-10-14
+updated: 2026-10-17
 sources:
+  - raw/notes/2026-10-17-module-build-release-gates-commit.md
+  - raw/notes/2026-10-17-module-build-continue-until-complete.md
+  - raw/notes/2026-10-17-module-build-fullstack-readiness.md
+  - raw/notes/2026-10-17-module-build-recovery-runtime-gates.md
+  - raw/notes/2026-10-17-module-build-http-close-verification.md
   - raw/notes/2026-10-14-module-build-1000-concurrent-users.md
   - raw/projects/matviiv-video/2026-09-29-build-session.md
   - raw/projects/matviiv-video/2026-09-29-ui-session.md
@@ -1929,3 +1934,14 @@ Capture та evidence: `raw/notes/2026-10-17-module-build-architecture-continuat
 
 Джерело `raw/projects/penpot-ai/2026-10-17-module-build-next-audit.md` (обидва звіти й дев'ять звітів агентів дослівно), сторінка [[module-build-next-audit]] (40 знахідок таблицею, перевірки, сумніви).
 Оновлено [[module-build]], [[module-build-log]], [[parallel-claude-sessions]], [[me]], [[waiting]] (4 питання), [[index]]. Нового рішення нема: аудит нічого не вирішує, лише пропонує.
+
+## [2026-10-17] ingest | module.build — full-stack, recovery/runtime gates і HTTP close
+
+Джерела: `raw/notes/2026-10-17-module-build-recovery-runtime-gates.md`, `raw/notes/2026-10-17-module-build-http-close-verification.md` і capture продовження; оновлено [[module-build-executable-architecture]], hubs, [[waiting]], [[index]], audit delta.
+764 unit/contract tests, PG/browser drills; negative lifecycle evidence збережено, не all-done. Нової міжпроєктної policy/теми немає: реалізація існуючого рішення.
+qmd не переіндексовано: CLI update запускає сторонні custom commands, включно з git pull; це не авторизовано цим ingest.
+
+## [2026-10-17] ingest | module.build — commit і clean-input verification
+
+Код `f898290` локально; fresh staged copy: npm ci/lint/type/arch/docs і 764 тести PASS; повторні PG/full-stack PASS. Джерело `raw/notes/2026-10-17-module-build-release-gates-commit.md`.
+Audit #39 закрито локально, #38 не оголошено повністю вирішеним; нові wiki links валідні, два старі log targets відсутні. Push/deploy не виконано; policies у [[waiting]].

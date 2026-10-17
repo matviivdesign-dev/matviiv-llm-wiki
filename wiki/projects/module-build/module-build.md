@@ -5,6 +5,9 @@ created: 2026-10-03
 updated: 2026-10-17
 status: active
 sources:
+  - raw/notes/2026-10-17-module-build-release-gates-commit.md
+  - raw/notes/2026-10-17-module-build-http-close-verification.md
+  - raw/notes/2026-10-17-module-build-recovery-runtime-gates.md
   - raw/projects/penpot-ai/2026-10-17-remaining-scope-audit.md
   - raw/notes/2026-10-17-module-build-architecture-continuation.md
   - raw/notes/2026-10-17-module-build-release-security-shutdown.md
@@ -236,12 +239,13 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
 
 ## Зараз (2026-10-17)
 
-Архітектурний трек відновлено новою командою 17.10: release/security CI, startup validation і shutdown;
-745 тестів, clean-container UI пройшли. [[module-build-executable-architecture]] містить актуальні докази
+Архітектурний трек, 17.10 (`f898290`, локально): full-stack/readiness, міграції, backup drill і runtime security додано до release/shutdown;
+764 тести, 56 PG перевірок і 3 full-stack scenarios пройшли. [[module-build-executable-architecture]] містить докази
 та межі; push/deploy і повна production-готовність не підтверджені. Продуктовий стан нижче — зріз 15.10.
 
 Аудит Ponytail усього репо (2026-10-17, `c520fb5` + робоче дерево) — [[module-build-next-audit]]: 40 знахідок,
-перед виходом в інтернет закрити 1, 22, 2, 3. На ~02:50 1, 21, 22, 23 не виправлені; 2 — частково (MB-CONFIG-001).
+перед виходом в інтернет закрити 1, 22, 2, 3. Зріз ~02:50 збережено в аудиті; пізніше архітектурний трек
+закрив SVG execution (#1), посилив production start (#2), частково обмежив binary bodies (#22). Це не всі 40 findings.
 
 Продуктовий трек: перенос до 100 % ([[2026-10-15-module-build-port-to-100]]) — усі 13 пакетів [[module-build-parity]]
 зроблено (пакет 13 закрито `d726f1f`, 2026-10-15: команди й ролі, запрошення, посилання на перегляд, листи акаунта,
@@ -298,8 +302,8 @@ retry; 356 тестів + 2 PostgreSQL-тести й ізольований brow
 
 ## Наступний крок (записано 2026-10-13, ніч, після рамки групи й зміни пароля)
 
-Архітектура, 17.10: full-stack browser із реальною session/DB, runtime security, readiness і deployment
-drills. Черга — `module.build-next/docs/architecture/release-readiness.md`; рішення про SLO/conflicts — [[waiting]].
+Архітектура, 17.10: deployment/legacy migration/off-host restore, monitoring, ширша security matrix та workload
+після узгодження targets. Черга — `module.build-next/docs/architecture/release-readiness.md`; рішення — [[waiting]].
 
 2026-10-15 (після `bc367d5`): решта пакета 26 — курсори агента й рамкування варіантів; картинки, контури, булеві,
 SVG і веб-картинки для агента; підказки під тип файла й 3D-критик; контекст із кожним повідомленням; плаваючий чат.
