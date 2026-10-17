@@ -1979,3 +1979,9 @@ Public media policy лишається відкритою; без push/deploy. q
 `191d749` локально: ownership, selected-page binary scope, export guard і migration 0002; 771 основний тест, 58 access PG, 8 migration PG, backup/persistence, 4 full-stack і pinned UI пройшли. Capture: `raw/notes/2026-10-17-module-build-private-media-implementation.md`, план: `raw/notes/2026-10-17-module-build-private-media-plan.md`.
 Оновлено architecture/hub/project log/me/waiting/index; рішення media policy погоджене, legacy ownership/cache rollout лишається окремим. Початкові failures і межі записано; без push/deploy, нової міжпроєктної decision/theme немає.
 qmd refresh пропущено через сторонні custom git-pull commands: індекс може відставати. Frontmatter, нові links/sources, raw immutability і diff whitespace перевірено.
+
+## [2026-10-17] ingest | module.build — read-only legacy media inventory
+
+`744e5da` локально: DB/disk inventory без автоматичних grants; 773 основні, 9 migration/inventory PG і 3 persistence PG пройшли. План/докази: `raw/notes/2026-10-17-module-build-media-inventory-plan.md`, `raw/notes/2026-10-17-module-build-media-inventory-implementation.md`.
+Оновлено architecture/hub/project log/me/waiting/index; runtime незмінний, реальні дані не сканували, потрібна restored copy та незалежний ownership review. Без push/deploy; нової міжпроєктної decision/theme немає.
+Frontmatter/new links/sources/raw immutability/whitespace перевірено. qmd refresh пропущено через сторонні custom git-pull commands, індекс може відставати.

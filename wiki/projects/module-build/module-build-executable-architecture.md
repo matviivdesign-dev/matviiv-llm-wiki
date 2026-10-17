@@ -5,6 +5,8 @@ created: 2026-10-13
 updated: 2026-10-17
 status: active
 sources:
+  - raw/notes/2026-10-17-module-build-media-inventory-implementation.md
+  - raw/notes/2026-10-17-module-build-media-inventory-plan.md
   - raw/notes/2026-10-17-module-build-private-media-implementation.md
   - raw/notes/2026-10-17-module-build-private-media-plan.md
   - raw/notes/2026-10-17-module-build-preview-refresh-implementation.md
@@ -121,6 +123,17 @@ tags: [architecture, testing]
 # module.build-next — виконувана архітектура
 
 ### Приватні картинки й custom fonts — 2026-10-17
+
+Продовження **`744e5da` локально**: `media:inventory` готує JSON-звіт з окремої відновленої копії DB + assets.
+Підтверджені grants відділено від непідтверджених посилань у поточному документі, History та профілі;
+показує missing/orphan bytes, size mismatch, небезпечні disk entries й відсутні font families.
+Читає схему до/після 0002 через read-only transaction; немає apply/backfill/delete mode чи `.env` fallback.
+MEDIA-AC10/11: **773 основні тести, 9 migration/inventory PG, 3 persistence PG**, type/lint/arch/docs пройшли.
+Докази й початкові failures: `raw/notes/2026-10-17-module-build-media-inventory-implementation.md`.
+Це інструмент підготовки, **не проведена інвентаризація реальних даних і не підтвердження ownership**.
+Потрібна ідентифікована isolated restored copy та незалежні import/upload докази — [[waiting]].
+Reports містять приватні IDs/hashes. DB+disk scan не атомарний; підтримуються відомі structured fields,
+не opaque plugin URLs; перевищення лімітів завершує scan з помилкою. Runtime/UI цього зрізу не змінювали.
 
 Після пояснення про картинки всередині документа Богдан погодив закриття старих anonymous URL.
 План перед кодом: `raw/notes/2026-10-17-module-build-private-media-plan.md`. Контракт **MB-MEDIA-001**, MEDIA-AC1–9.

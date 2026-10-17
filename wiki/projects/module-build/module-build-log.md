@@ -4,6 +4,8 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-10-17
 sources:
+  - raw/notes/2026-10-17-module-build-media-inventory-implementation.md
+  - raw/notes/2026-10-17-module-build-media-inventory-plan.md
   - raw/notes/2026-10-17-module-build-private-media-implementation.md
   - raw/notes/2026-10-17-module-build-private-media-plan.md
   - raw/notes/2026-10-17-module-build-preview-refresh-implementation.md
@@ -152,6 +154,16 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-17] Read-only інвентаризація legacy media
+
+`744e5da` локально: explicit-target DB/disk report, pre/post-0002, current/History/profile hints окремо від
+trusted grants; disk hashes/проблеми, read-only credentials, без apply/backfill. MEDIA-AC10/11.
+773 основні тести, 9 migration/inventory PG, 3 persistence PG, type/lint/arch/docs пройшли;
+UI/access/full-stack не перезапускали — runtime незмінний. Початкові missing-module/typecheck failures збережено.
+План: `raw/notes/2026-10-17-module-build-media-inventory-plan.md`; докази й межі:
+`raw/notes/2026-10-17-module-build-media-inventory-implementation.md`. [[module-build-executable-architecture]].
+Реальної інвентаризації ще немає; restored copy/provenance потрібні у [[waiting]]. Без push/deploy/live migration.
 
 ## [2026-10-17] Приватні картинки документа й custom fonts
 
