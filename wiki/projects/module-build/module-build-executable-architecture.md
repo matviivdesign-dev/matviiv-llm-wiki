@@ -5,6 +5,8 @@ created: 2026-10-13
 updated: 2026-10-17
 status: active
 sources:
+  - raw/notes/2026-10-17-module-build-protected-preview-implementation.md
+  - raw/notes/2026-10-17-module-build-protected-preview-plan.md
   - raw/notes/2026-10-17-module-build-invite-registration-implementation.md
   - raw/notes/2026-10-17-module-build-invite-only-figma-sharing.md
   - raw/notes/2026-10-17-module-build-release-gates-commit.md
@@ -114,6 +116,26 @@ tags: [architecture, testing]
 ---
 # module.build-next — виконувана архітектура
 
+### Protected preview — реалізовано локально 2026-10-17
+
+**`8eb3fd4`**, без push/deploy. План до коду — `raw/notes/2026-10-17-module-build-protected-preview-plan.md`;
+реалізація й докази — `raw/notes/2026-10-17-module-build-protected-preview-implementation.md`.
+
+- Сервер віддає окремий DTO лише вибраних сторінок і їхніх коментарів: без source Yjs/history,
+  решти сторінок, AI context, довільних metadata та original-image edit sources. Preview token не відкриває source WS.
+- Коментарі обмежені page/thread/frame; session/link/permission перевіряються знову після очікування document turn.
+  Відкликане посилання не допускає queued mutation. Ширші права учасника через звичайний доступ збережені.
+- Viewer опитує HTTP без source WS/draft journal; відмова/помилка очищає перегляд. 2 с interval / 10 с deadline —
+  параметри реалізації, не production SLO. MB-PREVIEW-001 зв'язує правила, контракт і п'ять AC з тестами.
+- Пройшли: **770 unit/contract, 52 access PG, 3 persistence PG, 4 full-stack**, type/lint/arch/docs і pinned UI.
+  Початкові три recovery timeout/freshness failures та один browser saved-status timeout збережено в джерелі;
+  послідовні прогони пройшли без зміни deadlines/assertions. Причину всіх timing-збоїв не оголошено закритою.
+
+Межі: старі public asset/font URL не змінено — [[waiting]]. Уже доставлені bytes не відкликаються;
+selected-page scope включає hidden layers, Inspect toggle не є DRM. Raw SVG/plugin/3D/shader payloads не
+передаються довільно: є compatibility notice, повна legacy-паритетність не заявлена. Safe embedded rendering,
+приватна доставка media й workload budgets — подальша робота, не приховано за словом «захищений».
+
 ### Рішення про доступ — 2026-10-17, після `f898290`
 
 Богдан обрав **реєстрацію лише за запрошенням** і sharing «як у Figma».
@@ -130,8 +152,8 @@ file/page/frame link працює в межах прав на файл, а proto
 До виправлення три нові PG тести падали; після — 48 access PG, 764 основні тести, 3 full-stack та CI-container
 production/Workspace/visual перевірки пройшли. Джерело: `raw/notes/2026-10-17-module-build-invite-registration-implementation.md`.
 Signup і вступ до команди — окремі кроки. Bootstrap першого owner, SMTP і AI spending цим не вирішено.
-**Ще не реалізовано:** server-protected preview; whole-document share sync лишається. Наступне — ізоляція
-payload/history/metadata і page-scoped comments, закриття source WS для preview token та revocation checks.
+**Оновлення пізніше 17.10:** server-protected preview реалізовано у `8eb3fd4` (вище); попередній стан
+«whole-document share sync лишається» більше не описує локальний код. Media policy залишається відкритою.
 Прямі asset/font URL зараз публічні; чи міняти також старі URL — питання сумісності у [[waiting]]. Без push/deploy.
 
 ### Продовження 2026-10-17: full-stack, migrations, recovery і runtime security

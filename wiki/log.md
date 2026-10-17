@@ -4,6 +4,7 @@ title: "Log"
 created: 2026-07-26
 updated: 2026-10-17
 sources:
+  - raw/notes/2026-10-17-module-build-protected-preview-implementation.md
   - raw/notes/2026-10-17-module-build-invite-registration-implementation.md
   - raw/notes/2026-10-17-module-build-invite-only-figma-sharing.md
   - raw/notes/2026-10-17-module-build-release-gates-commit.md
@@ -1959,3 +1960,9 @@ qmd refresh лишається невиконаним через сторонн�
 Код `d986c18` локально: signup gate + atomic accept; 764 основні, 48 PG, 3 full-stack і pinned UI пройшли. Capture: `raw/notes/2026-10-17-module-build-invite-registration-implementation.md`.
 Оновлено architecture/hub/log/me/waiting/index; preview не закрито, запитано policy старих public media URL. Міжпроєктної decision/нової theme немає; без push/deploy.
 qmd refresh не виконано через описані вище сторонні custom update commands; це не заважає файловій wiki, але пошуковий індекс може відставати.
+
+## [2026-10-17] ingest | module.build — protected preview
+
+Код `8eb3fd4` локально: server-side selected-page DTO, source WS denial, scoped comments/revocation; 770 основних, 52 access PG, 3 persistence PG, 4 full-stack і pinned UI пройшли. Початкові failures збережено в capture.
+План — `raw/notes/2026-10-17-module-build-protected-preview-plan.md`, результат — `raw/notes/2026-10-17-module-build-protected-preview-implementation.md`; оновлено architecture/hub/log/me/waiting/index. Нової міжпроєктної decision/theme немає: реалізація погодженого доступу.
+Public media policy й embedded compatibility лишаються відкритими; без push/deploy. qmd refresh пропущено через сторонні custom git-pull commands, пошуковий індекс може відставати.

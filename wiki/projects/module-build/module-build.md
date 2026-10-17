@@ -5,6 +5,7 @@ created: 2026-10-03
 updated: 2026-10-17
 status: active
 sources:
+  - raw/notes/2026-10-17-module-build-protected-preview-implementation.md
   - raw/notes/2026-10-17-module-build-invite-registration-implementation.md
   - raw/notes/2026-10-17-module-build-invite-only-figma-sharing.md
   - raw/notes/2026-10-17-module-build-release-gates-commit.md
@@ -241,8 +242,9 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
 
 ## Зараз (2026-10-17)
 
-17.10, `d986c18` локально: реєстрація лише за запрошенням уже реалізована й перевірена.
-Sharing як у Figma — file access окремо від prototype-only — ще попереду; [[module-build-executable-architecture]].
+17.10, `8eb3fd4` локально: після invite-only (`d986c18`) реалізовано server-protected preview вибраних сторінок,
+без source WS/history. 770 основних, 52 access PG, 3 persistence PG, 4 full-stack і pinned UI пройшли;
+межі та початкові timing failures — [[module-build-executable-architecture]]. Без push/deploy.
 
 Архітектурний трек, 17.10 (`f898290`, локально): full-stack/readiness, міграції, backup drill і runtime security додано до release/shutdown;
 764 тести, 56 PG перевірок і 3 full-stack scenarios пройшли. [[module-build-executable-architecture]] містить докази
@@ -309,9 +311,9 @@ retry; 356 тестів + 2 PostgreSQL-тести й ізольований brow
 
 Архітектура, 17.10: deployment/legacy migration/off-host restore, monitoring, ширша security matrix та workload
 після узгодження targets. Черга — `module.build-next/docs/architecture/release-readiness.md`; рішення — [[waiting]].
-17.10 invite-only signup завершено локально (`d986c18`): серверний gate, одноразове транзакційне прийняття,
-PG/full-stack/UI перевірки. Далі server-protected preview; file/page navigation не підміняє permissions.
-Рішення щодо старих прямих asset/font URL — [[waiting]]; докази — [[module-build-executable-architecture]].
+17.10 invite-only (`d986c18`) і server-protected preview (`8eb3fd4`) реалізовані локально.
+Наступні межі preview: приватна доставка media та безпечне представлення embedded SVG/plugin content.
+Рішення щодо старих прямих asset/font URL — [[waiting]]; докази й обмеження — [[module-build-executable-architecture]].
 
 2026-10-15 (після `bc367d5`): решта пакета 26 — курсори агента й рамкування варіантів; картинки, контури, булеві,
 SVG і веб-картинки для агента; підказки під тип файла й 3D-критик; контекст із кожним повідомленням; плаваючий чат.

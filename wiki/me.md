@@ -4,6 +4,7 @@ title: "Me"
 created: 2026-07-26
 updated: 2026-10-17
 sources:
+  - raw/notes/2026-10-17-module-build-protected-preview-implementation.md
   - raw/notes/2026-10-17-module-build-invite-registration-implementation.md
   - raw/notes/2026-10-17-module-build-invite-only-figma-sharing.md
   - raw/notes/2026-10-17-module-build-release-gates-commit.md
@@ -81,9 +82,10 @@ tags: []
 
 ## Зараз (2026-10-17)
 
-17.10: invite-only реєстрацію вже реалізовано локально (`d986c18`), PG/full-stack/UI перевірки пройшли.
-Sharing як у Figma (окремі file і prototype-only permissions) — наступний зріз, ще не реалізований;
-[[module-build-executable-architecture]]. Доля старих прямих media URL — [[waiting]].
+17.10: після invite-only (`d986c18`) реалізовано protected preview (`8eb3fd4`) — сервер віддає лише вибрані
+сторінки без source WS/history; 770 основних, 52 access PG, 3 persistence PG, 4 full-stack і pinned UI пройшли.
+[[module-build-executable-architecture]] містить межі й початкові timing failures. Без push/deploy;
+доля старих прямих media URL — [[waiting]], повна сумісність embedded content ще не закрита.
 
 2026-10-17: новою командою відновлено архітектурний трек [[module-build-executable-architecture]]:
 послідовно закривати локальні задачі. Додано full-stack, readiness, versioned migrations, backup drill і runtime fixes;

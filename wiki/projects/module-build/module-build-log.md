@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-10-17
 sources:
+  - raw/notes/2026-10-17-module-build-protected-preview-implementation.md
   - raw/notes/2026-10-17-module-build-invite-registration-implementation.md
   - raw/notes/2026-10-17-module-build-invite-only-figma-sharing.md
   - raw/notes/2026-10-17-module-build-release-gates-commit.md
@@ -148,6 +149,14 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-17] Protected preview реалізовано й перевірено
+
+`8eb3fd4` локально: selected-page HTTP DTO, source WS denial, scoped comments + queued revocation,
+ephemeral viewer із fail-closed refresh. 770 основних, 52 access PG, 3 persistence PG, 4 full-stack і pinned UI пройшли.
+Початкові timing failures збережено; старі media URL незмінні, embedded content має compatibility limits.
+План записано до коду; результат — `raw/notes/2026-10-17-module-build-protected-preview-implementation.md`;
+[[module-build-executable-architecture]], рішення про media — [[waiting]]. Без push/deploy.
 
 ## [2026-10-17] Invite-only реалізовано й перевірено
 
