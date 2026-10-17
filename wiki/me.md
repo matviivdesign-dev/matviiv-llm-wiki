@@ -4,6 +4,7 @@ title: "Me"
 created: 2026-07-26
 updated: 2026-10-17
 sources:
+  - raw/notes/2026-10-17-module-build-schema-provenance-result.md
   - raw/notes/2026-10-17-module-build-local-media-copy-result.md
   - raw/notes/2026-10-17-module-build-media-inventory-implementation.md
   - raw/notes/2026-10-17-module-build-private-media-implementation.md
@@ -87,9 +88,9 @@ tags: []
 
 ## Зараз (2026-10-17)
 
-17.10, після `744e5da`: за дозволом створено й перевірено локальну DB/media-копію, виконано read-only inventory.
-27 referenced assets потребують provenance review; 31 orphan file, 4 595 rows без розпізнаних зв'язків.
-Оригінал/права незмінні; DB без migration journal. Наступне — schema/adoption та owners review:
+17.10, після `744e5da`: на локальній копії схема збігається з baseline, journal не приймали.
+Review уточнено: 42 assets (15 shader recent pictures раніше пропущено), 31 orphan file, 4 580 rows без відомих зв'язків.
+Оригінал/права незмінні; наступне — shader extraction tests/fix, owners review та approved adoption rehearsal:
 [[waiting]], [[module-build-executable-architecture]].
 
 17.10, `191d749` локально: погоджено приватність картинок документа й custom fonts; реалізовано ownership + fresh access,

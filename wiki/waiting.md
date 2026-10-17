@@ -4,6 +4,7 @@ title: "Чекає на Богдана"
 created: 2026-10-12
 updated: 2026-10-17
 sources:
+  - raw/notes/2026-10-17-module-build-schema-provenance-result.md
   - raw/notes/2026-10-17-module-build-local-media-copy-result.md
   - raw/notes/2026-10-17-module-build-local-media-copy-plan.md
   - raw/notes/2026-10-17-module-build-media-inventory-implementation.md
@@ -65,8 +66,11 @@ ingest: що вирішено — закреслюється з датою й л
 
 - 2026-10-17 — legacy media rollout: ~~дозвіл на окрему копію локальної бази та assets для scan~~.
   **Вирішено пізніше 17.10:** «давай»; копію створено/відновлено, SELECT-only scan виконано без міграції оригіналу.
-  Залишаються незалежні import/upload докази для 27 referenced assets та розбір 4 595 нерозпізнаних;
-  31 orphan file не видаляти. Потрібен reviewed mapping і schema adoption plan для DB без migration journal.
+  Пізніша перевірка копії: baseline catalog збігається, а review уточнено до **42 assets / 6 файлів**
+  (ще 15 — shader recent pictures); **4 580** rows без відомих зв'язків. Потрібні незалежні import/upload
+  докази або явне asset-by-asset рішення власника; у наявному capture їх немає, 0 grants approved.
+  31 orphan file не видаляти. План reviewed mapping/baseline adoption rehearsal підготовлено, не виконано.
+  Джерело уточнення: `raw/notes/2026-10-17-module-build-schema-provenance-result.md`.
   Дозвіл на copy не означає дозвіл на grants/migration/cache cutover/deploy або cleanup приватної копії.
   Джерело: `raw/notes/2026-10-17-module-build-local-media-copy-result.md`; [[module-build-executable-architecture]].
 - 2026-10-17 — ~~залишати старі прямі URL на картинки/custom fonts публічними чи закрити перевіркою доступу?~~

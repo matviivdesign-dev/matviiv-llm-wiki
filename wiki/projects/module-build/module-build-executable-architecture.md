@@ -5,6 +5,8 @@ created: 2026-10-13
 updated: 2026-10-17
 status: active
 sources:
+  - raw/notes/2026-10-17-module-build-schema-provenance-result.md
+  - raw/notes/2026-10-17-module-build-schema-provenance-plan.md
   - raw/notes/2026-10-17-module-build-local-media-copy-result.md
   - raw/notes/2026-10-17-module-build-local-media-copy-plan.md
   - raw/notes/2026-10-17-module-build-media-inventory-implementation.md
@@ -125,6 +127,17 @@ tags: [architecture, testing]
 # module.build-next — виконувана архітектура
 
 ### Приватні картинки й custom fonts — 2026-10-17
+
+**Наступна перевірка 17.10, лише збережена копія:** inspected schema збігається з frozen `0000`:
+26 таблиць, 202 колонки, 61 constraint, 45 індексів; звірено типи/defaults/constraints/index definitions.
+Це не перевірка всіх privileges/cluster settings. Мігратор правильно відмовляє без journal; baseline не позначали.
+Ширший пошук і код shader показали **ще 15 ресурсів у `meta.shader.recent[].picture`** — збережені кадри ефектів,
+які `documentMedia` пропускає. Отже, review-набір **42 assets / 6 файлів**, нерозпізнаних rows **4 580**, не 4 595.
+2 421 із початково нерозпізнаних мають ті самі bytes, що чинні thumbnails; це не дозвіл на grants чи видалення.
+Приватний worksheet збережено: 0 approved owners. Незалежного provenance у DB/assets capture немає;
+зовнішні archives/logs/live Penpot не перевіряли. План і докази: `raw/notes/2026-10-17-module-build-schema-provenance-result.md`.
+Далі — tests-first облік shader current/recent/history без розширення guest preview, перевірка owners,
+погоджена baseline adoption/0001–0002 репетиція на копії. Оригінал і runtime незмінні; [[waiting]].
 
 **Оновлено пізніше 17.10:** після дозволу Богдана зроблено й перевірено окрему копію локальних DB + assets.
 26 таблиць збігаються за кількістю/відбитками рядків; 4 691 файл (222 МБ) — за SHA-256.

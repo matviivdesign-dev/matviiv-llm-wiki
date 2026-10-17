@@ -4,6 +4,8 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-10-17
 sources:
+  - raw/notes/2026-10-17-module-build-schema-provenance-result.md
+  - raw/notes/2026-10-17-module-build-schema-provenance-plan.md
   - raw/notes/2026-10-17-module-build-local-media-copy-result.md
   - raw/notes/2026-10-17-module-build-local-media-copy-plan.md
   - raw/notes/2026-10-17-module-build-media-inventory-implementation.md
@@ -156,6 +158,15 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-17] Schema/provenance review на збереженій копії
+
+Frozen baseline catalog збігається: 26 tables / 202 columns / 61 constraints / 45 indexes;
+untracked check відмовляє, journal/grants не додавали. Знайдено 15 shader recent picture refs поза extractor:
+review 27 → 42 assets у 6 файлах, unclassified 4 595 → 4 580. 2 421 byte-identical thumbnail candidates — не право видалення.
+Приватний worksheet: 0 approved owners. Докази/послідовність fix → review → adoption rehearsal → окремий rollout:
+`raw/notes/2026-10-17-module-build-schema-provenance-result.md`; [[module-build-executable-architecture]], [[waiting]].
+Обидва тимчасові DB targets прибрано, dump збережено. Оригінал не підключали; runtime/tests незмінні, suites не перезапускали.
 
 ## [2026-10-17] Локальна restored copy та реальна інвентаризація media
 
