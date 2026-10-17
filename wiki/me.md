@@ -4,6 +4,7 @@ title: "Me"
 created: 2026-07-26
 updated: 2026-10-17
 sources:
+  - raw/notes/2026-10-17-module-build-local-media-copy-result.md
   - raw/notes/2026-10-17-module-build-media-inventory-implementation.md
   - raw/notes/2026-10-17-module-build-private-media-implementation.md
   - raw/notes/2026-10-17-module-build-private-media-plan.md
@@ -86,9 +87,10 @@ tags: []
 
 ## Зараз (2026-10-17)
 
-17.10, `744e5da` локально: read-only media inventory відділяє підтверджені grants від document/history/profile
-посилань і показує проблеми DB/disk. 773 основні тести, 9 migration/inventory PG і 3 persistence PG пройшли.
-Реальні дані/власники незмінні; потрібна isolated restored copy — [[waiting]], деталі — [[module-build-executable-architecture]].
+17.10, після `744e5da`: за дозволом створено й перевірено локальну DB/media-копію, виконано read-only inventory.
+27 referenced assets потребують provenance review; 31 orphan file, 4 595 rows без розпізнаних зв'язків.
+Оригінал/права незмінні; DB без migration journal. Наступне — schema/adoption та owners review:
+[[waiting]], [[module-build-executable-architecture]].
 
 17.10, `191d749` локально: погоджено приватність картинок документа й custom fonts; реалізовано ownership + fresh access,
 обмеження binary для preview, захист export і перенесення ресурсів. [[module-build-executable-architecture]].

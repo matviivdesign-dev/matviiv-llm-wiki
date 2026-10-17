@@ -4,6 +4,8 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-10-17
 sources:
+  - raw/notes/2026-10-17-module-build-local-media-copy-result.md
+  - raw/notes/2026-10-17-module-build-local-media-copy-plan.md
   - raw/notes/2026-10-17-module-build-media-inventory-implementation.md
   - raw/notes/2026-10-17-module-build-media-inventory-plan.md
   - raw/notes/2026-10-17-module-build-private-media-implementation.md
@@ -154,6 +156,15 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-17] Локальна restored copy та реальна інвентаризація media
+
+Дозвіл «давай» зафіксовано до операції. 26 таблиць/4 691 файл скопійовано, дані restored DB й SHA-256 assets
+звірено; SELECT-only inventory: 38 thumbnail bindings, 27 unresolved assets, 4 595 без відомих зв'язків,
+31 orphan file. База без migration journal. Ніяких grants/міграції оригіналу/видалення assets/deploy.
+Оригінальний сервер не зупиняли: це діагностична копія, не атомарний backup. Приватний dump/assets/report
+збережено локально; тимчасову DB прибрано. Докази: `raw/notes/2026-10-17-module-build-local-media-copy-result.md`.
+[[module-build-executable-architecture]], [[waiting]]. Runtime/tests не змінено; suite не перезапускали.
 
 ## [2026-10-17] Read-only інвентаризація legacy media
 

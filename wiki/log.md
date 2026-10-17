@@ -1985,3 +1985,9 @@ qmd refresh пропущено через сторонні custom git-pull comma
 `744e5da` локально: DB/disk inventory без автоматичних grants; 773 основні, 9 migration/inventory PG і 3 persistence PG пройшли. План/докази: `raw/notes/2026-10-17-module-build-media-inventory-plan.md`, `raw/notes/2026-10-17-module-build-media-inventory-implementation.md`.
 Оновлено architecture/hub/project log/me/waiting/index; runtime незмінний, реальні дані не сканували, потрібна restored copy та незалежний ownership review. Без push/deploy; нової міжпроєктної decision/theme немає.
 Frontmatter/new links/sources/raw immutability/whitespace перевірено. qmd refresh пропущено через сторонні custom git-pull commands, індекс може відставати.
+
+## [2026-10-17] ingest | module.build — authorized local media copy and scan
+
+За дозволом «давай» скопійовано локальні DB/assets; 26 таблиць і 4 691 файл звірено, SELECT-only scan відновленої копії завершено. 27 assets потребують review, 31 orphan file, 4 595 rows без відомих зв'язків; немає migration journal. Джерела: `raw/notes/2026-10-17-module-build-local-media-copy-plan.md`, `raw/notes/2026-10-17-module-build-local-media-copy-result.md`.
+Оновлено architecture/hub/project log/me/waiting/index; оригінал/ownership незмінні, тимчасову DB прибрано, приватні artifacts не в git. Не атомарний backup; schema adoption/provenance/rollout залишаються. Нової міжпроєктної decision/theme немає.
+qmd refresh пропущено через сторонні custom git-pull commands, індекс може відставати. Runtime не змінено, application suites не перезапускали; copy/restore/inventory, цілісність dump/assets, frontmatter/new links/sources/raw immutability/append-only log/whitespace перевірено.

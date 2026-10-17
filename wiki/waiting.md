@@ -4,6 +4,8 @@ title: "Чекає на Богдана"
 created: 2026-10-12
 updated: 2026-10-17
 sources:
+  - raw/notes/2026-10-17-module-build-local-media-copy-result.md
+  - raw/notes/2026-10-17-module-build-local-media-copy-plan.md
   - raw/notes/2026-10-17-module-build-media-inventory-implementation.md
   - raw/notes/2026-10-17-module-build-private-media-implementation.md
   - raw/notes/2026-10-17-module-build-private-media-plan.md
@@ -61,11 +63,12 @@ ingest: що вирішено — закреслюється з датою й л
 
 ## module.build — новий застосунок (`~/module.build-next`)
 
-- 2026-10-17 — legacy media rollout: потрібна ідентифікована окрема відновлена копія бази та відповідний
-  каталог assets для read-only scan, а також незалежні import/upload докази власників. Інструмент готовий
-  (`744e5da`), перевірений лише на synthetic data; не читати live DB замість копії без окремого дозволу.
-  Звіт не призначає права. Погоджений mapping, migration/cache cutover/deploy — наступні окремі дії.
-  Джерело: `raw/notes/2026-10-17-module-build-media-inventory-implementation.md`; [[module-build-executable-architecture]].
+- 2026-10-17 — legacy media rollout: ~~дозвіл на окрему копію локальної бази та assets для scan~~.
+  **Вирішено пізніше 17.10:** «давай»; копію створено/відновлено, SELECT-only scan виконано без міграції оригіналу.
+  Залишаються незалежні import/upload докази для 27 referenced assets та розбір 4 595 нерозпізнаних;
+  31 orphan file не видаляти. Потрібен reviewed mapping і schema adoption plan для DB без migration journal.
+  Дозвіл на copy не означає дозвіл на grants/migration/cache cutover/deploy або cleanup приватної копії.
+  Джерело: `raw/notes/2026-10-17-module-build-local-media-copy-result.md`; [[module-build-executable-architecture]].
 - 2026-10-17 — ~~залишати старі прямі URL на картинки/custom fonts публічними чи закрити перевіркою доступу?~~
   **Вирішено 17.10:** після пояснення про картинки всередині документа Богдан погодив приватну доставку:
   «окей давай робити». План — `raw/notes/2026-10-17-module-build-private-media-plan.md`;

@@ -5,6 +5,8 @@ created: 2026-10-13
 updated: 2026-10-17
 status: active
 sources:
+  - raw/notes/2026-10-17-module-build-local-media-copy-result.md
+  - raw/notes/2026-10-17-module-build-local-media-copy-plan.md
   - raw/notes/2026-10-17-module-build-media-inventory-implementation.md
   - raw/notes/2026-10-17-module-build-media-inventory-plan.md
   - raw/notes/2026-10-17-module-build-private-media-implementation.md
@@ -124,14 +126,25 @@ tags: [architecture, testing]
 
 ### Приватні картинки й custom fonts — 2026-10-17
 
+**Оновлено пізніше 17.10:** після дозволу Богдана зроблено й перевірено окрему копію локальних DB + assets.
+26 таблиць збігаються за кількістю/відбитками рядків; 4 691 файл (222 МБ) — за SHA-256.
+SELECT-only scan копії: 4 660 asset rows; 38 підтверджених thumbnail bindings, 27 ресурсів для ownership review
+у 6 файлах, 4 595 без розпізнаних зв'язків, 31 disk file без DB row. Немає missing bytes/size mismatch.
+«Без зв'язків» не означає «непотрібне»: підтримуються лише відомі поля. Нічого не видалено й прав не призначено.
+База legacy **без migration journal**: потрібне порівняння baseline/adoption, не сліпе застосування 0001/0002.
+Копія/приватний звіт збережені локально, тимчасову restored DB прибрано; оригінал не мігрували.
+Докази й розташування: `raw/notes/2026-10-17-module-build-local-media-copy-result.md`.
+Без зупинки writers це діагностичний capture зі стабільними before/after перевірками, не атомарний backup.
+Наступне — незалежні provenance докази й погоджений mapping; питання — [[waiting]].
+
 Продовження **`744e5da` локально**: `media:inventory` готує JSON-звіт з окремої відновленої копії DB + assets.
 Підтверджені grants відділено від непідтверджених посилань у поточному документі, History та профілі;
 показує missing/orphan bytes, size mismatch, небезпечні disk entries й відсутні font families.
 Читає схему до/після 0002 через read-only transaction; немає apply/backfill/delete mode чи `.env` fallback.
 MEDIA-AC10/11: **773 основні тести, 9 migration/inventory PG, 3 persistence PG**, type/lint/arch/docs пройшли.
 Докази й початкові failures: `raw/notes/2026-10-17-module-build-media-inventory-implementation.md`.
-Це інструмент підготовки, **не проведена інвентаризація реальних даних і не підтвердження ownership**.
-Потрібна ідентифікована isolated restored copy та незалежні import/upload докази — [[waiting]].
+На момент `744e5da` реальні дані ще не сканували; пізніше 17.10 scan локальної копії виконано (вище).
+Інвентаризація не підтверджує ownership: незалежні import/upload докази залишаються потрібними — [[waiting]].
 Reports містять приватні IDs/hashes. DB+disk scan не атомарний; підтримуються відомі structured fields,
 не opaque plugin URLs; перевищення лімітів завершує scan з помилкою. Runtime/UI цього зрізу не змінювали.
 
