@@ -2039,3 +2039,9 @@ Frontmatter/new links/sources/raw immutability/append-only log/whitespace пер
 `1b168a2`: SQL rejection/blocked save дають exit 1 без saved; committed data/recovery збережені. 793 основні + 7 full-stack тести, type/lint/arch/docs PASS. План/докази: `raw/notes/2026-10-17-module-build-shutdown-faults-plan.md`, `raw/notes/2026-10-17-module-build-shutdown-faults-result.md`.
 Оновлено architecture/hub/project log/me/waiting/index. Початковий run 6 PASS/1 FAIL і виправлення TCP probe задокументовано; runtime/real data/grants незмінні, owned containers/volumes прибрано. Без push/deploy, нової міжпроєктної decision/theme немає; owners відкладено.
 Frontmatter/new links/sources/raw immutability/append-only log/whitespace перевірено; qmd refresh пропущено через сторонні git-pull hooks, індекс може відставати.
+
+## [2026-10-17] ingest | module.build — pending WebSocket shutdown
+
+`c3c5a8c`: pending WS commit/deadline gate, 793 основні + 9 full-stack тести, build/type/lint/arch/docs PASS. Джерела: `raw/notes/2026-10-17-module-build-ws-shutdown-plan.md`, `raw/notes/2026-10-17-module-build-ws-shutdown-result.md`; початкові 2 failures й уточнення subscription/transport close збережено.
+Оновлено architecture/hub/project log/me/waiting/index; runtime/real data/grants незмінні, owned containers/volumes прибрано. Без push/deploy, нової міжпроєктної decision/theme немає; owners відкладені, далі pre-store debounce.
+Frontmatter/new links/sources/raw immutability/append-only log/whitespace перевірено; qmd refresh пропущено через сторонні git-pull hooks, індекс може відставати.

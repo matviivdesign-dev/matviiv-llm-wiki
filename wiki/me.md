@@ -4,6 +4,7 @@ title: "Me"
 created: 2026-07-26
 updated: 2026-10-17
 sources:
+  - raw/notes/2026-10-17-module-build-ws-shutdown-result.md
   - raw/notes/2026-10-17-module-build-shutdown-faults-result.md
   - raw/notes/2026-10-17-module-build-inflight-shutdown-result.md
   - raw/notes/2026-10-17-module-build-backup-preflight-result.md
@@ -95,9 +96,13 @@ tags: []
 
 ## Зараз (2026-10-17)
 
+17.10, `c3c5a8c`: pending WS edits перевірено на commit/deadline під час shutdown;
+793 основні + 9 full-stack тести PASS, runtime незмінний. Далі pre-store debounce —
+[[module-build-executable-architecture]], owners відкладені — [[waiting]].
+
 17.10, `1b168a2`: перевірено SQL failure/timeout під час shutdown — чесний exit 1, попередні дані
 й recovery versions збережені. 793 основні + 7 full-stack тести PASS; runtime незмінний.
-Далі pending WS edits — [[module-build-executable-architecture]]; owners відкладені — [[waiting]].
+Запланований pending WS gate продовжено пізніше (`c3c5a8c`, вище); owners відкладені — [[waiting]].
 
 17.10, `eb36b2c`: додано автоматичну перевірку штатного shutdown під час незавершеного PG commit.
 793 тести + 5 full-stack cases PASS; runtime вже витримав сценарій, реальні дані/права незмінні.

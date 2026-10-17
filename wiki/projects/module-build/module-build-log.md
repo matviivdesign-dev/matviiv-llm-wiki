@@ -4,6 +4,8 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-10-17
 sources:
+  - raw/notes/2026-10-17-module-build-ws-shutdown-result.md
+  - raw/notes/2026-10-17-module-build-ws-shutdown-plan.md
   - raw/notes/2026-10-17-module-build-shutdown-faults-result.md
   - raw/notes/2026-10-17-module-build-shutdown-faults-plan.md
   - raw/notes/2026-10-17-module-build-inflight-shutdown-result.md
@@ -172,6 +174,16 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-17] Pending WebSocket shutdown gate
+
+`c3c5a8c`: real key-edit → SQL barrier → SIGTERM; commit дає exit 0 і fresh-browser read,
+deadline дає exit 1 без receipt і зберігає попередні bytes/timestamps. Runtime незмінний.
+793 основні + 9 full-stack тести, build/type/lint/arch/docs PASS. Початкові 2 failures збережено:
+subscription CLOSE відрізняється від physical socket close; observer/контракт уточнено без retries.
+Owned containers/volumes прибрано; real data/grants незмінні, без push/deploy. Далі pre-store debounce.
+Джерела: `raw/notes/2026-10-17-module-build-ws-shutdown-plan.md`,
+`raw/notes/2026-10-17-module-build-ws-shutdown-result.md`; [[module-build-executable-architecture]].
 
 ## [2026-10-17] Shutdown storage-fault gate
 

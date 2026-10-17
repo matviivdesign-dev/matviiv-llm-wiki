@@ -5,6 +5,8 @@ created: 2026-10-13
 updated: 2026-10-17
 status: active
 sources:
+  - raw/notes/2026-10-17-module-build-ws-shutdown-result.md
+  - raw/notes/2026-10-17-module-build-ws-shutdown-plan.md
   - raw/notes/2026-10-17-module-build-shutdown-faults-result.md
   - raw/notes/2026-10-17-module-build-shutdown-faults-plan.md
   - raw/notes/2026-10-17-module-build-inflight-shutdown-result.md
@@ -140,6 +142,18 @@ tags: [architecture, testing]
 ---
 # module.build-next — виконувана архітектура
 
+### Pending WebSocket shutdown — 2026-10-17
+
+`c3c5a8c` локально: SHUTDOWN-AC7 перевіряє реальне browser key-edit, вже заблоковане на PG commit.
+SIGTERM закриває document subscription (protocol CLOSE), після drain/exit — сам transport.
+Unlock дає exit 0 і новий стан у чистому браузері; blocked write дає documents timeout/exit 1
+без saved receipt, із незмінними попередніми bytes/timestamps. Це не порятунок незбереженої зміни.
+**793 основні + 9 full-stack тести**, build/type/lint/arch/docs PASS; runtime не змінювали.
+Початкові 2 failures збережено: тест помилково вимагав physical socket close до commit;
+розділено protocol CLOSE/transport close, додано positive receipt control без довших deadlines/retries.
+Докази: `raw/notes/2026-10-17-module-build-ws-shutdown-result.md`.
+Далі — accepted WS update у debounce до початку SQL; owners відкладено — [[waiting]].
+
 ### Shutdown storage faults — 2026-10-17
 
 `1b168a2` локально: SHUTDOWN-AC6 додає SQL rejection і blocked save до actual main.ts/PG/browser gate.
@@ -149,7 +163,8 @@ tags: [architecture, testing]
 **793 основні + 7 full-stack тести**, type/lint/arch/docs PASS. Початковий run: 6 PASS/1 FAIL через TCP
 ECONNRESET у success control; артефакти збережені, probe тепер чекає саме ECONNREFUSED без довшого deadline.
 Докази: `raw/notes/2026-10-17-module-build-shutdown-faults-result.md`.
-Далі — pending WebSocket edits під час shutdown; owners відкладені, реальні дані/права незмінні — [[waiting]].
+Запланований WS gate продовжено пізніше 17.10 (`c3c5a8c`, вище); owners відкладені,
+реальні дані/права незмінні — [[waiting]].
 
 ### In-flight shutdown — 2026-10-17
 

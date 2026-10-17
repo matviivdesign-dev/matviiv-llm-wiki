@@ -5,6 +5,7 @@ created: 2026-10-03
 updated: 2026-10-17
 status: active
 sources:
+  - raw/notes/2026-10-17-module-build-ws-shutdown-result.md
   - raw/notes/2026-10-17-module-build-shutdown-faults-result.md
   - raw/notes/2026-10-17-module-build-inflight-shutdown-result.md
   - raw/notes/2026-10-17-module-build-backup-preflight-result.md
@@ -255,6 +256,10 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
 
 ## Зараз (2026-10-17)
 
+17.10, `c3c5a8c`: pending WS edit витримує shutdown/restart після commit; при deadline лишається
+попередній записаний стан без хибного saved. 793 основні + 9 full-stack тести PASS, runtime незмінний.
+Докази/межі — [[module-build-executable-architecture]]; owners відкладені — [[waiting]].
+
 17.10, `1b168a2`: shutdown при SQL rejection/blocked save завершується кодом 1 без хибного saved;
 попередні committed data/recovery versions витримали restart. 793 основні + 7 full-stack тести PASS.
 Runtime незмінний; межі доказу — [[module-build-executable-architecture]], owners відкладені — [[waiting]].
@@ -364,7 +369,7 @@ Private media policy погоджено й реалізовано локальн
 Scan, schema comparison, shader extraction fix (`f8662a6`) і погоджену adoption rehearsal на копії виконано 17.10.
 Owner review відкладено 17.10 за командою перейти далі, без grants. Backup preflight закрито `c96115f`;
 In-flight HTTP shutdown gate закрито `eb36b2c`, storage failure/timeout — `1b168a2`.
-Далі — pending WebSocket edits під час shutdown, окремо від HTTP restore.
+WS edit, вже в SQL, закрито `c3c5a8c`. Далі — accepted update у debounce до початку запису.
 Rollout ownership/cache й embedded SVG/plugin content лишаються окремими задачами;
 докази й обмеження — [[module-build-executable-architecture]].
 
