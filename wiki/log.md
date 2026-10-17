@@ -1997,3 +1997,9 @@ qmd refresh пропущено через сторонні custom git-pull comma
 План/результат: `raw/notes/2026-10-17-module-build-schema-provenance-plan.md`, `raw/notes/2026-10-17-module-build-schema-provenance-result.md`. Catalog baseline match на копії; untracked check відмовляє. Ще 15 shader recent refs: review тепер 42 assets, unclassified 4 580; owners не підтверджено.
 Оновлено architecture/hub/project log/me/waiting/index, historical capture збережено. Оригінал не підключали, grants/journal не писали, тимчасові DB прибрано. Runtime/suites незмінні; нової міжпроєктної decision/theme немає.
 qmd refresh пропущено через сторонні custom git-pull commands, індекс може відставати. Подальший план: tests-first shader extraction, незалежний ownership review, погоджена adoption rehearsal на копії; без push/deploy.
+
+## [2026-10-17] ingest | module.build — shader media extraction and rescan
+
+`f8662a6`: shader current/recent refs без ширшого preview; 775 основних + 71 PG, lint/type/arch/docs PASS. План/докази: `raw/notes/2026-10-17-module-build-shader-media-plan.md`, `raw/notes/2026-10-17-module-build-shader-media-implementation.md`.
+Оновлено architecture/hub/project log/me/waiting/index. Retained-copy scan підтвердив 15 додаткових assets (42 review); оригінал/права незмінні, тимчасову DB прибрано. Без push/deploy; owners/adoption відкриті, нової міжпроєктної decision/theme немає.
+Frontmatter/new links/sources/raw immutability/append-only log/whitespace перевірено. qmd refresh пропущено через сторонні custom git-pull commands, індекс може відставати.

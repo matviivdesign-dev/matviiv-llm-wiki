@@ -4,6 +4,8 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-10-17
 sources:
+  - raw/notes/2026-10-17-module-build-shader-media-implementation.md
+  - raw/notes/2026-10-17-module-build-shader-media-plan.md
   - raw/notes/2026-10-17-module-build-schema-provenance-result.md
   - raw/notes/2026-10-17-module-build-schema-provenance-plan.md
   - raw/notes/2026-10-17-module-build-local-media-copy-result.md
@@ -158,6 +160,17 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-17] Shader media references — tests-first fix і повторний scan
+
+`f8662a6` локально: відомі shader current/recent pictures включено до documentMedia; preview scope незмінний.
+Move переносить лише source-owned bytes; foreign/unowned metadata IDs не отримують grants.
+До fix нові model/inventory/access тести падали; після — 775 основних, 9 migration/inventory,
+59 access і 3 persistence PG, lint/type/arch/docs PASS. SELECT-only scan retained copy підтвердив усі 15
+пропущених assets: 42 review / 4 580 unreferenced / 31 orphan. Оригінал/права незмінні, тимчасову DB прибрано.
+План і докази: `raw/notes/2026-10-17-module-build-shader-media-plan.md`,
+`raw/notes/2026-10-17-module-build-shader-media-implementation.md`; [[module-build-executable-architecture]].
+Без browser Undo/export parity, push/deploy; owners і approved adoption rehearsal залишаються.
 
 ## [2026-10-17] Schema/provenance review на збереженій копії
 

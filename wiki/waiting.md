@@ -4,6 +4,7 @@ title: "Чекає на Богдана"
 created: 2026-10-12
 updated: 2026-10-17
 sources:
+  - raw/notes/2026-10-17-module-build-shader-media-implementation.md
   - raw/notes/2026-10-17-module-build-schema-provenance-result.md
   - raw/notes/2026-10-17-module-build-local-media-copy-result.md
   - raw/notes/2026-10-17-module-build-local-media-copy-plan.md
@@ -71,6 +72,8 @@ ingest: що вирішено — закреслюється з датою й л
   докази або явне asset-by-asset рішення власника; у наявному capture їх немає, 0 grants approved.
   31 orphan file не видаляти. План reviewed mapping/baseline adoption rehearsal підготовлено, не виконано.
   Джерело уточнення: `raw/notes/2026-10-17-module-build-schema-provenance-result.md`.
+  Технічний пропуск shader refs закрито `f8662a6`: повторний scan підтвердив ті самі 42 кандидати,
+  але не їхніх owners; `raw/notes/2026-10-17-module-build-shader-media-implementation.md`.
   Дозвіл на copy не означає дозвіл на grants/migration/cache cutover/deploy або cleanup приватної копії.
   Джерело: `raw/notes/2026-10-17-module-build-local-media-copy-result.md`; [[module-build-executable-architecture]].
 - 2026-10-17 — ~~залишати старі прямі URL на картинки/custom fonts публічними чи закрити перевіркою доступу?~~

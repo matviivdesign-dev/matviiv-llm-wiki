@@ -5,6 +5,7 @@ created: 2026-10-03
 updated: 2026-10-17
 status: active
 sources:
+  - raw/notes/2026-10-17-module-build-shader-media-implementation.md
   - raw/notes/2026-10-17-module-build-schema-provenance-result.md
   - raw/notes/2026-10-17-module-build-local-media-copy-result.md
   - raw/notes/2026-10-17-module-build-media-inventory-implementation.md
@@ -248,9 +249,10 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
 
 ## Зараз (2026-10-17)
 
-17.10, після `744e5da`: на копії схема збігається з frozen baseline, але journal не приймали автоматично.
-Review уточнено з 27 до 42 assets: 15 shader recent pictures пропущені extractor; 4 580 rows без відомих
-зв'язків, 31 файл без DB row. Оригінал/права незмінні. [[module-build-executable-architecture]], [[waiting]].
+17.10, `f8662a6`: виправлено пропуск shader current/recent pictures без розширення guest preview.
+775 основних + 71 PostgreSQL тест пройшли; scan копії підтвердив 42 assets для review, 4 580 без відомих
+зв'язків, 31 файл без DB row. Baseline збігається, journal/owners ще не погоджені; оригінал і права незмінні.
+Докази й межі: [[module-build-executable-architecture]], [[waiting]].
 
 17.10, `191d749`: погоджено й реалізовано локальний зріз private media — серверні ownership/access checks для картинок
 і custom fonts, selected-page preview scope, захист export, provenance при upload/import/move.
@@ -332,8 +334,8 @@ retry; 356 тестів + 2 PostgreSQL-тести й ізольований brow
 після узгодження targets. Черга — `module.build-next/docs/architecture/release-readiness.md`; рішення — [[waiting]].
 17.10 invite-only (`d986c18`) і server-protected preview (`8eb3fd4`) реалізовані локально.
 Private media policy погоджено й реалізовано локально; інвентаризаційний інструмент готовий (`744e5da`).
-Scan і schema comparison погодженої restored copy виконано пізніше 17.10. Далі — виправлення обліку
-shader recent pictures, незалежна перевірка owners, reviewed adoption rehearsal і rollout legacy ownership/cache
+Scan, schema comparison і shader extraction fix (`f8662a6`) виконано пізніше 17.10. Далі —
+незалежна перевірка owners, reviewed adoption rehearsal і rollout legacy ownership/cache
 та безпечне представлення embedded SVG/plugin content. Докази й обмеження — [[module-build-executable-architecture]].
 
 2026-10-15 (після `bc367d5`): решта пакета 26 — курсори агента й рамкування варіантів; картинки, контури, булеві,
