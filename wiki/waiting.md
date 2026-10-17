@@ -4,6 +4,7 @@ title: "Чекає на Богдана"
 created: 2026-10-12
 updated: 2026-10-17
 sources:
+  - raw/notes/2026-10-17-module-build-invite-only-figma-sharing.md
   - raw/notes/2026-10-17-module-build-recovery-runtime-gates.md
   - raw/projects/penpot-ai/2026-10-17-remaining-scope-audit.md
   - raw/notes/2026-10-17-module-build-architecture-continuation.md
@@ -55,9 +56,12 @@ ingest: що вирішено — закреслюється з датою й л
 ## module.build — новий застосунок (`~/module.build-next`)
 
 - 2026-10-17 — runtime security після локальних fixes ([[module-build-executable-architecture]]):
-  signup лише для запрошеної команди чи public signup з окремим AI approval? Share selected pages має
-  приховувати інші сторінки на сервері чи whole-document share дозволений, а selection — лише presentation?
-  Відповіді потрібні до зміни access policy. Off-host backup потребує вибору storage, key custody, retention
+  ~~signup лише для запрошеної команди чи public signup? Як має працювати sharing?~~
+  **Вирішено 17.10:** реєстрація лише за запрошенням; sharing як у Figma — file access і окремий
+  prototype-only access, не page navigation як security boundary. План/межі — [[module-build-executable-architecture]],
+  джерело `raw/notes/2026-10-17-module-build-invite-only-figma-sharing.md`; реалізація ще попереду.
+  Це не окреме рішення про право кожного запрошеного витрачати спільний AI key.
+  Off-host backup потребує вибору storage, key custody, retention
   та дозволу на live restore drill; локальний synthetic drill цього не замінює.
 - 2026-10-17 — аудит [[module-build-next-audit]] (40 знахідок, `raw/projects/penpot-ai/2026-10-17-module-build-next-audit.md`):
   (1) що виправляти й на якому треку — продуктова сесія чи архітектурний трек; аудит пропонував передати звіт сесії

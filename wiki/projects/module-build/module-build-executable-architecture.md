@@ -5,6 +5,7 @@ created: 2026-10-13
 updated: 2026-10-17
 status: active
 sources:
+  - raw/notes/2026-10-17-module-build-invite-only-figma-sharing.md
   - raw/notes/2026-10-17-module-build-release-gates-commit.md
   - raw/notes/2026-10-17-module-build-http-close-verification.md
   - raw/notes/2026-10-17-module-build-continue-until-complete.md
@@ -111,6 +112,21 @@ sources:
 tags: [architecture, testing]
 ---
 # module.build-next — виконувана архітектура
+
+### Рішення про доступ — 2026-10-17, після `f898290`
+
+Богдан обрав **реєстрацію лише за запрошенням** і sharing «як у Figma».
+Джерело: `raw/notes/2026-10-17-module-build-invite-only-figma-sharing.md`.
+За [офіційним описом Figma](https://help.figma.com/hc/en-us/articles/360040531773-Share-files-and-prototypes):
+file/page/frame link працює в межах прав на файл, а prototype-only — окремий доступ без повного design file
+(у Figma це paid-plan можливість). Не плутати навігацію на сторінку із приховуванням інших сторінок.
+
+План реалізації: серверний invite gate; окремі file permissions та preview/prototype permissions.
+Обмежений preview не має передавати гостю весь Yjs source. Ширші права, отримані іншим способом,
+не відкликаються самим preview-посиланням. Гостьовий перегляд не означає відкриту реєстрацію.
+**Ще не реалізовано:** runtime на `f898290` має відкритий signup і whole-document share sync.
+Спершу tests для token/email/expiry/revocation і обходу прямим API; далі ізоляція preview payload,
+недоступних сторінок/metadata/assets та відкликання link. Інші продуктові питання — [[waiting]].
 
 ### Продовження 2026-10-17: full-stack, migrations, recovery і runtime security
 

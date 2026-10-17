@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-10-17
 sources:
+  - raw/notes/2026-10-17-module-build-invite-only-figma-sharing.md
   - raw/notes/2026-10-17-module-build-release-gates-commit.md
   - raw/notes/2026-10-17-module-build-http-close-verification.md
   - raw/notes/2026-10-17-module-build-recovery-runtime-gates.md
@@ -146,6 +147,12 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-17] Реєстрація за запрошенням і sharing як у Figma
+
+Богдан обрав invite-only. Офіційний опис Figma уточнює два режими: доступ до файла з навігаційним
+page/frame link і prototype-only без доступу до design file. Напрям записано до реалізації у
+[[module-build-executable-architecture]]; runtime не змінено. Джерело `raw/notes/2026-10-17-module-build-invite-only-figma-sharing.md`.
 
 ## [2026-10-17] Архітектура: full-stack, recovery і runtime gates
 

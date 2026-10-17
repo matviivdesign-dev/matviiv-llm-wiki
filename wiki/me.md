@@ -4,6 +4,7 @@ title: "Me"
 created: 2026-07-26
 updated: 2026-10-17
 sources:
+  - raw/notes/2026-10-17-module-build-invite-only-figma-sharing.md
   - raw/notes/2026-10-17-module-build-release-gates-commit.md
   - raw/notes/2026-10-17-module-build-http-close-verification.md
   - raw/notes/2026-10-17-module-build-recovery-runtime-gates.md
@@ -78,6 +79,10 @@ tags: []
 питання до wiki — [[questions]]; збережені відповіді — `answers/`.
 
 ## Зараз (2026-10-17)
+
+17.10 після `f898290`: для module.build обрано invite-only реєстрацію та sharing як у Figma
+(окремі file і prototype-only permissions). Це погоджений напрям, ще не зміна runtime;
+[[module-build-executable-architecture]].
 
 2026-10-17: новою командою відновлено архітектурний трек [[module-build-executable-architecture]]:
 послідовно закривати локальні задачі. Додано full-stack, readiness, versioned migrations, backup drill і runtime fixes;

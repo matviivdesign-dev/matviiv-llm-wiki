@@ -4,6 +4,7 @@ title: "Log"
 created: 2026-07-26
 updated: 2026-10-17
 sources:
+  - raw/notes/2026-10-17-module-build-invite-only-figma-sharing.md
   - raw/notes/2026-10-17-module-build-release-gates-commit.md
   - raw/notes/2026-10-17-module-build-continue-until-complete.md
   - raw/notes/2026-10-17-module-build-fullstack-readiness.md
@@ -1945,3 +1946,9 @@ qmd не переіндексовано: CLI update запускає сторо�
 
 Код `f898290` локально; fresh staged copy: npm ci/lint/type/arch/docs і 764 тести PASS; повторні PG/full-stack PASS. Джерело `raw/notes/2026-10-17-module-build-release-gates-commit.md`.
 Audit #39 закрито локально, #38 не оголошено повністю вирішеним; нові wiki links валідні, два старі log targets відсутні. Push/deploy не виконано; policies у [[waiting]].
+
+## [2026-10-17] ingest | module.build — invite-only і sharing як у Figma
+
+Capture: `raw/notes/2026-10-17-module-build-invite-only-figma-sharing.md`; invite-only погоджено, Figma file navigation відокремлено від prototype-only за офіційною документацією.
+Оновлено [[module-build-executable-architecture]], [[module-build]], журнал, [[me]], [[waiting]], [[index]]. Це план доступу, не виконана зміна runtime; міжпроєктної policy/нової теми немає.
+qmd refresh лишається невиконаним через сторонні custom update commands (див. попередній ingest); код застосунку не змінювався.
