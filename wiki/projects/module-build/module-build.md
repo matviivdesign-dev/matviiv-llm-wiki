@@ -5,6 +5,7 @@ created: 2026-10-03
 updated: 2026-10-17
 status: active
 sources:
+  - raw/notes/2026-10-17-module-build-owner-review-result.md
   - raw/notes/2026-10-17-module-build-adoption-rehearsal-result.md
   - raw/notes/2026-10-17-module-build-adoption-preparation-result.md
   - raw/notes/2026-10-17-module-build-shader-media-implementation.md
@@ -250,6 +251,10 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
   підготувати продукт до проду і спільного використання» — де й як саме сервер, ще TBD.
 
 ## Зараз (2026-10-17)
+
+17.10: готовий приватний список 42 ресурсів із картинками й candidate team/file labels (6 файлів / 2 команди).
+11 збігів із локальними архівами не доводять ownership; 0 approvals/grants. Потрібні рішення власника:
+[[waiting]], докази й шлях до списку — [[module-build-executable-architecture]].
 
 17.10, на `f42848b`: після дозволу виконано adoption + 0001/0002 на новому restore реальної копії.
 26 старих таблиць / 202 колонки збережено; stamp rollback і повторний запуск пройшли, нові grants відсутні.

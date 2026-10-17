@@ -5,6 +5,8 @@ created: 2026-10-13
 updated: 2026-10-17
 status: active
 sources:
+  - raw/notes/2026-10-17-module-build-owner-review-result.md
+  - raw/notes/2026-10-17-module-build-owner-review-plan.md
   - raw/notes/2026-10-17-module-build-adoption-rehearsal-result.md
   - raw/notes/2026-10-17-module-build-adoption-rehearsal-approval.md
   - raw/notes/2026-10-17-module-build-adoption-preparation-result.md
@@ -133,6 +135,14 @@ tags: [architecture, testing]
 # module.build-next — виконувана архітектура
 
 ### Приватні картинки й custom fonts — 2026-10-17
+
+**Owner review packet, 17.10:** підготовлено приватну offline HTML-сторінку з 42 numbered previews,
+candidate team/file labels і hash-bound JSON; усі рішення порожні. 6 файлів / 2 команди; multi-team
+кандидатів немає, але це не provenance. У 14 прочитаних із 16 локальних архівів перевірено 1 109
+image entries: **11 assets мають byte matches**, що не доводить права команди. 2 архіви не прочитано.
+Chromium: 42 previews decoded, 0 network requests/errors. Оригінал/дані/права незмінні; temporary DB прибрано.
+Розташування й межі: `raw/notes/2026-10-17-module-build-owner-review-result.md`.
+Потрібні точні номери ресурсів, дозволені команди й підстава від власника — [[waiting]].
 
 **Approved real-copy rehearsal завершено 17.10 на `f42848b`:** на новому disposable restore прийнято
 0000 і застосовано 0001/0002. Stamp rollback, exact journal, repeat check/apply та catalog comparison

@@ -4,6 +4,7 @@ title: "Чекає на Богдана"
 created: 2026-10-12
 updated: 2026-10-17
 sources:
+  - raw/notes/2026-10-17-module-build-owner-review-result.md
   - raw/notes/2026-10-17-module-build-adoption-rehearsal-result.md
   - raw/notes/2026-10-17-module-build-adoption-rehearsal-approval.md
   - raw/notes/2026-10-17-module-build-adoption-preparation-result.md
@@ -68,6 +69,12 @@ ingest: що вирішено — закреслюється з датою й л
 
 ## module.build — новий застосунок (`~/module.build-next`)
 
+- 2026-10-17 — **підтвердити доступ для точних номерів із приватного списку 42 ресурсів**:
+  `module.build-next/test-results/ownership-review-pO8wuZ/review.html` (42 previews, 6 файлів, 2 команди).
+  Вказати номери → дозволена команда → підстава; сумнівні залишити закритими. JSON прив’язаний до hashes,
+  усі рішення зараз null. 11 matches із архівами не є дозволом. «Далі» не означає approve-all.
+  Джерело: `raw/notes/2026-10-17-module-build-owner-review-result.md`; [[module-build-executable-architecture]].
+  Навіть погоджений mapping спершу перевіряється на ізольованій копії, не застосовується до оригіналу.
 - 2026-10-17 — ~~погодити journal adoption + 0001/0002 лише на новому disposable restore?~~
   **Вирішено й виконано 17.10:** «давай»; stamp/upgrade/repeat checks пройшли на копії `local-media-copy-Ge2G92`.
   26 старих таблиць / 202 колонки незмінні; grants порожні, оригінал не підключали, temporary DB прибрано.

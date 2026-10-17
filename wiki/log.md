@@ -2015,3 +2015,9 @@ Frontmatter/new links/sources/raw immutability/append-only log/whitespace пер
 Дозвіл/докази: `raw/notes/2026-10-17-module-build-adoption-rehearsal-approval.md`, `raw/notes/2026-10-17-module-build-adoption-rehearsal-result.md`. На `f42848b` новий restore пройшов stamp rollback/adoption/0001–0002/repeat checks; старі 26 таблиць/202 колонки збережено, grants порожні.
 Оновлено architecture/hub/project log/me/waiting/index; дозвіл на rehearsal закрито. Original DB не підключали, retained bytes незмінні, temporary DB прибрано. Owners/rollout відкриті; runtime і app suites незмінні, без push/deploy, нової міжпроєктної decision/theme немає.
 Початковий one-off comparison failure збережено; frontmatter/new links/sources/raw immutability/append-only log/whitespace перевірено. qmd refresh пропущено через сторонні git-pull commands, індекс може відставати.
+
+## [2026-10-17] ingest | module.build — private owner-review packet
+
+Джерела: `raw/notes/2026-10-17-module-build-owner-review-plan.md`, `raw/notes/2026-10-17-module-build-owner-review-result.md`. 42 offline previews, 6 files/2 teams; 11 archive byte matches, 0 owner approvals/grants. Chromium report QA пройшло; tracked runtime незмінний.
+Оновлено architecture/hub/project log/me/waiting/index. Private reports поза Git; restored metadata read-only, original/capture незмінні, temporary DB прибрано. Потрібні точні owner decisions; без push/deploy, нової міжпроєктної decision/theme немає.
+Frontmatter/new links/sources/raw immutability/append-only log/whitespace перевірено. qmd refresh пропущено через сторонні git-pull commands, індекс може відставати.

@@ -4,6 +4,7 @@ title: "Me"
 created: 2026-07-26
 updated: 2026-10-17
 sources:
+  - raw/notes/2026-10-17-module-build-owner-review-result.md
   - raw/notes/2026-10-17-module-build-adoption-rehearsal-result.md
   - raw/notes/2026-10-17-module-build-adoption-preparation-result.md
   - raw/notes/2026-10-17-module-build-shader-media-implementation.md
@@ -90,6 +91,10 @@ tags: []
 питання до wiki — [[questions]]; збережені відповіді — `answers/`.
 
 ## Зараз (2026-10-17)
+
+17.10: підготовлено приватний offline список 42 media-ресурсів із прев’ю та командами-кандидатами.
+11 byte matches із локальними архівами — не ownership proof; 0 grants. Потрібне моє рішення за точними
+номерами/командами — [[waiting]], докази — [[module-build-executable-architecture]].
 
 17.10, на `f42848b`: дозволену migration/adoption rehearsal на новому restore реальної копії завершено.
 26 старих таблиць / 202 колонки збережено; stamp rollback і repeat apply пройшли, нові grants відсутні.

@@ -4,6 +4,8 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-10-17
 sources:
+  - raw/notes/2026-10-17-module-build-owner-review-result.md
+  - raw/notes/2026-10-17-module-build-owner-review-plan.md
   - raw/notes/2026-10-17-module-build-adoption-rehearsal-result.md
   - raw/notes/2026-10-17-module-build-adoption-rehearsal-approval.md
   - raw/notes/2026-10-17-module-build-adoption-preparation-result.md
@@ -164,6 +166,16 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-17] Приватний owner-review packet
+
+На `f42848b`, без runtime changes: 42 numbered previews + candidate file/team labels у приватних HTML/JSON.
+6 файлів / 2 команди, 0 approvals/grants. 16 local archives: 14 readable, 1 109 image entries,
+11 candidate byte matches; це content evidence, не право команди. 2 unsupported залишено явним обмеженням.
+SELECT-only metadata зі свіжої restored copy, unchanged table/capture checks; temporary DB прибрано.
+Chromium QA: 42 cards/images, no external requests/errors. План/докази:
+`raw/notes/2026-10-17-module-build-owner-review-plan.md`, `raw/notes/2026-10-17-module-build-owner-review-result.md`.
+Далі точні owner decisions у [[waiting]]; без app suites, original DB, grants, push/deploy.
 
 ## [2026-10-17] Погоджена adoption rehearsal на копії реальних даних
 
