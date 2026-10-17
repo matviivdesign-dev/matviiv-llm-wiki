@@ -5,6 +5,8 @@ created: 2026-10-13
 updated: 2026-10-17
 status: active
 sources:
+  - raw/notes/2026-10-17-module-build-pool-shutdown-result.md
+  - raw/notes/2026-10-17-module-build-pool-shutdown-plan.md
   - raw/notes/2026-10-17-module-build-multidoc-shutdown-result.md
   - raw/notes/2026-10-17-module-build-multidoc-shutdown-plan.md
   - raw/notes/2026-10-17-module-build-debounce-shutdown-result.md
@@ -146,6 +148,17 @@ tags: [architecture, testing]
 ---
 # module.build-next — виконувана архітектура
 
+### Pool-saturated shutdown — 2026-10-17
+
+`d940800` локально: SHUTDOWN-AC11 — усі 10 connections реального production pool зайняті,
+native save чекає до SQL. Release → commit/exit 0; deadline → exit 1 без завершеного store,
+попередні bytes/timestamps незмінні. Окремий новий процес читає очікуваний стан.
+**795 основних + 5 PostgreSQL тестів**, type/lint/arch/docs PASS. Початкову typecheck-помилку
+тестової типізації виправлено й збережено в доказах; runtime незмінний, обидві test DB прибрано.
+Це direct-input/minimal-schema тест, не HTTP/auth/main.ts/browser receipts чи доказ місткості.
+Далі — WS повідомлення, яке ще чекає перевірки доступу в DB під час shutdown.
+Докази: `raw/notes/2026-10-17-module-build-pool-shutdown-result.md`; owners — [[waiting]].
+
 ### Multi-document shutdown — 2026-10-17
 
 `40b5b8a` локально: SHUTDOWN-AC10 — три реальні browser edits з незалежними SQL barriers.
@@ -154,7 +167,7 @@ tags: [architecture, testing]
 Fresh backend/browser підтверджує всі три стани. **794 основні + 12 full-stack тести**,
 build/type/lint/arch/docs PASS; runtime незмінний, owned container/volume прибрано.
 Це три файли з вільними DB connections, не pool exhaustion, atomic save чи доказ місткості.
-Далі — переповнення пулу й queued writes під час shutdown; owners відкладено — [[waiting]].
+Пізніше pool gate закрито `d940800` на direct-input persistence layer (вище); owners — [[waiting]].
 План/докази: `raw/notes/2026-10-17-module-build-multidoc-shutdown-result.md` та пов'язаний plan.
 
 ### Pre-store debounce shutdown — 2026-10-17

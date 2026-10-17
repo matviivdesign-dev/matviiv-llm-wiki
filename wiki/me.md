@@ -4,6 +4,7 @@ title: "Me"
 created: 2026-07-26
 updated: 2026-10-17
 sources:
+  - raw/notes/2026-10-17-module-build-pool-shutdown-result.md
   - raw/notes/2026-10-17-module-build-multidoc-shutdown-result.md
   - raw/notes/2026-10-17-module-build-debounce-shutdown-result.md
   - raw/notes/2026-10-17-module-build-ws-shutdown-result.md
@@ -98,9 +99,13 @@ tags: []
 
 ## Зараз (2026-10-17)
 
+17.10, `d940800`: queued save при зайнятому DB pool перевірено через окремий процес;
+795 основних + 5 PostgreSQL тестів PASS, runtime незмінний. Далі authorization-pending WS —
+[[module-build-executable-architecture]]; owners відкладено — [[waiting]].
+
 17.10, `40b5b8a`: перевірено незалежне збереження трьох документів під час shutdown, зокрема
 timeout одного. 794 основні + 12 full-stack тести PASS; runtime незмінний.
-Далі pool saturation — [[module-build-executable-architecture]]; owners відкладено — [[waiting]].
+Pool gate закрито пізніше `d940800` — [[module-build-executable-architecture]]; owners — [[waiting]].
 
 17.10, `502701f`: shutdown pre-store/forced debounce flush перевірено; 794 основні + 10 full-stack
 тести PASS, runtime незмінний. Multi-document gate закрито пізніше `40b5b8a` — [[module-build-executable-architecture]];

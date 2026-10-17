@@ -4,6 +4,8 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-10-17
 sources:
+  - raw/notes/2026-10-17-module-build-pool-shutdown-result.md
+  - raw/notes/2026-10-17-module-build-pool-shutdown-plan.md
   - raw/notes/2026-10-17-module-build-multidoc-shutdown-result.md
   - raw/notes/2026-10-17-module-build-multidoc-shutdown-plan.md
   - raw/notes/2026-10-17-module-build-debounce-shutdown-result.md
@@ -178,6 +180,15 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-17] Pool-saturated shutdown gate
+
+`d940800`: queued native save за 10 зайнятими production pool connections, release/deadline,
+fresh-child reload PASS. 795 основних + 5 PostgreSQL тестів, type/lint/arch/docs PASS.
+Початкову test-typecheck помилку виправлено; runtime незмінний, test containers/volumes прибрано.
+Direct-input/minimal-schema, не auth/HTTP/browser чи capacity proof. Далі authorization-pending WS.
+Джерела: `raw/notes/2026-10-17-module-build-pool-shutdown-plan.md`,
+`raw/notes/2026-10-17-module-build-pool-shutdown-result.md`; [[module-build-executable-architecture]].
 
 ## [2026-10-17] Multi-document shutdown gate
 

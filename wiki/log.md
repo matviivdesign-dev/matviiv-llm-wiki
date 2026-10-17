@@ -2057,3 +2057,9 @@ Frontmatter/new links/sources/raw immutability/append-only log/whitespace пер
 `40b5b8a`: два документи commit під час блокування третього; release/deadline та fresh reload PASS. 794 основні + 12 full-stack тести, build/type/lint/arch/docs PASS. Джерела: `raw/notes/2026-10-17-module-build-multidoc-shutdown-plan.md`, `raw/notes/2026-10-17-module-build-multidoc-shutdown-result.md`.
 Оновлено architecture/hub/project log/me/waiting/index; runtime/real data/grants незмінні, owned container/volume прибрано. Без push/deploy, нової міжпроєктної decision/theme немає; owners відкладені, далі pool saturation/queued writes, не capacity target.
 Frontmatter/new links/sources/raw immutability/append-only log/whitespace перевірено; qmd refresh пропущено через сторонні git-pull hooks, індекс може відставати.
+
+## [2026-10-17] ingest | module.build — pool-saturated shutdown
+
+`d940800`: queued save release/deadline під зайнятим пулом, 795 основних + 5 PG тестів, type/lint/arch/docs PASS; initial typecheck correction збережено. Джерела: `raw/notes/2026-10-17-module-build-pool-shutdown-plan.md`, `raw/notes/2026-10-17-module-build-pool-shutdown-result.md`.
+Оновлено architecture/hub/project log/me/waiting/index; runtime/real data/grants незмінні, owned containers/volumes прибрано. Без push/deploy, нової міжпроєктної decision/theme немає; owners відкладені, далі authorization-pending WS. Direct-input gate не замінює full-stack.
+Frontmatter/new links/sources/raw immutability/append-only log/whitespace перевірено; qmd refresh пропущено через сторонні git-pull hooks, індекс може відставати.

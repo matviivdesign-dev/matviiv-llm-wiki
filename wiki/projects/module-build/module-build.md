@@ -5,6 +5,7 @@ created: 2026-10-03
 updated: 2026-10-17
 status: active
 sources:
+  - raw/notes/2026-10-17-module-build-pool-shutdown-result.md
   - raw/notes/2026-10-17-module-build-multidoc-shutdown-result.md
   - raw/notes/2026-10-17-module-build-debounce-shutdown-result.md
   - raw/notes/2026-10-17-module-build-ws-shutdown-result.md
@@ -258,9 +259,13 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
 
 ## Зараз (2026-10-17)
 
+17.10, `d940800`: queued save при зайнятих 10 DB connections перевірено на release/deadline,
+795 основних + 5 PostgreSQL тестів PASS. Direct-input тест, не full-stack; runtime незмінний.
+Далі authorization-pending WS — [[module-build-executable-architecture]]; owners — [[waiting]].
+
 17.10, `40b5b8a`: два документи зберігаються навіть під час блокування третього при shutdown;
 обидва commits пережили його timeout і restart. 794 основні + 12 full-stack тести PASS, runtime незмінний.
-Далі pool saturation/queued writes; межі — [[module-build-executable-architecture]], owners — [[waiting]].
+Pool gate закрито пізніше `d940800`; межі — [[module-build-executable-architecture]], owners — [[waiting]].
 
 17.10, `502701f`: перевірено shutdown після WS acceptance до SQL attempt і forced debounce flush.
 794 основні + 10 full-stack тести PASS; runtime незмінний. Multi-document drain закрито пізніше `40b5b8a`;
@@ -380,7 +385,8 @@ Scan, schema comparison, shader extraction fix (`f8662a6`) і погоджену
 Owner review відкладено 17.10 за командою перейти далі, без grants. Backup preflight закрито `c96115f`;
 In-flight HTTP shutdown gate закрито `eb36b2c`, storage failure/timeout — `1b168a2`.
 WS edit, вже в SQL, закрито `c3c5a8c`; pre-store/forced debounce flush — `502701f`.
-Три документи/один blocked writer — `40b5b8a`. Далі — pool saturation й queued writes під час shutdown.
+Три документи/один blocked writer — `40b5b8a`; direct-input pool saturation — `d940800`.
+Далі — WS повідомлення, яке чекає DB-backed authorization під час shutdown.
 Rollout ownership/cache й embedded SVG/plugin content лишаються окремими задачами;
 докази й обмеження — [[module-build-executable-architecture]].
 
