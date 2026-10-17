@@ -2051,3 +2051,9 @@ Frontmatter/new links/sources/raw immutability/append-only log/whitespace пер
 `502701f`: accepted/pre-SQL signal gate + frozen-clock native flush, 794 основні + 10 full-stack тести, build/type/lint/arch/docs PASS. Джерела: `raw/notes/2026-10-17-module-build-debounce-shutdown-plan.md`, `raw/notes/2026-10-17-module-build-debounce-shutdown-result.md`; initial AC9 timeout/zero-delay correction збережено.
 Оновлено architecture/hub/project log/me/waiting/index; runtime/real data/grants незмінні, owned container/volume прибрано. Без push/deploy, нової міжпроєктної decision/theme немає; owners відкладені, далі multi-document drain.
 Frontmatter/new links/sources/raw immutability/append-only log/whitespace перевірено; qmd refresh пропущено через сторонні git-pull hooks, індекс може відставати.
+
+## [2026-10-17] ingest | module.build — multi-document shutdown
+
+`40b5b8a`: два документи commit під час блокування третього; release/deadline та fresh reload PASS. 794 основні + 12 full-stack тести, build/type/lint/arch/docs PASS. Джерела: `raw/notes/2026-10-17-module-build-multidoc-shutdown-plan.md`, `raw/notes/2026-10-17-module-build-multidoc-shutdown-result.md`.
+Оновлено architecture/hub/project log/me/waiting/index; runtime/real data/grants незмінні, owned container/volume прибрано. Без push/deploy, нової міжпроєктної decision/theme немає; owners відкладені, далі pool saturation/queued writes, не capacity target.
+Frontmatter/new links/sources/raw immutability/append-only log/whitespace перевірено; qmd refresh пропущено через сторонні git-pull hooks, індекс може відставати.

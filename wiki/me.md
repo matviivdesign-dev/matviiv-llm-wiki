@@ -4,6 +4,7 @@ title: "Me"
 created: 2026-07-26
 updated: 2026-10-17
 sources:
+  - raw/notes/2026-10-17-module-build-multidoc-shutdown-result.md
   - raw/notes/2026-10-17-module-build-debounce-shutdown-result.md
   - raw/notes/2026-10-17-module-build-ws-shutdown-result.md
   - raw/notes/2026-10-17-module-build-shutdown-faults-result.md
@@ -97,8 +98,12 @@ tags: []
 
 ## Зараз (2026-10-17)
 
+17.10, `40b5b8a`: перевірено незалежне збереження трьох документів під час shutdown, зокрема
+timeout одного. 794 основні + 12 full-stack тести PASS; runtime незмінний.
+Далі pool saturation — [[module-build-executable-architecture]]; owners відкладено — [[waiting]].
+
 17.10, `502701f`: shutdown pre-store/forced debounce flush перевірено; 794 основні + 10 full-stack
-тести PASS, runtime незмінний. Далі кілька документів — [[module-build-executable-architecture]];
+тести PASS, runtime незмінний. Multi-document gate закрито пізніше `40b5b8a` — [[module-build-executable-architecture]];
 owners лишаються відкладеними — [[waiting]].
 
 17.10, `c3c5a8c`: pending WS edits перевірено на commit/deadline під час shutdown;

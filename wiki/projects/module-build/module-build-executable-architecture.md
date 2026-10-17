@@ -5,6 +5,8 @@ created: 2026-10-13
 updated: 2026-10-17
 status: active
 sources:
+  - raw/notes/2026-10-17-module-build-multidoc-shutdown-result.md
+  - raw/notes/2026-10-17-module-build-multidoc-shutdown-plan.md
   - raw/notes/2026-10-17-module-build-debounce-shutdown-result.md
   - raw/notes/2026-10-17-module-build-debounce-shutdown-plan.md
   - raw/notes/2026-10-17-module-build-ws-shutdown-result.md
@@ -144,6 +146,17 @@ tags: [architecture, testing]
 ---
 # module.build-next — виконувана архітектура
 
+### Multi-document shutdown — 2026-10-17
+
+`40b5b8a` локально: SHUTDOWN-AC10 — три реальні browser edits з незалежними SQL barriers.
+Два документи зберігаються, поки третій заблокований. Release третього → exit 0/усі зміни;
+його timeout → exit 1/попередня версія без хибного saved, зміни двох інших не втрачаються.
+Fresh backend/browser підтверджує всі три стани. **794 основні + 12 full-stack тести**,
+build/type/lint/arch/docs PASS; runtime незмінний, owned container/volume прибрано.
+Це три файли з вільними DB connections, не pool exhaustion, atomic save чи доказ місткості.
+Далі — переповнення пулу й queued writes під час shutdown; owners відкладено — [[waiting]].
+План/докази: `raw/notes/2026-10-17-module-build-multidoc-shutdown-result.md` та пов'язаний plan.
+
 ### Pre-store debounce shutdown — 2026-10-17
 
 `502701f` локально: SHUTDOWN-AC8 перевіряє прийнятий browser WS edit без SQL INSERT attempt
@@ -153,7 +166,7 @@ AC9 окремо доводить native forced flush з незмінним fake
 Початковий AC9 timeout збережено: fake clock блокував zero-delay unload; виконується лише turn 0ms,
 без очікування debounce/довших deadlines. SQL witness і сигнал не атомарні — не всі interleavings доведено.
 Докази: `raw/notes/2026-10-17-module-build-debounce-shutdown-result.md`.
-Далі — кілька відкритих документів, зокрема один blocked writer; owners відкладено — [[waiting]].
+Запланований multi-document gate закрито пізніше `40b5b8a` (вище); owners відкладено — [[waiting]].
 
 ### Pending WebSocket shutdown — 2026-10-17
 
