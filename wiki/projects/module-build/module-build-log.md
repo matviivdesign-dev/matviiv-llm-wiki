@@ -4,6 +4,8 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-10-17
 sources:
+  - raw/notes/2026-10-17-module-build-adoption-preparation-result.md
+  - raw/notes/2026-10-17-module-build-adoption-preparation-plan.md
   - raw/notes/2026-10-17-module-build-shader-media-implementation.md
   - raw/notes/2026-10-17-module-build-shader-media-plan.md
   - raw/notes/2026-10-17-module-build-schema-provenance-result.md
@@ -160,6 +162,17 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-17] Підготовка baseline adoption і synthetic upgrade rollback
+
+`f42848b`: runbook з approval/hash/target gates та interruption states; runtime/migrator незмінні.
+Нові MIGRATION-AC10/11: exact untracked baseline відхилено без записів; fault у реальній 0002 відкочує
+обидві pending migrations/data/history, explicit retry зберігає old columns і не створює ownership.
+775 основних + 11 migration/inventory PG, lint/type/arch/docs PASS. Дві початкові помилки fixture/assertion
+виправлено й записано, не production bugs. Оригінал/retained real copy не підключали; дозвіл на її
+окремий restore/adoption — [[waiting]]. План/докази:
+`raw/notes/2026-10-17-module-build-adoption-preparation-plan.md`,
+`raw/notes/2026-10-17-module-build-adoption-preparation-result.md`. Без push/deploy.
 
 ## [2026-10-17] Shader media references — tests-first fix і повторний scan
 

@@ -2003,3 +2003,9 @@ qmd refresh пропущено через сторонні custom git-pull comma
 `f8662a6`: shader current/recent refs без ширшого preview; 775 основних + 71 PG, lint/type/arch/docs PASS. План/докази: `raw/notes/2026-10-17-module-build-shader-media-plan.md`, `raw/notes/2026-10-17-module-build-shader-media-implementation.md`.
 Оновлено architecture/hub/project log/me/waiting/index. Retained-copy scan підтвердив 15 додаткових assets (42 review); оригінал/права незмінні, тимчасову DB прибрано. Без push/deploy; owners/adoption відкриті, нової міжпроєктної decision/theme немає.
 Frontmatter/new links/sources/raw immutability/append-only log/whitespace перевірено. qmd refresh пропущено через сторонні custom git-pull commands, індекс може відставати.
+
+## [2026-10-17] ingest | module.build — baseline adoption preparation
+
+`f42848b`: runbook і synthetic 0001/0002 rollback/retry; 775 основних + 11 migration/inventory PG, lint/type/arch/docs PASS. Джерела: `raw/notes/2026-10-17-module-build-adoption-preparation-plan.md`, `raw/notes/2026-10-17-module-build-adoption-preparation-result.md`.
+Оновлено architecture/hub/project log/me/waiting/index; на реальних даних нічого не запускали, runtime незмінний. Окремий дозвіл на disposable restore/adoption очікується; owners/rollout не погоджені. Без push/deploy; нової міжпроєктної decision/theme немає.
+Frontmatter/new links/sources/raw immutability/append-only log/whitespace перевірено; qmd refresh пропущено через сторонні git-pull commands, індекс може відставати.

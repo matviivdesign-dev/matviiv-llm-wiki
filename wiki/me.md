@@ -4,6 +4,7 @@ title: "Me"
 created: 2026-07-26
 updated: 2026-10-17
 sources:
+  - raw/notes/2026-10-17-module-build-adoption-preparation-result.md
   - raw/notes/2026-10-17-module-build-shader-media-implementation.md
   - raw/notes/2026-10-17-module-build-schema-provenance-result.md
   - raw/notes/2026-10-17-module-build-local-media-copy-result.md
@@ -88,6 +89,10 @@ tags: []
 питання до wiki — [[questions]]; збережені відповіді — `answers/`.
 
 ## Зараз (2026-10-17)
+
+17.10, `f42848b`: підготовлено контрольовану migration/adoption rehearsal; synthetic rollback/retry
+перевірено, 775 основних + 11 migration/inventory PG PASS. Реальні дані не мігрували;
+дозвіл на репетицію лише на новому restore — [[waiting]], деталі — [[module-build-executable-architecture]].
 
 17.10, `f8662a6`: shader extraction виправлено; preview не відкриває старі кадри.
 775 основних + 71 PostgreSQL тест пройшли; scan копії підтвердив 42 assets для ownership review,

@@ -4,6 +4,7 @@ title: "Чекає на Богдана"
 created: 2026-10-12
 updated: 2026-10-17
 sources:
+  - raw/notes/2026-10-17-module-build-adoption-preparation-result.md
   - raw/notes/2026-10-17-module-build-shader-media-implementation.md
   - raw/notes/2026-10-17-module-build-schema-provenance-result.md
   - raw/notes/2026-10-17-module-build-local-media-copy-result.md
@@ -65,6 +66,11 @@ ingest: що вирішено — закреслюється з датою й л
 
 ## module.build — новий застосунок (`~/module.build-next`)
 
+- 2026-10-17 — **погодити репетицію journal adoption + 0001/0002 лише на новому disposable restore
+  збереженого `local-media-copy-Ge2G92`?** Runbook і synthetic rollback/retry готові (`f42848b`).
+  Не оригінальна DB; без grants, зміни retained capture, запуску app з реальними акаунтами чи deploy.
+  Реальний journal stamp ще не виконували. Джерело: `raw/notes/2026-10-17-module-build-adoption-preparation-result.md`;
+  [[module-build-executable-architecture]]. Owners 42 ресурсів потребують окремого підтвердження.
 - 2026-10-17 — legacy media rollout: ~~дозвіл на окрему копію локальної бази та assets для scan~~.
   **Вирішено пізніше 17.10:** «давай»; копію створено/відновлено, SELECT-only scan виконано без міграції оригіналу.
   Пізніша перевірка копії: baseline catalog збігається, а review уточнено до **42 assets / 6 файлів**

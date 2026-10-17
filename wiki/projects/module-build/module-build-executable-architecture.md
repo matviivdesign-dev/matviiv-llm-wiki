@@ -5,6 +5,8 @@ created: 2026-10-13
 updated: 2026-10-17
 status: active
 sources:
+  - raw/notes/2026-10-17-module-build-adoption-preparation-result.md
+  - raw/notes/2026-10-17-module-build-adoption-preparation-plan.md
   - raw/notes/2026-10-17-module-build-shader-media-implementation.md
   - raw/notes/2026-10-17-module-build-shader-media-plan.md
   - raw/notes/2026-10-17-module-build-schema-provenance-result.md
@@ -129,6 +131,14 @@ tags: [architecture, testing]
 # module.build-next — виконувана архітектура
 
 ### Приватні картинки й custom fonts — 2026-10-17
+
+**Підготовка adoption, 17.10, `f42848b` локально:** runbook відокремлює дозвіл на journal stamp від
+ordinary migrations і реального rollout. Нові synthetic PG тести підтвердили відмову exact untracked
+baseline та спільний rollback реальних 0001/0002 після збою в 0002; explicit retry зберіг старі поля
+всіх 26 таблиць, нові ownership/job tables порожні. **775 основних + 11 migration/inventory PG**,
+lint/type/arch/docs PASS. Runtime не змінено; реальну копію не мігрували, stamp ще не тестували.
+Докази/початкові помилки fixture: `raw/notes/2026-10-17-module-build-adoption-preparation-result.md`.
+Подальша репетиція на новому restore потребує окремого дозволу — [[waiting]].
 
 **Shader references виправлено 17.10, `f8662a6` локально:** current/recent pictures тепер враховуються
 у документах і retained History. Move переносить лише source-owned ресурси; metadata не розширює preview.
