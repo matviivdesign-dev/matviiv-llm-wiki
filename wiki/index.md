@@ -27,6 +27,7 @@ tags: []
 - [[2026-10-14-module-build-user-capacity]] — ціль 1000: визначити профілі й SLO, провести capacity-тести; готовність не підтверджена
 - [[2026-10-14-module-build-photo-performance]] — 10k фото / 60 FPS: можливість, веб-Figma та чи потрібен такий масштаб module
 - [[2026-10-13-website-builder-for-module-build]] — єдина система Sitemap, Website й агента як Aura: web-модель, GrapesJS, сценарії та пілот
+- [[2026-10-18-otie-chat-local-to-cloud]] — Otie: що йде в хмару, коли чат з Mac перемикають на хмару: 12 останніх повідомлень; згода — сам клік
 - [[2026-10-15-otie-competitors]] — що нового в конкурентів Otie: живого перекладу в нотатках ніхто не випустив, загроза — Subtitles
 - [[2026-10-16-vecturakit-grdb]] — VecturaKit і GRDB для Otie: GRDB брати, VecturaKit — лише ідею (macOS 15, без української)
 - [[2026-10-15-otie-also-recognize]] — чи «Також розпізнавати» в Otie нормальна фіча: так як у Azure/AWS/Google, 5 ризиків, покращення
