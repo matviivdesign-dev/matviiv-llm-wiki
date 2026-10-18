@@ -1903,3 +1903,10 @@ index. Рішень у decisions/ нема (лише Otie); теми нема �
 Сирий запис `raw/projects/otie/2026-10-18-settings-notifications-session.md`. Нові сторінки [[otie-notifications]] і тема [[claude-design-mockups-to-code]]
 (3 джерела). Оновлено хаб [[otie]], [[otie-log]], me, waiting (+1 блок, 9 пунктів; 1 закреслено), index. Рішення не
 заводив — стосується одного проекту. qmd не оновлено: гілка в worktree.
+
+## [2026-10-18] ingest | otie — баги, звук після закриття вікна, тост у куті, чип оновлень, плашка, P1 аудиту
+
+Сирий запис `raw/projects/otie/2026-10-18-hunts-update-chip-plaque-session.md`. Оновлено хаб [[otie]] («Зараз»,
+«Наступний крок»), [[otie-log]], [[otie-release]] (аудит 2026-10-18, Sparkle), [[otie-notifications]] (кут 14 pt),
+теми [[green-tests-miss-what-a-hunt-finds]] і [[claude-design-mockups-to-code]], me, waiting (+1 блок, 11 пунктів;
+3 закреслено), index (2 рядки). Рішення не заводив — Sparkle стосується одного проекту. qmd не оновлено: гілка в worktree.

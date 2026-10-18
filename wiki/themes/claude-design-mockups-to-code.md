@@ -7,6 +7,7 @@ sources:
   - raw/projects/penpot-ai/2026-10-09-dashboard-design-session.md
   - raw/projects/penpot-ai/2026-10-11-design-port.md
   - raw/projects/otie/2026-10-18-settings-notifications-session.md
+  - raw/projects/otie/2026-10-18-hunts-update-chip-plaque-session.md
 tags: [design, workflow]
 ---
 # Макет у Claude Design → код
@@ -31,6 +32,10 @@ tags: [design, workflow]
   за `Notifications.dc.html`: макет показував картку «у вікні», Богдан попросив «у правому куті», потім — кут вікна, а
   без вікна системні сповіщення; випадок «Перейшли на Mac» не зроблено — такої функції нема
   ([[otie-notifications]]).
+- 2026-10-18, день — Otie: чип оновлень за `Update Chip.dc.html` (макет показував вигляд, механізм оновлення —
+  Sparkle — обрав Богдан окремим питанням) і плашка сесії за `Canvas-31.dc.html`. Розбіжності названо одразу: список
+  пар у макеті лягає поверх, а системний попап обрізає накладки — тому він розгортається під кнопкою; стрілку й картку
+  малює сам попап.
 
 ## Що з цього випливає
 
