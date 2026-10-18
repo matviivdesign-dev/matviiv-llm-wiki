@@ -4,6 +4,8 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-10-18
 sources:
+  - raw/notes/2026-10-18-module-build-chat-save-result.md
+  - raw/notes/2026-10-18-module-build-chat-save-plan.md
   - raw/notes/2026-10-18-module-build-request-budgets-result.md
   - raw/notes/2026-10-18-module-build-request-budgets-plan.md
   - raw/notes/2026-10-18-module-build-image-limits-result.md
@@ -206,6 +208,15 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-18] Видиме збереження чату та повторна спроба
+
+`42919ac`: MB-CHAT-SAVE-001 — серійні snapshots, видимі failure/413, Retry без AI replay,
+JSON copy і підтвердження відкидання. 878 тестів + 5 owned-PG + clean build/5 production/
+3 browser/2 visual PASS. Початкову fixture-помилку збережено в доказах; assertions не послаблювали.
+Не offline chat journal/CAS; далі create/load/delete errors. Без live/grants/push/deploy.
+Джерела: `raw/notes/2026-10-18-module-build-chat-save-plan.md`,
+`raw/notes/2026-10-18-module-build-chat-save-result.md`; [[module-build-executable-architecture]].
 
 ## [2026-10-18] Ліміти серверних JSON і текстових запитів
 

@@ -5,6 +5,8 @@ created: 2026-10-13
 updated: 2026-10-18
 status: active
 sources:
+  - raw/notes/2026-10-18-module-build-chat-save-result.md
+  - raw/notes/2026-10-18-module-build-chat-save-plan.md
   - raw/notes/2026-10-18-module-build-request-budgets-result.md
   - raw/notes/2026-10-18-module-build-request-budgets-plan.md
   - raw/notes/2026-10-18-module-build-image-limits-result.md
@@ -174,6 +176,20 @@ tags: [architecture, testing]
 ---
 # module.build-next — виконувана архітектура
 
+### Видиме збереження чату — 2026-10-18
+
+План реалізовано локально `42919ac`, MB-CHAT-SAVE-001: видимі saving/error/413,
+Retry найновішого snapshot без повторення AI/tools, послідовні PATCH замість гонок.
+Після помилки автоматичні записи зупинені; є JSON copy та підтвердження відкидання.
+**878 тестів + 5 owned-PG + clean build/5 production/3 browser/2 visual PASS**.
+Перший clean UI прогін виявив неправильний prune mock/race підготовки fixture;
+виправлено без послаблення timeout/assertions. Це не offline chat journal чи multi-tab CAS:
+SPA навігація/краш ще можуть втратити незбережений чат, завислий запит не має deadline.
+Далі — зберігати перше повідомлення при create failure, показувати create/load/delete errors.
+Без live/grants/push/deploy. План і докази:
+`raw/notes/2026-10-18-module-build-chat-save-plan.md`,
+`raw/notes/2026-10-18-module-build-chat-save-result.md`; owner-рішення — [[waiting]].
+
 ### Серверні JSON/text ліміти — 2026-10-18
 
 `55a4f22`, MB-REQUEST-BUDGETS-001: сервер рахує байти до парсингу — JSON 2 MiB,
@@ -183,8 +199,8 @@ JSON fallback не маскує переповнення, AI звільняє з
 audit 0 known findings. Через реальний HTTP перевірено відсутність запису після відмови,
 звичайний повторний запит і реєстрацію за запрошенням. Без live/grants/push/deploy.
 Це не heap/CPU/slow-body/concurrency quota; валідні великі запити теж можуть відхилятися.
-Далі — видимі помилки автозбереження чату й повторна спроба: UI досі приховує частину
-generic save errors. Owner-рішення — [[waiting]]. Докази й межі:
+Заплановані тоді видимі помилки автозбереження чату й retry реалізовано `42919ac` вище.
+Owner-рішення — [[waiting]]. Докази й межі:
 `raw/notes/2026-10-18-module-build-request-budgets-result.md`.
 
 ### Картинки та скасування імпорту — 2026-10-18

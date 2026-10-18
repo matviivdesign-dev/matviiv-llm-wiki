@@ -2142,3 +2142,9 @@ Frontmatter/sources/links/raw immutability/append-only log/whitespace перев
 `55a4f22`: MB-REQUEST-BUDGETS-001; 874 тести + 61 owned-PG + 17 full-stack + 5 production PASS. Джерела: `raw/notes/2026-10-18-module-build-request-budgets-plan.md`, `raw/notes/2026-10-18-module-build-request-budgets-result.md`.
 Оновлено architecture/hub/project log/me/waiting/index, Otie збережено; без live/grants/push/deploy. Далі chat autosave errors/retry; нових owner questions чи міжпроєктної decision/theme немає.
 Frontmatter/sources/new links/raw immutability/append-only log/whitespace перевірено; qmd refresh пропущено через сторонні pull hooks, індекс може відставати.
+
+## [2026-10-18] ingest | module.build — видиме збереження чату
+
+`42919ac`: MB-CHAT-SAVE-001; 878 тестів + 5 owned-PG + clean build/5 production/3 browser/2 visual PASS. Джерела: `raw/notes/2026-10-18-module-build-chat-save-plan.md`, `raw/notes/2026-10-18-module-build-chat-save-result.md`.
+Оновлено architecture/hub/project log/me/waiting/index, Otie збережено; без live/grants/push/deploy. Далі create/load/delete errors; нових owner questions чи міжпроєктної decision/theme немає.
+Frontmatter/sources/links/raw immutability/append-only log/whitespace перевірено; qmd refresh пропущено через сторонні pull hooks, індекс може відставати.

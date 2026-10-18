@@ -4,6 +4,7 @@ title: "Чекає на Богдана"
 created: 2026-10-12
 updated: 2026-10-18
 sources:
+  - raw/notes/2026-10-18-module-build-chat-save-result.md
   - raw/notes/2026-10-18-module-build-request-budgets-result.md
   - raw/notes/2026-10-18-module-build-image-limits-result.md
   - raw/notes/2026-10-18-module-build-attachment-limits-result.md
@@ -108,6 +109,7 @@ ingest: що вирішено — закреслюється з датою й л
   PDF/text/HTML/batch limits (`69873c6`, 18.10): 841 тест і clean UI PASS; owner decisions/grants незмінні.
   Image limits/cancellation (`1adf25e`, 18.10): 865 тестів і clean UI PASS; owner decisions/grants незмінні.
   Request budgets (`55a4f22`, 18.10): 874 тести + 61 owned-PG + 17 full-stack PASS; owner decisions/grants незмінні.
+  Chat save/retry (`42919ac`, 18.10): 878 тестів + 5 owned-PG + clean UI PASS; owner decisions/grants незмінні.
   Ці synthetic перевірки не змінюють відкладені owner decisions і не створюють grants.
   `module.build-next/test-results/ownership-review-pO8wuZ/review.html` (42 previews, 6 файлів, 2 команди).
   Вказати номери → дозволена команда → підстава; сумнівні залишити закритими. JSON прив’язаний до hashes,
