@@ -4,6 +4,7 @@ title: "Me"
 created: 2026-07-26
 updated: 2026-10-18
 sources:
+  - raw/notes/2026-10-18-module-build-security-refresh-result.md
   - raw/notes/2026-10-18-module-build-readiness-pool-result.md
   - raw/notes/2026-10-18-module-build-http-pool-result.md
   - raw/notes/2026-10-17-module-build-auth-deadline-result.md
@@ -103,9 +104,9 @@ tags: []
 
 ## Зараз (2026-10-18)
 
-18.10, `5b2fb57`: після HTTP pool (`6fdf434`) перевірено readiness/liveness і повторне відновлення
-без restart. 798 основних + 17 full-stack тестів PASS; runtime незмінний.
-Далі secret/dependency security gates; [[module-build-executable-architecture]], рішення — [[waiting]].
+18.10, `d6e528c`: security gates повторно пройдено, Gitleaks не виявив збігів секретів;
+audit 0 high/critical, три залишкові advisories. 1 security + 5 focused тестів PASS; runtime/packages незмінні.
+Далі KaTeX compatibility pilot; [[module-build-executable-architecture]], рішення — [[waiting]].
 
 17.10, `4bdc515`: незавершена перевірка доступу не дозволяє правці пройти після shutdown close.
 797 основних + 13 full-stack тестів PASS; runtime незмінний. Deadline gate закрито пізніше `caf1004`;

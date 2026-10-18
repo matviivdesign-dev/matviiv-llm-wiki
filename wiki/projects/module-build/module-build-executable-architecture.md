@@ -5,6 +5,8 @@ created: 2026-10-13
 updated: 2026-10-18
 status: active
 sources:
+  - raw/notes/2026-10-18-module-build-security-refresh-result.md
+  - raw/notes/2026-10-18-module-build-security-refresh-plan.md
   - raw/notes/2026-10-18-module-build-readiness-pool-result.md
   - raw/notes/2026-10-18-module-build-readiness-pool-plan.md
   - raw/notes/2026-10-18-module-build-http-pool-result.md
@@ -156,6 +158,18 @@ tags: [architecture, testing]
 ---
 # module.build-next — виконувана архітектура
 
+### Security gates: актуалізація — 2026-10-18
+
+`d6e528c` — документація, baseline коду `5b2fb57`. Gitleaks: 227 local commits + Git-visible
+worktree, збігів секретів не виявлено; ignored credentials/remote-only history не перевірялися.
+Synthetic security control **1/1**, dependency/release contracts **5/5**, arch/docs PASS.
+Fresh npm audit: **0 high/critical**, 7 moderate + 4 low package entries — три advisories,
+не одинадцять незалежних багів. Встановлені esbuild/Drizzle, sprintf/Mammoth і KaTeX/Mermaid
+шляхи повторно перевірено; відсутність доведеного exploit path не означає усунення ризику.
+Runtime/packages незмінні; повні 798 + 17 тести цього разу не перезапускалися.
+Далі — scoped KaTeX 0.18.2 compatibility/trust-regression pilot, без автоматичних downgrade.
+Докази й upstream links: `raw/notes/2026-10-18-module-build-security-refresh-result.md`.
+
 ### Readiness під зайнятим DB pool — 2026-10-18
 
 `5b2fb57` локально: HEALTH-AC5 — два цикли 10 blocked HTTP readers без restart між ними.
@@ -163,7 +177,7 @@ tags: [architecture, testing]
 Unlock завершує readers і повертає readiness 200. Точні logical probe counts перевіряє окремий unit test,
 не зовнішні HTTP responses. **798 основних + 17 full-stack тестів**, build/type/lint/arch/docs PASS.
 Runtime незмінний, test DB прибрано; це не внутрішній queue census, SQL cancellation чи capacity/SLO proof.
-Далі — актуалізація secret/dependency gates і залишкових dependency risks, без auto-upgrades/live probes.
+Заплановану актуалізацію security gates виконано пізніше 18.10 (`d6e528c`, вище); dependency risks залишаються.
 Докази: `raw/notes/2026-10-18-module-build-readiness-pool-result.md`; рішення — [[waiting]].
 
 ### HTTP під зайнятим DB pool — 2026-10-18

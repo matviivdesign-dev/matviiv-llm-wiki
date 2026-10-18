@@ -5,6 +5,7 @@ created: 2026-10-03
 updated: 2026-10-18
 status: active
 sources:
+  - raw/notes/2026-10-18-module-build-security-refresh-result.md
   - raw/notes/2026-10-18-module-build-readiness-pool-result.md
   - raw/notes/2026-10-18-module-build-http-pool-result.md
   - raw/notes/2026-10-17-module-build-auth-deadline-result.md
@@ -263,9 +264,9 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
 
 ## Зараз (2026-10-18)
 
-18.10, `5b2fb57`: після HTTP pool gate (`6fdf434`) перевірено readiness/liveness у двох циклах перевантаження.
-`/ready` → 503, `/health` → 200; після unlock готовність відновлюється без restart, prefs незмінні.
-798 основних + 17 full-stack тестів PASS. Далі — актуалізація secret/dependency security gates;
+18.10, `d6e528c`: security refresh після readiness gate (`5b2fb57`). Gitleaks не виявив збігів секретів
+у 227 local commits/Git-visible worktree; audit 0 high/critical, три залишкові advisories.
+1 security + 5 focused тестів, arch/docs PASS; runtime/packages незмінні. Далі — KaTeX compatibility pilot;
 докази/межі — [[module-build-executable-architecture]], рішення — [[waiting]].
 
 17.10, `4bdc515`: shutdown відхиляє edit із незавершеною перевіркою доступу; late allow не оживляє handler.
@@ -401,7 +402,8 @@ WS edit, вже в SQL, закрито `c3c5a8c`; pre-store/forced debounce flus
 Три документи/один blocked writer — `40b5b8a`; direct-input pool saturation — `d940800`.
 Authorization-pending/release — `4bdc515`; deadline — `caf1004`.
 18.10 HTTP pool release/deadline закрито `6fdf434`, readiness/recovery — `5b2fb57`.
-Далі — повторний запуск secret/dependency gates і перевірка залишкових ризиків, без auto-upgrades/live probes.
+Security gates повторно пройдено `d6e528c`; три dependency advisories залишаються відкритими.
+Далі — KaTeX compatibility/trust-regression pilot, без auto-upgrades/live probes.
 Це не load/SLO claim.
 Rollout ownership/cache й embedded SVG/plugin content лишаються окремими задачами;
 докази й обмеження — [[module-build-executable-architecture]].

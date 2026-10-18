@@ -2087,3 +2087,10 @@ Frontmatter/new links/sources/raw immutability/append-only log/whitespace пер
 `5b2fb57`: два full-pool cycles, readiness/liveness/recovery без restart PASS; 798 основних + 17 full-stack тестів, build/type/lint/arch/docs PASS. Джерела: `raw/notes/2026-10-18-module-build-readiness-pool-plan.md`, `raw/notes/2026-10-18-module-build-readiness-pool-result.md`.
 Оновлено architecture/hub/project log/me/waiting/index; runtime/real data/grants незмінні, test DB прибрано. Без push/deploy, нової міжпроєктної decision/theme немає; owners відкладені, далі актуалізація secret/dependency gates.
 Frontmatter/new links/sources/raw immutability/append-only log/whitespace перевірено; qmd refresh пропущено через сторонні git-pull hooks, індекс може відставати.
+
+## [2026-10-18] ingest | module.build — security gates refresh
+
+`d6e528c`: Gitleaks 227 local commits/Git-visible worktree без знайдених збігів секретів; audit 0 high/critical, три залишкові advisories. 1 security + 5 focused тестів, arch/docs PASS; runtime/packages незмінні, повні suite не перезапускалися.
+Джерела: `raw/notes/2026-10-18-module-build-security-refresh-plan.md`, `raw/notes/2026-10-18-module-build-security-refresh-result.md`.
+Оновлено architecture/hub/project log/me/waiting/index; без live/grants/push/deploy, нової міжпроєктної decision/theme немає. Далі KaTeX compatibility/trust-regression pilot; owners відкладені.
+Frontmatter/new links/sources/raw immutability/append-only log/whitespace перевірено; qmd refresh пропущено через сторонні git-pull hooks, індекс може відставати.
