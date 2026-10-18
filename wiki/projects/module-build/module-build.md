@@ -5,6 +5,7 @@ created: 2026-10-03
 updated: 2026-10-18
 status: active
 sources:
+  - raw/notes/2026-10-18-module-build-image-limits-result.md
   - raw/notes/2026-10-18-module-build-attachment-limits-result.md
   - raw/notes/2026-10-18-module-build-docx-limits-result.md
   - raw/notes/2026-10-18-module-build-mammoth-security-result.md
@@ -269,9 +270,9 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
 
 ## Зараз (2026-10-18)
 
-18.10, `69873c6`: ліміти PDF/HTML/тексту й пакетів вкладень; паралельні імпорти відхиляються,
-застарілі результати не потрапляють у новий чат. 841 тест і clean build/UI PASS; audit 0 known findings.
-Далі — ресурси декодованих картинок і скасування; не hard heap quota/повний audit. Без live/grants/push/deploy;
+18.10, `1adf25e`: додано image-worker/pixel/output limits і скасування image/PDF/Word імпорту.
+865 тестів і clean build/UI PASS; анімовані вкладення явно відхиляються. Audit 0 known findings.
+Далі — серверні JSON/text body budgets; не hard heap quota/повний audit. Без live/grants/push/deploy;
 докази/межі — [[module-build-executable-architecture]], рішення — [[waiting]].
 
 17.10, `4bdc515`: shutdown відхиляє edit із незавершеною перевіркою доступу; late allow не оживляє handler.
@@ -409,7 +410,7 @@ Authorization-pending/release — `4bdc515`; deadline — `caf1004`.
 18.10 HTTP pool release/deadline закрито `6fdf434`, readiness/recovery — `5b2fb57`.
 Security gates повторно пройдено `d6e528c`; KaTeX `08b534f`, esbuild `126d392`, Mammoth-chain `552c434`:
 audit 0 known findings на 18.10. DOCX limits/worker додано `40b1242`, PDF/text/HTML і batch admission — `69873c6`;
-далі decoded-image limits і cancellation, без live probes.
+image limits/cancellation — `1adf25e`; далі серверні JSON/text body budgets, без live probes.
 Це не load/SLO claim.
 Rollout ownership/cache й embedded SVG/plugin content лишаються окремими задачами;
 докази й обмеження — [[module-build-executable-architecture]].

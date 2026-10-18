@@ -4,6 +4,7 @@ title: "Me"
 created: 2026-07-26
 updated: 2026-10-18
 sources:
+  - raw/notes/2026-10-18-module-build-image-limits-result.md
   - raw/notes/2026-10-18-module-build-attachment-limits-result.md
   - raw/notes/2026-10-18-module-build-docx-limits-result.md
   - raw/notes/2026-10-18-otie-app-store-readiness.md
@@ -114,8 +115,8 @@ tags: []
 адресата чату, чернеткові матеріали та непідтверджена валідація архіву.
 Докази й критерії подання — [[2026-10-18-otie-app-store-readiness]].
 
-18.10, `69873c6`: ліміти PDF/HTML/тексту й пакетів вкладень; старий імпорт не потрапляє у новий чат.
-841 тест і clean UI/build PASS, audit 0 known findings. Далі decoded-image limits/cancellation; не повний audit.
+18.10, `1adf25e`: ліміти картинок у worker і скасування image/PDF/Word імпорту.
+865 тестів і clean UI/build PASS, audit 0 known findings. Далі серверні JSON/text body budgets; не повний audit.
 [[module-build-executable-architecture]], рішення — [[waiting]].
 
 17.10, `4bdc515`: незавершена перевірка доступу не дозволяє правці пройти після shutdown close.

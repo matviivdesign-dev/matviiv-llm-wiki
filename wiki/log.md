@@ -2130,3 +2130,9 @@ Frontmatter/sources/new links/raw immutability/append-only log/whitespace пер
 `69873c6`: MB-ATTACHMENTS-001, PDF/text/HTML/batch guards; 841 тест і clean build/4 production/3 browser/2 visual PASS. Джерела: `raw/notes/2026-10-18-module-build-attachment-limits-plan.md`, `raw/notes/2026-10-18-module-build-attachment-limits-result.md`.
 Оновлено architecture/hub/project log/me/waiting/index, Otie збережено; без live/grants/push/deploy. Далі decoded-image limits/cancellation; нових owner questions, міжпроєктної decision/theme немає.
 Frontmatter/sources/links/raw immutability/append-only log/whitespace перевірено; qmd refresh пропущено через сторонні pull hooks, індекс може відставати.
+
+## [2026-10-18] ingest | module.build — картинки й скасування імпорту
+
+`1adf25e`: MB-IMAGES-001, image worker/preflight/output budgets і Cancel; 865 тестів та clean build/5 production/3 browser/2 visual PASS. Джерела: `raw/notes/2026-10-18-module-build-image-limits-plan.md`, `raw/notes/2026-10-18-module-build-image-limits-result.md`.
+Оновлено architecture/hub/project log/me/waiting/index, Otie збережено; без live/grants/push/deploy. Далі серверні JSON/text budgets; нових owner questions чи міжпроєктної decision/theme немає.
+Frontmatter/sources/links/raw immutability/append-only log/whitespace перевірено; qmd refresh пропущено через сторонні pull hooks, індекс може відставати.

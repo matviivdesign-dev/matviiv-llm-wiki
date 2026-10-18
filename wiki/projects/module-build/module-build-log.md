@@ -4,6 +4,8 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-10-18
 sources:
+  - raw/notes/2026-10-18-module-build-image-limits-result.md
+  - raw/notes/2026-10-18-module-build-image-limits-plan.md
   - raw/notes/2026-10-18-module-build-attachment-limits-result.md
   - raw/notes/2026-10-18-module-build-attachment-limits-plan.md
   - raw/notes/2026-10-18-module-build-docx-limits-result.md
@@ -202,6 +204,15 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-18] Обмежені картинки та скасування імпорту
+
+`1adf25e`: MB-IMAGES-001, image preflight/worker/output budgets, серійні captures і Cancel для image/PDF/Word.
+865 тестів, clean build/5 production/3 browser/2 visual PASS; audit 0 known findings.
+Анімації відхиляються явно; це не heap quota, тест Cancel не симулює завислий native decoder.
+Далі серверні JSON/text body budgets; owner review відкладений, без live/grants/push/deploy.
+Джерела: `raw/notes/2026-10-18-module-build-image-limits-plan.md`,
+`raw/notes/2026-10-18-module-build-image-limits-result.md`; [[module-build-executable-architecture]].
 
 ## [2026-10-18] Ліміти інших документів і пакетів вкладень
 

@@ -5,6 +5,8 @@ created: 2026-10-13
 updated: 2026-10-18
 status: active
 sources:
+  - raw/notes/2026-10-18-module-build-image-limits-result.md
+  - raw/notes/2026-10-18-module-build-image-limits-plan.md
   - raw/notes/2026-10-18-module-build-attachment-limits-result.md
   - raw/notes/2026-10-18-module-build-attachment-limits-plan.md
   - raw/notes/2026-10-18-module-build-docx-limits-result.md
@@ -170,6 +172,22 @@ tags: [architecture, testing]
 ---
 # module.build-next — виконувана архітектура
 
+### Картинки та скасування імпорту — 2026-10-18
+
+`1adf25e`, MB-IMAGES-001: статичні PNG/JPEG/GIF/WebP перевіряються до декодування:
+20 MiB, 24 млн пікселів, до 16384 по стороні. Обробка в окремому worker, один на вкладку,
+deadline 15 с; вихід до 4 MiB/картинку та 8 MiB/операцію, capture до 8 послідовних частин.
+Завеликий capture відхиляється без тихої втрати кінця; анімовані вкладення явно не підтримуються.
+«Скасувати імпорт» і зміна чату/файла зупиняють власні image/PDF/Word workers;
+пізні результати і решта пакета не додаються. Уже прийняті вкладення лишаються як раніше.
+**865 тестів**, clean build, 5 production + 3 browser + 2 visual PASS; audit 0 known findings.
+Перевірено реальні формати, built worker, actual composer Cancel/retry; тест Cancel утримує
+передавання в native worker, а не завислий decoder CPU. Перший UI-прогін мав помилку fixture,
+виправлено без послаблення перевірок. Межі — не heap quota/повний codec validator/SLO;
+File.text і синхронний DOMParser фізично не перериваються. Далі серверні JSON/text body budgets;
+owner-рішення — [[waiting]]. Без live/grants/push/deploy.
+Докази: `raw/notes/2026-10-18-module-build-image-limits-result.md`.
+
 ### PDF, HTML, текст і пакети вкладень — 2026-10-18
 
 `69873c6`, MB-ATTACHMENTS-001: PDF до 20 MiB / 200 сторінок, текст/HTML до 2 MiB;
@@ -181,7 +199,7 @@ HTML до 20000 вузлів перед перетворенням. PDF прац
 **841 основний тест**, clean build, 4 production + 3 browser + 2 visual PASS; audit 0 known findings.
 Справжній composer перевірено через контрольоване очікування File.text; PDF timeout/teardown — fake clock.
 Це не hard heap quota: DOMParser синхронний, PDF objects/decompression і decoded-image pixels не обмежені.
-Далі — ресурси декодованих картинок і фізичне скасування роботи; owners — [[waiting]]. Без live/push/deploy.
+Наступний image/worker-cancellation зріз реалізовано `1adf25e` вище; owners — [[waiting]]. Без live/push/deploy.
 Докази: `raw/notes/2026-10-18-module-build-attachment-limits-result.md`.
 
 ### Word-вкладення: обмеження ресурсів — 2026-10-18
