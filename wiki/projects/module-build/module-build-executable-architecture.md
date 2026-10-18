@@ -5,6 +5,8 @@ created: 2026-10-13
 updated: 2026-10-18
 status: active
 sources:
+  - raw/notes/2026-10-18-module-build-request-budgets-result.md
+  - raw/notes/2026-10-18-module-build-request-budgets-plan.md
   - raw/notes/2026-10-18-module-build-image-limits-result.md
   - raw/notes/2026-10-18-module-build-image-limits-plan.md
   - raw/notes/2026-10-18-module-build-attachment-limits-result.md
@@ -172,6 +174,19 @@ tags: [architecture, testing]
 ---
 # module.build-next — виконувана архітектура
 
+### Серверні JSON/text ліміти — 2026-10-18
+
+`55a4f22`, MB-REQUEST-BUDGETS-001: сервер рахує байти до парсингу — JSON 2 MiB,
+історія чату 64 MiB, SVG 512 KiB, auth POST 128 KiB, AI 32 MiB. Зайве отримує `413`;
+JSON fallback не маскує переповнення, AI звільняє зайнятий слот після помилки читання.
+**874 тести + 61 owned-PG + 17 full-stack + 5 production PASS**, build/type/lint/arch теж;
+audit 0 known findings. Через реальний HTTP перевірено відсутність запису після відмови,
+звичайний повторний запит і реєстрацію за запрошенням. Без live/grants/push/deploy.
+Це не heap/CPU/slow-body/concurrency quota; валідні великі запити теж можуть відхилятися.
+Далі — видимі помилки автозбереження чату й повторна спроба: UI досі приховує частину
+generic save errors. Owner-рішення — [[waiting]]. Докази й межі:
+`raw/notes/2026-10-18-module-build-request-budgets-result.md`.
+
 ### Картинки та скасування імпорту — 2026-10-18
 
 `1adf25e`, MB-IMAGES-001: статичні PNG/JPEG/GIF/WebP перевіряються до декодування:
@@ -184,7 +199,7 @@ deadline 15 с; вихід до 4 MiB/картинку та 8 MiB/операці
 Перевірено реальні формати, built worker, actual composer Cancel/retry; тест Cancel утримує
 передавання в native worker, а не завислий decoder CPU. Перший UI-прогін мав помилку fixture,
 виправлено без послаблення перевірок. Межі — не heap quota/повний codec validator/SLO;
-File.text і синхронний DOMParser фізично не перериваються. Далі серверні JSON/text body budgets;
+File.text і синхронний DOMParser фізично не перериваються. Серверні body budgets додано `55a4f22` вище;
 owner-рішення — [[waiting]]. Без live/grants/push/deploy.
 Докази: `raw/notes/2026-10-18-module-build-image-limits-result.md`.
 

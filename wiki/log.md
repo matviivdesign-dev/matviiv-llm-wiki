@@ -2136,3 +2136,9 @@ Frontmatter/sources/links/raw immutability/append-only log/whitespace перев
 `1adf25e`: MB-IMAGES-001, image worker/preflight/output budgets і Cancel; 865 тестів та clean build/5 production/3 browser/2 visual PASS. Джерела: `raw/notes/2026-10-18-module-build-image-limits-plan.md`, `raw/notes/2026-10-18-module-build-image-limits-result.md`.
 Оновлено architecture/hub/project log/me/waiting/index, Otie збережено; без live/grants/push/deploy. Далі серверні JSON/text budgets; нових owner questions чи міжпроєктної decision/theme немає.
 Frontmatter/sources/links/raw immutability/append-only log/whitespace перевірено; qmd refresh пропущено через сторонні pull hooks, індекс може відставати.
+
+## [2026-10-18] ingest | module.build — серверні JSON/text ліміти
+
+`55a4f22`: MB-REQUEST-BUDGETS-001; 874 тести + 61 owned-PG + 17 full-stack + 5 production PASS. Джерела: `raw/notes/2026-10-18-module-build-request-budgets-plan.md`, `raw/notes/2026-10-18-module-build-request-budgets-result.md`.
+Оновлено architecture/hub/project log/me/waiting/index, Otie збережено; без live/grants/push/deploy. Далі chat autosave errors/retry; нових owner questions чи міжпроєктної decision/theme немає.
+Frontmatter/sources/new links/raw immutability/append-only log/whitespace перевірено; qmd refresh пропущено через сторонні pull hooks, індекс може відставати.

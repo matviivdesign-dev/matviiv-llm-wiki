@@ -4,6 +4,8 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-10-18
 sources:
+  - raw/notes/2026-10-18-module-build-request-budgets-result.md
+  - raw/notes/2026-10-18-module-build-request-budgets-plan.md
   - raw/notes/2026-10-18-module-build-image-limits-result.md
   - raw/notes/2026-10-18-module-build-image-limits-plan.md
   - raw/notes/2026-10-18-module-build-attachment-limits-result.md
@@ -204,6 +206,15 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-18] Ліміти серверних JSON і текстових запитів
+
+`55a4f22`: MB-REQUEST-BUDGETS-001, streamed JSON/chat/SVG/auth/AI caps;413 не маскується fallback.
+874 тести + 61 owned-PG + 17 full-stack + 5 production PASS; build/type/lint/arch і security gates PASS.
+Після oversized запиту дані незмінні, retry/signup працюють; AI звільняє слот після read/parse failure.
+Далі видимі chat autosave errors/retry; heap/concurrency/slow-body окремо. Без live/grants/push/deploy.
+Джерела: `raw/notes/2026-10-18-module-build-request-budgets-plan.md`,
+`raw/notes/2026-10-18-module-build-request-budgets-result.md`; [[module-build-executable-architecture]].
 
 ## [2026-10-18] Обмежені картинки та скасування імпорту
 
