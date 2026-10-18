@@ -2112,3 +2112,9 @@ Frontmatter/sources/new links/raw immutability/append-only log/whitespace пер
 `552c434`: sprintf-js видалено scoped argparse override, Mammoth незмінний; 806 основних і clean UI/CLI checks PASS, audit 0 known findings. Джерела: `raw/notes/2026-10-18-module-build-mammoth-security-plan.md`, `raw/notes/2026-10-18-module-build-mammoth-security-approach.md`, `raw/notes/2026-10-18-module-build-mammoth-security-result.md`.
 Оновлено architecture/hub/project log/me/waiting/index; без live/grants/push/deploy. Далі attachment resource limits; owners відкладені, нової міжпроєктної decision/theme немає.
 Frontmatter/sources/new links/raw immutability/append-only log/whitespace перевірено; qmd refresh пропущено через сторонні pull hooks, індекс може відставати.
+
+## [2026-10-18] ingest | Otie — готовність до Mac App Store
+
+Джерело: `raw/notes/2026-10-18-otie-app-store-readiness.md`; створено [[otie]], [[otie-log]] і [[2026-10-18-otie-app-store-readiness]], оновлено me/index.
+Чотири P1 і критерії подання зафіксовано; waiting перечитано, нових питань до власника не виникло; міжпроєктного рішення чи нового наскрізного патерну немає.
+Посилання/frontmatter/raw immutability/append-only log/whitespace перевірено; qmd refresh пропущено через відомі сторонні update hooks, індекс може відставати.

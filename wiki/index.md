@@ -34,11 +34,18 @@ tags: []
 - [[2026-10-13-raspberry-3d-for-module-build]] — малина raspberry.luruke.com: як зроблена, 5 речей, яких бракує Pen 3D, 3 шляхи до предметів, Meshy з фото
 - [[2026-10-12-oss-tools-for-wiki]] — open-source інструменти для бази знань: 13 пропозицій за пріоритетом, qmd і українська, чого не брати
 
+- [[2026-10-18-otie-app-store-readiness]] — чотири P1, матеріали подання і перевірка архіву перед Mac App Store
+
 ## Areas
 
 _Порожньо._
 
 ## Projects
+
+### Otie
+
+- [[otie]] — транскрипція й переклад дзвінків на Mac; готовність до App Store та наступний крок
+- [[otie-log]] — журнал аудиту й змін стану Otie
 
 ### costter
 

@@ -4,6 +4,7 @@ title: "Me"
 created: 2026-07-26
 updated: 2026-10-18
 sources:
+  - raw/notes/2026-10-18-otie-app-store-readiness.md
   - raw/notes/2026-10-18-module-build-mammoth-security-result.md
   - raw/notes/2026-10-18-module-build-drizzle-security-result.md
   - raw/notes/2026-10-18-module-build-katex-result.md
@@ -106,6 +107,10 @@ tags: []
 питання до wiki — [[questions]]; збережені відповіді — `answers/`.
 
 ## Зараз (2026-10-18)
+
+18.10: [[otie]] ще не готова до Mac App Store за висновком аудиту: чотири P1 щодо аудіо й
+адресата чату, чернеткові матеріали та непідтверджена валідація архіву.
+Докази й критерії подання — [[2026-10-18-otie-app-store-readiness]].
 
 18.10, `552c434`: sprintf-js прибрано без зміни Word extractor; 806 основних і clean UI/CLI checks PASS.
 Audit 0 відомих вразливостей, не повний security audit. Далі attachment resource limits;
