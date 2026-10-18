@@ -2094,3 +2094,9 @@ Frontmatter/new links/sources/raw immutability/append-only log/whitespace пер
 Джерела: `raw/notes/2026-10-18-module-build-security-refresh-plan.md`, `raw/notes/2026-10-18-module-build-security-refresh-result.md`.
 Оновлено architecture/hub/project log/me/waiting/index; без live/grants/push/deploy, нової міжпроєктної decision/theme немає. Далі KaTeX compatibility/trust-regression pilot; owners відкладені.
 Frontmatter/new links/sources/raw immutability/append-only log/whitespace перевірено; qmd refresh пропущено через сторонні git-pull hooks, індекс може відставати.
+
+## [2026-10-18] ingest | module.build — KaTeX mitigation
+
+`08b534f`: KaTeX 0.18.2, trust/Mermaid gates, 799 основних + 6 focused тестів і два clean UI runs PASS; audit лишає дві advisories, 0 high/critical/low. Джерела: `raw/notes/2026-10-18-module-build-katex-plan.md`, `raw/notes/2026-10-18-module-build-katex-result.md`.
+Оновлено architecture/hub/project log/me/waiting/index; без live/grants/push/deploy. Наступне — Drizzle/tooling review; owners відкладені, нової міжпроєктної decision/theme немає.
+Frontmatter/sources/new links/raw immutability/append-only log/whitespace перевірено; qmd refresh пропущено через сторонні pull hooks, індекс може відставати.

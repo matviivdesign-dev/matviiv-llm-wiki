@@ -4,6 +4,7 @@ title: "Чекає на Богдана"
 created: 2026-10-12
 updated: 2026-10-18
 sources:
+  - raw/notes/2026-10-18-module-build-katex-result.md
   - raw/notes/2026-10-18-module-build-security-refresh-result.md
   - raw/notes/2026-10-18-module-build-readiness-pool-result.md
   - raw/notes/2026-10-18-module-build-http-pool-result.md
@@ -94,6 +95,7 @@ ingest: що вирішено — закреслюється з датою й л
   HTTP pool (`6fdf434`, 18.10): 16 full-stack cases; admitted PATCH release/deadline/fresh reload PASS.
   Readiness recovery (`5b2fb57`, 18.10): 17 full-stack cases; два pool cycles без restart, prefs незмінні.
   Security refresh (`d6e528c`, 18.10): secret/dependency gates PASS; три advisories не усунені, grants незмінні.
+  KaTeX mitigation (`08b534f`, 18.10): одну advisory усунено, дві залишилися; owner decisions/grants незмінні.
   Ці synthetic перевірки не змінюють відкладені owner decisions і не створюють grants.
   `module.build-next/test-results/ownership-review-pO8wuZ/review.html` (42 previews, 6 файлів, 2 команди).
   Вказати номери → дозволена команда → підстава; сумнівні залишити закритими. JSON прив’язаний до hashes,

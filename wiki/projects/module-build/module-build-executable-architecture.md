@@ -5,6 +5,8 @@ created: 2026-10-13
 updated: 2026-10-18
 status: active
 sources:
+  - raw/notes/2026-10-18-module-build-katex-result.md
+  - raw/notes/2026-10-18-module-build-katex-plan.md
   - raw/notes/2026-10-18-module-build-security-refresh-result.md
   - raw/notes/2026-10-18-module-build-security-refresh-plan.md
   - raw/notes/2026-10-18-module-build-readiness-pool-result.md
@@ -158,6 +160,20 @@ tags: [architecture, testing]
 ---
 # module.build-next — виконувана архітектура
 
+### KaTeX: виправлена залежність і regression gates — 2026-10-18
+
+`08b534f` локально: KaTeX 0.16.47 → 0.18.2, scoped override у Mermaid-to-Excalidraw.
+Новий тест спочатку відтворив inherited-trust дефект; після оновлення unit/browser checks PASS.
+SECURITY-AC4/5 перевіряють trust, формули, Mermaid MathML і конвертацію flowchart; browser test входить у CI.
+**799 основних тестів**, фінальні 6 focused, lint/type/arch/docs PASS. Два чисті UI-container runs:
+build + 2 production + 2 browser + 2 visual tests PASS; visual baselines незмінні.
+Audit: **0 high/critical/low**, 7 moderate package entries — залишилися **дві advisories**, esbuild і sprintf.
+Gitleaks: 228 local commits/Git-visible worktree без збігів; це не exhaustive security proof.
+Lock diff лише KaTeX; npm 11.10.1 не застосував override, resolution виконано npm 10.9.4,
+чисті lockfile installs перевірено. Повної math/layout parity та app exploit chain не заявлено.
+Далі — дослідити підтримувану заміну legacy Drizzle loader з перевіркою міграцій, без forced downgrade.
+Докази/перші failures: `raw/notes/2026-10-18-module-build-katex-result.md`; рішення — [[waiting]].
+
 ### Security gates: актуалізація — 2026-10-18
 
 `d6e528c` — документація, baseline коду `5b2fb57`. Gitleaks: 227 local commits + Git-visible
@@ -167,7 +183,7 @@ Fresh npm audit: **0 high/critical**, 7 moderate + 4 low package entries — т�
 не одинадцять незалежних багів. Встановлені esbuild/Drizzle, sprintf/Mammoth і KaTeX/Mermaid
 шляхи повторно перевірено; відсутність доведеного exploit path не означає усунення ризику.
 Runtime/packages незмінні; повні 798 + 17 тести цього разу не перезапускалися.
-Далі — scoped KaTeX 0.18.2 compatibility/trust-regression pilot, без автоматичних downgrade.
+KaTeX pilot завершено пізніше 18.10 (`08b534f`, вище); дві інші advisories залишаються відкритими.
 Докази й upstream links: `raw/notes/2026-10-18-module-build-security-refresh-result.md`.
 
 ### Readiness під зайнятим DB pool — 2026-10-18

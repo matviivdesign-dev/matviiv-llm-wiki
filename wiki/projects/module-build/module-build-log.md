@@ -4,6 +4,8 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-10-18
 sources:
+  - raw/notes/2026-10-18-module-build-katex-result.md
+  - raw/notes/2026-10-18-module-build-katex-plan.md
   - raw/notes/2026-10-18-module-build-security-refresh-result.md
   - raw/notes/2026-10-18-module-build-security-refresh-plan.md
   - raw/notes/2026-10-18-module-build-readiness-pool-result.md
@@ -190,6 +192,16 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-18] KaTeX mitigation і regression gates
+
+`08b534f`: scoped KaTeX 0.18.2 override, нові SECURITY-AC4/5; старий inherited-trust дефект відтворено тестом.
+799 основних + фінальні 6 focused тестів PASS; два clean UI runs (build/production/browser/visual) PASS.
+Audit: 7 moderate package entries / дві advisories; high/critical/low 0. Gitleaks 228 local commits без збігів.
+Перші test/typecheck failures і npm resolution limitation збережено в джерелі; lock diff лише KaTeX.
+Далі Drizzle/tooling review; без live/grants/push/deploy, owners відкладено.
+Джерела: `raw/notes/2026-10-18-module-build-katex-plan.md`, `raw/notes/2026-10-18-module-build-katex-result.md`;
+[[module-build-executable-architecture]].
 
 ## [2026-10-18] Security gates refresh
 
