@@ -5,6 +5,7 @@ created: 2026-10-03
 updated: 2026-10-18
 status: active
 sources:
+  - raw/notes/2026-10-18-module-build-attachment-limits-result.md
   - raw/notes/2026-10-18-module-build-docx-limits-result.md
   - raw/notes/2026-10-18-module-build-mammoth-security-result.md
   - raw/notes/2026-10-18-module-build-drizzle-security-result.md
@@ -268,9 +269,9 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
 
 ## Зараз (2026-10-18)
 
-18.10, `40b1242`: Word-імпорт у worker з лімітами ZIP/розпакування й deadline 15 с.
-821 основний тест і clean build/UI/production-worker checks PASS; audit 0 відомих вразливостей.
-Далі — PDF/text/HTML і batch limits; це не hard heap quota/повний security audit. Без live/grants/push/deploy;
+18.10, `69873c6`: ліміти PDF/HTML/тексту й пакетів вкладень; паралельні імпорти відхиляються,
+застарілі результати не потрапляють у новий чат. 841 тест і clean build/UI PASS; audit 0 known findings.
+Далі — ресурси декодованих картинок і скасування; не hard heap quota/повний audit. Без live/grants/push/deploy;
 докази/межі — [[module-build-executable-architecture]], рішення — [[waiting]].
 
 17.10, `4bdc515`: shutdown відхиляє edit із незавершеною перевіркою доступу; late allow не оживляє handler.
@@ -407,7 +408,8 @@ WS edit, вже в SQL, закрито `c3c5a8c`; pre-store/forced debounce flus
 Authorization-pending/release — `4bdc515`; deadline — `caf1004`.
 18.10 HTTP pool release/deadline закрито `6fdf434`, readiness/recovery — `5b2fb57`.
 Security gates повторно пройдено `d6e528c`; KaTeX `08b534f`, esbuild `126d392`, Mammoth-chain `552c434`:
-audit 0 known findings на 18.10. DOCX limits/worker додано `40b1242`; далі PDF/text/HTML і batch budgets, без live probes.
+audit 0 known findings на 18.10. DOCX limits/worker додано `40b1242`, PDF/text/HTML і batch admission — `69873c6`;
+далі decoded-image limits і cancellation, без live probes.
 Це не load/SLO claim.
 Rollout ownership/cache й embedded SVG/plugin content лишаються окремими задачами;
 докази й обмеження — [[module-build-executable-architecture]].

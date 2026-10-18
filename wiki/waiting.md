@@ -4,6 +4,7 @@ title: "Чекає на Богдана"
 created: 2026-10-12
 updated: 2026-10-18
 sources:
+  - raw/notes/2026-10-18-module-build-attachment-limits-result.md
   - raw/notes/2026-10-18-module-build-docx-limits-result.md
   - raw/notes/2026-10-18-module-build-mammoth-security-result.md
   - raw/notes/2026-10-18-module-build-drizzle-security-result.md
@@ -102,6 +103,7 @@ ingest: що вирішено — закреслюється з датою й л
   Esbuild mitigation (`126d392`, 18.10): ще одну advisory усунено, sprintf лишилася; grants незмінні.
   Mammoth mitigation (`552c434`, 18.10): audit 0 known findings, Word regression PASS; це не закриває owner decisions.
   DOCX limits (`40b1242`, 18.10): worker/ZIP budgets перевірено локально; owner decisions/grants незмінні.
+  PDF/text/HTML/batch limits (`69873c6`, 18.10): 841 тест і clean UI PASS; owner decisions/grants незмінні.
   Ці synthetic перевірки не змінюють відкладені owner decisions і не створюють grants.
   `module.build-next/test-results/ownership-review-pO8wuZ/review.html` (42 previews, 6 файлів, 2 команди).
   Вказати номери → дозволена команда → підстава; сумнівні залишити закритими. JSON прив’язаний до hashes,

@@ -2124,3 +2124,9 @@ Frontmatter/sources/new links/raw immutability/append-only log/whitespace пер
 `40b1242`: MB-DOCX-001, worker/ZIP budgets/deadline; 821 основний тест, clean build/production-worker/browser/visual PASS, audit 0 known findings. Джерела: `raw/notes/2026-10-18-module-build-docx-limits-plan.md`, `raw/notes/2026-10-18-module-build-docx-limits-result.md`.
 Оновлено architecture/hub/project log/me/waiting/index зі збереженням Otie ingest; без live/grants/push/deploy. Далі PDF/text/HTML і batch limits; нової міжпроєктної decision/theme немає.
 Frontmatter/sources/new links/raw immutability/append-only log/whitespace перевірено; qmd refresh пропущено через сторонні pull hooks, індекс може відставати.
+
+## [2026-10-18] ingest | module.build — ліміти документів і пакетів вкладень
+
+`69873c6`: MB-ATTACHMENTS-001, PDF/text/HTML/batch guards; 841 тест і clean build/4 production/3 browser/2 visual PASS. Джерела: `raw/notes/2026-10-18-module-build-attachment-limits-plan.md`, `raw/notes/2026-10-18-module-build-attachment-limits-result.md`.
+Оновлено architecture/hub/project log/me/waiting/index, Otie збережено; без live/grants/push/deploy. Далі decoded-image limits/cancellation; нових owner questions, міжпроєктної decision/theme немає.
+Frontmatter/sources/links/raw immutability/append-only log/whitespace перевірено; qmd refresh пропущено через сторонні pull hooks, індекс може відставати.

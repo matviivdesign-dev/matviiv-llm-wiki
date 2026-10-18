@@ -5,6 +5,8 @@ created: 2026-10-13
 updated: 2026-10-18
 status: active
 sources:
+  - raw/notes/2026-10-18-module-build-attachment-limits-result.md
+  - raw/notes/2026-10-18-module-build-attachment-limits-plan.md
   - raw/notes/2026-10-18-module-build-docx-limits-result.md
   - raw/notes/2026-10-18-module-build-docx-limits-plan.md
   - raw/notes/2026-10-18-module-build-mammoth-security-result.md
@@ -168,6 +170,20 @@ tags: [architecture, testing]
 ---
 # module.build-next — виконувана архітектура
 
+### PDF, HTML, текст і пакети вкладень — 2026-10-18
+
+`69873c6`, MB-ATTACHMENTS-001: PDF до 20 MiB / 200 сторінок, текст/HTML до 2 MiB;
+HTML до 20000 вузлів перед перетворенням. PDF працює через власний native worker із deadline 15 с,
+обмеженим текстовим префіксом і очищенням навіть після помилки/завислого teardown.
+Один документ і один пакет імпорту одночасно: до 20 файлів / 40 MiB, у межах 8 картинок / 12 документів.
+Зайві або паралельні пакети відхиляються до декодування; звичайний Send чекає завершення.
+Результат старого імпорту не потрапляє у новий чат. Картинки мають лише вхідний ліміт 20 MiB.
+**841 основний тест**, clean build, 4 production + 3 browser + 2 visual PASS; audit 0 known findings.
+Справжній composer перевірено через контрольоване очікування File.text; PDF timeout/teardown — fake clock.
+Це не hard heap quota: DOMParser синхронний, PDF objects/decompression і decoded-image pixels не обмежені.
+Далі — ресурси декодованих картинок і фізичне скасування роботи; owners — [[waiting]]. Без live/push/deploy.
+Докази: `raw/notes/2026-10-18-module-build-attachment-limits-result.md`.
+
 ### Word-вкладення: обмеження ресурсів — 2026-10-18
 
 `40b1242`, MB-DOCX-001: Word обробляється в окремому worker, один імпорт на вкладку, deadline 15 с.
@@ -177,7 +193,7 @@ tags: [architecture, testing]
 **821 основний тест**, clean build, 3 production + 3 browser + 2 visual PASS; audit 0 known findings.
 Це початкові safety settings, не hard heap quota: parser overhead і затримки фонових таймерів залишаються.
 Deadline перевірено fake-clock тестами; справжній браузер — імпорт/відмови й production-built worker.
-Далі — PDF/text/HTML і загальні бюджети вкладень; release-рішення — [[waiting]]. Без live/push/deploy.
+Наступний PDF/text/HTML і batch-admission зріз закрито `69873c6` вище; release-рішення — [[waiting]]. Без live/push/deploy.
 Докази: `raw/notes/2026-10-18-module-build-docx-limits-result.md`.
 
 ### Mammoth: прибрано останню відому dependency advisory — 2026-10-18
