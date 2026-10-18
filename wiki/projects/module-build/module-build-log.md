@@ -2,8 +2,10 @@
 type: journal
 title: "module.build — журнал"
 created: 2026-10-03
-updated: 2026-10-17
+updated: 2026-10-18
 sources:
+  - raw/notes/2026-10-18-module-build-http-pool-result.md
+  - raw/notes/2026-10-18-module-build-http-pool-plan.md
   - raw/notes/2026-10-17-module-build-auth-deadline-result.md
   - raw/notes/2026-10-17-module-build-auth-deadline-plan.md
   - raw/notes/2026-10-17-module-build-auth-shutdown-result.md
@@ -184,6 +186,15 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-18] HTTP pool shutdown gate
+
+`6fdf434`: 10 blocked HTTP reads + admitted PATCH; release → commit/exit 0,
+deadline → HTTP-phase exit 1 без final success, попередні prefs незмінні. Обидва fresh reload PASS.
+797 основних + 16 full-stack тестів, build/type/lint/arch/docs PASS; runtime незмінний, test DB прибрано.
+Далі readiness/liveness при зайнятому pool. Без real data/grants/push/deploy; owners відкладено.
+Джерела: `raw/notes/2026-10-18-module-build-http-pool-plan.md`,
+`raw/notes/2026-10-18-module-build-http-pool-result.md`; [[module-build-executable-architecture]].
 
 ## [2026-10-17] Authorization deadline gate
 

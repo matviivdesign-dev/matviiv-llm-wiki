@@ -2,9 +2,11 @@
 type: project
 title: "module.build-next — виконувана архітектура"
 created: 2026-10-13
-updated: 2026-10-17
+updated: 2026-10-18
 status: active
 sources:
+  - raw/notes/2026-10-18-module-build-http-pool-result.md
+  - raw/notes/2026-10-18-module-build-http-pool-plan.md
   - raw/notes/2026-10-17-module-build-auth-deadline-result.md
   - raw/notes/2026-10-17-module-build-auth-deadline-plan.md
   - raw/notes/2026-10-17-module-build-auth-shutdown-result.md
@@ -152,6 +154,16 @@ tags: [architecture, testing]
 ---
 # module.build-next — виконувана архітектура
 
+### HTTP під зайнятим DB pool — 2026-10-18
+
+`6fdf434` локально: SHUTDOWN-AC15 — 10 blocked session SELECTs займають production pool,
+одинадцятий HTTP PATCH прийнятий, але ще не збережений. Release → усі 11 HTTP 200, commit/exit 0;
+deadline → HTTP/maintenance exit 1, connection resets, попередні prefs незмінні. Fresh reload перевіряє обидва.
+**797 основних + 16 full-stack тестів**, build/type/lint/arch/docs PASS; runtime незмінний, test DB прибрано.
+100 Continue — прийом HTTP headers, не доказ auth/save чи внутрішньої довжини черги. Це не load/SLO test.
+Далі — readiness/liveness при зайнятому пулі та відновлення після його звільнення.
+Докази: `raw/notes/2026-10-18-module-build-http-pool-result.md`; owners — [[waiting]].
+
 ### Authorization deadline — 2026-10-17
 
 `caf1004` локально: SHUTDOWN-AC14 утримує session SELECT до завершення actual main.ts.
@@ -159,7 +171,7 @@ tags: [architecture, testing]
 Немає acceptance/saved для правки; точні попередні bytes/timestamps і x=80 пережили fresh reload.
 **797 основних + 14 full-stack тестів**, build/type/lint/arch/docs PASS; runtime незмінний, test DB прибрано.
 Це bounded failure, не SQL cancellation чи автоматичне відновлення чернетки.
-Далі — authenticated HTTP work за зайнятим DB pool; не capacity target.
+Запланований HTTP pool gate закрито 18.10 (`6fdf434`, вище); не capacity target.
 Докази: `raw/notes/2026-10-17-module-build-auth-deadline-result.md`; owners — [[waiting]].
 
 ### Authorization-pending shutdown — 2026-10-17

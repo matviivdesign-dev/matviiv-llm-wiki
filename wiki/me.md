@@ -2,8 +2,9 @@
 type: hub
 title: "Me"
 created: 2026-07-26
-updated: 2026-10-17
+updated: 2026-10-18
 sources:
+  - raw/notes/2026-10-18-module-build-http-pool-result.md
   - raw/notes/2026-10-17-module-build-auth-deadline-result.md
   - raw/notes/2026-10-17-module-build-auth-shutdown-result.md
   - raw/notes/2026-10-17-module-build-pool-shutdown-result.md
@@ -99,11 +100,11 @@ tags: []
 Хаб персональної wiki. Оновлюється після кожного ingest. Що чекає на мої рішення — [[waiting]]; контрольні
 питання до wiki — [[questions]]; збережені відповіді — `answers/`.
 
-## Зараз (2026-10-17)
+## Зараз (2026-10-18)
 
-17.10, `caf1004`: shutdown deadline під заблокованим auth SQL перевірено: exit 1, без хибного saved,
-попередній стан пережив restart. 797 основних + 14 full-stack тестів PASS; runtime незмінний.
-Далі — authenticated HTTP work за зайнятим DB pool; [[module-build-executable-architecture]], [[waiting]].
+18.10, `6fdf434`: після auth deadline (`caf1004`) перевірено HTTP work за зайнятим DB pool:
+release зберігає PATCH; deadline не повертає успіх і залишає prior prefs. 797 + 16 full-stack тестів PASS.
+Далі readiness/liveness під зайнятим pool; [[module-build-executable-architecture]], рішення — [[waiting]].
 
 17.10, `4bdc515`: незавершена перевірка доступу не дозволяє правці пройти після shutdown close.
 797 основних + 13 full-stack тестів PASS; runtime незмінний. Deadline gate закрито пізніше `caf1004`;

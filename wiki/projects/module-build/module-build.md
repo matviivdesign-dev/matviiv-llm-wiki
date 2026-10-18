@@ -2,9 +2,10 @@
 type: project
 title: "module.build"
 created: 2026-10-03
-updated: 2026-10-17
+updated: 2026-10-18
 status: active
 sources:
+  - raw/notes/2026-10-18-module-build-http-pool-result.md
   - raw/notes/2026-10-17-module-build-auth-deadline-result.md
   - raw/notes/2026-10-17-module-build-auth-shutdown-result.md
   - raw/notes/2026-10-17-module-build-pool-shutdown-result.md
@@ -259,11 +260,12 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
   [[module-build-setup]]). Рішення про сервер не прийнято — TBD. 2026-10-09 Богдан: «Можеш все фіксанути. І
   підготувати продукт до проду і спільного використання» — де й як саме сервер, ще TBD.
 
-## Зараз (2026-10-17)
+## Зараз (2026-10-18)
 
-17.10, `caf1004`: заблокована перевірка доступу до shutdown deadline → exit 1 без хибного saved;
-попередній документ пережив restart. 797 основних + 14 full-stack тестів PASS, runtime незмінний.
-Далі — authenticated HTTP work за зайнятим DB pool; [[module-build-executable-architecture]], [[waiting]].
+18.10, `6fdf434`: після auth deadline gate (`caf1004`) перевірено HTTP під повністю зайнятим DB pool.
+Release зберігає зміну; deadline → exit 1 без успіху й без зміни попередніх prefs; fresh reload PASS.
+797 основних + 16 full-stack тестів PASS. Далі — readiness/liveness під зайнятим пулом;
+докази/межі — [[module-build-executable-architecture]], рішення — [[waiting]].
 
 17.10, `4bdc515`: shutdown відхиляє edit із незавершеною перевіркою доступу; late allow не оживляє handler.
 797 основних + 13 full-stack тестів PASS, runtime незмінний. Deadline gate закрито пізніше `caf1004`;
@@ -397,7 +399,8 @@ In-flight HTTP shutdown gate закрито `eb36b2c`, storage failure/timeout �
 WS edit, вже в SQL, закрито `c3c5a8c`; pre-store/forced debounce flush — `502701f`.
 Три документи/один blocked writer — `40b5b8a`; direct-input pool saturation — `d940800`.
 Authorization-pending/release — `4bdc515`; deadline — `caf1004`.
-Далі — authenticated HTTP work за повністю зайнятим DB pool, включно з shutdown; це не load/SLO claim.
+18.10 HTTP pool release/deadline закрито `6fdf434`; далі readiness/liveness при зайнятому пулі та recovery.
+Це не load/SLO claim.
 Rollout ownership/cache й embedded SVG/plugin content лишаються окремими задачами;
 докази й обмеження — [[module-build-executable-architecture]].
 

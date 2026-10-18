@@ -2,8 +2,9 @@
 type: hub
 title: "Чекає на Богдана"
 created: 2026-10-12
-updated: 2026-10-17
+updated: 2026-10-18
 sources:
+  - raw/notes/2026-10-18-module-build-http-pool-result.md
   - raw/notes/2026-10-17-module-build-auth-deadline-result.md
   - raw/notes/2026-10-17-module-build-auth-shutdown-result.md
   - raw/notes/2026-10-17-module-build-pool-shutdown-result.md
@@ -88,6 +89,7 @@ ingest: що вирішено — закреслюється з датою й л
   Pool gate (`d940800`, 17.10): 5 persistence cases, queued save release/deadline і fresh-process reload PASS.
   Authorization-pending/release (`4bdc515`, 17.10): 13 full-stack cases; guard late allow/denial окремо перевірено.
   Authorization deadline (`caf1004`, 17.10): 14 full-stack cases; database timeout/exit 1, prior state пережив restart.
+  HTTP pool (`6fdf434`, 18.10): 16 full-stack cases; admitted PATCH release/deadline/fresh reload PASS.
   Ці synthetic перевірки не змінюють відкладені owner decisions і не створюють grants.
   `module.build-next/test-results/ownership-review-pO8wuZ/review.html` (42 previews, 6 файлів, 2 команди).
   Вказати номери → дозволена команда → підстава; сумнівні залишити закритими. JSON прив’язаний до hashes,
