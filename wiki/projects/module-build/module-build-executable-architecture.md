@@ -5,6 +5,9 @@ created: 2026-10-13
 updated: 2026-10-18
 status: active
 sources:
+  - raw/notes/2026-10-18-module-build-mammoth-security-result.md
+  - raw/notes/2026-10-18-module-build-mammoth-security-plan.md
+  - raw/notes/2026-10-18-module-build-mammoth-security-approach.md
   - raw/notes/2026-10-18-module-build-drizzle-security-result.md
   - raw/notes/2026-10-18-module-build-drizzle-security-plan.md
   - raw/notes/2026-10-18-module-build-drizzle-security-approach.md
@@ -163,6 +166,17 @@ tags: [architecture, testing]
 ---
 # module.build-next — виконувана архітектура
 
+### Mammoth: прибрано останню відому dependency advisory — 2026-10-18
+
+`552c434` локально: scoped argparse 2.0.1 прибирає sprintf-js, Mammoth 1.13.0 й app extractor незмінні.
+SECURITY-AC8/9 перевіряють actual CLI та Word attachments у браузері: Unicode/таблиці, порожній/битий
+файл, text cap і повторний успішний імпорт. Це override поза parent range, не upstream support.
+**806 основних тестів**, clean build, 2 production + 3 browser + 2 visual і 3 Linux CLI checks PASS.
+Audit: **0 відомих вразливостей**; Gitleaks 230 local commits/worktree без збігів. Без suppression/live/push/deploy.
+Це не повний security audit: DOC_MAX не обмежує розпакування/CPU/memory. Далі — attachment resource limits;
+owner-gated release робота не закрита, див. [[waiting]].
+Докази й перший failing guard: `raw/notes/2026-10-18-module-build-mammoth-security-result.md`.
+
 ### Drizzle/esbuild: точкове виправлення — 2026-10-18
 
 `126d392` локально: scoped core-utils esbuild 0.18.20 → 0.25.12; Drizzle/ORM і міграції незмінні.
@@ -173,7 +187,7 @@ sync/async transforms і actual CLI generation на копії (no-op → одн
 Чистий container: build, 2 production + 2 browser + 2 visual, окремі 7 tooling/schema checks PASS.
 Audit: **0 high/critical/low**, 3 moderate package entries — **одна sprintf/Mammoth advisory**.
 Gitleaks: 229 local commits/worktree без збігів. Без live/push/deploy; це не повний security/Studio audit.
-Далі — оцінити remediation sprintf/Mammoth без forced downgrade.
+Mammoth remediation виконано пізніше 18.10 (`552c434`, вище); наведений тут audit — історичний.
 Докази/перші failures: `raw/notes/2026-10-18-module-build-drizzle-security-result.md`; рішення — [[waiting]].
 
 ### KaTeX: виправлена залежність і regression gates — 2026-10-18

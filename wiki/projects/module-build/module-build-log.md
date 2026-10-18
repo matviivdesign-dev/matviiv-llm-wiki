@@ -4,6 +4,9 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-10-18
 sources:
+  - raw/notes/2026-10-18-module-build-mammoth-security-result.md
+  - raw/notes/2026-10-18-module-build-mammoth-security-plan.md
+  - raw/notes/2026-10-18-module-build-mammoth-security-approach.md
   - raw/notes/2026-10-18-module-build-drizzle-security-result.md
   - raw/notes/2026-10-18-module-build-drizzle-security-plan.md
   - raw/notes/2026-10-18-module-build-drizzle-security-approach.md
@@ -195,6 +198,16 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-18] Mammoth dependency mitigation
+
+`552c434`: scoped argparse 2.0.1, sprintf-js видалено; Mammoth і app extractor незмінні.
+806 основних, clean build/2 production/3 browser/2 visual і 3 Linux CLI tests PASS; audit 0 known findings.
+Gitleaks 230 commits/worktree без збігів; owner decisions незмінні, без live/grants/push/deploy.
+Далі attachment resource limits, не твердження про повну безпеку Word-файлів.
+Джерела: `raw/notes/2026-10-18-module-build-mammoth-security-plan.md`,
+`raw/notes/2026-10-18-module-build-mammoth-security-approach.md`,
+`raw/notes/2026-10-18-module-build-mammoth-security-result.md`; [[module-build-executable-architecture]].
 
 ## [2026-10-18] Drizzle/esbuild mitigation
 

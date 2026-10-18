@@ -2106,3 +2106,9 @@ Frontmatter/sources/new links/raw immutability/append-only log/whitespace пер
 `126d392`: scoped esbuild 0.25.12, 803 основні тести, 11 PG і clean UI/tooling checks PASS; одна advisory лишилася. Джерела: `raw/notes/2026-10-18-module-build-drizzle-security-plan.md`, `raw/notes/2026-10-18-module-build-drizzle-security-approach.md`, `raw/notes/2026-10-18-module-build-drizzle-security-result.md`.
 Оновлено architecture/hub/project log/me/waiting/index; без live/grants/push/deploy. Далі sprintf/Mammoth review; owners відкладені, нової міжпроєктної decision/theme немає.
 Frontmatter/sources/new links/raw immutability/append-only log/whitespace перевірено; qmd refresh пропущено через сторонні pull hooks, індекс може відставати.
+
+## [2026-10-18] ingest | module.build — Mammoth dependency mitigation
+
+`552c434`: sprintf-js видалено scoped argparse override, Mammoth незмінний; 806 основних і clean UI/CLI checks PASS, audit 0 known findings. Джерела: `raw/notes/2026-10-18-module-build-mammoth-security-plan.md`, `raw/notes/2026-10-18-module-build-mammoth-security-approach.md`, `raw/notes/2026-10-18-module-build-mammoth-security-result.md`.
+Оновлено architecture/hub/project log/me/waiting/index; без live/grants/push/deploy. Далі attachment resource limits; owners відкладені, нової міжпроєктної decision/theme немає.
+Frontmatter/sources/new links/raw immutability/append-only log/whitespace перевірено; qmd refresh пропущено через сторонні pull hooks, індекс може відставати.
