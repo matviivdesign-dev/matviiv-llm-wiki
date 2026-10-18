@@ -4,6 +4,8 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-10-18
 sources:
+  - raw/notes/2026-10-18-module-build-readiness-pool-result.md
+  - raw/notes/2026-10-18-module-build-readiness-pool-plan.md
   - raw/notes/2026-10-18-module-build-http-pool-result.md
   - raw/notes/2026-10-18-module-build-http-pool-plan.md
   - raw/notes/2026-10-17-module-build-auth-deadline-result.md
@@ -186,6 +188,15 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-18] Readiness pool recovery gate
+
+`5b2fb57`: два full-pool cycles, `/ready` 503 + `/health` 200, unlock → readiness 200 без restart.
+Preference rows незмінні; exact logical probe counts/cancel-rejection recovery — окремий unit test.
+798 основних + 17 full-stack тестів, build/type/lint/arch/docs PASS; runtime незмінний, test DB прибрано.
+Далі secret/dependency gates. Без live data/grants/push/deploy; owners відкладено.
+Джерела: `raw/notes/2026-10-18-module-build-readiness-pool-plan.md`,
+`raw/notes/2026-10-18-module-build-readiness-pool-result.md`; [[module-build-executable-architecture]].
 
 ## [2026-10-18] HTTP pool shutdown gate
 

@@ -5,6 +5,8 @@ created: 2026-10-13
 updated: 2026-10-18
 status: active
 sources:
+  - raw/notes/2026-10-18-module-build-readiness-pool-result.md
+  - raw/notes/2026-10-18-module-build-readiness-pool-plan.md
   - raw/notes/2026-10-18-module-build-http-pool-result.md
   - raw/notes/2026-10-18-module-build-http-pool-plan.md
   - raw/notes/2026-10-17-module-build-auth-deadline-result.md
@@ -154,6 +156,16 @@ tags: [architecture, testing]
 ---
 # module.build-next — виконувана архітектура
 
+### Readiness під зайнятим DB pool — 2026-10-18
+
+`5b2fb57` локально: HEALTH-AC5 — два цикли 10 blocked HTTP readers без restart між ними.
+Після cache expiry `/ready` → 503/no-store, `/health` → 200; concurrent bursts не змінюють prefs.
+Unlock завершує readers і повертає readiness 200. Точні logical probe counts перевіряє окремий unit test,
+не зовнішні HTTP responses. **798 основних + 17 full-stack тестів**, build/type/lint/arch/docs PASS.
+Runtime незмінний, test DB прибрано; це не внутрішній queue census, SQL cancellation чи capacity/SLO proof.
+Далі — актуалізація secret/dependency gates і залишкових dependency risks, без auto-upgrades/live probes.
+Докази: `raw/notes/2026-10-18-module-build-readiness-pool-result.md`; рішення — [[waiting]].
+
 ### HTTP під зайнятим DB pool — 2026-10-18
 
 `6fdf434` локально: SHUTDOWN-AC15 — 10 blocked session SELECTs займають production pool,
@@ -161,7 +173,7 @@ tags: [architecture, testing]
 deadline → HTTP/maintenance exit 1, connection resets, попередні prefs незмінні. Fresh reload перевіряє обидва.
 **797 основних + 16 full-stack тестів**, build/type/lint/arch/docs PASS; runtime незмінний, test DB прибрано.
 100 Continue — прийом HTTP headers, не доказ auth/save чи внутрішньої довжини черги. Це не load/SLO test.
-Далі — readiness/liveness при зайнятому пулі та відновлення після його звільнення.
+Запланований readiness/recovery gate закрито пізніше 18.10 (`5b2fb57`, вище).
 Докази: `raw/notes/2026-10-18-module-build-http-pool-result.md`; owners — [[waiting]].
 
 ### Authorization deadline — 2026-10-17

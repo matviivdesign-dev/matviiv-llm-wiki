@@ -4,6 +4,7 @@ title: "Me"
 created: 2026-07-26
 updated: 2026-10-18
 sources:
+  - raw/notes/2026-10-18-module-build-readiness-pool-result.md
   - raw/notes/2026-10-18-module-build-http-pool-result.md
   - raw/notes/2026-10-17-module-build-auth-deadline-result.md
   - raw/notes/2026-10-17-module-build-auth-shutdown-result.md
@@ -102,9 +103,9 @@ tags: []
 
 ## Зараз (2026-10-18)
 
-18.10, `6fdf434`: після auth deadline (`caf1004`) перевірено HTTP work за зайнятим DB pool:
-release зберігає PATCH; deadline не повертає успіх і залишає prior prefs. 797 + 16 full-stack тестів PASS.
-Далі readiness/liveness під зайнятим pool; [[module-build-executable-architecture]], рішення — [[waiting]].
+18.10, `5b2fb57`: після HTTP pool (`6fdf434`) перевірено readiness/liveness і повторне відновлення
+без restart. 798 основних + 17 full-stack тестів PASS; runtime незмінний.
+Далі secret/dependency security gates; [[module-build-executable-architecture]], рішення — [[waiting]].
 
 17.10, `4bdc515`: незавершена перевірка доступу не дозволяє правці пройти після shutdown close.
 797 основних + 13 full-stack тестів PASS; runtime незмінний. Deadline gate закрито пізніше `caf1004`;

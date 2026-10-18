@@ -2081,3 +2081,9 @@ Frontmatter/new links/sources/raw immutability/append-only log/whitespace пер
 `6fdf434`: 10 blocked readers + admitted PATCH, release/deadline/fresh reload PASS; 797 основних + 16 full-stack тестів, build/type/lint/arch/docs PASS. Джерела: `raw/notes/2026-10-18-module-build-http-pool-plan.md`, `raw/notes/2026-10-18-module-build-http-pool-result.md`.
 Оновлено architecture/hub/project log/me/waiting/index; runtime/real data/grants незмінні, обидві test DB прибрано. Без push/deploy, нової міжпроєктної decision/theme немає; owners відкладені, далі readiness/liveness за зайнятим pool.
 Frontmatter/new links/sources/raw immutability/append-only log/whitespace перевірено; qmd refresh пропущено через сторонні git-pull hooks, індекс може відставати.
+
+## [2026-10-18] ingest | module.build — readiness pool recovery
+
+`5b2fb57`: два full-pool cycles, readiness/liveness/recovery без restart PASS; 798 основних + 17 full-stack тестів, build/type/lint/arch/docs PASS. Джерела: `raw/notes/2026-10-18-module-build-readiness-pool-plan.md`, `raw/notes/2026-10-18-module-build-readiness-pool-result.md`.
+Оновлено architecture/hub/project log/me/waiting/index; runtime/real data/grants незмінні, test DB прибрано. Без push/deploy, нової міжпроєктної decision/theme немає; owners відкладені, далі актуалізація secret/dependency gates.
+Frontmatter/new links/sources/raw immutability/append-only log/whitespace перевірено; qmd refresh пропущено через сторонні git-pull hooks, індекс може відставати.

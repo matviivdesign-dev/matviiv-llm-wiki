@@ -5,6 +5,7 @@ created: 2026-10-03
 updated: 2026-10-18
 status: active
 sources:
+  - raw/notes/2026-10-18-module-build-readiness-pool-result.md
   - raw/notes/2026-10-18-module-build-http-pool-result.md
   - raw/notes/2026-10-17-module-build-auth-deadline-result.md
   - raw/notes/2026-10-17-module-build-auth-shutdown-result.md
@@ -262,9 +263,9 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
 
 ## Зараз (2026-10-18)
 
-18.10, `6fdf434`: після auth deadline gate (`caf1004`) перевірено HTTP під повністю зайнятим DB pool.
-Release зберігає зміну; deadline → exit 1 без успіху й без зміни попередніх prefs; fresh reload PASS.
-797 основних + 16 full-stack тестів PASS. Далі — readiness/liveness під зайнятим пулом;
+18.10, `5b2fb57`: після HTTP pool gate (`6fdf434`) перевірено readiness/liveness у двох циклах перевантаження.
+`/ready` → 503, `/health` → 200; після unlock готовність відновлюється без restart, prefs незмінні.
+798 основних + 17 full-stack тестів PASS. Далі — актуалізація secret/dependency security gates;
 докази/межі — [[module-build-executable-architecture]], рішення — [[waiting]].
 
 17.10, `4bdc515`: shutdown відхиляє edit із незавершеною перевіркою доступу; late allow не оживляє handler.
@@ -399,7 +400,8 @@ In-flight HTTP shutdown gate закрито `eb36b2c`, storage failure/timeout �
 WS edit, вже в SQL, закрито `c3c5a8c`; pre-store/forced debounce flush — `502701f`.
 Три документи/один blocked writer — `40b5b8a`; direct-input pool saturation — `d940800`.
 Authorization-pending/release — `4bdc515`; deadline — `caf1004`.
-18.10 HTTP pool release/deadline закрито `6fdf434`; далі readiness/liveness при зайнятому пулі та recovery.
+18.10 HTTP pool release/deadline закрито `6fdf434`, readiness/recovery — `5b2fb57`.
+Далі — повторний запуск secret/dependency gates і перевірка залишкових ризиків, без auto-upgrades/live probes.
 Це не load/SLO claim.
 Rollout ownership/cache й embedded SVG/plugin content лишаються окремими задачами;
 докази й обмеження — [[module-build-executable-architecture]].
