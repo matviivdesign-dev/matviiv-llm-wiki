@@ -5,6 +5,7 @@ created: 2026-10-03
 updated: 2026-10-18
 status: active
 sources:
+  - raw/notes/2026-10-18-module-build-drizzle-security-result.md
   - raw/notes/2026-10-18-module-build-katex-result.md
   - raw/notes/2026-10-18-module-build-security-refresh-result.md
   - raw/notes/2026-10-18-module-build-readiness-pool-result.md
@@ -265,9 +266,9 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
 
 ## Зараз (2026-10-18)
 
-18.10, `08b534f`: KaTeX 0.18.2 усуває одну dependency advisory; trust/Mermaid regression tests додано до gates.
-799 основних тестів, чисті UI builds/browser/visual checks PASS; audit 0 high/critical/low, дві advisories залишилися.
-Далі — Drizzle/tooling compatibility review, без forced downgrade;
+18.10, `126d392`: esbuild 0.25.12 у Drizzle tooling, ORM/міграції незмінні; CORS/CLI regression gates додано.
+803 основні тести, 11 owned PG і clean UI/tooling checks PASS; audit 0 high/critical/low, одна advisory залишилася.
+Далі — sprintf/Mammoth remediation review, без forced downgrade;
 докази/межі — [[module-build-executable-architecture]], рішення — [[waiting]].
 
 17.10, `4bdc515`: shutdown відхиляє edit із незавершеною перевіркою доступу; late allow не оживляє handler.
@@ -403,8 +404,8 @@ WS edit, вже в SQL, закрито `c3c5a8c`; pre-store/forced debounce flus
 Три документи/один blocked writer — `40b5b8a`; direct-input pool saturation — `d940800`.
 Authorization-pending/release — `4bdc515`; deadline — `caf1004`.
 18.10 HTTP pool release/deadline закрито `6fdf434`, readiness/recovery — `5b2fb57`.
-Security gates повторно пройдено `d6e528c`; KaTeX mitigation `08b534f` лишає дві dependency advisories.
-Далі — Drizzle/tooling compatibility review, без forced downgrade/live probes.
+Security gates повторно пройдено `d6e528c`; KaTeX `08b534f` і esbuild `126d392` лишають одну dependency advisory.
+Далі — sprintf/Mammoth remediation review, без forced downgrade/live probes.
 Це не load/SLO claim.
 Rollout ownership/cache й embedded SVG/plugin content лишаються окремими задачами;
 докази й обмеження — [[module-build-executable-architecture]].

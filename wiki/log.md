@@ -2100,3 +2100,9 @@ Frontmatter/new links/sources/raw immutability/append-only log/whitespace пер
 `08b534f`: KaTeX 0.18.2, trust/Mermaid gates, 799 основних + 6 focused тестів і два clean UI runs PASS; audit лишає дві advisories, 0 high/critical/low. Джерела: `raw/notes/2026-10-18-module-build-katex-plan.md`, `raw/notes/2026-10-18-module-build-katex-result.md`.
 Оновлено architecture/hub/project log/me/waiting/index; без live/grants/push/deploy. Наступне — Drizzle/tooling review; owners відкладені, нової міжпроєктної decision/theme немає.
 Frontmatter/sources/new links/raw immutability/append-only log/whitespace перевірено; qmd refresh пропущено через сторонні pull hooks, індекс може відставати.
+
+## [2026-10-18] ingest | module.build — Drizzle/esbuild mitigation
+
+`126d392`: scoped esbuild 0.25.12, 803 основні тести, 11 PG і clean UI/tooling checks PASS; одна advisory лишилася. Джерела: `raw/notes/2026-10-18-module-build-drizzle-security-plan.md`, `raw/notes/2026-10-18-module-build-drizzle-security-approach.md`, `raw/notes/2026-10-18-module-build-drizzle-security-result.md`.
+Оновлено architecture/hub/project log/me/waiting/index; без live/grants/push/deploy. Далі sprintf/Mammoth review; owners відкладені, нової міжпроєктної decision/theme немає.
+Frontmatter/sources/new links/raw immutability/append-only log/whitespace перевірено; qmd refresh пропущено через сторонні pull hooks, індекс може відставати.

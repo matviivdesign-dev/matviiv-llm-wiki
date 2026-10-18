@@ -4,6 +4,9 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-10-18
 sources:
+  - raw/notes/2026-10-18-module-build-drizzle-security-result.md
+  - raw/notes/2026-10-18-module-build-drizzle-security-plan.md
+  - raw/notes/2026-10-18-module-build-drizzle-security-approach.md
   - raw/notes/2026-10-18-module-build-katex-result.md
   - raw/notes/2026-10-18-module-build-katex-plan.md
   - raw/notes/2026-10-18-module-build-security-refresh-result.md
@@ -192,6 +195,16 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-18] Drizzle/esbuild mitigation
+
+`126d392`: scoped esbuild 0.25.12, SECURITY-AC6/7; Kit/ORM/міграції незмінні, deprecated loader лишився.
+803 основні + фінальні 10 focused, 11 owned PostgreSQL checks, clean build/UI і 7 Linux tooling/schema tests PASS.
+Audit лишає одну advisory (3 moderate entries); Gitleaks 229 local commits без збігів. Перші failures збережено.
+Далі sprintf/Mammoth review; без live/grants/push/deploy, owners відкладені.
+Джерела: `raw/notes/2026-10-18-module-build-drizzle-security-plan.md`,
+`raw/notes/2026-10-18-module-build-drizzle-security-approach.md`,
+`raw/notes/2026-10-18-module-build-drizzle-security-result.md`; [[module-build-executable-architecture]].
 
 ## [2026-10-18] KaTeX mitigation і regression gates
 

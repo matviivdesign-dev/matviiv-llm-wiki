@@ -5,6 +5,9 @@ created: 2026-10-13
 updated: 2026-10-18
 status: active
 sources:
+  - raw/notes/2026-10-18-module-build-drizzle-security-result.md
+  - raw/notes/2026-10-18-module-build-drizzle-security-plan.md
+  - raw/notes/2026-10-18-module-build-drizzle-security-approach.md
   - raw/notes/2026-10-18-module-build-katex-result.md
   - raw/notes/2026-10-18-module-build-katex-plan.md
   - raw/notes/2026-10-18-module-build-security-refresh-result.md
@@ -160,6 +163,19 @@ tags: [architecture, testing]
 ---
 # module.build-next — виконувана архітектура
 
+### Drizzle/esbuild: точкове виправлення — 2026-10-18
+
+`126d392` локально: scoped core-utils esbuild 0.18.20 → 0.25.12; Drizzle/ORM і міграції незмінні.
+Стабільна Kit вже latest 0.31.11; старий loader не видалено. Це project-tested override, не upstream support.
+SECURITY-AC6/7: відтворено старий CORS дефект, patched server не дає foreign-origin grant;
+sync/async transforms і actual CLI generation на копії (no-op → одна additive column → no-op) PASS.
+**803 основні тести**, фінальні 10 focused, 11 owned PostgreSQL migration/inventory checks PASS.
+Чистий container: build, 2 production + 2 browser + 2 visual, окремі 7 tooling/schema checks PASS.
+Audit: **0 high/critical/low**, 3 moderate package entries — **одна sprintf/Mammoth advisory**.
+Gitleaks: 229 local commits/worktree без збігів. Без live/push/deploy; це не повний security/Studio audit.
+Далі — оцінити remediation sprintf/Mammoth без forced downgrade.
+Докази/перші failures: `raw/notes/2026-10-18-module-build-drizzle-security-result.md`; рішення — [[waiting]].
+
 ### KaTeX: виправлена залежність і regression gates — 2026-10-18
 
 `08b534f` локально: KaTeX 0.16.47 → 0.18.2, scoped override у Mermaid-to-Excalidraw.
@@ -171,7 +187,7 @@ Audit: **0 high/critical/low**, 7 moderate package entries — залишили�
 Gitleaks: 228 local commits/Git-visible worktree без збігів; це не exhaustive security proof.
 Lock diff лише KaTeX; npm 11.10.1 не застосував override, resolution виконано npm 10.9.4,
 чисті lockfile installs перевірено. Повної math/layout parity та app exploit chain не заявлено.
-Далі — дослідити підтримувану заміну legacy Drizzle loader з перевіркою міграцій, без forced downgrade.
+Drizzle assessment виконано пізніше 18.10 (`126d392`, вище): patched compiler, без заміни самого loader.
 Докази/перші failures: `raw/notes/2026-10-18-module-build-katex-result.md`; рішення — [[waiting]].
 
 ### Security gates: актуалізація — 2026-10-18

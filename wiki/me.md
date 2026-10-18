@@ -4,6 +4,7 @@ title: "Me"
 created: 2026-07-26
 updated: 2026-10-18
 sources:
+  - raw/notes/2026-10-18-module-build-drizzle-security-result.md
   - raw/notes/2026-10-18-module-build-katex-result.md
   - raw/notes/2026-10-18-module-build-security-refresh-result.md
   - raw/notes/2026-10-18-module-build-readiness-pool-result.md
@@ -105,9 +106,9 @@ tags: []
 
 ## Зараз (2026-10-18)
 
-18.10, `08b534f`: KaTeX оновлено до 0.18.2 з trust/Mermaid regression tests; 799 основних тестів
-і чисті UI checks PASS. Audit 0 high/critical/low, залишилися дві advisories.
-Далі Drizzle/tooling compatibility review; [[module-build-executable-architecture]], рішення — [[waiting]].
+18.10, `126d392`: esbuild у Drizzle tooling виправлено без зміни ORM/міграцій; 803 основні тести,
+11 owned PG і clean UI/tooling checks PASS. Audit 0 high/critical/low, одна sprintf/Mammoth advisory.
+Далі її remediation review; [[module-build-executable-architecture]], рішення — [[waiting]].
 
 17.10, `4bdc515`: незавершена перевірка доступу не дозволяє правці пройти після shutdown close.
 797 основних + 13 full-stack тестів PASS; runtime незмінний. Deadline gate закрито пізніше `caf1004`;
