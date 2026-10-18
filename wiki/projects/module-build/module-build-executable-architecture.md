@@ -5,6 +5,8 @@ created: 2026-10-13
 updated: 2026-10-18
 status: active
 sources:
+  - raw/notes/2026-10-18-module-build-docx-limits-result.md
+  - raw/notes/2026-10-18-module-build-docx-limits-plan.md
   - raw/notes/2026-10-18-module-build-mammoth-security-result.md
   - raw/notes/2026-10-18-module-build-mammoth-security-plan.md
   - raw/notes/2026-10-18-module-build-mammoth-security-approach.md
@@ -166,6 +168,18 @@ tags: [architecture, testing]
 ---
 # module.build-next — виконувана архітектура
 
+### Word-вкладення: обмеження ресурсів — 2026-10-18
+
+`40b1242`, MB-DOCX-001: Word обробляється в окремому worker, один імпорт на вкладку, deadline 15 с.
+Межі: файл 20 MiB, 512 ZIP-записів, фактично розпаковано до 8 MiB на запис / 32 MiB загалом.
+Заголовки архіву не є доказом розміру: рахуємо реальні байти, перед Mammoth перебудовуємо STORE ZIP.
+Після помилки/тайм-ауту worker звільняється; UI показує зрозумілу причину. Вихідний текст лишився сумісним.
+**821 основний тест**, clean build, 3 production + 3 browser + 2 visual PASS; audit 0 known findings.
+Це початкові safety settings, не hard heap quota: parser overhead і затримки фонових таймерів залишаються.
+Deadline перевірено fake-clock тестами; справжній браузер — імпорт/відмови й production-built worker.
+Далі — PDF/text/HTML і загальні бюджети вкладень; release-рішення — [[waiting]]. Без live/push/deploy.
+Докази: `raw/notes/2026-10-18-module-build-docx-limits-result.md`.
+
 ### Mammoth: прибрано останню відому dependency advisory — 2026-10-18
 
 `552c434` локально: scoped argparse 2.0.1 прибирає sprintf-js, Mammoth 1.13.0 й app extractor незмінні.
@@ -173,7 +187,7 @@ SECURITY-AC8/9 перевіряють actual CLI та Word attachments у бра
 файл, text cap і повторний успішний імпорт. Це override поза parent range, не upstream support.
 **806 основних тестів**, clean build, 2 production + 3 browser + 2 visual і 3 Linux CLI checks PASS.
 Audit: **0 відомих вразливостей**; Gitleaks 230 local commits/worktree без збігів. Без suppression/live/push/deploy.
-Це не повний security audit: DOC_MAX не обмежує розпакування/CPU/memory. Далі — attachment resource limits;
+Це не повний security audit: DOC_MAX сам не обмежує розпакування/CPU/memory. Пізніше DOCX захист додано `40b1242` вище;
 owner-gated release робота не закрита, див. [[waiting]].
 Докази й перший failing guard: `raw/notes/2026-10-18-module-build-mammoth-security-result.md`.
 

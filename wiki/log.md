@@ -2118,3 +2118,9 @@ Frontmatter/sources/new links/raw immutability/append-only log/whitespace пер
 Джерело: `raw/notes/2026-10-18-otie-app-store-readiness.md`; створено [[otie]], [[otie-log]] і [[2026-10-18-otie-app-store-readiness]], оновлено me/index.
 Чотири P1 і критерії подання зафіксовано; waiting перечитано, нових питань до власника не виникло; міжпроєктного рішення чи нового наскрізного патерну немає.
 Посилання/frontmatter/raw immutability/append-only log/whitespace перевірено; qmd refresh пропущено через відомі сторонні update hooks, індекс може відставати.
+
+## [2026-10-18] ingest | module.build — обмежений Word-імпорт
+
+`40b1242`: MB-DOCX-001, worker/ZIP budgets/deadline; 821 основний тест, clean build/production-worker/browser/visual PASS, audit 0 known findings. Джерела: `raw/notes/2026-10-18-module-build-docx-limits-plan.md`, `raw/notes/2026-10-18-module-build-docx-limits-result.md`.
+Оновлено architecture/hub/project log/me/waiting/index зі збереженням Otie ingest; без live/grants/push/deploy. Далі PDF/text/HTML і batch limits; нової міжпроєктної decision/theme немає.
+Frontmatter/sources/new links/raw immutability/append-only log/whitespace перевірено; qmd refresh пропущено через сторонні pull hooks, індекс може відставати.

@@ -4,6 +4,7 @@ title: "Me"
 created: 2026-07-26
 updated: 2026-10-18
 sources:
+  - raw/notes/2026-10-18-module-build-docx-limits-result.md
   - raw/notes/2026-10-18-otie-app-store-readiness.md
   - raw/notes/2026-10-18-module-build-mammoth-security-result.md
   - raw/notes/2026-10-18-module-build-drizzle-security-result.md
@@ -112,8 +113,8 @@ tags: []
 адресата чату, чернеткові матеріали та непідтверджена валідація архіву.
 Докази й критерії подання — [[2026-10-18-otie-app-store-readiness]].
 
-18.10, `552c434`: sprintf-js прибрано без зміни Word extractor; 806 основних і clean UI/CLI checks PASS.
-Audit 0 відомих вразливостей, не повний security audit. Далі attachment resource limits;
+18.10, `40b1242`: Word-імпорт із лімітами розпакування в окремому worker; 821 тест і clean UI/build PASS.
+Audit 0 known findings, не повний security audit. Далі PDF/text/HTML і загальні бюджети вкладень;
 [[module-build-executable-architecture]], рішення — [[waiting]].
 
 17.10, `4bdc515`: незавершена перевірка доступу не дозволяє правці пройти після shutdown close.

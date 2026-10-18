@@ -4,6 +4,8 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-10-18
 sources:
+  - raw/notes/2026-10-18-module-build-docx-limits-result.md
+  - raw/notes/2026-10-18-module-build-docx-limits-plan.md
   - raw/notes/2026-10-18-module-build-mammoth-security-result.md
   - raw/notes/2026-10-18-module-build-mammoth-security-plan.md
   - raw/notes/2026-10-18-module-build-mammoth-security-approach.md
@@ -198,6 +200,14 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-18] Обмежений Word-імпорт у worker
+
+`40b1242`: MB-DOCX-001, ліміти вхідного ZIP/фактичного розпакування, один worker і deadline 15 с.
+821 основний тест, clean build/3 production/3 browser/2 visual PASS; audit 0 known findings.
+Не hard heap quota і не захист усіх форматів; далі PDF/text/HTML та batch limits. Без live/grants/push/deploy.
+Джерела: `raw/notes/2026-10-18-module-build-docx-limits-plan.md`,
+`raw/notes/2026-10-18-module-build-docx-limits-result.md`; [[module-build-executable-architecture]].
 
 ## [2026-10-18] Mammoth dependency mitigation
 
