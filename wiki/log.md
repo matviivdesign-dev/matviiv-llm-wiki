@@ -4,6 +4,7 @@ title: "Log"
 created: 2026-07-26
 updated: 2026-10-22
 sources:
+  - raw/projects/pomalu/2026-10-22-dynamic-composition-rule.md
   - raw/projects/pomalu/2026-10-22-visual-rules.md
   - raw/notes/2026-10-17-module-build-preview-refresh-implementation.md
   - raw/notes/2026-10-17-module-build-protected-preview-implementation.md
@@ -2175,3 +2176,7 @@ Capture уточнення збережено; AGENTS.md, [[pomalu]], [[pomalu-l
 ## [2026-10-22] ingest | pomalu — референс лише форми
 
 Новий референс і дослівне уточнення збережено в raw/projects/pomalu; AGENTS.md, [[pomalu]], [[pomalu-log]], [[me]], [[index]] оновлено. З референсу переносити лише форму скла; червона етикетка й виправлена кришка лишаються. Питання про білу етикетку вирішене в чаті, нового запису в [[waiting]] не потрібно.
+
+## [2026-10-22] ingest | pomalu — динаміка композицій
+
+[Capture](../raw/projects/pomalu/2026-10-22-dynamic-composition-rule.md): діагоналі, сильні зміни масштабу, крупні кропи й асиметрія замість статичної серії. Оновлено правила, [[pomalu]], [[pomalu-log]], [[me]], [[index]] та окрему нотатку пам’яті агента. Нових питань у [[waiting]] чи міжпроєктних рішень немає.

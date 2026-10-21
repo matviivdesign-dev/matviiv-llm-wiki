@@ -4,6 +4,7 @@ title: "pomalu — журнал"
 created: 2026-10-22
 updated: 2026-10-22
 sources:
+  - raw/projects/pomalu/2026-10-22-dynamic-composition-rule.md
   - raw/projects/pomalu/2026-10-22-shape-only-reference-clarification.md
   - raw/projects/pomalu/2026-10-22-composition-geometry-clarification.md
   - raw/projects/pomalu/2026-10-22-distinct-angles-rule.md
@@ -14,6 +15,10 @@ tags: [pomalu]
 ---
 
 Append-only журнал проєкту [[pomalu]]. Джерело — [вимоги користувача](../../../raw/projects/pomalu/2026-10-22-visual-rules.md).
+
+## [2026-10-22] Динамічні композиції як постійне правило
+
+Богдан відхилив статичність серії й прямо попросив запам’ятати діагоналі, сильніший масштаб, крупні кропи та асиметрію. [Capture](../../../raw/projects/pomalu/2026-10-22-dynamic-composition-rule.md). Додано в AGENTS.md, хаб і пам’ять агента; правильна геометрія та погоджене оформлення залишаються чинними.
 
 ## [2026-10-22] Новий референс задає лише форму скла
 
