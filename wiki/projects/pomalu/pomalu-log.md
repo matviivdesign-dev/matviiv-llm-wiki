@@ -4,6 +4,7 @@ title: "pomalu — журнал"
 created: 2026-10-22
 updated: 2026-10-22
 sources:
+  - raw/projects/pomalu/2026-10-22-mixed-composition-rule.md
   - raw/projects/pomalu/2026-10-22-dynamic-composition-rule.md
   - raw/projects/pomalu/2026-10-22-shape-only-reference-clarification.md
   - raw/projects/pomalu/2026-10-22-composition-geometry-clarification.md
@@ -15,6 +16,10 @@ tags: [pomalu]
 ---
 
 Append-only журнал проєкту [[pomalu]]. Джерело — [вимоги користувача](../../../raw/projects/pomalu/2026-10-22-visual-rules.md).
+
+## [2026-10-22] Баланс статики, динаміки та крупності
+
+[Богдан уточнив](../../../raw/projects/pomalu/2026-10-22-mixed-composition-rule.md): серія має міксувати статичні й динамічні кадри, загальні й крупні плани. Це поправка до надмірного зсуву попередньої серії в динаміку. Оновлено AGENTS.md і пам’ять; поточний запит — 8 кадрів 1920×1080.
 
 ## [2026-10-22] Динамічні композиції як постійне правило
 

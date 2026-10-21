@@ -4,6 +4,7 @@ title: "Log"
 created: 2026-07-26
 updated: 2026-10-22
 sources:
+  - raw/projects/pomalu/2026-10-22-mixed-composition-rule.md
   - raw/projects/pomalu/2026-10-22-dynamic-composition-rule.md
   - raw/projects/pomalu/2026-10-22-visual-rules.md
   - raw/notes/2026-10-17-module-build-preview-refresh-implementation.md
@@ -2180,3 +2181,7 @@ Capture уточнення збережено; AGENTS.md, [[pomalu]], [[pomalu-l
 ## [2026-10-22] ingest | pomalu — динаміка композицій
 
 [Capture](../raw/projects/pomalu/2026-10-22-dynamic-composition-rule.md): діагоналі, сильні зміни масштабу, крупні кропи й асиметрія замість статичної серії. Оновлено правила, [[pomalu]], [[pomalu-log]], [[me]], [[index]] та окрему нотатку пам’яті агента. Нових питань у [[waiting]] чи міжпроєктних рішень немає.
+
+## [2026-10-22] ingest | pomalu — змішана серія
+
+[Capture](../raw/projects/pomalu/2026-10-22-mixed-composition-rule.md): мікс статики/динаміки й загальних/крупних планів замість суцільної динаміки. Оновлено AGENTS.md, [[pomalu]], [[pomalu-log]], [[me]], [[index]] і нотатку пам’яті. Нових питань у [[waiting]] або міжпроєктних рішень немає.
