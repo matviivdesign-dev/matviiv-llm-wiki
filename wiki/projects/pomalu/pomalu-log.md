@@ -4,12 +4,17 @@ title: "pomalu — журнал"
 created: 2026-10-22
 updated: 2026-10-22
 sources:
+  - raw/projects/pomalu/2026-10-22-cap-geometry-rule.md
   - raw/projects/pomalu/2026-10-22-visual-rules.md
   - raw/projects/pomalu/2026-10-22-dark-bottle-reference-selection.md
 tags: [pomalu]
 ---
 
 Append-only журнал проєкту [[pomalu]]. Джерело — [вимоги користувача](../../../raw/projects/pomalu/2026-10-22-visual-rules.md).
+
+## [2026-10-22] Геометрія кришки — окрема перевірка
+
+Богдан позначив хвилясті кільця кришки як баг; [capture і приклади](../../../raw/projects/pomalu/2026-10-22-cap-geometry-rule.md) збережені. AGENTS.md доповнено перевірками співвісності, еліпсів, посадки, кілець, насічок і відблисків; дефекти референсу не копіювати. Поточний запит формату — 4:3 (800×600 і збільшений 3840×2880).
 
 ## [2026-10-22] Зафіксована форма темної пляшки
 

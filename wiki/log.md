@@ -2159,3 +2159,7 @@ Capture вимог у `raw/projects/pomalu/2026-10-22-visual-rules.md`; ство
 
 Збережено оригінал вибраної користувачем пляшки й capture у `raw/projects/pomalu/2026-10-22-dark-bottle-reference-selection.md`. Оновлено AGENTS.md, [[pomalu]], [[pomalu-log]], [[me]] та [[index]]; v5 позначено як невідповідну еталону форми.
 Перевірено [[waiting]]: нових питань немає; міжпроєктних рішень/тем цей вибір не додає.
+
+## [2026-10-22] ingest | pomalu — контроль кришки
+
+Capture і два оригінальні приклади дефекту збережено в raw/projects/pomalu; AGENTS.md доповнено окремою перевіркою кришки. Оновлено [[pomalu]], [[pomalu-log]], [[me]], [[index]]. Нових питань у [[waiting]] та міжпроєктних рішень немає.
