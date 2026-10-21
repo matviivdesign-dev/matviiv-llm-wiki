@@ -4,6 +4,7 @@ title: "pomalu — журнал"
 created: 2026-10-22
 updated: 2026-10-22
 sources:
+  - raw/projects/pomalu/2026-10-22-composition-geometry-clarification.md
   - raw/projects/pomalu/2026-10-22-distinct-angles-rule.md
   - raw/projects/pomalu/2026-10-22-cap-geometry-rule.md
   - raw/projects/pomalu/2026-10-22-visual-rules.md
@@ -12,6 +13,10 @@ tags: [pomalu]
 ---
 
 Append-only журнал проєкту [[pomalu]]. Джерело — [вимоги користувача](../../../raw/projects/pomalu/2026-10-22-visual-rules.md).
+
+## [2026-10-22] Уточнення: зсув і масштаб дозволені
+
+[Пряма поправка Богдана](../../../raw/projects/pomalu/2026-10-22-composition-geometry-clarification.md): зсув і масштаб теж окей; усі кадри мають бути з правильною геометрією. Попередня вимога агента переробляти кадри, що відрізняються лише масштабом/положенням, скасована. AGENTS.md і хаби уточнено.
 
 ## [2026-10-22] Ракурси мають помітно відрізнятися
 
