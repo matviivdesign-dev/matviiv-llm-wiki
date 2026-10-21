@@ -4,6 +4,7 @@ title: "pomalu — журнал"
 created: 2026-10-22
 updated: 2026-10-22
 sources:
+  - raw/projects/pomalu/2026-10-22-distinct-angles-rule.md
   - raw/projects/pomalu/2026-10-22-cap-geometry-rule.md
   - raw/projects/pomalu/2026-10-22-visual-rules.md
   - raw/projects/pomalu/2026-10-22-dark-bottle-reference-selection.md
@@ -11,6 +12,10 @@ tags: [pomalu]
 ---
 
 Append-only журнал проєкту [[pomalu]]. Джерело — [вимоги користувача](../../../raw/projects/pomalu/2026-10-22-visual-rules.md).
+
+## [2026-10-22] Ракурси мають помітно відрізнятися
+
+Богдан назвав показані темні кадри максимально подібними. [Capture зі скриншотом](../../../raw/projects/pomalu/2026-10-22-distinct-angles-rule.md) збережено; AGENTS.md вимагає фактичної зміни камери й порівняння кадрів поряд. Зсув, масштаб і кроп не рахувати новими ракурсами.
 
 ## [2026-10-22] Геометрія кришки — окрема перевірка
 
