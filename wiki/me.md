@@ -4,6 +4,7 @@ title: "Me"
 created: 2026-07-26
 updated: 2026-10-22
 sources:
+  - raw/projects/pomalu/2026-10-22-dark-bottle-reference-selection.md
   - raw/projects/pomalu/2026-10-22-visual-rules.md
   - raw/notes/2026-10-18-module-build-chat-save-result.md
   - raw/notes/2026-10-18-module-build-request-budgets-result.md
@@ -116,7 +117,8 @@ tags: []
 
 22.10: [[pomalu]] — продуктові візуалізації безалкогольного напою. Зафіксовано правила
 геометрії тари, максимальної якості етикетки, рівних відступів, кернінгу, деталей і світла.
-Остання генерація не має підтвердженого прийняття; вимоги — у [правилах pomalu](projects/pomalu/AGENTS.md).
+Темну серію v5 відхилено через іншу форму пляшки; Богдан вибрав конкретний збережений референс як еталон.
+Файл і вимоги — у [правилах pomalu](projects/pomalu/AGENTS.md).
 
 18.10: [[otie]] ще не готова до Mac App Store за висновком аудиту: чотири P1 щодо аудіо й
 адресата чату, чернеткові матеріали та непідтверджена валідація архіву.

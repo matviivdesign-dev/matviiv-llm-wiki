@@ -2154,3 +2154,8 @@ Frontmatter/sources/links/raw immutability/append-only log/whitespace перев
 
 Capture вимог у `raw/projects/pomalu/2026-10-22-visual-rules.md`; створено [[pomalu]], [[pomalu-log]] і AGENTS.md проєкту з маршрутом із кореня. Оновлено [[me]] та [[index]].
 Перевірено [[waiting]]: нових питань до власника не додано, поточні вимоги достатні для роботи. Якість останнього рендера не позначена як прийнята.
+
+## [2026-10-22] ingest | pomalu — еталон темної пляшки
+
+Збережено оригінал вибраної користувачем пляшки й capture у `raw/projects/pomalu/2026-10-22-dark-bottle-reference-selection.md`. Оновлено AGENTS.md, [[pomalu]], [[pomalu-log]], [[me]] та [[index]]; v5 позначено як невідповідну еталону форми.
+Перевірено [[waiting]]: нових питань немає; міжпроєктних рішень/тем цей вибір не додає.

@@ -5,10 +5,15 @@ created: 2026-10-22
 updated: 2026-10-22
 sources:
   - raw/projects/pomalu/2026-10-22-visual-rules.md
+  - raw/projects/pomalu/2026-10-22-dark-bottle-reference-selection.md
 tags: [pomalu]
 ---
 
 Append-only журнал проєкту [[pomalu]]. Джерело — [вимоги користувача](../../../raw/projects/pomalu/2026-10-22-visual-rules.md).
+
+## [2026-10-22] Зафіксована форма темної пляшки
+
+Після серії v5 Богдан вказав, що пляшка інша, й вибрав [прикріплений рендер](../../../raw/projects/pomalu/2026-10-22-dark-bottle-approved-reference.png) як еталон форми. [Capture](../../../raw/projects/pomalu/2026-10-22-dark-bottle-reference-selection.md). Оригінал збережено без змін; AGENTS.md вимагає використовувати саме його та не змінювати пропорції заради етикетки. Серія v5 не є затвердженим майстром. Вибір форми не поширено автоматично на світлу пляшку або всі артефакти растра.
 
 ## [2026-10-22] Проєкт і постійні правила в wiki
 
