@@ -2,8 +2,9 @@
 type: hub
 title: "Log"
 created: 2026-07-26
-updated: 2026-10-17
+updated: 2026-10-22
 sources:
+  - raw/projects/pomalu/2026-10-22-visual-rules.md
   - raw/notes/2026-10-17-module-build-preview-refresh-implementation.md
   - raw/notes/2026-10-17-module-build-protected-preview-implementation.md
   - raw/notes/2026-10-17-module-build-invite-registration-implementation.md
@@ -2148,3 +2149,8 @@ Frontmatter/sources/new links/raw immutability/append-only log/whitespace пер
 `42919ac`: MB-CHAT-SAVE-001; 878 тестів + 5 owned-PG + clean build/5 production/3 browser/2 visual PASS. Джерела: `raw/notes/2026-10-18-module-build-chat-save-plan.md`, `raw/notes/2026-10-18-module-build-chat-save-result.md`.
 Оновлено architecture/hub/project log/me/waiting/index, Otie збережено; без live/grants/push/deploy. Далі create/load/delete errors; нових owner questions чи міжпроєктної decision/theme немає.
 Frontmatter/sources/links/raw immutability/append-only log/whitespace перевірено; qmd refresh пропущено через сторонні pull hooks, індекс може відставати.
+
+## [2026-10-22] ingest | pomalu — правила продуктових візуалізацій
+
+Capture вимог у `raw/projects/pomalu/2026-10-22-visual-rules.md`; створено [[pomalu]], [[pomalu-log]] і AGENTS.md проєкту з маршрутом із кореня. Оновлено [[me]] та [[index]].
+Перевірено [[waiting]]: нових питань до власника не додано, поточні вимоги достатні для роботи. Якість останнього рендера не позначена як прийнята.

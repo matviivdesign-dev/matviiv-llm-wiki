@@ -2,7 +2,7 @@
 type: hub
 title: "Index"
 created: 2026-07-26
-updated: 2026-10-18
+updated: 2026-10-22
 sources: []
 tags: []
 ---
@@ -41,6 +41,12 @@ tags: []
 _Порожньо._
 
 ## Projects
+
+### pomalu
+
+- [[pomalu]] — безалкогольний напій: продуктові кадри, етикетки, перевірка геометрії та реалістичності
+- [pomalu — AGENTS.md](projects/pomalu/AGENTS.md) — обов’язкові правила геометрії, етикетки, кернінгу, відступів і світла
+- [[pomalu-log]] — журнал вимог та змін pomalu
 
 ### Otie
 
