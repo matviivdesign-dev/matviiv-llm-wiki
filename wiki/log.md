@@ -4,6 +4,7 @@ title: "Log"
 created: 2026-07-26
 updated: 2026-10-22
 sources:
+  - raw/projects/pomalu/2026-10-22-tilted-geometry-rule.md
   - raw/projects/pomalu/2026-10-22-mixed-composition-rule.md
   - raw/projects/pomalu/2026-10-22-dynamic-composition-rule.md
   - raw/projects/pomalu/2026-10-22-visual-rules.md
@@ -2185,3 +2186,7 @@ Capture уточнення збережено; AGENTS.md, [[pomalu]], [[pomalu-l
 ## [2026-10-22] ingest | pomalu — змішана серія
 
 [Capture](../raw/projects/pomalu/2026-10-22-mixed-composition-rule.md): мікс статики/динаміки й загальних/крупних планів замість суцільної динаміки. Оновлено AGENTS.md, [[pomalu]], [[pomalu-log]], [[me]], [[index]] і нотатку пам’яті. Нових питань у [[waiting]] або міжпроєктних рішень немає.
+
+## [2026-10-22] ingest | pomalu — геометрія в нахилі
+
+[Capture](../raw/projects/pomalu/2026-10-22-tilted-geometry-rule.md): посилити контроль прямої осі тари й геометрії етикетки в нахилених кадрах. Оновлено AGENTS.md, [[pomalu-log]], [[index]]. [[me]] перечитано: чинна вимога правильної геометрії охоплює уточнення, нової зміни стану немає; нових питань у [[waiting]] немає.

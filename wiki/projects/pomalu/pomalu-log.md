@@ -4,6 +4,7 @@ title: "pomalu — журнал"
 created: 2026-10-22
 updated: 2026-10-22
 sources:
+  - raw/projects/pomalu/2026-10-22-tilted-geometry-rule.md
   - raw/projects/pomalu/2026-10-22-mixed-composition-rule.md
   - raw/projects/pomalu/2026-10-22-dynamic-composition-rule.md
   - raw/projects/pomalu/2026-10-22-shape-only-reference-clarification.md
@@ -16,6 +17,10 @@ tags: [pomalu]
 ---
 
 Append-only журнал проєкту [[pomalu]]. Джерело — [вимоги користувача](../../../raw/projects/pomalu/2026-10-22-visual-rules.md).
+
+## [2026-10-22] Посилений контроль у нахилі
+
+[Богдан наказав](../../../raw/projects/pomalu/2026-10-22-tilted-geometry-rule.md) особливо перевіряти геометрію в нахилених кадрах. AGENTS.md доповнено перевіркою прямої осі, парних контурів, співвісності й узгодженої геометрії етикетки; нахил не виправдовує вигин.
 
 ## [2026-10-22] Баланс статики, динаміки та крупності
 
