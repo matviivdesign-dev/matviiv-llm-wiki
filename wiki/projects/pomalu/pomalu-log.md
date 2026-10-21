@@ -4,6 +4,7 @@ title: "pomalu — журнал"
 created: 2026-10-22
 updated: 2026-10-22
 sources:
+  - raw/projects/pomalu/2026-10-22-shape-only-reference-clarification.md
   - raw/projects/pomalu/2026-10-22-composition-geometry-clarification.md
   - raw/projects/pomalu/2026-10-22-distinct-angles-rule.md
   - raw/projects/pomalu/2026-10-22-cap-geometry-rule.md
@@ -13,6 +14,10 @@ tags: [pomalu]
 ---
 
 Append-only журнал проєкту [[pomalu]]. Джерело — [вимоги користувача](../../../raw/projects/pomalu/2026-10-22-visual-rules.md).
+
+## [2026-10-22] Новий референс задає лише форму скла
+
+Богдан уточнив: із наданого зображення брати тільки форму пляшки, усе інше ігнорувати. [Capture](../../../raw/projects/pomalu/2026-10-22-shape-only-reference-clarification.md). Оригінал збережено; AGENTS.md і хаб оновлено. Червону етикетку, чорне тиснення, актуальні написи й виправлену кришку не замінювати.
 
 ## [2026-10-22] Уточнення: зсув і масштаб дозволені
 
