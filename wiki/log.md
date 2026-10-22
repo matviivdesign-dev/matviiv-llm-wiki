@@ -2134,3 +2134,8 @@ qmd refresh пропущено: колекція дивиться на осно�
 
 `39b41bb`…`ccf149d`: 54 з 86 пунктів пакета 27, лишилось 151. Джерело: `raw/projects/penpot-ai/2026-10-22-package27-animate-curves-and-store.md`. Оновлено remaining-scope/project log/hub/me/index;
 нового рішення на кілька проєктів, теми чи питання до Богдана нема (#105 уже чекає рішення про імпорт). qmd refresh пропущено: колекція дивиться на основний checkout з чужою гілкою.
+
+## [2026-10-23] ingest | module.build — пакет 27m–27q: Pen 3D, контекст Sitemap, Nodes, Slides
+
+`0b7a5bd`…`7ab594d`: 85 з 86 пунктів пакета 27, лишилось 120. Джерело: `raw/projects/penpot-ai/2026-10-23-package27-pen3d-sitemap-nodes-slides.md`. Оновлено remaining-scope/project log/hub/me/index;
+нового рішення на кілька проєктів, теми чи питання до Богдана нема (Pen3D#86, #102, Animate#105 уже чекають). qmd refresh пропущено: колекція дивиться на основний checkout з чужою гілкою.

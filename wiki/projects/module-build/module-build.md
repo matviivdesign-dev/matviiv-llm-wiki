@@ -2,9 +2,10 @@
 type: project
 title: "module.build"
 created: 2026-10-03
-updated: 2026-10-22
+updated: 2026-10-23
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-10-23-package27-pen3d-sitemap-nodes-slides.md
   - raw/projects/penpot-ai/2026-10-22-package27-animate.md
   - raw/projects/penpot-ai/2026-10-22-package27-preview-and-board.md
   - raw/projects/penpot-ai/2026-10-22-package26-rest-agent.md
@@ -268,7 +269,12 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
   [[module-build-setup]]). Рішення про сервер не прийнято — TBD. 2026-10-09 Богдан: «Можеш все фіксанути. І
   підготувати продукт до проду і спільного використання» — де й як саме сервер, ще TBD.
 
-## Зараз (2026-10-22)
+## Зараз (2026-10-23)
+
+23.10, `7ab594d`: пакет 27 — 85 з 86; Pen 3D, Sitemap, Nodes і Slides перенесено: 3D-шари й Edit view, картинка
+3D-файлу після змін, контекст проєкту (бриф і документи клієнта для Claude на кожній сторінці), вид Nodes між
+перезавантаженнями, слайди. 893 юніт-тести, arch OK; нічого не запушено (137 комітів попереду origin). Лишилось 120;
+далі — поле 3D ↑↓, пакети 29 і 28 за [[module-build-remaining-scope]].
 
 22.10, `ccf149d`: пакет 27 — 54 з 86; режим Animate перенесено, крім #105 (чекає рішення): вікна кривих, агент,
 кожен блок і доріжка ключів — окремий ключ вузла (двоє на одному шарі не затирають одне одного). 888 юніт-тестів,

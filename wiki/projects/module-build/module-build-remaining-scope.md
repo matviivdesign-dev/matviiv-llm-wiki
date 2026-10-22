@@ -2,9 +2,10 @@
 type: project
 title: "module.build — що лишилось до переносу 1 в 1 (скоуп)"
 created: 2026-10-17
-updated: 2026-10-22
+updated: 2026-10-23
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-10-23-package27-pen3d-sitemap-nodes-slides.md
   - raw/projects/penpot-ai/2026-10-22-package27-animate.md
   - raw/projects/penpot-ai/2026-10-22-package27-preview-and-board.md
   - raw/projects/penpot-ai/2026-10-22-package26-rest-agent.md
@@ -36,6 +37,9 @@ tags: [module-build, parity, scope, handoff]
 
 Оновлення 2026-10-22 (`ccf149d`): у пакеті 27 закрито 54 з 86 (27j–27l: вікна кривих, агент, збереження анімацій;
 запис `raw/projects/penpot-ai/2026-10-22-package27-animate-curves-and-store.md`) — лишилось 151. Animate — лише #105 (чекає рішення).
+
+Оновлення 2026-10-23 (`7ab594d`): у пакеті 27 закрито 85 з 86 (27m–27q: Pen 3D, контекст Sitemap, Nodes, Slides; запис
+`raw/projects/penpot-ai/2026-10-23-package27-pen3d-sitemap-nodes-slides.md`) — лишилось 120. У пакеті 27 — лише поле 3D ↑↓; Animate#105, Pen3D#86, #102 чекають рішення.
 
 | Пакет | Пунктів | Що це |
 |---|---:|---|
@@ -91,7 +95,7 @@ tags: [module-build, parity, scope, handoff]
 
 - [x] `old/design: \ / Esc in 3D, Animate` Edit / Preview switch; Esc leaves Preview — PARTIAL → ✅ 56e1948
 - [ ] `3D ↑ ↓ (⇧ ×10)` 3D number fields step — PARTIAL
-- [ ] `slides ⌫ (extra, not counted)` ⌫ in a slideshow of a page with interactions — PARTIAL
+- [x] `slides ⌫ (extra, not counted)` ⌫ in a slideshow of a page with interactions — PARTIAL → ✅ 7ab594d
 
 **Меню робочого простору (полотно, головне, шапка)** (`02-menus-workspace.md`)
 
@@ -119,14 +123,14 @@ tags: [module-build, parity, scope, handoff]
 - [x] `module/Sitemap#86` Context file reading: text/MD/CSV/TSV/JSON/YAML/XML; HTML as visible text — PARTIAL → ✅ 3ad67dc
 - [x] `module/Sitemap#87` Context limits and refusals — PARTIAL → ✅ 3ad67dc
 - [x] `module/Sitemap#88` Context files kept per sitemap in the file (`ctx:<id>`), gone with Delete sitemap — OPEN → ✅ 3ad67dc
-- [ ] `module/Nodes#4` New file named "Untitled Nodes" — PARTIAL
-- [ ] `module/Nodes#11` Layers list hidden on a Nodes page — PARTIAL
+- [x] `module/Nodes#4` New file named "Untitled Nodes" — PARTIAL → ✅ 7ab594d
+- [x] `module/Nodes#11` Layers list hidden on a Nodes page — PARTIAL → ✅ 7ab594d
 - [x] `module/Nodes#12` Right panel hidden by default in a Nodes file; own remembered show/hide — PARTIAL → ✅ db68882
-- [ ] `module/Nodes#29` ⋯ → Open (new tab) / Download for read-only viewers — PARTIAL
-- [ ] `module/Nodes#64` View (pan/zoom) kept per page across reloads — PARTIAL
-- [ ] `module/Nodes#66` React Flow attribution kept — OPEN
-- [ ] `module/Slides#9` + Add slide: right of the last, its size — PARTIAL
-- [ ] `module/Slides#21` Click: left third goes back, elsewhere on — PARTIAL
+- [x] `module/Nodes#29` ⋯ → Open (new tab) / Download for read-only viewers — PARTIAL → ✅ 7ab594d (без e2e: потрібен акаунт-глядач)
+- [x] `module/Nodes#64` View (pan/zoom) kept per page across reloads — PARTIAL → ✅ 7ab594d
+- [x] `module/Nodes#66` React Flow attribution kept — OPEN → ✅ 7ab594d
+- [x] `module/Slides#9` + Add slide: right of the last, its size — PARTIAL → ✅ 7ab594d
+- [x] `module/Slides#21` Click: left third goes back, elsewhere on — PARTIAL → ✅ 7ab594d
 
 **Дошка, Animate, Pen 3D** (`08-module-board-animate-3d.md`)
 

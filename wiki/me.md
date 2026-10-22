@@ -2,7 +2,7 @@
 type: hub
 title: "Me"
 created: 2026-07-26
-updated: 2026-10-22
+updated: 2026-10-23
 sources:
   - raw/projects/penpot-ai/2026-10-22-package27-animate.md
   - raw/projects/penpot-ai/2026-10-22-package27-preview-and-board.md
@@ -108,10 +108,10 @@ tags: []
 Хаб персональної wiki. Оновлюється після кожного ingest. Що чекає на мої рішення — [[waiting]]; контрольні
 питання до wiki — [[questions]]; збережені відповіді — `answers/`.
 
-## Зараз (2026-10-22)
+## Зараз (2026-10-23)
 
-22.10: перенос [[module-build-next]] продовжено за чек-листом — пакет 26 (агент) закрито `c682155`; у пакеті 27 (модулі)
-закрито 54 з 86 до `ccf149d` (Edit / Preview, дошка й стікери, режим Animate як у старому модулі), лишилось 151 пункт
+23.10: перенос [[module-build-next]] продовжено за чек-листом — пакет 26 (агент) закрито `c682155`; у пакеті 27 (модулі)
+закрито 85 з 86 до `7ab594d` (2026-10-23: Edit / Preview, дошка, Animate, Pen 3D, контекст Sitemap, Nodes, Slides), лишилось 120 пунктів
 (пакети 27–29) у [[module-build-remaining-scope]]. Схему робочої бази змінено без окремого погодження — [[waiting]].
 
 18.10, `552c434`: sprintf-js прибрано без зміни Word extractor; 806 основних і clean UI/CLI checks PASS.
