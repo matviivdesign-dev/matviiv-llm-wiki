@@ -105,20 +105,20 @@ tags: [module-build, parity, scope, handoff]
 
 **Агент, Sitemap, Nodes, Slides** (`07-module-agent-sitemap-nodes-slides.md`)
 
-- [ ] `module/Chat#90` Project context (sitemap briefs and context files) on every page of the file — OPEN
-- [ ] `module/Sitemap#3` Sitemap page: layers list hidden — PARTIAL
-- [ ] `module/Sitemap#12` Bar's "Add context" chip and menu item "Add context…" — OPEN
-- [ ] `module/Sitemap#13` Files dropped on a bar attach as that sitemap's context — OPEN
-- [ ] `module/Sitemap#65` A page whose sitemap was deleted meanwhile falls back to the first — OPEN
-- [ ] `module/Sitemap#69` Design-tab "Project context" section — OPEN
-- [ ] `module/Sitemap#78` sitemap tool "context" op: context files whole, from any page — OPEN
-- [ ] `module/Sitemap#79` Project context in Claude's context on every page — OPEN
-- [ ] `module/Sitemap#80` Generate sitemap / page tell Claude to read the context files first — OPEN
-- [ ] `module/Sitemap#84` Context file reading: PDF (pdf.js, on demand) — PARTIAL
-- [ ] `module/Sitemap#85` Context file reading: Word .docx (mammoth) — PARTIAL
-- [ ] `module/Sitemap#86` Context file reading: text/MD/CSV/TSV/JSON/YAML/XML; HTML as visible text — PARTIAL
-- [ ] `module/Sitemap#87` Context limits and refusals — PARTIAL
-- [ ] `module/Sitemap#88` Context files kept per sitemap in the file (`ctx:<id>`), gone with Delete sitemap — OPEN
+- [x] `module/Chat#90` Project context (sitemap briefs and context files) on every page of the file — OPEN → ✅ 3ad67dc
+- [x] `module/Sitemap#3` Sitemap page: layers list hidden — PARTIAL → ✅ 3ad67dc
+- [x] `module/Sitemap#12` Bar's "Add context" chip and menu item "Add context…" — OPEN → ✅ 3ad67dc
+- [x] `module/Sitemap#13` Files dropped on a bar attach as that sitemap's context — OPEN → ✅ 3ad67dc
+- [x] `module/Sitemap#65` A page whose sitemap was deleted meanwhile falls back to the first — OPEN → ✅ 3ad67dc
+- [x] `module/Sitemap#69` Design-tab "Project context" section — OPEN → ✅ 3ad67dc
+- [x] `module/Sitemap#78` sitemap tool "context" op: context files whole, from any page — OPEN → ✅ 3ad67dc
+- [x] `module/Sitemap#79` Project context in Claude's context on every page — OPEN → ✅ 3ad67dc
+- [x] `module/Sitemap#80` Generate sitemap / page tell Claude to read the context files first — OPEN → ✅ 3ad67dc
+- [x] `module/Sitemap#84` Context file reading: PDF (pdf.js, on demand) — PARTIAL → ✅ 3ad67dc
+- [x] `module/Sitemap#85` Context file reading: Word .docx (mammoth) — PARTIAL → ✅ 3ad67dc
+- [x] `module/Sitemap#86` Context file reading: text/MD/CSV/TSV/JSON/YAML/XML; HTML as visible text — PARTIAL → ✅ 3ad67dc
+- [x] `module/Sitemap#87` Context limits and refusals — PARTIAL → ✅ 3ad67dc
+- [x] `module/Sitemap#88` Context files kept per sitemap in the file (`ctx:<id>`), gone with Delete sitemap — OPEN → ✅ 3ad67dc
 - [ ] `module/Nodes#4` New file named "Untitled Nodes" — PARTIAL
 - [ ] `module/Nodes#11` Layers list hidden on a Nodes page — PARTIAL
 - [x] `module/Nodes#12` Right panel hidden by default in a Nodes file; own remembered show/hide — PARTIAL → ✅ db68882
