@@ -142,11 +142,11 @@ tags: [module-build, parity, scope, handoff]
 - [x] `module/Animate#82` Staged moment: the page round the stage covered — PARTIAL → ✅ 4da2a51
 - [x] `module/Animate#83` Leaving a staged moment keeps the picture put — PARTIAL → ✅ 4da2a51
 - [x] `module/Animate#84` While exporting: canvas covered "Rendering the video…", presses blocked — PARTIAL → ✅ 4da2a51
-- [ ] `module/Animate#85` Easing bar (Spring, Bezier, Curve) for the whole mode — PARTIAL
-- [ ] `module/Animate#87` Target list atop the curves window — OPEN
-- [ ] `module/Animate#89` Bezier presets: module names + 11 CSS curves — PARTIAL
-- [ ] `module/Animate#91` Faint line of the current easing + a note when it is another kind — OPEN
-- [ ] `module/Animate#93` Curve editor: 2–12 points, corner / smooth, double click — PARTIAL
+- [x] `module/Animate#85` Easing bar (Spring, Bezier, Curve) for the whole mode — PARTIAL → ✅ 39b41bb
+- [x] `module/Animate#87` Target list atop the curves window — OPEN → ✅ 39b41bb
+- [x] `module/Animate#89` Bezier presets: module names + 11 CSS curves — PARTIAL → ✅ 39b41bb
+- [x] `module/Animate#91` Faint line of the current easing + a note when it is another kind — OPEN → ✅ 39b41bb
+- [x] `module/Animate#93` Curve editor: 2–12 points, corner / smooth, double click — PARTIAL → ✅ 39b41bb
 - [ ] `module/Animate#98` Behind a board without a fill: the page's colour — PARTIAL
 - [ ] `module/Animate#104` Two people animating one layer don't overwrite each other — PARTIAL
 - [ ] `module/Animate#107` Agent: keyframes(layer) read; removeKeyframe by time; stagger default 60 ms — PARTIAL
