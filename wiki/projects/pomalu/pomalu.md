@@ -5,6 +5,7 @@ created: 2026-10-22
 updated: 2026-10-22
 status: active
 sources:
+  - raw/projects/pomalu/2026-10-22-can-text-surface-rule.md
   - raw/projects/pomalu/2026-10-22-can-label-conformity-rule.md
   - raw/projects/pomalu/2026-10-22-variant-copy-rule.md
   - raw/projects/pomalu/2026-10-22-mixed-composition-rule.md
@@ -21,6 +22,8 @@ tags: [pomalu, packaging, product-photography]
 pomalu — проєкт етикеток і продуктових візуалізацій безалкогольного напою. Мета — максимально реалістична тара та ретельно пропрацьовані етикетка, типографіка, деталі й світло. Джерело — [вимоги Богдана](../../../raw/projects/pomalu/2026-10-22-visual-rules.md); батьківський хаб — [[me]].
 
 ## Зараз (2026-10-22)
+
+- **Текст — окремий контроль геометрії:** усі рядки й тиснення проєктуються на ту саму поверхню банки; пласка накладка не проходить QA. [Вимога та дефект](../../../raw/projects/pomalu/2026-10-22-can-text-surface-rule.md).
 
 - **Етикетка банки точно повторює геометрію корпусу:** кривизна, краї й текст підкоряються одній перспективі; окремий перекіс або хвиля — причина переробити кадр. [Два приклади користувач відхилив](../../../raw/projects/pomalu/2026-10-22-can-label-conformity-rule.md); вони не є еталонами. Детальна перевірка — в AGENTS.md.
 

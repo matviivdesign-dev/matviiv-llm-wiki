@@ -4,6 +4,7 @@ title: "pomalu — журнал"
 created: 2026-10-22
 updated: 2026-10-22
 sources:
+  - raw/projects/pomalu/2026-10-22-can-text-surface-rule.md
   - raw/projects/pomalu/2026-10-22-can-label-conformity-rule.md
   - raw/projects/pomalu/2026-10-22-variant-copy-rule.md
   - raw/projects/pomalu/2026-10-22-tilted-geometry-rule.md
@@ -19,6 +20,10 @@ tags: [pomalu]
 ---
 
 Append-only журнал проєкту [[pomalu]]. Джерело — [вимоги користувача](../../../raw/projects/pomalu/2026-10-22-visual-rules.md).
+
+## [2026-10-22] Окрема перевірка проєкції тексту
+
+Богдан відхилив плаский текст на круглій банці та попросив закріпити правило. [Capture і приклад](../../../raw/projects/pomalu/2026-10-22-can-text-surface-rule.md). AGENTS.md тепер вимагає окремих спостережень для кожного рядка при 100% масштабі; читабельність і правильний промпт не є проходженням. Старі заяви про перевірку цієї серії не підтверджують геометрію тексту. Нові рендери цього проходу не створювалися.
 
 ## [2026-10-22] Етикетка повторює геометрію банки
 
