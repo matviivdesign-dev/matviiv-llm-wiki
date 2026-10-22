@@ -21,6 +21,7 @@ tags: []
 
 Збережені відповіді: огляди, порівняння, синтез. Нова відповідь — нова сторінка з датою.
 
+- [[2026-10-23-pomalu-render-series]] — 6 серій Pomalu, світла пляшка в руках v2, нова етикетка, походження файлів і межі QA
 - [[2026-10-23-pomalu-3d-ai-experiments]] — досліди Blender → AI: пляшка й банка, результати, дефекти, межі QA та артефакти
 
 - [[2026-10-14-module-build-product-evaluation]] — оцінка продукту module.build: feature completeness, UX, performance, collab, licensing, blockers, roadmap

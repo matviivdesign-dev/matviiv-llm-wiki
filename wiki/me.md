@@ -4,6 +4,7 @@ title: "Me"
 created: 2026-07-26
 updated: 2026-10-23
 sources:
+  - raw/notes/2026-10-23-pomalu-handheld-new-label.md
   - raw/notes/2026-10-23-pomalu-3d-ai-experiments.md
   - raw/projects/pomalu/2026-10-22-mixed-composition-rule.md
   - raw/projects/pomalu/2026-10-22-dynamic-composition-rule.md
@@ -121,6 +122,8 @@ tags: []
 питання до wiki — [[questions]]; збережені відповіді — `answers/`.
 
 ## Зараз (2026-10-23)
+
+2026-10-23: [[pomalu]] — збережено [[2026-10-23-pomalu-render-series|каталог рендерів і handheld v2]] з новою етикеткою світлої пляшки; вісім кадрів, приймання майстра не зафіксовано.
 
 23.10: [[pomalu]] — зафіксовано досліди 3D → AI для пляшки й банки 330 ml. Прямі рендери відділено від AI та апскейлу; приймання й точність проєкції тексту не підтверджені. [[2026-10-23-pomalu-3d-ai-experiments]].
 

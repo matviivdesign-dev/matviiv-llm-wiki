@@ -1,0 +1,149 @@
+{
+  "method": "ImageGen",
+  "images": [
+    {
+      "id": "01-sculpted-hero",
+      "title": "Фронтальний загальний",
+      "original_size": [
+        1122,
+        1402
+      ],
+      "export_size": [
+        1080,
+        1350
+      ],
+      "original": "originals/01-sculpted-hero.png",
+      "export": "1080x1350/01-sculpted-hero.png",
+      "actual_composition": "near-level",
+      "visual_observation": "Nearly frontal axis, straight paired sides, lid/base centered. Header baseline almost horizontal near camera level; left glyphs slightly narrower. Volume compressed at right. Logo terminal p/u turn toward sides. Bottom Still rises at left, Ready to mix nearly level centrally, turn slowly rises toward right.",
+      "status": "visual-review-candidate",
+      "limits": "Raster visual review only; exact cylindrical projection and physical master kerning not numerically verified. Cropped areas cannot be assessed. Not user-approved."
+    },
+    {
+      "id": "02-leaning-hero",
+      "title": "Помірна діагональ",
+      "original_size": [
+        1122,
+        1402
+      ],
+      "export_size": [
+        1080,
+        1350
+      ],
+      "original": "originals/02-leaning-hero.png",
+      "export": "1080x1350/02-leaning-hero.png",
+      "actual_composition": "diagonal",
+      "visual_observation": "Whole cylinder and tabletop share diagonal. Parallel sides; rims remain coaxial. Header slopes with can; slight curve and compression at left. Volume narrower at right. Logo rotates coherently. Still/Ready to mix/turn slowly follow rotated lower cross-section.",
+      "status": "visual-review-candidate",
+      "limits": "Raster visual review only; exact cylindrical projection and physical master kerning not numerically verified. Cropped areas cannot be assessed. Not user-approved."
+    },
+    {
+      "id": "03-emboss-crop",
+      "title": "Макро тиснення",
+      "original_size": [
+        1122,
+        1402
+      ],
+      "export_size": [
+        1080,
+        1350
+      ],
+      "original": "originals/03-emboss-crop.png",
+      "export": "1080x1350/03-emboss-crop.png",
+      "actual_composition": "oblique macro",
+      "visual_observation": "Macro center surface only; complete can axis/lid/base not assessable. Visible p/o/m/a/l follow oblique tangent and shadow changes; terminal u partially cropped, so full kerning and right edge not assessable. Header, volume and footer outside crop.",
+      "status": "visual-review-candidate",
+      "limits": "Raster visual review only; exact cylindrical projection and physical master kerning not numerically verified. Cropped areas cannot be assessed. Not user-approved."
+    },
+    {
+      "id": "04-diagonal-resting",
+      "title": "На синьому сатині",
+      "original_size": [
+        1122,
+        1402
+      ],
+      "export_size": [
+        1080,
+        1350
+      ],
+      "original": "originals/04-diagonal-resting.png",
+      "export": "1080x1350/04-diagonal-resting.png",
+      "actual_composition": "lying diagonal",
+      "visual_observation": "Can lies diagonally on satin; lid and base centers align along straight axis. Header rises with rotated surface and left glyph compression. Volume angled at right. Logo full and turns along cylindrical surface. Lower rows rotate with can: Still left, Ready to mix center, arrow right.",
+      "status": "visual-review-candidate",
+      "limits": "Raster visual review only; exact cylindrical projection and physical master kerning not numerically verified. Cropped areas cannot be assessed. Not user-approved."
+    },
+    {
+      "id": "05-elevated-medium",
+      "title": "На подіумі",
+      "original_size": [
+        1122,
+        1402
+      ],
+      "export_size": [
+        1080,
+        1350
+      ],
+      "original": "originals/05-elevated-medium.png",
+      "export": "1080x1350/05-elevated-medium.png",
+      "actual_composition": "pedestal",
+      "visual_observation": "Upright on block left of frame. Straight side contours and centered rims. Header nearly horizontal, mild curve left; volume right compressed. Logo full with terminal compression. Bottom left/right texts rise relative to central Ready to mix.",
+      "status": "visual-review-candidate",
+      "limits": "Raster visual review only; exact cylindrical projection and physical master kerning not numerically verified. Cropped areas cannot be assessed. Not user-approved."
+    },
+    {
+      "id": "06-low-label",
+      "title": "Кришка — крупний план",
+      "original_size": [
+        1122,
+        1402
+      ],
+      "export_size": [
+        1080,
+        1350
+      ],
+      "original": "originals/06-low-label.png",
+      "export": "1080x1350/06-low-label.png",
+      "actual_composition": "elevated lid detail",
+      "visual_observation": "Only upper can visible; bottom and overall proportions not assessable. Lid ellipse centered. Header descends from left toward cylinder center; 330 ML rises on right, both following top wrap edge. Logo cropped by bottom frame; bottom copy outside frame.",
+      "status": "visual-review-candidate",
+      "limits": "Raster visual review only; exact cylindrical projection and physical master kerning not numerically verified. Cropped areas cannot be assessed. Not user-approved."
+    },
+    {
+      "id": "07-airy-wide",
+      "title": "Загальний із простором",
+      "original_size": [
+        1122,
+        1402
+      ],
+      "export_size": [
+        1080,
+        1350
+      ],
+      "original": "originals/07-airy-wide.png",
+      "export": "1080x1350/07-airy-wide.png",
+      "actual_composition": "wide",
+      "visual_observation": "Smaller upright can left, generous right space. Straight silhouette, centered rims. Header near-horizontal; tiny glyph compression difficult to assess at this scale. 330ML legible but detailed surface projection not conclusive. Logo visible and terminal compression. Bottom texts short and small: curvature cannot be precisely assessed.",
+      "status": "visual-review-candidate",
+      "limits": "Raster visual review only; exact cylindrical projection and physical master kerning not numerically verified. Cropped areas cannot be assessed. Not user-approved."
+    },
+    {
+      "id": "08-diagonal-medium",
+      "title": "Діагональний кроп",
+      "original_size": [
+        1122,
+        1402
+      ],
+      "export_size": [
+        1080,
+        1350
+      ],
+      "original": "originals/08-diagonal-medium.png",
+      "export": "1080x1350/08-diagonal-medium.png",
+      "actual_composition": "diagonal close",
+      "visual_observation": "Tight diagonal cylinder, metal ends cropped. Visible sides straight and parallel. Header follows rotated cross-section with side compression; volume compressed at right. Full logo rotates consistently. Still / Ready to mix / turn slowly share diagonal baseline orientation with mild surface curvature.",
+      "status": "visual-review-candidate",
+      "limits": "Raster visual review only; exact cylindrical projection and physical master kerning not numerically verified. Cropped areas cannot be assessed. Not user-approved."
+    }
+  ]
+}

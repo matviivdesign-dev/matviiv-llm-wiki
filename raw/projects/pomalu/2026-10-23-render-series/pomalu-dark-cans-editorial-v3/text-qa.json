@@ -1,0 +1,98 @@
+[
+  {
+    "id": "01-sculpted-hero",
+    "observations": {
+      "FREE SPIRIT APERITIVO": "Майже горизонтальна базова лінія біля рівня камери; ліві літери дещо стиснуті.",
+      "330 ML": "Праворуч помітне стискання ширини символів.",
+      "pomalu": "Крайні p/u повертаються до боків, центральні om ширші.",
+      "Still": "Ліворуч трохи вище центрального рядка, коротке слово обмежує оцінку кривизни.",
+      "Ready to mix": "Центр майже горизонтальний.",
+      "turn slowly →": "Піднімається до правого краю."
+    },
+    "scope": "Visual inspection of native raster; no claim of exact master projection."
+  },
+  {
+    "id": "02-leaning-hero",
+    "observations": {
+      "FREE SPIRIT APERITIVO": "Поворот узгоджений із віссю; зліва невелике перспективне стискання.",
+      "330 ML": "Стиснений праворуч і повернутий із корпусом.",
+      "pomalu": "Увесь напис нахилений разом із банкою; крайні літери стиснуті.",
+      "Still": "Лівий край нижньої дуги, текст обернутий із банкою.",
+      "Ready to mix": "У центрі нижньої дуги, той самий загальний нахил.",
+      "turn slowly →": "Біля правого контуру; локальний нахил відрізняється від центрального."
+    },
+    "scope": "Visual inspection of native raster; no claim of exact master projection."
+  },
+  {
+    "id": "03-emboss-crop",
+    "observations": {
+      "FREE SPIRIT APERITIVO": "Не оцінено: поза кропом.",
+      "330 ML": "Не оцінено: поза кропом.",
+      "pomalu": "Видима частина повертається по поверхні; правий край u обрізано, повний кернінг не оцінено.",
+      "Still": "Не оцінено: поза кропом.",
+      "Ready to mix": "Не оцінено: поза кропом.",
+      "turn slowly →": "Не оцінено: поза кропом."
+    },
+    "scope": "Visual inspection of native raster; no claim of exact master projection."
+  },
+  {
+    "id": "04-diagonal-resting",
+    "observations": {
+      "FREE SPIRIT APERITIVO": "Загальний нахил відповідає банці, початок стиснутий біля лівого контуру.",
+      "330 ML": "Правий напис повертається по поверхні.",
+      "pomalu": "Крайні літери вужчі; рельєф і тінь змінюються по циліндру.",
+      "Still": "Лівий напис повернутий із корпусом; мала довжина не дозволяє точно оцінити дугу.",
+      "Ready to mix": "Центральний рядок під тим самим нахилом.",
+      "turn slowly →": "Праворуч підйом узгоджений із нижнім краєм."
+    },
+    "scope": "Visual inspection of native raster; no claim of exact master projection."
+  },
+  {
+    "id": "05-elevated-medium",
+    "observations": {
+      "FREE SPIRIT APERITIVO": "Легка дуга, кінець ближче до центру нижчий.",
+      "330 ML": "Праворуч трохи піднятий і стиснутий.",
+      "pomalu": "Крайні літери повертаються за контур; центральні ширші.",
+      "Still": "Ліворуч вище центрального рядка.",
+      "Ready to mix": "Майже горизонтальний центральний рядок.",
+      "turn slowly →": "Правий рядок піднімається до контуру."
+    },
+    "scope": "Visual inspection of native raster; no claim of exact master projection."
+  },
+  {
+    "id": "06-low-label",
+    "observations": {
+      "FREE SPIRIT APERITIVO": "Помітно спускається зліва до центру паралельно верхньому краю.",
+      "330 ML": "Підіймається праворуч уздовж дуги.",
+      "pomalu": "Не оцінено повністю: нижня частина логотипа за кропом.",
+      "Still": "Не оцінено: поза кадром.",
+      "Ready to mix": "Не оцінено: поза кадром.",
+      "turn slowly →": "Не оцінено: поза кадром."
+    },
+    "scope": "Visual inspection of native raster; no claim of exact master projection."
+  },
+  {
+    "id": "07-airy-wide",
+    "observations": {
+      "FREE SPIRIT APERITIVO": "Майже горизонтальний; детальне стискання не оцінено через малий масштаб.",
+      "330 ML": "Читається, але точна проєкція не оцінена через малий масштаб.",
+      "pomalu": "Повне слово, крайні літери вужчі центральних.",
+      "Still": "Не оцінено точно: короткий дрібний напис.",
+      "Ready to mix": "Майже горизонтальний центральний рядок; дрібний масштаб.",
+      "turn slowly →": "Видимий підйом вправо; точність форми дрібних гліфів не підтверджена."
+    },
+    "scope": "Visual inspection of native raster; no claim of exact master projection."
+  },
+  {
+    "id": "08-diagonal-medium",
+    "observations": {
+      "FREE SPIRIT APERITIVO": "Діагональ узгоджена з банкою, перспективне стискання біля краю.",
+      "330 ML": "Стиснутий праворуч, під тим самим загальним поворотом.",
+      "pomalu": "Повний напис; крайні літери повертаються по циліндру, рельєф лише логотипа.",
+      "Still": "Лівий край, загальний поворот із банкою.",
+      "Ready to mix": "Центральний рядок нахилений із корпусом.",
+      "turn slowly →": "Праворуч напрям змінюється вздовж дуги."
+    },
+    "scope": "Visual inspection of native raster; no claim of exact master projection."
+  }
+]

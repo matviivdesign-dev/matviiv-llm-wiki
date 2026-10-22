@@ -4,6 +4,7 @@ title: "pomalu — журнал"
 created: 2026-10-22
 updated: 2026-10-23
 sources:
+  - raw/notes/2026-10-23-pomalu-handheld-new-label.md
   - raw/notes/2026-10-23-pomalu-3d-ai-experiments.md
   - raw/projects/pomalu/2026-10-22-can-text-surface-rule.md
   - raw/projects/pomalu/2026-10-22-can-label-conformity-rule.md
@@ -21,6 +22,11 @@ tags: [pomalu]
 ---
 
 Append-only журнал проєкту [[pomalu]]. Джерело — [вимоги користувача](../../../raw/projects/pomalu/2026-10-22-visual-rules.md).
+
+## [2026-10-23] Серії рендерів і нова етикетка handheld
+
+За командою «зафіксуй все у wiki» збережено [capture](../../../raw/notes/2026-10-23-pomalu-handheld-new-label.md), знімок метаданих шести серій, SHA-256 і два референси. [[2026-10-23-pomalu-render-series]] містить каталог; handheld v2 замінює v1 як остання видана редакція з компактним логотипом.
+Нові рендери не прийняті автоматично; точні фізичні пропорції не підтверджені. Оновлено правила, хаб, індекс, me та waiting; PNG/ZIP лишаються локально.
 
 ## [2026-10-23] Експерименти Blender → AI
 

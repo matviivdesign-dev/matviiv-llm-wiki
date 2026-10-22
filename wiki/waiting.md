@@ -4,6 +4,7 @@ title: "Чекає на Богдана"
 created: 2026-10-12
 updated: 2026-10-23
 sources:
+  - raw/notes/2026-10-23-pomalu-handheld-new-label.md
   - raw/notes/2026-10-23-pomalu-3d-ai-experiments.md
   - raw/notes/2026-10-18-module-build-chat-save-result.md
   - raw/notes/2026-10-18-module-build-request-budgets-result.md
@@ -89,6 +90,8 @@ ingest: що вирішено — закреслюється з датою й л
 Джерела: хаби проектів, [[module-build-rewrite-plan]], [[module-build-open-issues]], [[me]].
 
 ## pomalu
+
+- 2026-10-23 — Вибір фінальних кадрів/майстра з [[2026-10-23-pomalu-render-series]], зокрема handheld v2 після перенесення нової етикетки. Збереження у wiki не є підтвердженням приймання; поточні файли доступні для перегляду.
 
 - 2026-10-23 — Вибір кадрів із досліду [[2026-10-23-pomalu-3d-ai-experiments]]: які зберігати як напрям після окремого QA проєкції тексту. Поточні AI-серії не записані як прийняті майстри; команда зберегти експерименти не є прийманням.
 
