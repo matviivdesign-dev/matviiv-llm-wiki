@@ -176,11 +176,11 @@ tags: [module-build, parity, scope, handoff]
 - [x] `module/Board#61` The app's keys on a board: ? ⌥L ⌥I ⌥⌘H G D — PARTIAL → ✅ db68882
 - [x] `module/Board#65` Right panel on board pages remembered apart from design pages — PARTIAL → ✅ db68882
 - [x] `module/Board#67` Unsaved strokes flushed on leaving the tab — PARTIAL → ✅ db68882
-- [ ] `module/Pen3D#9` Card picture retaken ~2.5 s after each change of the first scene — PARTIAL
-- [ ] `module/Pen3D#15` Design tools step aside in a 3D file — PARTIAL
+- [x] `module/Pen3D#9` Card picture retaken ~2.5 s after each change of the first scene — PARTIAL → ✅ 5fa1568
+- [x] `module/Pen3D#15` Design tools step aside in a 3D file — PARTIAL → ✅ 5fa1568
 - [x] `module/Pen3D#16` Right panel keeps a shown / hidden choice of its own in 3D files — PARTIAL → ✅ db68882
 - [x] `module/Pen3D#18` Edit / Preview on a 3D page: the viewport's grid, gizmo, bulbs, size frame hidden — PARTIAL → ✅ 56e1948
-- [ ] `module/Pen3D#19` Floor grid with dark lines in the light theme — PARTIAL
+- [x] `module/Pen3D#19` Floor grid with dark lines in the light theme — PARTIAL → ✅ 5fa1568
 - [x] `module/Pen3D#77` Picker closing: Esc, click outside, the tool again — PARTIAL → ✅ 0b7a5bd
 - [x] `module/Pen3D#78` Picker notes: a file that can't be read says why — PARTIAL → ✅ 0b7a5bd
 - [x] `module/Pen3D#81` Placed layer named "File · Scene" — PARTIAL → ✅ 0b7a5bd
