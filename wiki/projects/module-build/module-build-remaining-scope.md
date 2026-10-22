@@ -5,6 +5,7 @@ created: 2026-10-17
 updated: 2026-10-22
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-10-22-package27-preview-and-board.md
   - raw/projects/penpot-ai/2026-10-22-package26-rest-agent.md
   - raw/projects/penpot-ai/2026-10-17-remaining-scope-audit.md
   - raw/projects/penpot-ai/2026-10-15-reaudit-shortcuts.md
@@ -25,6 +26,9 @@ tags: [module-build, parity, scope, handoff]
 Із 575 пунктів, відкритих звіркою 2026-10-15, зроблено 350, лишилось 226: частково 149, немає 56, чекає рішення 21.
 
 Оновлення 2026-10-22: пакет 26 закрито (21 з 21, `52a4f35`…`c682155`, запис `raw/projects/penpot-ai/2026-10-22-package26-rest-agent.md`) — лишилось 205.
+
+Оновлення 2026-10-22 (`d16aeab`): у пакеті 27 закрито 31 з 86 (27a–27d: Edit / Preview, дошка; запис
+`raw/projects/penpot-ai/2026-10-22-package27-preview-and-board.md`) — лишилось 174.
 
 | Пакет | Пунктів | Що це |
 |---|---:|---|

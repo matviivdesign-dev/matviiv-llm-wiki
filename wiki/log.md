@@ -2118,3 +2118,9 @@ Frontmatter/sources/new links/raw immutability/append-only log/whitespace пер
 `52a4f35`…`c682155`: пакет 26 закрито (21 з 21), лишилось 205. Джерело: `raw/projects/penpot-ai/2026-10-22-package26-rest-agent.md`.
 Оновлено remaining-scope/parity/project log/hub/me/waiting/index; нового рішення на кілька проєктів чи теми нема. Нове питання — схема робочої бази.
 qmd refresh пропущено: колекція дивиться на основний checkout (там чужа гілка), правки в worktree гілки ingest/module-build-executable-architecture.
+
+## [2026-10-22] ingest | module.build — пакет 27a–27d: Edit / Preview і дошка
+
+`56e1948`…`d16aeab`: 31 з 86 пунктів пакета 27, лишилось 174. Джерело: `raw/projects/penpot-ai/2026-10-22-package27-preview-and-board.md`.
+Оновлено remaining-scope/project log/hub/me/waiting (прогрес у питаннях про клавіші дошки й S)/index; нового рішення на кілька проєктів чи теми нема.
+Хаб module-build — 487 рядків (понад ~150): винесення історії не робив у цій сесії. qmd refresh пропущено: колекція дивиться на основний checkout з чужою гілкою.

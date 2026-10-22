@@ -4,6 +4,7 @@ title: "Me"
 created: 2026-07-26
 updated: 2026-10-22
 sources:
+  - raw/projects/penpot-ai/2026-10-22-package27-preview-and-board.md
   - raw/projects/penpot-ai/2026-10-22-package26-rest-agent.md
   - raw/notes/2026-10-18-module-build-mammoth-security-result.md
   - raw/notes/2026-10-18-module-build-drizzle-security-result.md
@@ -108,7 +109,8 @@ tags: []
 
 ## Зараз (2026-10-22)
 
-22.10: перенос [[module-build-next]] продовжено за чек-листом — пакет 26 (агент) закрито `c682155`, лишилось 205 пунктів
+22.10: перенос [[module-build-next]] продовжено за чек-листом — пакет 26 (агент) закрито `c682155`; у пакеті 27 (модулі)
+закрито 31 з 86 до `d16aeab` (Edit / Preview, дошка й стікери як у старому модулі), лишилось 174 пункти
 (пакети 27–29) у [[module-build-remaining-scope]]. Схему робочої бази змінено без окремого погодження — [[waiting]].
 
 18.10, `552c434`: sprintf-js прибрано без зміни Word extractor; 806 основних і clean UI/CLI checks PASS.
