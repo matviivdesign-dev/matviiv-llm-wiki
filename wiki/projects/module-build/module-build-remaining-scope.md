@@ -181,11 +181,11 @@ tags: [module-build, parity, scope, handoff]
 - [x] `module/Pen3D#16` Right panel keeps a shown / hidden choice of its own in 3D files — PARTIAL → ✅ db68882
 - [x] `module/Pen3D#18` Edit / Preview on a 3D page: the viewport's grid, gizmo, bulbs, size frame hidden — PARTIAL → ✅ 56e1948
 - [ ] `module/Pen3D#19` Floor grid with dark lines in the light theme — PARTIAL
-- [ ] `module/Pen3D#77` Picker closing: Esc, click outside, the tool again — PARTIAL
-- [ ] `module/Pen3D#78` Picker notes: a file that can't be read says why — PARTIAL
-- [ ] `module/Pen3D#81` Placed layer named "File · Scene" — PARTIAL
-- [ ] `module/Pen3D#92` "Open 3D file" opens it on that scene — PARTIAL
-- [ ] `module/Pen3D#93` Section status: "Taking the picture…" and the last error — OPEN
+- [x] `module/Pen3D#77` Picker closing: Esc, click outside, the tool again — PARTIAL → ✅ 0b7a5bd
+- [x] `module/Pen3D#78` Picker notes: a file that can't be read says why — PARTIAL → ✅ 0b7a5bd
+- [x] `module/Pen3D#81` Placed layer named "File · Scene" — PARTIAL → ✅ 0b7a5bd
+- [x] `module/Pen3D#92` "Open 3D file" opens it on that scene — PARTIAL → ✅ 0b7a5bd
+- [x] `module/Pen3D#93` Section status: "Taking the picture…" and the last error — OPEN → ✅ 0b7a5bd
 - [ ] `module/Pen3D#96` Edit view bar: Scene's view inside, a turned layer followed, see-through on its board's colour — PARTIAL
 
 ### Пакет 28: дані старого модуля — 3
