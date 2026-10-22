@@ -148,16 +148,16 @@ tags: [module-build, parity, scope, handoff]
 - [ ] `module/Board#18` "Shapes and connectors" flyout (FigJam) — PARTIAL (keys: DECISION)
 - [ ] `module/Board#21` Image tool and its key — PARTIAL (key: DECISION)
 - [x] `module/Board#23` Export image: Excalidraw's dialog (PNG / SVG / clipboard, background, scale, selection) — PARTIAL → ✅ db68882
-- [ ] `module/Board#25` Sticky tool armed: a ghost follows, a click drops, Esc or another tool disarms — PARTIAL (S: DECISION)
-- [ ] `module/Board#26` Sticky lands open for typing; keys typed that instant go into it — PARTIAL
-- [ ] `module/Board#29` Sticky text: Inter 16 / 1.5, top left, 20 px in, room for the author — PARTIAL
+- [x] `module/Board#25` Sticky tool armed: a ghost follows, a click drops, Esc or another tool disarms — PARTIAL (S: DECISION) → ✅ c5e359c (кнопка на рейці; S лишилась «кладе одразу» — чекає рішення, [[waiting]])
+- [x] `module/Board#26` Sticky lands open for typing; keys typed that instant go into it — PARTIAL → ✅ c5e359c
+- [x] `module/Board#29` Sticky text: Inter 16 / 1.5, top left, 20 px in, room for the author — PARTIAL → ✅ c5e359c
 - [x] `module/Board#30` Cream sticky's text in the Note's brown #6B4E16 — OPEN → ✅ db68882
-- [ ] `module/Board#32` Author line and hint "Type anything, @mention anyone" — PARTIAL
-- [ ] `module/Board#33` FigJam's soft shadow under stickies — OPEN
-- [ ] `module/Board#34` After typing, the whole sticky is selected (was not verified) — PARTIAL
-- [ ] `module/Board#36` Selected sticky, FigJam style: outline + 4 corner squares scaling sticky and text — OPEN
-- [ ] `module/Board#37` Side "+" dot adds a same-size, same-colour sticky 40 px away, open for typing — OPEN
-- [ ] `module/Board#38` Drag from a side dot draws an elbow connector bound to the sticky — OPEN
+- [x] `module/Board#32` Author line and hint "Type anything, @mention anyone" — PARTIAL → ✅ c5e359c
+- [x] `module/Board#33` FigJam's soft shadow under stickies — OPEN → ✅ c5e359c (тінь під усім полотном: стікер над стікером не кидає тінь на нижній)
+- [x] `module/Board#34` After typing, the whole sticky is selected (was not verified) — PARTIAL → ✅ c5e359c
+- [x] `module/Board#36` Selected sticky, FigJam style: outline + 4 corner squares scaling sticky and text — OPEN → ✅ c5e359c
+- [x] `module/Board#37` Side "+" dot adds a same-size, same-colour sticky 40 px away, open for typing — OPEN → ✅ c5e359c
+- [x] `module/Board#38` Drag from a side dot draws an elbow connector bound to the sticky — OPEN → ✅ c5e359c
 - [x] `module/Board#43` Dot grid 16 px at 100 %, every other dot dropped under 12 px — PARTIAL → ✅ db68882
 - [x] `module/Board#44` Light theme board: dark ink — PARTIAL → ✅ db68882
 - [x] `module/Board#53` Board view kept per page and over a reload, for every reader — PARTIAL → ✅ db68882
