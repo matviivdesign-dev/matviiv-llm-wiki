@@ -1,0 +1,162 @@
+{
+  "created": "2026-10-22T03:42:09.049411",
+  "status": "reviewable_3d_reconstruction_not_pixel_identical_not_user_approved",
+  "method": "Native Blender 5.0.1 Cycles scene, Metal rendering, AgX, 256 maximum samples, adaptive threshold 0.007. No AI-generated replacement image, no full-frame projection, no image upscaling.",
+  "reference": "assets/composition-reference.png",
+  "shape_source": "raw/projects/pomalu/2026-10-22-bottle-shape-only-reference.png",
+  "label_source": "raw/projects/pomalu/2026-10-22-labels-700ml-source.html",
+  "source_policy": "Raw references and the prior v1 scene remain unchanged.",
+  "canonical_scene": "pomalu-diagonal.blend; use render_scene.py to reproduce it. Construction and sequential refinement scripts are preserved as development history.",
+  "geometry_check": {
+    "blender_version": "5.0.1",
+    "render_engine": "CYCLES",
+    "resolution": [
+      3840,
+      2160
+    ],
+    "objects": 104,
+    "geometry": {
+      "Bottle • continuous thick glass shell": {
+        "vertices": 9218,
+        "faces": 9408,
+        "boundary_edges": 0,
+        "non_manifold_edges": 0,
+        "signed_volume_local_m3": 0.00013021711901015418,
+        "connected_components": 1
+      },
+      "Liquid • one volume with horizontal free surface": {
+        "vertices": 11957,
+        "faces": 11891,
+        "boundary_edges": 0,
+        "non_manifold_edges": 0,
+        "signed_volume_local_m3": 0.0007244767709905188,
+        "connected_components": 1
+      },
+      "Cap • concentric screw closure": {
+        "vertices": 4610,
+        "faces": 4800,
+        "boundary_edges": 0,
+        "non_manifold_edges": 0,
+        "signed_volume_local_m3": 4.3306729569819895e-06,
+        "connected_components": 1
+      }
+    },
+    "packed_images": [
+      {
+        "name": "label-color.png.001",
+        "size": [
+          4700,
+          2000
+        ],
+        "packed": true
+      },
+      {
+        "name": "logo-relief.png",
+        "size": [
+          4700,
+          2000
+        ],
+        "packed": true
+      },
+      {
+        "name": "reference-floor-height.png",
+        "size": [
+          512,
+          512
+        ],
+        "packed": true
+      }
+    ],
+    "bottle_axis_world": [
+      0.7799899578094482,
+      0.6257920265197754,
+      7.549790126404332e-08
+    ],
+    "label_wrap_degrees": 360,
+    "cap_knurls": 80,
+    "product_radial_scale": [
+      1.065000057220459,
+      1.065000057220459,
+      1.0
+    ],
+    "logo_relief_m": 0.0004047,
+    "cap_knurl_pitch_degrees": 4.5,
+    "landmarks_in_reference_pixels": {
+      "heel_axis": [
+        446.99995958805084,
+        727.7077890634537
+      ],
+      "cap_axis": [
+        1253.76966547966,
+        94.94350349903107
+      ]
+    }
+  },
+  "visual_review": {
+    "files": [
+      "pomalu-diagonal-1920x1080.png",
+      "pomalu-diagonal-3840x2160.png"
+    ],
+    "reviewed": "Full frames and native-pixel crops of cap, label, heel, and shoulders.",
+    "axis": "Straight shared rigid axis. Radial scaling is uniform in both transverse directions. No per-part bending.",
+    "cap": "Concentric cylindrical closure with smooth stepped rings and 80 evenly spaced modeled knurls. No visible ring waviness or offset cap axis in inspected crops.",
+    "label": "Full wrap, clear English copy, intact Geist 700 wordmark; small copy is flat, only the logo has approximately 0.405 mm relief. Seam is behind the product.",
+    "limitations": "Typography and print orientation are adapted from source. Highlights are broader/simpler than the reference; heel refractions and warm light pools differ. Paper and floor microtexture remain an approximation. This does not satisfy literal pixel-for-pixel 1:1."
+  },
+  "label_adaptation": {
+    "source": "raw/projects/pomalu/2026-10-22-labels-700ml-source.html",
+    "canvas": [
+      940,
+      400
+    ],
+    "font": "Geist",
+    "logo": {
+      "size": 98,
+      "weight": 700,
+      "left": 286,
+      "top": 154,
+      "kerning": "one intact font-shaped run",
+      "whole_word_rotation_degrees": 9
+    },
+    "adaptation": "940x400 working canvas; front copy x=315..635; intact Geist wordmark rotated 9 degrees; original 940x480 raw unchanged.",
+    "top_bottom_inset_layout_px": 24,
+    "background_srgb": "#C72D23",
+    "copy_font_sizes": {
+      "top": 14,
+      "bottom": 15
+    }
+  },
+  "floor_texture": "512x512 mirrored high-pass tile extracted from reference-clean.png rectangle (140,260,396,516); repeat texture used for floor color and bump, not a background photo. make_floor_texture.py documents derivation.",
+  "physics_limitations": [
+    "Dimensions and liquid volume are visualization estimates, not measured CAD or a certified 700 ml volume.",
+    "MNEE shadow caustics disabled after Blender Metal compiler crash; warm linked accent lights approximate projected light pools.",
+    "Static liquid mesh with a horizontal free surface, not a fluid simulation."
+  ],
+  "outputs": [
+    {
+      "file": "pomalu-diagonal.blend",
+      "bytes": 20567456,
+      "sha256": "b518a02532c0827c7b2f38edc3dfa739758ece70ddbd23e7d2f7210fe7d4820f"
+    },
+    {
+      "file": "pomalu-diagonal-1920x1080.png",
+      "bytes": 2624543,
+      "sha256": "fd1fc7495093a0ffbe8cbba43c611116d23be21abd4a7b6fb447adf827b86fc3",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "native_render": true
+    },
+    {
+      "file": "pomalu-diagonal-3840x2160.png",
+      "bytes": 9286750,
+      "sha256": "82ec37ed9d1176b021e4ec0cd35b41da69e2be868d823ee33ac40d9058ac3b7a",
+      "resolution": [
+        3840,
+        2160
+      ],
+      "native_render": true
+    }
+  ]
+}

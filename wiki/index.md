@@ -2,7 +2,7 @@
 type: hub
 title: "Index"
 created: 2026-07-26
-updated: 2026-10-22
+updated: 2026-10-23
 sources: []
 tags: []
 ---
@@ -20,6 +20,8 @@ tags: []
 ## Answers
 
 Збережені відповіді: огляди, порівняння, синтез. Нова відповідь — нова сторінка з датою.
+
+- [[2026-10-23-pomalu-3d-ai-experiments]] — досліди Blender → AI: пляшка й банка, результати, дефекти, межі QA та артефакти
 
 - [[2026-10-14-module-build-product-evaluation]] — оцінка продукту module.build: feature completeness, UX, performance, collab, licensing, blockers, roadmap
 - [[2026-10-15-codex-work-review]] — що зробив Codex у module.build-next (26 комітів, lint/CI), що це змінює для продукту, ризики

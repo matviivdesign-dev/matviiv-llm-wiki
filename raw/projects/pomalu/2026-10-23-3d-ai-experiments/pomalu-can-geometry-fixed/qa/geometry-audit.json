@@ -1,0 +1,30 @@
+{
+  "method": "native Blender mesh + cylindrical UV texture; no generative retouch",
+  "straight_body_radius_m": 0.0297,
+  "label_radius_m": 0.029765,
+  "label_radius_spread_m": 3.4490952420529464e-09,
+  "label_edge_planes_m": [
+    0.01600000075995922,
+    0.125
+  ],
+  "label_edge_normal": [
+    0,
+    0,
+    1
+  ],
+  "lid_body_base_axis": [
+    0,
+    0,
+    1
+  ],
+  "complete_assembly_root": "CAN ROOT \u2022 move or rotate complete can",
+  "label_parent": "CAN ROOT \u2022 move or rotate complete can",
+  "dimensions_note": "Generic visual can mockup, not supplier-certified internal volume",
+  "artwork": "Exact font-rendered UV texture; physical logo-only displacement plus fine bump",
+  "paper_thickness_m": 6e-05,
+  "gap_between_paper_inner_surface_and_body_m": 5e-06,
+  "actual_logo_displacement_m": 9e-05,
+  "logo_only_relief": "physical displacement driven by exact logo mask; small type has no relief",
+  "render_method": "native Cycles 1080x1350; diagonal 256 samples, close 128; no image-generator retouch",
+  "user_approved": false
+}

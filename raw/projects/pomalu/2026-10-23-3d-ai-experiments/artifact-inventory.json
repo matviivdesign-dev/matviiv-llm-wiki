@@ -1,0 +1,3031 @@
+{
+  "captured_on": "2026-10-23",
+  "scope": "Local artifact snapshot; files verified, no new visual QA or render during wiki ingest",
+  "files": [
+    {
+      "path": "output/blender/pomalu-diagonal-v1/assets/bottle-silhouette-reference.png",
+      "bytes": 1260047,
+      "sha256": "fbc819bfadff0e3d48bb1f9804e3505d9d9f69ebedba71a34b3e3da715d901b3",
+      "pixels": [
+        898,
+        1392
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-diagonal-v1/assets/composition-reference.png",
+      "bytes": 1683059,
+      "sha256": "47adaf58dfb69e6f6fb76276c9fbc7f2e077e6d528b125942108f47807c50af5",
+      "pixels": [
+        1596,
+        940
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-diagonal-v1/assets/label-color.png",
+      "bytes": 84719,
+      "sha256": "c8d26b824cd952b0318ab2725126d89fdf83ac9c7984808bf524c4fb10212962",
+      "pixels": [
+        4700,
+        2400
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-diagonal-v1/assets/label-layout.json",
+      "bytes": 469,
+      "sha256": "320f97a3bd8ab469bad8f58678ac964347b3f16de858574e67f19f4a199aa3dd"
+    },
+    {
+      "path": "output/blender/pomalu-diagonal-v1/assets/logo-relief.png",
+      "bytes": 48696,
+      "sha256": "1a905d39d975f14c452c68fef9645c49b983b2b870d4367ae29bb521c3d02aba",
+      "pixels": [
+        4700,
+        2400
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-diagonal-v1/assets/small-print-mask.png",
+      "bytes": 21877,
+      "sha256": "6fd984bba46e5be8c021385abf8522b417c728af974bb68f0f5ac1f081e38908",
+      "pixels": [
+        4700,
+        2400
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-diagonal-v1/build_scene.py",
+      "bytes": 15301,
+      "sha256": "55b94df53cb6ee2720c4c9cbff296eeff067785e334b97522a1099d2951495cb"
+    },
+    {
+      "path": "output/blender/pomalu-diagonal-v1/final_settings.py",
+      "bytes": 4505,
+      "sha256": "0bdd96720387d77cc2df98f773ff0aae1545cd18c6eb3d7310e71113b3ce38aa"
+    },
+    {
+      "path": "output/blender/pomalu-diagonal-v1/inspect_scene.py",
+      "bytes": 1388,
+      "sha256": "adfcd9b6b7a041a9b00c3ce305be20c4e94f158de5f3fc52ae5f51f29b02924a"
+    },
+    {
+      "path": "output/blender/pomalu-diagonal-v1/make_label.py",
+      "bytes": 2139,
+      "sha256": "df535e1b5b708bb81670afc33cd5e4a684c806b480230acfa1f8f2a030de39f5"
+    },
+    {
+      "path": "output/blender/pomalu-diagonal-v1/manifest.json",
+      "bytes": 2930,
+      "sha256": "238895cb3fae93696ebbf1375973a9ee9841154b67406348b8e890a9c14815fe"
+    },
+    {
+      "path": "output/blender/pomalu-diagonal-v1/package_scene.py",
+      "bytes": 665,
+      "sha256": "44a723e65a3a32b93c73216e9b65e809816dc8164668e2324ee628691972f037"
+    },
+    {
+      "path": "output/blender/pomalu-diagonal-v1/pomalu-diagonal-1920x1080.png",
+      "bytes": 2296701,
+      "sha256": "857b91cd84730f3895b5270adeeaa9245920d4c6582e118d2cfcef9f0f966dfe",
+      "pixels": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-diagonal-v1/pomalu-diagonal-3840x2160.png",
+      "bytes": 9750353,
+      "sha256": "8c0e0b1181e993b1bfa90701adacc55650315d3b10bdfdba101a0e73c6549f8c",
+      "pixels": [
+        3840,
+        2160
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-diagonal-v1/pomalu-diagonal.blend",
+      "bytes": 21692130,
+      "sha256": "ed880584396e5b31696e8372dd06f362a0a9cc0b951e252394cd6f3ee0d19960"
+    },
+    {
+      "path": "output/blender/pomalu-diagonal-v1/previews/draft-01.png",
+      "bytes": 497669,
+      "sha256": "4a9001c355f925b95df14b6b99f8280c13e79b0a7c40dd69a6d273584176e42d",
+      "pixels": [
+        960,
+        540
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-diagonal-v1/previews/draft-02.png",
+      "bytes": 523261,
+      "sha256": "053943b595a78f679075bbc9ebfccd4160d3d074de77d3a2323eb9afd75291a3",
+      "pixels": [
+        960,
+        540
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-diagonal-v1/previews/draft-03.png",
+      "bytes": 517144,
+      "sha256": "8facdf8bf81a8f282ff7459f1887c57949bed74155b03ed65da8c6e8214e90df",
+      "pixels": [
+        960,
+        540
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-diagonal-v1/previews/draft-04.png",
+      "bytes": 609844,
+      "sha256": "dd6911860512654055a8adf9df6a7352c11641950905fdc14350101cd0dd898e",
+      "pixels": [
+        960,
+        540
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-diagonal-v1/previews/draft-05.png",
+      "bytes": 573964,
+      "sha256": "b793f1e3121300e55c86d4308c91237148a2417a7fc72a59ca92c5addfcfd771",
+      "pixels": [
+        960,
+        540
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-diagonal-v1/previews/draft-06.png",
+      "bytes": 566346,
+      "sha256": "bde237a80eac6847da0ccc263137606d10747ea080954d27d6b424610a58b197",
+      "pixels": [
+        960,
+        540
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-diagonal-v1/previews/draft-07.png",
+      "bytes": 560939,
+      "sha256": "f10971ea7df1543274a823005c0783947e2fb05291e91c5feab8c349409189e8",
+      "pixels": [
+        960,
+        540
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-diagonal-v1/previews/label-layout.png",
+      "bytes": 19697,
+      "sha256": "4f535497d3ef1ce0e54c27ed386cc3c509922b9385add7fa24dfe9e0581f1b44",
+      "pixels": [
+        940,
+        480
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-diagonal-v1/previews/qa-4k-cap.png",
+      "bytes": 177013,
+      "sha256": "88fdf40e2705d511d95a09a9700e8f96fd7dd613c33f57442035bd160baade75",
+      "pixels": [
+        420,
+        380
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-diagonal-v1/previews/qa-4k-heel.png",
+      "bytes": 474368,
+      "sha256": "a98b17ec21e7b1a93c011f3ffbf0d0856698c09e9c294f417e865ef9e590f6bb",
+      "pixels": [
+        700,
+        670
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-diagonal-v1/previews/qa-4k-label.png",
+      "bytes": 1439341,
+      "sha256": "7ef9a0e655c6337917ea683e9737281424a7d6d36c6bb60be5158c1fb686ade2",
+      "pixels": [
+        1300,
+        1210
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-diagonal-v1/previews/qa-4k-shoulder.png",
+      "bytes": 657953,
+      "sha256": "45f0dd78676a21618881d5241a0c5216eb22362d63e7f7a7c2aafa0c23d5d72a",
+      "pixels": [
+        920,
+        780
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-diagonal-v1/refine_scene.py",
+      "bytes": 1668,
+      "sha256": "2a0f8ce962e482b020e0b2cceb282c3b2e5e53643494151cc19f55fff232763f"
+    },
+    {
+      "path": "output/blender/pomalu-diagonal-v1/refine_scene_03.py",
+      "bytes": 2178,
+      "sha256": "8d91a74655c1fd982850dd91f615160fd5e3b4a9d839f88f897227d27b99a589"
+    },
+    {
+      "path": "output/blender/pomalu-diagonal-v1/refine_scene_04.py",
+      "bytes": 1682,
+      "sha256": "19f863cece3db43f8566973d60468743c349dcc0e5156c44e24cdd9c3ec5cf7d"
+    },
+    {
+      "path": "output/blender/pomalu-diagonal-v1/refine_scene_05.py",
+      "bytes": 1498,
+      "sha256": "aed785f30127165e2b45d5dbdd7d7909f49630b577861cc965b127956554ba16"
+    },
+    {
+      "path": "output/blender/pomalu-diagonal-v1/refine_scene_06.py",
+      "bytes": 1277,
+      "sha256": "80e5394881d7da7419204de7d3239b5de5e51a150aa731026969a6c57283e516"
+    },
+    {
+      "path": "output/blender/pomalu-diagonal-v1/refine_scene_07.py",
+      "bytes": 927,
+      "sha256": "70b64e9be4dbcd436d758647928508dd8f8b6e37285ccaefac1157c7e226e62f"
+    },
+    {
+      "path": "output/blender/pomalu-diagonal-v1/render_scene.py",
+      "bytes": 1003,
+      "sha256": "ea91a16a4510899e975e0d1a4ca86877ebd279a8e51d370653a1437cbc7a5822"
+    },
+    {
+      "path": "output/blender/pomalu-diagonal-v1/scene-inspection.json",
+      "bytes": 1211,
+      "sha256": "b740e990e40c78b1e1ab4c58decc0d9a1575b7f789377ea81c866a8c3709bbd4"
+    },
+    {
+      "path": "output/blender/pomalu-diagonal-v2/assets/bottle-silhouette-reference.png",
+      "bytes": 1260047,
+      "sha256": "fbc819bfadff0e3d48bb1f9804e3505d9d9f69ebedba71a34b3e3da715d901b3",
+      "pixels": [
+        898,
+        1392
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-diagonal-v2/assets/composition-reference.png",
+      "bytes": 1683059,
+      "sha256": "47adaf58dfb69e6f6fb76276c9fbc7f2e077e6d528b125942108f47807c50af5",
+      "pixels": [
+        1596,
+        940
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-diagonal-v2/assets/label-color.png",
+      "bytes": 132205,
+      "sha256": "51202944020e07b684dc874445aaddc8ee04af8a605532e12a1ff987427b76d0",
+      "pixels": [
+        4700,
+        2000
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-diagonal-v2/assets/label-layout.json",
+      "bytes": 562,
+      "sha256": "bbdd5bc8d023a3e56c7338ad04c8f0aabe2ed0aef1b5c426cea1ff8d4773ad82"
+    },
+    {
+      "path": "output/blender/pomalu-diagonal-v2/assets/logo-relief.png",
+      "bytes": 80275,
+      "sha256": "2d4a6dcfa7d76971d6e3dffe2117bad5b87d415f5ac35760cd3fea04716ec064",
+      "pixels": [
+        4700,
+        2000
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-diagonal-v2/assets/reference-clean.png",
+      "bytes": 1669807,
+      "sha256": "eb731af5efad43e160ef4638058479375d1a6563d0adc31efef231ac81fb8d4d",
+      "pixels": [
+        1596,
+        898
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-diagonal-v2/assets/reference-floor-height.png",
+      "bytes": 204104,
+      "sha256": "49da1a45a26c085411f8d4eb522d83b884c474fe46e1394de1e3ea8fd436beca",
+      "pixels": [
+        512,
+        512
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-diagonal-v2/assets/small-print-mask.png",
+      "bytes": 24754,
+      "sha256": "3e2963caf45696a5ffd070fac25d083798fa9027a5dd211f8cd9f6a5c810581f",
+      "pixels": [
+        4700,
+        2000
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-diagonal-v2/build_scene.py",
+      "bytes": 15220,
+      "sha256": "23d2cdc06d92fa7cdab9428664341323c64faf3f4c5435ee372654275eb83871"
+    },
+    {
+      "path": "output/blender/pomalu-diagonal-v2/camera-fit.json",
+      "bytes": 316,
+      "sha256": "ac929a5df0c84d0b5f48544130eaf8c496ce07d0ec6f838e9e8ab41c78e7a92d"
+    },
+    {
+      "path": "output/blender/pomalu-diagonal-v2/compare.py",
+      "bytes": 748,
+      "sha256": "41609da8000f4476a2ef474edd875a7a3be779e5c8f1b6d5dbe454ca864fc7ec"
+    },
+    {
+      "path": "output/blender/pomalu-diagonal-v2/finalize_lighting.py",
+      "bytes": 1687,
+      "sha256": "4dd3d8e8b3b0783c7edc6dc485b1f6926821146a7ace3802809f8ba0bf459f5e"
+    },
+    {
+      "path": "output/blender/pomalu-diagonal-v2/inspect_scene.py",
+      "bytes": 2290,
+      "sha256": "f82486dcbc96f4ff525261e018a0bfe509aa515360ee276baf138765e80aae96"
+    },
+    {
+      "path": "output/blender/pomalu-diagonal-v2/iterate.py",
+      "bytes": 1459,
+      "sha256": "4cdffccb04fa349fcfafa61659f8eb660d6c6454731b6310da7f87a5ad6aa8ea"
+    },
+    {
+      "path": "output/blender/pomalu-diagonal-v2/make_floor_texture.py",
+      "bytes": 738,
+      "sha256": "c89019ef57d88390a112e3a707760d31bf78d3fda55265dcf5b685304c4a8130"
+    },
+    {
+      "path": "output/blender/pomalu-diagonal-v2/make_label.py",
+      "bytes": 2285,
+      "sha256": "a487f1d9ca2069cacfc63f2e59861c5a209abdf084bf511fde2a576af04ff517"
+    },
+    {
+      "path": "output/blender/pomalu-diagonal-v2/manifest.json",
+      "bytes": 5620,
+      "sha256": "107aa4d54d55833c8676c4a51fe1b6e570879d56d9f6ca2abf4a5d5a378ad362"
+    },
+    {
+      "path": "output/blender/pomalu-diagonal-v2/package_scene.py",
+      "bytes": 1019,
+      "sha256": "e4800a4630b50499b11a429b5a44134ff4e6a4c93993e9a6e3b542bd3e16ea2c"
+    },
+    {
+      "path": "output/blender/pomalu-diagonal-v2/pomalu-diagonal-1920x1080.png",
+      "bytes": 2624543,
+      "sha256": "fd1fc7495093a0ffbe8cbba43c611116d23be21abd4a7b6fb447adf827b86fc3",
+      "pixels": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-diagonal-v2/pomalu-diagonal-3840x2160.png",
+      "bytes": 9286750,
+      "sha256": "82ec37ed9d1176b021e4ec0cd35b41da69e2be868d823ee33ac40d9058ac3b7a",
+      "pixels": [
+        3840,
+        2160
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-diagonal-v2/pomalu-diagonal.blend",
+      "bytes": 20567456,
+      "sha256": "b518a02532c0827c7b2f38edc3dfa739758ece70ddbd23e7d2f7210fe7d4820f"
+    },
+    {
+      "path": "output/blender/pomalu-diagonal-v2/previews/1920-cap-100pct.png",
+      "bytes": 73381,
+      "sha256": "d998db3944adcabb6bbf1d768fb0e5378da8e3c540d51d29f92974928d4e89cc",
+      "pixels": [
+        269,
+        222
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-diagonal-v2/previews/1920-heel-100pct.png",
+      "bytes": 178972,
+      "sha256": "1cef7dde4b7e09eb2cc30e490cc28d8e229ee1bd366264a20ed3f8b634570532",
+      "pixels": [
+        365,
+        357
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-diagonal-v2/previews/1920-label-100pct.png",
+      "bytes": 321239,
+      "sha256": "9ca097cb7cfa4b2311ec8b9fd69f4eead0048a2d92c19d1bb3457a388e0c68df",
+      "pixels": [
+        614,
+        475
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-diagonal-v2/previews/1920-overview.jpg",
+      "bytes": 197259,
+      "sha256": "c64e6989eeb06bfed2ed7470c901eb0c7a0efcfd9a15450836ce6a8677f7f511",
+      "pixels": [
+        1280,
+        720
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-diagonal-v2/previews/1920-shoulder-100pct.png",
+      "bytes": 202385,
+      "sha256": "c7da78f2e1d1726c880304b946d985cd16d390c3aedb6af6257500aa81f7e08c",
+      "pixels": [
+        518,
+        335
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-diagonal-v2/previews/3840-cap-100pct.png",
+      "bytes": 246237,
+      "sha256": "be61af323c66a86f1608674ba0cbcfc97183fb90d0630f3cd10829f47b675067",
+      "pixels": [
+        538,
+        443
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-diagonal-v2/previews/3840-heel-100pct.png",
+      "bytes": 614397,
+      "sha256": "496f12d521680899d5ad06d06a85224b874302ff56569883bc6f44429d782602",
+      "pixels": [
+        730,
+        713
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-diagonal-v2/previews/3840-label-100pct.png",
+      "bytes": 1182381,
+      "sha256": "c6332606eb1b5791deaefa810711d4494e4bbd757679bb5b4f57604be6c68111",
+      "pixels": [
+        1229,
+        950
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-diagonal-v2/previews/3840-overview.jpg",
+      "bytes": 203942,
+      "sha256": "1d9e97d32a1e72d26ef3e5fbd70f59093036c8426fcc2765aaaefb96680cb753",
+      "pixels": [
+        1280,
+        720
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-diagonal-v2/previews/3840-shoulder-100pct.png",
+      "bytes": 698052,
+      "sha256": "aac93dda4fff026276fc46b3ed01fac03f76480b06a5a3b45a0caeec9f0c83c0",
+      "pixels": [
+        1037,
+        669
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-diagonal-v2/previews/base-grid.png",
+      "bytes": 206630,
+      "sha256": "d3b8f005a47df2e397d27d8983c128ee504783fde8bd762ebab6773f7372018e",
+      "pixels": [
+        410,
+        380
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-diagonal-v2/previews/label-layout.png",
+      "bytes": 32863,
+      "sha256": "f7d77dda2c0feb5cb7a1ed6f54c8b4d52672404d52c9f366b4ef4cd8108da672",
+      "pixels": [
+        940,
+        400
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-diagonal-v2/previews/pomalu-diagonal-1920x1080-comparison.jpg",
+      "bytes": 316794,
+      "sha256": "0ef88a6de01eb119fadaa609d4fbb42e039b706800d20e32a4b282002eb7cced",
+      "pixels": [
+        2128,
+        628
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-diagonal-v2/previews/pomalu-diagonal-1920x1080-overlay.png",
+      "bytes": 826811,
+      "sha256": "31ee23b6e50daec79bf9a0681d6d57b7fa2a50e6119cab1e63502d04fe785bf1",
+      "pixels": [
+        1064,
+        598
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-diagonal-v2/previews/pomalu-diagonal-3840x2160-comparison.jpg",
+      "bytes": 320256,
+      "sha256": "3cc22a16e6d955b87ddca5d2053d7464aaf7ad23de6b9805db76cdd3d84a3f98",
+      "pixels": [
+        2128,
+        628
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-diagonal-v2/previews/pomalu-diagonal-3840x2160-overlay.png",
+      "bytes": 840023,
+      "sha256": "67bda499316dde64183c085e3cb668c7d9b5867f95d7b22183a36de55ce2d98e",
+      "pixels": [
+        1064,
+        598
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-diagonal-v2/previews/reference-floor-patch.png",
+      "bytes": 90218,
+      "sha256": "8ad3bf96aa2364868dc326556e4e3db8547108b3262b3567074e337cf58074f3",
+      "pixels": [
+        256,
+        256
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-diagonal-v2/previews/reference-upright.png",
+      "bytes": 1782432,
+      "sha256": "017247f5f25944d9b2152990bdd345fa593dc79c9121979dfda7b24172e089b2",
+      "pixels": [
+        1696,
+        1810
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-diagonal-v2/previews/upright-render.png",
+      "bytes": 505736,
+      "sha256": "89548bd84f83af368fb2eb19de0129f3717bc858003189f9ffe9ca35885e1474",
+      "pixels": [
+        500,
+        1270
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-diagonal-v2/previews/upright-target.png",
+      "bytes": 714816,
+      "sha256": "e84affdc34798b9350084a952b12b8ed025ab01359c7a13902464e157b5d2d1b",
+      "pixels": [
+        500,
+        1270
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-diagonal-v2/previews/upright05-new.png",
+      "bytes": 725581,
+      "sha256": "69e653ad1fb16eba88573f2df3dd24fd43b43556f895bd43dc804f69f8c8d266",
+      "pixels": [
+        500,
+        1270
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-diagonal-v2/previews/upright05-ref.png",
+      "bytes": 714816,
+      "sha256": "e84affdc34798b9350084a952b12b8ed025ab01359c7a13902464e157b5d2d1b",
+      "pixels": [
+        500,
+        1270
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-diagonal-v2/previews/v2-02-comparison.jpg",
+      "bytes": 277833,
+      "sha256": "5ab70953058da616a9ddd1b59fa97b4daba84d0fc8636efd7e765309b484aa67",
+      "pixels": [
+        2128,
+        628
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-diagonal-v2/previews/v2-02-overlay.png",
+      "bytes": 745743,
+      "sha256": "b0f41600a2cd8b36a88f67c0fe5f6608a7d735d57aa674cc29b98b307fa968f9",
+      "pixels": [
+        1064,
+        598
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-diagonal-v2/previews/v2-02.png",
+      "bytes": 686001,
+      "sha256": "a0950879829648ebb3981ab87cadf86603c444a7917bf9a67fe0deb39cbfc714",
+      "pixels": [
+        1064,
+        598
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-diagonal-v2/previews/v2-03-comparison.jpg",
+      "bytes": 253698,
+      "sha256": "33437ba37b2acebcff16a683abcefb0fa94d44ef98286002ba23c535fcf3fd4b",
+      "pixels": [
+        2128,
+        628
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-diagonal-v2/previews/v2-03-overlay.png",
+      "bytes": 722864,
+      "sha256": "ac7ff584b22693094a718d9254e4d654bb42399e065149b373e95c5bc2115aed",
+      "pixels": [
+        1064,
+        598
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-diagonal-v2/previews/v2-03.png",
+      "bytes": 602194,
+      "sha256": "2042384f50611c254560d27df464fab294929127f3065433a55503e0aff1b098",
+      "pixels": [
+        1064,
+        598
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-diagonal-v2/previews/v2-04-comparison.jpg",
+      "bytes": 277117,
+      "sha256": "0aa1ac110c65bea44dcb682be5923d2913e161a3cc5b3e6571cd724fc9c706bc",
+      "pixels": [
+        2128,
+        628
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-diagonal-v2/previews/v2-04-overlay.png",
+      "bytes": 764061,
+      "sha256": "2768562793b437be1f35e9562604d7bacc72a317a027ca4d50892071a62448b9",
+      "pixels": [
+        1064,
+        598
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-diagonal-v2/previews/v2-04.png",
+      "bytes": 753850,
+      "sha256": "435e98124a64b4175fb90cd971f164fcb2344d5d04c98b29955d5340b52a4546",
+      "pixels": [
+        1064,
+        598
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-diagonal-v2/previews/v2-05-comparison.jpg",
+      "bytes": 329990,
+      "sha256": "e1855bf91c99bc53c4dd7c308da7d957b6bf8b448c632bde9bfb3314cc8621b4",
+      "pixels": [
+        2128,
+        628
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-diagonal-v2/previews/v2-05-overlay.png",
+      "bytes": 867277,
+      "sha256": "72e7ee4f756fabdc257552849d844be1fcc46875e7d3f095e1b90fcac3faf620",
+      "pixels": [
+        1064,
+        598
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-diagonal-v2/previews/v2-05.png",
+      "bytes": 979083,
+      "sha256": "51b073573262bd5a76f736817b5dd2d6c48307817843cf527f959da92722725f",
+      "pixels": [
+        1064,
+        598
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-diagonal-v2/previews/v2-06.png",
+      "bytes": 893342,
+      "sha256": "e77ca8e267233e4c9f3e7b74fe84072f43ec2e484dc59c8b0d6cd1c2b172afe9",
+      "pixels": [
+        1064,
+        598
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-diagonal-v2/previews/v2-07.png",
+      "bytes": 841034,
+      "sha256": "719e8fca6e1b977882caee6a8230faa254162323f8d58590c6f0fe8e765de9f0",
+      "pixels": [
+        1064,
+        598
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-diagonal-v2/previews/v2-09.png",
+      "bytes": 873374,
+      "sha256": "ec9f22526a4c2f846ff560411345f68e17101489bfe474adb427e1e11a75f7ad",
+      "pixels": [
+        1064,
+        598
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-diagonal-v2/qa_crops.py",
+      "bytes": 559,
+      "sha256": "feca0153a1152eec84d7698cef54c9be6c7fe7792ac688a2484b8db02a3ad261"
+    },
+    {
+      "path": "output/blender/pomalu-diagonal-v2/refine_03.py",
+      "bytes": 3489,
+      "sha256": "6823d76bfa805cdd54a9c72ff2ed1514d2e7466b344d0c4d580df4e54b5291e6"
+    },
+    {
+      "path": "output/blender/pomalu-diagonal-v2/refine_04.py",
+      "bytes": 3588,
+      "sha256": "8b0ef5ff8fe66a5a4d792097f984a6869efe6d95facab8058af5ff648281fa6d"
+    },
+    {
+      "path": "output/blender/pomalu-diagonal-v2/refine_05.py",
+      "bytes": 3782,
+      "sha256": "791d8c090465a834533df701f0c1df18fc3e00432ea49f5a7018a9b879161edb"
+    },
+    {
+      "path": "output/blender/pomalu-diagonal-v2/refine_06.py",
+      "bytes": 2640,
+      "sha256": "2620afc7895a148f66aff4f76f5b5fbe1df6086f81dc130b97d55b9553e1212f"
+    },
+    {
+      "path": "output/blender/pomalu-diagonal-v2/refine_07.py",
+      "bytes": 1350,
+      "sha256": "34525d5202afc618f28db1ab8069873e9bba367384895751459d5b3e5ea5cfea"
+    },
+    {
+      "path": "output/blender/pomalu-diagonal-v2/refine_08.py",
+      "bytes": 2321,
+      "sha256": "a33e3f0101cdc88a56d241bcb72b595c0e6b9c454906b516f17e8615d1945691"
+    },
+    {
+      "path": "output/blender/pomalu-diagonal-v2/refine_09.py",
+      "bytes": 3199,
+      "sha256": "c45dcb39ac3bfe4f9522b50181a4f33297f0319996e261525fa0df765c3cdbc3"
+    },
+    {
+      "path": "output/blender/pomalu-diagonal-v2/render_scene.py",
+      "bytes": 1003,
+      "sha256": "397ac177e7927359e3ed2351e9048056172df56d71628d7f282f014fdec4941d"
+    },
+    {
+      "path": "output/blender/pomalu-diagonal-v2/scene-inspection.json",
+      "bytes": 1785,
+      "sha256": "d7e736f6e247fb7b32c6dcb7334df1cf08981989bae132ad43ea30ca6a007dc4"
+    },
+    {
+      "path": "output/blender/pomalu-diagonal-v2/studio_v2.py",
+      "bytes": 11455,
+      "sha256": "2d495c3acc66f8ab6bd31cea02d8ea91fd28c324f80f621aacef5d9cc8ce9e31"
+    },
+    {
+      "path": "output/blender/pomalu-diagonal-v2/write_manifest.py",
+      "bytes": 2982,
+      "sha256": "25e3133d6c007152527b8c47864077e1c494cbb33e158d992df5ed183216e8ed"
+    },
+    {
+      "path": "output/blender/pomalu-five-views/4k/01-upright-hero.png",
+      "bytes": 8530142,
+      "sha256": "e1b2fbc35a2afc2faa5f4ecdcf3f53d15e6161c4f975e312e6301416fcb57a38",
+      "pixels": [
+        3840,
+        2160
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-five-views/4k/02-overhead.png",
+      "bytes": 9059804,
+      "sha256": "ad1ee7e36174cd3819cf1f888be0358502d9bbe00407e9ac68edacfdf43a5efe",
+      "pixels": [
+        3840,
+        2160
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-five-views/4k/03-from-heel.png",
+      "bytes": 9265032,
+      "sha256": "13adbd911e322effebf77a4d70039ce516ad53f2d6f02c15b170ebbedef909bb",
+      "pixels": [
+        3840,
+        2160
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-five-views/4k/04-from-cap.png",
+      "bytes": 9306338,
+      "sha256": "fd956e47158555d15dc5875806300884f373f71a347412d70736eaccc1a1807d",
+      "pixels": [
+        3840,
+        2160
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-five-views/4k/05-label-macro.png",
+      "bytes": 8844480,
+      "sha256": "433b56e58fbbaaae4eee87aae3a9c7b64062640f1e92c51adf82c2945cab2484",
+      "pixels": [
+        3840,
+        2160
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-five-views/audit_scenes.py",
+      "bytes": 2326,
+      "sha256": "37b10114aace4c6122b888e8e7343fa89220613be5cfa85d5c93f91b6cba5903"
+    },
+    {
+      "path": "output/blender/pomalu-five-views/contact-sheet.jpg",
+      "bytes": 279629,
+      "sha256": "d6d345cb6ca15554d1d2d7ce4e76ed8b8da927195f1997c3ac0ad964ab646949",
+      "pixels": [
+        1280,
+        1206
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-five-views/create_views.py",
+      "bytes": 6062,
+      "sha256": "69998c944baed79bdcb3c64e81512d34713b795230c7288a95a855250410d512"
+    },
+    {
+      "path": "output/blender/pomalu-five-views/fix_sweep.py",
+      "bytes": 607,
+      "sha256": "45bd71bdbcdb0fa2f3a5da92b1141162cd96ef352d07b262d1b71bd30d8ee55d"
+    },
+    {
+      "path": "output/blender/pomalu-five-views/fullhd/01-upright-hero.png",
+      "bytes": 2180879,
+      "sha256": "7a5df0ae3cde7998b56c02d5d21dba3149f99aa8e8a89dfdb589da55d74e411c",
+      "pixels": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-five-views/fullhd/02-overhead.png",
+      "bytes": 2558805,
+      "sha256": "2bc9c79ec8cdf5b55df402e1aa105e8ee99079611340485b7aa052764f3ec49a",
+      "pixels": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-five-views/fullhd/03-from-heel.png",
+      "bytes": 2617562,
+      "sha256": "c219116881cf6d7363ab1f53d4eb29f965ab816cd47de49cf05fee87f7e75b68",
+      "pixels": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-five-views/fullhd/04-from-cap.png",
+      "bytes": 2612257,
+      "sha256": "578063842726aa2609ce73adc894726fe416458a1d7c79842bf29785ada87491",
+      "pixels": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-five-views/fullhd/05-label-macro.png",
+      "bytes": 2469286,
+      "sha256": "a3a4eb6ec0e865beff4b5af04717f3f25a6c73d58138a3b3e09621e1785b9ecb",
+      "pixels": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-five-views/gallery.py",
+      "bytes": 2506,
+      "sha256": "e06dbbfe314b0cda266da5c5c16431f443f55168641d1d9b21678442139f3b4f"
+    },
+    {
+      "path": "output/blender/pomalu-five-views/geometry-audit.json",
+      "bytes": 6379,
+      "sha256": "d3255086c24471f776c7237a95cd8c7d7325868d8dc12912268372a0de8652c1"
+    },
+    {
+      "path": "output/blender/pomalu-five-views/index.html",
+      "bytes": 2949,
+      "sha256": "08228667ed81447106bc76684fc39a104e6b0682810bb9ed1279c39f07af3212"
+    },
+    {
+      "path": "output/blender/pomalu-five-views/manifest.json",
+      "bytes": 9154,
+      "sha256": "58dd9d042cb06c2034b305dd90ca4eedba193c4e82909c5340c1cb306868b911"
+    },
+    {
+      "path": "output/blender/pomalu-five-views/package.py",
+      "bytes": 2563,
+      "sha256": "cbf8231b93ec9e64a4a31f5f145d7d2d2da17d24cbf1e25b1cba5081ebff9872"
+    },
+    {
+      "path": "output/blender/pomalu-five-views/polish_views.py",
+      "bytes": 2584,
+      "sha256": "3067a8823cb6858a7ecd287d32b067401895737a32a511c7973bcc14186b82ba"
+    },
+    {
+      "path": "output/blender/pomalu-five-views/pomalu-five-views-4k.zip",
+      "bytes": 45009027,
+      "sha256": "3f90b0aa893fc06f08c4c16b50f1a043ea52d15fb038bc2705a26b038b24f89a"
+    },
+    {
+      "path": "output/blender/pomalu-five-views/pomalu-five-views-blender.zip",
+      "bytes": 93920163,
+      "sha256": "d714bafb2075c167f2f635e224f6a2f28dd836c90dc731443e2968c4de839c94"
+    },
+    {
+      "path": "output/blender/pomalu-five-views/pomalu-five-views-fullhd.zip",
+      "bytes": 12442020,
+      "sha256": "cb2bf0ed3b4042cfd8cb0ef1730b889ba0a454b60da5c2424df1be28f58ae82d"
+    },
+    {
+      "path": "output/blender/pomalu-five-views/previews/01-upright-hero.png",
+      "bytes": 527197,
+      "sha256": "413a4358eb48e9a0122ab35181f5673657e88c4fecd19b98596b222d7ffc063b",
+      "pixels": [
+        960,
+        540
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-five-views/previews/02-overhead.png",
+      "bytes": 699418,
+      "sha256": "39154a691a55b6c47ff5bc718777e0969adb8dcb178d60340782c19636b24c33",
+      "pixels": [
+        960,
+        540
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-five-views/previews/03-from-heel.png",
+      "bytes": 706944,
+      "sha256": "c08d62fa74dded347e66fb46f1de08dfe8942891f42cab04a38ed2d54aad6ebc",
+      "pixels": [
+        960,
+        540
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-five-views/previews/04-from-cap.png",
+      "bytes": 682891,
+      "sha256": "beeed45276be56fa866496392006a2aafa6864bc0b762fae8622e97f7a6ca5c8",
+      "pixels": [
+        960,
+        540
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-five-views/previews/05-label-macro.png",
+      "bytes": 688938,
+      "sha256": "76752f33bf5fbb225c9a054592d841e2b17b01a917b9f0330d811aacc311c010",
+      "pixels": [
+        960,
+        540
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-five-views/qa/4k/01-upright-hero-cap-100pct.png",
+      "bytes": 182228,
+      "sha256": "d61393cc6845d4fc51d81bc40133501572c2d3eb33affb6afebd79f0727c1fd0",
+      "pixels": [
+        461,
+        461
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-five-views/qa/4k/01-upright-hero-heel-100pct.png",
+      "bytes": 373295,
+      "sha256": "55ef3a3a16e9bdd08dc55cbc0d23ef9416a723f4a4510523b55d94b8b7e8afa0",
+      "pixels": [
+        614,
+        614
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-five-views/qa/4k/01-upright-hero-label-100pct.png",
+      "bytes": 823493,
+      "sha256": "7e5ee18c4e57f7f75d3a29ea58753685f5fc421b950ffe1c0a1a9e6d5dba8a62",
+      "pixels": [
+        922,
+        922
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-five-views/qa/4k/01-upright-hero-overview.jpg",
+      "bytes": 101771,
+      "sha256": "b7e9625de395cdb6ff46c787a8ea38db003584a18a39b4a5547c7305d002a960",
+      "pixels": [
+        1280,
+        720
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-five-views/qa/4k/01-upright-hero-shoulder-100pct.png",
+      "bytes": 344805,
+      "sha256": "3d92b8e2124685b469d8abf641b8038f8ec8e15f31e7cb0fd54f4dd47904efe3",
+      "pixels": [
+        614,
+        614
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-five-views/qa/4k/02-overhead-cap-100pct.png",
+      "bytes": 228230,
+      "sha256": "6f327edbf723509ff20ef0387fd43df694e25c4eed03a5fd2bea1e920fe6ca1c",
+      "pixels": [
+        461,
+        461
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-five-views/qa/4k/02-overhead-heel-100pct.png",
+      "bytes": 384014,
+      "sha256": "a6b41aed310c8726930c6359cb0227757c93fb979b372a66139d64cf6f73f3a0",
+      "pixels": [
+        614,
+        614
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-five-views/qa/4k/02-overhead-label-100pct.png",
+      "bytes": 841621,
+      "sha256": "9b4a79a81254c0604079bda94bd4bae5046327e34bb021d8f37a643dc956c41b",
+      "pixels": [
+        922,
+        922
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-five-views/qa/4k/02-overhead-overview.jpg",
+      "bytes": 194060,
+      "sha256": "0d07e7be8cb984bcdc3ccdba61f775c7b130a4981b1b8a6f51d8259f453e21f6",
+      "pixels": [
+        1280,
+        720
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-five-views/qa/4k/02-overhead-shoulder-100pct.png",
+      "bytes": 320474,
+      "sha256": "e4a6c53b00c6f2e5f79b84eab602d63960705e0c835de9b992d74ddf005043cd",
+      "pixels": [
+        614,
+        614
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-five-views/qa/4k/03-from-heel-cap-100pct.png",
+      "bytes": 218587,
+      "sha256": "99f680248d360a75493c2f69d550dab24a84c44d97f539b85878c1e98bdc3dcd",
+      "pixels": [
+        461,
+        461
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-five-views/qa/4k/03-from-heel-heel-100pct.png",
+      "bytes": 406560,
+      "sha256": "cb409d9f336efa1f6aaf336a6ce6cbbce302eb519ce3dccefdedb6c04c3b88e0",
+      "pixels": [
+        614,
+        614
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-five-views/qa/4k/03-from-heel-label-100pct.png",
+      "bytes": 880407,
+      "sha256": "42daf8f7cf63be0fe87d06767a7820ca65a7480c29d865b059172c8c8c494d6a",
+      "pixels": [
+        922,
+        922
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-five-views/qa/4k/03-from-heel-overview.jpg",
+      "bytes": 196412,
+      "sha256": "27263a1152d57b24edc21d38594a37d1b6f66a2cfc9aae2f11d4d3b6932300a9",
+      "pixels": [
+        1280,
+        720
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-five-views/qa/4k/03-from-heel-shoulder-100pct.png",
+      "bytes": 378230,
+      "sha256": "a1cef37a8443e05cbd633a0e1c94259fabb86e095a4461c0db8bb0acc0f81d59",
+      "pixels": [
+        614,
+        614
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-five-views/qa/4k/04-from-cap-cap-100pct.png",
+      "bytes": 242947,
+      "sha256": "84c4753bba0e9d0b1c315468fc2bcf5b02429937699b65058c9779532099750d",
+      "pixels": [
+        461,
+        461
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-five-views/qa/4k/04-from-cap-heel-100pct.png",
+      "bytes": 407530,
+      "sha256": "fbf117f0fe8554dfce0f1abb5e28cafb6e19ca1e8445a098331f2d87a6a619d6",
+      "pixels": [
+        614,
+        614
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-five-views/qa/4k/04-from-cap-label-100pct.png",
+      "bytes": 878366,
+      "sha256": "d6a0098f904565eb53fcd1e6e8d2816751e1e9a9c94593894c63581617ccd2ba",
+      "pixels": [
+        922,
+        922
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-five-views/qa/4k/04-from-cap-overview.jpg",
+      "bytes": 181402,
+      "sha256": "c8d21ac27beac6e10e9dd0ae55d8a47df38b4619696ce9db6f5569839e7069f2",
+      "pixels": [
+        1280,
+        720
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-five-views/qa/4k/04-from-cap-shoulder-100pct.png",
+      "bytes": 354361,
+      "sha256": "3bc2a3a78cfc20229958bf833e9e0e29a8742b30f173d7a20b479d602aec1d2c",
+      "pixels": [
+        614,
+        614
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-five-views/qa/4k/05-label-macro-heel-100pct.png",
+      "bytes": 324817,
+      "sha256": "353c1d2d975a22595c5c60986d2ecc1debfa8f822d821e60d9f4f9b4672daf19",
+      "pixels": [
+        614,
+        614
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-five-views/qa/4k/05-label-macro-label-100pct.png",
+      "bytes": 831679,
+      "sha256": "0811feb3de85286181fbb29f0407be406bdad4a088427042f0dbc70bb5c148f4",
+      "pixels": [
+        922,
+        922
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-five-views/qa/4k/05-label-macro-overview.jpg",
+      "bytes": 194743,
+      "sha256": "75d78923713e41ff900ae697d2ed3c7b62069b19cd3585edf66ca334890b9eb9",
+      "pixels": [
+        1280,
+        720
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-five-views/qa/4k/05-label-macro-shoulder-100pct.png",
+      "bytes": 254239,
+      "sha256": "7324c35a51ec71cd5650f971feb3ecbd12c75c2bac9948a49664ec5ba07f30d4",
+      "pixels": [
+        614,
+        614
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-five-views/qa/fullhd/01-upright-hero-cap-100pct.png",
+      "bytes": 52008,
+      "sha256": "66c22d99907dae666a630cf63fae62190ba462d370bb244b8e8643231ccbf69c",
+      "pixels": [
+        230,
+        230
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-five-views/qa/fullhd/01-upright-hero-heel-100pct.png",
+      "bytes": 100557,
+      "sha256": "048bf945f68940f695c4d50ba29126c9e64c3ac9dc50c0bcd5fb599669bede5d",
+      "pixels": [
+        307,
+        307
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-five-views/qa/fullhd/01-upright-hero-label-100pct.png",
+      "bytes": 215999,
+      "sha256": "dec5f5daa33701e96874cf075c4d4b3b5c57d353a10b4fde5b9e5b830712587b",
+      "pixels": [
+        461,
+        461
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-five-views/qa/fullhd/01-upright-hero-overview.jpg",
+      "bytes": 102656,
+      "sha256": "62317d3387fd789109e4492fc23105d4146f800e9cec6af51b1e17c608add8bf",
+      "pixels": [
+        1280,
+        720
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-five-views/qa/fullhd/01-upright-hero-shoulder-100pct.png",
+      "bytes": 94338,
+      "sha256": "b5b96dc9e6cd048b87870c82633f6502d8ec097c0a243db04e41039ed6fbcf9a",
+      "pixels": [
+        307,
+        307
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-five-views/qa/fullhd/02-overhead-cap-100pct.png",
+      "bytes": 68603,
+      "sha256": "92627544eb00b0360ef15ca252f30c095ee9b7559983e32a03776306ec1c0d86",
+      "pixels": [
+        230,
+        230
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-five-views/qa/fullhd/02-overhead-heel-100pct.png",
+      "bytes": 107507,
+      "sha256": "550071058093cd4c69c40f361c641211a1d6bb53164475cf6c2d4cb70d5b6856",
+      "pixels": [
+        307,
+        307
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-five-views/qa/fullhd/02-overhead-label-100pct.png",
+      "bytes": 212188,
+      "sha256": "aa811a4209626b796f24aed6ad97ad803cb169806be2124e32689517ca1ae0a6",
+      "pixels": [
+        461,
+        461
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-five-views/qa/fullhd/02-overhead-overview.jpg",
+      "bytes": 189081,
+      "sha256": "546a1dffe9c6f4fc490222d5d69c9ec618f80eb0426aedc79121139bc561d700",
+      "pixels": [
+        1280,
+        720
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-five-views/qa/fullhd/02-overhead-shoulder-100pct.png",
+      "bytes": 92429,
+      "sha256": "3a710580beaffee4804be033d3a7cb9ad504de429cf5a3d908b547d3865e683e",
+      "pixels": [
+        307,
+        307
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-five-views/qa/fullhd/03-from-heel-cap-100pct.png",
+      "bytes": 62975,
+      "sha256": "31a0f42b6121f3c8bb40ce6d3863a32587bff9329c07cfb73ddc321b4b9fdfa9",
+      "pixels": [
+        230,
+        230
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-five-views/qa/fullhd/03-from-heel-heel-100pct.png",
+      "bytes": 117144,
+      "sha256": "53c85877364728f72945defc15d39b48e5404f1013d61d8d90ca1e38a6c94e72",
+      "pixels": [
+        307,
+        307
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-five-views/qa/fullhd/03-from-heel-label-100pct.png",
+      "bytes": 233560,
+      "sha256": "e72ab0c17ddd0bf52709a1a71de45364740167561392c09f2978fca95af22f07",
+      "pixels": [
+        461,
+        461
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-five-views/qa/fullhd/03-from-heel-overview.jpg",
+      "bytes": 189642,
+      "sha256": "7b25be41b8182d3ca4f9773a1143cd6c77129b0415d0ff17503f5bf3620a5298",
+      "pixels": [
+        1280,
+        720
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-five-views/qa/fullhd/03-from-heel-shoulder-100pct.png",
+      "bytes": 108614,
+      "sha256": "e0c9e731fd60833a6d99f782f889c576ac38b9915e9b7385502fddb98373e2d5",
+      "pixels": [
+        307,
+        307
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-five-views/qa/fullhd/04-from-cap-cap-100pct.png",
+      "bytes": 70131,
+      "sha256": "e98620a679cd94b52902693bdef204b2e6570c36bfc0adb81427725bf1bace0d",
+      "pixels": [
+        230,
+        230
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-five-views/qa/fullhd/04-from-cap-heel-100pct.png",
+      "bytes": 112845,
+      "sha256": "22da465a2a654b727543f0e91de241af54219aff3f4cc443dc1e179bae464fbf",
+      "pixels": [
+        307,
+        307
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-five-views/qa/fullhd/04-from-cap-label-100pct.png",
+      "bytes": 242699,
+      "sha256": "0255337e4c92d6712a41cddfc5fbf7c61cf3ed82b30283e69e87e60f4913ab7d",
+      "pixels": [
+        461,
+        461
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-five-views/qa/fullhd/04-from-cap-overview.jpg",
+      "bytes": 176753,
+      "sha256": "89aa8f1b8d86805b522cc53f2c3163a2da589d3a2128ecd43e53f4eb8ab7ceae",
+      "pixels": [
+        1280,
+        720
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-five-views/qa/fullhd/04-from-cap-shoulder-100pct.png",
+      "bytes": 102819,
+      "sha256": "5f1cdeb001bdffc87d40afa2147d0d0253fde39b92734a9036b335ad73888e27",
+      "pixels": [
+        307,
+        307
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-five-views/qa/fullhd/05-label-macro-heel-100pct.png",
+      "bytes": 86907,
+      "sha256": "6e3f0adfedc26da846581dca67458e225e52bdb5d989599b35d216cdb799d661",
+      "pixels": [
+        307,
+        307
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-five-views/qa/fullhd/05-label-macro-label-100pct.png",
+      "bytes": 213461,
+      "sha256": "879620b950509046281b30909ecdc2a55631f12d41f1cde08fd87dbfe5e4d561",
+      "pixels": [
+        461,
+        461
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-five-views/qa/fullhd/05-label-macro-overview.jpg",
+      "bytes": 191318,
+      "sha256": "a91319071b69616a442b6ddc8b3e8b3accf306f7ad7388d2072fae23edc272ed",
+      "pixels": [
+        1280,
+        720
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-five-views/qa/fullhd/05-label-macro-shoulder-100pct.png",
+      "bytes": 69468,
+      "sha256": "6fc716c26d045844decca39fb1e270dbabacf345b5731f50f78605d0767e5040",
+      "pixels": [
+        307,
+        307
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-five-views/qa_images.py",
+      "bytes": 830,
+      "sha256": "c965d51ac26b1ab08ea4148650054fb79863bbf825cc776595a35d121324679a"
+    },
+    {
+      "path": "output/blender/pomalu-five-views/render_final.py",
+      "bytes": 1342,
+      "sha256": "af0d71dfdd9b25400266c5ff134753e59bace4fdc886cfb9ff063de2ff0a250f"
+    },
+    {
+      "path": "output/blender/pomalu-five-views/scenes/01-upright-hero.blend",
+      "bytes": 20295451,
+      "sha256": "f9650593dd472e5754a419a05a41af6bfbec0b63e8d2e39a5cb6dc4ed537baf8"
+    },
+    {
+      "path": "output/blender/pomalu-five-views/scenes/02-overhead.blend",
+      "bytes": 20567985,
+      "sha256": "61f54a07cd5e6bf579fd90288f185ff1353abae0042bf2e5ff964403a5d1a4d5"
+    },
+    {
+      "path": "output/blender/pomalu-five-views/scenes/03-from-heel.blend",
+      "bytes": 20567930,
+      "sha256": "08db4d9e2eadbdc2b214d54b752cae68ee9b735f6cf4730b8e34003ac568f7f6"
+    },
+    {
+      "path": "output/blender/pomalu-five-views/scenes/04-from-cap.blend",
+      "bytes": 20568189,
+      "sha256": "f099d5bf1053053b73cc93488f3f0f779a57f2ed3b636ff720f12dd1e3212662"
+    },
+    {
+      "path": "output/blender/pomalu-five-views/scenes/05-label-macro.blend",
+      "bytes": 20567980,
+      "sha256": "206c226d3b6f3e7b5e23301d63e38a5498e64fda40099ebb0d35a3fe1bc1eba2"
+    },
+    {
+      "path": "output/blender/pomalu-five-views/upright_studio.py",
+      "bytes": 2039,
+      "sha256": "4d4f7751d47700be102cf29c154114285429a429c7c18c7aced0dc87c124a63b"
+    },
+    {
+      "path": "output/blender/pomalu-five-views/views.json",
+      "bytes": 4647,
+      "sha256": "c52dd3ce70c3f8084083567787e90493cb57b1d4f1f31e989db5850cf541ac2e"
+    },
+    {
+      "path": "output/imagegen/pomalu-from-3d-five-views/4k/01-upright-hero.png",
+      "bytes": 4672953,
+      "sha256": "68de99d6af555f8cf5d1096c6f358f6efe86ec1713ec6da4367f93cdf3ae4686",
+      "pixels": [
+        3840,
+        2160
+      ]
+    },
+    {
+      "path": "output/imagegen/pomalu-from-3d-five-views/4k/02-overhead.png",
+      "bytes": 6483607,
+      "sha256": "c3215fe9a7114702db78ede6624287e3ea5292f626a535f4b32811f756fec245",
+      "pixels": [
+        3840,
+        2160
+      ]
+    },
+    {
+      "path": "output/imagegen/pomalu-from-3d-five-views/4k/03-from-heel.png",
+      "bytes": 7892190,
+      "sha256": "de43ef972ce2cdc16f14df583ce5de908c16a4bad0045ae4b6da82f75556d478",
+      "pixels": [
+        3840,
+        2160
+      ]
+    },
+    {
+      "path": "output/imagegen/pomalu-from-3d-five-views/4k/04-from-cap.png",
+      "bytes": 6383970,
+      "sha256": "ef161f387d9064ff7e8622969f85f136961fd23911ade9ab359e1d4976f98bb8",
+      "pixels": [
+        3840,
+        2160
+      ]
+    },
+    {
+      "path": "output/imagegen/pomalu-from-3d-five-views/4k/05-label-macro.png",
+      "bytes": 6573161,
+      "sha256": "006cacf207ea1e933fbb5dbbe92430d1329d31795d91e7523bde003483ca6a03",
+      "pixels": [
+        3840,
+        2160
+      ]
+    },
+    {
+      "path": "output/imagegen/pomalu-from-3d-five-views/contact-sheet.jpg",
+      "bytes": 324739,
+      "sha256": "582950d5eccfde234ef3b713ad3b4c5010c501dc42d74fb6cf57f34adf149cb7",
+      "pixels": [
+        1280,
+        1152
+      ]
+    },
+    {
+      "path": "output/imagegen/pomalu-from-3d-five-views/export.py",
+      "bytes": 4149,
+      "sha256": "2b797673adda572d78a64fa67e3169b5a6e5ec3bac6a5347a69c481706c7b28e"
+    },
+    {
+      "path": "output/imagegen/pomalu-from-3d-five-views/fullhd/01-upright-hero.png",
+      "bytes": 1980587,
+      "sha256": "e054c5d98bbe3d639d11370ff39e69cf25181eb7eaa52e11a6dffb6303b691fd",
+      "pixels": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "path": "output/imagegen/pomalu-from-3d-five-views/fullhd/02-overhead.png",
+      "bytes": 2534451,
+      "sha256": "e7c13c8ea6787393195262f062bec6465bd3a7c14527cf36a82438a2f96377df",
+      "pixels": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "path": "output/imagegen/pomalu-from-3d-five-views/fullhd/03-from-heel.png",
+      "bytes": 2902028,
+      "sha256": "74bd79961d40ce6268e49ae1eb91ae2fe8ab93375f11aac121f66ba803811368",
+      "pixels": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "path": "output/imagegen/pomalu-from-3d-five-views/fullhd/04-from-cap.png",
+      "bytes": 2519893,
+      "sha256": "ea4148f92f299a21b0e3e9e83392e99b871f2389ec712552424b7acceaad3252",
+      "pixels": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "path": "output/imagegen/pomalu-from-3d-five-views/fullhd/05-label-macro.png",
+      "bytes": 2537289,
+      "sha256": "8486b3231e067180c9fd90c6bf4e4991dc5519372452d454ea847cd65c33ad6f",
+      "pixels": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "path": "output/imagegen/pomalu-from-3d-five-views/index.html",
+      "bytes": 2893,
+      "sha256": "3e85271aad146396d339234e1c8052c8d39871288ac13c588375278e975aae80"
+    },
+    {
+      "path": "output/imagegen/pomalu-from-3d-five-views/manifest.json",
+      "bytes": 3047,
+      "sha256": "529db3c4071e6114180ee762d91383e5a367d0d5ed108736b9ff4a2f5abb8b64"
+    },
+    {
+      "path": "output/imagegen/pomalu-from-3d-five-views/originals/01-upright-hero.png",
+      "bytes": 1745652,
+      "sha256": "a4ff0e032b46c6bd44ee1e7fa87840131a4fe5da1b26f3c6e81cb64a9d043b2a",
+      "pixels": [
+        1672,
+        941
+      ]
+    },
+    {
+      "path": "output/imagegen/pomalu-from-3d-five-views/originals/02-overhead.png",
+      "bytes": 1977322,
+      "sha256": "4ed7b5dbe1989611dd7288acb12fa49a3b77f5a6b259839aa69d9a2d7355cf72",
+      "pixels": [
+        1672,
+        941
+      ]
+    },
+    {
+      "path": "output/imagegen/pomalu-from-3d-five-views/originals/03-from-heel.png",
+      "bytes": 2243000,
+      "sha256": "3da7b09114536bc2e889c357abd06369c6960242d7fad36345c8b711a534acce",
+      "pixels": [
+        1672,
+        941
+      ]
+    },
+    {
+      "path": "output/imagegen/pomalu-from-3d-five-views/originals/04-from-cap.png",
+      "bytes": 1941379,
+      "sha256": "a39b5dd3fc50386939ef489d4778414ae37639462e3a72718f014d451ff077ab",
+      "pixels": [
+        1672,
+        941
+      ]
+    },
+    {
+      "path": "output/imagegen/pomalu-from-3d-five-views/originals/05-label-macro.png",
+      "bytes": 2001284,
+      "sha256": "8be6b46193fc59a80ef8de6dafb26b09a4747fbee208f509c356872f7cb5061a",
+      "pixels": [
+        1672,
+        941
+      ]
+    },
+    {
+      "path": "output/imagegen/pomalu-from-3d-five-views/pomalu-ai-4k.zip",
+      "bytes": 32023895,
+      "sha256": "f67c4abeff9f8f622269e10addf19627ebcb28e0aa4c0ce53933bf41139839f0"
+    },
+    {
+      "path": "output/imagegen/pomalu-from-3d-five-views/pomalu-ai-fullhd.zip",
+      "bytes": 12486317,
+      "sha256": "4981cb259e78fa6f4f77589e0668303a8cb74d527bb1d64fe0cb6e271be6ebee"
+    },
+    {
+      "path": "output/imagegen/pomalu-from-3d-five-views/preview/01-upright-hero.jpg",
+      "bytes": 81380,
+      "sha256": "1d8c046d2fe9fab9752037fa3ed2ede152133f493c8f99c7e3234002bc9c721a",
+      "pixels": [
+        960,
+        540
+      ]
+    },
+    {
+      "path": "output/imagegen/pomalu-from-3d-five-views/preview/02-overhead.jpg",
+      "bytes": 140020,
+      "sha256": "632c0489d2e556ca47ba40f2ca1c6ef013a021b9066cf95403ce293e9b9f59a5",
+      "pixels": [
+        960,
+        540
+      ]
+    },
+    {
+      "path": "output/imagegen/pomalu-from-3d-five-views/preview/03-from-heel.jpg",
+      "bytes": 151266,
+      "sha256": "4fd788fc4e28954b008f99ef3721d59b46ff9280fe74e5cea524e6034ae3d6cd",
+      "pixels": [
+        960,
+        540
+      ]
+    },
+    {
+      "path": "output/imagegen/pomalu-from-3d-five-views/preview/04-from-cap.jpg",
+      "bytes": 117117,
+      "sha256": "9273aac8fb475967bbeed72743aabe1c000f3f183919c2962c0df3ba2b57c312",
+      "pixels": [
+        960,
+        540
+      ]
+    },
+    {
+      "path": "output/imagegen/pomalu-from-3d-five-views/preview/05-label-macro.jpg",
+      "bytes": 139892,
+      "sha256": "052cf698f8a1a8f9eb44a5e577e7450da75da626f8d8bc6b4381f378c10f07c3",
+      "pixels": [
+        960,
+        540
+      ]
+    },
+    {
+      "path": "output/imagegen/pomalu-from-3d-five-views/progress.json",
+      "bytes": 19373,
+      "sha256": "53fdb734f98e2a416b8f4734a0c220e51508bc015e5447764cbb22ed97e71b08"
+    },
+    {
+      "path": "output/imagegen/pomalu-from-3d-five-views/prompts.json",
+      "bytes": 24084,
+      "sha256": "2ca9993ba4a0fa4d4a7c1b8b79f1e16b85e7a63b178293657605826019862503"
+    },
+    {
+      "path": "output/imagegen/pomalu-from-3d-five-views/qa/01-upright-hero-0.png",
+      "bytes": 14751,
+      "sha256": "538b94563c430b36e3aa5bdbfefd4c05f60942d01244646137932c2c6fbeb21d",
+      "pixels": [
+        120,
+        100
+      ]
+    },
+    {
+      "path": "output/imagegen/pomalu-from-3d-five-views/qa/01-upright-hero-1.png",
+      "bytes": 70521,
+      "sha256": "b0407d80e9779be79754ec5ed9a22e0d62deec4c7f1ea672f483827113c9c5d2",
+      "pixels": [
+        210,
+        260
+      ]
+    },
+    {
+      "path": "output/imagegen/pomalu-from-3d-five-views/qa/01-upright-hero-2.png",
+      "bytes": 36881,
+      "sha256": "7e552413d80cc97e691112c45fb9aca8e7d2984a7f7da89f100beb2e1f752706",
+      "pixels": [
+        210,
+        110
+      ]
+    },
+    {
+      "path": "output/imagegen/pomalu-from-3d-five-views/qa/01-upright-hero-3.png",
+      "bytes": 60325,
+      "sha256": "a492f1ede08374332fb4d6c76d0ccad9494f452f53db06bf80d02198d72df7de",
+      "pixels": [
+        210,
+        240
+      ]
+    },
+    {
+      "path": "output/imagegen/pomalu-from-3d-five-views/qa/01-upright-hero-comparison.jpg",
+      "bytes": 64494,
+      "sha256": "b3c9502c46ba3abf734443b592c48dfce5bec9b4fd6c73119cad4e1bd10975b3",
+      "pixels": [
+        1280,
+        390
+      ]
+    },
+    {
+      "path": "output/imagegen/pomalu-from-3d-five-views/qa/02-overhead-0.png",
+      "bytes": 77515,
+      "sha256": "2f5531a3586b545c12242a468b2ab9d24dafcf8e35bea736429b27cda54e325b",
+      "pixels": [
+        220,
+        230
+      ]
+    },
+    {
+      "path": "output/imagegen/pomalu-from-3d-five-views/qa/02-overhead-1.png",
+      "bytes": 410394,
+      "sha256": "42d83500369a6d4c3b5a2760b1037a3972ec022fce019b68c26a37757f69de31",
+      "pixels": [
+        570,
+        520
+      ]
+    },
+    {
+      "path": "output/imagegen/pomalu-from-3d-five-views/qa/02-overhead-2.png",
+      "bytes": 180708,
+      "sha256": "eda58467eacd0c1eab5bab9af3939b3c8f58dc2eedfabfe365c16c6f6151feb4",
+      "pixels": [
+        300,
+        370
+      ]
+    },
+    {
+      "path": "output/imagegen/pomalu-from-3d-five-views/qa/02-overhead-3.png",
+      "bytes": 246581,
+      "sha256": "5e5fdf1bd4ceda0ff55b68bb059f6c7529b0572723c3bd23bf0fc11cf7c96726",
+      "pixels": [
+        450,
+        400
+      ]
+    },
+    {
+      "path": "output/imagegen/pomalu-from-3d-five-views/qa/02-overhead-comparison.jpg",
+      "bytes": 122095,
+      "sha256": "cefc2d570be278185e393ded11154df12abd0a9e62b184738ab8e00868034c9d",
+      "pixels": [
+        1280,
+        390
+      ]
+    },
+    {
+      "path": "output/imagegen/pomalu-from-3d-five-views/qa/02-overhead-final-cap.png",
+      "bytes": 72382,
+      "sha256": "a3dbb835c2a846c1bd5fc953285d656548ea02fd66890cafea421d40bdfb8636",
+      "pixels": [
+        220,
+        230
+      ]
+    },
+    {
+      "path": "output/imagegen/pomalu-from-3d-five-views/qa/02-overhead-final-glass.png",
+      "bytes": 1035025,
+      "sha256": "b454f8201a0b3c7c38f2538bd574b9814367abe6b7c9149b582e06b96f174ee7",
+      "pixels": [
+        1170,
+        675
+      ]
+    },
+    {
+      "path": "output/imagegen/pomalu-from-3d-five-views/qa/02-overhead-final-label.png",
+      "bytes": 325006,
+      "sha256": "2aa2979578d6a6d3fdc69bae628ebd62fc8dabf74097a8e51e908068e7190580",
+      "pixels": [
+        570,
+        520
+      ]
+    },
+    {
+      "path": "output/imagegen/pomalu-from-3d-five-views/qa/02-selected-label.png",
+      "bytes": 321181,
+      "sha256": "2c603f6bc3e80e4a7c9bf220ad154f97721a99fe3a31077ddff948771a21e812",
+      "pixels": [
+        570,
+        520
+      ]
+    },
+    {
+      "path": "output/imagegen/pomalu-from-3d-five-views/qa/03-from-heel-0.png",
+      "bytes": 54347,
+      "sha256": "fa2517783da9a3c0f7601a72f40806438e05f4813c04aa468d22a8315c856026",
+      "pixels": [
+        210,
+        190
+      ]
+    },
+    {
+      "path": "output/imagegen/pomalu-from-3d-five-views/qa/03-from-heel-1.png",
+      "bytes": 314228,
+      "sha256": "1da4cd0d83c4c780972607feedc68b89f9cb365ee066844801cb3e7a3be03169",
+      "pixels": [
+        480,
+        450
+      ]
+    },
+    {
+      "path": "output/imagegen/pomalu-from-3d-five-views/qa/03-from-heel-2.png",
+      "bytes": 187578,
+      "sha256": "fc7f46699814fbc9766f67e6a2c260cfc46c65b88f7d3c7c8e5abba652aac95a",
+      "pixels": [
+        360,
+        330
+      ]
+    },
+    {
+      "path": "output/imagegen/pomalu-from-3d-five-views/qa/03-from-heel-3.png",
+      "bytes": 66716,
+      "sha256": "2dad757d382310806ac8bd894e502c90079bbc118df1f0d4aaff41741894ae63",
+      "pixels": [
+        240,
+        200
+      ]
+    },
+    {
+      "path": "output/imagegen/pomalu-from-3d-five-views/qa/03-from-heel-comparison.jpg",
+      "bytes": 122821,
+      "sha256": "8a8997fd741f59dc7b3b23a0d9c31a4f03a4db81a1ea7cd2aa0791c475302111",
+      "pixels": [
+        1280,
+        390
+      ]
+    },
+    {
+      "path": "output/imagegen/pomalu-from-3d-five-views/qa/04-copy-readable.png",
+      "bytes": 68933,
+      "sha256": "16ecf739a3bc659736e0c2080eb7ec8693cf5e01c57fdf0f1de33880114e8400",
+      "pixels": [
+        400,
+        400
+      ]
+    },
+    {
+      "path": "output/imagegen/pomalu-from-3d-five-views/qa/04-final-copy.png",
+      "bytes": 32512,
+      "sha256": "4bd7e696ecc20ead1806d499b0297599c3e8c68c1cd1bc93d00f8f62e9e962ff",
+      "pixels": [
+        130,
+        210
+      ]
+    },
+    {
+      "path": "output/imagegen/pomalu-from-3d-five-views/qa/04-from-cap-0.png",
+      "bytes": 81566,
+      "sha256": "ad3849d7c6d68070c784cd2e2309ecfbb8524d86d016f03c21ee24b81c535512",
+      "pixels": [
+        215,
+        215
+      ]
+    },
+    {
+      "path": "output/imagegen/pomalu-from-3d-five-views/qa/04-from-cap-1.png",
+      "bytes": 255997,
+      "sha256": "d300fb5a1943319df1624c230be9996fca8d48a8b2045e76061894cbfa2368e6",
+      "pixels": [
+        400,
+        430
+      ]
+    },
+    {
+      "path": "output/imagegen/pomalu-from-3d-five-views/qa/04-from-cap-2.png",
+      "bytes": 90760,
+      "sha256": "9997e4cbee7cb9445ff8a88508243b24f30b334937e8312d0002f2c64339a6a0",
+      "pixels": [
+        250,
+        220
+      ]
+    },
+    {
+      "path": "output/imagegen/pomalu-from-3d-five-views/qa/04-from-cap-3.png",
+      "bytes": 203239,
+      "sha256": "a20902177fc270fe34c8f61d98177690abf94ffe6415b01b5b92542e4c49a873",
+      "pixels": [
+        420,
+        330
+      ]
+    },
+    {
+      "path": "output/imagegen/pomalu-from-3d-five-views/qa/04-from-cap-comparison.jpg",
+      "bytes": 100908,
+      "sha256": "b85460e94990cd6f4f5e47323a759480d504b7acaddf64881286d033dbcf0c7c",
+      "pixels": [
+        1280,
+        390
+      ]
+    },
+    {
+      "path": "output/imagegen/pomalu-from-3d-five-views/qa/04-from-cap-final-cap.png",
+      "bytes": 73542,
+      "sha256": "e6e570d2cbc8c0cb27f25a3925b3d52372b00db9fdb12a00732f569c8fc2d2de",
+      "pixels": [
+        215,
+        215
+      ]
+    },
+    {
+      "path": "output/imagegen/pomalu-from-3d-five-views/qa/04-from-cap-final-glass.png",
+      "bytes": 248446,
+      "sha256": "15d0b793c4d9a8888081c2f9667ac47cdb112d2df7342ca209ceb48567a23f82",
+      "pixels": [
+        440,
+        420
+      ]
+    },
+    {
+      "path": "output/imagegen/pomalu-from-3d-five-views/qa/04-from-cap-final-heel.png",
+      "bytes": 80391,
+      "sha256": "1d429b1aef80b71dd5301d2b7405d6d51766cf7d11399f66ce50b0401f77783a",
+      "pixels": [
+        250,
+        220
+      ]
+    },
+    {
+      "path": "output/imagegen/pomalu-from-3d-five-views/qa/04-from-cap-final-label.png",
+      "bytes": 216835,
+      "sha256": "ab57acf01127726b87fd7e851c40bf04f72edc0619d048ddc8e52278186e3df5",
+      "pixels": [
+        400,
+        430
+      ]
+    },
+    {
+      "path": "output/imagegen/pomalu-from-3d-five-views/qa/04-selected-cap.png",
+      "bytes": 73864,
+      "sha256": "df83ab8aa9d62b7e8e7f3ea12cfb3a98d661230faab800feaee435ac44a684c5",
+      "pixels": [
+        215,
+        215
+      ]
+    },
+    {
+      "path": "output/imagegen/pomalu-from-3d-five-views/qa/04-selected-glass.png",
+      "bytes": 255738,
+      "sha256": "41eb70c46694e4af48562bf21fe2ac843d630907dfdced4c38024b3e1ea07ba6",
+      "pixels": [
+        440,
+        420
+      ]
+    },
+    {
+      "path": "output/imagegen/pomalu-from-3d-five-views/qa/04-selected-heel.png",
+      "bytes": 71754,
+      "sha256": "4cb9d7a73e88c2bcc2f2fe34505176a2206d31ac1f5817de3af33e773e10f756",
+      "pixels": [
+        250,
+        220
+      ]
+    },
+    {
+      "path": "output/imagegen/pomalu-from-3d-five-views/qa/04-selected-label.png",
+      "bytes": 213672,
+      "sha256": "a7df5c1fc3fc6e756ed05a2a62b10ed6e43e836d0ff1ddffdc85f9b1710513e1",
+      "pixels": [
+        400,
+        430
+      ]
+    },
+    {
+      "path": "output/imagegen/pomalu-from-3d-five-views/qa/05-final-heel.png",
+      "bytes": 294574,
+      "sha256": "f46d54a4e47eab20c1739608f7d7c32a7533eddbc251923197aa932673e9b73c",
+      "pixels": [
+        370,
+        530
+      ]
+    },
+    {
+      "path": "output/imagegen/pomalu-from-3d-five-views/qa/05-final-label.png",
+      "bytes": 736353,
+      "sha256": "7fdc4dfe715662f21a523db94b42d3813ba07853530942133d2eeb4f71472b3e",
+      "pixels": [
+        800,
+        750
+      ]
+    },
+    {
+      "path": "output/imagegen/pomalu-from-3d-five-views/qa/05-final-shoulder.png",
+      "bytes": 366522,
+      "sha256": "1243e3335b292b9ae1d57d902c8ccbbf58b35202d6c304703bf203966a4bbd59",
+      "pixels": [
+        620,
+        525
+      ]
+    },
+    {
+      "path": "output/imagegen/pomalu-from-3d-five-views/qa/05-label-macro-0.png",
+      "bytes": 778160,
+      "sha256": "31bc513cde00576942e7ba59bf5710ee43370e14a7ee4cc605f3f55a5febc878",
+      "pixels": [
+        800,
+        750
+      ]
+    },
+    {
+      "path": "output/imagegen/pomalu-from-3d-five-views/qa/05-label-macro-1.png",
+      "bytes": 295505,
+      "sha256": "e5e947ea0469818a466a6f9f627afff03894d6d9d2a5f715a3b93536f982c251",
+      "pixels": [
+        370,
+        530
+      ]
+    },
+    {
+      "path": "output/imagegen/pomalu-from-3d-five-views/qa/05-label-macro-2.png",
+      "bytes": 385092,
+      "sha256": "1a0103f90a5cc88eee03f80af59fbfb97ebb21b39deca80e0aa87e16d4eabcf8",
+      "pixels": [
+        620,
+        525
+      ]
+    },
+    {
+      "path": "output/imagegen/pomalu-from-3d-five-views/qa/05-label-macro-comparison.jpg",
+      "bytes": 130794,
+      "sha256": "c5756f2994674f257bf5c502bb57091c55e49ad3d67d2624e1572847a66d54bb",
+      "pixels": [
+        1280,
+        390
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-can-330-studio/assets/label-color.png",
+      "bytes": 242484,
+      "sha256": "5b79ebf891214907ec68e9548cd0a4a172dcf975d13e0e522b3405855e994a40",
+      "pixels": [
+        8192,
+        3400
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-can-330-studio/assets/label-layout.json",
+      "bytes": 458,
+      "sha256": "3359ef7d8e6c561a225cd989cb0083dbdd243dbdf8b77720883d77fb2349ffbf"
+    },
+    {
+      "path": "output/blender/pomalu-can-330-studio/assets/logo-bounds.json",
+      "bytes": 58,
+      "sha256": "3500b842c30647d27f2a9bda1c18f329b98b4745ad0bcce6dde89630d1333671"
+    },
+    {
+      "path": "output/blender/pomalu-can-330-studio/assets/logo-relief.png",
+      "bytes": 134350,
+      "sha256": "ae8de2009938624d3867fabf1d7b364928b89bda99f5942ae8eb94d81d8a504f",
+      "pixels": [
+        8192,
+        3400
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-can-330-studio/build.py",
+      "bytes": 11628,
+      "sha256": "c75f0144c8b5f82e6da15302959b94fed605b0793bc39c42d20abeec7758afbe"
+    },
+    {
+      "path": "output/blender/pomalu-can-330-studio/check_logo.py",
+      "bytes": 1008,
+      "sha256": "3b6eb8602bec33325b4d47ef5d2dd8ae837ffe5212c82a7ff86fd6e0bba8add6"
+    },
+    {
+      "path": "output/blender/pomalu-can-330-studio/emboss.py",
+      "bytes": 2577,
+      "sha256": "889550cfcb0f837c0c8a4f149acab0978a503879e6aacd31a8c806e8cda31ddd"
+    },
+    {
+      "path": "output/blender/pomalu-can-330-studio/finalize.py",
+      "bytes": 2908,
+      "sha256": "ba6f06699e34b9e7d1f01c13cc1b34643bc03b4263e6753b2faddc1413338342"
+    },
+    {
+      "path": "output/blender/pomalu-can-330-studio/finish.py",
+      "bytes": 1581,
+      "sha256": "0311d995a35b830a571b74a37cdb3234c60256636a7514fce085b1d9a86824ab"
+    },
+    {
+      "path": "output/blender/pomalu-can-330-studio/index.html",
+      "bytes": 1541,
+      "sha256": "46e2eb5d688dd9667c8ff8781673b2ffbe0996ea206e943b6214a80b3edbceea"
+    },
+    {
+      "path": "output/blender/pomalu-can-330-studio/make_label.py",
+      "bytes": 1720,
+      "sha256": "a471151b8ba8e19ae4a8a5733d2e33ac6f205c51dd750499986235e1b7fc0fe4"
+    },
+    {
+      "path": "output/blender/pomalu-can-330-studio/manifest.json",
+      "bytes": 3505,
+      "sha256": "785c62fe8a610c3d29fe51e6e480c3845b773a286090daa1e737d01da8ff5752"
+    },
+    {
+      "path": "output/blender/pomalu-can-330-studio/package.py",
+      "bytes": 3959,
+      "sha256": "5a2ba5337786f39c220c210dcf6aef9c72b7e765f9cc6b5f77686719b947ab92"
+    },
+    {
+      "path": "output/blender/pomalu-can-330-studio/pomalu-can-330-blank.blend",
+      "bytes": 60570903,
+      "sha256": "5e6014c8aeaf193f05bbabd74ecb88747941f26ceac7ed12f2b5ae4d6593538b"
+    },
+    {
+      "path": "output/blender/pomalu-can-330-studio/pomalu-can-330-package.zip",
+      "bytes": 138033447,
+      "sha256": "f12625aa1a367ea9229a66b0c43265f6cee23c491865a8f47e6f21ec1eef771e"
+    },
+    {
+      "path": "output/blender/pomalu-can-330-studio/pomalu-can-330.blend",
+      "bytes": 60570898,
+      "sha256": "3e6ac013ce797841a8082179d8c7a3820b30ac3dad610bc6d7ed1c3813e27f1a"
+    },
+    {
+      "path": "output/blender/pomalu-can-330-studio/publish.py",
+      "bytes": 1747,
+      "sha256": "8e43fca71adc28d3a8598395962ffae982377e2ae6403ae8d6b38580de9a7de9"
+    },
+    {
+      "path": "output/blender/pomalu-can-330-studio/qa/blank-overview.jpg",
+      "bytes": 67265,
+      "sha256": "6107ec237fea772b018292146b2bac6b5d775a10692a6e3926b65ca5c2e1965b",
+      "pixels": [
+        1280,
+        720
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-can-330-studio/qa/foot-100pct.png",
+      "bytes": 84216,
+      "sha256": "09c72f9583e27e06f70d111c791e61701c88c86c888a359df7d56a6854a47685",
+      "pixels": [
+        1000,
+        230
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-can-330-studio/qa/geometry-audit.json",
+      "bytes": 1912,
+      "sha256": "8719e01c680adc00d89e73ab92f25b152c532ce10a7b80483730387a986a41c8"
+    },
+    {
+      "path": "output/blender/pomalu-can-330-studio/qa/hero-overview.jpg",
+      "bytes": 102439,
+      "sha256": "525cfcf73be1a9a82bb97a4c72cc278e90c47f2dd14f624e38ea1b756adf908d",
+      "pixels": [
+        1440,
+        810
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-can-330-studio/qa/label-bottom-100pct.png",
+      "bytes": 122563,
+      "sha256": "d1855f9d8ad765bb3c2fe9c5450c5facbefdada35df975d7e1f1a90cf59587a6",
+      "pixels": [
+        1000,
+        310
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-can-330-studio/qa/label-flat.png",
+      "bytes": 46439,
+      "sha256": "f97daf0ab7ac0fd376c203756b343c84483879e6a9ee1e8b1c0d0c5d67a09aba",
+      "pixels": [
+        1446,
+        600
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-can-330-studio/qa/label-top-100pct.png",
+      "bytes": 117163,
+      "sha256": "9bec4734a0329e6e4f5f640ec30a3ba084e41006102a07ccbe6181fe62a788f1",
+      "pixels": [
+        1020,
+        285
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-can-330-studio/qa/lid-100pct.png",
+      "bytes": 332953,
+      "sha256": "1ccbc8a7a78d71e39e0060e3e5d4f2e9435582b513db6a925755004c64c94885",
+      "pixels": [
+        1000,
+        515
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-can-330-studio/qa/lid-detail-overview.jpg",
+      "bytes": 119532,
+      "sha256": "1c439c729b3428de976a19ddff351fd41e31e8fb42c0a19fd0f87967a6018e26",
+      "pixels": [
+        1280,
+        720
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-can-330-studio/qa/logo-100pct.png",
+      "bytes": 197855,
+      "sha256": "c18e4dce3d1b2863bd66d1dde18de32e9eb6b1c0b1cf63104a6667938a56e9f0",
+      "pixels": [
+        1040,
+        500
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-can-330-studio/qa/logo-welded-preview.png",
+      "bytes": 1913515,
+      "sha256": "79cad6ed829a168b8f069d47a5dee525ebeaa7fbcd4168a5c62c1bf53ac798f3",
+      "pixels": [
+        1040,
+        500
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-can-330-studio/relief_surface.py",
+      "bytes": 3261,
+      "sha256": "c85fd7122d6a22e320e7a69d8879f6af7f9b744ac83adc681797a464d4a1eb41"
+    },
+    {
+      "path": "output/blender/pomalu-can-330-studio/renders/blank-1920x1080.png",
+      "bytes": 6195094,
+      "sha256": "90dd9dec0bdd45b55df14f447c58fcbfd3b77e1e02dda212fd0d62285d61c6ed",
+      "pixels": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-can-330-studio/renders/emboss-preview.png",
+      "bytes": 4768534,
+      "sha256": "612081bb015b8e3a4dce758055913a6c77e1ba930d1d1410113c61ba82767e6d",
+      "pixels": [
+        1600,
+        900
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-can-330-studio/renders/hero-1920x1080.png",
+      "bytes": 590670,
+      "sha256": "8bf1b52b54662aa4555ffab761ce8e501135441e40e6d688303c21193e049a76",
+      "pixels": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-can-330-studio/renders/hero-3840x2160.png",
+      "bytes": 24404544,
+      "sha256": "1936db5d07d652fe1d03614170583bd1824dc2458310f141655b89ddfa1598fd",
+      "pixels": [
+        3840,
+        2160
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-can-330-studio/renders/hero-preview.png",
+      "bytes": 4637949,
+      "sha256": "260caca6c65ae09ad8f1738e80647f0c2c45807d73344149c06fe4cdbb1895fb",
+      "pixels": [
+        1600,
+        900
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-can-330-studio/renders/lid-detail-1920x1080.png",
+      "bytes": 7263109,
+      "sha256": "dd75d4570f35447becdcf851c50d97ea821162c96e46b9ca52f0a1a478d4f387",
+      "pixels": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-can-330-studio/renders/surface-relief-preview.png",
+      "bytes": 4750239,
+      "sha256": "4f8c0fc364a3c5b1ad5057566220cef5b893173649caaddbb65a05246fc06358",
+      "pixels": [
+        1600,
+        900
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-can-330-studio/weld_logo.py",
+      "bytes": 934,
+      "sha256": "cdff482528ff026bd59a257520a648fb6180fb448681fe9c3a85c569b033a369"
+    },
+    {
+      "path": "output/imagegen/pomalu-blank-can-five-scenes/4k/01-studio.png",
+      "bytes": 4328152,
+      "sha256": "ea9c9884dc0aebd20b1ca3d7759e62dfb7adc7b92e22ffc2bfc3ef401ef45fd2",
+      "pixels": [
+        3840,
+        2160
+      ]
+    },
+    {
+      "path": "output/imagegen/pomalu-blank-can-five-scenes/4k/02-wet-stone.png",
+      "bytes": 9965426,
+      "sha256": "395c6a7f6cd87952624a03c2b0f4e0aac04b7fd668a9adb99aaf620fc672b550",
+      "pixels": [
+        3840,
+        2160
+      ]
+    },
+    {
+      "path": "output/imagegen/pomalu-blank-can-five-scenes/4k/03-ice-overhead.png",
+      "bytes": 12141165,
+      "sha256": "7e218604687e835f52ead02377e463db36a5d9066959eb6196173c2b478c20df",
+      "pixels": [
+        3840,
+        2160
+      ]
+    },
+    {
+      "path": "output/imagegen/pomalu-blank-can-five-scenes/4k/04-concrete-low.png",
+      "bytes": 5320919,
+      "sha256": "48e52b27b6b52cf2de4d3288903edbeed0d5080a2cb7d07f09a0204ca67f6e88",
+      "pixels": [
+        3840,
+        2160
+      ]
+    },
+    {
+      "path": "output/imagegen/pomalu-blank-can-five-scenes/4k/05-lid-macro.png",
+      "bytes": 6553523,
+      "sha256": "7ebe39aca79c0fb2b409abc1136e3a055ec79fb00512aa7bd0240cf1b0910b6c",
+      "pixels": [
+        3840,
+        2160
+      ]
+    },
+    {
+      "path": "output/imagegen/pomalu-blank-can-five-scenes/bases/01-studio.png",
+      "bytes": 6309998,
+      "sha256": "68c36633b54950dd3dbef8aac9f64a188fac1ce46bfd81e2074b3bf3cb360df9",
+      "pixels": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "path": "output/imagegen/pomalu-blank-can-five-scenes/bases/02-wet-stone.png",
+      "bytes": 6779756,
+      "sha256": "86fab78054ebcfff7e43c1262fdc8b78597404ca1577285d928588f726908f3b",
+      "pixels": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "path": "output/imagegen/pomalu-blank-can-five-scenes/bases/03-ice-overhead.png",
+      "bytes": 6971808,
+      "sha256": "081ada618597d83cdcafd29a98efcbca2701341efa920026ff9e70e5d4554bde",
+      "pixels": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "path": "output/imagegen/pomalu-blank-can-five-scenes/bases/04-concrete-low.png",
+      "bytes": 4899750,
+      "sha256": "578706a949bb4dd40b310ff809fc5850c4b03c082b82a7312acea2eda9ce7f69",
+      "pixels": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "path": "output/imagegen/pomalu-blank-can-five-scenes/bases/05-lid-macro.png",
+      "bytes": 7229401,
+      "sha256": "f232ede4ef1e701e5eec2e65189dad5b3b1e7c3a25851de9e4bf6770a2319846",
+      "pixels": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "path": "output/imagegen/pomalu-blank-can-five-scenes/bases/views.json",
+      "bytes": 1361,
+      "sha256": "8c567dbcf5672c88055167a93127d5db6677ae07b49e501321d13cf0e9c4c520"
+    },
+    {
+      "path": "output/imagegen/pomalu-blank-can-five-scenes/can-five-scenes.zip",
+      "bytes": 100022270,
+      "sha256": "1cbab7c4441f9a71e338f13856cc43f11be6148998abf673367cb591334ef6d9"
+    },
+    {
+      "path": "output/imagegen/pomalu-blank-can-five-scenes/contact-sheet.jpg",
+      "bytes": 667979,
+      "sha256": "25993825658bd1af2a225cb1d623521ee999a07bacfb7108d35d94b7ac4d15fa",
+      "pixels": [
+        1600,
+        1494
+      ]
+    },
+    {
+      "path": "output/imagegen/pomalu-blank-can-five-scenes/export.py",
+      "bytes": 3257,
+      "sha256": "43f4a7fb591415cb66e5325a8d46026794cd0520a70bd1f12c76043d0017dd50"
+    },
+    {
+      "path": "output/imagegen/pomalu-blank-can-five-scenes/full-hd/01-studio.png",
+      "bytes": 1892998,
+      "sha256": "13ab7ae048edd11f6fc871d4dd6bba4a55a477749be9d231ee19251f9125c377",
+      "pixels": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "path": "output/imagegen/pomalu-blank-can-five-scenes/full-hd/02-wet-stone.png",
+      "bytes": 3481607,
+      "sha256": "d909d1a394f0bc66d84307aac626185b504411c27376d5971c846aa4619e1566",
+      "pixels": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "path": "output/imagegen/pomalu-blank-can-five-scenes/full-hd/03-ice-overhead.png",
+      "bytes": 4096862,
+      "sha256": "7fbd1e630781775d15d794cef957337e588fe88a903ffe0e17e9c3701936208d",
+      "pixels": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "path": "output/imagegen/pomalu-blank-can-five-scenes/full-hd/04-concrete-low.png",
+      "bytes": 2178736,
+      "sha256": "6c2043f6476e7d60495c0e0da7447999b8dfa5a3dfffcf364703546566530110",
+      "pixels": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "path": "output/imagegen/pomalu-blank-can-five-scenes/full-hd/05-lid-macro.png",
+      "bytes": 2564840,
+      "sha256": "f6cbb1b827f7e2f7a0ceff2537c650b5f7549ce256650b0d62566871802142a7",
+      "pixels": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "path": "output/imagegen/pomalu-blank-can-five-scenes/generated-sources.json",
+      "bytes": 891,
+      "sha256": "78a0ac2f422a6e6be9f772bf3a98ef3b1340460e3f4d93f25b92f0b8e9bce338"
+    },
+    {
+      "path": "output/imagegen/pomalu-blank-can-five-scenes/index.html",
+      "bytes": 2594,
+      "sha256": "69233a07bb43fe4f78458f90774c33869a8adbee7c043e475dbfbdd080bda907"
+    },
+    {
+      "path": "output/imagegen/pomalu-blank-can-five-scenes/manifest.json",
+      "bytes": 5464,
+      "sha256": "235b1046052b4d5d6665d4082b76019c8007ae8546852c9452208cd04b0007ee"
+    },
+    {
+      "path": "output/imagegen/pomalu-blank-can-five-scenes/originals/01-studio.png",
+      "bytes": 1741426,
+      "sha256": "2522751d673bd4f9e42239b9509bd94bd19dd751fa1d37ae48fe6890ff0b853c",
+      "pixels": [
+        1672,
+        941
+      ]
+    },
+    {
+      "path": "output/imagegen/pomalu-blank-can-five-scenes/originals/02-wet-stone.png",
+      "bytes": 2928313,
+      "sha256": "0680165143caf824966afbf56ea9d7b9ebd517d6402f3edf18448f9a2fe36fba",
+      "pixels": [
+        1672,
+        941
+      ]
+    },
+    {
+      "path": "output/imagegen/pomalu-blank-can-five-scenes/originals/03-ice-overhead.png",
+      "bytes": 3602231,
+      "sha256": "55861966bb7f8d4b281b8e05547ff3c8f922c611f27f075092b617f74a1edadf",
+      "pixels": [
+        1672,
+        941
+      ]
+    },
+    {
+      "path": "output/imagegen/pomalu-blank-can-five-scenes/originals/04-concrete-low.png",
+      "bytes": 1906738,
+      "sha256": "572a771e36d2b535c634bd05b02d14b66efff89f8098d9464d15b0f6ce04f169",
+      "pixels": [
+        1672,
+        941
+      ]
+    },
+    {
+      "path": "output/imagegen/pomalu-blank-can-five-scenes/originals/05-lid-macro.png",
+      "bytes": 2115408,
+      "sha256": "1305f3c0657306730e7f9ab382b2d10d9eace603e32582edaa421f2a33f283e4",
+      "pixels": [
+        1672,
+        941
+      ]
+    },
+    {
+      "path": "output/imagegen/pomalu-blank-can-five-scenes/prompts.json",
+      "bytes": 11487,
+      "sha256": "eef54dd7e455f5533083844753542fc7b1a1d5b9749fe73dd6750ac85d0665d1"
+    },
+    {
+      "path": "output/imagegen/pomalu-blank-can-five-scenes/qa/01-studio-details.png",
+      "bytes": 252797,
+      "sha256": "9298af2943da742187ccc074e84792d43262b39d74b8947e2d8710ec868a0bed",
+      "pixels": [
+        900,
+        240
+      ]
+    },
+    {
+      "path": "output/imagegen/pomalu-blank-can-five-scenes/qa/02-wet-stone-details.png",
+      "bytes": 723943,
+      "sha256": "92feb3ba3280cab04673dbf31ccd5e4972eb0b299d9c1a7c9135062a528d8395",
+      "pixels": [
+        680,
+        550
+      ]
+    },
+    {
+      "path": "output/imagegen/pomalu-blank-can-five-scenes/qa/03-ice-overhead-details.png",
+      "bytes": 830659,
+      "sha256": "c724ff7f40291c1727633fcf01c4564dcf4736f2a76787a9eea1ae7866951ff0",
+      "pixels": [
+        870,
+        480
+      ]
+    },
+    {
+      "path": "output/imagegen/pomalu-blank-can-five-scenes/qa/04-concrete-low-details.png",
+      "bytes": 258295,
+      "sha256": "f83c7e423cc9c9e90515de2a8bf918d68b884840cfcfcffa81adf1c2c7a76603",
+      "pixels": [
+        960,
+        220
+      ]
+    },
+    {
+      "path": "output/imagegen/pomalu-blank-can-five-scenes/qa/05-lid-macro-details.png",
+      "bytes": 876525,
+      "sha256": "78282cfb1b2a35b87b56e91e8266228a4b29ed536a61060bea5e425b5d2f5c8c",
+      "pixels": [
+        850,
+        650
+      ]
+    },
+    {
+      "path": "output/imagegen/pomalu-blank-can-five-scenes/render_bases.py",
+      "bytes": 1866,
+      "sha256": "76abab1a3db4d0b751ae26ce16962d7ac73e4b3d2293f1c0c7ef14bf12410918"
+    },
+    {
+      "path": "output/imagegen/pomalu-blank-can-five-scenes/render_low.py",
+      "bytes": 1912,
+      "sha256": "f107284dc91a42a490d35bd56c4ab14502bb9f518a7ca24a824ee1adead93eeb"
+    },
+    {
+      "path": "output/imagegen/pomalu-branded-can-five-scenes/4k/01-studio.png",
+      "bytes": 4880271,
+      "sha256": "d1392676cd2e853a2f4237f42a21c30a5fd9b49799c756529eb9e4af70814f04",
+      "pixels": [
+        3840,
+        2160
+      ]
+    },
+    {
+      "path": "output/imagegen/pomalu-branded-can-five-scenes/4k/02-wet-stone.png",
+      "bytes": 8737790,
+      "sha256": "d55da21d268ae8e4201a04b06c9b503fe4783a0729686a420f0df916d9a6073f",
+      "pixels": [
+        3840,
+        2160
+      ]
+    },
+    {
+      "path": "output/imagegen/pomalu-branded-can-five-scenes/4k/03-ice-overhead.png",
+      "bytes": 11309181,
+      "sha256": "51fa4576c46ee8ebd29d3a3aec03e7c2a1ceefe2291b7709435661f3386169fb",
+      "pixels": [
+        3840,
+        2160
+      ]
+    },
+    {
+      "path": "output/imagegen/pomalu-branded-can-five-scenes/4k/04-concrete-low.png",
+      "bytes": 4632624,
+      "sha256": "43bb3abae1e07ece3bab386e2b9a533940f60899571e82aea7aa1567133de51e",
+      "pixels": [
+        3840,
+        2160
+      ]
+    },
+    {
+      "path": "output/imagegen/pomalu-branded-can-five-scenes/4k/05-lid-macro.png",
+      "bytes": 6046474,
+      "sha256": "762e63e49766a6ba359cf4e91a432b9a2fb849b04a6ba7f4510b93ebfadbb629",
+      "pixels": [
+        3840,
+        2160
+      ]
+    },
+    {
+      "path": "output/imagegen/pomalu-branded-can-five-scenes/bases/01-studio.png",
+      "bytes": 6675281,
+      "sha256": "7950ea2ad6128e0a4dfb8855bb51b8abdbe18d8ce46255d1343ac8557b100669",
+      "pixels": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "path": "output/imagegen/pomalu-branded-can-five-scenes/bases/02-wet-stone.png",
+      "bytes": 6862495,
+      "sha256": "b91cfce4f6b1d55624985ce5303e96836ca449fd747a74f39bc66954ef292ac5",
+      "pixels": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "path": "output/imagegen/pomalu-branded-can-five-scenes/bases/03-ice-overhead.png",
+      "bytes": 6896919,
+      "sha256": "363d70540f11b832d5e06f0469160101503154d826e90fd7d95b3b6ead254d5f",
+      "pixels": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "path": "output/imagegen/pomalu-branded-can-five-scenes/bases/04-concrete-low.png",
+      "bytes": 4990410,
+      "sha256": "01d00190e93ad642e8326188b6d69d276a237a9056b24375301da7c5dbada19f",
+      "pixels": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "path": "output/imagegen/pomalu-branded-can-five-scenes/bases/05-lid-macro.png",
+      "bytes": 7201424,
+      "sha256": "52ba2f4f7881d9a95fec06dedc9518d1766af51084c8ccf3945b3d8a14fa587b",
+      "pixels": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "path": "output/imagegen/pomalu-branded-can-five-scenes/bases/views.json",
+      "bytes": 1863,
+      "sha256": "0bda0d6df828feb0bf1eb6d3bcc8f8774a68942cbb7a6ddb91901b00002d1e92"
+    },
+    {
+      "path": "output/imagegen/pomalu-branded-can-five-scenes/contact-sheet.jpg",
+      "bytes": 662843,
+      "sha256": "99dbcdac68c9bd857aa7a3e75e92d5f42f71dc1e9d0d38de44c79fde9b5d03a5",
+      "pixels": [
+        1600,
+        1494
+      ]
+    },
+    {
+      "path": "output/imagegen/pomalu-branded-can-five-scenes/export.py",
+      "bytes": 3314,
+      "sha256": "a90073636becc907aa67a68c5d6a666362e55a06f2b9923bb1b8cc7727db59a7"
+    },
+    {
+      "path": "output/imagegen/pomalu-branded-can-five-scenes/final-04-prompt.json",
+      "bytes": 4166,
+      "sha256": "fbae6e64d0a893dfd5c5e83a730399b91745c294eca2623212f1ef73ea4ccbda"
+    },
+    {
+      "path": "output/imagegen/pomalu-branded-can-five-scenes/full-hd/01-studio.png",
+      "bytes": 2055261,
+      "sha256": "4651296d6f9dad744ce7260d7767e166952c35b365cdae1e52c193245852b5ec",
+      "pixels": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "path": "output/imagegen/pomalu-branded-can-five-scenes/full-hd/02-wet-stone.png",
+      "bytes": 3128156,
+      "sha256": "741054a30f78a906fcf6ec06695c42f453790046d976d0c0e1d207cb2c7afe7b",
+      "pixels": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "path": "output/imagegen/pomalu-branded-can-five-scenes/full-hd/03-ice-overhead.png",
+      "bytes": 3869333,
+      "sha256": "6422f3d50fc5d865059d309bac1e7b6020f9973bd40d2be66b306c862f2af47d",
+      "pixels": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "path": "output/imagegen/pomalu-branded-can-five-scenes/full-hd/04-concrete-low.png",
+      "bytes": 1979202,
+      "sha256": "15a362171331522c73e1d95aa3d9f50be99758649572279d7c9a8db68036f23c",
+      "pixels": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "path": "output/imagegen/pomalu-branded-can-five-scenes/full-hd/05-lid-macro.png",
+      "bytes": 2397766,
+      "sha256": "bd953f9136f7a245e4425d282f9b985cf76c515b1928260b27c23243ba2453e0",
+      "pixels": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "path": "output/imagegen/pomalu-branded-can-five-scenes/generated-sources.json",
+      "bytes": 890,
+      "sha256": "6bea17256f6b1d235a7208375b425fb7ea6e76d12abdc0a9b33e52526ee1ae35"
+    },
+    {
+      "path": "output/imagegen/pomalu-branded-can-five-scenes/index.html",
+      "bytes": 2610,
+      "sha256": "ab869dc9297bee546576bcef7cfc33d082999a06c4680beea9270bffc82462c6"
+    },
+    {
+      "path": "output/imagegen/pomalu-branded-can-five-scenes/manifest.json",
+      "bytes": 8249,
+      "sha256": "decc03fb84e3add01f367b20ea0af5ef8e291b2593bd5479b7ba6a8f0e38dca2"
+    },
+    {
+      "path": "output/imagegen/pomalu-branded-can-five-scenes/originals/01-studio.png",
+      "bytes": 1828908,
+      "sha256": "e40bc0d3eedd5254a7757dec9b5ca0ba6ce30c4d1cf23df817b51f14126af9cd",
+      "pixels": [
+        1672,
+        941
+      ]
+    },
+    {
+      "path": "output/imagegen/pomalu-branded-can-five-scenes/originals/02-wet-stone.png",
+      "bytes": 2564615,
+      "sha256": "7b64bcbd1aeff772fdf0d23295037ffb719a026fa944c493eeea258a535c9498",
+      "pixels": [
+        1672,
+        941
+      ]
+    },
+    {
+      "path": "output/imagegen/pomalu-branded-can-five-scenes/originals/03-ice-overhead.png",
+      "bytes": 3285787,
+      "sha256": "7d270ef46bd08eeb89716d2836990326b1406f174ebbcd998cdd21bfa13a63f1",
+      "pixels": [
+        1672,
+        941
+      ]
+    },
+    {
+      "path": "output/imagegen/pomalu-branded-can-five-scenes/originals/04-concrete-low.png",
+      "bytes": 1773168,
+      "sha256": "211a46da09d9fb4310d15d5f51415b006fdb5385989036866abc739c9608911e",
+      "pixels": [
+        1672,
+        941
+      ]
+    },
+    {
+      "path": "output/imagegen/pomalu-branded-can-five-scenes/originals/05-lid-macro.png",
+      "bytes": 1958749,
+      "sha256": "5a4ebb09fd763a0d917cc18bd36c03604378c7e544bfcc28eb63fe320d8d5c04",
+      "pixels": [
+        1672,
+        941
+      ]
+    },
+    {
+      "path": "output/imagegen/pomalu-branded-can-five-scenes/package.py",
+      "bytes": 3069,
+      "sha256": "4e5ac2ea53c500c7e71081638df6c996696b2b7e53d20e71a3542fc33b74e87d"
+    },
+    {
+      "path": "output/imagegen/pomalu-branded-can-five-scenes/paper-correction.json",
+      "bytes": 749,
+      "sha256": "01df93b28a8b05ab492ef96958a6807b53188515e6e36fdcc47e5e07650dbc7e"
+    },
+    {
+      "path": "output/imagegen/pomalu-branded-can-five-scenes/pomalu-five-scenes.zip",
+      "bytes": 102224631,
+      "sha256": "ee3ba4dfcf04ca6536e8fe8f93b1d29ea5da9309b879e788145e62904e90c386"
+    },
+    {
+      "path": "output/imagegen/pomalu-branded-can-five-scenes/prompts.json",
+      "bytes": 15040,
+      "sha256": "5d0bb3c5c6419184492fca65197c912a9a21dd8073a81d0e7d935a960cd796d0"
+    },
+    {
+      "path": "output/imagegen/pomalu-branded-can-five-scenes/qa/01-studio-details.png",
+      "bytes": 477685,
+      "sha256": "5fbed1a50af2e5464e278b86f99a9d7838e9634d7fa26eeedda37bd29e30793f",
+      "pixels": [
+        460,
+        820
+      ]
+    },
+    {
+      "path": "output/imagegen/pomalu-branded-can-five-scenes/qa/02-wet-stone-label.png",
+      "bytes": 863307,
+      "sha256": "33a9764c7f1742c22a07488c2499753a6013840959b4f72c49c006d0424c85bd",
+      "pixels": [
+        640,
+        840
+      ]
+    },
+    {
+      "path": "output/imagegen/pomalu-branded-can-five-scenes/qa/02-wet-stone-upright.png",
+      "bytes": 2671294,
+      "sha256": "e22d886325e8c6c42b7833c8d04da194170dd05a1e6b6b72f5b2eafa9378b6a1",
+      "pixels": [
+        1318,
+        1849
+      ]
+    },
+    {
+      "path": "output/imagegen/pomalu-branded-can-five-scenes/qa/03-ice-overhead-label.png",
+      "bytes": 679965,
+      "sha256": "75f714caecc794be3c1b0d389fb681f249d61e03c7b3d872a43f8d3baa35adcc",
+      "pixels": [
+        520,
+        700
+      ]
+    },
+    {
+      "path": "output/imagegen/pomalu-branded-can-five-scenes/qa/03-ice-overhead-upright.png",
+      "bytes": 3303751,
+      "sha256": "f5bc6f8c5b5687decfb0190af696c5aa02cf74c7786194aee3aaaa12eaa5240e",
+      "pixels": [
+        1744,
+        1905
+      ]
+    },
+    {
+      "path": "output/imagegen/pomalu-branded-can-five-scenes/qa/04-details.png",
+      "bytes": 382344,
+      "sha256": "194917862dafe612723916457ac75681b5a6171834e72c5973ed41a3389c1c63",
+      "pixels": [
+        460,
+        820
+      ]
+    },
+    {
+      "path": "output/imagegen/pomalu-branded-can-five-scenes/qa/05-lid-details.png",
+      "bytes": 695079,
+      "sha256": "d66f0a262a884e6824f2149e0b1d916d7eff5591b916ecf6811b883013da5ca8",
+      "pixels": [
+        780,
+        620
+      ]
+    },
+    {
+      "path": "output/imagegen/pomalu-branded-can-five-scenes/render_bases.py",
+      "bytes": 2039,
+      "sha256": "a3fa6045f410649b1562f5abecb3fb71e9533e54b385a22a98b8bf1f548efa74"
+    },
+    {
+      "path": "output/blender/pomalu-can-geometry-fixed/assets/label-color.png",
+      "bytes": 235995,
+      "sha256": "2de04e7eb141db0147c609dedb8bda925804f22df6a3429c1f6bb73e35815bc4",
+      "pixels": [
+        8192,
+        4800
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-can-geometry-fixed/assets/label-layout.json",
+      "bytes": 279,
+      "sha256": "cb9f5fcad66bab5cc596fad95e5f9094f7665d3ccaceec0951ccd1b018440dcf"
+    },
+    {
+      "path": "output/blender/pomalu-can-geometry-fixed/assets/logo-relief.png",
+      "bytes": 96407,
+      "sha256": "9463a14cfb7a027122e795f743f9d9b4b01f01329fc21e1bb46efd7a41820836",
+      "pixels": [
+        8192,
+        4800
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-can-geometry-fixed/build.py",
+      "bytes": 9388,
+      "sha256": "a6ffcfd6bbe8c3221e564d00741ddbc6f8d166b4832b5649b191eb24a4330149"
+    },
+    {
+      "path": "output/blender/pomalu-can-geometry-fixed/finalize.py",
+      "bytes": 2971,
+      "sha256": "55a8021b262f7f08ab1396e68e7ab67a4822293e2ca063023a1b2788f52ff413"
+    },
+    {
+      "path": "output/blender/pomalu-can-geometry-fixed/index.html",
+      "bytes": 1759,
+      "sha256": "935f39062cfae120eb3636beb1f07fb4d8840c83f02759a9d0df59700e3f11f1"
+    },
+    {
+      "path": "output/blender/pomalu-can-geometry-fixed/make_label.py",
+      "bytes": 1359,
+      "sha256": "4e000a2ed79ba1ad43fb53adef746720a8d78c73e7915fb11472900a8618eeec"
+    },
+    {
+      "path": "output/blender/pomalu-can-geometry-fixed/pomalu-geometry-fixed.zip",
+      "bytes": 17098977,
+      "sha256": "f4ed57e1efb7b91c746c007179d0bb2e77e779f895d7d511a637828806a4342f"
+    },
+    {
+      "path": "output/blender/pomalu-can-geometry-fixed/pomalu-light-can-close.blend",
+      "bytes": 8013894,
+      "sha256": "c70e4e0fa6c66f65ade3b855ff1150e545deca9cf0ab85854ccfbc44fe295460"
+    },
+    {
+      "path": "output/blender/pomalu-can-geometry-fixed/pomalu-light-can-fixed-final.blend",
+      "bytes": 8015170,
+      "sha256": "6379d52cf3c425a2534bb33788afebde2cbd76f39c6a7e1d7dfbf683624cf556"
+    },
+    {
+      "path": "output/blender/pomalu-can-geometry-fixed/pomalu-light-can-fixed.blend",
+      "bytes": 8011891,
+      "sha256": "05cacd32c15861f1e2d0c4a757c4ff6c687e4fd3d78d67b3e6b9a59b1855598b"
+    },
+    {
+      "path": "output/blender/pomalu-can-geometry-fixed/qa/geometry-audit.json",
+      "bytes": 1051,
+      "sha256": "c1fcb56e1a10b432fec705f143fd1ed70b50279fb72cbc631a758c7d3a7cb4b6"
+    },
+    {
+      "path": "output/blender/pomalu-can-geometry-fixed/qa/label-flat.png",
+      "bytes": 49933,
+      "sha256": "80ea118377431fa3c134f9dc87fc4e4ac75eeefc9c6d8728950571b4d3972b59",
+      "pixels": [
+        1638,
+        960
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-can-geometry-fixed/qa/verified-final-mesh.json",
+      "bytes": 496,
+      "sha256": "92f22be4445c96dcdd38a44143a7872c32c4fec5afd43362e3743a9d624d09c3"
+    },
+    {
+      "path": "output/blender/pomalu-can-geometry-fixed/refine_close.py",
+      "bytes": 823,
+      "sha256": "6aa7bbd1cfa703468fc4258f9a7e7857394471f88448f221f17e0b472f2881a0"
+    },
+    {
+      "path": "output/blender/pomalu-can-geometry-fixed/renders/diagonal-1080x1350.png",
+      "bytes": 1533237,
+      "sha256": "d2bba9e0e7a8c4f8f71389c33d401dd25e1438cdffb68b017fe5a16168426355",
+      "pixels": [
+        1080,
+        1350
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-can-geometry-fixed/renders/diagonal-preview.png",
+      "bytes": 870640,
+      "sha256": "2a4126d17b306cf3d79105ac4301bda9967ba3d62aa41a0b5fae1eb4a3c6106c",
+      "pixels": [
+        810,
+        1012
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-can-geometry-fixed/renders/label-close-1080x1350.png",
+      "bytes": 1254826,
+      "sha256": "d6e310e934be76e35d45061a1f40b07cc0d68ba6760f119ad6f8766627925b2c",
+      "pixels": [
+        1080,
+        1350
+      ]
+    },
+    {
+      "path": "output/blender/pomalu-can-geometry-fixed/verify.py",
+      "bytes": 2115,
+      "sha256": "424bbecb8d6d5df9648c2e98b8fb9d49e3d41cf6b7d8727da69d84b3e2f7e368"
+    }
+  ]
+}

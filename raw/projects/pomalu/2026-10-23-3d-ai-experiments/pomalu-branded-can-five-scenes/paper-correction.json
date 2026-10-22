@@ -1,0 +1,5 @@
+{
+  "input": "drafts/04-before-paper-refinement.png",
+  "prompt": "Precisely edit this product photograph. Change ONLY the red label material microtexture: remove its coarse orange-peel/leather-like wrinkles, replace with much smoother premium matte coated paper, barely visible fine fibers. Preserve exact color, lighting, cylindrical wrap shape, parallel label edge planes, camera, can silhouette, metal, background and shadows. Preserve all existing text pixel layout and spelling: FREE SPIRIT APERITIVO, 330 ML, pomalu, Still, Ready to mix, turn slowly →. Preserve subtle black logo emboss only, flat small copy. Do not change font, kerning, size, placement or existing artwork. Landscape 16:9.",
+  "output": "originals/04-concrete-low.png"
+}

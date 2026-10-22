@@ -2,8 +2,9 @@
 type: journal
 title: "pomalu — журнал"
 created: 2026-10-22
-updated: 2026-10-22
+updated: 2026-10-23
 sources:
+  - raw/notes/2026-10-23-pomalu-3d-ai-experiments.md
   - raw/projects/pomalu/2026-10-22-can-text-surface-rule.md
   - raw/projects/pomalu/2026-10-22-can-label-conformity-rule.md
   - raw/projects/pomalu/2026-10-22-variant-copy-rule.md
@@ -20,6 +21,10 @@ tags: [pomalu]
 ---
 
 Append-only журнал проєкту [[pomalu]]. Джерело — [вимоги користувача](../../../raw/projects/pomalu/2026-10-22-visual-rules.md).
+
+## [2026-10-23] Експерименти Blender → AI
+
+За запитом Богдана збережено [capture](../../../raw/notes/2026-10-23-pomalu-3d-ai-experiments.md) і знімок метаданих/прев’ю. [[2026-10-23-pomalu-3d-ai-experiments]] розділяє прямі рендери, AI-обробку й збільшені експорти; фіксує невиправлений напис пляшки, повторну генерацію фактури банки та непідтверджений по рядках QA тексту. Приймання не припускається; нових рендерів цього ingest немає.
 
 ## [2026-10-22] Окрема перевірка проєкції тексту
 

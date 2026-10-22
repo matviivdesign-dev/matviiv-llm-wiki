@@ -1,0 +1,59 @@
+{
+  "Body \u2022 straight wall + neck + concave bottom": {
+    "vertices": 155136,
+    "faces": 154626,
+    "boundary_edges_before_modifiers": 0,
+    "nonmanifold_edges_before_modifiers": 0
+  },
+  "Lid \u2022 drawn panel and concentric countersink": {
+    "vertices": 72704,
+    "faces": 72194,
+    "boundary_edges_before_modifiers": 0,
+    "nonmanifold_edges_before_modifiers": 0
+  },
+  "Top \u2022 double-seam rolled rim": {
+    "vertices": 8192,
+    "faces": 8192,
+    "boundary_edges_before_modifiers": 0,
+    "nonmanifold_edges_before_modifiers": 0
+  },
+  "Bottom \u2022 concentric standing bead": {
+    "vertices": 8192,
+    "faces": 8192,
+    "boundary_edges_before_modifiers": 0,
+    "nonmanifold_edges_before_modifiers": 0
+  },
+  "Pull tab \u2022 punched finger hole": {
+    "vertices": 512,
+    "faces": 512,
+    "boundary_edges_before_modifiers": 0,
+    "nonmanifold_edges_before_modifiers": 0
+  },
+  "Tab rivet \u2022 integral rounded head": {
+    "vertices": 1474,
+    "faces": 1536,
+    "boundary_edges_before_modifiers": 0,
+    "nonmanifold_edges_before_modifiers": 0
+  },
+  "label_wrap_check": {
+    "radius_min_m": 0.033064998573864274,
+    "radius_max_m": 0.03306500172484016,
+    "max_radial_error_m": 1.7248401595892915e-09,
+    "normal_axis": "Z",
+    "top_plane_z_m": 0.0989999994635582,
+    "bottom_plane_z_m": 0.013000000268220901,
+    "seam": "rear",
+    "solidify_m": 6e-05,
+    "text": "font-rendered UV texture, not generated text"
+  },
+  "Label \u2022 exact wrap + physical logo relief": {
+    "evaluated_vertices": 4198400,
+    "evaluated_faces": 4198400,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "radius_min_m": 0.0330049954354763,
+    "radius_max_m": 0.03315500169992447,
+    "logo_relief_max_m": 9.000169992447182e-05,
+    "method": "Actual displacement on continuous cylindrical label mesh from exact master logo mask; only logo raised; 60 micron solidify"
+  }
+}

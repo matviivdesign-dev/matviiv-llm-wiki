@@ -1,0 +1,17 @@
+{
+  "source": "raw/projects/pomalu/2026-10-22-labels-700ml-source.html",
+  "canvas": [
+    940,
+    480
+  ],
+  "font": "Geist",
+  "logo": {
+    "size": 98,
+    "weight": 700,
+    "left": 286,
+    "top": 178,
+    "kerning": "one intact font-shaped run"
+  },
+  "adaptation": "Side copy moved to x=300..650 to remain visible on the front of the full 360-degree wrap. Ready to stir replaced by Ready to mix. Source raw HTML unchanged.",
+  "top_bottom_inset_layout_px": 30
+}

@@ -2,8 +2,9 @@
 type: hub
 title: "Me"
 created: 2026-07-26
-updated: 2026-10-22
+updated: 2026-10-23
 sources:
+  - raw/notes/2026-10-23-pomalu-3d-ai-experiments.md
   - raw/projects/pomalu/2026-10-22-mixed-composition-rule.md
   - raw/projects/pomalu/2026-10-22-dynamic-composition-rule.md
   - raw/projects/pomalu/2026-10-22-shape-only-reference-clarification.md
@@ -119,7 +120,9 @@ tags: []
 Хаб персональної wiki. Оновлюється після кожного ingest. Що чекає на мої рішення — [[waiting]]; контрольні
 питання до wiki — [[questions]]; збережені відповіді — `answers/`.
 
-## Зараз (2026-10-22)
+## Зараз (2026-10-23)
+
+23.10: [[pomalu]] — зафіксовано досліди 3D → AI для пляшки й банки 330 ml. Прямі рендери відділено від AI та апскейлу; приймання й точність проєкції тексту не підтверджені. [[2026-10-23-pomalu-3d-ai-experiments]].
 
 22.10: [[pomalu]] — продуктові візуалізації безалкогольного напою. Зафіксовано правила
 геометрії тари, максимальної якості етикетки, рівних відступів, кернінгу, деталей і світла.

@@ -1,0 +1,23 @@
+{
+  "source": "raw/projects/pomalu/2026-10-22-labels-700ml-source.html",
+  "canvas": [
+    940,
+    400
+  ],
+  "font": "Geist",
+  "logo": {
+    "size": 98,
+    "weight": 700,
+    "left": 286,
+    "top": 154,
+    "kerning": "one intact font-shaped run",
+    "whole_word_rotation_degrees": 9
+  },
+  "adaptation": "940x400 working canvas; front copy x=315..635; intact Geist wordmark rotated 9 degrees; original 940x480 raw unchanged.",
+  "top_bottom_inset_layout_px": 24,
+  "background_srgb": "#C72D23",
+  "copy_font_sizes": {
+    "top": 14,
+    "bottom": 15
+  }
+}
