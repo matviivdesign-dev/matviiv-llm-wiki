@@ -147,10 +147,10 @@ tags: [module-build, parity, scope, handoff]
 - [x] `module/Animate#89` Bezier presets: module names + 11 CSS curves — PARTIAL → ✅ 39b41bb
 - [x] `module/Animate#91` Faint line of the current easing + a note when it is another kind — OPEN → ✅ 39b41bb
 - [x] `module/Animate#93` Curve editor: 2–12 points, corner / smooth, double click — PARTIAL → ✅ 39b41bb
-- [ ] `module/Animate#98` Behind a board without a fill: the page's colour — PARTIAL
+- [x] `module/Animate#98` Behind a board without a fill: the page's colour — PARTIAL → ✅ 6cd0391
 - [ ] `module/Animate#104` Two people animating one layer don't overwrite each other — PARTIAL
-- [ ] `module/Animate#107` Agent: keyframes(layer) read; removeKeyframe by time; stagger default 60 ms — PARTIAL
-- [ ] `module/Animate#108` Agent mistakes refused in words — PARTIAL
+- [x] `module/Animate#107` Agent: keyframes(layer) read; removeKeyframe by time; stagger default 60 ms — PARTIAL → ✅ 6cd0391
+- [x] `module/Animate#108` Agent mistakes refused in words — PARTIAL → ✅ 6cd0391
 - [x] `module/Board#14` Empty board's welcome text — OPEN → ✅ db68882
 - [x] `module/Board#17` Frame tool on the bar — PARTIAL (key: DECISION) → ✅ d16aeab (підказка F, клавіша Excalidraw; літери Penpot чекають рішення, [[waiting]])
 - [x] `module/Board#18` "Shapes and connectors" flyout (FigJam) — PARTIAL (keys: DECISION) → ✅ d16aeab (кнопка має свою іконку, як у старому модулі, а не останню фігуру; клавіші чекають рішення)
