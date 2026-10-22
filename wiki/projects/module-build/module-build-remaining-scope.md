@@ -135,9 +135,9 @@ tags: [module-build, parity, scope, handoff]
 - [x] `module/Animate#64` Shift-click toggles a key in and out of the picked — PARTIAL → ✅ 0c754d6
 - [x] `module/Animate#68` Closed layer's lane: a click on a block-span mark moves the cursor — PARTIAL → ✅ 0c754d6
 - [ ] `module/Animate#78` During a moment the design's selection marks hidden; picked layers and the scope outlined where they are then — OPEN
-- [ ] `module/Animate#82` Staged moment: the page round the stage covered — PARTIAL
-- [ ] `module/Animate#83` Leaving a staged moment keeps the picture put — PARTIAL
-- [ ] `module/Animate#84` While exporting: canvas covered "Rendering the video…", presses blocked — PARTIAL
+- [x] `module/Animate#82` Staged moment: the page round the stage covered — PARTIAL → ✅ 4da2a51
+- [x] `module/Animate#83` Leaving a staged moment keeps the picture put — PARTIAL → ✅ 4da2a51
+- [x] `module/Animate#84` While exporting: canvas covered "Rendering the video…", presses blocked — PARTIAL → ✅ 4da2a51
 - [ ] `module/Animate#85` Easing bar (Spring, Bezier, Curve) for the whole mode — PARTIAL
 - [ ] `module/Animate#87` Target list atop the curves window — OPEN
 - [ ] `module/Animate#89` Bezier presets: module names + 11 CSS curves — PARTIAL
