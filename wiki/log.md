@@ -2139,3 +2139,7 @@ qmd refresh пропущено: колекція дивиться на осно�
 
 `0b7a5bd`…`7ab594d`: 85 з 86 пунктів пакета 27, лишилось 120. Джерело: `raw/projects/penpot-ai/2026-10-23-package27-pen3d-sitemap-nodes-slides.md`. Оновлено remaining-scope/project log/hub/me/index;
 нового рішення на кілька проєктів, теми чи питання до Богдана нема (Pen3D#86, #102, Animate#105 уже чекають). qmd refresh пропущено: колекція дивиться на основний checkout з чужою гілкою.
+
+## [2026-10-23] ingest | module.build — тема, handoff і наступний крок після 27q
+
+Дописано до попереднього запису: [[old-checks-find-bugs]] (вид Nodes після reload, інерція камери, непомітно червоний `nodes.mjs`), handoff (893 тести, `nodes.mjs` можна ганяти, `fixtures/documents.mjs`), «Наступний крок» хабу, сміття картинок у сховищі — до Board#72. qmd refresh пропущено з тієї ж причини.
