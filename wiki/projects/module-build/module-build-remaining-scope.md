@@ -131,9 +131,9 @@ tags: [module-build, parity, scope, handoff]
 - [x] `module/Animate#16` View goes to the scene on open, on a scene change and on a stage chosen — PARTIAL → ✅ 30fde47
 - [x] `module/Animate#24` A change plays once right after it is made — OPEN → ✅ 30fde47
 - [x] `module/Animate#47` ⌘ + wheel zooms about the moment under the pointer — PARTIAL → ✅ 30fde47
-- [ ] `module/Animate#61` Drag snapping of bars and keys + auto-scroll at the lane edge — OPEN
-- [ ] `module/Animate#64` Shift-click toggles a key in and out of the picked — PARTIAL
-- [ ] `module/Animate#68` Closed layer's lane: a click on a block-span mark moves the cursor — PARTIAL
+- [x] `module/Animate#61` Drag snapping of bars and keys + auto-scroll at the lane edge — OPEN → ✅ 0c754d6
+- [x] `module/Animate#64` Shift-click toggles a key in and out of the picked — PARTIAL → ✅ 0c754d6
+- [x] `module/Animate#68` Closed layer's lane: a click on a block-span mark moves the cursor — PARTIAL → ✅ 0c754d6
 - [ ] `module/Animate#78` During a moment the design's selection marks hidden; picked layers and the scope outlined where they are then — OPEN
 - [ ] `module/Animate#82` Staged moment: the page round the stage covered — PARTIAL
 - [ ] `module/Animate#83` Leaving a staged moment keeps the picture put — PARTIAL
