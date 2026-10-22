@@ -78,19 +78,19 @@ tags: [module-build, parity, scope, handoff]
 
 **Клавіші** (`01-shortcuts.md`)
 
-- [ ] `old/design: \ / Esc in 3D, Animate` Edit / Preview switch; Esc leaves Preview — PARTIAL
+- [x] `old/design: \ / Esc in 3D, Animate` Edit / Preview switch; Esc leaves Preview — PARTIAL → ✅ 56e1948
 - [ ] `3D ↑ ↓ (⇧ ×10)` 3D number fields step — PARTIAL
 - [ ] `slides ⌫ (extra, not counted)` ⌫ in a slideshow of a page with interactions — PARTIAL
 
 **Меню робочого простору (полотно, головне, шапка)** (`02-menus-workspace.md`)
 
-- [ ] `menus 2b#12` Edit / Preview switch on 3D pages and in Animate — OPEN
+- [x] `menus 2b#12` Edit / Preview switch on 3D pages and in Animate — OPEN → ✅ 56e1948
 
 **Оболонка, латка Penpot, інструменти полотна, нотатки** (`06-module-chrome-canvas.md`)
 
-- [ ] `module/Chrome#78` Edit / Preview switch at the top centre, in a 3D file and in the Animate mode — OPEN
-- [ ] `module/Chrome#79` Preview = the design alone (no handles, hover, guides, board names; 3D grid / gizmo off) — PARTIAL
-- [ ] `module/Chrome#80` Escape leaves the preview; leaving the mode brings the workspace back — OPEN
+- [x] `module/Chrome#78` Edit / Preview switch at the top centre, in a 3D file and in the Animate mode — OPEN → ✅ 56e1948
+- [x] `module/Chrome#79` Preview = the design alone (no handles, hover, guides, board names; 3D grid / gizmo off) — PARTIAL → ✅ 56e1948
+- [x] `module/Chrome#80` Escape leaves the preview; leaving the mode brings the workspace back — OPEN → ✅ 56e1948
 
 **Агент, Sitemap, Nodes, Slides** (`07-module-agent-sitemap-nodes-slides.md`)
 
@@ -110,7 +110,7 @@ tags: [module-build, parity, scope, handoff]
 - [ ] `module/Sitemap#88` Context files kept per sitemap in the file (`ctx:<id>`), gone with Delete sitemap — OPEN
 - [ ] `module/Nodes#4` New file named "Untitled Nodes" — PARTIAL
 - [ ] `module/Nodes#11` Layers list hidden on a Nodes page — PARTIAL
-- [ ] `module/Nodes#12` Right panel hidden by default in a Nodes file; own remembered show/hide — PARTIAL
+- [x] `module/Nodes#12` Right panel hidden by default in a Nodes file; own remembered show/hide — PARTIAL → ✅ db68882
 - [ ] `module/Nodes#29` ⋯ → Open (new tab) / Download for read-only viewers — PARTIAL
 - [ ] `module/Nodes#64` View (pan/zoom) kept per page across reloads — PARTIAL
 - [ ] `module/Nodes#66` React Flow attribution kept — OPEN
@@ -121,7 +121,7 @@ tags: [module-build, parity, scope, handoff]
 
 - [ ] `module/Animate#5` Tool bar keeps only Move and Hand while the mode is open — OPEN
 - [ ] `module/Animate#6` Page minimap hidden while the mode is open — OPEN
-- [ ] `module/Animate#8` Edit / Preview switch in the mode — OPEN
+- [x] `module/Animate#8` Edit / Preview switch in the mode — OPEN → ✅ 56e1948
 - [ ] `module/Animate#12` Mode opened with nothing picked has no scene — PARTIAL
 - [ ] `module/Animate#14` No scene: a line over the canvas "Select a board to animate it" — OPEN
 - [ ] `module/Animate#16` View goes to the scene on open, on a scene change and on a stage chosen — PARTIAL
@@ -143,32 +143,32 @@ tags: [module-build, parity, scope, handoff]
 - [ ] `module/Animate#104` Two people animating one layer don't overwrite each other — PARTIAL
 - [ ] `module/Animate#107` Agent: keyframes(layer) read; removeKeyframe by time; stagger default 60 ms — PARTIAL
 - [ ] `module/Animate#108` Agent mistakes refused in words — PARTIAL
-- [ ] `module/Board#14` Empty board's welcome text — OPEN
+- [x] `module/Board#14` Empty board's welcome text — OPEN → ✅ db68882
 - [ ] `module/Board#17` Frame tool on the bar — PARTIAL (key: DECISION)
 - [ ] `module/Board#18` "Shapes and connectors" flyout (FigJam) — PARTIAL (keys: DECISION)
 - [ ] `module/Board#21` Image tool and its key — PARTIAL (key: DECISION)
-- [ ] `module/Board#23` Export image: Excalidraw's dialog (PNG / SVG / clipboard, background, scale, selection) — PARTIAL
+- [x] `module/Board#23` Export image: Excalidraw's dialog (PNG / SVG / clipboard, background, scale, selection) — PARTIAL → ✅ db68882
 - [ ] `module/Board#25` Sticky tool armed: a ghost follows, a click drops, Esc or another tool disarms — PARTIAL (S: DECISION)
 - [ ] `module/Board#26` Sticky lands open for typing; keys typed that instant go into it — PARTIAL
 - [ ] `module/Board#29` Sticky text: Inter 16 / 1.5, top left, 20 px in, room for the author — PARTIAL
-- [ ] `module/Board#30` Cream sticky's text in the Note's brown #6B4E16 — OPEN
+- [x] `module/Board#30` Cream sticky's text in the Note's brown #6B4E16 — OPEN → ✅ db68882
 - [ ] `module/Board#32` Author line and hint "Type anything, @mention anyone" — PARTIAL
 - [ ] `module/Board#33` FigJam's soft shadow under stickies — OPEN
 - [ ] `module/Board#34` After typing, the whole sticky is selected (was not verified) — PARTIAL
 - [ ] `module/Board#36` Selected sticky, FigJam style: outline + 4 corner squares scaling sticky and text — OPEN
 - [ ] `module/Board#37` Side "+" dot adds a same-size, same-colour sticky 40 px away, open for typing — OPEN
 - [ ] `module/Board#38` Drag from a side dot draws an elbow connector bound to the sticky — OPEN
-- [ ] `module/Board#43` Dot grid 16 px at 100 %, every other dot dropped under 12 px — PARTIAL
-- [ ] `module/Board#44` Light theme board: dark ink — PARTIAL
-- [ ] `module/Board#53` Board view kept per page and over a reload, for every reader — PARTIAL
-- [ ] `module/Board#54` Opening a board shows its kept zoom in the pill and the dots from the first frame (was not verified) — PARTIAL
-- [ ] `module/Board#61` The app's keys on a board: ? ⌥L ⌥I ⌥⌘H G D — PARTIAL
-- [ ] `module/Board#65` Right panel on board pages remembered apart from design pages — PARTIAL
-- [ ] `module/Board#67` Unsaved strokes flushed on leaving the tab — PARTIAL
+- [x] `module/Board#43` Dot grid 16 px at 100 %, every other dot dropped under 12 px — PARTIAL → ✅ db68882
+- [x] `module/Board#44` Light theme board: dark ink — PARTIAL → ✅ db68882
+- [x] `module/Board#53` Board view kept per page and over a reload, for every reader — PARTIAL → ✅ db68882
+- [x] `module/Board#54` Opening a board shows its kept zoom in the pill and the dots from the first frame (was not verified) — PARTIAL → ✅ db68882
+- [x] `module/Board#61` The app's keys on a board: ? ⌥L ⌥I ⌥⌘H G D — PARTIAL → ✅ db68882
+- [x] `module/Board#65` Right panel on board pages remembered apart from design pages — PARTIAL → ✅ db68882
+- [x] `module/Board#67` Unsaved strokes flushed on leaving the tab — PARTIAL → ✅ db68882
 - [ ] `module/Pen3D#9` Card picture retaken ~2.5 s after each change of the first scene — PARTIAL
 - [ ] `module/Pen3D#15` Design tools step aside in a 3D file — PARTIAL
-- [ ] `module/Pen3D#16` Right panel keeps a shown / hidden choice of its own in 3D files — PARTIAL
-- [ ] `module/Pen3D#18` Edit / Preview on a 3D page: the viewport's grid, gizmo, bulbs, size frame hidden — PARTIAL
+- [x] `module/Pen3D#16` Right panel keeps a shown / hidden choice of its own in 3D files — PARTIAL → ✅ db68882
+- [x] `module/Pen3D#18` Edit / Preview on a 3D page: the viewport's grid, gizmo, bulbs, size frame hidden — PARTIAL → ✅ 56e1948
 - [ ] `module/Pen3D#19` Floor grid with dark lines in the light theme — PARTIAL
 - [ ] `module/Pen3D#77` Picker closing: Esc, click outside, the tool again — PARTIAL
 - [ ] `module/Pen3D#78` Picker notes: a file that can't be read says why — PARTIAL
