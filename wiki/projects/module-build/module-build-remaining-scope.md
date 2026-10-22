@@ -144,9 +144,9 @@ tags: [module-build, parity, scope, handoff]
 - [ ] `module/Animate#107` Agent: keyframes(layer) read; removeKeyframe by time; stagger default 60 ms — PARTIAL
 - [ ] `module/Animate#108` Agent mistakes refused in words — PARTIAL
 - [x] `module/Board#14` Empty board's welcome text — OPEN → ✅ db68882
-- [ ] `module/Board#17` Frame tool on the bar — PARTIAL (key: DECISION)
-- [ ] `module/Board#18` "Shapes and connectors" flyout (FigJam) — PARTIAL (keys: DECISION)
-- [ ] `module/Board#21` Image tool and its key — PARTIAL (key: DECISION)
+- [x] `module/Board#17` Frame tool on the bar — PARTIAL (key: DECISION) → ✅ d16aeab (підказка F, клавіша Excalidraw; літери Penpot чекають рішення, [[waiting]])
+- [x] `module/Board#18` "Shapes and connectors" flyout (FigJam) — PARTIAL (keys: DECISION) → ✅ d16aeab (кнопка має свою іконку, як у старому модулі, а не останню фігуру; клавіші чекають рішення)
+- [x] `module/Board#21` Image tool and its key — PARTIAL (key: DECISION) → ✅ d16aeab (⇧K)
 - [x] `module/Board#23` Export image: Excalidraw's dialog (PNG / SVG / clipboard, background, scale, selection) — PARTIAL → ✅ db68882
 - [x] `module/Board#25` Sticky tool armed: a ghost follows, a click drops, Esc or another tool disarms — PARTIAL (S: DECISION) → ✅ c5e359c (кнопка на рейці; S лишилась «кладе одразу» — чекає рішення, [[waiting]])
 - [x] `module/Board#26` Sticky lands open for typing; keys typed that instant go into it — PARTIAL → ✅ c5e359c
