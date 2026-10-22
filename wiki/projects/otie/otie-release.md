@@ -2,7 +2,7 @@
 type: project
 title: "Otie — готовність до релізу 1.0"
 created: 2026-10-16
-updated: 2026-10-18
+updated: 2026-10-23
 status: active
 sources:
   - raw/projects/otie/2026-10-16-release-audit-search-session.md
@@ -10,6 +10,7 @@ sources:
   - raw/projects/otie/2026-10-16-evening-bughunt-sandbox-appstore.md
   - raw/projects/otie/2026-10-17-hunts-2-3-appstore-prep.md
   - raw/projects/otie/2026-10-18-hunts-update-chip-plaque-session.md
+  - raw/projects/otie/2026-10-19-old-copy-jump-to-live-crash.md
   - raw/projects/otie/2026-10-18-evening-chat-switch-hunt-round3.md
 tags: [release, audit, security, licensing]
 ---
@@ -22,6 +23,8 @@ tags: [release, audit, security, licensing]
 
 ## Зараз (2026-10-16, `4e793f1`, не запушено)
 
+- **Оновлення 2026-10-19 (не закомічено):** справжня зустріч упала на 64-й хвилині — живий рядок з усієї сесії
+  переповнив стек. Виправлено з тестами (на старому коді тест валить процес тим самим падінням); не зібрано — [[otie-log]].
 - **Оновлення 2026-10-18:** ще два раунди агентів (28 виправлень і 6 більших) — у `a0aefc2`, запушено о 16:37.
   Аудит іншої сесії (`macos/release-audit-2026-10-18/`, 14 багів): усі 4 P1 виправлено в коді, не закомічено —
   видалення сесії забирало запис копії й стирало аудіо після невдалого видалення транскрипту, журнал міг писати в

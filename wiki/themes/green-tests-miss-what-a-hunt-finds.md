@@ -2,17 +2,18 @@
 type: theme
 title: Зелені тести пропускають те, що знаходить окреме полювання на баги
 created: 2026-10-16
-updated: 2026-10-18
+updated: 2026-10-23
 sources:
   - raw/projects/otie/2026-10-16-production-audit.md
   - raw/projects/otie/2026-10-16-evening-bughunt-sandbox-appstore.md
   - raw/projects/otie/2026-10-17-hunts-2-3-appstore-prep.md
   - raw/projects/otie/2026-10-18-hunts-update-chip-plaque-session.md
   - raw/projects/otie/2026-10-18-evening-chat-switch-hunt-round3.md
+  - raw/projects/otie/2026-10-19-old-copy-jump-to-live-crash.md
 tags: [otie, testing, agents]
 ---
 
-У [[otie]] за три дні (2026-10-16…18) вісім разів набір тестів був повністю зелений, а окреме читання коду агентами (чи
+У [[otie]] за чотири дні (2026-10-16…19) дев'ять разів набір тестів був повністю зелений, а окреме читання коду агентами (чи
 сам Богдан) знаходило справжні баги. Джерела — сирі записи 2026-10-16…18 у шапці. Схожий патерн у module.build —
 [[old-checks-find-bugs]].
 
@@ -44,6 +45,9 @@ tags: [otie, testing, agents]
   регресії від правок того ж дня (видалення забирало запис однойменної сесії; чат відкидав питання при зміні моделі
   того самого постачальника). Звук, що зупинявся при відкритті чату, відтворено лише в справжньому вікні через
   accessibility (`raw/projects/otie/2026-10-18-evening-chat-switch-hunt-round3.md`).
+- 2026-10-19 — справжня зустріч: Otie впав на 64-й хвилині. Жоден тест не тримав у живому рядку тисячі слів і не
+  переписував закомічене іншою кількістю слів; тест, що відтворює падіння, написано лише після звіту про нього
+  (`raw/projects/otie/2026-10-19-old-copy-jump-to-live-crash.md`).
 
 ## Що з цього випливає
 

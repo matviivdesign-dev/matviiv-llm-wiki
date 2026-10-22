@@ -1916,3 +1916,9 @@ index. Рішень у decisions/ нема (лише Otie); теми нема �
 Сирий запис `raw/projects/otie/2026-10-18-evening-chat-switch-hunt-round3.md`. Нова відповідь [[2026-10-18-otie-chat-local-to-cloud]]. Оновлено хаб [[otie]], [[otie-log]],
 [[otie-release]], тему [[green-tests-miss-what-a-hunt-finds]], me, waiting (+1 блок, 8 пунктів; 1 закреслено, 1 частково),
 index. Рішення не заводив — стосується одного проекту. qmd не оновлено: гілка в worktree.
+
+## [2026-10-23] ingest | otie — стара копія після перезавантаження, «До живого», падіння посеред зустрічі
+
+Сирий запис `raw/projects/otie/2026-10-19-old-copy-jump-to-live-crash.md` (Capture подій 2026-10-19). Оновлено хаб [[otie]], [[otie-log]], [[otie-release]], тему
+[[green-tests-miss-what-a-hunt-finds]], me, waiting (+1 блок, 2 пункти; 3 доповнено). Нових сторінок нема — index без
+змін. Рішення не заводив — один проект. qmd не оновлено: гілка в worktree.
