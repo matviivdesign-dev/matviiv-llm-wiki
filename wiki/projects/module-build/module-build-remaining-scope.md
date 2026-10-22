@@ -34,6 +34,9 @@ tags: [module-build, parity, scope, handoff]
 Оновлення 2026-10-22 (`afdd355`): у пакеті 27 закрито 45 з 86 (27e–27i: режим Animate; запис
 `raw/projects/penpot-ai/2026-10-22-package27-animate.md`) — лишилось 160.
 
+Оновлення 2026-10-22 (`ccf149d`): у пакеті 27 закрито 54 з 86 (27j–27l: вікна кривих, агент, збереження анімацій;
+запис `raw/projects/penpot-ai/2026-10-22-package27-animate-curves-and-store.md`) — лишилось 151. Animate — лише #105 (чекає рішення).
+
 | Пакет | Пунктів | Що це |
 |---|---:|---|
 | 26 (решта) ✅ 2026-10-22 | 21 | агент: курсори на полотні, рамкування варіантів, картинки / SVG / контури / булеві й веб-картинки, підказки під тип файла, 3D-критик, контекст кожного повідомлення (файл, сторінка, виділення, sitemap, Nodes, анімації), зупинка при відкритті іншого файла |
@@ -148,7 +151,7 @@ tags: [module-build, parity, scope, handoff]
 - [x] `module/Animate#91` Faint line of the current easing + a note when it is another kind — OPEN → ✅ 39b41bb
 - [x] `module/Animate#93` Curve editor: 2–12 points, corner / smooth, double click — PARTIAL → ✅ 39b41bb
 - [x] `module/Animate#98` Behind a board without a fill: the page's colour — PARTIAL → ✅ 6cd0391
-- [ ] `module/Animate#104` Two people animating one layer don't overwrite each other — PARTIAL
+- [x] `module/Animate#104` Two people animating one layer don't overwrite each other — PARTIAL → ✅ ccf149d
 - [x] `module/Animate#107` Agent: keyframes(layer) read; removeKeyframe by time; stagger default 60 ms — PARTIAL → ✅ 6cd0391
 - [x] `module/Animate#108` Agent mistakes refused in words — PARTIAL → ✅ 6cd0391
 - [x] `module/Board#14` Empty board's welcome text — OPEN → ✅ db68882
