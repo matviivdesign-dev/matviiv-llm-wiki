@@ -2112,3 +2112,9 @@ Frontmatter/sources/new links/raw immutability/append-only log/whitespace пер
 `552c434`: sprintf-js видалено scoped argparse override, Mammoth незмінний; 806 основних і clean UI/CLI checks PASS, audit 0 known findings. Джерела: `raw/notes/2026-10-18-module-build-mammoth-security-plan.md`, `raw/notes/2026-10-18-module-build-mammoth-security-approach.md`, `raw/notes/2026-10-18-module-build-mammoth-security-result.md`.
 Оновлено architecture/hub/project log/me/waiting/index; без live/grants/push/deploy. Далі attachment resource limits; owners відкладені, нової міжпроєктної decision/theme немає.
 Frontmatter/sources/new links/raw immutability/append-only log/whitespace перевірено; qmd refresh пропущено через сторонні pull hooks, індекс може відставати.
+
+## [2026-10-22] ingest | module.build — пакет 26h–26l: решта агента
+
+`52a4f35`…`c682155`: пакет 26 закрито (21 з 21), лишилось 205. Джерело: `raw/projects/penpot-ai/2026-10-22-package26-rest-agent.md`.
+Оновлено remaining-scope/parity/project log/hub/me/waiting/index; нового рішення на кілька проєктів чи теми нема. Нове питання — схема робочої бази.
+qmd refresh пропущено: колекція дивиться на основний checkout (там чужа гілка), правки в worktree гілки ingest/module-build-executable-architecture.

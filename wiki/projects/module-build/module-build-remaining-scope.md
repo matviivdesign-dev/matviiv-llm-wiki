@@ -2,9 +2,10 @@
 type: project
 title: "module.build — що лишилось до переносу 1 в 1 (скоуп)"
 created: 2026-10-17
-updated: 2026-10-17
+updated: 2026-10-22
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-10-22-package26-rest-agent.md
   - raw/projects/penpot-ai/2026-10-17-remaining-scope-audit.md
   - raw/projects/penpot-ai/2026-10-15-reaudit-shortcuts.md
   - raw/projects/penpot-ai/2026-10-15-reaudit-menus.md
@@ -23,9 +24,11 @@ tags: [module-build, parity, scope, handoff]
 
 Із 575 пунктів, відкритих звіркою 2026-10-15, зроблено 350, лишилось 226: частково 149, немає 56, чекає рішення 21.
 
+Оновлення 2026-10-22: пакет 26 закрито (21 з 21, `52a4f35`…`c682155`, запис `raw/projects/penpot-ai/2026-10-22-package26-rest-agent.md`) — лишилось 205.
+
 | Пакет | Пунктів | Що це |
 |---|---:|---|
-| 26 (решта) | 21 | агент: курсори на полотні, рамкування варіантів, картинки / SVG / контури / булеві й веб-картинки, підказки під тип файла, 3D-критик, контекст кожного повідомлення (файл, сторінка, виділення, sitemap, Nodes, анімації), зупинка при відкритті іншого файла |
+| 26 (решта) ✅ 2026-10-22 | 21 | агент: курсори на полотні, рамкування варіантів, картинки / SVG / контури / булеві й веб-картинки, підказки під тип файла, 3D-критик, контекст кожного повідомлення (файл, сторінка, виділення, sitemap, Nodes, анімації), зупинка при відкритті іншого файла |
 | 27 | 86 | модулі: дошка, Animate, Pen 3D (разом ~60), Sitemap, Nodes, Slides, перемикач Edit / Preview |
 | 28 | 3 + 4 рішення + інвентар | дані старого модуля й повний round-trip `.penpot`: 40 видів даних, план 28a–28h (нижче) |
 | 29 | 95 | решта оболонки, полотна, меню, панелей, клавіш, dashboard |
@@ -46,30 +49,30 @@ tags: [module-build, parity, scope, handoff]
 
 **Агент, Sitemap, Nodes, Slides** (`07-module-agent-sitemap-nodes-slides.md`)
 
-- [ ] `module/Chat#29` Composer keeps Send whole in a narrow panel; chips give way; mode chip is its bolt alone — PARTIAL
-- [ ] `module/Chat#55` File header says "generating" (breathing dot) while the agent works — PARTIAL
-- [ ] `module/Chat#57` Chat keeps running and keeps its state while another left tab is open — PARTIAL
-- [ ] `module/Chat#62` Agent cursor on the canvas: named coloured pointer, glides to what it made/changed/looked at, pinned on pan,… — OPEN
-- [ ] `module/Chat#63` Cursor states thinking → editing → looking → reviewing → done — OPEN
-- [ ] `module/Chat#64` Variant cursors "Claude 1/2/3" in their colours, retired after fading — OPEN
-- [ ] `module/Chat#66` While variants work, the view frames all their lanes — OPEN
-- [ ] `module/Chat#67` After: everything each agent left in its lane lined up side by side, selected, zoomed into — PARTIAL
-- [ ] `module/Chat#72` 3D art-director critic in a 3D file (CRITIC_PROMPT_3D) — OPEN
-- [ ] `module/Chat#74` System prompt per kind of file (design / 3D / Nodes) with a 3D quality bar — PARTIAL
-- [ ] `module/Chat#78` Agent can make anything the plugin API allows (images, SVG, paths, booleans…) — PARTIAL
-- [ ] `module/Chat#79` Web images only from IMAGE_HOSTS or sites the designer typed in the chat — OPEN
-- [ ] `module/Chat#83` Opening another file stops the run ("Stopped: another file was opened."); calls refused in the other file — PARTIAL
-- [ ] `module/Chat#85` Message context: file, page, selection (with contexts), user, notes — PARTIAL
-- [ ] `module/Sitemap#74` The sitemap goes with every message on a sitemap page — PARTIAL
-- [ ] `module/Nodes#73` Agent sees the flow with every message — PARTIAL
-- [ ] `module/Nodes#74` Agent rules in a Nodes file: can't edit flows, never create layers there — PARTIAL
+- [x] `module/Chat#29` Composer keeps Send whole in a narrow panel; chips give way; mode chip is its bolt alone — PARTIAL → ✅ 52a4f35
+- [x] `module/Chat#55` File header says "generating" (breathing dot) while the agent works — PARTIAL → ✅ 52a4f35
+- [x] `module/Chat#57` Chat keeps running and keeps its state while another left tab is open — PARTIAL → ✅ 52a4f35
+- [x] `module/Chat#62` Agent cursor on the canvas: named coloured pointer, glides to what it made/changed/looked at, pinned on pan,… — OPEN → ✅ 8c742d0
+- [x] `module/Chat#63` Cursor states thinking → editing → looking → reviewing → done — OPEN → ✅ 8c742d0
+- [x] `module/Chat#64` Variant cursors "Claude 1/2/3" in their colours, retired after fading — OPEN → ✅ 8c742d0 (без курсора в ході мосту, підхопленому після перезавантаження)
+- [x] `module/Chat#66` While variants work, the view frames all their lanes — OPEN → ✅ 8c742d0
+- [x] `module/Chat#67` After: everything each agent left in its lane lined up side by side, selected, zoomed into — PARTIAL → ✅ 8c742d0
+- [x] `module/Chat#72` 3D art-director critic in a 3D file (CRITIC_PROMPT_3D) — OPEN → ✅ 7e2a099
+- [x] `module/Chat#74` System prompt per kind of file (design / 3D / Nodes) with a 3D quality bar — PARTIAL → ✅ 7e2a099
+- [x] `module/Chat#78` Agent can make anything the plugin API allows (images, SVG, paths, booleans…) — PARTIAL → ✅ c682155
+- [x] `module/Chat#79` Web images only from IMAGE_HOSTS or sites the designer typed in the chat — OPEN → ✅ c682155
+- [x] `module/Chat#83` Opening another file stops the run ("Stopped: another file was opened."); calls refused in the other file — PARTIAL → ✅ bd21359
+- [x] `module/Chat#85` Message context: file, page, selection (with contexts), user, notes — PARTIAL → ✅ 7e2a099
+- [x] `module/Sitemap#74` The sitemap goes with every message on a sitemap page — PARTIAL → ✅ 7e2a099
+- [x] `module/Nodes#73` Agent sees the flow with every message — PARTIAL → ✅ 7e2a099
+- [x] `module/Nodes#74` Agent rules in a Nodes file: can't edit flows, never create layers there — PARTIAL → ✅ 7e2a099
 
 **Дошка, Animate, Pen 3D** (`08-module-board-animate-3d.md`)
 
-- [ ] `module/Animate#110` Each message carries the selection board's animations and stage — PARTIAL
-- [ ] `module/Animate#111` Agent guidance: the motion quality bar — PARTIAL
-- [ ] `module/Pen3D#71` Each message carries the scene in brief and the designer's pick — PARTIAL
-- [ ] `module/Pen3D#72` Prompt section for 3D files — PARTIAL
+- [x] `module/Animate#110` Each message carries the selection board's animations and stage — PARTIAL → ✅ 7e2a099 (без прапорця «вкладка Animate відкрита»)
+- [x] `module/Animate#111` Agent guidance: the motion quality bar — PARTIAL → ✅ 7e2a099
+- [x] `module/Pen3D#71` Each message carries the scene in brief and the designer's pick — PARTIAL → ✅ 7e2a099
+- [x] `module/Pen3D#72` Prompt section for 3D files — PARTIAL → ✅ 7e2a099
 
 ### Пакет 27: модулі — 86
 

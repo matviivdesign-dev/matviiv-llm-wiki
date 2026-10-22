@@ -2,9 +2,10 @@
 type: project
 title: "module.build"
 created: 2026-10-03
-updated: 2026-10-18
+updated: 2026-10-22
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-10-22-package26-rest-agent.md
   - raw/notes/2026-10-18-module-build-mammoth-security-result.md
   - raw/notes/2026-10-18-module-build-drizzle-security-result.md
   - raw/notes/2026-10-18-module-build-katex-result.md
@@ -265,7 +266,11 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
   [[module-build-setup]]). Рішення про сервер не прийнято — TBD. 2026-10-09 Богдан: «Можеш все фіксанути. І
   підготувати продукт до проду і спільного використання» — де й як саме сервер, ще TBD.
 
-## Зараз (2026-10-18)
+## Зараз (2026-10-22)
+
+22.10, `c682155`: пакет 26 (агент) закрито — курсор на полотні, версії в смугах, контекст сторінки з кожним
+повідомленням, 3D-критик, контури / картинки / SVG / булеві з картинками лише з дозволених сайтів. 882 юніт-тести,
+arch OK; нічого не запушено. Далі — пакет 27 за [[module-build-remaining-scope]]; схема робочої бази — [[waiting]].
 
 18.10, `552c434`: sprintf-js прибрано через scoped argparse override; Mammoth і Word extractor незмінні.
 806 основних тестів і clean build/UI/CLI checks PASS; audit 0 відомих вразливостей, не повний security audit.

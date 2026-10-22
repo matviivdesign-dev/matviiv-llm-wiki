@@ -2,8 +2,9 @@
 type: hub
 title: "Me"
 created: 2026-07-26
-updated: 2026-10-18
+updated: 2026-10-22
 sources:
+  - raw/projects/penpot-ai/2026-10-22-package26-rest-agent.md
   - raw/notes/2026-10-18-module-build-mammoth-security-result.md
   - raw/notes/2026-10-18-module-build-drizzle-security-result.md
   - raw/notes/2026-10-18-module-build-katex-result.md
@@ -105,7 +106,10 @@ tags: []
 Хаб персональної wiki. Оновлюється після кожного ingest. Що чекає на мої рішення — [[waiting]]; контрольні
 питання до wiki — [[questions]]; збережені відповіді — `answers/`.
 
-## Зараз (2026-10-18)
+## Зараз (2026-10-22)
+
+22.10: перенос [[module-build-next]] продовжено за чек-листом — пакет 26 (агент) закрито `c682155`, лишилось 205 пунктів
+(пакети 27–29) у [[module-build-remaining-scope]]. Схему робочої бази змінено без окремого погодження — [[waiting]].
 
 18.10, `552c434`: sprintf-js прибрано без зміни Word extractor; 806 основних і clean UI/CLI checks PASS.
 Audit 0 відомих вразливостей, не повний security audit. Далі attachment resource limits;
