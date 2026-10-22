@@ -128,9 +128,9 @@ tags: [module-build, parity, scope, handoff]
 - [x] `module/Animate#8` Edit / Preview switch in the mode — OPEN → ✅ 56e1948
 - [x] `module/Animate#12` Mode opened with nothing picked has no scene — PARTIAL → ✅ 3b55768
 - [x] `module/Animate#14` No scene: a line over the canvas "Select a board to animate it" — OPEN → ✅ 3b55768
-- [ ] `module/Animate#16` View goes to the scene on open, on a scene change and on a stage chosen — PARTIAL
-- [ ] `module/Animate#24` A change plays once right after it is made — OPEN
-- [ ] `module/Animate#47` ⌘ + wheel zooms about the moment under the pointer — PARTIAL
+- [x] `module/Animate#16` View goes to the scene on open, on a scene change and on a stage chosen — PARTIAL → ✅ 30fde47
+- [x] `module/Animate#24` A change plays once right after it is made — OPEN → ✅ 30fde47
+- [x] `module/Animate#47` ⌘ + wheel zooms about the moment under the pointer — PARTIAL → ✅ 30fde47
 - [ ] `module/Animate#61` Drag snapping of bars and keys + auto-scroll at the lane edge — OPEN
 - [ ] `module/Animate#64` Shift-click toggles a key in and out of the picked — PARTIAL
 - [ ] `module/Animate#68` Closed layer's lane: a click on a block-span mark moves the cursor — PARTIAL
