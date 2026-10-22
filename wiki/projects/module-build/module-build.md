@@ -5,6 +5,7 @@ created: 2026-10-03
 updated: 2026-10-22
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-10-22-package27-animate.md
   - raw/projects/penpot-ai/2026-10-22-package27-preview-and-board.md
   - raw/projects/penpot-ai/2026-10-22-package26-rest-agent.md
   - raw/notes/2026-10-18-module-build-mammoth-security-result.md
@@ -268,6 +269,11 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
   підготувати продукт до проду і спільного використання» — де й як саме сервер, ще TBD.
 
 ## Зараз (2026-10-22)
+
+22.10, `afdd355`: пакет 27 — 45 з 86: режим Animate як у старому модулі (рамка, вид на сцену, зміна грає раз,
+таймлайн, stage, заслін рендеру, вибране на моменті); виправлено зависання вкладки на копії шару під час моменту.
+885 юніт-тестів, arch OK; нічого не запушено (129 комітів попереду origin). Далі — вікно кривих і решта Animate,
+Pen 3D, Sitemap, Nodes, Slides за [[module-build-remaining-scope]].
 
 22.10, `d16aeab`: пакет 27 — 31 з 86: Edit / Preview на 3D і в Animate, основа дошки, стікери як у старому модулі,
 рейка дошки з групою «Shapes and connectors». 885 юніт-тестів, arch OK; нічого не запушено (124 коміти попереду
