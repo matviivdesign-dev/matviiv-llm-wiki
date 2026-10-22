@@ -123,11 +123,11 @@ tags: [module-build, parity, scope, handoff]
 
 **Дошка, Animate, Pen 3D** (`08-module-board-animate-3d.md`)
 
-- [ ] `module/Animate#5` Tool bar keeps only Move and Hand while the mode is open — OPEN
-- [ ] `module/Animate#6` Page minimap hidden while the mode is open — OPEN
+- [x] `module/Animate#5` Tool bar keeps only Move and Hand while the mode is open — OPEN → ✅ 3b55768
+- [x] `module/Animate#6` Page minimap hidden while the mode is open — OPEN → ✅ 3b55768
 - [x] `module/Animate#8` Edit / Preview switch in the mode — OPEN → ✅ 56e1948
-- [ ] `module/Animate#12` Mode opened with nothing picked has no scene — PARTIAL
-- [ ] `module/Animate#14` No scene: a line over the canvas "Select a board to animate it" — OPEN
+- [x] `module/Animate#12` Mode opened with nothing picked has no scene — PARTIAL → ✅ 3b55768
+- [x] `module/Animate#14` No scene: a line over the canvas "Select a board to animate it" — OPEN → ✅ 3b55768
 - [ ] `module/Animate#16` View goes to the scene on open, on a scene change and on a stage chosen — PARTIAL
 - [ ] `module/Animate#24` A change plays once right after it is made — OPEN
 - [ ] `module/Animate#47` ⌘ + wheel zooms about the moment under the pointer — PARTIAL
