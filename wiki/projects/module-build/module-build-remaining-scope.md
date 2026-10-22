@@ -186,7 +186,7 @@ tags: [module-build, parity, scope, handoff]
 - [x] `module/Pen3D#81` Placed layer named "File · Scene" — PARTIAL → ✅ 0b7a5bd
 - [x] `module/Pen3D#92` "Open 3D file" opens it on that scene — PARTIAL → ✅ 0b7a5bd
 - [x] `module/Pen3D#93` Section status: "Taking the picture…" and the last error — OPEN → ✅ 0b7a5bd
-- [ ] `module/Pen3D#96` Edit view bar: Scene's view inside, a turned layer followed, see-through on its board's colour — PARTIAL
+- [x] `module/Pen3D#96` Edit view bar: Scene's view inside, a turned layer followed, see-through on its board's colour — PARTIAL → ✅ 5664483
 
 ### Пакет 28: дані старого модуля — 3
 
