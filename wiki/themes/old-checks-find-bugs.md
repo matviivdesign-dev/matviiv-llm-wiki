@@ -2,8 +2,9 @@
 type: theme
 title: Перенос старих перевірок знаходить справжні баги нового застосунку
 created: 2026-10-15
-updated: 2026-10-15
+updated: 2026-10-23
 sources:
+  - raw/projects/penpot-ai/2026-10-23-package27-pen3d-sitemap-nodes-slides.md
   - raw/projects/penpot-ai/2026-10-15-grid-picker-palettes.md
   - raw/projects/penpot-ai/2026-10-13-module-tests-animate-nodes-parity.md
   - raw/projects/penpot-ai/2026-10-15-sitemap-notes-spaces-server-fix.md
@@ -36,6 +37,11 @@ e2e, менші за старі, і пункт 8 етапу 4 [[module-build-rew
   (`8a7ae28`; `raw/projects/penpot-ai/2026-10-15-grid-picker-palettes.md`, [[2026-10-15-recapture-fixture-on-intended-change]]).
 - 2026-10-15 — Дошка: зсув стрілками не був кроком undo — ⌘Z стирав останню фігуру; файл після перезавантаження завжди
   відкривався на першій сторінці (`raw/projects/penpot-ai/2026-10-15-slides-zoom-lens-board-parity.md`).
+- 2026-10-23 — Nodes: перевірка «вид той самий після перезавантаження» (стара `ai-flow-view`) показала, що після
+  reload вид не ставився взагалі — ні збережений, ні fit: документ ще не прийшов, а вид уже «поставлено» (`7ab594d`).
+  Pen 3D: нова перевірка «Scene's view, потім Done» знайшла інерцію камери після скидання (`5664483`).
+- 2026-10-23 — `nodes.mjs` падав непомітно ~10 днів: його не ганяли масово (через ComfyUI), а після того як типовою
+  стала вкладка Agent, його клік «у порожнє місце» потрапляв у поле чату (`3ad67dc`; `raw/projects/penpot-ai/2026-10-23-package27-pen3d-sitemap-nodes-slides.md`).
 
 ## Що з цього випливає
 

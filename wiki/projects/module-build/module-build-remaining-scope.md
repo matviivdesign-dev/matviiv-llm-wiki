@@ -322,7 +322,9 @@ tags: [module-build, parity, scope, handoff]
 
 - [ ] `module/Board#9` A page name's tooltip only when the name is cut off — OPEN
 - [ ] `module/Board#69` Pictures ≤ 10 MB, read by who can open the file, written by who can edit — PARTIAL
-- [ ] `module/Board#72` Unused pictures' bytes deleted by the server a month later — OPEN
+- [ ] `module/Board#72` Unused pictures' bytes deleted by the server a month later — OPEN. Сюди ж (знайдено 2026-10-23):
+  старі картинки файлів на дашборді лишаються в сховищі — кожне перезнімання новий asset, а 3D-файл після `5fa1568`
+  перезнімає після кожної зміни; видаляти, лише перевіривши, що копія файлу не ділить той самий asset
 
 ### Чекає рішення Богдана — 21
 
