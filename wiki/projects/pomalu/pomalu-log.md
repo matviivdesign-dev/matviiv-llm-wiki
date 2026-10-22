@@ -4,6 +4,7 @@ title: "pomalu — журнал"
 created: 2026-10-22
 updated: 2026-10-22
 sources:
+  - raw/projects/pomalu/2026-10-22-can-label-conformity-rule.md
   - raw/projects/pomalu/2026-10-22-variant-copy-rule.md
   - raw/projects/pomalu/2026-10-22-tilted-geometry-rule.md
   - raw/projects/pomalu/2026-10-22-mixed-composition-rule.md
@@ -18,6 +19,10 @@ tags: [pomalu]
 ---
 
 Append-only журнал проєкту [[pomalu]]. Джерело — [вимоги користувача](../../../raw/projects/pomalu/2026-10-22-visual-rules.md).
+
+## [2026-10-22] Етикетка повторює геометрію банки
+
+[Пряма вимога та скриншот](../../../raw/projects/pomalu/2026-10-22-can-label-conformity-rule.md): максимально пропрацьовувати етикетку й узгоджувати її з поверхнею банки. Діагональний кадр і макро світлої банки відхилені за якістю етикетки. У AGENTS.md додано перевірку країв, кривизни, перспективи, прилягання й тексту. Нові зображення цього проходу не генерувалися.
 
 ## [2026-10-22] Розділення копії за варіантом
 

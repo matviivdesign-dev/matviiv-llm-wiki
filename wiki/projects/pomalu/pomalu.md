@@ -5,6 +5,7 @@ created: 2026-10-22
 updated: 2026-10-22
 status: active
 sources:
+  - raw/projects/pomalu/2026-10-22-can-label-conformity-rule.md
   - raw/projects/pomalu/2026-10-22-variant-copy-rule.md
   - raw/projects/pomalu/2026-10-22-mixed-composition-rule.md
   - raw/projects/pomalu/2026-10-22-dynamic-composition-rule.md
@@ -20,6 +21,8 @@ tags: [pomalu, packaging, product-photography]
 pomalu — проєкт етикеток і продуктових візуалізацій безалкогольного напою. Мета — максимально реалістична тара та ретельно пропрацьовані етикетка, типографіка, деталі й світло. Джерело — [вимоги Богдана](../../../raw/projects/pomalu/2026-10-22-visual-rules.md); батьківський хаб — [[me]].
 
 ## Зараз (2026-10-22)
+
+- **Етикетка банки точно повторює геометрію корпусу:** кривизна, краї й текст підкоряються одній перспективі; окремий перекіс або хвиля — причина переробити кадр. [Два приклади користувач відхилив](../../../raw/projects/pomalu/2026-10-22-can-label-conformity-rule.md); вони не є еталонами. Детальна перевірка — в AGENTS.md.
 
 - **Копія за варіантом (2026-10-22): світлий — `Slightly sparkling` + `Ready to drink`; темний із кольоровою етикеткою — `Still` + `Ready to mix`.** [Пряма поправка](../../../raw/projects/pomalu/2026-10-22-variant-copy-rule.md). Застосовувати до пляшок і банок; не переносити написи між варіантами. Попередня загальна заміна Ready to stir → Ready to mix тепер стосується темного варіанта.
 
