@@ -4,6 +4,7 @@ title: "pomalu — журнал"
 created: 2026-10-22
 updated: 2026-10-22
 sources:
+  - raw/projects/pomalu/2026-10-22-variant-copy-rule.md
   - raw/projects/pomalu/2026-10-22-tilted-geometry-rule.md
   - raw/projects/pomalu/2026-10-22-mixed-composition-rule.md
   - raw/projects/pomalu/2026-10-22-dynamic-composition-rule.md
@@ -17,6 +18,10 @@ tags: [pomalu]
 ---
 
 Append-only журнал проєкту [[pomalu]]. Джерело — [вимоги користувача](../../../raw/projects/pomalu/2026-10-22-visual-rules.md).
+
+## [2026-10-22] Розділення копії за варіантом
+
+Світлий: `Slightly sparkling` / `Ready to drink`. Темний із кольоровою етикеткою: `Still` / `Ready to mix`. [Capture](../../../raw/projects/pomalu/2026-10-22-variant-copy-rule.md). Виправлено основний кадр світлої банки та п’ять ракурсів; попередні світлі пляшки цього проходу не перегенеровано.
 
 ## [2026-10-22] Посилений контроль у нахилі
 
