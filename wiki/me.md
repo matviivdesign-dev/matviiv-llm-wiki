@@ -4,6 +4,7 @@ title: "Me"
 created: 2026-07-26
 updated: 2026-10-24
 sources:
+  - raw/projects/penpot-ai/2026-10-24-audit-fixes-2.md
   - raw/projects/penpot-ai/2026-10-24-audit-fixes.md
   - raw/projects/penpot-ai/2026-10-22-package27-animate.md
   - raw/projects/penpot-ai/2026-10-22-package27-preview-and-board.md
@@ -111,8 +112,8 @@ tags: []
 
 ## Зараз (2026-10-24)
 
-24.10: у [[module-build-next]] виправлено 10 знахідок аудиту 2026-10-17 і 2 нові баги (`a75e3cf`…`ca5df42`, локально);
-два рішення по аудиту (#3 доступ, #32 межа розміру файлу) — [[waiting]].
+24.10: у [[module-build-next]] закрито аудит 2026-10-17, крім #3 і частини #17 (`a75e3cf`…`d70f258`, локально,
+не запушено); межу розміру файлу зроблено «як у Фігмі» на моє слово. Чекає мого рішення #3 (доступ) — [[waiting]].
 
 23.10: перенос [[module-build-next]] продовжено за чек-листом — пакет 26 (агент) закрито `c682155`; у пакеті 27 (модулі)
 закрито 85 з 86 до `7ab594d` (2026-10-23: Edit / Preview, дошка, Animate, Pen 3D, контекст Sitemap, Nodes, Slides), лишилось 120 пунктів
