@@ -2,8 +2,9 @@
 type: source
 title: "module.build-next — аудит Ponytail (2026-10-17)"
 created: 2026-10-17
-updated: 2026-10-17
+updated: 2026-10-24
 sources:
+  - raw/projects/penpot-ai/2026-10-24-audit-fixes.md
   - raw/notes/2026-10-17-module-build-release-gates-commit.md
   - raw/notes/2026-10-17-module-build-recovery-runtime-gates.md
   - raw/notes/2026-10-17-module-build-http-close-verification.md
@@ -144,3 +145,15 @@ tags: [module-build, audit, security]
   lint/type/arch/docs і 764 тести. Remote CI цього коміту ще не запускали.
 - Dependency review: 0 high/critical, 7 moderate + 4 low. Твердження старого звіту «жодна не досяжна»
   не є прийнятим security verdict: reviewed paths мають межі, KaTeX compatibility upgrade відкритий.
+
+## Стан на 2026-10-24 (`ca5df42`, локально, не запушено)
+
+Звірка й виправлення — `raw/projects/penpot-ai/2026-10-24-audit-fixes.md`. На `7ab594d` з 24 знахідок було виправлено 4 (1, 2, 4, 22), частково 2 (3, 32),
+відкрито 18.
+
+- Виправлено 24.10, кожна з тестом, що без правки падає: 23, 24 (`a75e3cf`), 6, 25 (`bac3f4a`), 7 (`3d36e63`),
+  26 (`275c92b`), 21, 36 (`32b2650`), 28 (`78cc406`, 2 265 → 14 мс), 35 (`ca5df42`). Нові тести знайшли ще два
+  баги: після скрабу фокус ішов у поле і ⌘Z не працював; після втрати WebGL новий рушій не отримував фігур.
+- 5 не підтвердився на реальному файлі (19 539 вузлів): прозорість 16 мс, зсув 19 мс, дублювання 65 мс.
+- 3 і 32 чекають рішення — [[waiting]]. Межа «кілька МБ» для 32 зламала б найбільший файл (14,1 МБ).
+- Лишились: 8, 10, 14, 17, 27, 29, 37.

@@ -2,8 +2,9 @@
 type: journal
 title: "module.build — журнал"
 created: 2026-10-03
-updated: 2026-10-23
+updated: 2026-10-24
 sources:
+  - raw/projects/penpot-ai/2026-10-24-audit-fixes.md
   - raw/projects/penpot-ai/2026-10-23-package27-pen3d-sitemap-nodes-slides.md
   - raw/projects/penpot-ai/2026-10-22-package27-animate.md
   - raw/projects/penpot-ai/2026-10-22-package27-preview-and-board.md
@@ -202,6 +203,14 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-24] Аудит 2026-10-17: 10 знахідок закрито
+
+`a75e3cf` (скраб X/Y: 3× зсув, незакритий жест, фокус у полі блокував ⌘Z), `bac3f4a` (позначки перекриттів і Update
+main з доданою в копію іконкою), `3d36e63` (одночасні вставки — однакові ключі), `275c92b` (пізнє завдання Nodes
+писало старий вузол), `32b2650` (екранування тексту сторінки для агента; `apply_operations` не видаляє сторінку),
+`78cc406` (`editor.subtree`: 2 265 → 14 мс), `ca5df42` (полотно після втрати WebGL). 900 тестів. #5 не підтвердився,
+#3 і #32 — [[waiting]]. Джерело — `raw/projects/penpot-ai/2026-10-24-audit-fixes.md`.
 
 ## [2026-10-23] Пакет 27m–27q: Pen 3D, контекст Sitemap, Nodes, Slides
 
