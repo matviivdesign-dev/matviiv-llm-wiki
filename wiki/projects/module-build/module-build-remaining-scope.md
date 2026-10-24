@@ -5,6 +5,7 @@ created: 2026-10-17
 updated: 2026-10-24
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-10-24-package29-sidebar-dashboard-viewer.md
   - raw/projects/penpot-ai/2026-10-24-package29-workspace-menus.md
   - raw/projects/penpot-ai/2026-10-24-package27-29-keys.md
   - raw/projects/penpot-ai/2026-10-23-package27-pen3d-sitemap-nodes-slides.md
@@ -48,6 +49,9 @@ tags: [module-build, parity, scope, handoff]
 
 Оновлення 2026-10-24 (`0a58069`): у пакеті 29 закрито групу «меню робочого простору» — 11 з 11, `73b7ef2`…`0a58069`
 (запис `raw/projects/penpot-ai/2026-10-24-package29-workspace-menus.md`) — лишилось 102.
+
+Оновлення 2026-10-24 (`eae214d`): у пакеті 29 закрито групу «меню: шари / сторінки / ассети, dashboard, перегляд» —
+14 з 14, `3dcf608`…`eae214d`, і з нею панелі C#25, K13, K14 (запис `raw/projects/penpot-ai/2026-10-24-package29-sidebar-dashboard-viewer.md`) — лишилось 85.
 
 | Пакет | Пунктів | Що це |
 |---|---:|---|
@@ -239,20 +243,20 @@ tags: [module-build, parity, scope, handoff]
 
 **Меню: шари / сторінки / ассети, dashboard, команди, Sources, перегляд, акаунт** (`03-menus-sidebar-dashboard.md`)
 
-- [ ] `menus 3#6` Assets › Components › Duplicate main with several picked — PARTIAL
-- [ ] `menus 3#7` Assets › Components › Show main component with several picked — PARTIAL
-- [ ] `menus 3#8` Assets › linked library typography › "show info" — OPEN
-- [ ] `menus 3#9` Libraries dialog: sample libraries when the team has none — PARTIAL
-- [ ] `menus 3#10` Variables › Import… / Export… as the old module's — PARTIAL
-- [ ] `menus 3#12` Variables window › collection dropdown: Rename / Delete collection — PARTIAL
-- [ ] `menus 3#13` Variables window › mode header right-click menu — PARTIAL
-- [ ] `menus 3#15` Variables window › variable row ⋯ menu — PARTIAL
-- [ ] `menus 3#17` Colour popover › Variables tab on Selected colors (and every fill/stroke row) — PARTIAL
-- [ ] `menus 4a#9` File menu (multi) › Move N files to on UI Libraries and search results — PARTIAL
-- [ ] `menus 4a#12` File menu (multi) › Delete N files on search results — PARTIAL
-- [ ] `menus 5#2` Viewer › Previous / Next buttons in the comments section — PARTIAL
-- [ ] `menus 5#3` Viewer › Reset (back to the first board) — PARTIAL
-- [ ] `menus 5#7` Viewer › Log in or sign up before Comments / Inspect — PARTIAL
+- [x] `menus 3#6` Assets › Components › Duplicate main with several picked — PARTIAL → ✅ 3dcf608
+- [x] `menus 3#7` Assets › Components › Show main component with several picked — PARTIAL → ✅ 3dcf608
+- [x] `menus 3#8` Assets › linked library typography › "show info" — OPEN → ✅ 0ce2bf9
+- [x] `menus 3#9` Libraries dialog: sample libraries when the team has none — PARTIAL → ✅ 1a43bb8
+- [x] `menus 3#10` Variables › Import… / Export… as the old module's — PARTIAL → ✅ 0b771ef
+- [x] `menus 3#12` Variables window › collection dropdown: Rename / Delete collection — PARTIAL → ✅ 4b6f07a
+- [x] `menus 3#13` Variables window › mode header right-click menu — PARTIAL → ✅ 4b6f07a
+- [x] `menus 3#15` Variables window › variable row ⋯ menu — PARTIAL → ✅ 4b6f07a
+- [x] `menus 3#17` Colour popover › Variables tab on Selected colors (and every fill/stroke row) — PARTIAL → ✅ eae214d
+- [x] `menus 4a#9` File menu (multi) › Move N files to on UI Libraries and search results — PARTIAL → ✅ e75d8cb
+- [x] `menus 4a#12` File menu (multi) › Delete N files on search results — PARTIAL → ✅ e75d8cb
+- [x] `menus 5#2` Viewer › Previous / Next buttons in the comments section — PARTIAL → ✅ 74cdd4f
+- [x] `menus 5#3` Viewer › Reset (back to the first board) — PARTIAL → ✅ 74cdd4f
+- [x] `menus 5#7` Viewer › Log in or sign up before Comments / Inspect — PARTIAL → ✅ 74cdd4f
 
 **Панелі Design і піпетка** (`04-panels-design.md`)
 
@@ -263,7 +267,7 @@ tags: [module-build, parity, scope, handoff]
 - [ ] `panels B#34` Layout "+" on non-board shapes and on several layers — PARTIAL
 - [ ] `panels B#35` Several layout boards edited together — PARTIAL
 - [ ] `panels C#15` Stroke caps + swap: when the row shows — PARTIAL
-- [ ] `panels C#25` Selected colors: the variable (token) colours group — PARTIAL
+- [x] `panels C#25` Selected colors: the variable (token) colours group — PARTIAL → ✅ eae214d
 - [ ] `panels C#29` Variable button on a colour row — PARTIAL
 - [ ] `panels C#33` Group fill / group stroke: section titles — PARTIAL
 - [ ] `panels D#17` Fields show the selection's style while editing — PARTIAL
@@ -281,8 +285,8 @@ tags: [module-build, parity, scope, handoff]
 - [ ] `panels I32` Copy structure: no moves into a copy; valid parents — PARTIAL
 - [ ] `panels J4` Component thumbnails for every main — PARTIAL
 - [ ] `panels K10` Bind variables to shape attributes — PARTIAL
-- [ ] `panels K13` Import variables (token files) — PARTIAL
-- [ ] `panels K14` Export variables — PARTIAL
+- [x] `panels K13` Import variables (token files) — PARTIAL → ✅ 0b771ef
+- [x] `panels K14` Export variables — PARTIAL → ✅ 0b771ef
 - [ ] `panels L2` Versions: autosaves grouped by day — PARTIAL
 
 **Оболонка, латка Penpot, інструменти полотна, нотатки** (`06-module-chrome-canvas.md`)

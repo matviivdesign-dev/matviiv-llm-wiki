@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-10-24
 sources:
+  - raw/projects/penpot-ai/2026-10-24-package29-sidebar-dashboard-viewer.md
   - raw/projects/penpot-ai/2026-10-24-package29-workspace-menus.md
   - raw/projects/penpot-ai/2026-10-24-package27-29-keys.md
   - raw/projects/penpot-ai/2026-10-24-audit-fixes-2.md
@@ -206,6 +207,13 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-24] Пакет 29 — меню бічної панелі, dashboard, перегляду (14 з 14)
+
+`3dcf608` (Duplicate / Show main з кількома), `4b6f07a` (вікно змінних: колекції, ⋯ рядка, меню моди), `0ce2bf9`
+(«show info» бібліотечної типографіки), `1a43bb8` (зразкові бібліотеки), `e75d8cb` (Move / Delete N файлів у бібліотеках і
+пошуку), `74cdd4f` (‹ › у всіх розділах, Reset, вхід для Comments / Inspect), `0b771ef` (Import / Export tokens: ZIP,
+папка), `eae214d` (змінна-колір у Selected colors). Разом закрито й панелі C#25, K13, K14. Лишилось 85. Джерело — `raw/projects/penpot-ai/2026-10-24-package29-sidebar-dashboard-viewer.md`.
 
 ## [2026-10-24] Пакет 29 — меню робочого простору (11 з 11)
 
