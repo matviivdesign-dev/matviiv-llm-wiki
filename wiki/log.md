@@ -2199,3 +2199,8 @@ qmd refresh пропущено: колекція дивиться на осно�
 
 Джерело `raw/projects/penpot-ai/2026-10-24-package28e-tokens.md`; оновлено [[module-build-remaining-scope]] (Patch#14 і крок 28e; лишилось 20), хаб, журнал проєкту, [[me]].
 Нових питань до мене нема ([[waiting]] без змін). Рішень на кілька проєктів і тем нема. qmd не оновлено (колекція на іншому checkout).
+
+## [2026-10-24] ingest | module.build — пакет 28f, картинки дошки й Nodes у .penpot
+
+Джерело `raw/projects/penpot-ai/2026-10-24-package28f-page-pictures.md`; оновлено [[module-build-remaining-scope]] (крок 28f; лишилось 20), хаб, журнал проєкту, [[me]].
+Нових питань до мене нема ([[waiting]] без змін). Рішень на кілька проєктів і тем нема. qmd не оновлено (колекція на іншому checkout).

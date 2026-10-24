@@ -7,6 +7,7 @@ sources:
   - raw/projects/penpot-ai/2026-10-24-package29-agent-board.md
   - raw/projects/penpot-ai/2026-10-24-package28-old-module-data.md
   - raw/projects/penpot-ai/2026-10-24-package28e-tokens.md
+  - raw/projects/penpot-ai/2026-10-24-package28f-page-pictures.md
   - raw/projects/penpot-ai/2026-10-24-package29-chrome-canvas.md
   - raw/projects/penpot-ai/2026-10-24-package29-other-panels.md
   - raw/projects/penpot-ai/2026-10-24-package29-design-panels.md
@@ -213,6 +214,12 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-24] Пакет 28f — картинки дошки й Nodes у `.penpot`
+
+`9a09bad`: картинки дошки (assets) і Nodes (PNG у теці файла) йдуть в архів як медіа Penpot; імпорт зберігає
+картинку дошки новим asset, картинку Nodes — у теці нового файла (лише PNG у межах завантаження) і переписує посилання
+в даних сторінки. Рядка медіа без байтів архів не пише. Лишилось 20. Джерело — `raw/projects/penpot-ai/2026-10-24-package28f-page-pictures.md`.
 
 ## [2026-10-24] Пакет 28e — змінні як токени Penpot; шари сторінки-дубліката
 

@@ -8,6 +8,7 @@ sources:
   - raw/projects/penpot-ai/2026-10-24-package29-agent-board.md
   - raw/projects/penpot-ai/2026-10-24-package28-old-module-data.md
   - raw/projects/penpot-ai/2026-10-24-package28e-tokens.md
+  - raw/projects/penpot-ai/2026-10-24-package28f-page-pictures.md
   - raw/projects/penpot-ai/2026-10-24-package29-chrome-canvas.md
   - raw/projects/penpot-ai/2026-10-24-package29-other-panels.md
   - raw/projects/penpot-ai/2026-10-24-package29-design-panels.md
@@ -78,6 +79,8 @@ Canvas#72, Animate#105, Nodes#72, Board#75; Sitemap#94 і Patch#19 закрив 
 
 Оновлення 2026-10-24 (`10d041d`): 28e — змінні як токени Penpot в обидва боки (`70ab0f6`), з ним Patch#14; і
 імпорт більше не губить шари сторінки-дубліката (`10d041d`) (запис `raw/projects/penpot-ai/2026-10-24-package28e-tokens.md`) — лишилось 20.
+
+Оновлення 2026-10-24 (`9a09bad`): 28f — картинки дошки й Nodes їдуть у `.penpot` як медіа й вертаються при імпорті; рядка медіа без байтів архів більше не пише (запис `raw/projects/penpot-ai/2026-10-24-package28f-page-pictures.md`). Пункт аудиту не закрито — лишилось 20.
 
 | Пакет | Пунктів | Що це |
 |---|---:|---|
@@ -404,7 +407,7 @@ plugin data сторінок і файла.
   у форматі носіїв старого модуля (рішення 11).
 - [x] **28d** (✅ `e525e34`) — дані шарів в обидва боки: анімації, правки зображень, 3D-шари, контекст / нотатки / auto layout.
 - [x] **28e** (✅ `70ab0f6`) — змінні в `.penpot`.
-- [ ] **28f** — картинки дошки й Nodes у `.penpot` як медіа.
+- [x] **28f** (✅ `9a09bad`) — картинки дошки й Nodes у `.penpot` як медіа.
 - [ ] **28g** — скрипт переносу з живого старого сервера (після рішень 2–4, 6–9): ті самі id, бібліотеки з
   зв'язками, ai-store, recent, прев'ю, учасники, коментарі, піни, використання й ліміти; `--dry-run`.
 - [ ] **28h** — дані з браузера й Mac (після рішення 5): експорт зі старого origin, «Import from the old
