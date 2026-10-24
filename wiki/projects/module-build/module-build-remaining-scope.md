@@ -2,9 +2,10 @@
 type: project
 title: "module.build — що лишилось до переносу 1 в 1 (скоуп)"
 created: 2026-10-17
-updated: 2026-10-23
+updated: 2026-10-24
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-10-24-package27-29-keys.md
   - raw/projects/penpot-ai/2026-10-23-package27-pen3d-sitemap-nodes-slides.md
   - raw/projects/penpot-ai/2026-10-22-package27-animate.md
   - raw/projects/penpot-ai/2026-10-22-package27-preview-and-board.md
@@ -40,6 +41,9 @@ tags: [module-build, parity, scope, handoff]
 
 Оновлення 2026-10-23 (`7ab594d`): у пакеті 27 закрито 85 з 86 (27m–27q: Pen 3D, контекст Sitemap, Nodes, Slides; запис
 `raw/projects/penpot-ai/2026-10-23-package27-pen3d-sitemap-nodes-slides.md`) — лишилось 120. У пакеті 27 — лише поле 3D ↑↓; Animate#105, Pen3D#86, #102 чекають рішення.
+
+Оновлення 2026-10-24 (`c0dc1d0`): пакет 27 закрито (поле 3D ↑↓, `73abf0a`); у пакеті 29 закрито клавіші — 6 з 95 і
+позалікове «path ↑↓←→» (запис `raw/projects/penpot-ai/2026-10-24-package27-29-keys.md`) — лишилось 113.
 
 | Пакет | Пунктів | Що це |
 |---|---:|---|
@@ -94,7 +98,7 @@ tags: [module-build, parity, scope, handoff]
 **Клавіші** (`01-shortcuts.md`)
 
 - [x] `old/design: \ / Esc in 3D, Animate` Edit / Preview switch; Esc leaves Preview — PARTIAL → ✅ 56e1948
-- [ ] `3D ↑ ↓ (⇧ ×10)` 3D number fields step — PARTIAL
+- [x] `3D ↑ ↓ (⇧ ×10)` 3D number fields step — PARTIAL → ✅ 73abf0a
 - [x] `slides ⌫ (extra, not counted)` ⌫ in a slideshow of a page with interactions — PARTIAL → ✅ 7ab594d
 
 **Меню робочого простору (полотно, головне, шапка)** (`02-menus-workspace.md`)
@@ -207,13 +211,13 @@ tags: [module-build, parity, scope, handoff]
 
 **Клавіші** (`01-shortcuts.md`)
 
-- [ ] `ws/Tools I` eyedropper → selection's fill — PARTIAL
-- [ ] `viewer ⌘A` select every layer of the board — PARTIAL
-- [ ] `old/design: letters on any layout` Cyrillic (non-Latin) letter = the Latin key at that place — PARTIAL
-- [ ] `dashboard extras: project row` ↵ / F2 on a focused project row — OPEN
-- [ ] `dashboard extras: sources group row` ↵ / F2 on a focused set/folder row — PARTIAL
-- [ ] `side browser` every key goes to the bridge's Chromium — PARTIAL
-- [ ] `path ↑↓←→ (extra, not counted)` arrows with no node picked — PARTIAL
+- [x] `ws/Tools I` eyedropper → selection's fill — PARTIAL → ✅ c0dc1d0
+- [x] `viewer ⌘A` select every layer of the board — PARTIAL → ✅ ddb2f54
+- [x] `old/design: letters on any layout` Cyrillic (non-Latin) letter = the Latin key at that place — PARTIAL → ✅ c9c2e2d
+- [x] `dashboard extras: project row` ↵ / F2 on a focused project row — OPEN → ✅ ddb2f54
+- [x] `dashboard extras: sources group row` ↵ / F2 on a focused set/folder row — PARTIAL → ✅ ddb2f54
+- [x] `side browser` every key goes to the bridge's Chromium — PARTIAL → ✅ cd97ac0
+- [x] `path ↑↓←→ (extra, not counted)` arrows with no node picked — PARTIAL → ✅ ddb2f54
 
 **Меню робочого простору (полотно, головне, шапка)** (`02-menus-workspace.md`)
 
