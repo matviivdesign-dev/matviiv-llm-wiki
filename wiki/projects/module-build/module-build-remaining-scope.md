@@ -7,6 +7,7 @@ status: active
 sources:
   - raw/projects/penpot-ai/2026-10-24-package29-agent-board.md
   - raw/projects/penpot-ai/2026-10-24-package28-old-module-data.md
+  - raw/projects/penpot-ai/2026-10-24-package28e-tokens.md
   - raw/projects/penpot-ai/2026-10-24-package29-chrome-canvas.md
   - raw/projects/penpot-ai/2026-10-24-package29-other-panels.md
   - raw/projects/penpot-ai/2026-10-24-package29-design-panels.md
@@ -74,6 +75,9 @@ tags: [module-build, parity, scope, handoff]
 Оновлення 2026-10-24 (`e525e34`): пакет 28a–d — дані старого модуля в `.penpot` (`555bc2a`, `68a8e69`, `e525e34`); з ними
 Canvas#72, Animate#105, Nodes#72, Board#75; Sitemap#94 і Patch#19 закрив ще `d70f258` у нашій формі (запис
 `raw/projects/penpot-ai/2026-10-24-package28-old-module-data.md`) — лишилось 21.
+
+Оновлення 2026-10-24 (`10d041d`): 28e — змінні як токени Penpot в обидва боки (`70ab0f6`), з ним Patch#14; і
+імпорт більше не губить шари сторінки-дубліката (`10d041d`) (запис `raw/projects/penpot-ai/2026-10-24-package28e-tokens.md`) — лишилось 20.
 
 | Пакет | Пунктів | Що це |
 |---|---:|---|
@@ -230,8 +234,8 @@ Canvas#72, Animate#105, Nodes#72, Board#75; Sitemap#94 і Patch#19 закрив 
 
 **Оболонка, латка Penpot, інструменти полотна, нотатки** (`06-module-chrome-canvas.md`)
 
-- [ ] `module/Patch#14` Penpot token sets shown as one-mode collections — PARTIAL
-- [x] `module/Patch#19` Variables travel in a `.penpot` export and back — OPEN → ✅ d70f258 (у нашій формі; токени Penpot — 28e)
+- [x] `module/Patch#14` Penpot token sets shown as one-mode collections — PARTIAL → ✅ 70ab0f6
+- [x] `module/Patch#19` Variables travel in a `.penpot` export and back — OPEN → ✅ d70f258 (у нашій формі), 70ab0f6 (токени Penpot)
 
 **Агент, Sitemap, Nodes, Slides** (`07-module-agent-sitemap-nodes-slides.md`)
 
@@ -399,7 +403,7 @@ plugin data сторінок і файла.
 - [ ] **28c** (імпорт ✅ `68a8e69`; експорт у формі носіїв — після рішення 11, поки наша форма `d70f258`) — дані сторінок в обидва боки: Sitemap, Nodes, 3D-сцени, елементи дошки (без байтів), Make і інше meta —
   у форматі носіїв старого модуля (рішення 11).
 - [x] **28d** (✅ `e525e34`) — дані шарів в обидва боки: анімації, правки зображень, 3D-шари, контекст / нотатки / auto layout.
-- [ ] **28e** — змінні в `.penpot`.
+- [x] **28e** (✅ `70ab0f6`) — змінні в `.penpot`.
 - [ ] **28f** — картинки дошки й Nodes у `.penpot` як медіа.
 - [ ] **28g** — скрипт переносу з живого старого сервера (після рішень 2–4, 6–9): ті самі id, бібліотеки з
   зв'язками, ai-store, recent, прев'ю, учасники, коментарі, піни, використання й ліміти; `--dry-run`.
