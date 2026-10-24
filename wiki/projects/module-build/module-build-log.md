@@ -2,12 +2,13 @@
 type: journal
 title: "module.build — журнал"
 created: 2026-10-03
-updated: 2026-10-24
+updated: 2026-10-25
 sources:
   - raw/projects/penpot-ai/2026-10-24-package29-agent-board.md
   - raw/projects/penpot-ai/2026-10-24-package28-old-module-data.md
   - raw/projects/penpot-ai/2026-10-24-package28e-tokens.md
   - raw/projects/penpot-ai/2026-10-24-package28f-page-pictures.md
+  - raw/projects/penpot-ai/2026-10-25-package28c-carriers-export.md
   - raw/projects/penpot-ai/2026-10-24-package29-chrome-canvas.md
   - raw/projects/penpot-ai/2026-10-24-package29-other-panels.md
   - raw/projects/penpot-ai/2026-10-24-package29-design-panels.md
@@ -214,6 +215,12 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-25] Пакет 28c — дані сторінок у носіях старого модуля
+
+`9758b54`: «роби далі» прочитано як згоду з пропозицією 11; дані дошки, Sitemap, Nodes і 3D експорт пише й на носії
+(приховані прямокутники 1×1, `shared/<ns>`, записи зі штампом `v`/`ts`), решту — нашим JSON; імпорт зливає обидві
+частини. Лишилось 20. Джерело — `raw/projects/penpot-ai/2026-10-25-package28c-carriers-export.md`.
 
 ## [2026-10-24] Пакет 28f — картинки дошки й Nodes у `.penpot`
 

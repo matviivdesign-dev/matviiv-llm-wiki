@@ -2,13 +2,14 @@
 type: project
 title: "module.build — що лишилось до переносу 1 в 1 (скоуп)"
 created: 2026-10-17
-updated: 2026-10-24
+updated: 2026-10-25
 status: active
 sources:
   - raw/projects/penpot-ai/2026-10-24-package29-agent-board.md
   - raw/projects/penpot-ai/2026-10-24-package28-old-module-data.md
   - raw/projects/penpot-ai/2026-10-24-package28e-tokens.md
   - raw/projects/penpot-ai/2026-10-24-package28f-page-pictures.md
+  - raw/projects/penpot-ai/2026-10-25-package28c-carriers-export.md
   - raw/projects/penpot-ai/2026-10-24-package29-chrome-canvas.md
   - raw/projects/penpot-ai/2026-10-24-package29-other-panels.md
   - raw/projects/penpot-ai/2026-10-24-package29-design-panels.md
@@ -81,6 +82,8 @@ Canvas#72, Animate#105, Nodes#72, Board#75; Sitemap#94 і Patch#19 закрив 
 імпорт більше не губить шари сторінки-дубліката (`10d041d`) (запис `raw/projects/penpot-ai/2026-10-24-package28e-tokens.md`) — лишилось 20.
 
 Оновлення 2026-10-24 (`9a09bad`): 28f — картинки дошки й Nodes їдуть у `.penpot` як медіа й вертаються при імпорті; рядка медіа без байтів архів більше не пише (запис `raw/projects/penpot-ai/2026-10-24-package28f-page-pictures.md`). Пункт аудиту не закрито — лишилось 20.
+
+Оновлення 2026-10-25 (`9758b54`): 28c — дані дошки, Sitemap, Nodes і 3D експорт пише й у носії старого модуля; рішення 11 прийнято за пропозицією після «роби далі» (запис `raw/projects/penpot-ai/2026-10-25-package28c-carriers-export.md`) — лишилось 20.
 
 | Пакет | Пунктів | Що це |
 |---|---:|---|
@@ -403,7 +406,7 @@ plugin data сторінок і файла.
   сітку, сітки за замовчуванням, plugin data сторінки й файла, `tokens.json`; приховані обведення, штрих, blur фону.
 - [x] **28b** (✅ `68a8e69`) — види файлів і сторінок (без рішень): `kind` файла і `pageType` сторінки туди й назад; розпізнавання й
   злиття «носіїв» у новому `model/src/old-module-import.ts`; носії більше не імпортуються шарами.
-- [ ] **28c** (імпорт ✅ `68a8e69`; експорт у формі носіїв — після рішення 11, поки наша форма `d70f258`) — дані сторінок в обидва боки: Sitemap, Nodes, 3D-сцени, елементи дошки (без байтів), Make і інше meta —
+- [x] **28c** (імпорт ✅ `68a8e69`; експорт у формі носіїв ✅ `9758b54`, рішення 11 за пропозицією) — дані сторінок в обидва боки: Sitemap, Nodes, 3D-сцени, елементи дошки (без байтів), Make і інше meta —
   у форматі носіїв старого модуля (рішення 11).
 - [x] **28d** (✅ `e525e34`) — дані шарів в обидва боки: анімації, правки зображень, 3D-шари, контекст / нотатки / auto layout.
 - [x] **28e** (✅ `70ab0f6`) — змінні в `.penpot`.
