@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-10-24
 sources:
+  - raw/projects/penpot-ai/2026-10-24-package29-workspace-menus.md
   - raw/projects/penpot-ai/2026-10-24-package27-29-keys.md
   - raw/projects/penpot-ai/2026-10-24-audit-fixes-2.md
   - raw/projects/penpot-ai/2026-10-24-audit-fixes.md
@@ -205,6 +206,13 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-24] Пакет 29 — меню робочого простору (11 з 11)
+
+`73b7ef2` (File глядача; PDF лише з дошками), `24e019b` (Create variant — один), `13dd482` («Yours» — де я писав),
+`453b44d` (Create annotation з полотна), `945dbe4` (Update main для бібліотечної копії), `3a394ac` (Restore main —
+усі копії; бібліотечна стає локальним main), `612af12` (Restore variant, `variantOf`), `7ded4f4` (Export за
+виділенням), `0a58069` (крок зсуву в акаунті, міграція 0003). Лишилось 102. Джерело — `raw/projects/penpot-ai/2026-10-24-package29-workspace-menus.md`.
 
 ## [2026-10-24] Пакет 27 закрито; пакет 29 — клавіші
 

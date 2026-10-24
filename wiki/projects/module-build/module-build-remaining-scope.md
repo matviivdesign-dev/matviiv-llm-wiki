@@ -5,6 +5,7 @@ created: 2026-10-17
 updated: 2026-10-24
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-10-24-package29-workspace-menus.md
   - raw/projects/penpot-ai/2026-10-24-package27-29-keys.md
   - raw/projects/penpot-ai/2026-10-23-package27-pen3d-sitemap-nodes-slides.md
   - raw/projects/penpot-ai/2026-10-22-package27-animate.md
@@ -44,6 +45,9 @@ tags: [module-build, parity, scope, handoff]
 
 Оновлення 2026-10-24 (`c0dc1d0`): пакет 27 закрито (поле 3D ↑↓, `73abf0a`); у пакеті 29 закрито клавіші — 6 з 95 і
 позалікове «path ↑↓←→» (запис `raw/projects/penpot-ai/2026-10-24-package27-29-keys.md`) — лишилось 113.
+
+Оновлення 2026-10-24 (`0a58069`): у пакеті 29 закрито групу «меню робочого простору» — 11 з 11, `73b7ef2`…`0a58069`
+(запис `raw/projects/penpot-ai/2026-10-24-package29-workspace-menus.md`) — лишилось 102.
 
 | Пакет | Пунктів | Що це |
 |---|---:|---|
@@ -221,17 +225,17 @@ tags: [module-build, parity, scope, handoff]
 
 **Меню робочого простору (полотно, головне, шапка)** (`02-menus-workspace.md`)
 
-- [ ] `menus 1#8` Shape menu › Create annotation — PARTIAL
-- [ ] `menus 1#9` Shape menu › Restore main component — PARTIAL
-- [ ] `menus 1#10` Shape menu › Restore variant — OPEN
-- [ ] `menus 1#12` Shape menu › Update main component (library copy) — PARTIAL
-- [ ] `menus 1#13` Shape menu › Create variant — PARTIAL
-- [ ] `menus 2#1` File › Add as Shared Library — PARTIAL
-- [ ] `menus 2#2` File › Unpublish Library — PARTIAL
-- [ ] `menus 2#4` File › Export (⇧⌘E) — PARTIAL
-- [ ] `menus 2#6` File › Export boards as PDF — PARTIAL
-- [ ] `menus 2#7` Preferences › Nudge amount (and theme) kept in the profile — PARTIAL
-- [ ] `menus 2b#5` Comments › Show only your comments ("Yours") — PARTIAL
+- [x] `menus 1#8` Shape menu › Create annotation — PARTIAL → ✅ 453b44d
+- [x] `menus 1#9` Shape menu › Restore main component — PARTIAL → ✅ 3a394ac
+- [x] `menus 1#10` Shape menu › Restore variant — OPEN → ✅ 612af12
+- [x] `menus 1#12` Shape menu › Update main component (library copy) — PARTIAL → ✅ 945dbe4
+- [x] `menus 1#13` Shape menu › Create variant — PARTIAL → ✅ 24e019b
+- [x] `menus 2#1` File › Add as Shared Library — PARTIAL → ✅ 73b7ef2
+- [x] `menus 2#2` File › Unpublish Library — PARTIAL → ✅ 73b7ef2
+- [x] `menus 2#4` File › Export (⇧⌘E) — PARTIAL → ✅ 7ded4f4
+- [x] `menus 2#6` File › Export boards as PDF — PARTIAL → ✅ 73b7ef2
+- [x] `menus 2#7` Preferences › Nudge amount (and theme) kept in the profile — PARTIAL → ✅ 0a58069
+- [x] `menus 2b#5` Comments › Show only your comments ("Yours") — PARTIAL → ✅ 13dd482
 
 **Меню: шари / сторінки / ассети, dashboard, команди, Sources, перегляд, акаунт** (`03-menus-sidebar-dashboard.md`)
 

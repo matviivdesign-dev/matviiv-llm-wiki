@@ -4,6 +4,7 @@ title: "Чекає на Богдана"
 created: 2026-10-12
 updated: 2026-10-24
 sources:
+  - raw/projects/penpot-ai/2026-10-24-package29-workspace-menus.md
   - raw/projects/penpot-ai/2026-10-24-audit-fixes-2.md
   - raw/projects/penpot-ai/2026-10-24-audit-fixes.md
   - raw/projects/penpot-ai/2026-10-22-package26-rest-agent.md
@@ -87,6 +88,10 @@ ingest: що вирішено — закреслюється з датою й л
 
 ## module.build — новий застосунок (`~/module.build-next`)
 
+- 2026-10-24 — **відновлення компонента з бібліотеки** (`3a394ac`): Penpot повертає видалений компонент у саму
+  бібліотеку зі знімка; тут знімків нема, тож копія стає main цього файлу, а бібліотека й інші файли лишаються без
+  нього. Лишити так чи робити знімки видалених компонентів (більша зміна моделі)? Схоже: `variantOf` копії варіанта
+  не пишеться в `.penpot` (`612af12`). Джерело: `raw/projects/penpot-ai/2026-10-24-package29-workspace-menus.md`.
 - 2026-10-24 — **аудит #3, доступ**: чи може будь-хто запрошувати будь-кого у свою особисту команду, і чи ключ Claude
   команди доступний усім, поки не задано `AI_ALLOWED_TEAMS`. Зараз — так і так. [[module-build-next-audit]]
 - 2026-10-24 — ~~**аудит #32, найбільший файл**: межа повідомлення WS «кілька МБ» зламає найбільший наявний файл
@@ -182,7 +187,8 @@ ingest: що вирішено — закреслюється з датою й л
   0001/0002 через `drizzle-kit push` (лише додавання: `assets.uploaded_by`, `asset_teams`, `flow_jobs`) без вашого
   окремого погодження, хоча трек архітектури тримав це за ним. Журналу міграцій нема (`db:migrate check` відмовляє),
   старі картинки без grants закриті. Лишити так, провести adoption за процедурою треку чи повернути базу з копії?
-  Джерело: `raw/projects/penpot-ai/2026-10-22-package26-rest-agent.md`.
+  Джерело: `raw/projects/penpot-ai/2026-10-22-package26-rest-agent.md`. **24.10:** так само, без окремого погодження,
+  додано два nullable стовпці з `0003_nudge_prefs` (`user_prefs.nudge_small`, `nudge_big`) — `raw/projects/penpot-ai/2026-10-24-package29-workspace-menus.md`.
 - 2026-10-15 — пушити `main` `~/module.build-next` на GitHub: він на 76 комітів попереду `origin/main` (разом із
   комітами архітектурного треку); вікі запушено, застосунок — ні. На 2026-10-22 — 120 комітів попереду.
 - 2026-10-15 — пакет 26: подивитись у своєму браузері налаштування агента (під Claude Code — «Connected to Claude Code
