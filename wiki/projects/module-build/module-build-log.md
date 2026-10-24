@@ -5,6 +5,7 @@ created: 2026-10-03
 updated: 2026-10-24
 sources:
   - raw/projects/penpot-ai/2026-10-24-package29-agent-board.md
+  - raw/projects/penpot-ai/2026-10-24-package28-old-module-data.md
   - raw/projects/penpot-ai/2026-10-24-package29-chrome-canvas.md
   - raw/projects/penpot-ai/2026-10-24-package29-other-panels.md
   - raw/projects/penpot-ai/2026-10-24-package29-design-panels.md
@@ -211,6 +212,13 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-24] Пакет 28a–d — дані старого модуля в `.penpot`
+
+`555bc2a`: обидві форми ключів plugin data (`aichat` і `shared/aichat`), приховані й штрихові обведення. `68a8e69`:
+вид файла й дані сторінок з «носіїв» (дошка, Sitemap, Nodes, 3D), носії не стають шарами; новий e2e
+`old-module-import.mjs`. `e525e34`: анімації, правки зображень, 3D-шари — у файл і назад, id 3D-файла мапиться в імпорті
+архіву. Експорт сторінок у формі носіїв — після рішення 11. Лишилось 21. Джерело — `raw/projects/penpot-ai/2026-10-24-package28-old-module-data.md`.
 
 ## [2026-10-24] Пакет 29 — агент (2 з 2), дошка — питання
 

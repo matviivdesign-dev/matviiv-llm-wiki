@@ -6,6 +6,7 @@ updated: 2026-10-24
 status: active
 sources:
   - raw/projects/penpot-ai/2026-10-24-package29-agent-board.md
+  - raw/projects/penpot-ai/2026-10-24-package28-old-module-data.md
   - raw/projects/penpot-ai/2026-10-24-package29-chrome-canvas.md
   - raw/projects/penpot-ai/2026-10-24-package29-other-panels.md
   - raw/projects/penpot-ai/2026-10-24-package29-design-panels.md
@@ -69,6 +70,10 @@ tags: [module-build, parity, scope, handoff]
 
 Оновлення 2026-10-24 (`9a9718a`): у пакеті 29 закрито групу «агент» — 2 з 2 (`df4ec81`, `9a9718a`); Board#69 і #72
 стали питаннями до Богдана (запис `raw/projects/penpot-ai/2026-10-24-package29-agent-board.md`) — лишилось 27.
+
+Оновлення 2026-10-24 (`e525e34`): пакет 28a–d — дані старого модуля в `.penpot` (`555bc2a`, `68a8e69`, `e525e34`); з ними
+Canvas#72, Animate#105, Nodes#72, Board#75; Sitemap#94 і Patch#19 закрив ще `d70f258` у нашій формі (запис
+`raw/projects/penpot-ai/2026-10-24-package28-old-module-data.md`) — лишилось 21.
 
 | Пакет | Пунктів | Що це |
 |---|---:|---|
@@ -226,11 +231,11 @@ tags: [module-build, parity, scope, handoff]
 **Оболонка, латка Penpot, інструменти полотна, нотатки** (`06-module-chrome-canvas.md`)
 
 - [ ] `module/Patch#14` Penpot token sets shown as one-mode collections — PARTIAL
-- [ ] `module/Patch#19` Variables travel in a `.penpot` export and back — OPEN
+- [x] `module/Patch#19` Variables travel in a `.penpot` export and back — OPEN → ✅ d70f258 (у нашій формі; токени Penpot — 28e)
 
 **Агент, Sitemap, Nodes, Slides** (`07-module-agent-sitemap-nodes-slides.md`)
 
-- [ ] `module/Sitemap#94` The sitemap travels in the file's .penpot download / import — OPEN
+- [x] `module/Sitemap#94` The sitemap travels in the file's .penpot download / import — OPEN → ✅ d70f258 (у нашій формі), 68a8e69 (зі старого модуля)
 
 ### Пакет 29: решта оболонки, полотна, меню, панелей, клавіш — 95
 
@@ -369,13 +374,13 @@ tags: [module-build, parity, scope, handoff]
 - [ ] `menus 6#4` Settings › Select UI language — The account part is done (language kept in user_prefs, taken over on sign-in: accountPrefs.ts:21-34, server prefs.ts:18,28). Left: the number of lang…
 - [ ] `panels H11` Right tab name: "Code" vs "Inspect" — Open question for Bogdan. The old module's tab says "Inspect"; ours says "Code" (decision "Prototype, Inspect and the viewer as Penpot's", "Kept: the…
 - [ ] `module/Dashboard#22` Plugins button opens Penpot's plugin manager card — Waits on the plugin-API / "plugins and MCP server menu" question (waiting.md 2026-10-11, 2026-10-15). If ported: a card by the rail's Plugins tool —…
-- [ ] `module/Canvas#72` Layers edited in the old module (aichat/imageEdits + kept-original stroke) keep their edi… — Import reads only aichat/layout, context, note (packages/model/src/penpot-import.ts:317-319, 471). Waits on "importing old-module data". If yes: map… (28)
+- [x] `module/Canvas#72` Layers edited in the old module (aichat/imageEdits + kept-original stroke) keep their edi… — Import reads only aichat/layout, context, note (packages/model/src/penpot-import.ts:317-319, 471). Waits on "importing old-module data". If yes: map… (28) → ✅ e525e34
 - [ ] `module/Patch#42` Sign-in pages: "module.build is a modified version of Penpot (MPL-2.0). Source code · Lic… — routes/Login.tsx has the mark, no notice. The sentence can go in now; its "Source code" and "Licenses" links wait on the About / Source code / Licens… (29)
 - [ ] `module/Patch#44` About dialog: build tag, Penpot version + commit, patch hash, build date; MPL; own source… — ui/AboutDialog.tsx shows the Penpot version, a credit and Penpot / MPL links; decisions package 25d: "Not done: … the About dialog's build tag, Sourc… (29)
-- [ ] `module/Nodes#72` Old module's Nodes files open (carrier "Nodes data", aichat/fileType) — Waits on "importing old-module data". If yes: penpot-import reads page carrier "Nodes data"/"Flow data" (ns `aiflow`: `node:<id>`, `node:<id>:result`… (then 28)
-- [ ] `module/Animate#105` Animations made in the old module read (aianim plugin data) — Waits on "importing old-module data". If yes: penpot-import reads the shapes' shared plugin data namespace `aianim` — `block:<id>` and `keys:<prop>`… (then 28)
+- [x] `module/Nodes#72` Old module's Nodes files open (carrier "Nodes data", aichat/fileType) — Waits on "importing old-module data". If yes: penpot-import reads page carrier "Nodes data"/"Flow data" (ns `aiflow`: `node:<id>`, `node:<id>:result`… (then 28) → ✅ 68a8e69
+- [x] `module/Animate#105` Animations made in the old module read (aianim plugin data) — Waits on "importing old-module data". If yes: penpot-import reads the shapes' shared plugin data namespace `aianim` — `block:<id>` and `keys:<prop>`… (then 28) → ✅ e525e34
 - [ ] `module/Board#42` Selection box picks what it touches — Excalidraw picks only what the box encloses. Waits on waiting.md 2026-10-15 "Дошка: рамка виділення…" (decisions.md "## Board: the old module's check…
-- [ ] `module/Board#75` The old module's board pages carried into the new app (.penpot import) — Waits on "importing old-module data". If yes: the import reads a page's `aichat/pageType` "board" and the hidden carrier's "Board data" (per-element… (then 28)
+- [x] `module/Board#75` The old module's board pages carried into the new app (.penpot import) — Waits on "importing old-module data". If yes: the import reads a page's `aichat/pageType` "board" and the hidden carrier's "Board data" (per-element… (then 28) → ✅ 68a8e69
 - [ ] `module/Pen3D#86` Glass on a see-through picture: the glass shows what's under, the rest stays clear — A see-through scene with glass is taken whole on the colour under the layer (scene3dView.ts:1019): no clear corners. Waits on "live 3D in Present and…
 - [ ] `module/Pen3D#102` Live in Present for every 3D layer: turned ones and see-through ones over any content — A turned layer, or a see-through one over anything but a flat colour, stays a still picture. Same open question. If yes: rotate the live canvas with…
 
@@ -387,13 +392,13 @@ tags: [module-build, parity, scope, handoff]
 формі ключів живого API; `.penpot` зберігає їх як `shared/aichat`, а читач архіву губить напрямні сторінки й
 plugin data сторінок і файла.
 
-- [ ] **28a** — основа читача (без рішень): обидві форми ключів у кожному читачі; архів передає напрямні, піксельну
+- [x] **28a** (✅ `555bc2a`, `d70f258`) — основа читача (без рішень): обидві форми ключів у кожному читачі; архів передає напрямні, піксельну
   сітку, сітки за замовчуванням, plugin data сторінки й файла, `tokens.json`; приховані обведення, штрих, blur фону.
-- [ ] **28b** — види файлів і сторінок (без рішень): `kind` файла і `pageType` сторінки туди й назад; розпізнавання й
+- [x] **28b** (✅ `68a8e69`) — види файлів і сторінок (без рішень): `kind` файла і `pageType` сторінки туди й назад; розпізнавання й
   злиття «носіїв» у новому `model/src/old-module-import.ts`; носії більше не імпортуються шарами.
-- [ ] **28c** — дані сторінок в обидва боки: Sitemap, Nodes, 3D-сцени, елементи дошки (без байтів), Make і інше meta —
+- [ ] **28c** (імпорт ✅ `68a8e69`; експорт у формі носіїв — після рішення 11, поки наша форма `d70f258`) — дані сторінок в обидва боки: Sitemap, Nodes, 3D-сцени, елементи дошки (без байтів), Make і інше meta —
   у форматі носіїв старого модуля (рішення 11).
-- [ ] **28d** — дані шарів в обидва боки: анімації, правки зображень, 3D-шари, контекст / нотатки / auto layout.
+- [x] **28d** (✅ `e525e34`) — дані шарів в обидва боки: анімації, правки зображень, 3D-шари, контекст / нотатки / auto layout.
 - [ ] **28e** — змінні в `.penpot`.
 - [ ] **28f** — картинки дошки й Nodes у `.penpot` як медіа.
 - [ ] **28g** — скрипт переносу з живого старого сервера (після рішень 2–4, 6–9): ті самі id, бібліотеки з
