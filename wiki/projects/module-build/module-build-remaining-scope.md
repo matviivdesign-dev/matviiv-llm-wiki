@@ -5,6 +5,7 @@ created: 2026-10-17
 updated: 2026-10-24
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-10-24-package29-chrome-canvas.md
   - raw/projects/penpot-ai/2026-10-24-package29-other-panels.md
   - raw/projects/penpot-ai/2026-10-24-package29-design-panels.md
   - raw/projects/penpot-ai/2026-10-24-package29-sidebar-dashboard-viewer.md
@@ -60,6 +61,10 @@ tags: [module-build, parity, scope, handoff]
 
 Оновлення 2026-10-24 (`057fad0`): у пакеті 29 закрито групу «інші панелі» — 6 з 6, `31b77b6`…`057fad0` (запис
 `raw/projects/penpot-ai/2026-10-24-package29-other-panels.md`) — лишилось 63.
+
+Оновлення 2026-10-24 (`c6bf776`): у пакеті 29 закрито групу «оболонка, латка Penpot, інструменти полотна» — 33 з 33,
+`0e363ae`…`c6bf776` (Chrome#29, Patch#13 були зроблені раніше), і Board#9 (`4dbb9da`) (запис
+`raw/projects/penpot-ai/2026-10-24-package29-chrome-canvas.md`) — лишилось 29.
 
 | Пакет | Пунктів | Що це |
 |---|---:|---|
@@ -299,39 +304,39 @@ tags: [module-build, parity, scope, handoff]
 
 **Оболонка, латка Penpot, інструменти полотна, нотатки** (`06-module-chrome-canvas.md`)
 
-- [ ] `module/Dashboard#19` No flash of "empty" states while a list loads — OPEN
-- [ ] `module/Chrome#6` Menus / dropdowns never clipped by a panel edge — PARTIAL
-- [ ] `module/Chrome#16` Board / 3D / Nodes pages keep their own right-panel state (hidden at first), no glide on switch — OPEN
-- [ ] `module/Chrome#29` "generating" state, dot breathing, while the agent works — PARTIAL
-- [ ] `module/Chrome#30` "Library" chip after the project name for a shared library — OPEN
-- [ ] `module/Chrome#50` Tip on a vertical bar: 8 px right; to the next button it is there at once and slides — PARTIAL
-- [ ] `module/Chrome#51` A tip goes above its element when there's no room below — OPEN
-- [ ] `module/Chrome#59` A click on the avatars opens the people list — OPEN
-- [ ] `module/Chrome#60` Profile photos on avatars and in the list — PARTIAL
-- [ ] `module/Chrome#63` One cursor everywhere: the arrow on panels, buttons, panes; I-beam in text fields — OPEN
-- [ ] `module/Chrome#68` Canvas colour remembered per file: first frame (load, page switch) has it — PARTIAL
-- [ ] `module/Chrome#70` Page canvas colour as an 8-digit hex (alpha); dragging in the picker doesn't blink — PARTIAL
-- [ ] `module/Chrome#73` A field Penpot turns off dimmed to 40 % with the not-allowed pointer — PARTIAL
-- [ ] `module/Chrome#83` The page colour from the very first frame (no white page) — PARTIAL
-- [ ] `module/Chrome#84` Loading skeleton of the workspace at last time's layout, swapped with nothing moving — OPEN
-- [ ] `module/Chrome#85` Skeleton again when a file is opened from the dashboard; it never stays — OPEN
-- [ ] `module/Chrome#92` Shortcuts on any keyboard layout — PARTIAL
-- [ ] `module/Canvas#5` A second click on the Hand button turns it off — OPEN
-- [ ] `module/Canvas#6` Cursor `grab` over the canvas, `grabbing` during the drag — PARTIAL
-- [ ] `module/Canvas#18` Alt's measured distances (selection → hovered shape) survive a lens zoom — PARTIAL
-- [ ] `module/Canvas#37` Our render-wasm build: tiles while moving, shapes onto tiles, ⅓ GPU memory, no ghosts, fresh index buffers — PARTIAL
-- [ ] `module/Canvas#41` A preview is taken only once the page is complete (fonts, images) — OPEN
-- [ ] `module/Canvas#42` Lost GPU context: the renderer restarts; a note after 8 s or 3 losses in 10 min — OPEN
-- [ ] `module/Canvas#44` A buffer left taken after an engine error doesn't kill the canvas ("Bytes already allocated") — OPEN
-- [ ] `module/Canvas#61` Exposure ±2 stops in linear light, exact per-value table (brighter never darkens) — PARTIAL
-- [ ] `module/Canvas#63` Each adjustment's number shown and typeable — PARTIAL
-- [ ] `module/Canvas#64` Double-click sets 0 on the slider or on the name — PARTIAL
-- [ ] `module/Canvas#71` A picture that fails to load says so and is loaded again next time — PARTIAL
-- [ ] `module/Patch#13` Variable row ⋮: Rename, Duplicate, Delete — PARTIAL
-- [ ] `module/Patch#18` Many modes: scrollbars visible, wheel along the modes, Name column stays — PARTIAL
-- [ ] `module/Patch#26` Number variables on numeric fields — PARTIAL
-- [ ] `module/Patch#35` Fonts while a file loads: a failed font retried after 2 s and 10 s; 30 s timeout; images time out — PARTIAL
-- [ ] `module/Patch#45` Favicon (72 px png, .ico 16/32/48) and link preview (1200×630) — OPEN
+- [x] `module/Dashboard#19` No flash of "empty" states while a list loads — OPEN → ✅ c4b028a
+- [x] `module/Chrome#6` Menus / dropdowns never clipped by a panel edge — PARTIAL → ✅ abb31c4
+- [x] `module/Chrome#16` Board / 3D / Nodes pages keep their own right-panel state (hidden at first), no glide on switch — OPEN → ✅ 33559cd
+- [x] `module/Chrome#29` "generating" state, dot breathing, while the agent works — PARTIAL → ✅ 52a4f35 (ще 2026-10-22)
+- [x] `module/Chrome#30` "Library" chip after the project name for a shared library — OPEN → ✅ a53bb2d
+- [x] `module/Chrome#50` Tip on a vertical bar: 8 px right; to the next button it is there at once and slides — PARTIAL → ✅ eee468c
+- [x] `module/Chrome#51` A tip goes above its element when there's no room below — OPEN → ✅ 4b84893
+- [x] `module/Chrome#59` A click on the avatars opens the people list — OPEN → ✅ 7238b73
+- [x] `module/Chrome#60` Profile photos on avatars and in the list — PARTIAL → ✅ b51c8d1
+- [x] `module/Chrome#63` One cursor everywhere: the arrow on panels, buttons, panes; I-beam in text fields — OPEN → ✅ decc463
+- [x] `module/Chrome#68` Canvas colour remembered per file: first frame (load, page switch) has it — PARTIAL → ✅ aa31f6b
+- [x] `module/Chrome#70` Page canvas colour as an 8-digit hex (alpha); dragging in the picker doesn't blink — PARTIAL → ✅ fe550e3 (як у старому модулі: колір без альфи)
+- [x] `module/Chrome#73` A field Penpot turns off dimmed to 40 % with the not-allowed pointer — PARTIAL → ✅ b3e4901
+- [x] `module/Chrome#83` The page colour from the very first frame (no white page) — PARTIAL → ✅ b70cc46
+- [x] `module/Chrome#84` Loading skeleton of the workspace at last time's layout, swapped with nothing moving — OPEN → ✅ 7246901
+- [x] `module/Chrome#85` Skeleton again when a file is opened from the dashboard; it never stays — OPEN → ✅ 7246901
+- [x] `module/Chrome#92` Shortcuts on any keyboard layout — PARTIAL → ✅ a0f37d3
+- [x] `module/Canvas#5` A second click on the Hand button turns it off — OPEN → ✅ 0e363ae
+- [x] `module/Canvas#6` Cursor `grab` over the canvas, `grabbing` during the drag — PARTIAL → ✅ 0e363ae
+- [x] `module/Canvas#18` Alt's measured distances (selection → hovered shape) survive a lens zoom — PARTIAL → ✅ d2e0e92
+- [x] `module/Canvas#37` Our render-wasm build: tiles while moving, shapes onto tiles, ⅓ GPU memory, no ghosts, fresh index buffers — PARTIAL → ✅ 197e173
+- [x] `module/Canvas#41` A preview is taken only once the page is complete (fonts, images) — OPEN → ✅ 738a61d
+- [x] `module/Canvas#42` Lost GPU context: the renderer restarts; a note after 8 s or 3 losses in 10 min — OPEN → ✅ c6bf776 (перезапуск — ca5df42)
+- [x] `module/Canvas#44` A buffer left taken after an engine error doesn't kill the canvas ("Bytes already allocated") — OPEN → ✅ c12d7a9
+- [x] `module/Canvas#61` Exposure ±2 stops in linear light, exact per-value table (brighter never darkens) — PARTIAL → ✅ a4fdeb4
+- [x] `module/Canvas#63` Each adjustment's number shown and typeable — PARTIAL → ✅ f9baa56
+- [x] `module/Canvas#64` Double-click sets 0 on the slider or on the name — PARTIAL → ✅ f9baa56
+- [x] `module/Canvas#71` A picture that fails to load says so and is loaded again next time — PARTIAL → ✅ f9baa56
+- [x] `module/Patch#13` Variable row ⋮: Rename, Duplicate, Delete — PARTIAL → ✅ 4b6f07a
+- [x] `module/Patch#18` Many modes: scrollbars visible, wheel along the modes, Name column stays — PARTIAL → ✅ 615a414
+- [x] `module/Patch#26` Number variables on numeric fields — PARTIAL → ✅ 390a62c
+- [x] `module/Patch#35` Fonts while a file loads: a failed font retried after 2 s and 10 s; 30 s timeout; images time out — PARTIAL → ✅ 0941662
+- [x] `module/Patch#45` Favicon (72 px png, .ico 16/32/48) and link preview (1200×630) — OPEN → ✅ 8547e64
 
 **Агент, Sitemap, Nodes, Slides** (`07-module-agent-sitemap-nodes-slides.md`)
 
@@ -340,7 +345,7 @@ tags: [module-build, parity, scope, handoff]
 
 **Дошка, Animate, Pen 3D** (`08-module-board-animate-3d.md`)
 
-- [ ] `module/Board#9` A page name's tooltip only when the name is cut off — OPEN
+- [x] `module/Board#9` A page name's tooltip only when the name is cut off — OPEN → ✅ 4dbb9da
 - [ ] `module/Board#69` Pictures ≤ 10 MB, read by who can open the file, written by who can edit — PARTIAL
 - [ ] `module/Board#72` Unused pictures' bytes deleted by the server a month later — OPEN. Сюди ж (знайдено 2026-10-23):
   старі картинки файлів на дашборді лишаються в сховищі — кожне перезнімання новий asset, а 3D-файл після `5fa1568`
