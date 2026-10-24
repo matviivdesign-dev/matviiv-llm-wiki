@@ -5,6 +5,7 @@ created: 2026-10-17
 updated: 2026-10-24
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-10-24-package29-agent-board.md
   - raw/projects/penpot-ai/2026-10-24-package29-chrome-canvas.md
   - raw/projects/penpot-ai/2026-10-24-package29-other-panels.md
   - raw/projects/penpot-ai/2026-10-24-package29-design-panels.md
@@ -65,6 +66,9 @@ tags: [module-build, parity, scope, handoff]
 Оновлення 2026-10-24 (`c6bf776`): у пакеті 29 закрито групу «оболонка, латка Penpot, інструменти полотна» — 33 з 33,
 `0e363ae`…`c6bf776` (Chrome#29, Patch#13 були зроблені раніше), і Board#9 (`4dbb9da`) (запис
 `raw/projects/penpot-ai/2026-10-24-package29-chrome-canvas.md`) — лишилось 29.
+
+Оновлення 2026-10-24 (`9a9718a`): у пакеті 29 закрито групу «агент» — 2 з 2 (`df4ec81`, `9a9718a`); Board#69 і #72
+стали питаннями до Богдана (запис `raw/projects/penpot-ai/2026-10-24-package29-agent-board.md`) — лишилось 27.
 
 | Пакет | Пунктів | Що це |
 |---|---:|---|
@@ -340,14 +344,14 @@ tags: [module-build, parity, scope, handoff]
 
 **Агент, Sitemap, Nodes, Slides** (`07-module-agent-sitemap-nodes-slides.md`)
 
-- [ ] `module/Chat#100` A deleted board leaves nothing behind on the WebGL canvas — PARTIAL
-- [ ] `module/Chat#101` One pointer cursor everywhere; a resize handle keeps its cursor through the drag — OPEN
+- [x] `module/Chat#100` A deleted board leaves nothing behind on the WebGL canvas — PARTIAL → ✅ df4ec81 (виправлення в рушії не спрацьовувало: сторінка йшла в рушій наново)
+- [x] `module/Chat#101` One pointer cursor everywhere; a resize handle keeps its cursor through the drag — OPEN → ✅ 9a9718a (стрілка — decc463)
 
 **Дошка, Animate, Pen 3D** (`08-module-board-animate-3d.md`)
 
 - [x] `module/Board#9` A page name's tooltip only when the name is cut off — OPEN → ✅ 4dbb9da
-- [ ] `module/Board#69` Pictures ≤ 10 MB, read by who can open the file, written by who can edit — PARTIAL
-- [ ] `module/Board#72` Unused pictures' bytes deleted by the server a month later — OPEN. Сюди ж (знайдено 2026-10-23):
+- [ ] `module/Board#69` Pictures ≤ 10 MB, read by who can open the file, written by who can edit — PARTIAL → доступ є (приватні медіа, 17.10); межа 20 чи 10 МБ — питання в [[waiting]] (2026-10-24)
+- [ ] `module/Board#72` Unused pictures' bytes deleted by the server a month later — OPEN → питання в [[waiting]] (2026-10-24). Сюди ж (знайдено 2026-10-23):
   старі картинки файлів на дашборді лишаються в сховищі — кожне перезнімання новий asset, а 3D-файл після `5fa1568`
   перезнімає після кожної зміни; видаляти, лише перевіривши, що копія файлу не ділить той самий asset
 
