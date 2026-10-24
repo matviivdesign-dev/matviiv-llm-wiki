@@ -5,6 +5,7 @@ created: 2026-10-17
 updated: 2026-10-24
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-10-24-package29-design-panels.md
   - raw/projects/penpot-ai/2026-10-24-package29-sidebar-dashboard-viewer.md
   - raw/projects/penpot-ai/2026-10-24-package29-workspace-menus.md
   - raw/projects/penpot-ai/2026-10-24-package27-29-keys.md
@@ -52,6 +53,9 @@ tags: [module-build, parity, scope, handoff]
 
 Оновлення 2026-10-24 (`eae214d`): у пакеті 29 закрито групу «меню: шари / сторінки / ассети, dashboard, перегляд» —
 14 з 14, `3dcf608`…`eae214d`, і з нею панелі C#25, K13, K14 (запис `raw/projects/penpot-ai/2026-10-24-package29-sidebar-dashboard-viewer.md`) — лишилось 85.
+
+Оновлення 2026-10-24 (`9e405e5`): у пакеті 29 закрито групу «панелі Design і піпетка» — 16 з 16, `76e023e`…`9e405e5`
+(C#25 ще в `eae214d`), і з нею панелі K10 (запис `raw/projects/penpot-ai/2026-10-24-package29-design-panels.md`) — лишилось 69.
 
 | Пакет | Пунктів | Що це |
 |---|---:|---|
@@ -260,22 +264,22 @@ tags: [module-build, parity, scope, handoff]
 
 **Панелі Design і піпетка** (`04-panels-design.md`)
 
-- [ ] `panels A#13` Multi-selection: shared sections with Mixed — PARTIAL
-- [ ] `panels A#20` Bind a field to a variable — PARTIAL
-- [ ] `panels A#21` Selection title with the kind's icon — PARTIAL
-- [ ] `panels A#24` Title row adds / folds — PARTIAL
-- [ ] `panels B#34` Layout "+" on non-board shapes and on several layers — PARTIAL
-- [ ] `panels B#35` Several layout boards edited together — PARTIAL
-- [ ] `panels C#15` Stroke caps + swap: when the row shows — PARTIAL
+- [x] `panels A#13` Multi-selection: shared sections with Mixed — PARTIAL → ✅ e4e7534
+- [x] `panels A#20` Bind a field to a variable — PARTIAL → ✅ 42273b2
+- [x] `panels A#21` Selection title with the kind's icon — PARTIAL → ✅ 76e023e
+- [x] `panels A#24` Title row adds / folds — PARTIAL → ✅ 76e023e
+- [x] `panels B#34` Layout "+" on non-board shapes and on several layers — PARTIAL → ✅ e4e7534
+- [x] `panels B#35` Several layout boards edited together — PARTIAL → ✅ e4e7534
+- [x] `panels C#15` Stroke caps + swap: when the row shows — PARTIAL → ✅ 76e023e
 - [x] `panels C#25` Selected colors: the variable (token) colours group — PARTIAL → ✅ eae214d
-- [ ] `panels C#29` Variable button on a colour row — PARTIAL
-- [ ] `panels C#33` Group fill / group stroke: section titles — PARTIAL
-- [ ] `panels D#17` Fields show the selection's style while editing — PARTIAL
-- [ ] `panels D#21` Applied typography entry — PARTIAL
-- [ ] `panels E#9` Variant errors, property order — PARTIAL
-- [ ] `panels F#11` Colour / Variables switch in the picker: where it shows — PARTIAL
-- [ ] `panels F#16` Image in the picker: keep aspect ratio on a new picture — PARTIAL
-- [ ] `panels F#22` Gradient stop rows — PARTIAL
+- [x] `panels C#29` Variable button on a colour row — PARTIAL → ✅ 402df93
+- [x] `panels C#33` Group fill / group stroke: section titles — PARTIAL → ✅ 76e023e
+- [x] `panels D#17` Fields show the selection's style while editing — PARTIAL → ✅ b06de55
+- [x] `panels D#21` Applied typography entry — PARTIAL → ✅ b09b56f
+- [x] `panels E#9` Variant errors, property order — PARTIAL → ✅ 562066b
+- [x] `panels F#11` Colour / Variables switch in the picker: where it shows — PARTIAL → ✅ 402df93
+- [x] `panels F#16` Image in the picker: keep aspect ratio on a new picture — PARTIAL → ✅ 9e405e5
+- [x] `panels F#22` Gradient stop rows — PARTIAL → ✅ 9e405e5
 
 **Панелі: прототип, Inspect, шари, ассети, змінні, історія, полотно** (`05-panels-other.md`)
 
@@ -284,7 +288,7 @@ tags: [module-build, parity, scope, handoff]
 - [ ] `panels I29` Left panel width — PARTIAL
 - [ ] `panels I32` Copy structure: no moves into a copy; valid parents — PARTIAL
 - [ ] `panels J4` Component thumbnails for every main — PARTIAL
-- [ ] `panels K10` Bind variables to shape attributes — PARTIAL
+- [x] `panels K10` Bind variables to shape attributes — PARTIAL → ✅ 42273b2
 - [x] `panels K13` Import variables (token files) — PARTIAL → ✅ 0b771ef
 - [x] `panels K14` Export variables — PARTIAL → ✅ 0b771ef
 - [ ] `panels L2` Versions: autosaves grouped by day — PARTIAL

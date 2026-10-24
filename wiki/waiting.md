@@ -4,6 +4,7 @@ title: "Чекає на Богдана"
 created: 2026-10-12
 updated: 2026-10-24
 sources:
+  - raw/projects/penpot-ai/2026-10-24-package29-design-panels.md
   - raw/projects/penpot-ai/2026-10-24-package29-sidebar-dashboard-viewer.md
   - raw/projects/penpot-ai/2026-10-24-package29-workspace-menus.md
   - raw/projects/penpot-ai/2026-10-24-audit-fixes-2.md
@@ -89,6 +90,9 @@ ingest: що вирішено — закреслюється з датою й л
 
 ## module.build — новий застосунок (`~/module.build-next`)
 
+- 2026-10-24 — **змінна на групі** (`402df93`): Penpot прив'язує змінну-колір групи лише до її прямих дітей; тут — до
+  всіх шарів углиб, як розділи Fill / Stroke групи вже читають і пишуть. Лишити так чи як Penpot? Джерело:
+  `raw/projects/penpot-ai/2026-10-24-package29-design-panels.md`.
 - 2026-10-24 — **імпорт токенів** (`0b771ef`): Penpot замінює всі наявні токени файлу імпортованими (з попередженням);
   тут імпорт додає нові колекції поруч, нічого не перезаписує. Лишити так чи замінювати, як Penpot? Джерело:
   `raw/projects/penpot-ai/2026-10-24-package29-sidebar-dashboard-viewer.md`.
