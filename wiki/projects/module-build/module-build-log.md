@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-10-24
 sources:
+  - raw/projects/penpot-ai/2026-10-24-package29-other-panels.md
   - raw/projects/penpot-ai/2026-10-24-package29-design-panels.md
   - raw/projects/penpot-ai/2026-10-24-package29-sidebar-dashboard-viewer.md
   - raw/projects/penpot-ai/2026-10-24-package29-workspace-menus.md
@@ -208,6 +209,11 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-24] Пакет 29 — інші панелі (6 з 6)
+
+`31b77b6` (розміри панелей на файл), `a1e665e` (нічого в копію й з копії, і на полотні), `265b55c` (малюнок компонента з
+файлу), `057fad0` (автозбереження по днях). Лишилось 63. Джерело — `raw/projects/penpot-ai/2026-10-24-package29-other-panels.md`.
 
 ## [2026-10-24] Пакет 29 — панелі Design і піпетка (16 з 16)
 

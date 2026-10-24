@@ -4,6 +4,7 @@ title: "Me"
 created: 2026-07-26
 updated: 2026-10-24
 sources:
+  - raw/projects/penpot-ai/2026-10-24-package29-other-panels.md
   - raw/projects/penpot-ai/2026-10-24-package29-design-panels.md
   - raw/projects/penpot-ai/2026-10-24-package29-sidebar-dashboard-viewer.md
   - raw/projects/penpot-ai/2026-10-24-package29-workspace-menus.md
@@ -119,7 +120,8 @@ tags: []
 24.10: у [[module-build-next]] закрито аудит 2026-10-17, крім #3 і частини #17 (`a75e3cf`…`d70f258`, локально,
 не запушено); межу розміру файлу зроблено «як у Фігмі» на моє слово. Чекає мого рішення #3 (доступ) — [[waiting]].
 Далі тієї ж ночі — пакет 27 закрито, у пакеті 29 клавіші (`c0dc1d0`), меню робочого простору (`0a58069`) і меню бічної
-панелі, dashboard, перегляду (`eae214d`), панелі Design і піпетка (`9e405e5`); до переносу 1 в 1 лишилось 69 пунктів.
+панелі, dashboard, перегляду (`eae214d`), панелі Design і піпетка (`9e405e5`), інші панелі (`057fad0`); до переносу 1 в 1
+лишилось 63 пункти.
 Чотири відступи від Penpot чекають мого слова — [[waiting]].
 
 23.10: перенос [[module-build-next]] продовжено за чек-листом — пакет 26 (агент) закрито `c682155`; у пакеті 27 (модулі)

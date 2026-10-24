@@ -5,6 +5,7 @@ created: 2026-10-17
 updated: 2026-10-24
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-10-24-package29-other-panels.md
   - raw/projects/penpot-ai/2026-10-24-package29-design-panels.md
   - raw/projects/penpot-ai/2026-10-24-package29-sidebar-dashboard-viewer.md
   - raw/projects/penpot-ai/2026-10-24-package29-workspace-menus.md
@@ -56,6 +57,9 @@ tags: [module-build, parity, scope, handoff]
 
 Оновлення 2026-10-24 (`9e405e5`): у пакеті 29 закрито групу «панелі Design і піпетка» — 16 з 16, `76e023e`…`9e405e5`
 (C#25 ще в `eae214d`), і з нею панелі K10 (запис `raw/projects/penpot-ai/2026-10-24-package29-design-panels.md`) — лишилось 69.
+
+Оновлення 2026-10-24 (`057fad0`): у пакеті 29 закрито групу «інші панелі» — 6 з 6, `31b77b6`…`057fad0` (запис
+`raw/projects/penpot-ai/2026-10-24-package29-other-panels.md`) — лишилось 63.
 
 | Пакет | Пунктів | Що це |
 |---|---:|---|
@@ -283,15 +287,15 @@ tags: [module-build, parity, scope, handoff]
 
 **Панелі: прототип, Inspect, шари, ассети, змінні, історія, полотно** (`05-panels-other.md`)
 
-- [ ] `panels H13` Wider panel for code — PARTIAL
-- [ ] `panels I23` Pages block: fold and height kept — PARTIAL
-- [ ] `panels I29` Left panel width — PARTIAL
-- [ ] `panels I32` Copy structure: no moves into a copy; valid parents — PARTIAL
-- [ ] `panels J4` Component thumbnails for every main — PARTIAL
+- [x] `panels H13` Wider panel for code — PARTIAL → ✅ 31b77b6
+- [x] `panels I23` Pages block: fold and height kept — PARTIAL → ✅ 31b77b6
+- [x] `panels I29` Left panel width — PARTIAL → ✅ 31b77b6
+- [x] `panels I32` Copy structure: no moves into a copy; valid parents — PARTIAL → ✅ a1e665e
+- [x] `panels J4` Component thumbnails for every main — PARTIAL → ✅ 265b55c
 - [x] `panels K10` Bind variables to shape attributes — PARTIAL → ✅ 42273b2
 - [x] `panels K13` Import variables (token files) — PARTIAL → ✅ 0b771ef
 - [x] `panels K14` Export variables — PARTIAL → ✅ 0b771ef
-- [ ] `panels L2` Versions: autosaves grouped by day — PARTIAL
+- [x] `panels L2` Versions: autosaves grouped by day — PARTIAL → ✅ 057fad0
 
 **Оболонка, латка Penpot, інструменти полотна, нотатки** (`06-module-chrome-canvas.md`)
 
