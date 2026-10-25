@@ -2,7 +2,7 @@
 type: hub
 title: "Index"
 created: 2026-07-26
-updated: 2026-10-14
+updated: 2026-10-25
 sources: []
 tags: []
 ---
@@ -21,6 +21,8 @@ tags: []
 
 Збережені відповіді: огляди, порівняння, синтез. Нова відповідь — нова сторінка з датою.
 
+- [[2026-10-25-europa-1939-gameplay-review]] — рецензія геймплею europa-1939, звірена з кодом: що є, чого бракує, порядок із 7 кроків
+- [[2026-10-25-europa-1939-finland-game]] — партія за Фінляндію 1936–1944: мир лише 1944-го, заморожена війна, знахідки про гру
 - [[2026-10-16-shaders-com-for-module-build]] — як працює shaders.com (MIT-рушій WebGPU + редактор) і що взяти: шейдерний шар, зроблено того ж дня
 - [[2026-10-14-module-build-product-evaluation]] — оцінка продукту module.build: feature completeness, UX, performance, collab, licensing, blockers, roadmap
 - [[2026-10-15-codex-work-review]] — що зробив Codex у module.build-next (26 комітів, lint/CI), що це змінює для продукту, ризики
@@ -39,6 +41,11 @@ tags: []
 _Порожньо._
 
 ## Projects
+
+### europa-1939
+
+- [[europa-1939]] — прототип історичної стратегії «Європа, 1936»: накази словами, Claude — штаб, суддя, дипломати; числа рахує код
+- [[europa-1939-log]] — журнал сесій europa-1939
 
 ### costter
 

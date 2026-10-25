@@ -2,8 +2,11 @@
 type: hub
 title: "Log"
 created: 2026-07-26
-updated: 2026-10-14
+updated: 2026-10-25
 sources:
+  - raw/projects/europa-1939/2026-10-25-project-overview.md
+  - raw/projects/europa-1939/2026-10-25-gameplay-review.md
+  - raw/projects/europa-1939/2026-10-25-finland-game-analysis.md
   - raw/notes/2026-10-14-module-build-1000-concurrent-users.md
   - raw/projects/matviiv-video/2026-09-29-build-session.md
   - raw/projects/matviiv-video/2026-09-29-ui-session.md
@@ -1924,3 +1927,9 @@ waiting); окреме рішення й тема не потрібні.
 
 `raw/projects/penpot-ai/2026-10-17-shader-layers-merge.md`: код — `main` = `c520fb5`, робота архітектурного треку перенесена поверх; wiki `main` наздогнав гілки (290 комітів).
 Оновлено waiting (закреслено питання злиття), хаб, module-build-next, журнал, тему [[parallel-claude-sessions]]. me.md — без змін.
+
+## [2026-10-25] ingest | europa-1939: новий проект, рецензія геймплею, партія за Фінляндію
+
+Три джерела в новій папці `raw/projects/europa-1939/`: огляд проекту, рецензія з відповіддю Claude, розбір партії за Фінляндію. Нові сторінки: хаб [[europa-1939]], [[europa-1939-log]],
+[[2026-10-25-europa-1939-gameplay-review]], [[2026-10-25-europa-1939-finland-game]]. Оновлено me.md («Зараз», проекти, теми), waiting (три питання), index, тему [[outside-product-as-yardstick]]. Окремого рішення нема: порядок робіт ще не вирішено.
+qmd після злиття: `qmd context add qmd://matviiv-wiki/raw/projects/europa-1939 "джерела по грі europa-1939"` і `qmd context add qmd://matviiv-wiki/wiki/projects/europa-1939 "хаб і журнал europa-1939"`, потім embed.
