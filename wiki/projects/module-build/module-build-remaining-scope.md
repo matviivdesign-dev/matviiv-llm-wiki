@@ -10,6 +10,7 @@ sources:
   - raw/projects/penpot-ai/2026-10-24-package28e-tokens.md
   - raw/projects/penpot-ai/2026-10-24-package28f-page-pictures.md
   - raw/projects/penpot-ai/2026-10-25-package28c-carriers-export.md
+  - raw/projects/penpot-ai/2026-10-25-package28g-dry-run.md
   - raw/projects/penpot-ai/2026-10-24-package29-chrome-canvas.md
   - raw/projects/penpot-ai/2026-10-24-package29-other-panels.md
   - raw/projects/penpot-ai/2026-10-24-package29-design-panels.md
@@ -412,7 +413,8 @@ plugin data сторінок і файла.
 - [x] **28e** (✅ `70ab0f6`) — змінні в `.penpot`.
 - [x] **28f** (✅ `9a09bad`) — картинки дошки й Nodes у `.penpot` як медіа.
 - [ ] **28g** — скрипт переносу з живого старого сервера (після рішень 2–4, 6–9): ті самі id, бібліотеки з
-  зв'язками, ai-store, recent, прев'ю, учасники, коментарі, піни, використання й ліміти; `--dry-run`.
+  зв'язками, ai-store, recent, прев'ю, учасники, коментарі, піни, використання й ліміти; `--dry-run` (✅ `1381f3c`,
+  рахує лише читанням; ai-store не питає; запис чекає рішень).
 - [ ] **28h** — дані з браузера й Mac (після рішення 5): експорт зі старого origin, «Import from the old
   module.build…» в акаунті, копія записів розмов Claude Code.
 - [ ] Регламент заморозки (рішення 4): кожен дизайнер відкриває старий модуль і експортує браузерні дані → пробний

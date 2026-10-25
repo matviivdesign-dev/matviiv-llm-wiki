@@ -9,6 +9,7 @@ sources:
   - raw/projects/penpot-ai/2026-10-24-package28e-tokens.md
   - raw/projects/penpot-ai/2026-10-24-package28f-page-pictures.md
   - raw/projects/penpot-ai/2026-10-25-package28c-carriers-export.md
+  - raw/projects/penpot-ai/2026-10-25-package28g-dry-run.md
   - raw/projects/penpot-ai/2026-10-24-package29-chrome-canvas.md
   - raw/projects/penpot-ai/2026-10-24-package29-other-panels.md
   - raw/projects/penpot-ai/2026-10-24-package29-design-panels.md
@@ -215,6 +216,12 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-25] Пакет 28g — пробний прогін переносу
+
+`1381f3c`: «роби далі» без відповідей на рішення — зроблено лише пробний прогін `cli.ts --dry-run`: команди читання
+Penpot, імпорт у пам'яті, підрахунок видів, картинок, бібліотек, людей, коментарів, версій; ai-store не питає. На
+живому старому модулі від тестового акаунта — 73 файли без збою. Джерело — `raw/projects/penpot-ai/2026-10-25-package28g-dry-run.md`.
 
 ## [2026-10-25] Пакет 28c — дані сторінок у носіях старого модуля
 
