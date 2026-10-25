@@ -1933,3 +1933,7 @@ waiting); окреме рішення й тема не потрібні.
 Три джерела в новій папці `raw/projects/europa-1939/`: огляд проекту, рецензія з відповіддю Claude, розбір партії за Фінляндію. Нові сторінки: хаб [[europa-1939]], [[europa-1939-log]],
 [[2026-10-25-europa-1939-gameplay-review]], [[2026-10-25-europa-1939-finland-game]]. Оновлено me.md («Зараз», проекти, теми), waiting (три питання), index, тему [[outside-product-as-yardstick]]. Окремого рішення нема: порядок робіт ще не вирішено.
 qmd після злиття: `qmd context add qmd://matviiv-wiki/raw/projects/europa-1939 "джерела по грі europa-1939"` і `qmd context add qmd://matviiv-wiki/wiki/projects/europa-1939 "хаб і журнал europa-1939"`, потім embed.
+
+## [2026-10-25] query | europa-1939: баланс гри
+
+`raw/projects/europa-1939/2026-10-25-balance-check.md`: три партії з Arc і правила коду. Нова відповідь [[2026-10-25-europa-1939-balance]]; оновлено хаб, журнал, index, waiting (питання про виправлення балансу). me.md перечитано — без змін: це той самий проект і день.
