@@ -2,8 +2,9 @@
 type: source
 title: "module.build-next — аудит Ponytail (2026-10-17)"
 created: 2026-10-17
-updated: 2026-10-24
+updated: 2026-10-26
 sources:
+  - raw/projects/penpot-ai/2026-10-26-audit17-proxy.md
   - raw/projects/penpot-ai/2026-10-24-audit-fixes-2.md
   - raw/projects/penpot-ai/2026-10-24-audit-fixes.md
   - raw/notes/2026-10-17-module-build-release-gates-commit.md
@@ -163,3 +164,5 @@ tags: [module-build, audit, security]
   попутно напрямні й сітки сторінки теж губились в архіві), 17 частково (`bb8ebd2`; перенаправлення підресурсів не
   перевіряються — потрібен проксі в мості).
 - Відкриті на `d70f258`: 3 (чекає рішення — [[waiting]]), 17 частково; 5 не підтвердився.
+- 26.10, `3550b1c`: решту 17 закрито — кожне з'єднання бічного браузера йде через проксі мосту, що перевіряє
+  адресу, до якої з'єднується (перенаправлення й DNS rebinding теж). Відкрита лише 3 ([[waiting]]).
