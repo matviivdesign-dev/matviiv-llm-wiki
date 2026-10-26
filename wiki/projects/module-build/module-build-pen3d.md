@@ -2,9 +2,10 @@
 type: project
 title: "module.build — Pen 3D"
 created: 2026-10-07
-updated: 2026-10-15
+updated: 2026-10-26
 status: active
 sources:
+  - raw/notes/2026-10-26-blender-3d-modes.md
   - raw/projects/penpot-ai/2026-10-07-pen3d-ai-session.md
   - raw/projects/penpot-ai/2026-10-07-pen3d-future-features.md
   - raw/projects/penpot-ai/2026-10-07-pen3d-layers-merge.md
@@ -201,6 +202,13 @@ Design. Богдан: «як у фігмі є фігма файл фігма с�
 Зразок, на який рівнятися, і порядок робіт — [[2026-10-13-raspberry-3d-for-module-build]] (2026-10-13): розбір малини
 raspberry.luruke.com і три рівні — генеричний фундамент (імпорт GLB/KTX2, текстури й sheen, HDRI, пост, софтбокси), наближення
 без запікання (SSS, ворс, пресети), повний еквівалент лише через Blender.
+
+## Blender (2026-10-26)
+
+Богдан спитав, чи можна Blender замість Pen 3D, і запропонував два режими: «чат ai отримує промт підключається до
+блендера і рендерить і виводить у первю». Замість — ні (настільна програма, GPL); поруч — так: імпорт GLB і рендер
+через міст на Mac. Фоновий рендер Cycles 1024×1024 на його Mac — 11 с (Blender 5.0.1). Пропозиція й безпека (сцена в
+нашому форматі, не довільний Python) — `raw/notes/2026-10-26-blender-3d-modes.md`; рішення — [[waiting]].
 
 ## Кроки плану
 

@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-10-26
 sources:
+  - raw/projects/penpot-ai/2026-10-26-full-regression-menu.md
   - raw/projects/penpot-ai/2026-10-26-audit17-proxy.md
   - raw/projects/penpot-ai/2026-10-24-package29-agent-board.md
   - raw/projects/penpot-ai/2026-10-24-package28-old-module-data.md
@@ -217,6 +218,12 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-26] Повний e2e-прогін; меню вище за вікно
+
+146 сценаріїв за 46 хв: 142 зелені, `crop`/`features`/`open-file` — інструменти без аргументів, `library.mjs` — справжній
+збій. `4200bfe`: меню, вище за вікно, прокручується, підменю відкривається поверх (як у Penpot); перевірка в
+`context-menu.mjs` падала без правки. Богдан питав про Blender — `raw/notes/2026-10-26-blender-3d-modes.md`. Джерело — `raw/projects/penpot-ai/2026-10-26-full-regression-menu.md`.
 
 ## [2026-10-26] Аудит 17 — проксі бічного браузера
 
