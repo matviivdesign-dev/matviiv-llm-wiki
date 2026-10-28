@@ -2243,3 +2243,9 @@ qmd refresh пропущено: колекція дивиться на осно�
 
 Джерело `raw/notes/2026-10-28-module-build-roles-claude-keys.md`; оновлено [[waiting]] (аудит #3 закрито, нове питання про push), [[module-build-next-audit]], хаб, журнал проєкту, [[me]].
 Рішення стосується лише module.build — без сторінки в decisions/, тем нема. qmd не оновлено (колекція на іншому checkout).
+
+## [2026-10-29] capture | module.build — артефакти полотна і фокус
+
+Джерело `raw/notes/2026-10-29-module-build-canvas-artifacts.md`; оновлено [[waiting]] (питання про push — тепер 4 коміти), хаб, журнал проєкту,
+[[module-build-renderer]], [[me]] («Зараз»).
+Рішень і тем нема. qmd не оновлено (колекція на іншому checkout).
