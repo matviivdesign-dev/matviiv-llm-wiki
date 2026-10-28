@@ -2,9 +2,10 @@
 type: project
 title: "module.build — що лишилось до переносу 1 в 1 (скоуп)"
 created: 2026-10-17
-updated: 2026-10-25
+updated: 2026-10-28
 status: active
 sources:
+  - raw/notes/2026-10-28-module-build-no-data-move.md
   - raw/projects/penpot-ai/2026-10-24-package29-agent-board.md
   - raw/projects/penpot-ai/2026-10-24-package28-old-module-data.md
   - raw/projects/penpot-ai/2026-10-24-package28e-tokens.md
@@ -412,6 +413,9 @@ plugin data сторінок і файла.
 - [x] **28d** (✅ `e525e34`) — дані шарів в обидва боки: анімації, правки зображень, 3D-шари, контекст / нотатки / auto layout.
 - [x] **28e** (✅ `70ab0f6`) — змінні в `.penpot`.
 - [x] **28f** (✅ `9a09bad`) — картинки дошки й Nodes у `.penpot` як медіа.
+**2026-10-28: 28g (запис), 28h і заморозка відпали** — Богдан: «ні не потрібно переносити ці файли»
+(`raw/notes/2026-10-28-module-build-no-data-move.md`). Пункти нижче лишені як історія.
+
 - [ ] **28g** — скрипт переносу з живого старого сервера (після рішень 2–4, 6–9): ті самі id, бібліотеки з
   зв'язками, ai-store, recent, прев'ю, учасники, коментарі, піни, використання й ліміти; `--dry-run` (✅ `1381f3c`,
   рахує лише читанням; ai-store не питає; запис чекає рішень).
