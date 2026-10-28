@@ -4,6 +4,7 @@ title: "Чекає на Богдана"
 created: 2026-10-12
 updated: 2026-10-28
 sources:
+  - raw/notes/2026-10-28-module-build-push.md
   - raw/notes/2026-10-28-module-build-no-data-move.md
   - raw/projects/penpot-ai/2026-10-26-audit-remaining-16.md
   - raw/notes/2026-10-26-blender-3d-modes.md
@@ -227,8 +228,10 @@ ingest: що вирішено — закреслюється з датою й л
   старі картинки без grants закриті. Лишити так, провести adoption за процедурою треку чи повернути базу з копії?
   Джерело: `raw/projects/penpot-ai/2026-10-22-package26-rest-agent.md`. **24.10:** так само, без окремого погодження,
   додано два nullable стовпці з `0003_nudge_prefs` (`user_prefs.nudge_small`, `nudge_big`) — `raw/projects/penpot-ai/2026-10-24-package29-workspace-menus.md`.
-- 2026-10-15 — пушити `main` `~/module.build-next` на GitHub: він на 76 комітів попереду `origin/main` (разом із
-  комітами архітектурного треку); вікі запушено, застосунок — ні. На 2026-10-22 — 120 комітів попереду.
+- 2026-10-15 — ~~пушити `main` `~/module.build-next` на GitHub: він на 76 комітів попереду `origin/main` (разом із
+  комітами архітектурного треку); вікі запушено, застосунок — ні. На 2026-10-22 — 120 комітів попереду.~~
+  **Вирішено 28.10:** «так відправ у має приватне репо matviiv» → `7ab594d..edf22f3` у приватний
+  `matviivdesign-dev/module.build-next`; CI запущено. `raw/notes/2026-10-28-module-build-push.md`.
 - 2026-10-15 — пакет 26: подивитись у своєму браузері налаштування агента (під Claude Code — «Connected to Claude Code
   <версія> on this computer.»; командного ключа на локальному сервері нема, тож його пункту не видно), вкласти PDF чи
   .docx у повідомлення (чип над полем).

@@ -5,6 +5,7 @@ created: 2026-10-03
 updated: 2026-10-28
 status: active
 sources:
+  - raw/notes/2026-10-28-module-build-push.md
   - raw/notes/2026-10-28-module-build-no-data-move.md
   - raw/projects/penpot-ai/2026-10-26-full-regression-menu.md
   - raw/projects/penpot-ai/2026-10-26-audit17-proxy.md
@@ -286,7 +287,10 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
   [[module-build-setup]]). Рішення про сервер не прийнято — TBD. 2026-10-09 Богдан: «Можеш все фіксанути. І
   підготувати продукт до проду і спільного використання» — де й як саме сервер, ще TBD.
 
-## Зараз (2026-10-24)
+## Зараз (2026-10-28)
+
+28.10: `main` запушено (`7ab594d..edf22f3`, приватний `matviivdesign-dev/module.build-next`), CI на `edf22f3` запущено;
+дані старого модуля не переносимо. Решта рішень — [[waiting]].
 
 24.10, `10d041d`: 28e — змінні їдуть у `.penpot` і як токени Penpot, в обидва боки; знайдено й виправлено тиху втрату
 шарів сторінки-дубліката при імпорті (зі стартового набору токенів Penpot заходило 1031 шар із 1650). Лишилось 20.
