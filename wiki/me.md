@@ -2,8 +2,9 @@
 type: hub
 title: "Me"
 created: 2026-07-26
-updated: 2026-10-28
+updated: 2026-10-29
 sources:
+  - raw/notes/2026-10-28-module-build-roles-claude-keys.md
   - raw/notes/2026-10-28-module-build-no-data-move.md
   - raw/projects/penpot-ai/2026-10-24-package29-chrome-canvas.md
   - raw/projects/penpot-ai/2026-10-24-package29-other-panels.md
@@ -117,7 +118,10 @@ tags: []
 Хаб персональної wiki. Оновлюється після кожного ingest. Що чекає на мої рішення — [[waiting]]; контрольні
 питання до wiki — [[questions]]; збережені відповіді — `answers/`.
 
-## Зараз (2026-10-28)
+## Зараз (2026-10-29)
+
+29.10: у module.build зроблено, як я сказав: ключ Claude свій і командний, їх не бачить ніхто; аудит #3 закрито
+(`39575f4`, не запушено). Push цих комітів чекає мого слова — [[waiting]].
 
 28.10: дані старого module.build у новий не переношу — «ні не потрібно переносити ці файли» (на цьому Mac там 19
 моїх пробних файлів, решта — тестові акаунти Claude). Перенос функцій ~96–97 %; решта чекає моїх відповідей — [[waiting]].

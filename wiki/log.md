@@ -2238,3 +2238,8 @@ qmd refresh пропущено: колекція дивиться на осно�
 ## [2026-10-28] capture | module.build-next запушено
 
 Джерело `raw/notes/2026-10-28-module-build-push.md`; оновлено [[waiting]] (питання про push від 15.10 закрито), хаб. Гілку wiki теж запушено на прохання Богдана, без PR.
+
+## [2026-10-29] capture | module.build — ролі й ключі Claude
+
+Джерело `raw/notes/2026-10-28-module-build-roles-claude-keys.md`; оновлено [[waiting]] (аудит #3 закрито, нове питання про push), [[module-build-next-audit]], хаб, журнал проєкту, [[me]].
+Рішення стосується лише module.build — без сторінки в decisions/, тем нема. qmd не оновлено (колекція на іншому checkout).

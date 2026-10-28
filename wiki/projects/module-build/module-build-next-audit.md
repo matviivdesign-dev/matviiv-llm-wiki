@@ -2,8 +2,9 @@
 type: source
 title: "module.build-next — аудит Ponytail (2026-10-17)"
 created: 2026-10-17
-updated: 2026-10-26
+updated: 2026-10-29
 sources:
+  - raw/notes/2026-10-28-module-build-roles-claude-keys.md
   - raw/projects/penpot-ai/2026-10-26-audit-remaining-16.md
   - raw/projects/penpot-ai/2026-10-26-audit17-proxy.md
   - raw/projects/penpot-ai/2026-10-24-audit-fixes-2.md
@@ -180,3 +181,9 @@ tags: [module-build, audit, security]
   - 9 (`af37082`; p90 кадру 49,7 → 43,4 мс на 5 058 шарах), 11 (`120862a`), 20 (`edf22f3`).
 - 39 закрито раніше (`f898290`). 38 — архітектурного треку, частково.
 - Відкриті: 3 і 19 (чекають рішення — [[waiting]]), 38. Межі 11 і 20 — у джерелі.
+
+## Стан на 2026-10-29 (`39575f4`, локально, не запушено)
+
+3 закрито за словом Богдана 28.10 («тільки адмін може запросити», свій і командний ключ Claude, «ніхто не має
+бачити»): ключі тримає сервер зашифрованими й показує лише останні 4 символи; серверний ключ — лише для названих в
+`AI_ALLOWED_*`. Тест на справжньому HTTP/Postgres падає без правки. Відкриті: 19 ([[waiting]]), 38. Джерело — `raw/notes/2026-10-28-module-build-roles-claude-keys.md`.
