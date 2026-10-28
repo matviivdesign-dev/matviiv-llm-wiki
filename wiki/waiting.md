@@ -98,8 +98,9 @@ ingest: що вирішено — закреслюється з датою й л
 
 ## module.build — новий застосунок (`~/module.build-next`)
 
-- 2026-10-29 — **push**: чотири нові коміти `main` — `2090be0` (два мої тести, що валили CI), `39575f4` (ключі
-  Claude, аудит #3), `76581a5` і `b552f08` (лінії й зсув на полотні, кільця фокусу; `raw/notes/2026-10-29-module-build-canvas-artifacts.md`). Пушити в `matviivdesign-dev/module.build-next`? Решта червоного CI — не мої тести (архітектурний трек,
+- 2026-10-29 — **push**: п'ять нових комітів `main` — `2090be0` (два мої тести, що валили CI), `39575f4` (ключі
+  Claude, аудит #3), `76581a5` і `b552f08` (лінії й зсув на полотні, кільця фокусу; `raw/notes/2026-10-29-module-build-canvas-artifacts.md`),
+  `25d24eb` (спека ключів Claude; `raw/notes/2026-10-29-module-build-specs.md`). Пушити в `matviivdesign-dev/module.build-next`? Решта червоного CI — не мої тести (архітектурний трек,
   `qs`, `ui`/`fullstack` з 22.10). Джерело: `raw/notes/2026-10-28-module-build-roles-claude-keys.md`.
 - 2026-10-26 — **Blender у Pen 3D** ([[module-build-pen3d]]): робити два режими 3D — Live (як зараз) і Blender (промпт у
   чаті → Claude складає сцену → міст рендерить у Blender на Mac → превʼю з історією, «На полотно»)? Пропоную: Claude
