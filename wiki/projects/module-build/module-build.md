@@ -6,6 +6,7 @@ updated: 2026-10-29
 status: active
 sources:
   - raw/notes/2026-10-29-module-build-viewers-no-claude.md
+  - raw/notes/2026-10-29-module-build-space-focus.md
   - raw/notes/2026-10-29-module-build-menu-toggle-space-hand.md
   - raw/notes/2026-10-29-module-build-focus-ring-tab-toggle.md
   - raw/notes/2026-10-29-module-build-pixel-snap-2.md
@@ -296,6 +297,9 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
   підготувати продукт до проду і спільного використання» — де й як саме сервер, ще TBD.
 
 ## Зараз (2026-10-29)
+
+29.10, ще пізніше: натискання поза сфокусованою кнопкою знімає з неї фокус — пробіл більше не натискає вкладку
+замість пану (`7954237`, не запушено; `raw/notes/2026-10-29-module-build-space-focus.md`).
 
 29.10, пізній вечір: кнопка будь-якого меню клацнута ще раз закриває його (спільний `useDismiss`), пробіл показує
 руку й Hand у рейці одразу, як у Figma (`1512739`, не запушено; `raw/notes/2026-10-29-module-build-menu-toggle-space-hand.md`).
