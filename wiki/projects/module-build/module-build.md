@@ -5,6 +5,7 @@ created: 2026-10-03
 updated: 2026-10-29
 status: active
 sources:
+  - raw/notes/2026-10-29-module-build-pixel-snap.md
   - raw/notes/2026-10-29-module-build-push-2.md
   - raw/notes/2026-10-29-module-build-audit-2.md
   - raw/notes/2026-10-28-module-build-roles-claude-keys.md
@@ -291,6 +292,9 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
   підготувати продукт до проду і спільного використання» — де й як саме сервер, ще TBD.
 
 ## Зараз (2026-10-29)
+
+29.10, пізно: зміна розміру за ручки кладе шари і їхніх дітей на цілі пікселі, Scale (K) лишає дроби — за словом Богдана
+(`77088ef`, не запушено; `raw/notes/2026-10-29-module-build-pixel-snap.md`).
 
 29.10, другий аудит Ponytail і всі його знахідки виправлено за один день — [[module-build-audit-2026-10-29]]:
 `daa457b`, `6b54882`, `967cdf1`, `1a2707c` (сервер, модель, застосунок, спеки). Усі 9 комітів запушено 29.10
