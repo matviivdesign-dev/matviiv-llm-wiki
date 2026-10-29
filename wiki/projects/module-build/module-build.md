@@ -6,6 +6,7 @@ updated: 2026-10-29
 status: active
 sources:
   - raw/notes/2026-10-29-module-build-viewers-no-claude.md
+  - raw/notes/2026-10-29-module-build-pixel-snap-2.md
   - raw/notes/2026-10-29-module-build-pixel-snap.md
   - raw/notes/2026-10-29-module-build-push-2.md
   - raw/notes/2026-10-29-module-build-audit-2.md
@@ -308,7 +309,9 @@ Storage Box, 30 копій, drill щокварталу («добре давай 
 Решта відкритих рішень перелічена Богдану — [[waiting]].
 
 29.10, пізно: зміна розміру за ручки кладе шари і їхніх дітей на цілі пікселі, Scale (K) лишає дроби — за словом Богдана
-(`77088ef`, не запушено; `raw/notes/2026-10-29-module-build-pixel-snap.md`).
+(`77088ef`, не запушено; `raw/notes/2026-10-29-module-build-pixel-snap.md`). Ще пізніше: «всеодно бачу дробні значення
+коли малюю» — бейдж розміру під час малювання брав сирі координати; тепер округлює наживо (`a581077`;
+`raw/notes/2026-10-29-module-build-pixel-snap-2.md`).
 
 29.10, другий аудит Ponytail і всі його знахідки виправлено за один день — [[module-build-audit-2026-10-29]]:
 `daa457b`, `6b54882`, `967cdf1`, `1a2707c` (сервер, модель, застосунок, спеки). Усі 9 комітів запушено 29.10

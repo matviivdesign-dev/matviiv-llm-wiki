@@ -2294,3 +2294,8 @@ systemd, спека, README) — `raw/notes/2026-10-29-module-build-backup-offho
 
 Рішення 15.10 про пошту для деплою закрито: «так буде Resend» → `ea58a66` (`.env.example`, README «Mail»,
 `scripts/mail-check.ts`) — `raw/notes/2026-10-29-module-build-mail-resend.md`; домен відправника — нове в [[waiting]].
+
+## [2026-10-29] capture | module.build — дроби під час малювання: бейдж округлює наживо
+
+Богдан: «всеодно бачу дробні значення коли малюю розмір» → `a581077` (`drawing()` округлює під час тягнення; e2e з
+бейджем на дробовому зумі) — `raw/notes/2026-10-29-module-build-pixel-snap-2.md`; хаб і журнал оновлено.
