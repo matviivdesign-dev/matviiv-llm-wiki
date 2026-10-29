@@ -2284,3 +2284,8 @@ qmd не оновлено (колекція на іншому checkout).
 
 Пункт «схема робочої бази» (22.10) пояснено й закрито: dev на `drizzle-kit push`, продакшн міграціями —
 `raw/notes/2026-10-29-module-build-dev-db-push-ok.md`; [[waiting]], хаб і журнал проєкту оновлено.
+
+## [2026-10-29] capture | module.build — нічна запечатана копія поза сервером
+
+Рішення про off-host backup (17.10) закрито: «добре давай роби» → `acbae0e` (`scripts/backup.sh`, `restore.sh`,
+systemd, спека, README) — `raw/notes/2026-10-29-module-build-backup-offhost.md`; [[waiting]], хаб і журнал оновлено.

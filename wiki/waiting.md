@@ -197,8 +197,12 @@ ingest: що вирішено — закреслюється з датою й л
   джерело `raw/notes/2026-10-17-module-build-invite-only-figma-sharing.md`; invite-only реалізовано `d986c18`,
   protected preview пізніше 17.10 — `8eb3fd4` (межі у [[module-build-executable-architecture]]).
   Це не окреме рішення про право кожного запрошеного витрачати спільний AI key.
-  Off-host backup потребує вибору storage, key custody, retention
-  та дозволу на live restore drill; локальний synthetic drill цього не замінює.
+  ~~Off-host backup потребує вибору storage, key custody, retention
+  та дозволу на live restore drill; локальний synthetic drill цього не замінює.~~
+  **Вирішено 29.10:** «добре давай роби» на пропозицію: Hetzner Storage Box, 30 копій локально і там, запечатано
+  age-ключем (приватний лише в Богдана), drill після налаштування і щокварталу — `acbae0e`
+  (`scripts/backup.sh`, `scripts/restore.sh`, systemd 03:30; `raw/notes/2026-10-29-module-build-backup-offhost.md`).
+  Лишилось після появи сервера: Storage Box замовити, перший реальний drill.
 - 2026-10-17 — аудит [[module-build-next-audit]] (40 знахідок, `raw/projects/penpot-ai/2026-10-17-module-build-next-audit.md`):
   (1) що виправляти й на якому треку — продуктова сесія чи архітектурний трек; аудит пропонував передати звіт сесії
   архітектури, 38 і 39 стосуються її змін у дереві; (2) коли сервер вийде в інтернет — до того закрити 1, 22, 2, 3

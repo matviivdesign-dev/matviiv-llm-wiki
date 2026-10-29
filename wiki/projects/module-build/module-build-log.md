@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-10-29
 sources:
+  - raw/notes/2026-10-29-module-build-backup-offhost.md
   - raw/notes/2026-10-29-module-build-dev-db-push-ok.md
   - raw/notes/2026-10-29-module-build-viewers-no-claude.md
   - raw/notes/2026-10-29-module-build-pixel-snap.md
@@ -227,6 +228,15 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-29] Нічна запечатана копія поза сервером (MB-BACKUP-001)
+
+Наступне рішення зі списку — друга копія даних; Богдан «добре давай роби». `acbae0e` (не запушено): `scripts/backup.sh`
+(dump, `data/`, `.env`, інвентар; 30 локально; age-запечатана копія на Storage Box через sftp, 30 там),
+`scripts/restore.sh` (drill у тимчасову базу з перевіркою байтів кожного asset), systemd 03:30, README «Backups»,
+спека переписана під реальну розкладку, BACKUP-AC7, CI ставить `age`. Реальний прогін на dev-базі: 420 МБ за 14 с,
+drill 26 с. Не перевірено вивантаження на справжній Storage Box (сервера нема).
+Джерело — `raw/notes/2026-10-29-module-build-backup-offhost.md`.
 
 ## [2026-10-29] Dev-база лишається на `drizzle-kit push` — «все гуд»
 
