@@ -5,6 +5,7 @@ created: 2026-10-03
 updated: 2026-10-29
 status: active
 sources:
+  - raw/notes/2026-10-29-module-build-viewers-no-claude.md
   - raw/notes/2026-10-29-module-build-pixel-snap.md
   - raw/notes/2026-10-29-module-build-push-2.md
   - raw/notes/2026-10-29-module-build-audit-2.md
@@ -292,6 +293,9 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
   підготувати продукт до проду і спільного використання» — де й як саме сервер, ще TBD.
 
 ## Зараз (2026-10-29)
+
+29.10, ще пізніше: глядачі файла не витрачають ключ Claude команди — «звісно що тільки едіторам» (`8f7fb0f`, не запушено).
+Решта відкритих рішень перелічена Богдану — [[waiting]].
 
 29.10, пізно: зміна розміру за ручки кладе шари і їхніх дітей на цілі пікселі, Scale (K) лишає дроби — за словом Богдана
 (`77088ef`, не запушено; `raw/notes/2026-10-29-module-build-pixel-snap.md`).
