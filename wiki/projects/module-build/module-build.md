@@ -5,6 +5,7 @@ created: 2026-10-03
 updated: 2026-10-29
 status: active
 sources:
+  - raw/notes/2026-10-29-module-build-deleted-file-store-loop.md
   - raw/notes/2026-10-29-module-build-viewers-no-claude.md
   - raw/notes/2026-10-29-module-build-space-focus.md
   - raw/notes/2026-10-29-module-build-menu-toggle-space-hand.md
@@ -297,6 +298,9 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
   підготувати продукт до проду і спільного використання» — де й як саме сервер, ще TBD.
 
 ## Зараз (2026-10-29)
+
+29.10, ніч: dev-сервер упав під 5 ГБ логу — збереження документа видаленого файлу повторювалось кожні 1,5 с;
+виправлено й піднято (`157ec61`, не запушено; `raw/notes/2026-10-29-module-build-deleted-file-store-loop.md`).
 
 29.10, ще пізніше: натискання поза сфокусованою кнопкою знімає з неї фокус — пробіл більше не натискає вкладку
 замість пану (`7954237`, не запушено; `raw/notes/2026-10-29-module-build-space-focus.md`).
