@@ -2,8 +2,9 @@
 type: journal
 title: europa-1939 — журнал
 created: 2026-10-25
-updated: 2026-10-25
+updated: 2026-10-29
 sources:
+  - raw/projects/europa-1939/2026-10-29-model-economy-session.md
   - raw/projects/europa-1939/2026-10-25-project-overview.md
   - raw/projects/europa-1939/2026-10-25-gameplay-review.md
   - raw/projects/europa-1939/2026-10-25-finland-game-analysis.md
@@ -12,6 +13,16 @@ tags: [game]
 ---
 
 Append-only журнал проекту [[europa-1939]], найновіше зверху. Хаб тримає лише поточний стан.
+
+## [2026-10-29] Локальна модель, вартість ходу, гілка simplify-model-calls
+
+Ніч на llama-server (Gemma 4 26B-A4B): суддя звужено до країн задуму й пущено паралельно з планом, знайдено й виправлено
+дві причини «Модель відповіла не за схемою» (переповнений спільний 32K-кеш, `null` у списках), додано `LOCAL_LLM_ROUTES`,
+headless-симулятор `npm run sim` із золотими тестами, десктоп перемкнуто на llama-server. Потім на питання про економіку
+підписки — гілка `simplify-model-calls`, 6 комітів: Haiku скрізь, крім судді; хроніка лише на подієвий хід; парсер
+простих наказів; сцена замість світу; тихі місяці без планувальника; план наперед. Хід 0.2–1.8 ¢ замість 2.0–4.8 ¢;
+126 тестів зелені (2026-10-29), не запушено — [[europa-1939-model-economy]], [[2026-10-29-europa-model-on-triggers]].
+Джерело — `raw/projects/europa-1939/2026-10-29-model-economy-session.md`.
 
 ## [2026-10-25] Плейтест: 10 партій агентами
 

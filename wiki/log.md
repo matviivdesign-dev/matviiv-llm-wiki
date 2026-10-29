@@ -2,8 +2,9 @@
 type: hub
 title: "Log"
 created: 2026-07-26
-updated: 2026-10-25
+updated: 2026-10-29
 sources:
+  - raw/projects/europa-1939/2026-10-29-model-economy-session.md
   - raw/projects/europa-1939/2026-10-25-project-overview.md
   - raw/projects/europa-1939/2026-10-25-gameplay-review.md
   - raw/projects/europa-1939/2026-10-25-finland-game-analysis.md
@@ -1945,3 +1946,13 @@ qmd після злиття: `qmd context add qmd://matviiv-wiki/raw/projects/eu
 ## [2026-10-25] query | europa-1939: 10 партій плейтесту
 
 `raw/projects/europa-1939/2026-10-25-playtest-10-games.md`: статистика логів і звіти 10 агентів. Нова відповідь [[2026-10-25-europa-1939-playtest]]; оновлено хаб, журнал, index, waiting (закреслено питання про утому й стелю армій, нове — що виправляти з плейтесту). me.md перечитано — без змін: той самий проект і день.
+
+## [2026-10-29] ingest | europa-1939: локальна модель, вартість ходу, гілка simplify-model-calls
+
+`raw/projects/europa-1939/2026-10-29-model-economy-session.md` (Capture сесії 2026-10-29). Нові сторінки: [[europa-1939-model-economy]], рішення [[2026-10-29-europa-model-on-triggers]].
+Оновлено хаб [[europa-1939]] («Зараз», «Наступний крок», сторінки), [[europa-1939-log]], me («Зараз», проекти), waiting (три питання),
+index (проект, Decisions), тему [[outside-product-as-yardstick]] (AI Dungeon як мірило ціни). Нова тема не створена: патерн
+«правила ведуть будні, модель — події» поки з одного джерела. Гілка wiki `ingest/europa-1939-model-economy-2026-10-29`
+відгалужена від незлитої `ingest/europa-1939` в окремому worktree (`~/matviiv-llm-wiki-europa`), бо основний checkout стоїть на
+чужій гілці pomalu; qmd не оновлювався (колекція дивиться на основний checkout) — після злиття `qmd update` і `qmd embed`.
+Lint-примітка: у index «Decisions» було порожньо, хоча в `wiki/decisions/` п'ять сторінок 2026-10-13…15; додано лише нову.
