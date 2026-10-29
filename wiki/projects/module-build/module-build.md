@@ -6,6 +6,7 @@ updated: 2026-10-29
 status: active
 sources:
   - raw/notes/2026-10-29-module-build-viewers-no-claude.md
+  - raw/notes/2026-10-29-module-build-focus-ring-tab-toggle.md
   - raw/notes/2026-10-29-module-build-pixel-snap-2.md
   - raw/notes/2026-10-29-module-build-pixel-snap.md
   - raw/notes/2026-10-29-module-build-push-2.md
@@ -294,6 +295,9 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
   підготувати продукт до проду і спільного використання» — де й як саме сервер, ще TBD.
 
 ## Зараз (2026-10-29)
+
+29.10, найпізніше: кільце фокусу лише після Tab/стрілок (клас `kbd`), повторний клік по обраній вкладці закриває
+панель — за словом Богдана (`0212028`, не запушено; `raw/notes/2026-10-29-module-build-focus-ring-tab-toggle.md`).
 
 29.10, ще пізніше: пошта сервера — Resend через SMTP («так буде Resend», `ea58a66`, не запушено;
 `raw/notes/2026-10-29-module-build-mail-resend.md`); домен відправника ще не названо — [[waiting]].
