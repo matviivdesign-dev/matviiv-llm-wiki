@@ -294,7 +294,10 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
 
 ## Зараз (2026-10-29)
 
-29.10, останнє: нічна запечатана копія поза сервером — `scripts/backup.sh` / `restore.sh`, age-ключ лише в Богдана,
+29.10, ще пізніше: пошта сервера — Resend через SMTP («так буде Resend», `ea58a66`, не запушено;
+`raw/notes/2026-10-29-module-build-mail-resend.md`); домен відправника ще не названо — [[waiting]].
+
+29.10, перед тим: нічна запечатана копія поза сервером — `scripts/backup.sh` / `restore.sh`, age-ключ лише в Богдана,
 Storage Box, 30 копій, drill щокварталу («добре давай роби», `acbae0e`, не запушено;
 `raw/notes/2026-10-29-module-build-backup-offhost.md`). Після появи сервера: замовити Storage Box, перший drill.
 

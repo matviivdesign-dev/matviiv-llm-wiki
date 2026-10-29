@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-10-29
 sources:
+  - raw/notes/2026-10-29-module-build-mail-resend.md
   - raw/notes/2026-10-29-module-build-backup-offhost.md
   - raw/notes/2026-10-29-module-build-dev-db-push-ok.md
   - raw/notes/2026-10-29-module-build-viewers-no-claude.md
@@ -228,6 +229,13 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-29] Пошта сервера через Resend
+
+«що далі?» → пошта для сервера; Богдан «так буде Resend». `ea58a66` (не запушено): `.env.example` з параметрами
+Resend (smtp.resend.com:465, user `resend`, пароль — API-ключ; звірено з їхньою документацією), README «Mail»,
+`scripts/mail-check.ts` для одного пробного листа, запис у decisions. Код SMTP-клієнта не міняли. Домен відправника
+ще не названо — [[waiting]]. Джерело — `raw/notes/2026-10-29-module-build-mail-resend.md`.
 
 ## [2026-10-29] Нічна запечатана копія поза сервером (MB-BACKUP-001)
 

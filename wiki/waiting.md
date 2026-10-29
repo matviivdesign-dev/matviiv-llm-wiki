@@ -285,9 +285,12 @@ ingest: що вирішено — закреслюється з датою й л
   переносити не треба (`raw/notes/2026-10-28-module-build-no-data-move.md`); імпорт `.penpot` їх читає (28a–28f). ~~(7) бічний браузер
   (headless Chromium у мосту, Import / Pick / Screenshot) — переносити повністю?~~ Вирішено 2026-10-15: так, повністю
   (`raw/notes/2026-10-15-side-browser-port.md`).
-- 2026-10-15 — кінець пакета 13 ([[module-build-parity]], `raw/projects/penpot-ai/2026-10-15-package13-teams-share-account.md`):
+- 2026-10-15 — ~~кінець пакета 13 ([[module-build-parity]], `raw/projects/penpot-ai/2026-10-15-package13-teams-share-account.md`):
   листи (запрошення, коментарі, зміна пошти, запит доступу) ходять лише через поштовий сервер (SMTP); без нього вони
-  лягають у вихідну теку сервера. Яку пошту брати для деплою (свій SMTP, Resend, Postmark…) і з якої адреси слати?
+  лягають у вихідну теку сервера. Яку пошту брати для деплою (свій SMTP, Resend, Postmark…) і з якої адреси слати?~~
+  **Вирішено 29.10:** «так буде Resend» — `ea58a66` (`.env.example`, README «Mail», `scripts/mail-check.ts`;
+  `raw/notes/2026-10-29-module-build-mail-resend.md`). **Відкрито 29.10:** з якого домену слати (`no-reply@<домен>`) —
+  домен сервера ще не названо.
 
 - 2026-10-13 — [[2026-10-13-website-builder-for-module-build]]: запропоновано пілот Website-режиму на GrapesJS
   зі зв'язком із Sitemap. Богдан додав бажання агентної роботи як Aura; запропоновано спільну web-модель

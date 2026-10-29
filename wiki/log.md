@@ -2289,3 +2289,8 @@ qmd не оновлено (колекція на іншому checkout).
 
 Рішення про off-host backup (17.10) закрито: «добре давай роби» → `acbae0e` (`scripts/backup.sh`, `restore.sh`,
 systemd, спека, README) — `raw/notes/2026-10-29-module-build-backup-offhost.md`; [[waiting]], хаб і журнал оновлено.
+
+## [2026-10-29] capture | module.build — пошта сервера через Resend
+
+Рішення 15.10 про пошту для деплою закрито: «так буде Resend» → `ea58a66` (`.env.example`, README «Mail»,
+`scripts/mail-check.ts`) — `raw/notes/2026-10-29-module-build-mail-resend.md`; домен відправника — нове в [[waiting]].
