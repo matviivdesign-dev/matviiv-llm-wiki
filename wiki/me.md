@@ -5,6 +5,7 @@ created: 2026-07-26
 updated: 2026-10-29
 sources:
   - raw/projects/vakhta/2026-10-29-wahta-life-scenario.md
+  - raw/projects/vakhta/2026-10-29-wahta-life-build-session.md
   - raw/projects/vakhta/2026-10-29-3d-draft-session.md
   - raw/projects/paper-dream/2026-10-29-nocturnaldream-teardown-and-paper-dream.md
   - raw/projects/matviiv-design/2026-10-29-site-audit-and-fixes.md
@@ -131,7 +132,9 @@ tags: []
 гравюра на папері (three.js WebGPU). За день: розбір nocturnaldream.com і daoism.systems → техніка `scene-flow` →
 сайт [[paper-dream]] → вибір історії ([[2026-10-29-vakhta-story-tsykhovych]]) → драфт на сім розділів (`main`, `5315d79`).
 Увечері Богдан написав сценарій [[wahta-life-scenario]] (пролог, шість розділів, епілог, правила світу); план розробки
-за ним — `PLAN.md` на гілці `wahta-life`, 7 етапів. Питання плану — [[waiting]].
+за ним — `PLAN.md` на гілці `wahta-life`, 7 етапів. Того ж вечора сценарій зібрано начорно від гейта до фінального
+рядка (коміти `6fd29ea`, `9d43381`, етапи 0–6; етап 7 не починали). Далі — його прохід зі звуком і калібрування;
+питання — [[waiting]].
 
 2026-10-29: [[matviiv-design]] — аудит і виправлення сайту: сторінки статичні, Lighthouse mobile 70 → 100, a11y 91 → 96, стартовий JS 324 → 189 KB; написано `SPEC.md`. Правки не закомічені, контент досі плейсхолдери. Огляд — [[2026-10-29-matviiv-design-audit]], рішення — [[2026-10-29-site-static-lazy-sentry-woff2]], питання — [[waiting]].
 
@@ -344,8 +347,8 @@ TBD — немає жодного джерела у `raw/journal`, `raw/notes`, 
 ## Активні проекти
 
 - [[vakhta]] — некомерційний 3D-сайт для Awwwards про доглядача Воронцовського маяка (з 2026-10-29): драфт «The Long
-  Watch» на `main`, сценарій wahta.life і план на 7 етапів на гілці `wahta-life`; далі етап 0–1 плану після відповідей
-  у [[waiting]]. Рушій — з [[paper-dream]] (експеримент того ж дня, на паузі).
+  Watch» на `main`; сценарій wahta.life зібрано начорно на гілці `wahta-life` (етапи 0–6, коміти `6fd29ea`, `9d43381`);
+  далі прохід Богдана зі звуком, калібрування й етап 7. Рушій — з [[paper-dream]] (експеримент того ж дня, на паузі).
 - [[module-build]] — дизайн-редактор з Claude-чатом як у Pencil для команди ~10 дизайнерів. Старий на Penpot
   (`~/module.build`, з 2026-10-03, не змінюється з 2026-10-11) і новий власний (`~/module.build-next`, з 2026-10-11,
   етапи 0–1 зроблено, 2–3 майже, 4 майже: усі модулі є на 2026-10-13 — дошка, Sitemap, Nodes, 3D, Animate, Slides, Figma, Fonts, Icon / Ref Library;
