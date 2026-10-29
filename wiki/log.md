@@ -2227,3 +2227,28 @@ Capture уточнення збережено; AGENTS.md, [[pomalu]], [[pomalu-l
 Хаб [[matviiv-design]] перебудовано: стан 2026-09-12 і старі «Відкриті питання» перенесено у новий [[matviiv-design-log]] і [[waiting]]. Огляд — [[2026-10-29-matviiv-design-audit]]. Рішення [[2026-10-29-site-static-lazy-sentry-woff2]] (статика, Sentry лише з error boundary, woff2) — ухвалене Claude під «фіксани все», міжпроєктним стане лише після переносу у стартер-кіт, це питання у [[waiting]].
 [[me]]: «Зараз (2026-10-29)», рядок активного проекту, найстарше питання. [[waiting]]: розділ matviiv.design — шість питань від 2026-10-29 і два від 2026-09-12 з хаба. Тема не створена: «документація відстає від коду» (README сайту) поки з одним джерелом.
 Пошук: `qmd update` знову обірвався на сторонній `ddd-wiki` (тепер через unstaged changes у тій wiki, не upstream); колекцію `matviiv-wiki` перестворено — 456 файлів, 11 контекстів повернуто і 2 додано (`raw/projects/matviiv-design`, `wiki/projects/matviiv-design`); `qmd embed -c matviiv-wiki` переембедив лише змінене: 281 chunks / 9 документів за 1 хв 28 с, решта векторів збереглась за хешами; пошук по нових сторінках працює (перевірено).
+
+## [2026-10-29] capture | paper-dream і Вахта — розбори сайтів, рушій, вибір історії, 3D-драфт
+
+Сесія почалась у wiki, робота йшла в `~/technique-lab`, `~/projects/paper-dream`, `~/projects/cher-ami`, `~/projects/vakhta`
+(«ти можеш повторити то як це зроблені сцени nocturnaldream.com» → … → «зафіксуй все у wiki що ми зробили»).
+Записано [paper-dream](../raw/projects/paper-dream/2026-10-29-nocturnaldream-teardown-and-paper-dream.md) (розбори
+nocturnaldream.com і daoism.systems, техніка scene-flow, сайт, ресерч Awwwards) і
+[vakhta](../raw/projects/vakhta/2026-10-29-3d-draft-session.md) (вибір історії, коміти 77fd147 → 5315d79, що зроблено
+за запитами, що не перевірено); копії `STORY.md` і відкинутого драфту Cher Ami — у `raw/projects/vakhta/`.
+
+## [2026-10-29] capture | wahta.life — сценарій
+
+Богдан надіслав документ Claude Docs «wahta.life — сценарій» («ознайомся з ось цим сценарієм та заплануй розробку. роби
+на окремій гілці»). Текст переведено в markdown як є: [raw](../raw/projects/vakhta/2026-10-29-wahta-life-scenario.md).
+План розробки — `~/projects/vakhta/PLAN.md`, гілка `wahta-life`, коміт `6dfbbb4` (поза wiki).
+
+## [2026-10-29] ingest | paper-dream і Вахта — хаби, журнал, сценарій, рішення
+
+Нові сторінки: [[paper-dream]] (на паузі, рушій пішов у Вахту), [[vakhta]] (хаб «Зараз / Наступний крок»),
+[[vakhta-log]], [[wahta-life-scenario]] (тип source, з суперечностями проти `STORY.md`),
+[[2026-10-29-vakhta-story-tsykhovych]] (рішення про історію; очікування — міжнародне прочитання і ризик згоди).
+[[me]]: «Зараз», активний проект, відкриті питання. [[waiting]]: розділ «Вахта» з шістьма питаннями плану, paper-dream у
+«Інших проектах». Тема не створена: «скріншоти розширення брешуть для WebGPU-канви» має лише одне raw-джерело у цій wiki
+(друге — у пам'яті Claude Code про module.build-next, не у `raw/`). Сторінки `analysis/` для розборів чужих сайтів не
+створені: розбори лежать усередині [[paper-dream]] як «Звідки».
