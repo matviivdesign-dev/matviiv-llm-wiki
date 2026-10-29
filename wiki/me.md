@@ -7,6 +7,7 @@ sources:
   - raw/projects/vakhta/2026-10-29-wahta-life-scenario.md
   - raw/projects/vakhta/2026-10-29-wahta-life-build-session.md
   - raw/projects/vakhta/2026-10-30-night-prologue-ledger-lighthouse.md
+  - raw/projects/vakhta/2026-10-30-dawn-sea-weather.md
   - raw/projects/vakhta/2026-10-29-3d-draft-session.md
   - raw/projects/paper-dream/2026-10-29-nocturnaldream-teardown-and-paper-dream.md
   - raw/projects/matviiv-design/2026-10-29-site-audit-and-fixes.md
@@ -136,7 +137,9 @@ tags: []
 за ним — `PLAN.md` на гілці `wahta-life`, 7 етапів. Того ж вечора сценарій зібрано начорно від гейта до фінального
 рядка (коміти `6fd29ea`, `9d43381`, етапи 0–6; етап 7 не починали). Уночі 2026-10-30 Богдан дивився результат і
 кидав правки: ніч у пролозі з променем, світанок, перепустка, журнал-книга, маяк за фото, кілометр молу, світло на
-воді, чайки з запису (коміти `7af91da` → `65f8b1c`). Далі — його прохід зі звуком і калібрування; питання — [[waiting]].
+воді, чайки з запису, сцена у воді за його текстом (коміти `7af91da` → `6c659a3`); уранці — світанок із сонцем і
+хмарами, море з п'яти хвиль і фізичними відблисками, дощ і сніг частинками (`7f51fc2`), і знайдена помилка з першого
+дня: небо ніколи не темнішало. Далі — його прохід зі звуком і калібрування; питання — [[waiting]].
 
 2026-10-29: [[matviiv-design]] — аудит і виправлення сайту: сторінки статичні, Lighthouse mobile 70 → 100, a11y 91 → 96, стартовий JS 324 → 189 KB; написано `SPEC.md`. Правки не закомічені, контент досі плейсхолдери. Огляд — [[2026-10-29-matviiv-design-audit]], рішення — [[2026-10-29-site-static-lazy-sentry-woff2]], питання — [[waiting]].
 
