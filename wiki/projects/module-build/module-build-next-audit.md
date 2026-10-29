@@ -19,7 +19,8 @@ tags: [module-build, audit, security]
 Аудит усього репозиторію [[module-build-next]] скілом `/ponytail:ponytail-audit`, у ніч з 16 на 17 жовтня 2026, два
 проходи. Сесія Claude Code `a1b2d107`, HEAD `c520fb5` плюс 82 → ~136 незакомічених змін інших сесій. Код не змінювався.
 Обидва звіти й дев'ять звітів агентів дослівно лежать у `raw/projects/penpot-ai/2026-10-17-module-build-next-audit.md`.
-Частина [[module-build]]. Попередній аудит архітектури, ще старого модуля, — [[module-build-architecture-audit]] (2026-10-09).
+Частина [[module-build]]. Попередній аудит архітектури, ще старого модуля, — [[module-build-architecture-audit]] (2026-10-09);
+наступний, 2026-10-29, — [[module-build-audit-2026-10-29]].
 
 ## Ключові тези
 

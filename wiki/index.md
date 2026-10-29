@@ -97,6 +97,7 @@ _Порожньо._
 - [[module-build-architecture]] — старий застосунок: nginx-інжект, SES-пісочниця, міст Claude Code, розкладка, WebGL-хук, модулі
 - [[module-build-architecture-audit]] — аудит 2026-10-09: 11 головних ризиків, проблеми по шарах, що виправлено
 - [[module-build-next-audit]] — аудит Ponytail `~/module.build-next` 2026-10-17: 40 знахідок (безпека, втрата роботи, швидкість), перевірки, межі
+- [[module-build-audit-2026-10-29]] — другий аудит Ponytail 2026-10-29: 20 знахідок, усі виправлені того ж дня (4 коміти), що лишилось
 - [[module-build-features]] — старий застосунок: повний перелік функцій чату й переробленого інтерфейсу
 - [[module-build-setup]] — Docker/Colima, compose, nginx, launchd, команди; оцінка сервера й вартість утримання (2026-10-07)
 - [[module-build-testing]] — headless-тести на `lib.mjs`, прогін на WebGL, черга тестів, що реально перевірено
