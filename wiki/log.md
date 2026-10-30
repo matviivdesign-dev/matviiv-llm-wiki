@@ -2358,3 +2358,8 @@ https://github.com/matviivdesign-dev/dream. Джерело — [raw](../raw/proj
 На «перезбери кардинально в іншій стилістиці максимально реалістичній» / «на окремій гілці»: гілка `realistic`,
 коміт `ab646e7` у `~/projects/paper-dream`, не запушена. Джерело —
 [raw](../raw/projects/paper-dream/2026-10-30-dream-realistic-branch.md). [[paper-dream]]: «Зараз», джерела.
+
+## [2026-10-30] ingest | dream realistic: різкість, AO, тіні
+
+На «тут дуже мильна графіка, покращь»: повний DPR, багатооктавний рельєф через екранні похідні, GTAO, тіні місяця за
+камерою. Джерело — [raw](../raw/projects/paper-dream/2026-10-30-dream-realistic-sharpen.md). [[paper-dream]]: «Зараз».

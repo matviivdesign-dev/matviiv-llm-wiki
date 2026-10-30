@@ -11,6 +11,7 @@ sources:
   - raw/projects/paper-dream/2026-10-30-dream-sounds-and-music.md
   - raw/projects/paper-dream/2026-10-30-dream-city-voice-music-per-scene.md
   - raw/projects/paper-dream/2026-10-30-dream-realistic-branch.md
+  - raw/projects/paper-dream/2026-10-30-dream-realistic-sharpen.md
 tags: [three.js, webgpu, tsl, personal]
 ---
 # paper-dream — паперовий сон
@@ -62,6 +63,9 @@ WebGPU + TSL, Vite, dev-сервер localhost:5192. Виріс із розбо�
   планарним відбиттям і хвилями, туман, купол неба з зорями, bloom + ACES; `ink.ts` замінено на `look.ts`, палітри
   видалено. Перевірено в Chrome: усі сцени й хвіст кола, 60 fps, без помилок. Тач, WebGL 2 і слабкі GPU не перевірено.
   Деталі — [capture](../../raw/projects/paper-dream/2026-10-30-dream-realistic-branch.md).
+- 2026-10-30, там само, другий коміт: на «дуже мильна графіка» — повний DPR 2, дві октави зерна і три рельєфу (бамп з
+  екранних похідних, бо кінцеві різниці просадили до 31 fps), GTAO, тіні від місяця в залі й на вулиці, тугіший bloom.
+  Знову 60 fps. Деталі — [capture](../../raw/projects/paper-dream/2026-10-30-dream-realistic-sharpen.md).
 
 - Один коміт `aa4811b` (2026-10-29): чотири сцени по колу, сюжетні переходи (камера пірнає в місяць, і він стає лампою
   маяка; промінь паркує калюжу світла на воді, у ній видно озеро), палітри на сцену, друк із волокном паперу і
