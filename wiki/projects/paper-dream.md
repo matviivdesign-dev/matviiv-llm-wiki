@@ -8,6 +8,7 @@ sources:
   - raw/projects/paper-dream/2026-10-29-nocturnaldream-teardown-and-paper-dream.md
   - raw/projects/paper-dream/2026-10-30-dream-vercel-github.md
   - raw/projects/paper-dream/2026-10-30-dream-vercel-git-connect.md
+  - raw/projects/paper-dream/2026-10-30-dream-sounds-and-music.md
 tags: [three.js, webgpu, tsl, personal]
 ---
 # paper-dream — паперовий сон
@@ -46,6 +47,10 @@ WebGPU + TSL, Vite, dev-сервер localhost:5192. Виріс із розбо�
   (`vercel git connect`): пуш у `main` деплоїть production, інші гілки — прев'ю. Деталі —
   [capture](../../raw/projects/paper-dream/2026-10-30-dream-vercel-github.md),
   [git connect](../../raw/projects/paper-dream/2026-10-30-dream-vercel-git-connect.md).
+- 2026-10-30, коміт `f4c4735` (локальний, не запушений): замість одного рожевого шуму — свій голос на сцену (пташка над
+  озером, скляний акорд у залі, гул і машини на вулиці, накат і ревун на березі) і музична скринька пентатонікою над
+  усіма сценами, усе синтезом без файлів. Перевірено лише технічно (контекст running, без помилок), на слух — Богдану.
+  Деталі — [capture](../../raw/projects/paper-dream/2026-10-30-dream-sounds-and-music.md).
 
 - Один коміт `aa4811b` (2026-10-29): чотири сцени по колу, сюжетні переходи (камера пірнає в місяць, і він стає лампою
   маяка; промінь паркує калюжу світла на воді, у ній видно озеро), палітри на сцену, друк із волокном паперу і

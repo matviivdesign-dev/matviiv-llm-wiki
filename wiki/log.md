@@ -2332,3 +2332,9 @@ https://github.com/matviivdesign-dev/dream. Джерело — [raw](../raw/proj
 
 На прохання Богдана `vercel git connect`: matviivdesign-dev/dream ↔ проєкт `dream` у `matviivdesign`; пуш у `main`
 деплоїть production. Джерело — [raw](../raw/projects/paper-dream/2026-10-30-dream-vercel-git-connect.md). [[paper-dream]]: «Зараз».
+
+## [2026-10-30] ingest | dream: звуки на сцену і музична скринька
+
+На «добав інші і різні звуки» і «ти якусь музику добав»: чотири голоси по сценах і музична скринька синтезом, коміт
+`f4c4735` у `~/projects/paper-dream`, не запушений. Джерело — [raw](../raw/projects/paper-dream/2026-10-30-dream-sounds-and-music.md).
+[[paper-dream]]: «Зараз». [[waiting]] без змін: прослухати — у наступному кроці хаба.
