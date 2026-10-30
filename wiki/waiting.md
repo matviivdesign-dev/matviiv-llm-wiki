@@ -4,6 +4,7 @@ title: "Чекає на Богдана"
 created: 2026-10-12
 updated: 2026-10-30
 sources:
+  - raw/notes/2026-10-31-module-build-create-component-muted-and-palette-why.md
   - raw/notes/2026-10-30-module-build-design-tab-sections-figma.md
   - raw/notes/2026-10-30-module-build-image-editing-in-picker.md
   - raw/notes/2026-10-30-module-build-image-editing-look.md
@@ -104,6 +105,9 @@ ingest: що вирішено — закреслюється з датою й л
 
 ## module.build — новий застосунок (`~/module.build-next`)
 
+- 2026-10-31 — **нижня палітра (⌥P / ⌥T, `Palettes.tsx`)**: Богдан спитав «навіщо вона?». Це Penpot-івський швидкий
+  доступ до кольорів і типографік; у Figma аналога нема. Лишати, сховати кнопку в пікері чи прибрати зовсім?
+  Джерело: `raw/notes/2026-10-31-module-build-create-component-muted-and-palette-why.md`.
 - 2026-10-30 — **Design-вкладка як у Figma (`5c51ce0`)**: не зроблено дрібниці зі скриншотів — іконка шахівниці біля
   непрозорості й крапля в полі режиму, іконки в меню Effects, іконка пресетів у заголовку Export, режим Plus lighter
   (рушій його не має). Чи потрібні? Джерело: `raw/notes/2026-10-30-module-build-design-tab-sections-figma.md`.

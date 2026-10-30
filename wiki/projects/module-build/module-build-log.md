@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-10-30
 sources:
+  - raw/notes/2026-10-31-module-build-create-component-muted-and-palette-why.md
   - raw/notes/2026-10-31-module-build-panel-animation-and-palette-bar.md
   - raw/notes/2026-10-30-module-build-design-tab-sections-figma.md
   - raw/notes/2026-10-30-module-build-image-editing-in-picker.md
@@ -243,6 +244,13 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-31] Create component приглушена; навіщо нижня палітра
+
+Богдан: «ця кнопка занадто активна, приглуши її» — кнопка під назвою фрейма стала темною (`btn-dark`), `9136f5b`
+(не запушено). «Навіщо вона?» про нижню палітру — це Penpot-івська палітра швидкого застосування кольорів і
+типографік до виділення; перенесена заради паритету, у Figma аналога нема; за замовчуванням схована. Чи лишати —
+питання у [[waiting]]. Джерело: `raw/notes/2026-10-31-module-build-create-component-muted-and-palette-why.md`.
 
 ## [2026-10-31] Без анімації появи рядків у Design-вкладці; питання про нижню палітру
 

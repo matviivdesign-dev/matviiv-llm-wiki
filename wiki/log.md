@@ -2374,3 +2374,8 @@ Postgres) → `157ec61` — `raw/notes/2026-10-29-module-build-deleted-file-stor
 
 Два повідомлення Богдана → `raw/notes/2026-10-31-module-build-panel-animation-and-palette-bar.md`; запис у
 [[module-build-log]]. `waiting.md` і `me.md` без змін.
+
+## [2026-10-31] capture | module.build — Create component приглушена; навіщо палітра
+
+Два повідомлення Богдана → `raw/notes/2026-10-31-module-build-create-component-muted-and-palette-why.md` (`9136f5b`);
+запис у [[module-build-log]], питання про долю палітри у [[waiting]]. `me.md` без змін.
