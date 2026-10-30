@@ -2342,3 +2342,9 @@ https://github.com/matviivdesign-dev/dream. Джерело — [raw](../raw/proj
 ## [2026-10-30] ingest | dream: звуки запушено, production оновлено
 
 На «коміт і пуш»: `f4c4735` у GitHub, деплой з GitHub READY на https://dream-smoky-five.vercel.app. [[paper-dream]]: позначку «не запушений» знято.
+
+## [2026-10-30] ingest | dream: голос міста і музика на сцену
+
+На «дай містові інший звук» і «кожна сцена має мати свій звук»: вулиця — ліхтар, кроки, собака; музика одна на
+сцену у gain сцени. Коміт `eaed57f` у `~/projects/paper-dream`, не запушений. Джерело —
+[raw](../raw/projects/paper-dream/2026-10-30-dream-city-voice-music-per-scene.md). [[paper-dream]]: «Зараз».

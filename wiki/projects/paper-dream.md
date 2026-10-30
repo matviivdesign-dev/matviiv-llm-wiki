@@ -9,6 +9,7 @@ sources:
   - raw/projects/paper-dream/2026-10-30-dream-vercel-github.md
   - raw/projects/paper-dream/2026-10-30-dream-vercel-git-connect.md
   - raw/projects/paper-dream/2026-10-30-dream-sounds-and-music.md
+  - raw/projects/paper-dream/2026-10-30-dream-city-voice-music-per-scene.md
 tags: [three.js, webgpu, tsl, personal]
 ---
 # paper-dream — паперовий сон
@@ -51,6 +52,10 @@ WebGPU + TSL, Vite, dev-сервер localhost:5192. Виріс із розбо�
   озером, скляний акорд у залі, гул і машини на вулиці, накат і ревун на березі) і музична скринька пентатонікою над
   усіма сценами, усе синтезом без файлів. Перевірено лише технічно (контекст running, без помилок), на слух — Богдану.
   Деталі — [capture](../../raw/projects/paper-dream/2026-10-30-dream-sounds-and-music.md).
+- 2026-10-30, коміт `eaed57f` (локальний, не запушений): місту інший голос (ліхтар дзижчить, перехожий, далекий
+  собака) і музика своя на сцену (скринька над озером, повільне скло в залі, крокуючий бас на вулиці, довгі ноти на
+  березі), бо спільна скринька робила сцени схожими. Деталі —
+  [capture](../../raw/projects/paper-dream/2026-10-30-dream-city-voice-music-per-scene.md).
 
 - Один коміт `aa4811b` (2026-10-29): чотири сцени по колу, сюжетні переходи (камера пірнає в місяць, і він стає лампою
   маяка; промінь паркує калюжу світла на воді, у ній видно озеро), палітри на сцену, друк із волокном паперу і
