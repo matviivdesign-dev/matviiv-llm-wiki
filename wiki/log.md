@@ -2340,3 +2340,9 @@ Postgres) → `157ec61` — `raw/notes/2026-10-29-module-build-deleted-file-stor
 
 Чотири запити → `df0bed2` (панель шарів); зум уже плавний, пробіл у чаті не відтворився → питання у waiting —
 `raw/notes/2026-10-30-module-build-layers-select-zoom-focus.md`; хаб і журнал оновлено.
+
+## [2026-10-30] capture | module.build — офлайн-правки проти відновлення версії: варіант 3
+
+Рішення Богдана (`raw/notes/2026-10-30-module-build-offline-restore-conflict.md`) → [[2026-10-30-module-build-offline-edits-vs-restore]]; закрито питання 13.10 і
+17.10 у [[waiting]]; хаб і журнал проєкту оновлено. `me.md` без змін: питання жило лише у waiting, «Зараз» хаба
+проєкту достатньо.

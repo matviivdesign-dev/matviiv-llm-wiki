@@ -4,6 +4,7 @@ title: "Чекає на Богдана"
 created: 2026-10-12
 updated: 2026-10-30
 sources:
+  - raw/notes/2026-10-30-module-build-offline-restore-conflict.md
   - raw/notes/2026-10-30-module-build-layers-select-zoom-focus.md
   - raw/notes/2026-10-28-module-build-roles-claude-keys.md
   - raw/notes/2026-10-28-module-build-push.md
@@ -229,8 +230,9 @@ ingest: що вирішено — закреслюється з датою й л
   лише читання); від тестового акаунта видно одну команду — числа для 4, 6, 7 дасть прогін від твого акаунта.
 - 2026-10-17 — архітектурний трек відновлено: дозвіл працювати послідовно локально отримано
   (`raw/notes/2026-10-17-module-build-architecture-continuation.md`); це не дозвіл на push/deploy.
-  Перед зміною offline/restore поведінки лишається вибір: обидві версії + ручний вибір,
-  автоматичний CRDT merge чи restored version основна + offline recovery copy. Старе питання 13.10 нижче не закрито.
+  ~~Перед зміною offline/restore поведінки лишається вибір: обидві версії + ручний вибір,
+  автоматичний CRDT merge чи restored version основна + offline recovery copy. Старе питання 13.10 нижче не закрито.~~
+  **30.10:** обрано третій варіант — [[2026-10-30-module-build-offline-edits-vs-restore]] (`3c3086f`).
   Для цілі 1000 users потрібні частка активних редакторів і максимум редакторів одного файла;
   SLO/RPO/RTO та бюджет ще не визначені. Нові тести не підміняють ці рішення.
 
@@ -301,14 +303,16 @@ ingest: що вирішено — закреслюється з датою й л
   2026-10-15: з появою Make запропоновано інше — візуальні правки поверх Make з логікою Onlook, GrapesJS лише як
   окремий не-React світ ([[2026-10-15-webflow-framer-builder]]). Обрати шлях. Того ж дня — третій варіант, як Figma
   Sites: сайт прямо з дизайн-полотна (генератор коду Penpot), Make — для code layers; він, мабуть, найкращий без AI.
-- 2026-10-13 — [[module-build-executable-architecture]]: до enforcement конфліктних offline-змін узгодити,
+- 2026-10-13 — ~~[[module-build-executable-architecture]]: до enforcement конфліктних offline-змін узгодити,
   чи restore відкидає їх, чи вони лишаються звичайними CRDT edits. Перший пілот перевіряє reconnect без нових
   offline writes і окремо характеризує конкурентні edits; цей вибір не блокує dependency checks.
   Уточнення 2026-10-13: MB-RESTORE-002 (`b1a366c`) закрив stale Undo після reconnect, але не обрав цю policy.
   MB-RECOVERY-001 (`4aa3edb`) додав recovery copies перед merge; цей вибір досі не зроблено.
   MB-RESTORE-003 (`aa5a522`) упорядкував backup/restore щодо серверних записів; conflict policy не змінює.
   `c3bfbf3` (2026-10-14) перевірив peer commit до stale retry без нових offline writes; concurrent
-  same-field edits/restore policy цим не обрані. 547 основних тестів + 46 PG не закривають це рішення.
+  same-field edits/restore policy цим не обрані. 547 основних тестів + 46 PG не закривають це рішення.~~
+  **30.10:** вирішено — відновлена версія головна, офлайн-правки, старші за неї, у власну версію «Offline edits»,
+  без діалогу ([[2026-10-30-module-build-offline-edits-vs-restore]], `3c3086f`, MB-RESTORE-004).
 - 2026-10-13 — для production NFR визначити підтримувані розміри документів/кількість клієнтів,
   latency, доступність і допустиму втрату даних/час відновлення. Поки тільки вимірювання й correctness tests,
   без вигаданих SLO; [[module-build-executable-architecture]].
