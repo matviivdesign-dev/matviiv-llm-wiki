@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-10-30
 sources:
+  - raw/notes/2026-10-30-module-build-image-editing-in-picker.md
   - raw/notes/2026-10-30-module-build-image-editing-look.md
   - raw/notes/2026-10-30-module-build-offline-restore-conflict.md
   - raw/notes/2026-10-30-module-build-layers-select-zoom-focus.md
@@ -240,6 +241,15 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-30] Редагування зображення тільки у пікері: секцію Image з правої панелі прибрано
+
+Богдан зі скриншотом: «редагування зображення не має ось тут в правій панелі відображатись, воно появляється коли
+клікаєш на зображення на правій панелі». Зроблено `63196ae` (не запушено): секції нема, усе у вкладці Image
+пікера — прев’ю, Crop + Image ratio, Rotate and flip, Adjust/Reset, Keep aspect ratio, Select image (поверх
+картинки зберігає корекції). Пікер прокручується у вікні, як старий. `ImageSection.tsx` → `CropDialog.tsx`,
+виняток циклу в архітектурі зник. Перевірено: image-edit 15/15, color-more, fill, vitest 159, tsc, eslint,
+arch:check. Джерело: `raw/notes/2026-10-30-module-build-image-editing-in-picker.md`.
 
 ## [2026-10-30] Редагування зображень: вигляд старого пікера в секції Image і в пікері
 

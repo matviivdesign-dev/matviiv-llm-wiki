@@ -4,6 +4,7 @@ title: "Чекає на Богдана"
 created: 2026-10-12
 updated: 2026-10-30
 sources:
+  - raw/notes/2026-10-30-module-build-image-editing-in-picker.md
   - raw/notes/2026-10-30-module-build-image-editing-look.md
   - raw/notes/2026-10-30-module-build-agent-vs-claude-design-tokens.md
   - raw/notes/2026-10-30-module-build-offline-restore-conflict.md
@@ -102,9 +103,9 @@ ingest: що вирішено — закреслюється з датою й л
 
 ## module.build — новий застосунок (`~/module.build-next`)
 
-- 2026-10-30 — **редагування зображень «як у penpot»**: перенесено вигляд старого пікера (`b48b2ec`). Якщо йшлося не
-  про вигляд, а про якусь функцію старого модуля — назви яку. Джерело:
-  `raw/notes/2026-10-30-module-build-image-editing-look.md`.
+- ~~2026-10-30 — **редагування зображень «як у penpot»**: перенесено вигляд старого пікера (`b48b2ec`)~~ —
+  вирішено 2026-10-30: йшлося про місце, не вигляд — лише у пікері, без секції в панелі (`63196ae`,
+  `raw/notes/2026-10-30-module-build-image-editing-in-picker.md`).
 - 2026-10-30 — **порівняння з Claude Design**: серед 20 проєктів Claude Design, видимих через MCP, нема проєкту з
   тими самими трьома екранами (найновіші файли — 13.10). Скинь лінк на той проєкт — тоді порівняння буде на тій
   самій задачі, з точними ходами. Поки що: [[2026-10-30-agent-chat-vs-claude-design-tokens]].

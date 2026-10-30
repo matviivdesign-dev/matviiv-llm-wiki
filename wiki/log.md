@@ -2358,3 +2358,9 @@ Postgres) → `157ec61` — `raw/notes/2026-10-29-module-build-deleted-file-stor
 Запит Богдана зі скриншотом → порівняння старого пікера (localhost:9001) і нового (секція Image, пікер) → `b48b2ec`
 (`raw/notes/2026-10-30-module-build-image-editing-look.md`); запис у [[module-build-log]], припущення у [[waiting]].
 `me.md` без змін.
+
+## [2026-10-30] capture | module.build — редагування зображення лише у пікері
+
+Богдан: секції Image у правій панелі не має бути, редагування відкривається по кліку на картинку → `63196ae`
+(`raw/notes/2026-10-30-module-build-image-editing-in-picker.md`); запис у [[module-build-log]], питання у [[waiting]]
+закрито. `me.md` без змін.
