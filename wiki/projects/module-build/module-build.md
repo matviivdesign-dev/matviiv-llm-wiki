@@ -5,6 +5,7 @@ created: 2026-10-03
 updated: 2026-10-30
 status: active
 sources:
+  - raw/notes/2026-10-30-module-build-rotate-cursor-thin.md
   - raw/notes/2026-10-30-module-build-rotate-cursor-glyph.md
   - raw/notes/2026-10-30-module-build-rotate-cursor.md
   - raw/notes/2026-10-29-module-build-deleted-file-store-loop.md
@@ -302,8 +303,8 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
 ## Зараз (2026-10-30)
 
 30.10: усе піднято знову після перезапуску Docker (dev-Postgres не стартував сам); курсор обертання зменшено до
-розміру Figma (`9bd5c40`) і перемальовано як її вигнута двостороння стрілка, повернута під свій кут (`d94e824`) —
-за словом Богдана (не запушено; `raw/notes/2026-10-30-module-build-rotate-cursor-glyph.md`).
+розміру Figma (`9bd5c40`) і перемальовано як її вигнута двостороння стрілка, повернута під свій кут (`d94e824`), потім тонше, з
+маленькими заповненими наконечниками (`775c1e8`) — за словом Богдана (не запушено; `raw/notes/2026-10-30-module-build-rotate-cursor-thin.md`).
 
 29.10, ніч: dev-сервер упав під 5 ГБ логу — збереження документа видаленого файлу повторювалось кожні 1,5 с;
 виправлено й піднято (`157ec61`, не запушено; `raw/notes/2026-10-29-module-build-deleted-file-store-loop.md`).

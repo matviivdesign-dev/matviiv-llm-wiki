@@ -2330,3 +2330,8 @@ Postgres) → `157ec61` — `raw/notes/2026-10-29-module-build-deleted-file-stor
 
 «зміни іконку курсора» → `d94e824` (вигнута двостороння стрілка під свій кут) —
 `raw/notes/2026-10-30-module-build-rotate-cursor-glyph.md`; хаб і журнал оновлено.
+
+## [2026-10-30] capture | module.build — курсор обертання тонше
+
+«покращь іконку вона жахлива або заміни» → `775c1e8` (тонка дуга, заповнені наконечники) —
+`raw/notes/2026-10-30-module-build-rotate-cursor-thin.md`; хаб і журнал оновлено.
