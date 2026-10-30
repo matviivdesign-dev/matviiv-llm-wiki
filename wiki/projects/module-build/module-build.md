@@ -2,9 +2,10 @@
 type: project
 title: "module.build"
 created: 2026-10-03
-updated: 2026-10-29
+updated: 2026-10-30
 status: active
 sources:
+  - raw/notes/2026-10-30-module-build-rotate-cursor.md
   - raw/notes/2026-10-29-module-build-deleted-file-store-loop.md
   - raw/notes/2026-10-29-module-build-viewers-no-claude.md
   - raw/notes/2026-10-29-module-build-space-focus.md
@@ -297,7 +298,10 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
   [[module-build-setup]]). Рішення про сервер не прийнято — TBD. 2026-10-09 Богдан: «Можеш все фіксанути. І
   підготувати продукт до проду і спільного використання» — де й як саме сервер, ще TBD.
 
-## Зараз (2026-10-29)
+## Зараз (2026-10-30)
+
+30.10: усе піднято знову після перезапуску Docker (dev-Postgres не стартував сам); курсор обертання зменшено до
+розміру Figma — за словом Богдана (`9bd5c40`, не запушено; `raw/notes/2026-10-30-module-build-rotate-cursor.md`).
 
 29.10, ніч: dev-сервер упав під 5 ГБ логу — збереження документа видаленого файлу повторювалось кожні 1,5 с;
 виправлено й піднято (`157ec61`, не запушено; `raw/notes/2026-10-29-module-build-deleted-file-store-loop.md`).

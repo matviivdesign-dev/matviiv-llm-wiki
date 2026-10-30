@@ -2320,3 +2320,8 @@ tools) — `raw/notes/2026-10-29-module-build-space-focus.md`; хаб і жур�
 
 Збереження документа видаленого файлу повторювалось кожні 1,5 с (моя правка `daa457b` не впізнавала сиру помилку
 Postgres) → `157ec61` — `raw/notes/2026-10-29-module-build-deleted-file-store-loop.md`; хаб і журнал оновлено.
+
+## [2026-10-30] capture | module.build — курсор обертання меншим, як у Figma
+
+«іконку ротації елементів та фрейму зробити меншою так як у фігмі» → `9bd5c40` — 
+`raw/notes/2026-10-30-module-build-rotate-cursor.md`; хаб і журнал оновлено.
