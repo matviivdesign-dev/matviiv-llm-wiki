@@ -2338,3 +2338,7 @@ https://github.com/matviivdesign-dev/dream. Джерело — [raw](../raw/proj
 На «добав інші і різні звуки» і «ти якусь музику добав»: чотири голоси по сценах і музична скринька синтезом, коміт
 `f4c4735` у `~/projects/paper-dream`, не запушений. Джерело — [raw](../raw/projects/paper-dream/2026-10-30-dream-sounds-and-music.md).
 [[paper-dream]]: «Зараз». [[waiting]] без змін: прослухати — у наступному кроці хаба.
+
+## [2026-10-30] ingest | dream: звуки запушено, production оновлено
+
+На «коміт і пуш»: `f4c4735` у GitHub, деплой з GitHub READY на https://dream-smoky-five.vercel.app. [[paper-dream]]: позначку «не запушений» знято.
