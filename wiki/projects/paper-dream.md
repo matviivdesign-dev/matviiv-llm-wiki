@@ -10,6 +10,7 @@ sources:
   - raw/projects/paper-dream/2026-10-30-dream-vercel-git-connect.md
   - raw/projects/paper-dream/2026-10-30-dream-sounds-and-music.md
   - raw/projects/paper-dream/2026-10-30-dream-city-voice-music-per-scene.md
+  - raw/projects/paper-dream/2026-10-30-dream-realistic-branch.md
 tags: [three.js, webgpu, tsl, personal]
 ---
 # paper-dream — паперовий сон
@@ -56,6 +57,11 @@ WebGPU + TSL, Vite, dev-сервер localhost:5192. Виріс із розбо�
   собака) і музика своя на сцену (скринька над озером, повільне скло в залі, крокуючий бас на вулиці, довгі ноти на
   березі), бо спільна скринька робила сцени схожими. Деталі —
   [capture](../../raw/projects/paper-dream/2026-10-30-dream-city-voice-music-per-scene.md).
+- 2026-10-30, гілка `realistic`, коміт `ab646e7` (не запушена): та сама геометрія і сюжет у реалістичному рендері —
+  PBR-поверхні із зерном і бампами, сонце/місяць з тінями, ліхтарі й прожектор маяка як джерела світла, вода з
+  планарним відбиттям і хвилями, туман, купол неба з зорями, bloom + ACES; `ink.ts` замінено на `look.ts`, палітри
+  видалено. Перевірено в Chrome: усі сцени й хвіст кола, 60 fps, без помилок. Тач, WebGL 2 і слабкі GPU не перевірено.
+  Деталі — [capture](../../raw/projects/paper-dream/2026-10-30-dream-realistic-branch.md).
 
 - Один коміт `aa4811b` (2026-10-29): чотири сцени по колу, сюжетні переходи (камера пірнає в місяць, і він стає лампою
   маяка; промінь паркує калюжу світла на воді, у ній видно озеро), палітри на сцену, друк із волокном паперу і

@@ -2352,3 +2352,9 @@ https://github.com/matviivdesign-dev/dream. Джерело — [raw](../raw/proj
 ## [2026-10-30] ingest | dream: голос міста і музика на сцену запушено
 
 На «коміт і пуш»: `eaed57f` у GitHub, production збирає інтеграція Vercel. [[paper-dream]]: позначку «не запушений» знято.
+
+## [2026-10-30] ingest | dream: реалістична версія на гілці realistic
+
+На «перезбери кардинально в іншій стилістиці максимально реалістичній» / «на окремій гілці»: гілка `realistic`,
+коміт `ab646e7` у `~/projects/paper-dream`, не запушена. Джерело —
+[raw](../raw/projects/paper-dream/2026-10-30-dream-realistic-branch.md). [[paper-dream]]: «Зараз», джерела.

@@ -55,7 +55,7 @@ _Порожньо._
 
 ### paper-dream
 
-- [[paper-dream]] — паперовий сон: чотири сцени чорнилом на папері (three.js WebGPU), рушій Вахти; з 2026-10-30 живе як dream-smoky-five.vercel.app
+- [[paper-dream]] — сон на three.js WebGPU: чотири сцени чорнилом на папері (main, dream-smoky-five.vercel.app) і реалістична гілка realistic
 
 ### pomalu
 
