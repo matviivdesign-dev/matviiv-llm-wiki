@@ -4,6 +4,7 @@ title: "Чекає на Богдана"
 created: 2026-10-12
 updated: 2026-10-30
 sources:
+  - raw/notes/2026-10-30-module-build-agent-vs-claude-design-tokens.md
   - raw/notes/2026-10-30-module-build-offline-restore-conflict.md
   - raw/notes/2026-10-30-module-build-layers-select-zoom-focus.md
   - raw/notes/2026-10-28-module-build-roles-claude-keys.md
@@ -100,6 +101,10 @@ ingest: що вирішено — закреслюється з датою й л
 
 ## module.build — новий застосунок (`~/module.build-next`)
 
+- 2026-10-30 — **порівняння з Claude Design**: серед 20 проєктів Claude Design, видимих через MCP, нема проєкту з
+  тими самими трьома екранами (найновіші файли — 13.10). Скинь лінк на той проєкт — тоді порівняння буде на тій
+  самій задачі, з точними ходами. Поки що: [[2026-10-30-agent-chat-vs-claude-design-tokens]].
+  Джерело: `raw/notes/2026-10-30-module-build-agent-vs-claude-design-tokens.md`.
 - 2026-10-30 — module.build: плавний зум уже є (0,2 с на клавішах, кнопках, колесі) — який жест і яка сторінка здаються ривком? І точні кроки, коли «в ai чаті пробіл активовує щось інше» (що у фокусі, що стається) — не відтворилось у Chromium/WebKit. Джерело: raw/notes/2026-10-30-module-build-layers-select-zoom-focus.md
 - ~~2026-10-29 — **push**: дев'ять нових комітів `main`.~~ Запушено 2026-10-29 за «коміт і пуш» (`edf22f3..1a2707c`,
   wiki-гілка `8407fe7..a1d3442`; `raw/notes/2026-10-29-module-build-push-2.md`). Лишається до деплою: міграція 0005 на

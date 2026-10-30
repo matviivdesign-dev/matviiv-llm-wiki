@@ -2346,3 +2346,9 @@ Postgres) → `157ec61` — `raw/notes/2026-10-29-module-build-deleted-file-stor
 Рішення Богдана (`raw/notes/2026-10-30-module-build-offline-restore-conflict.md`) → [[2026-10-30-module-build-offline-edits-vs-restore]]; закрито питання 13.10 і
 17.10 у [[waiting]]; хаб і журнал проєкту оновлено. `me.md` без змін: питання жило лише у waiting, «Зараз» хаба
 проєкту достатньо.
+
+## [2026-10-30] query | module.build — ефективність чату агента проти Claude Design
+
+Питання Богдана → виміри чату «Structure» (dev-БД, сесія Claude Code) і чатів Claude Design через MCP
+(`raw/notes/2026-10-30-module-build-agent-vs-claude-design-tokens.md`) → [[2026-10-30-agent-chat-vs-claude-design-tokens]].
+Проєкт-порівняння в Claude Design не знайдено — питання у [[waiting]]. `me.md` без змін: про спосіб роботи, не про мене.
