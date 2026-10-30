@@ -2352,3 +2352,9 @@ Postgres) → `157ec61` — `raw/notes/2026-10-29-module-build-deleted-file-stor
 Питання Богдана → виміри чату «Structure» (dev-БД, сесія Claude Code) і чатів Claude Design через MCP
 (`raw/notes/2026-10-30-module-build-agent-vs-claude-design-tokens.md`) → [[2026-10-30-agent-chat-vs-claude-design-tokens]].
 Проєкт-порівняння в Claude Design не знайдено — питання у [[waiting]]. `me.md` без змін: про спосіб роботи, не про мене.
+
+## [2026-10-30] capture | module.build — редагування зображень у вигляді старого пікера
+
+Запит Богдана зі скриншотом → порівняння старого пікера (localhost:9001) і нового (секція Image, пікер) → `b48b2ec`
+(`raw/notes/2026-10-30-module-build-image-editing-look.md`); запис у [[module-build-log]], припущення у [[waiting]].
+`me.md` без змін.
