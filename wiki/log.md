@@ -2363,3 +2363,8 @@ https://github.com/matviivdesign-dev/dream. Джерело — [raw](../raw/proj
 
 На «тут дуже мильна графіка, покращь»: повний DPR, багатооктавний рельєф через екранні похідні, GTAO, тіні місяця за
 камерою. Джерело — [raw](../raw/projects/paper-dream/2026-10-30-dream-realistic-sharpen.md). [[paper-dream]]: «Зараз».
+
+## [2026-10-30] ingest | dream realistic: сітка на пагорбах = GTAO
+
+На «ось тут артефакти появляються»: A/B тіні → шум → AO; винен GTAO вдалині, тепер гасне за глибиною. Джерело —
+[raw](../raw/projects/paper-dream/2026-10-30-dream-realistic-artifacts.md). [[paper-dream]]: «Зараз».
