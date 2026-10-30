@@ -2348,3 +2348,7 @@ https://github.com/matviivdesign-dev/dream. Джерело — [raw](../raw/proj
 На «дай містові інший звук» і «кожна сцена має мати свій звук»: вулиця — ліхтар, кроки, собака; музика одна на
 сцену у gain сцени. Коміт `eaed57f` у `~/projects/paper-dream`, не запушений. Джерело —
 [raw](../raw/projects/paper-dream/2026-10-30-dream-city-voice-music-per-scene.md). [[paper-dream]]: «Зараз».
+
+## [2026-10-30] ingest | dream: голос міста і музика на сцену запушено
+
+На «коміт і пуш»: `eaed57f` у GitHub, production збирає інтеграція Vercel. [[paper-dream]]: позначку «не запушений» знято.
