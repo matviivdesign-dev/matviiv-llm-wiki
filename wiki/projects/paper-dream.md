@@ -7,6 +7,7 @@ status: paused
 sources:
   - raw/projects/paper-dream/2026-10-29-nocturnaldream-teardown-and-paper-dream.md
   - raw/projects/paper-dream/2026-10-30-dream-vercel-github.md
+  - raw/projects/paper-dream/2026-10-30-dream-vercel-git-connect.md
 tags: [three.js, webgpu, tsl, personal]
 ---
 # paper-dream — паперовий сон
@@ -41,9 +42,10 @@ WebGPU + TSL, Vite, dev-сервер localhost:5192. Виріс із розбо�
 
 - 2026-10-30: перейменовано на `dream` (коміт `3970422`) і опубліковано на прохання Богдана — production
   https://dream-smoky-five.vercel.app у його команді Vercel `matviivdesign` (`dream.vercel.app` зайнято) і приватний
-  репозиторій https://github.com/matviivdesign-dev/dream, `main` запушено. Git-інтеграція Vercel ↔ GitHub не ввімкнена:
-  наступний деплой — `vercel deploy --prod --scope matviivdesign` з папки. Деталі —
-  [capture](../../raw/projects/paper-dream/2026-10-30-dream-vercel-github.md).
+  репозиторій https://github.com/matviivdesign-dev/dream, `main` запушено. Того ж дня репозиторій приєднано до проєкту
+  (`vercel git connect`): пуш у `main` деплоїть production, інші гілки — прев'ю. Деталі —
+  [capture](../../raw/projects/paper-dream/2026-10-30-dream-vercel-github.md),
+  [git connect](../../raw/projects/paper-dream/2026-10-30-dream-vercel-git-connect.md).
 
 - Один коміт `aa4811b` (2026-10-29): чотири сцени по колу, сюжетні переходи (камера пірнає в місяць, і він стає лампою
   маяка; промінь паркує калюжу світла на воді, у ній видно озеро), палітри на сцену, друк із волокном паперу і

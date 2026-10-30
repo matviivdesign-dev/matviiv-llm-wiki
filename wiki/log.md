@@ -2327,3 +2327,8 @@ nocturnaldream.com і daoism.systems, техніка scene-flow, сайт, ре�
 https://dream-smoky-five.vercel.app у його команді Vercel `matviivdesign`, приватний репозиторій
 https://github.com/matviivdesign-dev/dream. Джерело — [raw](../raw/projects/paper-dream/2026-10-30-dream-vercel-github.md).
 [[paper-dream]]: шапка, «Зараз», сторінки проекту. [[index]]: рядок paper-dream. Рішень і тем не додано.
+
+## [2026-10-30] ingest | dream: репозиторій приєднано до Vercel
+
+На прохання Богдана `vercel git connect`: matviivdesign-dev/dream ↔ проєкт `dream` у `matviivdesign`; пуш у `main`
+деплоїть production. Джерело — [raw](../raw/projects/paper-dream/2026-10-30-dream-vercel-git-connect.md). [[paper-dream]]: «Зараз».
