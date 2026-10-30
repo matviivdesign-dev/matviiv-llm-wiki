@@ -2335,3 +2335,8 @@ Postgres) → `157ec61` — `raw/notes/2026-10-29-module-build-deleted-file-stor
 
 «покращь іконку вона жахлива або заміни» → `775c1e8` (тонка дуга, заповнені наконечники) —
 `raw/notes/2026-10-30-module-build-rotate-cursor-thin.md`; хаб і журнал оновлено.
+
+## [2026-10-30] capture | module.build — шари синім, показ обраного, зум і фокус
+
+Чотири запити → `df0bed2` (панель шарів); зум уже плавний, пробіл у чаті не відтворився → питання у waiting —
+`raw/notes/2026-10-30-module-build-layers-select-zoom-focus.md`; хаб і журнал оновлено.

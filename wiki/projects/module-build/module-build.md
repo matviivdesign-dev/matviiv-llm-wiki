@@ -5,6 +5,7 @@ created: 2026-10-03
 updated: 2026-10-30
 status: active
 sources:
+  - raw/notes/2026-10-30-module-build-layers-select-zoom-focus.md
   - raw/notes/2026-10-30-module-build-rotate-cursor-thin.md
   - raw/notes/2026-10-30-module-build-rotate-cursor-glyph.md
   - raw/notes/2026-10-30-module-build-rotate-cursor.md
@@ -301,6 +302,10 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
   підготувати продукт до проду і спільного використання» — де й як саме сервер, ще TBD.
 
 ## Зараз (2026-10-30)
+
+30.10, далі: панель шарів — обраний рядок синім (не жовтим, за словом Богдана), вкладені в обраний — світлішим,
+обране на полотні показується щоразу (`df0bed2`, не запушено); плавний зум уже був, пробіл у чаті не відтворився —
+чекаю кроків ([[waiting]]; `raw/notes/2026-10-30-module-build-layers-select-zoom-focus.md`).
 
 30.10: усе піднято знову після перезапуску Docker (dev-Postgres не стартував сам); курсор обертання зменшено до
 розміру Figma (`9bd5c40`) і перемальовано як її вигнута двостороння стрілка, повернута під свій кут (`d94e824`), потім тонше, з
