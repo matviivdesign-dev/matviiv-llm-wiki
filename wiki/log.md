@@ -2379,3 +2379,8 @@ Postgres) → `157ec61` — `raw/notes/2026-10-29-module-build-deleted-file-stor
 
 Два повідомлення Богдана → `raw/notes/2026-10-31-module-build-create-component-muted-and-palette-why.md` (`9136f5b`);
 запис у [[module-build-log]], питання про долю палітри у [[waiting]]. `me.md` без змін.
+
+## [2026-10-31] capture | module.build — тултіп у межах панелі; нижню палітру видалено
+
+Три повідомлення Богдана → `raw/notes/2026-10-31-module-build-tooltip-clip-and-palette-removed.md` (`8efe38f`, `ee84331`);
+запис у [[module-build-log]], питання про палітру закрито, нове (без скриншота) у [[waiting]]. `me.md` без змін.

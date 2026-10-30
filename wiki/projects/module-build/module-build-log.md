@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-10-30
 sources:
+  - raw/notes/2026-10-31-module-build-tooltip-clip-and-palette-removed.md
   - raw/notes/2026-10-31-module-build-create-component-muted-and-palette-why.md
   - raw/notes/2026-10-31-module-build-panel-animation-and-palette-bar.md
   - raw/notes/2026-10-30-module-build-design-tab-sections-figma.md
@@ -244,6 +245,14 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-31] Тултіп не обрізається краєм панелі; нижню палітру видалено
+
+Богдан: тултіп обрізається краєм правої панелі → підказка тримається всередині найближчого обрізаючого предка,
+зсув через translate (`8efe38f`). «Нижня палітра не потрібна взагалі, видалити» → `Palettes.tsx`, пункти View,
+⌥P/⌥T, кнопка в пікері, стилі й рядки прибрано (`ee84331`). Обидва не запушено; tsc, eslint, arch:check,
+vitest 159, e2e color-picker / color-more / main-menu зелені. «Цю функцію перенеси ось сюди» прийшло без
+скриншота — питання у [[waiting]]. Джерело: `raw/notes/2026-10-31-module-build-tooltip-clip-and-palette-removed.md`.
 
 ## [2026-10-31] Create component приглушена; навіщо нижня палітра
 
