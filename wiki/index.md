@@ -55,7 +55,7 @@ _Порожньо._
 
 ### paper-dream
 
-- [[paper-dream]] — сайт-сон на three.js WebGPU: 4 сцени по колу, чорнило на папері; розбори nocturnaldream і daoism; на паузі
+- [[paper-dream]] — паперовий сон: чотири сцени чорнилом на папері (three.js WebGPU), рушій Вахти; з 2026-10-30 живе як dream-smoky-five.vercel.app
 
 ### pomalu
 

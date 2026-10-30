@@ -2320,3 +2320,10 @@ nocturnaldream.com і daoism.systems, техніка scene-flow, сайт, ре�
 закреслено (вирішено словами Богдана), три нові питання (відтінки `DUSK` і напису, клік по порі доби й мобільний,
 звук до «Старт»). [[index]]: рядки vakhta. Рішень і тем не додано: усе в межах одного проекту; «тексти не додавати
 без запиту» має одне джерело — поки в raw і в пам'яті сесії.
+
+## [2026-10-30] ingest | paper-dream → dream: Vercel і GitHub
+
+На прохання Богдана проєкт перейменовано на `dream` (`3970422`) і залито: production
+https://dream-smoky-five.vercel.app у його команді Vercel `matviivdesign`, приватний репозиторій
+https://github.com/matviivdesign-dev/dream. Джерело — [raw](../raw/projects/paper-dream/2026-10-30-dream-vercel-github.md).
+[[paper-dream]]: шапка, «Зараз», сторінки проекту. [[index]]: рядок paper-dream. Рішень і тем не додано.

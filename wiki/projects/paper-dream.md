@@ -2,15 +2,17 @@
 type: project
 title: "paper-dream"
 created: 2026-10-29
-updated: 2026-10-29
+updated: 2026-10-30
 status: paused
 sources:
   - raw/projects/paper-dream/2026-10-29-nocturnaldream-teardown-and-paper-dream.md
+  - raw/projects/paper-dream/2026-10-30-dream-vercel-github.md
 tags: [three.js, webgpu, tsl, personal]
 ---
 # paper-dream — паперовий сон
 
-Односторінковий сайт-експеримент `~/projects/paper-dream`: колесо миші веде камеру по колу крізь чотири процедурні сцени
+Односторінковий сайт-експеримент `~/projects/paper-dream` (з 2026-10-30 пакет, проєкт у Vercel і репозиторій звуться `dream`;
+папка на диску лишилась): колесо миші веде камеру по колу крізь чотири процедурні сцени
 (озеро з птахом, кришталева куля, нічна вулиця, маяк над морем), і все надруковано чорнилом на папері. three.js 0.179.1
 WebGPU + TSL, Vite, dev-сервер localhost:5192. Виріс із розбору nocturnaldream.com 2026-10-29 і техніки `scene-flow` у
 `~/technique-lab`. Джерело — [capture сесії](../../raw/projects/paper-dream/2026-10-29-nocturnaldream-teardown-and-paper-dream.md).
@@ -35,7 +37,13 @@ WebGPU + TSL, Vite, dev-сервер localhost:5192. Виріс із розбо�
 
 Правило лабораторії, яке діяло: «Беремо ідею, не код» — жодного коду, шейдера чи асета з сайтів.
 
-## Зараз (2026-10-29)
+## Зараз (2026-10-30)
+
+- 2026-10-30: перейменовано на `dream` (коміт `3970422`) і опубліковано на прохання Богдана — production
+  https://dream-smoky-five.vercel.app у його команді Vercel `matviivdesign` (`dream.vercel.app` зайнято) і приватний
+  репозиторій https://github.com/matviivdesign-dev/dream, `main` запушено. Git-інтеграція Vercel ↔ GitHub не ввімкнена:
+  наступний деплой — `vercel deploy --prod --scope matviivdesign` з папки. Деталі —
+  [capture](../../raw/projects/paper-dream/2026-10-30-dream-vercel-github.md).
 
 - Один коміт `aa4811b` (2026-10-29): чотири сцени по колу, сюжетні переходи (камера пірнає в місяць, і він стає лампою
   маяка; промінь паркує калюжу світла на воді, у ній видно озеро), палітри на сцену, друк із волокном паперу і
@@ -54,6 +62,8 @@ WebGPU + TSL, Vite, dev-сервер localhost:5192. Виріс із розбо�
 ## Сторінки проекту
 
 - [[vakhta]] — проект, що успадкував рушій
+- https://dream-smoky-five.vercel.app — живий сайт (Vercel, команда `matviivdesign`, з 2026-10-30)
+- https://github.com/matviivdesign-dev/dream — приватний репозиторій (з 2026-10-30)
 - `~/projects/paper-dream/README.md`, `~/technique-lab/techniques/scene-flow/README.md` — документація в репозиторіях
 
 Питання до Богдана — у [[waiting]].
