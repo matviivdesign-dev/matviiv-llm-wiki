@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-10-30
 sources:
+  - raw/notes/2026-10-31-module-build-panel-animation-and-palette-bar.md
   - raw/notes/2026-10-30-module-build-design-tab-sections-figma.md
   - raw/notes/2026-10-30-module-build-image-editing-in-picker.md
   - raw/notes/2026-10-30-module-build-image-editing-look.md
@@ -242,6 +243,13 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-31] Без анімації появи рядків у Design-вкладці; питання про нижню палітру
+
+Богдан: «забери анімацію появи параметрів» — прибрано `.design .rows > * { animation: dcUp }`, єдину анімацію
+появи в панелі (коміт у `~/module.build-next`, не запушено). І «що це за нижня панель?» — палітра Penpot
+(`Palettes.tsx`): ⌥P кольори / ⌥T типографіки, джерело через меню, мініатюри — останні заливки-картинки.
+Джерело: `raw/notes/2026-10-31-module-build-panel-animation-and-palette-bar.md`.
 
 ## [2026-10-30] Design-вкладка: Alignment, Radius, Blending, Effects, закритий Export, Create component
 

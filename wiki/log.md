@@ -2369,3 +2369,8 @@ Postgres) → `157ec61` — `raw/notes/2026-10-29-module-build-deleted-file-stor
 
 Скриншоти Figma від Богдана → `5c51ce0` (`raw/notes/2026-10-30-module-build-design-tab-sections-figma.md`); запис у
 [[module-build-log]], пропущені дрібниці як питання у [[waiting]]. `me.md` без змін.
+
+## [2026-10-31] capture | module.build — анімація появи прибрана; що за нижня палітра
+
+Два повідомлення Богдана → `raw/notes/2026-10-31-module-build-panel-animation-and-palette-bar.md`; запис у
+[[module-build-log]]. `waiting.md` і `me.md` без змін.
