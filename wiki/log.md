@@ -2325,3 +2325,8 @@ Postgres) → `157ec61` — `raw/notes/2026-10-29-module-build-deleted-file-stor
 
 «іконку ротації елементів та фрейму зробити меншою так як у фігмі» → `9bd5c40` — 
 `raw/notes/2026-10-30-module-build-rotate-cursor.md`; хаб і журнал оновлено.
+
+## [2026-10-30] capture | module.build — курсор обертання як у Figma
+
+«зміни іконку курсора» → `d94e824` (вигнута двостороння стрілка під свій кут) —
+`raw/notes/2026-10-30-module-build-rotate-cursor-glyph.md`; хаб і журнал оновлено.
