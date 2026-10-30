@@ -2364,3 +2364,8 @@ Postgres) → `157ec61` — `raw/notes/2026-10-29-module-build-deleted-file-stor
 Богдан: секції Image у правій панелі не має бути, редагування відкривається по кліку на картинку → `63196ae`
 (`raw/notes/2026-10-30-module-build-image-editing-in-picker.md`); запис у [[module-build-log]], питання у [[waiting]]
 закрито. `me.md` без змін.
+
+## [2026-10-30] capture | module.build — Design-вкладка як у Figma (сім правок)
+
+Скриншоти Figma від Богдана → `5c51ce0` (`raw/notes/2026-10-30-module-build-design-tab-sections-figma.md`); запис у
+[[module-build-log]], пропущені дрібниці як питання у [[waiting]]. `me.md` без змін.

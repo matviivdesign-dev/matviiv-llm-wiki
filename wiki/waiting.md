@@ -4,6 +4,7 @@ title: "Чекає на Богдана"
 created: 2026-10-12
 updated: 2026-10-30
 sources:
+  - raw/notes/2026-10-30-module-build-design-tab-sections-figma.md
   - raw/notes/2026-10-30-module-build-image-editing-in-picker.md
   - raw/notes/2026-10-30-module-build-image-editing-look.md
   - raw/notes/2026-10-30-module-build-agent-vs-claude-design-tokens.md
@@ -103,6 +104,9 @@ ingest: що вирішено — закреслюється з датою й л
 
 ## module.build — новий застосунок (`~/module.build-next`)
 
+- 2026-10-30 — **Design-вкладка як у Figma (`5c51ce0`)**: не зроблено дрібниці зі скриншотів — іконка шахівниці біля
+  непрозорості й крапля в полі режиму, іконки в меню Effects, іконка пресетів у заголовку Export, режим Plus lighter
+  (рушій його не має). Чи потрібні? Джерело: `raw/notes/2026-10-30-module-build-design-tab-sections-figma.md`.
 - ~~2026-10-30 — **редагування зображень «як у penpot»**: перенесено вигляд старого пікера (`b48b2ec`)~~ —
   вирішено 2026-10-30: йшлося про місце, не вигляд — лише у пікері, без секції в панелі (`63196ae`,
   `raw/notes/2026-10-30-module-build-image-editing-in-picker.md`).

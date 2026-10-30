@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-10-30
 sources:
+  - raw/notes/2026-10-30-module-build-design-tab-sections-figma.md
   - raw/notes/2026-10-30-module-build-image-editing-in-picker.md
   - raw/notes/2026-10-30-module-build-image-editing-look.md
   - raw/notes/2026-10-30-module-build-offline-restore-conflict.md
@@ -241,6 +242,14 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-30] Design-вкладка: Alignment, Radius, Blending, Effects, закритий Export, Create component
+
+Богдан із десятьма скриншотами Figma: Alignment одразу після Context, Radius і Blending окремими секціями, список
+режимів із розділювачами, ефекти в одній секції з меню «+», Export закритий за замовчуванням, у фрейма кнопка
+Create component. Зроблено `5c51ce0` (не запушено); вісім e2e зелені, vitest 159, tsc, eslint, arch:check.
+Пропущено дрібні іконки (шахівниця, крапля, іконки меню Effects, пресети Export) і Plus lighter — у [[waiting]].
+Джерело: `raw/notes/2026-10-30-module-build-design-tab-sections-figma.md`.
 
 ## [2026-10-30] Редагування зображення тільки у пікері: секцію Image з правої панелі прибрано
 
