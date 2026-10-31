@@ -2549,3 +2549,8 @@ Postgres) → `157ec61` — `raw/notes/2026-10-29-module-build-deleted-file-stor
 
 Заміри dev-стеку → `raw/notes/2026-10-31-module-build-people-per-server.md`; оцінка в
 [[2026-10-31-module-build-before-deploy]]: ~20 одночасно, не заміряно під навантаженням. `me.md` і [[waiting]] без змін.
+
+## [2026-10-31] query | Розмір файлів module.build
+
+Розбір найбільшого файла → `raw/notes/2026-10-31-module-build-file-size.md`; огляд
+[[2026-10-31-module-build-file-size]]. Нове питання в [[waiting]] не додаю — пропозицію поставлено в розмові.
