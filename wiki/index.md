@@ -28,7 +28,7 @@ tags: []
 - [[2026-10-14-module-build-product-evaluation]] — оцінка продукту module.build: feature completeness, UX, performance, collab, licensing, blockers, roadmap
 - [[2026-10-15-codex-work-review]] — що зробив Codex у module.build-next (26 комітів, lint/CI), що це змінює для продукту, ризики
 - [[2026-10-14-module-build-analysis]] — аналіз module.build: два треки, ≈85–90 % до переїзду, блокери не в коді, ризики й 5 кроків
-- [[2026-10-31-module-build-bug-review]] — ревю 66 комітів: 15 багів (4 безпеки, 1 втрата даних), нічого не виправлено
+- [[2026-10-31-module-build-bug-review]] — ревю 66 комітів: 15 багів (4 безпеки, 1 втрата даних), усі виправлено 2026-10-31
 - [[2026-10-31-module-build-licences]] — продавати можна за всіма ліцензіями; умови: відкрити патч і іконки Penpot, GPL на скрипти Blender, файл ліцензій
 - [[2026-10-31-module-build-load-test]] — тест на сервері: ~300 людей онлайн спокійно, межа ~400; впирається в одне ядро процесу Node
 - [[2026-10-14-module-build-user-capacity]] — ціль 1000: визначити профілі й SLO, провести capacity-тести; готовність не підтверджена

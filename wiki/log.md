@@ -2629,3 +2629,7 @@ Postgres) → `157ec61` — `raw/notes/2026-10-29-module-build-deleted-file-stor
 ## [2026-10-31] query | module.build: ревю багів
 
 «Просто провнди ревю багів» → [[2026-10-31-module-build-bug-review]] (15 знахідок); 2 питання у [[waiting]].
+
+## [2026-10-31] ingest | module.build: виправлено 15 знахідок ревю багів
+
+`raw/notes/2026-10-31-module-build-bug-review-fixes.md` → [[2026-10-31-module-build-bug-review]], [[module-build-log]], хаб «Зараз»; у [[waiting]] закреслено #1 і #4.
