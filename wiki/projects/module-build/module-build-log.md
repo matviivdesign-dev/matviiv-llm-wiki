@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-10-31
 sources:
+  - raw/notes/2026-10-31-module-build-space-after-pages-and-board-flash.md
   - raw/notes/2026-10-31-module-build-booleans-in-menu.md
   - raw/notes/2026-10-31-module-build-quiet-checkboxes.md
   - raw/notes/2026-10-31-module-build-position-section.md
@@ -249,6 +250,12 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-31] Пробіл після переходу між сторінками; без білого кадру на Board
+
+Рядок сторінки (`role="button"`) після кліку тримав фокус і забирав пробіл у полотна; Excalidraw малював перший
+кадр білим. Обидва виправлено, перевірки в e2e `board` (`2bad217`, не запушено). Джерело:
+`raw/notes/2026-10-31-module-build-space-after-pages-and-board-flash.md`.
 
 ## [2026-10-31] Булеві операції і Flatten — у меню «⋯»
 

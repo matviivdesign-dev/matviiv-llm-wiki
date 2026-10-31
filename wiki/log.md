@@ -2405,3 +2405,8 @@ Postgres) → `157ec61` — `raw/notes/2026-10-29-module-build-deleted-file-stor
 
 Повідомлення Богдана → `raw/notes/2026-10-31-module-build-booleans-in-menu.md` (`96bb6ac`); запис у
 [[module-build-log]]. `waiting.md` і `me.md` без змін.
+
+## [2026-10-31] capture | module.build — пробіл після переходу між сторінками, біле блимання Board
+
+Повідомлення Богдана → `raw/notes/2026-10-31-module-build-space-after-pages-and-board-flash.md` (`2bad217`);
+запис у [[module-build-log]]. `waiting.md` і `me.md` без змін.
