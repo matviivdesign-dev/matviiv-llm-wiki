@@ -2575,3 +2575,8 @@ Postgres) → `157ec61` — `raw/notes/2026-10-29-module-build-deleted-file-stor
 «протестуй скільки людей може бути онлан» → `raw/notes/2026-10-31-module-build-load-test.md`, відповідь
 [[2026-10-31-module-build-load-test]]. Оновлено [[module-build-log]], хаб, застарілу оцінку в [[2026-10-31-module-build-before-deploy]],
 [[2026-10-14-module-build-user-capacity]]; у [[waiting]] — чи прискорювати сервер. `me.md` без змін: тема технічна.
+
+## [2026-10-31] capture | module.build: перемикання акаунтів
+
+«добв можливість як у фігмі switch акаунт зробити» → `raw/notes/2026-10-31-module-build-account-switch.md`; зроблено `271dd30`.
+Оновлено [[module-build-log]]. `me.md` і [[waiting]] без змін.
