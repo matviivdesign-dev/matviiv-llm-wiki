@@ -2472,3 +2472,8 @@ Postgres) → `157ec61` — `raw/notes/2026-10-29-module-build-deleted-file-stor
 ## [2026-10-31] capture | module.build — таб ADE без білого спалаху
 
 Повідомлення Богдана → `raw/notes/2026-10-31-module-build-ade-white-flash.md` (`89e362f`); оновлено [[module-build-log]]. `me.md` і [[waiting]] без змін: дрібний баг.
+
+## [2026-10-31] capture | module.build — пам'ять проекту
+
+Повідомлення й рішення Богдана → `raw/notes/2026-10-31-module-build-project-memory-and-ade-link.md` (`7c04d65`);
+оновлено [[module-build-log]]. `me.md` і [[waiting]] без змін: нових питань нема, рішення стосується лише module.build.
