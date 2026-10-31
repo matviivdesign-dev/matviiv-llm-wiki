@@ -2410,3 +2410,8 @@ Postgres) → `157ec61` — `raw/notes/2026-10-29-module-build-deleted-file-stor
 
 Повідомлення Богдана → `raw/notes/2026-10-31-module-build-space-after-pages-and-board-flash.md` (`2bad217`);
 запис у [[module-build-log]]. `waiting.md` і `me.md` без змін.
+
+## [2026-10-31] capture | module.build — булева фігура під час перетягування, іконки булевих шарів
+
+Повідомлення Богдана → `raw/notes/2026-10-31-module-build-boolean-drag-and-icons.md` (`bd27f54`); запис у
+[[module-build-log]]. `waiting.md` і `me.md` без змін.
