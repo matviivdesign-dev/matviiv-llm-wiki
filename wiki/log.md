@@ -2653,3 +2653,7 @@ Postgres) → `157ec61` — `raw/notes/2026-10-29-module-build-deleted-file-stor
 ## [2026-11-01] ingest | module.build: плашка підключення Claude і Codex, міст у застосунку
 
 `raw/notes/2026-11-01-module-build-connect-card-helper.md` → [[module-build-log]]; у [[waiting]] — питання про лого й ключ у форку ADE. Хаб і `me.md` без змін (функція продукту).
+
+## [2026-11-01] ingest | module.build: пуш і деплой c9a5a04, застосунок 1.1.0
+
+`raw/notes/2026-11-01-module-build-connect-deploy.md` → [[module-build-log]], «Зараз» у [[module-build]]. Нових питань нема; `me.md` без змін (деплой продукту).
