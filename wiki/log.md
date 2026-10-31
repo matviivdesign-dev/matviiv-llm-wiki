@@ -2498,3 +2498,8 @@ Postgres) → `157ec61` — `raw/notes/2026-10-29-module-build-deleted-file-stor
 Рішення Богдана (гібрид, пункти 1–2, без посилань на кожен коміт) і зроблене (`5767dea`, форк `0ac4cbaa`) →
 [[2026-10-31-module-build-code-github-vercel]], [[module-build-log]]. У [[waiting]] три нові питання. `me.md` без змін:
 рішення стосується лише module.build.
+
+## [2026-10-31] query | Дешевші альтернативи Vercel Sandbox
+
+Ціни з офіційних сторінок → `raw/notes/2026-10-31-cloud-sandbox-prices.md`; порівняння →
+[[2026-10-31-cloud-sandbox-alternatives]]. `me.md` і [[waiting]] без змін: рішення не прийнято, хмарний режим уже в [[waiting]].
