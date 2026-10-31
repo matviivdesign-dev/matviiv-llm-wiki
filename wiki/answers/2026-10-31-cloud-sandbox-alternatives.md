@@ -8,6 +8,7 @@ sources:
   - raw/notes/2026-10-31-module-build-code-projects-github-vercel.md
   - raw/notes/2026-10-31-server-sizing-measured.md
   - raw/notes/2026-10-31-hetzner-monthly-cost.md
+  - raw/notes/2026-10-31-project-disk-usage.md
 tags: [module-build, ade, vercel, cloud]
 ---
 
@@ -42,3 +43,8 @@ tags: [module-build, ade, vercel, cloud]
 `raw/notes/2026-10-31-hetzner-monthly-cost.md`: IPv4 і 20 TB трафіку вже в ціні, щоденні бекапи +20 %.
 CPX32 (3 проекти одночасно) — €35.99, з бекапами €43.19/міс (≈ €518/рік); CPX42 (5–6 проектів) — €69.99, з
 бекапами €83.99/міс (≈ €1 008/рік). Підписка Claude, приватні репо GitHub і Tailscale нічого не додають.
+
+## Скільки проектів вміщується на диск (заміри 2026-10-31)
+
+`raw/notes/2026-10-31-project-disk-usage.md`: проект 1,3–3 ГБ, без кешу `.next` 0,35–1,5 ГБ (кеш у найстарішого 13,5 ГБ).
+На 160 ГБ CPX32 — ~50 проектів як є, ~100 з чисткою кешу незапущених. Живі сайти на Vercel, сервер їх не обмежує.
