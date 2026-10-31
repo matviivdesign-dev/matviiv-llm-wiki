@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-10-31
 sources:
+  - raw/notes/2026-10-31-module-build-blender-mode.md
   - raw/notes/2026-10-31-module-build-boolean-drag-and-icons.md
   - raw/notes/2026-10-31-module-build-space-after-pages-and-board-flash.md
   - raw/notes/2026-10-31-module-build-booleans-in-menu.md
@@ -251,6 +252,12 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-31] Перемикач Live | Blender на 3D-сторінці
+
+Над чатом 3D-сторінки — Live | Blender: Blender на Mac рендерить ту саму сцену через міст (незмінний скрипт,
+Cycles), одразу і після кожного ходу агента, що змінив сцену; кадр лягає точно на живий вигляд (`f34f95d`, не
+запушено). Рішення — [[2026-10-31-module-build-blender-mode]]; джерело — `raw/notes/2026-10-31-module-build-blender-mode.md`.
 
 ## [2026-10-31] Булева фігура йде за курсором; іконка на кожну операцію
 

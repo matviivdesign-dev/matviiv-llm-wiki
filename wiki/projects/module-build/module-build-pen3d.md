@@ -2,9 +2,10 @@
 type: project
 title: "module.build — Pen 3D"
 created: 2026-10-07
-updated: 2026-10-26
+updated: 2026-10-31
 status: active
 sources:
+  - raw/notes/2026-10-31-module-build-blender-mode.md
   - raw/notes/2026-10-26-blender-3d-modes.md
   - raw/projects/penpot-ai/2026-10-07-pen3d-ai-session.md
   - raw/projects/penpot-ai/2026-10-07-pen3d-future-features.md
@@ -208,7 +209,11 @@ raspberry.luruke.com і три рівні — генеричний фундам�
 Богдан спитав, чи можна Blender замість Pen 3D, і запропонував два режими: «чат ai отримує промт підключається до
 блендера і рендерить і виводить у первю». Замість — ні (настільна програма, GPL); поруч — так: імпорт GLB і рендер
 через міст на Mac. Фоновий рендер Cycles 1024×1024 на його Mac — 11 с (Blender 5.0.1). Пропозиція й безпека (сцена в
-нашому форматі, не довільний Python) — `raw/notes/2026-10-26-blender-3d-modes.md`; рішення — [[waiting]].
+нашому форматі, не довільний Python) — `raw/notes/2026-10-26-blender-3d-modes.md`.
+
+2026-10-31: зроблено перший шматок — перемикач Live | Blender над чатом; Blender рендерить ту саму сцену після
+кожного ходу агента, кадр поверх полотна, 3–6 с (`f34f95d`). Рішення — [[2026-10-31-module-build-blender-mode]]; ще нема
+історії кадрів, «На полотно», туману й руху в рендері.
 
 ## Кроки плану
 
