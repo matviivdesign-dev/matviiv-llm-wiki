@@ -2559,3 +2559,8 @@ Postgres) → `157ec61` — `raw/notes/2026-10-29-module-build-deleted-file-stor
 
 «роби» на пропозицію стиснення → `raw/notes/2026-10-31-module-build-ws-compression.md`; зроблено `66f51ee`. Оновлено [[2026-10-31-module-build-file-size]],
 [[module-build-log]], «Наступний крок» хаба. `me.md` і [[waiting]] без змін: нових питань нема.
+
+## [2026-10-31] capture | module.build розгорнуто на сервері
+
+`raw/notes/2026-10-31-module-build-server-live.md`: Hetzner CPX22, Ubuntu 26.04, домен module.build з HTTPS. Оновлено [[module-build-log]] і «Наступний
+крок» хаба. [[waiting]] без нових питань: пуш і секрет поставлено в розмові.

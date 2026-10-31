@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-10-31
 sources:
+  - raw/notes/2026-10-31-module-build-server-live.md
   - raw/notes/2026-10-31-module-build-ws-compression.md
   - raw/notes/2026-10-31-module-build-deploy-prep-code.md
   - raw/notes/2026-10-31-code-stays-on-mac.md
@@ -270,6 +271,12 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-31] module.build на сервері: https://module.build
+
+Hetzner CPX22 (Falkenstein, Ubuntu 26.04, ≈ $28/міс з бекапами; CX33 недоступний), вхід ключем з 1Password.
+Код `66f51ee`, Postgres, systemd, Caddy з HTTPS, нічний бекап локально; запрошення власника видано. По дорозі
+`1b4cae9`, `4aba6bd`, `695da98` (не запушено). Без Resend і Storage Box. `raw/notes/2026-10-31-module-build-server-live.md`.
 
 ## [2026-10-31] Стиснення живого з'єднання
 
