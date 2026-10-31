@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-10-31
 sources:
+  - raw/notes/2026-10-31-module-build-codex-step-limit.md
   - raw/notes/2026-10-31-module-build-codex-in-picker.md
   - raw/notes/2026-10-31-module-build-blender-render-settings-sharp.md
   - raw/notes/2026-10-31-module-build-blender-fullscreen-and-scene3d-tool.md
@@ -255,6 +256,11 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-31] Codex зупинявся на «60 steps»
+
+Міст рахував кроком кожен виклик інструмента, а Codex викликає їх кодом у циклах (60 викликів за 3 запити). Тепер
+крок — запит моделі, як у Claude (`283b958`). Джерело — `raw/notes/2026-10-31-module-build-codex-step-limit.md`.
 
 ## [2026-10-31] Codex — ще один агент у чаті; Blender не падає
 

@@ -2436,3 +2436,7 @@ Postgres) → `157ec61` — `raw/notes/2026-10-29-module-build-deleted-file-stor
 
 Повідомлення Богдана → `raw/notes/2026-10-31-module-build-codex-in-picker.md` (`e2cec49`); оновлено [[module-build-log]], [[2026-10-31-module-build-blender-mode]].
 `waiting.md` і `me.md` без змін.
+
+## [2026-10-31] capture | module.build — Codex і ліміт кроків
+
+Повідомлення Богдана → `raw/notes/2026-10-31-module-build-codex-step-limit.md` (`283b958`); оновлено [[module-build-log]]. `waiting.md` і `me.md` без змін.
