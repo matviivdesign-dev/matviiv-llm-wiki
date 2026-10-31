@@ -2610,3 +2610,8 @@ Postgres) → `157ec61` — `raw/notes/2026-10-29-module-build-deleted-file-stor
 
 «Добав сторінки як у фігмі типу вкладки» → `raw/notes/2026-10-31-module-build-desktop-tabs.md`; зроблено `540af08`.
 Оновлено [[module-build-log]].
+
+## [2026-10-31] capture | module.build: вкладки — перетягування, «+», відновлення
+
+«роби» (на список того, чого нема) → `raw/notes/2026-10-31-module-build-desktop-tabs-more.md`; зроблено `c80e922`.
+Оновлено [[module-build-log]].
