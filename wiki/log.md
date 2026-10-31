@@ -2426,3 +2426,8 @@ Postgres) → `157ec61` — `raw/notes/2026-10-29-module-build-deleted-file-stor
 
 Повідомлення Богдана → `raw/notes/2026-10-31-module-build-blender-fullscreen-and-scene3d-tool.md` (`37d5716`, `4c81616`); оновлено [[module-build-log]] і
 [[2026-10-31-module-build-blender-mode]]. `waiting.md` і `me.md` без змін.
+
+## [2026-10-31] capture | module.build — параметри рендеру Blender; розмитий кадр
+
+Повідомлення Богдана → `raw/notes/2026-10-31-module-build-blender-render-settings-sharp.md` (`acc85d7`); оновлено [[module-build-log]], [[2026-10-31-module-build-blender-mode]],
+нове питання у [[waiting]]. `me.md` без змін: проект той самий.

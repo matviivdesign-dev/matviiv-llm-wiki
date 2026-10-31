@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-10-31
 sources:
+  - raw/notes/2026-10-31-module-build-blender-render-settings-sharp.md
   - raw/notes/2026-10-31-module-build-blender-fullscreen-and-scene3d-tool.md
   - raw/notes/2026-10-31-module-build-blender-mode.md
   - raw/notes/2026-10-31-module-build-boolean-drag-and-icons.md
@@ -253,6 +254,13 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-31] Параметри рендеру Blender; кадр більше не розмитий
+
+Секція Render у режимі Blender: Draft | Normal | High (16/64/256 семплів), Screen | Size; агент ставить її теж.
+Розмитість була від браузера: кадр обрізався до 2048 px і розтягувався ~1,7× на Retina; тепер у пікселях екрана, ціна —
+Normal 20–26 с замість ~6–7 с. Міст повторює рендер, якщо Blender 5.0.1 упав на Metal-ядрах (`acc85d7`). Не запушено.
+Codex для 3D — ще не почато. Джерело — `raw/notes/2026-10-31-module-build-blender-render-settings-sharp.md`.
 
 ## [2026-10-31] Агент знову бачить scene3d; кадр Blender на весь екран
 
