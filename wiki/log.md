@@ -2440,3 +2440,7 @@ Postgres) → `157ec61` — `raw/notes/2026-10-29-module-build-deleted-file-stor
 ## [2026-10-31] capture | module.build — Codex і ліміт кроків
 
 Повідомлення Богдана → `raw/notes/2026-10-31-module-build-codex-step-limit.md` (`283b958`); оновлено [[module-build-log]]. `waiting.md` і `me.md` без змін.
+
+## [2026-10-31] capture | module.build — Blender: скрипт агента → кадр
+
+Повідомлення Богдана → `raw/notes/2026-10-31-module-build-blender-script-tool.md` (`fcebd24`); оновлено [[module-build-log]], [[2026-10-31-module-build-blender-mode]] (рішення змінено, з датою). `waiting.md` і `me.md` без змін.

@@ -10,6 +10,7 @@ sources:
   - raw/notes/2026-10-31-module-build-blender-fullscreen-and-scene3d-tool.md
   - raw/notes/2026-10-31-module-build-blender-render-settings-sharp.md
   - raw/notes/2026-10-31-module-build-codex-in-picker.md
+  - raw/notes/2026-10-31-module-build-blender-script-tool.md
 tags: [module-build, pen3d, blender, 3d]
 ---
 
@@ -26,6 +27,10 @@ tags: [module-build, pen3d, blender, 3d]
 - Рендер — одразу при перемиканні і після кожного ходу агента, що змінив сцену.
 - Кадр Blender на весь екран на місці живої сцени, а не поверх неї («на весь екран перемикалась а не поверх»,
   2026-10-31, `4c81616`).
+- **Змінено 2026-10-31 (`fcebd24`):** Blender у двох ролях. Рендер сцени Live — функція Live (кнопка «Render in
+  Blender»), не окрема вкладка. Режим Blender — повноцінний інструмент: агент пише Python-скрипт, Blender його
+  виконує й повертає кадр. Пункт «довільного Python від агента нема» більше не чинний; замість незмінного скрипта —
+  пісочниця macOS (без мережі, без домашньої папки).
 
 ## Чому
 
@@ -44,3 +49,6 @@ tags: [module-build, pen3d, blender, 3d]
   1700×920 при 2× (Draft 5 с). Додано параметри рендеру. Джерело — `raw/notes/2026-10-31-module-build-blender-render-settings-sharp.md`.
 - 2026-10-31: Blender 5.0.1 падав (вікно macOS) і через міст — 3 з ~80 запусків; тепер без кешу Metal-ядер, 0 з 60
   (`e2cec49`). Агентом для 3D тепер може бути й Codex. Джерело — `raw/notes/2026-10-31-module-build-codex-in-picker.md`.
+- 2026-10-31: сцени з примітивів Богдан назвав примітивними → Blender став ще й інструментом зі скриптами агента
+  (`fcebd24`). Перший справжній хід — банка з язичком і етикеткою за 1 хв 52 с. Джерело —
+  `raw/notes/2026-10-31-module-build-blender-script-tool.md`.

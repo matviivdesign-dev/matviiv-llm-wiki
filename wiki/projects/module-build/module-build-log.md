@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-10-31
 sources:
+  - raw/notes/2026-10-31-module-build-blender-script-tool.md
   - raw/notes/2026-10-31-module-build-codex-step-limit.md
   - raw/notes/2026-10-31-module-build-codex-in-picker.md
   - raw/notes/2026-10-31-module-build-blender-render-settings-sharp.md
@@ -256,6 +257,13 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-31] Blender — повноцінний інструмент: скрипт агента → кадр
+
+Режим Blender тепер — Python-скрипт сторінки, який пише агент (`blender_script`); Blender виконує його в пісочниці
+macOS і повертає кадр або помилку з рядком. Рендер сцени Live — кнопка «Render in Blender» у Live, не окремий режим.
+Справжній хід: банка за 1 хв 52 с (скрипт 123 рядки, 2 рендери по 16 с). `fcebd24`, не запушено. Джерело —
+`raw/notes/2026-10-31-module-build-blender-script-tool.md`.
 
 ## [2026-10-31] Codex зупинявся на «60 steps»
 

@@ -5,6 +5,7 @@ created: 2026-10-07
 updated: 2026-10-31
 status: active
 sources:
+  - raw/notes/2026-10-31-module-build-blender-script-tool.md
   - raw/notes/2026-10-31-module-build-blender-mode.md
   - raw/notes/2026-10-26-blender-3d-modes.md
   - raw/projects/penpot-ai/2026-10-07-pen3d-ai-session.md
@@ -214,6 +215,11 @@ raspberry.luruke.com і три рівні — генеричний фундам�
 2026-10-31: зроблено перший шматок — перемикач Live | Blender над чатом; Blender рендерить ту саму сцену після
 кожного ходу агента, кадр поверх полотна, 3–6 с (`f34f95d`). Рішення — [[2026-10-31-module-build-blender-mode]]; ще нема
 історії кадрів, «На полотно», туману й руху в рендері.
+
+2026-10-31 (`fcebd24`): Blender у двох ролях. У Live — кнопка «Render in Blender» (рендер тієї ж сцени). Режим
+Blender — агент пише Python-скрипт (`blender_script`), Blender виконує його в пісочниці macOS і повертає кадр:
+моделювання, криві, модифікатори, вузлові матеріали, яких нема в примітивах Live. Безпеку «не довільний Python»
+(2026-10-26) замінила пісочниця. Джерело — `raw/notes/2026-10-31-module-build-blender-script-tool.md`.
 
 ## Кроки плану
 
