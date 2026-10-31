@@ -2,8 +2,10 @@
 type: hub
 title: "Me"
 created: 2026-07-26
-updated: 2026-10-29
+updated: 2026-10-31
 sources:
+  - raw/notes/2026-10-31-code-stays-on-mac.md
+  - raw/notes/2026-10-30-module-build-offline-restore-conflict.md
   - raw/notes/2026-10-28-module-build-roles-claude-keys.md
   - raw/notes/2026-10-28-module-build-no-data-move.md
   - raw/projects/penpot-ai/2026-10-24-package29-chrome-canvas.md
@@ -118,7 +120,15 @@ tags: []
 Хаб персональної wiki. Оновлюється після кожного ingest. Що чекає на мої рішення — [[waiting]]; контрольні
 питання до wiki — [[questions]]; збережені відповіді — `answers/`.
 
-## Зараз (2026-10-29)
+## Зараз (2026-10-31)
+
+31.10: у module.build за день — Design-вкладка за Figma, Live | Blender разом із Codex, ADE (свій форк ThinkRail з Claude
+по підписці, спільна пам'ять проекту) і «Почати код» на GitHub + Vercel без автодеплою; усе локально, не запушено —
+[[module-build]]. Сервер для коду поки не беру: мій Mac у 12 разів сильніший і безкоштовний —
+[[2026-10-31-cloud-sandbox-alternatives]].
+
+30.10: офлайн-правки, старші за відновлену версію, ідуть у власну версію, не у файл — мій варіант 3
+([[2026-10-30-module-build-offline-edits-vs-restore]]); далі дрібні правки панелі шарів, курсора обертання й зображень.
 
 29.10, увечері: другий аудит module.build-next — 20 знахідок (втрата правок при збої бази, чужий домен через запрошення,
 18 с на обхід великого файла…) і всі виправлені того ж дня за моїм «фіксани всі роблеми» (`daa457b`…`1a2707c`; запушено

@@ -6,6 +6,7 @@ updated: 2026-10-31
 status: active
 sources:
   - raw/notes/2026-10-31-module-build-code-projects-github-vercel.md
+  - raw/notes/2026-10-31-code-stays-on-mac.md
 tags: [module-build, ade, github, vercel]
 ---
 
@@ -25,6 +26,13 @@ tags: [module-build, ade, github, vercel]
 
 Код і дизайн одного проекту під одним дахом; на іншому комп'ютері проект відкривається без ручного клонування.
 Перевірити, коли Богдан створить перший справжній проект.
+
+## Де код працює: поки Mac (2026-10-31)
+
+Сервер Hetzner для коду не беремо: CPX32 (€43.19/міс з бекапами) тягне 3 проекти з агентом одночасно, а Mac (M2 Max,
+96 ГБ) у 12 разів більший і безкоштовний. Богдан: «окей» (`raw/notes/2026-10-31-code-stays-on-mac.md`). Повернутись,
+коли код знадобиться іншим людям, агенти мають працювати без Mac або Mac не тягне —
+[[2026-10-31-cloud-sandbox-alternatives]].
 
 ## Відкрите
 

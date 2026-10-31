@@ -2523,3 +2523,9 @@ Postgres) → `157ec61` — `raw/notes/2026-10-29-module-build-deleted-file-stor
 
 Заміри Mac → `raw/notes/2026-10-31-mac-vs-server.md`; висновок у [[2026-10-31-cloud-sandbox-alternatives]]:
 поки код лише його — Mac. `me.md` і [[waiting]] без змін.
+
+## [2026-10-31] ingest | Підсумок дня module.build; код поки на Mac
+
+`raw/notes/2026-10-31-code-stays-on-mac.md` → рішення доповнено ([[2026-10-31-module-build-code-github-vercel]]), хаб
+[[module-build]] «Зараз» і «Наступний крок» на 31.10, [[me]], [[waiting]] (диск Mac). У [[module-build-log]] полагоджено
+вступ, який розрізали дві попередні вставки.

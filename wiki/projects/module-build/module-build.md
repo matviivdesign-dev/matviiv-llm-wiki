@@ -2,9 +2,14 @@
 type: project
 title: "module.build"
 created: 2026-10-03
-updated: 2026-10-30
+updated: 2026-10-31
 status: active
 sources:
+  - raw/notes/2026-10-31-code-stays-on-mac.md
+  - raw/notes/2026-10-31-module-build-code-projects-github-vercel.md
+  - raw/notes/2026-10-31-module-build-ade-thinkrail-fork-claude-code.md
+  - raw/notes/2026-10-31-module-build-blender-mode.md
+  - raw/notes/2026-10-31-module-build-position-section.md
   - raw/notes/2026-10-30-module-build-offline-restore-conflict.md
   - raw/notes/2026-10-30-module-build-layers-select-zoom-focus.md
   - raw/notes/2026-10-30-module-build-rotate-cursor-thin.md
@@ -302,7 +307,20 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
   [[module-build-setup]]). Рішення про сервер не прийнято — TBD. 2026-10-09 Богдан: «Можеш все фіксанути. І
   підготувати продукт до проду і спільного використання» — де й як саме сервер, ще TBD.
 
-## Зараз (2026-10-30)
+## Зараз (2026-10-31)
+
+31.10, за день (усе локально: `module.build-next` на 50 комітів попереду `origin/main`, останній `5767dea`; форк
+ThinkRail `0ac4cbaa` свого віддаленого репозиторію не має; по сесіях — [[module-build-log]]):
+- Design-вкладка за скриншотами Figma: Position із Constraints, Layout одразу після, W/H у Layout, «⋯» замість замочка,
+  булеві операції в «⋯», тихі галочки, Selected colors згортаються; нижню палітру видалено; пробіл після переходу між
+  сторінками і без білого кадру на Board.
+- 3D: перемикач Live | Blender — Blender рендерить Live і працює як повний інструмент (агент пише скрипт → кадр); Codex
+  у виборі моделей поруч із Claude; експорт і перегляд анімації — [[2026-10-31-module-build-blender-mode]].
+- ADE: таби Design / ADE на дашборді, свій форк ThinkRail з Claude Code по підписці, спільна пам'ять проекту, ADE бачить
+  дизайн, Sitemap → специфікації, тема «module.build» за макетом.
+- Код проекту: «Почати код…» — приватний репозиторій GitHub і проект Vercel без автодеплою
+  ([[2026-10-31-module-build-code-github-vercel]]); код поки працює на Mac, сервер Hetzner не беремо («окей»,
+  [[2026-10-31-cloud-sandbox-alternatives]]).
 
 30.10, вечір: рішення Богдана щодо офлайн-правок проти відновлення версії — варіант 3, відновлена версія головна,
 правки, старші за неї, у власну версію «Offline edits», без діалогу ([[2026-10-30-module-build-offline-edits-vs-restore]]); зроблено `3c3086f`
@@ -577,7 +595,10 @@ retry; 356 тестів + 2 PostgreSQL-тести й ізольований brow
 Прогрес у відсотках на 2026-10-13 — [[2026-10-13-progress-percent]]. Скільки лишилось до «перенесено 1 в 1» і до
 переїзду — [[2026-10-17-module-build-remaining-estimate]] (2026-10-17: ~90 % пунктів, ~17–26 год роботи без етапу 6).
 
-## Наступний крок (оновлено 2026-10-28)
+## Наступний крок (оновлено 2026-10-31)
+
+31.10: чекають відповіді — кнопка Deploy, перевірка «Почати код» наживо, код лише для мене чи для команди, push
+`module.build-next` і wiki — [[waiting]]. Відкладено: скрипт оновлення форку з upstream (пункт 5 ADE).
 
 28.10: дані старого модуля не переносимо — «ні не потрібно переносити ці файли» (`raw/notes/2026-10-28-module-build-no-data-move.md`);
 28g-запис, 28h і заморозка відпали, пакет 28 закрито на 28a–28f.
