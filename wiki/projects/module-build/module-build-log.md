@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-10-31
 sources:
+  - raw/notes/2026-10-31-module-build-blender-reload-cache-animation-size.md
   - raw/notes/2026-10-31-module-build-blender-ai-drafts-report-comments.md
   - raw/notes/2026-10-31-module-build-chat-title-and-mode-frame.md
   - raw/notes/2026-10-31-module-build-stuck-reply-and-blender-export.md
@@ -260,6 +261,13 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-31] Blender не скидається на Live; кеш кадрів; перегляд анімації; розмір від ai
+
+Режим Live/Blender пам'ятає браузер; міст тримає готові кадри й віддає той самий одразу; після перезапуску мосту рендер
+повторюється сам; `render_png` у Blender бачить кадр Blender. «Відтворити» для анімованого скрипта (EEVEE, WebM по колу).
+Розмір обирає агент, розмір Богдана — його, у Blender новий розмір спершу питає. Причина скидань — мої правки під
+час його роботи (`ba447f1`). Не запушено. Джерело — `raw/notes/2026-10-31-module-build-blender-reload-cache-animation-size.md`.
 
 ## [2026-10-31] Агент у Blender: чернетки, звіт сцени, правки шматками, бібліотека; коментарі на предметах
 

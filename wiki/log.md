@@ -2456,3 +2456,7 @@ Postgres) → `157ec61` — `raw/notes/2026-10-29-module-build-deleted-file-stor
 ## [2026-10-31] capture | module.build — агент у Blender: чернетки, звіт, коментарі на предметах
 
 Повідомлення Богдана → `raw/notes/2026-10-31-module-build-blender-ai-drafts-report-comments.md` (`b7e9456`, `e2c7be6`, `651e454`); оновлено [[module-build-log]], [[module-build-pen3d]], [[waiting]] (нове питання про «рендер free»). `me.md` без змін: рішення технічні.
+
+## [2026-10-31] capture | module.build — Blender не скидається на Live, кеш кадрів, анімація, розмір
+
+Повідомлення Богдана → `raw/notes/2026-10-31-module-build-blender-reload-cache-animation-size.md` (`ba447f1`); оновлено [[module-build-log]], [[module-build-pen3d]], [[waiting]] (закреслено «рендер free», нове — про вигляд попапу). `me.md` без змін: рішення технічні.

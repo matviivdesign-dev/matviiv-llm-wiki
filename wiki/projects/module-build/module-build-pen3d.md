@@ -5,6 +5,7 @@ created: 2026-10-07
 updated: 2026-10-31
 status: active
 sources:
+  - raw/notes/2026-10-31-module-build-blender-reload-cache-animation-size.md
   - raw/notes/2026-10-31-module-build-blender-ai-drafts-report-comments.md
   - raw/notes/2026-10-31-module-build-stuck-reply-and-blender-export.md
   - raw/notes/2026-10-31-module-build-blender-script-tool.md
@@ -232,6 +233,11 @@ Design лише Render, Size, Export. Джерело — `raw/notes/2026-10-31-m
 бібліотеку CC0 Poly Haven (7 HDRI, 13 текстур, 59 МБ). Коментар, поставлений на кадр, зберігає назву предмета під собою,
 агент читає його з цією назвою. Ще нема: коментарів на Live-вигляді, перетягування бульбашки на кадрі. Джерело —
 `raw/notes/2026-10-31-module-build-blender-ai-drafts-report-comments.md`.
+
+2026-10-31 (`ba447f1`): сторінка пам'ятає режим Blender після перезавантаження, міст віддає вже готовий кадр одразу й
+повторює рендер після свого перезапуску, `render_png` у Blender бачить кадр Blender. Анімований скрипт — «Відтворити»
+(EEVEE-відео по колу). Розмір обирає агент, якщо в запиті його нема; розмір дизайнера агент не чіпає, у Blender новий
+розмір спершу питає. Джерело — `raw/notes/2026-10-31-module-build-blender-reload-cache-animation-size.md`.
 
 ## Кроки плану
 
