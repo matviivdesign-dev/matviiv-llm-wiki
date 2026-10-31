@@ -2534,3 +2534,8 @@ Postgres) → `157ec61` — `raw/notes/2026-10-29-module-build-deleted-file-stor
 
 Звірка з кодом і CI → `raw/notes/2026-10-31-module-build-before-deploy.md`; огляд
 [[2026-10-31-module-build-before-deploy]]. Нових питань у [[waiting]] нема — сервер, домен, пошта й Storage Box там уже є.
+
+## [2026-10-31] ingest | module.build: код до сервера готовий
+
+`raw/notes/2026-10-31-module-build-deploy-prep-code.md` → [[2026-10-31-module-build-before-deploy]], [[module-build-log]], хаб
+[[module-build]]. `me.md` і [[waiting]] без змін: сервер, домен, пошта й Storage Box там уже є.
