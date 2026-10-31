@@ -9,6 +9,7 @@ sources:
   - raw/notes/2026-10-31-server-sizing-measured.md
   - raw/notes/2026-10-31-hetzner-monthly-cost.md
   - raw/notes/2026-10-31-project-disk-usage.md
+  - raw/notes/2026-10-31-mac-vs-server.md
 tags: [module-build, ade, vercel, cloud]
 ---
 
@@ -48,3 +49,8 @@ CPX32 (3 проекти одночасно) — €35.99, з бекапами �
 
 `raw/notes/2026-10-31-project-disk-usage.md`: проект 1,3–3 ГБ, без кешу `.next` 0,35–1,5 ГБ (кеш у найстарішого 13,5 ГБ).
 На 160 ГБ CPX32 — ~50 проектів як є, ~100 з чисткою кешу незапущених. Живі сайти на Vercel, сервер їх не обмежує.
+
+## Mac чи сервер (2026-10-31)
+
+`raw/notes/2026-10-31-mac-vs-server.md`: Mac (M2 Max, 12 ядер, 96 ГБ) має в 12 разів більше пам’яті за CPX32 і коштує €0.
+Поки над кодом працює лише Богдан — Mac краще; сервер має сенс, коли код потрібен іншим людям або агентам без Mac.

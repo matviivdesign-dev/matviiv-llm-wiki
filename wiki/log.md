@@ -2518,3 +2518,8 @@ Postgres) → `157ec61` — `raw/notes/2026-10-29-module-build-deleted-file-stor
 
 Диск проектів заміряно → `raw/notes/2026-10-31-project-disk-usage.md`; підсумок у
 [[2026-10-31-cloud-sandbox-alternatives]]: ~50 проектів на 160 ГБ, ~100 з чисткою кешу. `me.md` і [[waiting]] без змін.
+
+## [2026-10-31] query | Mac чи сервер для коду
+
+Заміри Mac → `raw/notes/2026-10-31-mac-vs-server.md`; висновок у [[2026-10-31-cloud-sandbox-alternatives]]:
+поки код лише його — Mac. `me.md` і [[waiting]] без змін.
