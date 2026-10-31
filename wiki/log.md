@@ -2395,3 +2395,8 @@ Postgres) → `157ec61` — `raw/notes/2026-10-29-module-build-deleted-file-stor
 
 Повідомлення Богдана → `raw/notes/2026-10-31-module-build-position-section.md` (`3c79ef5`); запис у [[module-build-log]];
 питання про місце Layout у [[waiting]] закрито. `me.md` без змін.
+
+## [2026-10-31] capture | module.build — Show in exports пояснено; галочки сірі
+
+Два повідомлення Богдана → `raw/notes/2026-10-31-module-build-quiet-checkboxes.md` (`87b6072`); запис у
+[[module-build-log]]. `waiting.md` і `me.md` без змін.

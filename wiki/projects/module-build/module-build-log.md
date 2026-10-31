@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-10-31
 sources:
+  - raw/notes/2026-10-31-module-build-quiet-checkboxes.md
   - raw/notes/2026-10-31-module-build-position-section.md
   - raw/notes/2026-10-31-module-build-design-panel-edges-layout-size.md
   - raw/notes/2026-10-31-module-build-tooltip-clip-and-palette-removed.md
@@ -247,6 +248,12 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-31] «Show in exports» пояснено; галочки сірі замість жовтих
+
+Богдан спитав, що таке Show in exports (фрейм у експорті без власної заливки), і попросив зробити галочки
+Show in exports і Clip content менш помітними: увімкнена галочка тепер сіра зі світлою позначкою (`87b6072`, не
+запушено). Джерело: `raw/notes/2026-10-31-module-build-quiet-checkboxes.md`.
 
 ## [2026-10-31] Секція Position, Constraints у ній, Layout одразу після; Show in view mode у «⋯»; Selected colors згортаються
 
