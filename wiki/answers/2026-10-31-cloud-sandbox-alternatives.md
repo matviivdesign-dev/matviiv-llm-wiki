@@ -7,6 +7,7 @@ sources:
   - raw/notes/2026-10-31-cloud-sandbox-prices.md
   - raw/notes/2026-10-31-module-build-code-projects-github-vercel.md
   - raw/notes/2026-10-31-server-sizing-measured.md
+  - raw/notes/2026-10-31-hetzner-monthly-cost.md
 tags: [module-build, ade, vercel, cloud]
 ---
 
@@ -35,3 +36,9 @@ tags: [module-build, ade, vercel, cloud]
 (`raw/notes/2026-10-31-server-sizing-measured.md`): dev-сервер 1,3–2 ГБ, агент Claude Code 0,4–0,8 ГБ, перевірка типів
 чи лінт ще 0,9–1,2 ГБ на 10–15 с. Тож одночасно з агентом і dev-сервером — **3 проекти спокійно, 4 впритул**; на 5–6
 потрібен CPX42 (8 ядер, 16 ГБ, €69.99/міс). Незапущені проекти пам'яті не беруть, лише диск (кеш `.next` до 13 ГБ).
+
+## Скільки коштує сервер Hetzner на місяць (ціни 2026-10-31, без ПДВ)
+
+`raw/notes/2026-10-31-hetzner-monthly-cost.md`: IPv4 і 20 TB трафіку вже в ціні, щоденні бекапи +20 %.
+CPX32 (3 проекти одночасно) — €35.99, з бекапами €43.19/міс (≈ €518/рік); CPX42 (5–6 проектів) — €69.99, з
+бекапами €83.99/міс (≈ €1 008/рік). Підписка Claude, приватні репо GitHub і Tailscale нічого не додають.

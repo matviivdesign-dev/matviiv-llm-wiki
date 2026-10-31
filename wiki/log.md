@@ -2508,3 +2508,8 @@ Postgres) → `157ec61` — `raw/notes/2026-10-29-module-build-deleted-file-stor
 
 Заміри на п'яти Next.js-проектах агенції → `raw/notes/2026-10-31-server-sizing-measured.md`; висновок дописано в
 [[2026-10-31-cloud-sandbox-alternatives]]: 3 одночасно, не 3–5. `me.md` і [[waiting]] без змін.
+
+## [2026-10-31] query | Скільки коштує сервер Hetzner на місяць
+
+Ціни перевірено на hetzner.com → `raw/notes/2026-10-31-hetzner-monthly-cost.md`; підсумок дописано в
+[[2026-10-31-cloud-sandbox-alternatives]]: CPX32 з бекапами €43.19/міс. `me.md` і [[waiting]] без змін.
