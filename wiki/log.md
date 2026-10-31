@@ -2633,3 +2633,7 @@ Postgres) → `157ec61` — `raw/notes/2026-10-29-module-build-deleted-file-stor
 ## [2026-10-31] ingest | module.build: виправлено 15 знахідок ревю багів
 
 `raw/notes/2026-10-31-module-build-bug-review-fixes.md` → [[2026-10-31-module-build-bug-review]], [[module-build-log]], хаб «Зараз»; у [[waiting]] закреслено #1 і #4.
+
+## [2026-10-31] ingest | module.build: плашка Update у застосунку для Mac
+
+`raw/notes/2026-10-31-module-build-desktop-update.md` → [[module-build-log]], хаб «Зараз». Нових питань нема; `me.md` не змінюється (робота в межах проекту).

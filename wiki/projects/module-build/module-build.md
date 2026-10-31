@@ -5,6 +5,7 @@ created: 2026-10-03
 updated: 2026-10-31
 status: active
 sources:
+  - raw/notes/2026-10-31-module-build-desktop-update.md
   - raw/notes/2026-10-31-module-build-bug-review-fixes.md
   - raw/notes/2026-10-31-module-build-desktop-deploy.md
   - raw/notes/2026-10-31-code-stays-on-mac.md
@@ -315,7 +316,8 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
 у ньому вже воркспейси, перемикання акаунтів, сесія 21 день, розшарювання файлу, `/new` і завантаження застосунку
 для Mac (`/download/module.build-arm64.dmg`).
 Після нього локально (не запушено, 2026-10-31): усі 15 знахідок ревю багів виправлено, `78de6cb`…`812aa68` —
-[[2026-10-31-module-build-bug-review]].
+[[2026-10-31-module-build-bug-review]]. Застосунок для Mac 1.1.0 з кнопкою «Update» (`c1afb68`): 1.0.0 треба один раз
+поставити вручну.
 
 31.10, за день (до пушів того ж дня: `module.build-next` на 50 комітів попереду `origin/main`, останній `5767dea`; форк
 ThinkRail `0ac4cbaa` свого віддаленого репозиторію не має; по сесіях — [[module-build-log]]):
