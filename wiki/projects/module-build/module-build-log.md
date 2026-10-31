@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-10-31
 sources:
+  - raw/notes/2026-10-31-module-build-codex-in-picker.md
   - raw/notes/2026-10-31-module-build-blender-render-settings-sharp.md
   - raw/notes/2026-10-31-module-build-blender-fullscreen-and-scene3d-tool.md
   - raw/notes/2026-10-31-module-build-blender-mode.md
@@ -254,6 +255,13 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-31] Codex — ще один агент у чаті; Blender не падає
+
+У виборі моделей дві групи з логотипами: Claude і Codex (GPT-6.1 Sol, GPT-6 Astra, GPT-6.1 Terra, GPT-6 Luna — «на
+цьому комп'ютері»). Codex іде через міст на ChatGPT-підписці Богдана, лише з інструментами панелі; будує 3D-сцену
+(перевірено справжнім ходом). Blender падав і через міст — тепер без кешу Metal-ядер, 0 падінь з 60 (`e2cec49`). Не
+запушено. Джерело — `raw/notes/2026-10-31-module-build-codex-in-picker.md`.
 
 ## [2026-10-31] Параметри рендеру Blender; кадр більше не розмитий
 

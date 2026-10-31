@@ -2431,3 +2431,8 @@ Postgres) → `157ec61` — `raw/notes/2026-10-29-module-build-deleted-file-stor
 
 Повідомлення Богдана → `raw/notes/2026-10-31-module-build-blender-render-settings-sharp.md` (`acc85d7`); оновлено [[module-build-log]], [[2026-10-31-module-build-blender-mode]],
 нове питання у [[waiting]]. `me.md` без змін: проект той самий.
+
+## [2026-10-31] capture | module.build — Codex у виборі моделей; Blender не падає
+
+Повідомлення Богдана → `raw/notes/2026-10-31-module-build-codex-in-picker.md` (`e2cec49`); оновлено [[module-build-log]], [[2026-10-31-module-build-blender-mode]].
+`waiting.md` і `me.md` без змін.

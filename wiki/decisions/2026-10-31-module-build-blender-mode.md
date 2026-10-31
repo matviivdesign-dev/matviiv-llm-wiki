@@ -9,6 +9,7 @@ sources:
   - raw/notes/2026-10-26-blender-3d-modes.md
   - raw/notes/2026-10-31-module-build-blender-fullscreen-and-scene3d-tool.md
   - raw/notes/2026-10-31-module-build-blender-render-settings-sharp.md
+  - raw/notes/2026-10-31-module-build-codex-in-picker.md
 tags: [module-build, pen3d, blender, 3d]
 ---
 
@@ -41,3 +42,5 @@ tags: [module-build, pen3d, blender, 3d]
 - 2026-10-31: перші власні рендери Богдана вийшли розмиті — кадр обрізався до 2048 px і браузер розтягував його ~1,7×
   на Retina. Тепер кадр у пікселях екрана (`acc85d7`); прогноз «за секунди» не справдився для Normal: 20–26 с на
   1700×920 при 2× (Draft 5 с). Додано параметри рендеру. Джерело — `raw/notes/2026-10-31-module-build-blender-render-settings-sharp.md`.
+- 2026-10-31: Blender 5.0.1 падав (вікно macOS) і через міст — 3 з ~80 запусків; тепер без кешу Metal-ядер, 0 з 60
+  (`e2cec49`). Агентом для 3D тепер може бути й Codex. Джерело — `raw/notes/2026-10-31-module-build-codex-in-picker.md`.
