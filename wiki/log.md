@@ -2605,3 +2605,8 @@ Postgres) → `157ec61` — `raw/notes/2026-10-29-module-build-deleted-file-stor
 
 «а ти можеш десктопну апку зібрати…» → `raw/notes/2026-10-31-module-build-desktop-app.md`; зроблено `3214265`.
 Оновлено [[module-build-log]], [[waiting]] (підпис в Apple, Intel/Windows).
+
+## [2026-10-31] capture | module.build: вкладки в застосунку для Mac
+
+«Добав сторінки як у фігмі типу вкладки» → `raw/notes/2026-10-31-module-build-desktop-tabs.md`; зроблено `540af08`.
+Оновлено [[module-build-log]].
