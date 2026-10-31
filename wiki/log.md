@@ -2595,3 +2595,8 @@ Postgres) → `157ec61` — `raw/notes/2026-10-29-module-build-deleted-file-stor
 
 «добав можоивість розшарювати … як у фігмі» → `raw/notes/2026-10-31-module-build-file-sharing.md`; зроблено
 `b908fe7`. Оновлено [[module-build-log]]; me.md без змін — це продуктова фіча, не зміна в «Зараз».
+
+## [2026-10-31] capture | module.build: пуш і деплой розшарювання
+
+«коміт пуш і деплой» → `b908fe7` на GitHub і на https://module.build, міграція 0008 застосована. Оновлено хаб
+[[module-build]] («Зараз») і [[module-build-log]].
