@@ -2503,3 +2503,8 @@ Postgres) → `157ec61` — `raw/notes/2026-10-29-module-build-deleted-file-stor
 
 Ціни з офіційних сторінок → `raw/notes/2026-10-31-cloud-sandbox-prices.md`; порівняння →
 [[2026-10-31-cloud-sandbox-alternatives]]. `me.md` і [[waiting]] без змін: рішення не прийнято, хмарний режим уже в [[waiting]].
+
+## [2026-10-31] query | Скільки проектів тягне сервер 4 ядра / 8 ГБ
+
+Заміри на п'яти Next.js-проектах агенції → `raw/notes/2026-10-31-server-sizing-measured.md`; висновок дописано в
+[[2026-10-31-cloud-sandbox-alternatives]]: 3 одночасно, не 3–5. `me.md` і [[waiting]] без змін.
