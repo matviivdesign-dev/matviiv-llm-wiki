@@ -2477,3 +2477,8 @@ Postgres) → `157ec61` — `raw/notes/2026-10-29-module-build-deleted-file-stor
 
 Повідомлення й рішення Богдана → `raw/notes/2026-10-31-module-build-project-memory-and-ade-link.md` (`7c04d65`);
 оновлено [[module-build-log]]. `me.md` і [[waiting]] без змін: нових питань нема, рішення стосується лише module.build.
+
+## [2026-10-31] capture | module.build — ADE бачить дизайн і пам'ять
+
+Етапи 3–4 єдиної системи (`b8001a4`, `ef7f560`, форк `684b842b`) → [[module-build-log]]. `me.md` і [[waiting]]
+без змін: нових питань до Богдана нема, етапи йдуть за його рішенням від 2026-10-31.
