@@ -2615,3 +2615,8 @@ Postgres) → `157ec61` — `raw/notes/2026-10-29-module-build-deleted-file-stor
 
 «роби» (на список того, чого нема) → `raw/notes/2026-10-31-module-build-desktop-tabs-more.md`; зроблено `c80e922`.
 Оновлено [[module-build-log]].
+
+## [2026-10-31] capture | module.build: пуш і деплой застосунку для Mac
+
+«Руш і деплой» → `c80e922` на GitHub і на https://module.build, `.dmg` доступний для завантаження. Оновлено хаб
+[[module-build]] («Зараз») і [[module-build-log]].

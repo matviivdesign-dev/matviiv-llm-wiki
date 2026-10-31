@@ -5,6 +5,7 @@ created: 2026-10-03
 updated: 2026-10-31
 status: active
 sources:
+  - raw/notes/2026-10-31-module-build-desktop-deploy.md
   - raw/notes/2026-10-31-code-stays-on-mac.md
   - raw/notes/2026-10-31-module-build-code-projects-github-vercel.md
   - raw/notes/2026-10-31-module-build-ade-thinkrail-fork-claude-code.md
@@ -309,8 +310,9 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
 
 ## Зараз (2026-10-31)
 
-Продакшен https://module.build (2026-10-31, після 19:30): `b908fe7` запушено й розгорнуто, міграції 9/9, `/ready` 200;
-у ньому вже воркспейси, перемикання акаунтів, сесія 21 день, розшарювання файлу.
+Продакшен https://module.build (2026-10-31, вечір): `c80e922` запушено й розгорнуто, міграції 9/9, `/ready` ok;
+у ньому вже воркспейси, перемикання акаунтів, сесія 21 день, розшарювання файлу, `/new` і завантаження застосунку
+для Mac (`/download/module.build-arm64.dmg`).
 
 31.10, за день (до пушів того ж дня: `module.build-next` на 50 комітів попереду `origin/main`, останній `5767dea`; форк
 ThinkRail `0ac4cbaa` свого віддаленого репозиторію не має; по сесіях — [[module-build-log]]):
