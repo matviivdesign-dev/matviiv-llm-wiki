@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-10-31
 sources:
+  - raw/notes/2026-10-31-module-build-claude-on-live-site.md
   - raw/notes/2026-10-31-module-build-share-dialog-design.md
   - raw/notes/2026-10-31-module-build-constraints-one-side.md
   - raw/notes/2026-10-31-module-build-desktop-update.md
@@ -285,6 +286,11 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-31] Claude по підписці з живого сайту
+
+`f90a2bc`: міст (:9003) приймає https://module.build, а не лише `localhost:5173`. У Chrome/Arc сайт спершу просить дозвіл на
+доступ до локальної мережі; застосунок для Mac пускає без запиту. Не запушено (2026-10-31). `raw/notes/2026-10-31-module-build-claude-on-live-site.md`.
 
 ## [2026-10-31] Вікно Share за дизайном з канвасу
 
