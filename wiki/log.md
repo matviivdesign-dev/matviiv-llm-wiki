@@ -2444,3 +2444,7 @@ Postgres) → `157ec61` — `raw/notes/2026-10-29-module-build-deleted-file-stor
 ## [2026-10-31] capture | module.build — Blender: скрипт агента → кадр
 
 Повідомлення Богдана → `raw/notes/2026-10-31-module-build-blender-script-tool.md` (`fcebd24`); оновлено [[module-build-log]], [[2026-10-31-module-build-blender-mode]] (рішення змінено, з датою). `waiting.md` і `me.md` без змін.
+
+## [2026-10-31] capture | module.build — завислий «Thinking», Стоп, експорт сцени
+
+Повідомлення Богдана → `raw/notes/2026-10-31-module-build-stuck-reply-and-blender-export.md` (`9637852`, `d67a1a1`, `562e512`); оновлено [[module-build-log]], [[module-build-pen3d]]. `waiting.md` і `me.md` без змін: нових питань нема, рішення технічні.

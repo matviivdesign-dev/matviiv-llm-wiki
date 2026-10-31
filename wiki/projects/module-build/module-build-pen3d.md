@@ -5,6 +5,7 @@ created: 2026-10-07
 updated: 2026-10-31
 status: active
 sources:
+  - raw/notes/2026-10-31-module-build-stuck-reply-and-blender-export.md
   - raw/notes/2026-10-31-module-build-blender-script-tool.md
   - raw/notes/2026-10-31-module-build-blender-mode.md
   - raw/notes/2026-10-26-blender-3d-modes.md
@@ -220,6 +221,10 @@ raspberry.luruke.com і три рівні — генеричний фундам�
 Blender — агент пише Python-скрипт (`blender_script`), Blender виконує його в пісочниці macOS і повертає кадр:
 моделювання, криві, модифікатори, вузлові матеріали, яких нема в примітивах Live. Безпеку «не довільний Python»
 (2026-10-26) замінила пісочниця. Джерело — `raw/notes/2026-10-31-module-build-blender-script-tool.md`.
+
+2026-10-31 (`d67a1a1`): Export у Design — як на екрані, розмір сцени (W × H), 1K/2K/4K; Copy кладе PNG у буфер.
+Перемикач Screen | Size з Render прибрано: на екрані кадр у формі Size, точний розмір — в Export. У режимі Blender у
+Design лише Render, Size, Export. Джерело — `raw/notes/2026-10-31-module-build-stuck-reply-and-blender-export.md`.
 
 ## Кроки плану
 
