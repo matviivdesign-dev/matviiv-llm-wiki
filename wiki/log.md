@@ -2492,3 +2492,9 @@ Postgres) → `157ec61` — `raw/notes/2026-10-29-module-build-deleted-file-stor
 
 Тема «module.build» для ADE (форк `ea7589d5`) → [[module-build-log]]. `me.md` і [[waiting]] без змін: прохання
 Богдана виконано, нових питань нема.
+
+## [2026-10-31] capture | module.build — код проекту на GitHub і Vercel
+
+Рішення Богдана (гібрид, пункти 1–2, без посилань на кожен коміт) і зроблене (`5767dea`, форк `0ac4cbaa`) →
+[[2026-10-31-module-build-code-github-vercel]], [[module-build-log]]. У [[waiting]] три нові питання. `me.md` без змін:
+рішення стосується лише module.build.

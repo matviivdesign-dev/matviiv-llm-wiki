@@ -4,6 +4,7 @@ title: "Чекає на Богдана"
 created: 2026-10-12
 updated: 2026-10-31
 sources:
+  - raw/notes/2026-10-31-module-build-code-projects-github-vercel.md
   - raw/notes/2026-10-31-module-build-tooltip-clip-and-palette-removed.md
   - raw/notes/2026-10-31-module-build-create-component-muted-and-palette-why.md
   - raw/notes/2026-10-30-module-build-design-tab-sections-figma.md
@@ -105,6 +106,12 @@ ingest: що вирішено — закреслюється з датою й л
 Джерела: хаби проектів, [[module-build-rewrite-plan]], [[module-build-open-issues]], [[me]].
 
 ## module.build — новий застосунок (`~/module.build-next`)
+
+- 2026-10-31 — **код проектів: тільки для тебе чи для команди й клієнтів?** Від цього залежить, чи потрібен хмарний
+  режим (пісочниця ≈ $0.11/год) уже зараз. Рішення — [[2026-10-31-module-build-code-github-vercel]].
+- 2026-10-31 — **кнопка Deploy у module.build** (пункт 3 гібриду): деплой на Vercel лише натиском, без автодеплою. Робити?
+- 2026-10-31 — **перевірка «Почати код» наживо**: створить справжній приватний репозиторій і проект на Vercel у твоїх
+  акаунтах. Перший справжній проект зробиш сам чи дозволиш мені тестовий (видаляти потім тобі: `gh` без права видаляти)?
 
 - ~~2026-10-31 — **нижня палітра (⌥P / ⌥T, `Palettes.tsx`)**: лишати чи прибрати?~~ — вирішено 2026-10-31: видалити
   зовсім (`ee84331`, `raw/notes/2026-10-31-module-build-tooltip-clip-and-palette-removed.md`).
