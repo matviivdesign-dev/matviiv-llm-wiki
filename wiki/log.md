@@ -2637,3 +2637,7 @@ Postgres) → `157ec61` — `raw/notes/2026-10-29-module-build-deleted-file-stor
 ## [2026-10-31] ingest | module.build: плашка Update у застосунку для Mac
 
 `raw/notes/2026-10-31-module-build-desktop-update.md` → [[module-build-log]], хаб «Зараз». Нових питань нема; `me.md` не змінюється (робота в межах проекту).
+
+## [2026-10-31] ingest | module.build: констрейни як у Figma
+
+`raw/notes/2026-10-31-module-build-constraints-one-side.md` → [[module-build-log]]. Нових питань нема; хаб і `me.md` без змін (дрібна правка інтерфейсу).
