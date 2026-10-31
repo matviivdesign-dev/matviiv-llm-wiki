@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-10-31
 sources:
+  - raw/notes/2026-10-31-module-build-blender-fullscreen-and-scene3d-tool.md
   - raw/notes/2026-10-31-module-build-blender-mode.md
   - raw/notes/2026-10-31-module-build-boolean-drag-and-icons.md
   - raw/notes/2026-10-31-module-build-space-after-pages-and-board-flash.md
@@ -252,6 +253,12 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-31] Агент знову бачить scene3d; кадр Blender на весь екран
+
+Міст до Claude Code мовчки відкидав інструменти з цифрою в назві (`scene3d`, `layers3d`) з 2026-10-11: агент
+через підписку не міг будувати 3D-сцену. Виправлено з тестом (`37d5716`). Кадр Blender тепер рендериться на все
+вікно й стає на місце живої сцени, а не лежить поверх (`4c81616`). Не запушено. Джерело — `raw/notes/2026-10-31-module-build-blender-fullscreen-and-scene3d-tool.md`.
 
 ## [2026-10-31] Перемикач Live | Blender на 3D-сторінці
 

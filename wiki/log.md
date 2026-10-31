@@ -2421,3 +2421,8 @@ Postgres) → `157ec61` — `raw/notes/2026-10-29-module-build-deleted-file-stor
 Повідомлення Богдана → `raw/notes/2026-10-31-module-build-blender-mode.md` (`f34f95d`); рішення
 [[2026-10-31-module-build-blender-mode]]; закрито питання 26.10 у `waiting.md`; оновлено [[module-build-pen3d]] і
 [[module-build-log]]. `me.md` без змін: проект той самий.
+
+## [2026-10-31] capture | module.build — scene3d через міст; кадр Blender на весь екран
+
+Повідомлення Богдана → `raw/notes/2026-10-31-module-build-blender-fullscreen-and-scene3d-tool.md` (`37d5716`, `4c81616`); оновлено [[module-build-log]] і
+[[2026-10-31-module-build-blender-mode]]. `waiting.md` і `me.md` без змін.

@@ -7,6 +7,7 @@ status: active
 sources:
   - raw/notes/2026-10-31-module-build-blender-mode.md
   - raw/notes/2026-10-26-blender-3d-modes.md
+  - raw/notes/2026-10-31-module-build-blender-fullscreen-and-scene3d-tool.md
 tags: [module-build, pen3d, blender, 3d]
 ---
 
@@ -21,6 +22,8 @@ tags: [module-build, pen3d, blender, 3d]
 - Blender не замінює редактор: сцену будує агент у нашому форматі, Blender лише рендерить її нашим незмінним
   скриптом. Довільного Python від агента нема.
 - Рендер — одразу при перемиканні і після кожного ходу агента, що змінив сцену.
+- Кадр Blender на весь екран на місці живої сцени, а не поверх неї («на весь екран перемикалась а не поверх»,
+  2026-10-31, `4c81616`).
 
 ## Чому
 
