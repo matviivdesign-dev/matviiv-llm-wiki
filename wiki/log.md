@@ -2487,3 +2487,8 @@ Postgres) → `157ec61` — `raw/notes/2026-10-29-module-build-deleted-file-stor
 
 Етап 5 єдиної системи (`33decda`, форк `ff4cd4b8`) → [[module-build-log]]. `me.md` і [[waiting]] без змін: план
 Богдана від 2026-10-31 виконано, нових питань нема.
+
+## [2026-10-31] capture | module.build — дизайн ADE за макетом
+
+Тема «module.build» для ADE (форк `ea7589d5`) → [[module-build-log]]. `me.md` і [[waiting]] без змін: прохання
+Богдана виконано, нових питань нема.
