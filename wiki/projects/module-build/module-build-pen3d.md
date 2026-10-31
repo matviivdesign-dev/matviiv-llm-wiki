@@ -5,6 +5,7 @@ created: 2026-10-07
 updated: 2026-10-31
 status: active
 sources:
+  - raw/notes/2026-10-31-module-build-blender-ai-drafts-report-comments.md
   - raw/notes/2026-10-31-module-build-stuck-reply-and-blender-export.md
   - raw/notes/2026-10-31-module-build-blender-script-tool.md
   - raw/notes/2026-10-31-module-build-blender-mode.md
@@ -225,6 +226,12 @@ Blender — агент пише Python-скрипт (`blender_script`), Blender 
 2026-10-31 (`d67a1a1`): Export у Design — як на екрані, розмір сцени (W × H), 1K/2K/4K; Copy кладе PNG у буфер.
 Перемикач Screen | Size з Render прибрано: на екрані кадр у формі Size, точний розмір — в Export. У режимі Blender у
 Design лише Render, Size, Export. Джерело — `raw/notes/2026-10-31-module-build-stuck-reply-and-blender-export.md`.
+
+2026-10-31 (`b7e9456`, `e2c7be6`): агент у Blender працює чернетками (до 1024 px) і бачить звіт сцени від Blender —
+розміри, місце в кадрі, що висить у повітрі чи провалюється; міняє скрипт шматками (`edits`); має `import mb` і
+бібліотеку CC0 Poly Haven (7 HDRI, 13 текстур, 59 МБ). Коментар, поставлений на кадр, зберігає назву предмета під собою,
+агент читає його з цією назвою. Ще нема: коментарів на Live-вигляді, перетягування бульбашки на кадрі. Джерело —
+`raw/notes/2026-10-31-module-build-blender-ai-drafts-report-comments.md`.
 
 ## Кроки плану
 

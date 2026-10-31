@@ -2,7 +2,7 @@
 type: hub
 title: "Чекає на Богдана"
 created: 2026-10-12
-updated: 2026-10-30
+updated: 2026-10-31
 sources:
   - raw/notes/2026-10-31-module-build-tooltip-clip-and-palette-removed.md
   - raw/notes/2026-10-31-module-build-create-component-muted-and-palette-why.md
@@ -115,6 +115,9 @@ ingest: що вирішено — закреслюється з датою й л
 - ~~2026-10-31 — **«цю функцію перенеси ось сюди»**: повідомлення прийшло без скриншота. Яку функцію і куди?~~ —
   вирішено 2026-10-31: Resize board to fit content — до рядка назви фрейма
   (`raw/notes/2026-10-31-module-build-design-panel-edges-layout-size.md`).
+- 2026-10-31 — **«по дефолту став рендер free»**: Size «Free» уже за замовчуванням для кожної нової сцени (на твоєму
+  скріншоті теж Free). Що змінити: якість Render за замовчуванням (зараз Normal) — на Draft? Чи інше? Джерело:
+  `raw/notes/2026-10-31-module-build-blender-ai-drafts-report-comments.md`.
 - 2026-10-31 — **Blender Normal тепер 20–26 с** (кадр у пікселях Retina, `acc85d7`): лишити так чи рендерити Normal
   у 1,5× (трохи м'якше, ~удвічі швидше)? Джерело: `raw/notes/2026-10-31-module-build-blender-render-settings-sharp.md`.
 - 2026-10-30 — **Design-вкладка як у Figma (`5c51ce0`)**: не зроблено дрібниці зі скриншотів — іконка шахівниці біля
