@@ -276,7 +276,9 @@ tags: []
 
 Hetzner CPX22 (Falkenstein, Ubuntu 26.04, ≈ $28/міс з бекапами; CX33 недоступний), вхід ключем з 1Password.
 Код `66f51ee`, Postgres, systemd, Caddy з HTTPS, нічний бекап локально; запрошення власника видано. По дорозі
-`1b4cae9`, `4aba6bd`, `695da98` (не запушено). Без Resend і Storage Box. `raw/notes/2026-10-31-module-build-server-live.md`.
+`1b4cae9`, `4aba6bd`, `695da98`; «роби пуш» → `66f51ee..4aba6bd`, сервер оновлено за README (бекап, pull, збірка,
+міграції, перезапуск; 5181 тепер лише 127.0.0.1). Богдан зареєструвався власником; секрет у 1Password. Без Resend
+і Storage Box. `raw/notes/2026-10-31-module-build-server-live.md`.
 
 ## [2026-10-31] Стиснення живого з'єднання
 
