@@ -2529,3 +2529,8 @@ Postgres) → `157ec61` — `raw/notes/2026-10-29-module-build-deleted-file-stor
 `raw/notes/2026-10-31-code-stays-on-mac.md` → рішення доповнено ([[2026-10-31-module-build-code-github-vercel]]), хаб
 [[module-build]] «Зараз» і «Наступний крок» на 31.10, [[me]], [[waiting]] (диск Mac). У [[module-build-log]] полагоджено
 вступ, який розрізали дві попередні вставки.
+
+## [2026-10-31] query | Що потрібно module.build перед деплоєм
+
+Звірка з кодом і CI → `raw/notes/2026-10-31-module-build-before-deploy.md`; огляд
+[[2026-10-31-module-build-before-deploy]]. Нових питань у [[waiting]] нема — сервер, домен, пошта й Storage Box там уже є.

@@ -21,6 +21,7 @@ tags: []
 
 Збережені відповіді: огляди, порівняння, синтез. Нова відповідь — нова сторінка з датою.
 
+- [[2026-10-31-module-build-before-deploy]] — перед деплоєм module.build: сервер і домен, Resend, Storage Box; у коді — зелений CI, перший власник, HTTPS-проксі
 - [[2026-10-31-cloud-sandbox-alternatives]] — пісочниці дешевші за Vercel Sandbox; Hetzner €43/міс тягне 3 проекти разом; поки Mac (у 12 разів сильніший)
 - [[2026-10-30-agent-chat-vs-claude-design-tokens]] — чому чат module.build робить екран за 1–3 виклики й 35 тис. токенів, а Claude Design — на порядок більше
 - [[2026-10-14-module-build-product-evaluation]] — оцінка продукту module.build: feature completeness, UX, performance, collab, licensing, blockers, roadmap
