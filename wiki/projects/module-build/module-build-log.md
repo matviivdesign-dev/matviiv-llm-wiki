@@ -2,8 +2,10 @@
 type: journal
 title: "module.build — журнал"
 created: 2026-10-03
-updated: 2026-10-30
+updated: 2026-10-31
 sources:
+  - raw/notes/2026-10-31-module-build-position-section.md
+  - raw/notes/2026-10-31-module-build-design-panel-edges-layout-size.md
   - raw/notes/2026-10-31-module-build-tooltip-clip-and-palette-removed.md
   - raw/notes/2026-10-31-module-build-create-component-muted-and-palette-why.md
   - raw/notes/2026-10-31-module-build-panel-animation-and-palette-bar.md
@@ -245,6 +247,24 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-31] Секція Position, Constraints у ній, Layout одразу після; Show in view mode у «⋯»; Selected colors згортаються
+
+Богдан: блок X / Y / поворот назвати Position, біля повороту — поворот на 90° і два віддзеркалення, Constraints —
+усередину Position, Clip content — у Layout, Layout — одразу після Position. Зроблено як у Figma; Clip content — галочка в Layout.
+Show in view mode («що це за функція?» → пояснено) перенесено в меню «⋯» поруч із Lock. Selected colors: понад три
+кольори — згорнуто з трьома квадратиками й «+N» у заголовку. Знайдено й виправлено: після кліку по галочці ⌘Z не
+скасовував. Коміт `3c79ef5`, не запушено; 24 e2e зелені. Джерело:
+`raw/notes/2026-10-31-module-build-position-section.md`.
+
+## [2026-10-31] Права панель вужча, шари сірим, один край у Design, W/H у Layout, «⋯» замість замочка
+
+Богдан (серія повідомлень зі скриншотами Figma): права панель −5 % (266 px); вибраний шар сірою суцільною смугою з
+усім вмістом; Blending — режим із краплею, потім непрозорість; пресети — стрілочка біля назви фрейма, Fit content —
+у рядку назви; замочок → меню «⋯»; W і H — у Layout; Alignment на всю ширину; Variable modes прибрано «поки»;
+меню File / Edit більше не ховається під панеллю інструментів. Відступи: заголовки й поля на 16 px від обох країв,
+12 px під кожною секцією (було 4–16 — кожен рядок мав свій відступ). Коміт `9cf0347`, не запушено; 18 e2e зелені.
+Джерело: `raw/notes/2026-10-31-module-build-design-panel-edges-layout-size.md`.
 
 ## [2026-10-31] Тултіп не обрізається краєм панелі; нижню палітру видалено
 

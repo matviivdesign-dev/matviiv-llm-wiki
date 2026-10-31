@@ -2384,3 +2384,14 @@ Postgres) → `157ec61` — `raw/notes/2026-10-29-module-build-deleted-file-stor
 
 Три повідомлення Богдана → `raw/notes/2026-10-31-module-build-tooltip-clip-and-palette-removed.md` (`8efe38f`, `ee84331`);
 запис у [[module-build-log]], питання про палітру закрито, нове (без скриншота) у [[waiting]]. `me.md` без змін.
+
+## [2026-10-31] capture | module.build — один край у Design, W/H у Layout, «⋯» замість замочка
+
+Серія повідомлень Богдана → `raw/notes/2026-10-31-module-build-design-panel-edges-layout-size.md` (`9cf0347`);
+запис у [[module-build-log]]; у [[waiting]] закрито «цю функцію перенеси ось сюди», додано Variable modes («поки»).
+`me.md` без змін: дрібні правки інтерфейсу, стан проекту той самий.
+
+## [2026-10-31] capture | module.build — секція Position, Layout одразу після; «⋯»; Selected colors
+
+Повідомлення Богдана → `raw/notes/2026-10-31-module-build-position-section.md` (`3c79ef5`); запис у [[module-build-log]];
+питання про місце Layout у [[waiting]] закрито. `me.md` без змін.
