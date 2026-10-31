@@ -6,6 +6,7 @@ updated: 2026-10-31
 sources:
   - raw/notes/2026-10-31-module-build-before-deploy.md
   - raw/notes/2026-10-31-module-build-deploy-prep-code.md
+  - raw/notes/2026-10-31-module-build-running-cost.md
 tags: [module-build, deploy, hetzner]
 ---
 
@@ -39,3 +40,8 @@ ADE зі сторінки https (застосунок ходить на `ws://12
 ## Свідомо не готове
 
 Навантаження й SLO не заміряні, моніторингу й алертів нема — для кількох людей не блокує, для 1000 — так.
+
+## Скільки коштує тримати (ціни 2026-10-31, без ПДВ)
+
+CX33 €8.99 + бекапи €1.80 + Storage Box BX11 €3.20 + Resend Free €0 ≈ **€14/міс** (≈ €168/рік) + домен; командний ключ
+Claude — за використання. Більше людей — CX43 €16.49 (`raw/notes/2026-10-31-module-build-running-cost.md`).

@@ -2539,3 +2539,8 @@ Postgres) → `157ec61` — `raw/notes/2026-10-29-module-build-deleted-file-stor
 
 `raw/notes/2026-10-31-module-build-deploy-prep-code.md` → [[2026-10-31-module-build-before-deploy]], [[module-build-log]], хаб
 [[module-build]]. `me.md` і [[waiting]] без змін: сервер, домен, пошта й Storage Box там уже є.
+
+## [2026-10-31] query | Скільки коштує тримати module.build
+
+Ціни Hetzner, Storage Box, Resend → `raw/notes/2026-10-31-module-build-running-cost.md`; підсумок у
+[[2026-10-31-module-build-before-deploy]]: ≈ €14/міс. `me.md` і [[waiting]] без змін.
