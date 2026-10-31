@@ -2448,3 +2448,7 @@ Postgres) → `157ec61` — `raw/notes/2026-10-29-module-build-deleted-file-stor
 ## [2026-10-31] capture | module.build — завислий «Thinking», Стоп, експорт сцени
 
 Повідомлення Богдана → `raw/notes/2026-10-31-module-build-stuck-reply-and-blender-export.md` (`9637852`, `d67a1a1`, `562e512`); оновлено [[module-build-log]], [[module-build-pen3d]]. `waiting.md` і `me.md` без змін: нових питань нема, рішення технічні.
+
+## [2026-10-31] capture | module.build — назва чату, кадр Blender при перемиканні
+
+Повідомлення Богдана → `raw/notes/2026-10-31-module-build-chat-title-and-mode-frame.md` (`76bffd2`); оновлено [[module-build-log]]. `waiting.md` і `me.md` без змін.
