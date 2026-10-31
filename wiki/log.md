@@ -2564,3 +2564,8 @@ Postgres) → `157ec61` — `raw/notes/2026-10-29-module-build-deleted-file-stor
 
 `raw/notes/2026-10-31-module-build-server-live.md`: Hetzner CPX22, Ubuntu 26.04, домен module.build з HTTPS. Оновлено [[module-build-log]] і «Наступний
 крок» хаба. [[waiting]] без нових питань: пуш і секрет поставлено в розмові.
+
+## [2026-10-31] capture | module.build: робочі простори
+
+«Зміни логіку … як у Figma, що в нас є workspaces» → `raw/notes/2026-10-31-module-build-workspaces.md`; зроблено `eaac37a`. Оновлено [[module-build-log]].
+`me.md` і [[waiting]] без змін.
