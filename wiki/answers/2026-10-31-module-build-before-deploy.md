@@ -7,6 +7,7 @@ sources:
   - raw/notes/2026-10-31-module-build-before-deploy.md
   - raw/notes/2026-10-31-module-build-deploy-prep-code.md
   - raw/notes/2026-10-31-module-build-running-cost.md
+  - raw/notes/2026-10-31-module-build-people-per-server.md
 tags: [module-build, deploy, hetzner]
 ---
 
@@ -45,3 +46,7 @@ ADE зі сторінки https (застосунок ходить на `ws://12
 
 CX33 €8.99 + бекапи €1.80 + Storage Box BX11 €3.20 + Resend Free €0 ≈ **€14/міс** (≈ €168/рік) + домен; командний ключ
 Claude — за використання. Більше людей — CX43 €16.49 (`raw/notes/2026-10-31-module-build-running-cost.md`).
+
+Скільки людей на CX33 — оцінка, не замір: ~20 одночасно спокійно, ймовірно більше (сервер у спокої 125 МБ + база 134 МБ;
+Claude, Blender, ADE і полотно — на машинах людей). Заміряти тестом на самому сервері
+(`raw/notes/2026-10-31-module-build-people-per-server.md`).

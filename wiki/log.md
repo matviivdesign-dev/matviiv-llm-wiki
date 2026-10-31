@@ -2544,3 +2544,8 @@ Postgres) → `157ec61` — `raw/notes/2026-10-29-module-build-deleted-file-stor
 
 Ціни Hetzner, Storage Box, Resend → `raw/notes/2026-10-31-module-build-running-cost.md`; підсумок у
 [[2026-10-31-module-build-before-deploy]]: ≈ €14/міс. `me.md` і [[waiting]] без змін.
+
+## [2026-10-31] query | Скільки людей потягне CX33
+
+Заміри dev-стеку → `raw/notes/2026-10-31-module-build-people-per-server.md`; оцінка в
+[[2026-10-31-module-build-before-deploy]]: ~20 одночасно, не заміряно під навантаженням. `me.md` і [[waiting]] без змін.
