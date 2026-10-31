@@ -2468,3 +2468,7 @@ Postgres) → `157ec61` — `raw/notes/2026-10-29-module-build-deleted-file-stor
 ## [2026-10-31] capture | module.build — ADE: форк ThinkRail з Claude Code по підписці
 
 Повідомлення Богдана → `raw/notes/2026-10-31-module-build-ade-thinkrail-fork-claude-code.md` (`080852b8` у форку); оновлено [[module-build-log]], [[waiting]] (закреслено А/Б, лишилось питання про підпис «ADE»). `me.md` без змін: технічне рішення в межах проекту.
+
+## [2026-10-31] capture | module.build — таб ADE без білого спалаху
+
+Повідомлення Богдана → `raw/notes/2026-10-31-module-build-ade-white-flash.md` (`89e362f`); оновлено [[module-build-log]]. `me.md` і [[waiting]] без змін: дрібний баг.

@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-10-31
 sources:
+  - raw/notes/2026-10-31-module-build-ade-white-flash.md
   - raw/notes/2026-10-31-module-build-ade-thinkrail-fork-claude-code.md
   - raw/notes/2026-10-31-module-build-ade-tab-thinkrail.md
   - raw/notes/2026-10-31-module-build-blender-reload-cache-animation-size.md
@@ -263,6 +264,12 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-31] Таб ADE без білого спалаху
+
+Клік на ADE давав 5–8 білих кадрів: ThinkRail без фону до своїх стилів і вантажився щоразу. Тепер рамка лишається
+після першого відкриття й показується після завантаження: 0 білих кадрів (`89e362f`, 2026-10-31). Не запушено.
+Джерело — `raw/notes/2026-10-31-module-build-ade-white-flash.md`.
 
 ## [2026-10-31] ADE: форк ThinkRail, Claude Code по підписці у виборі моделі
 
