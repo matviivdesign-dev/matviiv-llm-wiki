@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-10-31
 sources:
+  - raw/notes/2026-10-31-module-build-share-dialog-design.md
   - raw/notes/2026-10-31-module-build-constraints-one-side.md
   - raw/notes/2026-10-31-module-build-desktop-update.md
   - raw/notes/2026-10-31-module-build-bug-review-fixes.md
@@ -284,6 +285,11 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-31] Вікно Share за дизайном з канвасу
+
+`a138726`: чипи email, роль у полі, рядок посилання → «Link settings» без Save, люди з доступом з меню ролі, Resend,
+Remove з Undo. Наші три рівні посилання й пароль від 4 символів лишились. Не запушено (2026-10-31). `raw/notes/2026-10-31-module-build-share-dialog-design.md`.
 
 ## [2026-10-31] Констрейни: одна сторона, ховер на рисочках
 

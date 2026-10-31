@@ -2641,3 +2641,7 @@ Postgres) → `157ec61` — `raw/notes/2026-10-29-module-build-deleted-file-stor
 ## [2026-10-31] ingest | module.build: констрейни як у Figma
 
 `raw/notes/2026-10-31-module-build-constraints-one-side.md` → [[module-build-log]]. Нових питань нема; хаб і `me.md` без змін (дрібна правка інтерфейсу).
+
+## [2026-10-31] ingest | module.build: вікно Share за дизайном
+
+`raw/notes/2026-10-31-module-build-share-dialog-design.md` → [[module-build-log]]. Нових питань нема; хаб і `me.md` без змін (правка інтерфейсу).
