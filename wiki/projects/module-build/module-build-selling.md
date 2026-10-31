@@ -2,7 +2,7 @@
 type: project
 title: "module.build — чи можна продавати"
 created: 2026-10-06
-updated: 2026-10-08
+updated: 2026-10-31
 status: active
 sources:
   - raw/projects/penpot-ai/2026-10-06-selling-research.md
@@ -13,6 +13,9 @@ tags: []
 Частина [[module-build]]. Джерело: `raw/projects/penpot-ai/2026-10-06-selling-research.md`
 (дослідження 2026-10-06: перевірка коду в `~/penpot`, ліцензія Penpot, торгова марка, MPL-2.0,
 правила Anthropic). Не юридична консультація, юриста не питали.
+
+> 2026-10-31: сторінка писалась для форку Penpot. Для нового застосунку (рендер Penpot, ADE, Blender, Codex) —
+> [[2026-10-31-module-build-licences]].
 
 Богдан спитав, чи може продавати свій Penpot. **Так, MPL-2.0 дозволяє продаж.** Але продавати «як є»
 не можна, бо треба виконати чотири умови.

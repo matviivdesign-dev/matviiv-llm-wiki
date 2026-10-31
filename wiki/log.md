@@ -2620,3 +2620,8 @@ Postgres) → `157ec61` — `raw/notes/2026-10-29-module-build-deleted-file-stor
 
 «Руш і деплой» → `c80e922` на GitHub і на https://module.build, `.dmg` доступний для завантаження. Оновлено хаб
 [[module-build]] («Зараз») і [[module-build-log]].
+
+## [2026-10-31] query | module.build: чи можна продавати за всіма ліцензіями
+
+«По всіх ліцензіях я можу продавати продукт?» → [[2026-10-31-module-build-licences]]; нове питання у [[waiting]]
+(відкрити патч і іконки Penpot). Сирі факти — `raw/notes/2026-10-31-module-build-licences-check.md`.
