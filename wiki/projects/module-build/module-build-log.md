@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-10-31
 sources:
+  - raw/notes/2026-10-31-module-build-ade-tab-thinkrail.md
   - raw/notes/2026-10-31-module-build-blender-reload-cache-animation-size.md
   - raw/notes/2026-10-31-module-build-blender-ai-drafts-report-comments.md
   - raw/notes/2026-10-31-module-build-chat-title-and-mode-frame.md
@@ -261,6 +262,13 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-31] Таби Design / ADE на дашборді; ThinkRail досліджено
+
+Зліва від бокової панелі дашборду — вертикальні таби: Design (усе, що є) і ADE, поки вимкнений (`ad07ebb`).
+ADE — повне ThinkRail (JetBrains, Apache-2.0) усередині інструменту. Дослідження: агент там лише pi; Claude по
+підписці в його чаті суперечить умовам Anthropic; тема — лише кольори; форк ускладнює оновлення. Рішення — у
+[[waiting]]. Не запушено. Джерело — `raw/notes/2026-10-31-module-build-ade-tab-thinkrail.md`.
 
 ## [2026-10-31] Blender не скидається на Live; кеш кадрів; перегляд анімації; розмір від ai
 

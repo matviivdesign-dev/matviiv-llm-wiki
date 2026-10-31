@@ -2460,3 +2460,7 @@ Postgres) → `157ec61` — `raw/notes/2026-10-29-module-build-deleted-file-stor
 ## [2026-10-31] capture | module.build — Blender не скидається на Live, кеш кадрів, анімація, розмір
 
 Повідомлення Богдана → `raw/notes/2026-10-31-module-build-blender-reload-cache-animation-size.md` (`ba447f1`); оновлено [[module-build-log]], [[module-build-pen3d]], [[waiting]] (закреслено «рендер free», нове — про вигляд попапу). `me.md` без змін: рішення технічні.
+
+## [2026-10-31] capture | module.build — таби Design / ADE, дослідження ThinkRail
+
+Повідомлення Богдана → `raw/notes/2026-10-31-module-build-ade-tab-thinkrail.md` (`ad07ebb`); оновлено [[module-build-log]], [[waiting]] (нове питання: ADE на ThinkRail — незмінений чи форк). `me.md` без змін: рішення ще не прийняте.
