@@ -597,6 +597,9 @@ retry; 356 тестів + 2 PostgreSQL-тести й ізольований brow
 
 ## Наступний крок (оновлено 2026-10-31)
 
+31.10, ніч: заміряно місткість — ~300 людей онлайн спокійно, межа ~400 ([[2026-10-31-module-build-load-test]]);
+чи прискорювати сервер — [[waiting]].
+
 31.10, вечір: module.build працює на https://module.build (Hetzner CPX22, `66f51ee`; [[module-build-log]]). Богдан —
 власник команди module.build; код `4aba6bd` (запушено й розгорнуто). Далі — Resend і Storage Box.
 

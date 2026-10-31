@@ -2569,3 +2569,9 @@ Postgres) → `157ec61` — `raw/notes/2026-10-29-module-build-deleted-file-stor
 
 «Зміни логіку … як у Figma, що в нас є workspaces» → `raw/notes/2026-10-31-module-build-workspaces.md`; зроблено `eaac37a`. Оновлено [[module-build-log]].
 `me.md` і [[waiting]] без змін.
+
+## [2026-10-31] capture | module.build: навантажувальний тест
+
+«протестуй скільки людей може бути онлан» → `raw/notes/2026-10-31-module-build-load-test.md`, відповідь
+[[2026-10-31-module-build-load-test]]. Оновлено [[module-build-log]], хаб, застарілу оцінку в [[2026-10-31-module-build-before-deploy]],
+[[2026-10-14-module-build-user-capacity]]; у [[waiting]] — чи прискорювати сервер. `me.md` без змін: тема технічна.
