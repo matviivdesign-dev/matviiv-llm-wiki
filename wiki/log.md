@@ -2580,3 +2580,8 @@ Postgres) → `157ec61` — `raw/notes/2026-10-29-module-build-deleted-file-stor
 
 «добв можливість як у фігмі switch акаунт зробити» → `raw/notes/2026-10-31-module-build-account-switch.md`; зроблено `271dd30`.
 Оновлено [[module-build-log]]. `me.md` і [[waiting]] без змін.
+
+## [2026-10-31] capture | module.build: вхід на 21 день
+
+«Figma викидає після 21 дня бездіяльності. - то давай зробимо так само?» → `raw/notes/2026-10-31-module-build-session-21-days.md`;
+зроблено `294fd13`. Оновлено [[module-build-log]].
