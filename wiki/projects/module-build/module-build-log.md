@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-10-31
 sources:
+  - raw/notes/2026-10-31-module-build-constraints-and-no-file-invite.md
   - raw/notes/2026-10-31-module-build-session-21-days.md
   - raw/notes/2026-10-31-module-build-account-switch.md
   - raw/notes/2026-10-31-module-build-load-test.md
@@ -275,6 +276,11 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-31] Обмеження як у Figma; без запрошень з файлу
+
+`9ba9d7f`: поля з іконками, квадрат заввишки з два поля, риски й плюс. `97f1f2f`: у шапці файлу нема кнопки запросити
+людей. Не запушено. `raw/notes/2026-10-31-module-build-constraints-and-no-file-invite.md`.
 
 ## [2026-10-31] Перемикання акаунтів; вхід — 21 день, як у Figma
 

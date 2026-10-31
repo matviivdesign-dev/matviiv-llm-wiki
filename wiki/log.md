@@ -2585,3 +2585,8 @@ Postgres) → `157ec61` — `raw/notes/2026-10-29-module-build-deleted-file-stor
 
 «Figma викидає після 21 дня бездіяльності. - то давай зробимо так само?» → `raw/notes/2026-10-31-module-build-session-21-days.md`;
 зроблено `294fd13`. Оновлено [[module-build-log]].
+
+## [2026-10-31] capture | module.build: обмеження як у Figma, без запрошень з файлу
+
+«перероби констрейн ось так … і забери у файлі можливість добавлити корисутвачів» →
+`raw/notes/2026-10-31-module-build-constraints-and-no-file-invite.md`; зроблено `9ba9d7f`, `97f1f2f`. Оновлено [[module-build-log]].
