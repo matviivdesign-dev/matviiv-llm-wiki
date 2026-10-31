@@ -2625,3 +2625,7 @@ Postgres) → `157ec61` — `raw/notes/2026-10-29-module-build-deleted-file-stor
 
 «По всіх ліцензіях я можу продавати продукт?» → [[2026-10-31-module-build-licences]]; нове питання у [[waiting]]
 (відкрити патч і іконки Penpot). Сирі факти — `raw/notes/2026-10-31-module-build-licences-check.md`.
+
+## [2026-10-31] query | module.build: ревю багів
+
+«Просто провнди ревю багів» → [[2026-10-31-module-build-bug-review]] (15 знахідок); 2 питання у [[waiting]].
