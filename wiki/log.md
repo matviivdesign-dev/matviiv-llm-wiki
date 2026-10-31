@@ -2590,3 +2590,8 @@ Postgres) → `157ec61` — `raw/notes/2026-10-29-module-build-deleted-file-stor
 
 «перероби констрейн ось так … і забери у файлі можливість добавлити корисутвачів» →
 `raw/notes/2026-10-31-module-build-constraints-and-no-file-invite.md`; зроблено `9ba9d7f`, `97f1f2f`. Оновлено [[module-build-log]].
+
+## [2026-10-31] capture | module.build: розшарювання файлу як у Figma
+
+«добав можоивість розшарювати … як у фігмі» → `raw/notes/2026-10-31-module-build-file-sharing.md`; зроблено
+`b908fe7`. Оновлено [[module-build-log]]; me.md без змін — це продуктова фіча, не зміна в «Зараз».
