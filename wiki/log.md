@@ -2554,3 +2554,8 @@ Postgres) → `157ec61` — `raw/notes/2026-10-29-module-build-deleted-file-stor
 
 Розбір найбільшого файла → `raw/notes/2026-10-31-module-build-file-size.md`; огляд
 [[2026-10-31-module-build-file-size]]. Нове питання в [[waiting]] не додаю — пропозицію поставлено в розмові.
+
+## [2026-10-31] capture | Стиснення живого з'єднання module.build
+
+«роби» на пропозицію стиснення → `raw/notes/2026-10-31-module-build-ws-compression.md`; зроблено `66f51ee`. Оновлено [[2026-10-31-module-build-file-size]],
+[[module-build-log]], «Наступний крок» хаба. `me.md` і [[waiting]] без змін: нових питань нема.
