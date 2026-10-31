@@ -2400,3 +2400,8 @@ Postgres) → `157ec61` — `raw/notes/2026-10-29-module-build-deleted-file-stor
 
 Два повідомлення Богдана → `raw/notes/2026-10-31-module-build-quiet-checkboxes.md` (`87b6072`); запис у
 [[module-build-log]]. `waiting.md` і `me.md` без змін.
+
+## [2026-10-31] capture | module.build — булеві операції в меню «⋯»
+
+Повідомлення Богдана → `raw/notes/2026-10-31-module-build-booleans-in-menu.md` (`96bb6ac`); запис у
+[[module-build-log]]. `waiting.md` і `me.md` без змін.
