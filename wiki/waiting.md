@@ -120,12 +120,13 @@ ingest: що вирішено — закреслюється з датою й л
   `raw/notes/2026-10-31-module-build-blender-ai-drafts-report-comments.md`.~~ — вирішено 2026-10-31: розмір обирає
   агент, якщо в запиті його нема; розмір від Богдана агент не чіпає; у Blender новий розмір спершу питає (`ba447f1`,
   `raw/notes/2026-10-31-module-build-blender-reload-cache-animation-size.md`).
-- 2026-10-31 — **ADE на основі ThinkRail: що важливіше?** Три побажання разом не виходять. (А) Незмінений ThinkRail у
+- ~~2026-10-31 — **ADE на основі ThinkRail: що важливіше?** Три побажання разом не виходять. (А) Незмінений ThinkRail у
   табі: оновлення самі, дизайн лише кольорами (плюс крихкі перевизначення), Claude по підписці — через `claude` у
   його терміналі, у виборі моделі — API-ключ. (Б) Свій форк: повний дизайн і Claude Code як рушій у виборі моделі,
   але кожне оновлення ThinkRail — ручне перебазування. Вхід «Claude Pro/Max» через pi суперечить умовам Anthropic
   і оплачується за токени — не пропоную. Ще: таб підписано «ADE» (прочитав «AED» як ADE) — лишити? Джерело:
-  `raw/notes/2026-10-31-module-build-ade-tab-thinkrail.md`.
+  `raw/notes/2026-10-31-module-build-ade-tab-thinkrail.md`.~~ — вирішено 2026-10-31: варіант Б, свій форк (`080852b8`, `raw/notes/2026-10-31-module-build-ade-thinkrail-fork-claude-code.md`).
+- 2026-10-31 — **Таб «ADE»**: ти писав «AED»; я підписав «ADE» (agentic development environment). Лишити? Джерело: `raw/notes/2026-10-31-module-build-ade-thinkrail-fork-claude-code.md`.
 - 2026-10-31 — **«попап» при зміні розміру**: зроблено як підтвердження «Перерендерити / Скасувати». Якщо мав на
   увазі просте повідомлення без вибору — скажи. Джерело: `raw/notes/2026-10-31-module-build-blender-reload-cache-animation-size.md`.
 - 2026-10-31 — **Blender Normal тепер 20–26 с** (кадр у пікселях Retina, `acc85d7`): лишити так чи рендерити Normal

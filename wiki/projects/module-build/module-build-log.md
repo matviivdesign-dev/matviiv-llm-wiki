@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-10-31
 sources:
+  - raw/notes/2026-10-31-module-build-ade-thinkrail-fork-claude-code.md
   - raw/notes/2026-10-31-module-build-ade-tab-thinkrail.md
   - raw/notes/2026-10-31-module-build-blender-reload-cache-animation-size.md
   - raw/notes/2026-10-31-module-build-blender-ai-drafts-report-comments.md
@@ -262,6 +263,13 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-10-31] ADE: форк ThinkRail, Claude Code по підписці у виборі моделі
+
+Богдан обрав свій форк ThinkRail (варіант Б). Форк `~/projects/thinkrail`, гілка `module-build`, локально. Хост
+відповідає лише своїм сторінкам (`b703c1aa`); таб ADE показує форк (`ceb6006`). Claude Code — модель pi
+(`080852b8`): думає Claude на підписці, інструменти ThinkRail виконує сам ThinkRail через MCP. Наживо з Haiku 5.5
+працює (2026-10-31): файл, `bash`, продовження сесії. Далі — дизайн, скрипт оновлень. Джерело — `raw/notes/2026-10-31-module-build-ade-thinkrail-fork-claude-code.md`.
 
 ## [2026-10-31] Таби Design / ADE на дашборді; ThinkRail досліджено
 
