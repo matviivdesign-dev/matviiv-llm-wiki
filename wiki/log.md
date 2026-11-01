@@ -2693,3 +2693,7 @@ Postgres) → `157ec61` — `raw/notes/2026-10-29-module-build-deleted-file-stor
 ## [2026-11-01] ingest | module.build: застосунок 1.2.2 (полотно під вкладками, плашка оновлення)
 
 `raw/notes/2026-11-01-module-build-desktop-1-2-2.md` → [[module-build-log]]. Нових питань нема; хаб і `me.md` без змін.
+
+## [2026-11-01] ingest | module.build: ADE бачить Design
+
+`raw/notes/2026-11-01-module-build-ade-sees-design.md` → [[module-build-log]]. Нових питань нема; хаб і `me.md` без змін.
