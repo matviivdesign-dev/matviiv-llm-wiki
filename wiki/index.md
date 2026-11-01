@@ -94,6 +94,7 @@ _Порожньо._
 - [[2026-10-30-module-build-offline-edits-vs-restore]] — офлайн-правки, старші за відновлення версії, у власну версію «Offline edits», не у файл; без діалогу
 - [[2026-10-31-module-build-blender-mode]] — Pen 3D: перемикач Live | Blender над чатом; Blender на Mac рендерить ту саму сцену нашим скриптом
 - [[2026-10-31-module-build-code-github-vercel]] — код проекту: GitHub + Vercel з module.build, ADE клонує сам, автодеплою нема; працює поки на Mac
+- [[2026-11-01-ade-claude-only-via-claude-code]] — ADE: підписка Claude лише через Claude Code, Anthropic — ключем; скіли й специфікації ThinkRail лишаються
 - [[2026-10-15-recapture-fixture-on-intended-change]] — еталон характеризаційного тесту знімається наново лише при свідомій зміні поведінки, з позначкою
 - [[2026-10-15-parity-target-is-old-module]] — еталон переносу 1 в 1 — старий module.build з його латкою; спірне перевіряти пробою живого модуля.
 - [[module-build]] — хаб: дизайн-редактор з Claude-чатом як у Pencil; поточний стан двох застосунків і наступний крок

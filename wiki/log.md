@@ -2681,3 +2681,7 @@ Postgres) → `157ec61` — `raw/notes/2026-10-29-module-build-deleted-file-stor
 ## [2026-11-01] ingest | module.build: нова іконка застосунку; вхід Claude в ADE
 
 `raw/notes/2026-11-01-module-build-new-app-icon.md` → [[module-build-log]]. Рішення про вхід «anthropic» в ADE чекає на Богдана (спитано в розмові); хаб і `me.md` без змін.
+
+## [2026-11-01] ingest | ADE: підписка Claude лише через Claude Code
+
+`raw/notes/2026-11-01-ade-claude-only-via-claude-code.md` → [[module-build-log]], нове рішення [[2026-11-01-ade-claude-only-via-claude-code]]; у waiting закреслено питання про вхід «anthropic». Хаб і `me.md` без змін (технічна деталь продукту).
