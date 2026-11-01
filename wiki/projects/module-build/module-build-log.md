@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-11-01
 sources:
+  - raw/notes/2026-11-01-module-build-no-templates-row.md
   - raw/notes/2026-11-01-module-build-stale-site-cache.md
   - raw/notes/2026-11-01-module-build-deploy-1-2-0.md
   - raw/notes/2026-11-01-module-build-connect-card-v2-ade-in-app.md
@@ -291,6 +292,11 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-11-01] Прибрано «Libraries & Templates» з головної
+
+На прохання Богдана рядок шаблонів Penpot під файлами прибрано (сайт і застосунок — одна правка), `d480ff1`, не
+запушено. Сервер `/api/templates` лишився для вікна Libraries у файлі. `raw/notes/2026-11-01-module-build-no-templates-row.md`.
 
 ## [2026-11-01] Застосунок показував стару версію сайту: кеш index.html
 

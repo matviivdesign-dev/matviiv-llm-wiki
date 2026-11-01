@@ -2669,3 +2669,7 @@ Postgres) → `157ec61` — `raw/notes/2026-10-29-module-build-deleted-file-stor
 ## [2026-11-01] ingest | module.build: стара версія сайту в застосунку (кеш index.html)
 
 `raw/notes/2026-11-01-module-build-stale-site-cache.md` → [[module-build-log]]. Нових питань нема; хаб і `me.md` без змін (дрібне виправлення сервера).
+
+## [2026-11-01] ingest | module.build: прибрано «Libraries & Templates» з головної
+
+`raw/notes/2026-11-01-module-build-no-templates-row.md` → [[module-build-log]]. Нових питань нема; хаб і `me.md` без змін.
