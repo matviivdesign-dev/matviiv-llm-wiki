@@ -2657,3 +2657,7 @@ Postgres) → `157ec61` — `raw/notes/2026-10-29-module-build-deleted-file-stor
 ## [2026-11-01] ingest | module.build: пуш і деплой c9a5a04, застосунок 1.1.0
 
 `raw/notes/2026-11-01-module-build-connect-deploy.md` → [[module-build-log]], «Зараз» у [[module-build]]. Нових питань нема; `me.md` без змін (деплой продукту).
+
+## [2026-11-01] ingest | module.build: плашка підключення v2, ADE у застосунку для Mac
+
+`raw/notes/2026-11-01-module-build-connect-card-v2-ade-in-app.md` → [[module-build-log]]. Нових питань нема; хаб і `me.md` без змін (не розгорнуто).
