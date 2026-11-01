@@ -2689,3 +2689,7 @@ Postgres) → `157ec61` — `raw/notes/2026-10-29-module-build-deleted-file-stor
 ## [2026-11-01] ingest | module.build: деплой a7a0a02, застосунок 1.2.1
 
 `raw/notes/2026-11-01-module-build-deploy-1-2-1.md` → [[module-build-log]]. Нових питань нема; хаб і `me.md` без змін.
+
+## [2026-11-01] ingest | module.build: застосунок 1.2.2 (полотно під вкладками, плашка оновлення)
+
+`raw/notes/2026-11-01-module-build-desktop-1-2-2.md` → [[module-build-log]]. Нових питань нема; хаб і `me.md` без змін.
