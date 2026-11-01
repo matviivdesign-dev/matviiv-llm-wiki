@@ -2719,3 +2719,7 @@ Postgres) → `157ec61` — `raw/notes/2026-10-29-module-build-deleted-file-stor
 ## [2026-11-01] ingest | module.build: канвас дошки, мапи сайту й нодів під панелями
 
 `raw/notes/2026-11-01-module-build-canvas-under-panels.md` → [[module-build-log]]. Нових питань нема; хаб і `me.md` без змін.
+
+## [2026-11-01] ingest | module.build: Icon Library за новим макетом
+
+`raw/notes/2026-11-01-module-build-icon-library-design.md` → [[module-build-log]]. Нових питань нема; хаб і `me.md` без змін.
