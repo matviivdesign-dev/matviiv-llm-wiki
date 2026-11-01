@@ -5,6 +5,7 @@ created: 2026-10-03
 updated: 2026-11-01
 status: active
 sources:
+  - raw/notes/2026-11-01-module-build-deploy-1-2-0.md
   - raw/notes/2026-11-01-module-build-connect-deploy.md
   - raw/notes/2026-10-31-module-build-desktop-update.md
   - raw/notes/2026-10-31-module-build-bug-review-fixes.md
@@ -313,10 +314,10 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
 
 ## Зараз (2026-11-01)
 
-Продакшен https://module.build (2026-11-01, ~00:20): `c9a5a04` запушено й розгорнуто, міграції 9/9, `/ready` ok;
+Продакшен https://module.build (2026-11-01, ~18:40): `55c0453` запушено й розгорнуто, міграції 9/9, `/ready` ok;
 у ньому воркспейси, перемикання акаунтів, сесія 21 день, розшарювання файлу, `/new`, правки ревю багів
-([[2026-10-31-module-build-bug-review]]) і плашка підключення Claude/Codex. На `/download/` — застосунок для Mac 1.1.0
-з кнопкою «Update» і мостом-помічником; 1.0.0 треба один раз замінити вручну.
+([[2026-10-31-module-build-bug-review]]), плашка підключення Claude/Codex з перемикачем AI. На `/download/` —
+застосунок для Mac 1.2.0: міст для чату й ADE (форк ThinkRail) усередині; у Богдана встановлено 1.2.0.
 
 31.10, за день (до пушів того ж дня: `module.build-next` на 50 комітів попереду `origin/main`, останній `5767dea`; форк
 ThinkRail `0ac4cbaa` свого віддаленого репозиторію не має; по сесіях — [[module-build-log]]):
