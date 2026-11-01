@@ -2673,3 +2673,7 @@ Postgres) → `157ec61` — `raw/notes/2026-10-29-module-build-deleted-file-stor
 ## [2026-11-01] ingest | module.build: прибрано «Libraries & Templates» з головної
 
 `raw/notes/2026-11-01-module-build-no-templates-row.md` → [[module-build-log]]. Нових питань нема; хаб і `me.md` без змін.
+
+## [2026-11-01] ingest | module.build: вкладки API / Subscription в ADE, без рамки ADE, смуга вкладок
+
+`raw/notes/2026-11-01-module-build-ade-picker-tabs.md` → [[module-build-log]]. Нових питань у waiting нема (пуш/деплой спитано в розмові); хаб і `me.md` без змін.
