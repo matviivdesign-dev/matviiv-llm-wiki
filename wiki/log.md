@@ -2735,3 +2735,7 @@ Postgres) → `157ec61` — `raw/notes/2026-10-29-module-build-deleted-file-stor
 ## [2026-11-02] ingest | module.build: What's new і системні шрифти
 
 `raw/notes/2026-11-02-module-build-whats-new-and-local-fonts.md` → [[module-build-log]]. Нових питань нема; хаб і `me.md` без змін.
+
+## [2026-11-02] ingest | module.build: випуск 1.2.3
+
+`raw/notes/2026-11-02-module-build-release-1-2-3.md` → [[module-build-log]]. Нових питань нема; хаб і `me.md` без змін.
