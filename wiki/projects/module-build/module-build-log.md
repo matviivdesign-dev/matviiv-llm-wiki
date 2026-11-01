@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-11-01
 sources:
+  - raw/notes/2026-11-01-module-build-deploy-1-2-1.md
   - raw/notes/2026-11-01-ade-claude-only-via-claude-code.md
   - raw/notes/2026-11-01-module-build-new-app-icon.md
   - raw/notes/2026-11-01-module-build-ade-picker-tabs.md
@@ -296,11 +297,16 @@ tags: []
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
 
+## [2026-11-01] Деплой `a7a0a02`; застосунок 1.2.1 на сервері оновлень
+
+Запушено `55c0453..a7a0a02` (кеш index.html, без «Libraries & Templates», ADE без рамки, нова іконка, версія 1.2.1),
+сервер оновлено (`/ready` 200). Застосунок 1.2.1 з ADE `e9014620` викладено на `/download/`; 1.2.0 Богдана покаже
+Update при наступній перевірці (запуск або раз на 4 год). `raw/notes/2026-11-01-module-build-deploy-1-2-1.md`.
+
 ## [2026-11-01] ADE: Claude по підписці лише через Claude Code
 
 Власний вхід ThinkRail/pi у підписку Claude вимкнено, Anthropic — лише з ключем; новий чат і фонові виклики — через
-Claude Code; скіли й специфікації ThinkRail перевірено в чаті через Claude Code (форк `e9014620`, не запушено; потрібен
-застосунок 1.2.1). [[2026-11-01-ade-claude-only-via-claude-code]]. `raw/notes/2026-11-01-ade-claude-only-via-claude-code.md`.
+Claude Code; скіли й специфікації ThinkRail перевірено в чаті через Claude Code (форк `e9014620`; у застосунку 1.2.1). [[2026-11-01-ade-claude-only-via-claude-code]]. `raw/notes/2026-11-01-ade-claude-only-via-claude-code.md`.
 
 ## [2026-11-01] Нова іконка застосунку «Block cut» (сайт і Mac)
 
