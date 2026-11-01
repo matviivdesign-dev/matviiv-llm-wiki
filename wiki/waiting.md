@@ -2,7 +2,7 @@
 type: hub
 title: "Чекає на Богдана"
 created: 2026-10-12
-updated: 2026-10-31
+updated: 2026-11-01
 sources:
   - raw/notes/2026-10-31-module-build-code-projects-github-vercel.md
   - raw/notes/2026-10-31-module-build-tooltip-clip-and-palette-removed.md
@@ -107,6 +107,7 @@ ingest: що вирішено — закреслюється з датою й л
 
 ## module.build — новий застосунок (`~/module.build-next`)
 
+- 2026-11-01 — **іконки й шрифти зі старого модуля — на продакшн?** Локально перенесено 18 відкритих наборів іконок і 23 накреслення шрифтів (Agrandir, Pragmatica Next VF). Пропоную: у твій воркспейс «module.build» на сайті, разовим скриптом на сервері (без твого пароля). Джерело: `raw/notes/2026-11-01-module-build-ref-library-icons-fonts.md`.
 - ~~2026-11-01 — **ADE: прибрати власний вхід «anthropic · subscription»?**~~ — вирішено 2026-11-01: підписка Claude лише через Claude Code, логіка ThinkRail лишається; вхід вимкнено, збережений не видалено (форк `e9014620`). [[2026-11-01-ade-claude-only-via-claude-code]]
 - 2026-11-01 — **два порушення правил Anthropic: прибрати?** Лого Claude у виборі моделі (лише з письмовим дозволом) і форк ADE, що прибирає API-ключ людини перед `claude`. Пропоную: назви текстом і не чіпати ключ. Джерело: `raw/notes/2026-11-01-module-build-connect-card-helper.md`.
 - ~~2026-10-31 — **скрипт Blender з документа на чужих Mac (ревю #1).**~~ — вирішено 2026-10-31 («Так вірно»): сам

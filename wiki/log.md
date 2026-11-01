@@ -2697,3 +2697,8 @@ Postgres) → `157ec61` — `raw/notes/2026-10-29-module-build-deleted-file-stor
 ## [2026-11-01] ingest | module.build: ADE бачить Design
 
 `raw/notes/2026-11-01-module-build-ade-sees-design.md` → [[module-build-log]]. Нових питань нема; хаб і `me.md` без змін.
+
+## [2026-11-01] ingest | module.build: Ref Library за дизайном, іконки й шрифти зі старого модуля
+
+`raw/notes/2026-11-01-module-build-ref-library-icons-fonts.md` → [[module-build-log]]. Нове питання (продакшн-перенос) —
+у [[waiting]]. Хаб і `me.md` без змін.
