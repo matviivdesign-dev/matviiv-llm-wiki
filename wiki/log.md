@@ -2711,3 +2711,7 @@ Postgres) → `157ec61` — `raw/notes/2026-10-29-module-build-deleted-file-stor
 
 `raw/notes/2026-11-01-module-build-ade-tab-ponytail-loading.md` → [[module-build-log]]. Нових питань нема; хаб і `me.md`
 без змін.
+
+## [2026-11-01] ingest | module.build: меню файлу й зламані обкладинки
+
+`raw/notes/2026-11-01-module-build-menu-and-thumbnails.md` → [[module-build-log]]. Нових питань нема; хаб і `me.md` без змін.
