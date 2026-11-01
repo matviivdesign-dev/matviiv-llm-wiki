@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-11-01
 sources:
+  - raw/notes/2026-11-01-module-build-new-app-icon.md
   - raw/notes/2026-11-01-module-build-ade-picker-tabs.md
   - raw/notes/2026-11-01-module-build-no-templates-row.md
   - raw/notes/2026-11-01-module-build-stale-site-cache.md
@@ -293,6 +294,11 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-11-01] Нова іконка застосунку «Block cut» (сайт і Mac)
+
+Іконка з макета Logo-Cut: favicon, apple-touch-icon, логотип на сторінках, icon.png застосунку і окремий значок рядка
+меню (`403fd1f`, не запушено). Прев'ю посилань лишилось старе. `raw/notes/2026-11-01-module-build-new-app-icon.md`.
 
 ## [2026-11-01] ADE: вкладки API / Subscription у виборі моделі; без рамки; смуга вкладок у крапку
 
