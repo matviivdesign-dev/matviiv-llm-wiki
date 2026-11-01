@@ -2702,3 +2702,7 @@ Postgres) → `157ec61` — `raw/notes/2026-10-29-module-build-deleted-file-stor
 
 `raw/notes/2026-11-01-module-build-ref-library-icons-fonts.md` → [[module-build-log]]. Нове питання (продакшн-перенос) —
 у [[waiting]]. Хаб і `me.md` без змін.
+
+## [2026-11-01] ingest | module.build: картки файлів більші, як у Figma
+
+`raw/notes/2026-11-01-module-build-bigger-file-cards.md` → [[module-build-log]]. Нових питань нема; хаб і `me.md` без змін.
