@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-11-01
 sources:
+  - raw/notes/2026-11-01-module-build-stale-site-cache.md
   - raw/notes/2026-11-01-module-build-deploy-1-2-0.md
   - raw/notes/2026-11-01-module-build-connect-card-v2-ade-in-app.md
   - raw/notes/2026-11-01-module-build-connect-deploy.md
@@ -290,6 +291,12 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-11-01] Застосунок показував стару версію сайту: кеш index.html
+
+Caddy віддавав index.html без Cache-Control, тож застосунок 1.2.0 (з кешем від 1.0.0) показав стару вкладку ADE. На
+сервері тепер `/assets/*` — immutable на рік, решта — `no-cache`; шаблон `e8df578` (не запушено). Кеш застосунку
+очищено, ADE відкривається. `raw/notes/2026-11-01-module-build-stale-site-cache.md`.
 
 ## [2026-11-01] Деплой `55c0453`; застосунок 1.2.0 з ADE поставлено Богдану
 

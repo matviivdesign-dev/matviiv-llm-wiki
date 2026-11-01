@@ -2665,3 +2665,7 @@ Postgres) → `157ec61` — `raw/notes/2026-10-29-module-build-deleted-file-stor
 ## [2026-11-01] ingest | module.build: деплой 55c0453, застосунок 1.2.0 з ADE
 
 `raw/notes/2026-11-01-module-build-deploy-1-2-0.md` → [[module-build-log]], «Зараз» у [[module-build]]. Нових питань нема; `me.md` без змін (деплой продукту).
+
+## [2026-11-01] ingest | module.build: стара версія сайту в застосунку (кеш index.html)
+
+`raw/notes/2026-11-01-module-build-stale-site-cache.md` → [[module-build-log]]. Нових питань нема; хаб і `me.md` без змін (дрібне виправлення сервера).
