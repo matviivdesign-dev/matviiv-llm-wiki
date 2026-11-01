@@ -2,8 +2,9 @@
 type: hub
 title: "Log"
 created: 2026-07-26
-updated: 2026-10-22
+updated: 2026-11-01
 sources:
+  - raw/projects/matviiv-design/2026-11-01-home-rebuild-chess-products.md
   - raw/projects/pomalu/2026-10-22-tilted-geometry-rule.md
   - raw/projects/pomalu/2026-10-22-mixed-composition-rule.md
   - raw/projects/pomalu/2026-10-22-dynamic-composition-rule.md
@@ -2227,3 +2228,16 @@ Capture уточнення збережено; AGENTS.md, [[pomalu]], [[pomalu-l
 Хаб [[matviiv-design]] перебудовано: стан 2026-09-12 і старі «Відкриті питання» перенесено у новий [[matviiv-design-log]] і [[waiting]]. Огляд — [[2026-10-29-matviiv-design-audit]]. Рішення [[2026-10-29-site-static-lazy-sentry-woff2]] (статика, Sentry лише з error boundary, woff2) — ухвалене Claude під «фіксани все», міжпроєктним стане лише після переносу у стартер-кіт, це питання у [[waiting]].
 [[me]]: «Зараз (2026-10-29)», рядок активного проекту, найстарше питання. [[waiting]]: розділ matviiv.design — шість питань від 2026-10-29 і два від 2026-09-12 з хаба. Тема не створена: «документація відстає від коду» (README сайту) поки з одним джерелом.
 Пошук: `qmd update` знову обірвався на сторонній `ddd-wiki` (тепер через unstaged changes у тій wiki, не upstream); колекцію `matviiv-wiki` перестворено — 456 файлів, 11 контекстів повернуто і 2 додано (`raw/projects/matviiv-design`, `wiki/projects/matviiv-design`); `qmd embed -c matviiv-wiki` переембедив лише змінене: 281 chunks / 9 документів за 1 хв 28 с, решта векторів збереглась за хешами; пошук по нових сторінках працює (перевірено).
+
+## [2026-11-01] capture | matviiv.design — головна за Figma 7735, 3D-шахи, Products, промо Otie
+
+Та сама сесія, що й аудит, з вечора 2026-10-29 до ночі 2026-11-01, запит «зафіксуй все у wiki що ми зробили».
+Записано [raw](../raw/projects/matviiv-design/2026-11-01-home-rebuild-chess-products.md): запити Богдана дослівно, коміти гілок `feat/layout-7735-807` (`ec17231..899d875`) і `feat/chess-3d` (`fe5bf6b..c6ade6c`), шлях стилю шахів, перевірки, відкрите. Нічого не запушено.
+
+## [2026-11-01] ingest | matviiv.design — нова головна, рішення про 3D-модель
+
+[[matviiv-design-log]]: запис 2026-11-01. [[matviiv-design]]: «Зараз» і «Наступний крок» на 2026-11-01. Чесно позначено, що Lighthouse 100 з аудиту міряно на старій головній, а `SPEC.md` її й описує.
+Рішення [[2026-11-01-open-source-3d-asset-over-hand-built]]: Богдан сам попросив відкриту дошку замість зібраної Claude. Рішення стосується способу роботи, бо збігається з правилом «зрілі бібліотеки для складного UI».
+Тема [[parallel-claude-sessions]]: приклад 2026-11-01, окремі worktree для сайту й wiki. [[me]]: «Зараз», рядок проекту, теми, питання. [[waiting]]: сім нових питань по matviiv.design, рух у двох старих (знімок `ec17231`, worktree).
+Кандидат у теми, не створено: «новий напрям на окремій гілці», бо 3D-шахи пішли на окрему гілку на прохання Богдана. Другий можливий приклад — гілка realistic у paper-dream, але чи її просив Богдан, тут не перевірено. Розглянути на lint.
+Пошук: запис зроблено в worktree `~/matviiv-llm-wiki-matviiv-design` на гілці `ingest/matviiv-design-home-2026-11-01`, бо основний checkout wiki на гілці іншої сесії. Колекція qmd дивиться на основний checkout, тож `qmd update` і `embed` не запускались. Переіндексувати після злиття.

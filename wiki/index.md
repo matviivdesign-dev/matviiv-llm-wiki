@@ -2,7 +2,7 @@
 type: hub
 title: "Index"
 created: 2026-07-26
-updated: 2026-10-29
+updated: 2026-11-01
 sources: []
 tags: []
 ---
@@ -70,9 +70,10 @@ _Порожньо._
 
 ### matviiv.design
 
-- [[matviiv-design]] — особистий сайт-портфоліо (Next.js 16, en/uk, акцент-шейдер); після аудиту 2026-10-29 статичний і швидкий, контент — плейсхолдери
-- [[matviiv-design-log]] — журнал сесій: стартовий стан 2026-09-12, аудит і виправлення 2026-10-29
+- [[matviiv-design]] — особистий сайт-портфоліо (Next.js 16, en/uk); з 2026-11-01 нова головна за Figma з 3D-шахами й Products у локальних гілках
+- [[matviiv-design-log]] — журнал сесій: старт 2026-09-12, аудит 2026-10-29, головна за Figma, 3D-шахи й Products 2026-11-01
 - [[2026-10-29-site-static-lazy-sentry-woff2]] — рішення: статичний рендер через setRequestLocale, Sentry лише з error boundary, лише woff2
+- [[2026-11-01-open-source-3d-asset-over-hand-built]] — рішення: 3D-шахи на відкритій моделі Khronos (CC BY 4.0), а не на власноруч зібраних фігурах
 - [[seo-content-pipeline]] — конвеєр SEO-статей: скіл seo-content, агенти researcher / writer / editor, рішення по мові й кластерах
 - [[ai-responsive-design]] — стаття №1 «AI і адаптивність»: ключ, прогалини видачі, структура, питання інтерв'ю
 

@@ -2,8 +2,9 @@
 type: theme
 title: Кілька агентів (сесії Claude і Codex) паралельно над одним проектом
 created: 2026-10-13
-updated: 2026-10-17
+updated: 2026-11-01
 sources:
+  - raw/projects/matviiv-design/2026-11-01-home-rebuild-chess-products.md
   - raw/projects/penpot-ai/2026-10-17-module-build-next-audit.md
   - raw/projects/penpot-ai/2026-10-09-penpot-2.18.3-upgrade.md
   - raw/projects/penpot-ai/2026-10-09-architecture-fixes-session.md
@@ -54,6 +55,10 @@ tags: [module-build, workflow]
   `release-ci`, а lint став зеленим лише разом із чужими незакоміченими файлами. Причину shutdown-flake, яку
   архітектурний запис того ж дня називає «не доведеною», знайшов аудит (знахідка 38)
   (`raw/projects/penpot-ai/2026-10-17-module-build-next-audit.md`).
+- 2026-11-01 — те саме на [[matviiv-design]]. Спільний checkout сайту стояв на чужій гілці `feat/hero-3d-logo` з 62
+  незакоміченими змінами інших сесій. Тому головну за Figma будували у двох власних worktree з окремими dev-серверами
+  :3010 і :3011, а спільний checkout не чіпали. Wiki теж була на гілці іншої сесії, тож цей запис зроблено в окремому
+  worktree wiki (`raw/projects/matviiv-design/2026-11-01-home-rebuild-chess-products.md`).
 
 ## Що з цього випливає
 
@@ -61,3 +66,5 @@ tags: [module-build, workflow]
 незавершені зміни й змінюють одна одній правила посеред роботи. Спільний живий сервер робить це гострішим: помилка
 однієї сесії зупиняє роботу всіх і самого Богдана, а виявити її може інша сесія (2026-10-15).
 Чи давати кожній сесії свій checkout (окремий worktree для коду й wiki) — у джерелах рішення немає; питання в [[waiting]].
+2026-11-01 Claude так і зробив для коду й wiki, сам, без рішення Богдана. Ціна: dev-сервер на кожен worktree,
+а пошук qmd дивиться лише на основний checkout wiki, тож запис з worktree не потрапить у пошук до злиття.
