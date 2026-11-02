@@ -102,18 +102,21 @@ ingest: що вирішено — закреслюється з датою й л
 
 ## module.build — новий застосунок (`~/module.build-next`)
 
-- 2026-11-02 — **викотити Privacy/Terms і Mac-апку 1.2.4 (підписана, нотаризована, новий ADE)** — гілки
-  `feat/legal-pages`, `feat/desktop-signing`; Богдан: «паралельна сесія все зробить і тоді викочуємо».
+- ~~2026-11-02 — **викотити Privacy/Terms і Mac-апку 1.2.4**~~ — викочено 2026-11-02 (`d9817af`, 1.2.4 на сервері,
+  [raw](../raw/notes/2026-11-02-module-build-rollout-1-2-4.md)). Після оновлення macOS може раз спитати про «module.build
+  Safe Storage» — Always Allow.
+- 2026-11-02 — **увімкнути глобальну адмінку** (паралельна сесія, задеплоєна вимкненою): A-запис `admin` → сервер,
+  `ADMIN_ORIGIN` і `AI_ADMINS` у `.env`, сайт адмінки в Caddy.
 - 2026-11-02 — **branch protection на main у репозиторіях агенції** ([[2026-11-02-module-build-ade-shared-room]]).
   ~~Дозвіл GitHub App «Pull requests: Read and write»~~ — дано 2026-11-02 (API застосунку: `pull_requests: write`).
-  ~~Етапи 2–3~~ — зроблено 2026-11-02 (форк `268e3ded`, `c653f289`), чекають викочування разом із Mac-апкою.
+  ~~Етапи 2–3~~ — зроблено й викочено 2026-11-02 (форк `c653f289` у Mac-апці 1.2.4).
 - 2026-11-02 — **створити скриньку `hello@module.build`** — вона вже вказана в Privacy і Terms.
 - 2026-11-02 — **Vercel Integration для інтеграцій простору** ([[2026-11-02-module-build-workspace-integrations]]):
   руками в Integration Console (Connectable account, redirect `https://module.build/api/integrations/vercel/callback`,
   scopes project/deployment/integration-configuration RW). ~~GitHub App~~ — зареєстровано 2026-11-02, ключі в 1Password.
+  EULA і Privacy для форми вже живі (2026-11-02): https://module.build/terms, https://module.build/privacy.
 - 2026-11-02 — **підключити GitHub у налаштуваннях простору** (Налаштування → Інтеграції) і перевірити Start code —
-  перша жива перевірка; і **реліз Mac-апки з новим ADE** (без нього ADE клонує через свій `gh`) — у `desktop/` зараз
-  працює інша сесія.
+  перша жива перевірка. ~~Реліз Mac-апки з новим ADE~~ — 1.2.4, 2026-11-02.
 - ~~2026-11-02 — **дозвіл злити `feat/workspace-integrations` у `main` і задеплоїти**~~ — зроблено 2026-11-02 (`523c236`, [[module-build-log]]): на `main` інша сесія має
   незакомічену міграцію `0011_font_library`, номер нашої `0011_team_integrations` доведеться переробити.
 - 2026-11-02 — **завтрашній девелопер до інтеграції**: його GitHub-логін, щоб тимчасово дати доступ до потрібних

@@ -2399,3 +2399,7 @@ https://github.com/matviivdesign-dev/dream. Джерело — [raw](../raw/proj
 ## [2026-11-02] capture | module.build: GitHub App може відкривати PR
 
 Богдан дав застосунку «Pull requests: Read and write» — «зробив»; API `/apps/module-build` показує `pull_requests: write`. Оновлено [[waiting]].
+
+## [2026-11-02] capture | module.build: викочено 1.2.4 і спільну кімнату ADE
+
+Push `523c236..d9817af`, деплой сервера, Mac-апка 1.2.4 на сервері ([raw](../raw/notes/2026-11-02-module-build-rollout-1-2-4.md)). Оновлено [[module-build]] («Зараз»), [[module-build-log]], [[waiting]] (викочування закреслено, додано адмінку), рішення [[2026-11-02-module-build-ade-shared-room]]. me.md — без змін: хід проекту.

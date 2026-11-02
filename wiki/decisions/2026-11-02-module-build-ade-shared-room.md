@@ -8,6 +8,7 @@ sources:
   - raw/notes/2026-11-02-module-build-ade-shared-room.md
   - raw/notes/2026-11-02-module-build-ade-team-projects.md
   - raw/notes/2026-11-02-module-build-ade-pull-requests.md
+  - raw/notes/2026-11-02-module-build-rollout-1-2-4.md
 tags: [module-build, ade, team]
 ---
 
@@ -20,7 +21,8 @@ tags: [module-build, ade, team]
 - **Чому:** команда має бачити одне одного як у дизайн-файлі; двоє на одному проекті не заважають одне одному, main
   лишається чистим, рев'ю — у GitHub.
 - **Очікую:** новий проект одного девелопера одразу видно всім; конфлікти — у PR, а не в робочих папках.
-- **Стан (2026-11-02, ~05:00):** етапи 1–3 зроблено, не викочено: присутність, Team/Local projects з worktree
+- **Стан (2026-11-02, ~04:45):** етапи 1–3 викочено — сервер `d9817af`, Mac-апка 1.2.4
+  ([raw](../../raw/notes/2026-11-02-module-build-rollout-1-2-4.md)); наживо з командою ще не перевірено. Що увійшло: присутність, Team/Local projects з worktree
   `<ім'я>/<задача>` ([raw](../../raw/notes/2026-11-02-module-build-ade-team-projects.md)) і Open PR через GitHub App
   та hook проти push у main ([raw](../../raw/notes/2026-11-02-module-build-ade-pull-requests.md)); module.build `f298635`
   у `feat/workspace-presence`, форк `c653f289`. Дозвіл застосунку на PR — [[waiting]].
