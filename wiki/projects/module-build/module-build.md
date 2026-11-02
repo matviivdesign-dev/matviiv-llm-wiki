@@ -5,6 +5,7 @@ created: 2026-10-03
 updated: 2026-11-02
 status: active
 sources:
+  - raw/notes/2026-11-02-module-build-rollout-1-2-7.md
   - raw/notes/2026-11-02-module-build-integrations-deploy.md
   - raw/notes/2026-11-02-module-build-workspace-integrations.md
   - raw/notes/2026-10-18-module-build-chat-save-result.md
@@ -272,9 +273,11 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
   [[module-build-setup]]). Рішення про сервер не прийнято — TBD. 2026-10-09 Богдан: «Можеш все фіксанути. І
   підготувати продукт до проду і спільного використання» — де й як саме сервер, ще TBD.
 
-## Зараз (2026-11-02, ~04:45)
+## Зараз (2026-11-02, ~09:15)
 
-02.11: на проді `d9817af` і Mac-апка 1.2.4 (підписана, нотаризована): Privacy/Terms, ADE як спільна кімната (хто де,
+02.11, ~09:15: на проді `6a08581` і Mac-апка 1.2.7 — запит доступу до файлу з відповіддю в дзвіночку, гості за
+відкритим посиланням у Share, сильний пароль, changelog у меню ([[module-build-log]]). Figma-плагін зв'язано з апкою.
+Раніше 02.11: Privacy/Terms, ADE як спільна кімната (хто де,
 Team/Local projects, worktree `<ім'я>/<задача>`, PR через GitHub App) — [[2026-11-02-module-build-ade-shared-room]].
 GitHub і Vercel простору — з `523c236`; Vercel Integration створено й увімкнено на проді (~05:10, slug `module-build`).
 Чекає: живе підключення GitHub і Vercel у налаштуваннях простору, адмінка — [[waiting]].

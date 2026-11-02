@@ -2407,3 +2407,7 @@ Push `523c236..d9817af`, деплой сервера, Mac-апка 1.2.4 на с
 ## [2026-11-02] capture | module.build: Vercel Integration створено
 
 Slug `module-build`, Unlisted, ключі на сервері ([raw](../raw/notes/2026-11-02-module-build-vercel-integration.md)). Оновлено [[module-build]] («Зараз»), [[module-build-log]], [[waiting]] (пункт Vercel закреслено). me.md — без змін: хід проекту.
+
+## [2026-11-02] capture | module.build: викочено 6a08581 і Mac-апку 1.2.7
+
+Запит доступу, гості за посиланням, робота сусідньої сесії; міграція 0019, 1.2.7 на сервері ([raw](../raw/notes/2026-11-02-module-build-rollout-1-2-7.md)). Оновлено [[module-build]] («Зараз»), [[module-build-log]], [[waiting]] (два нові питання). me.md — без змін: хід проекту.

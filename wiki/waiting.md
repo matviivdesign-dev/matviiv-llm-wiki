@@ -4,6 +4,7 @@ title: "Чекає на Богдана"
 created: 2026-10-12
 updated: 2026-11-02
 sources:
+  - raw/notes/2026-11-02-module-build-rollout-1-2-7.md
   - raw/notes/2026-11-02-module-build-ade-shared-room.md
   - raw/notes/2026-11-02-module-build-legal-pages-and-mac-signing.md
   - raw/notes/2026-11-02-module-build-integrations-deploy.md
@@ -111,6 +112,10 @@ ingest: що вирішено — закреслюється з датою й л
   ~~Дозвіл GitHub App «Pull requests: Read and write»~~ — дано 2026-11-02 (API застосунку: `pull_requests: write`).
   ~~Етапи 2–3~~ — зроблено й викочено 2026-11-02 (форк `c653f289` у Mac-апці 1.2.4).
 - 2026-11-02 — **створити скриньку `hello@module.build`** — вона вже вказана в Privacy і Terms.
+- 2026-11-02 — **запит доступу до файлу: так лишити?** «Надати доступ» дає лише перегляд; на відмову листа нема,
+  тільки дзвіночок ([raw](../raw/notes/2026-11-02-module-build-rollout-1-2-7.md)).
+- 2026-11-02 — **запушити вікі-гілку сусідньої сесії** `ingest/module-build-audit-fixes-2026-10-24` (dd39bfb, 3f4e674,
+  00ae93e) — разом з іншими, коли скажеш.
 - ~~2026-11-02 — **Vercel Integration для інтеграцій простору**~~ — створено 2026-11-02 (slug `module-build`, Unlisted),
   ключі в 1Password і на сервері ([[module-build-log]]). Лишилось: натиснути «Підключити Vercel» у налаштуваннях простору.
   ~~GitHub App~~ — зареєстровано 2026-11-02, ключі в 1Password.
