@@ -2771,3 +2771,7 @@ Postgres) → `157ec61` — `raw/notes/2026-10-29-module-build-deleted-file-stor
 ## [2026-11-02] ingest | module.build: адмінка на проді, активний час, стан системи
 
 `raw/notes/2026-11-02-module-build-admin-active-time-system.md` → [[module-build-log]]; у [[waiting]] закреслено деплой адмінки, додано «пошта на проді не налаштована». Хаб і `me.md` без змін.
+
+## [2026-11-02] ingest | module.build: активний час — строго
+
+`raw/notes/2026-11-02-module-build-active-time-strict.md` → [[module-build-log]]; нове питання в [[waiting]] (реліз Mac-застосунку з новим ADE). Хаб і `me.md` без змін.
