@@ -4,6 +4,7 @@ title: "Чекає на Богдана"
 created: 2026-10-12
 updated: 2026-11-02
 sources:
+  - raw/notes/2026-11-02-module-build-save-failed.md
   - raw/notes/2026-11-02-module-build-claude-versions-and-team-branches.md
   - raw/notes/2026-11-02-module-build-zoom-and-delete-lag.md
   - raw/notes/2026-11-02-module-build-rollout-1-2-10.md
@@ -134,6 +135,8 @@ ingest: що вирішено — закреслюється з датою й л
   приходить цілим (просить сусідня сесія).
 - ~~2026-11-02 — **викотити фікс збереження чату, ⌘\ для бічних панелей і плавний Z-зум**~~ — викочено 2026-11-02
   (`d31ef63`) — [[module-build-log]].
+- 2026-11-02 — **викотити фікси «save failed»** (гілка `fix/viewer-save-status`: `1ff2563`, `b87a6b8`, `a75f0fd`;
+  лише сервер) — [[module-build-log]].
 - 2026-11-02 — **викотити гілки колег в ADE**: деплой сервера `eb37399` (гілка `feat/team-branches`) і Mac-апка
   1.2.12 з форку `608402a9` — [[module-build-log]].
 - 2026-11-02 — **Саша і Юрій: оновитись до 1.2.11** і написати в чат ще раз (Claude Code оновиться сам); чи пройшло?

@@ -5,6 +5,7 @@ created: 2026-10-03
 updated: 2026-11-02
 status: active
 sources:
+  - raw/notes/2026-11-02-module-build-save-failed.md
   - raw/notes/2026-11-02-module-build-claude-versions-and-team-branches.md
   - raw/notes/2026-11-02-module-build-zoom-and-delete-lag.md
   - raw/notes/2026-11-02-module-build-rollout-1-2-10.md
@@ -278,8 +279,10 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
   [[module-build-setup]]). Рішення про сервер не прийнято — TBD. 2026-10-09 Богдан: «Можеш все фіксанути. І
   підготувати продукт до проду і спільного використання» — де й як саме сервер, ще TBD.
 
-## Зараз (2026-11-02, ~16:00)
+## Зараз (2026-11-02, ~16:20)
 
+Не викочено: «save failed» у вікні-переглядачі й після сну Мака виправлено (гілка `fix/viewer-save-status`, лише
+сервер) — [[module-build-log]].
 02.11, ~15:40: Mac-апка 1.2.11 — старий Claude Code оновлюється сам (у Саші й Юрія був 2.1.217/2.1.247). Гілки колег в
 ADE готові, не викочено: сервер `eb37399` + Mac-апка 1.2.12 ([[module-build-log]]).
 Раніше, 02.11, ~12:30: на проді `bf75dfe` і Mac-апка 1.2.10 — New project / From GitHub в ADE з питанням про дизайн-проект,
