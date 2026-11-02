@@ -5,6 +5,7 @@ created: 2026-10-03
 updated: 2026-11-02
 status: active
 sources:
+  - raw/notes/2026-11-02-module-build-rollout-1-2-8.md
   - raw/notes/2026-11-02-module-build-rollout-1-2-7.md
   - raw/notes/2026-11-02-module-build-integrations-deploy.md
   - raw/notes/2026-11-02-module-build-workspace-integrations.md
@@ -273,9 +274,12 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
   [[module-build-setup]]). Рішення про сервер не прийнято — TBD. 2026-10-09 Богдан: «Можеш все фіксанути. І
   підготувати продукт до проду і спільного використання» — де й як саме сервер, ще TBD.
 
-## Зараз (2026-11-02, ~09:15)
+## Зараз (2026-11-02, ~10:10)
 
-02.11, ~09:15: на проді `6a08581` і Mac-апка 1.2.7 — запит доступу до файлу з відповіддю в дзвіночку, гості за
+02.11, ~10:10: на проді `1d96345` і Mac-апка 1.2.8 — GitHub Connect знаходить застосунок, уже встановлений на
+організації; панель Projects в ADE за дизайном; великі фрейми Figma. Чекають викочування: ⌘\ для доків ADE і поле AI
+без стрибка ([[module-build-log]]).
+Раніше, ~09:15: на проді `6a08581` і Mac-апка 1.2.7 — запит доступу до файлу з відповіддю в дзвіночку, гості за
 відкритим посиланням у Share, сильний пароль, changelog у меню ([[module-build-log]]). Figma-плагін зв'язано з апкою.
 Раніше 02.11: Privacy/Terms, ADE як спільна кімната (хто де,
 Team/Local projects, worktree `<ім'я>/<задача>`, PR через GitHub App) — [[2026-11-02-module-build-ade-shared-room]].
