@@ -5,6 +5,7 @@ created: 2026-10-03
 updated: 2026-11-02
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-11-02-module-build-performance.md
   - raw/projects/penpot-ai/2026-11-02-module-build-audit-fixes.md
   - raw/projects/penpot-ai/2026-11-02-module-build-bug-audit.md
   - raw/notes/2026-10-18-module-build-chat-save-result.md
@@ -274,6 +275,12 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
 
 ## Зараз (2026-11-02)
 
+02.11, `eacfe7a`, та сама `fix/audit-access-and-data`: дерево/експорт без повторних сканувань, JS входу −82,9%, New file чекає даних.
+1075 unit, 4 browser, 6 built smoke та 2 цільові full-stack PASS. Останній огляд — [[2026-11-02-module-build-performance]].
+Далі: preview serialization, фото/GPU та глибокі дерева; file-level media provenance також відкрита. Не розгорнуто.
+
+Попередній зріз аудиту:
+
 02.11, `b7265dc`: локальні виправлення email identity, проєктів/кошика, Undo, дерева та Variables; медіа — частково.
 1072 unit, 86 access-PG, 5 persistence-PG, 2 full-stack, 6 built smoke PASS. Не розгорнуто.
 Наступний крок: file-level media provenance та узгоджене оновлення клієнтів; [[2026-11-02-module-build-bug-audit]].
@@ -466,6 +473,8 @@ Offline conflict policy й NFR — [[waiting]];
 ізольовані архітектурні тести за 2026-10-13 описано вище.
 
 ## Сторінки проєкту
+
+- [[2026-11-02-module-build-performance]] — виміряні оптимізації дерева, експорту й стартового JS; серверні та GPU обмеження
 
 - [[2026-11-02-module-build-bug-audit]] — аудит 2026-11-02: сім відтворених багів, докази, репродукції й порядок виправлення
 

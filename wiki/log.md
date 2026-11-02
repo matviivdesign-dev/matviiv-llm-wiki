@@ -4,6 +4,7 @@ title: "Log"
 created: 2026-07-26
 updated: 2026-11-02
 sources:
+  - raw/projects/penpot-ai/2026-11-02-module-build-performance.md
   - raw/projects/penpot-ai/2026-11-02-module-build-audit-fixes.md
   - raw/projects/penpot-ai/2026-11-02-module-build-bug-audit.md
   - raw/projects/pomalu/2026-10-22-tilted-geometry-rule.md
@@ -2380,3 +2381,9 @@ https://github.com/matviivdesign-dev/dream. Джерело — [raw](../raw/proj
 
 `b7265dc`: [[2026-11-02-module-build-bug-audit]] доповнено результатами, UI/access policy та відкритою межею медіа.
 Оновлено hub/log/me/index; waiting перечитано, нових питань до користувача немає. Нових міжпроєктних рішень чи тем цей fix не вводить.
+
+## [2026-11-02] ingest | module.build архітектура та продуктивність
+
+[[2026-11-02-module-build-performance]]: eacfe7a на тій самій гілці; raw before/after, JS-бюджет, 10k/8 diagnostic і тести.
+Оновлено project hub/log, me, index і old-checks-find-bugs; waiting перечитано, нових питань/рішень між проєктами немає.
+Production/SLO не підтверджено. qmd update зупинився на dirty ddd-wiki; matviiv-wiki переіндексовано окремо зі збереженням 16 контекстів.

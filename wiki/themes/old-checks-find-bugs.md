@@ -4,6 +4,7 @@ title: Перенос старих перевірок знаходить спр�
 created: 2026-10-15
 updated: 2026-11-02
 sources:
+  - raw/projects/penpot-ai/2026-11-02-module-build-performance.md
   - raw/projects/penpot-ai/2026-11-02-module-build-bug-audit.md
   - raw/projects/penpot-ai/2026-10-15-grid-picker-palettes.md
   - raw/projects/penpot-ai/2026-10-13-module-tests-animate-nodes-parity.md
@@ -48,3 +49,7 @@ e2e, менші за старі, і пункт 8 етапу 4 [[module-build-rew
 [[2026-11-02-module-build-bug-audit]]: 1061 unit і 4 browser tests пройшли, але нові probes знайшли сім багів.
 Це вже не перенос старих тестів: per-file access був покритий, а bulk move/trash і взаємодія cleanup з чужим Undo — ні.
 Повторюється межа висновку: зелені тести засвідчують перевірені сценарії, а не повноту поведінки.
+
+02.11, наступний прохід: [[2026-11-02-module-build-performance]] — старий full-stack сценарій створення файлу
+виявив ранній клік без результату під час завантаження проєктів. Контрольована затримка справжнього запиту
+перетворила випадкове падіння на відтворюваний тест; виправлено доступність кнопки, не збільшено timeout (`eacfe7a`).
