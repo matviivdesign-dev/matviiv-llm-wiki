@@ -2831,3 +2831,7 @@ Postgres) → `157ec61` — `raw/notes/2026-10-29-module-build-deleted-file-stor
 ## [2026-11-02] ingest | module.build: Figma-плагін одним вікном
 
 `raw/notes/2026-11-02-module-build-figma-plugin-window.md` → [[module-build-log]]. Хаб, `me.md` і [[waiting]] без змін.
+
+## [2026-11-02] ingest | module.build: великі фрейми з Figma частинами
+
+`raw/notes/2026-11-02-module-build-figma-big-frames.md` → [[module-build-log]]. Хаб, `me.md` і [[waiting]] без змін.
