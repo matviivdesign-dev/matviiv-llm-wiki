@@ -2,7 +2,7 @@
 type: hub
 title: "Чекає на Богдана"
 created: 2026-10-12
-updated: 2026-11-01
+updated: 2026-11-02
 sources:
   - raw/notes/2026-10-31-module-build-code-projects-github-vercel.md
   - raw/notes/2026-10-31-module-build-tooltip-clip-and-palette-removed.md
@@ -107,6 +107,7 @@ ingest: що вирішено — закреслюється з датою й л
 
 ## module.build — новий застосунок (`~/module.build-next`)
 
+- 2026-11-02 — **admin.module.build: A-запис і деплой.** Адмінка готова локально (`c6fa661`). Потрібно від тебе: A-запис `admin` → 2.31.101.221 у GoDaddy і команда на пуш + деплой (я додам `ADMIN_ORIGIN` і `AI_ADMINS` з твоєю адресою на сервері). Без відповіді лишились: адмін лише ти? чи бачить адмін вміст файлів (я — ні)? Джерело: `raw/notes/2026-11-02-module-build-global-admin.md`.
 - 2026-11-01 — **іконки й шрифти зі старого модуля — на продакшн?** Локально перенесено 18 відкритих наборів іконок і 23 накреслення шрифтів (Agrandir, Pragmatica Next VF). Пропоную: у твій воркспейс «module.build» на сайті, разовим скриптом на сервері (без твого пароля). Джерело: `raw/notes/2026-11-01-module-build-ref-library-icons-fonts.md`.
 - ~~2026-11-01 — **ADE: прибрати власний вхід «anthropic · subscription»?**~~ — вирішено 2026-11-01: підписка Claude лише через Claude Code, логіка ThinkRail лишається; вхід вимкнено, збережений не видалено (форк `e9014620`). [[2026-11-01-ade-claude-only-via-claude-code]]
 - 2026-11-01 — **два порушення правил Anthropic: прибрати?** Лого Claude у виборі моделі (лише з письмовим дозволом) і форк ADE, що прибирає API-ключ людини перед `claude`. Пропоную: назви текстом і не чіпати ключ. Джерело: `raw/notes/2026-11-01-module-build-connect-card-helper.md`.
