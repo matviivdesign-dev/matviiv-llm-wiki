@@ -2783,3 +2783,7 @@ Postgres) → `157ec61` — `raw/notes/2026-10-29-module-build-deleted-file-stor
 ## [2026-11-02] ingest | module.build: Hand, меню «+», плашки, Sources вкладками
 
 `raw/notes/2026-11-02-module-build-hand-plus-menu-sources.md` → [[module-build-log]]; у [[waiting]] доповнено «пуш і деплой?». Хаб і `me.md` без змін (стан проекту в хабі датовано 2026-11-01, деталі — в журналі).
+
+## [2026-11-02] ingest | module.build: після перезапуску — лоадер у чаті, 3D без повторного рендеру
+
+`raw/notes/2026-11-02-module-build-restart-ai-loader-3d-frame.md` → [[module-build-log]]; у [[waiting]] доповнено «пуш і деплой?». Хаб і `me.md` без змін.
