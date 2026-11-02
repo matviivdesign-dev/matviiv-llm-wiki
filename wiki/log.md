@@ -2395,3 +2395,7 @@ https://github.com/matviivdesign-dev/dream. Джерело — [raw](../raw/proj
 ## [2026-11-02] capture | module.build: ADE відкриває PR через GitHub агенції
 
 Етап 3 рішення [[2026-11-02-module-build-ade-shared-room]] ([raw](../raw/notes/2026-11-02-module-build-ade-pull-requests.md)). Оновлено [[module-build-log]], [[waiting]] (етапи 2–3 закреслено, додано дозвіл застосунку і branch protection), рішення («Стан»). me.md — без змін: хід проекту.
+
+## [2026-11-02] capture | module.build: GitHub App може відкривати PR
+
+Богдан дав застосунку «Pull requests: Read and write» — «зробив»; API `/apps/module-build` показує `pull_requests: write`. Оновлено [[waiting]].
