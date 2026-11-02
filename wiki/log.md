@@ -2791,3 +2791,7 @@ Postgres) → `157ec61` — `raw/notes/2026-10-29-module-build-deleted-file-stor
 ## [2026-11-02] ingest | module.build: плагін у застосунку, обкладинка 3D, меню, шрифти, Resend
 
 `raw/notes/2026-11-02-module-build-plugin-3d-card-menu-fonts.md` → [[module-build-log]]; у [[waiting]] — нове «Resend для листів», доповнено «пуш і деплой?». Хаб і `me.md` без змін.
+
+## [2026-11-02] ingest | module.build: швидкість шрифтів, іконок, референсів
+
+`raw/notes/2026-11-02-module-build-loading-speed-fonts-icons-refs.md` → [[module-build-log]]; у [[waiting]] — нове «кеш приватних картинок і шрифтів», доповнено «пуш і деплой?». Хаб і `me.md` без змін.
