@@ -4,6 +4,7 @@ title: "Чекає на Богдана"
 created: 2026-10-12
 updated: 2026-11-02
 sources:
+  - raw/notes/2026-11-02-module-build-legal-pages-and-mac-signing.md
   - raw/notes/2026-11-02-module-build-integrations-deploy.md
   - raw/notes/2026-11-02-module-build-workspace-integrations.md
   - raw/projects/matviiv-design/2026-10-29-site-audit-and-fixes.md
@@ -100,6 +101,9 @@ ingest: що вирішено — закреслюється з датою й л
 
 ## module.build — новий застосунок (`~/module.build-next`)
 
+- 2026-11-02 — **викотити Privacy/Terms і Mac-апку 1.2.4 (підписана, нотаризована, новий ADE)** — гілки
+  `feat/legal-pages`, `feat/desktop-signing`; Богдан: «паралельна сесія все зробить і тоді викочуємо».
+- 2026-11-02 — **створити скриньку `hello@module.build`** — вона вже вказана в Privacy і Terms.
 - 2026-11-02 — **Vercel Integration для інтеграцій простору** ([[2026-11-02-module-build-workspace-integrations]]):
   руками в Integration Console (Connectable account, redirect `https://module.build/api/integrations/vercel/callback`,
   scopes project/deployment/integration-configuration RW). ~~GitHub App~~ — зареєстровано 2026-11-02, ключі в 1Password.

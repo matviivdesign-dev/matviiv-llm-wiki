@@ -2379,3 +2379,7 @@ https://github.com/matviivdesign-dev/dream. Джерело — [raw](../raw/proj
 
 Ключі GitHub App — 1Password, `main` запушено й задеплоєно, міграція 0012 ([raw](../raw/notes/2026-11-02-module-build-integrations-deploy.md)). Оновлено [[module-build-log]],
 [[module-build]] («Зараз»), [[waiting]] (злиття закреслено, додано Vercel, живе підключення, реліз Mac-апки).
+
+## [2026-11-02] capture | module.build: Privacy/Terms і підпис Mac-апки
+
+Сторінки й підпис зроблено в гілках, не викочено ([raw](../raw/notes/2026-11-02-module-build-legal-pages-and-mac-signing.md)). Оновлено [[module-build-log]], [[waiting]].
