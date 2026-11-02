@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-11-02
 sources:
+  - raw/projects/penpot-ai/2026-11-02-module-build-audit-fixes.md
   - raw/projects/penpot-ai/2026-11-02-module-build-bug-audit.md
   - raw/notes/2026-10-18-module-build-chat-save-result.md
   - raw/notes/2026-10-18-module-build-chat-save-plan.md
@@ -209,6 +210,12 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-11-02] Локальні виправлення аудиту
+
+`b7265dc`, `fix/audit-access-and-data`: доступ, Undo/дерево/Variables; прямий media bypass закрито, file-level provenance ще немає.
+1072 unit, 86 access-PG, 5 persistence-PG, 2 full-stack, 6 built smoke PASS; browser timeout пройшов окремо.
+Окрема робоча копія, без push/deploy; [[2026-11-02-module-build-bug-audit]].
 
 ## [2026-11-02] Аудит доступу та втрати даних
 

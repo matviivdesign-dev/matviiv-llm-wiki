@@ -4,6 +4,7 @@ title: "Me"
 created: 2026-07-26
 updated: 2026-11-02
 sources:
+  - raw/projects/penpot-ai/2026-11-02-module-build-audit-fixes.md
   - raw/projects/penpot-ai/2026-11-02-module-build-bug-audit.md
   - raw/projects/vakhta/2026-10-29-wahta-life-scenario.md
   - raw/projects/vakhta/2026-10-29-wahta-life-build-session.md
@@ -133,8 +134,8 @@ tags: []
 
 ## Зараз (2026-11-02)
 
-02.11: [[module-build]] — аудит `7459fdf`: сім відтворених багів доступу/втрати даних, без правок продукту.
-Перші пріоритети — email identity і private-project move; [[2026-11-02-module-build-bug-audit]].
+02.11: [[module-build]] — локальні виправлення аудиту `b7265dc`, 1072 unit та PG/browser перевірки.
+Не розгорнуто; file-level media provenance ще відкрита. [[2026-11-02-module-build-bug-audit]].
 
 2026-10-29: [[vakhta]] — новий персональний проект для Awwwards: 3D-історія доглядача Воронцовського маяка Циховича,
 гравюра на папері (three.js WebGPU). За день: розбір nocturnaldream.com і daoism.systems → техніка `scene-flow` →

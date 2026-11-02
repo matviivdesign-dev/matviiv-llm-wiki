@@ -5,6 +5,7 @@ created: 2026-10-03
 updated: 2026-11-02
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-11-02-module-build-audit-fixes.md
   - raw/projects/penpot-ai/2026-11-02-module-build-bug-audit.md
   - raw/notes/2026-10-18-module-build-chat-save-result.md
   - raw/notes/2026-10-18-module-build-request-budgets-result.md
@@ -273,9 +274,9 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
 
 ## Зараз (2026-11-02)
 
-02.11, `7459fdf`: аудит нового застосунку відтворив сім проблем доступу й втрати даних.
-1061 unit + 4 browser PASS; окремі HTTP/PG і model probes підтвердили дефекти.
-Код не змінено. Останній огляд і пріоритети — [[2026-11-02-module-build-bug-audit]].
+02.11, `b7265dc`: локальні виправлення email identity, проєктів/кошика, Undo, дерева та Variables; медіа — частково.
+1072 unit, 86 access-PG, 5 persistence-PG, 2 full-stack, 6 built smoke PASS. Не розгорнуто.
+Наступний крок: file-level media provenance та узгоджене оновлення клієнтів; [[2026-11-02-module-build-bug-audit]].
 
 Попередні датовані snapshots:
 

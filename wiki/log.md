@@ -4,6 +4,7 @@ title: "Log"
 created: 2026-07-26
 updated: 2026-11-02
 sources:
+  - raw/projects/penpot-ai/2026-11-02-module-build-audit-fixes.md
   - raw/projects/penpot-ai/2026-11-02-module-build-bug-audit.md
   - raw/projects/pomalu/2026-10-22-tilted-geometry-rule.md
   - raw/projects/pomalu/2026-10-22-mixed-composition-rule.md
@@ -2374,3 +2375,8 @@ https://github.com/matviivdesign-dev/dream. Джерело — [raw](../raw/proj
 
 [[2026-11-02-module-build-bug-audit]]: сім відтворених багів на `7459fdf`, immutable evidence і повторно перевірені probes.
 Оновлено module-build hub/log, index і me. Waiting перечитано: нових питань чи рішень користувача немає; виправлення ще не починали.
+
+## [2026-11-02] ingest | module.build локальні виправлення аудиту
+
+`b7265dc`: [[2026-11-02-module-build-bug-audit]] доповнено результатами, UI/access policy та відкритою межею медіа.
+Оновлено hub/log/me/index; waiting перечитано, нових питань до користувача немає. Нових міжпроєктних рішень чи тем цей fix не вводить.
