@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-11-02
 sources:
+  - raw/projects/penpot-ai/2026-11-02-module-build-production-deploy.md
   - raw/projects/penpot-ai/2026-11-02-module-build-deploy-rehearsal.md
   - raw/projects/penpot-ai/2026-11-02-module-build-single-server-resources.md
   - raw/projects/penpot-ai/2026-11-02-module-build-measured-optimization.md
@@ -2211,3 +2212,8 @@ Claude Design на однакових задачах, вирішити щодо 
 [[2026-11-02-module-build-deploy-rehearsal]]: `033f993`, merge main, push тієї самої гілки та серверна staging-збірка.
 Backup/restore/migration PASS: 43 таблиці незмінні,42 thumbnail grants; legacy14 без незалежних доказів.
 Production не змінено; «Звідки мені знати?» не є підтвердженням прав.
+
+## 2026-11-02 — main і production оновлені
+
+[[2026-11-02-module-build-production-deploy]]: після повторного наказу main/production `bd8ecc5`, runtime033f993;22 migrations/0 pending,ready OK.
+Public login/reload/WASM/font/denials PASS;227 assets byte-identical backup.14 unverified pairs не adopted і недоступні.

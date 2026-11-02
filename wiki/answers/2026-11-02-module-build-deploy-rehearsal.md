@@ -4,6 +4,7 @@ title: "module.build: push, серверна збірка та блокер пе
 created: 2026-11-02
 updated: 2026-11-02
 sources:
+  - raw/projects/penpot-ai/2026-11-02-module-build-production-deploy.md
   - raw/projects/penpot-ai/2026-11-02-module-build-deploy-rehearsal.md
 tags: [module-build, deployment, migration]
 ---
@@ -38,3 +39,8 @@ Lint/typecheck/architecture PASS; 1129 основних, 95 access-PG (8 opt-in 
 окремо розглянута сумісна політика міграції. Не називати push/staging завершеним деплоєм.
 
 [Технічний звіт](/Users/bogdanmatviiv/module.build-next-audit-fixes/docs/architecture/audit-remediation.md).
+
+## Подальший результат того самого дня
+
+Після повторного наказу деплою й пояснення legacy-обмеження: [[2026-11-02-module-build-production-deploy]].
+Main/production `bd8ecc5`, live migration22/0, ready OK;14 legacy pairs залишилися без grants, байти збережені.

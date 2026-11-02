@@ -4,6 +4,7 @@ title: "Me"
 created: 2026-07-26
 updated: 2026-11-02
 sources:
+  - raw/projects/penpot-ai/2026-11-02-module-build-production-deploy.md
   - raw/projects/penpot-ai/2026-11-02-module-build-deploy-rehearsal.md
   - raw/projects/penpot-ai/2026-11-02-module-build-single-server-resources.md
   - raw/projects/penpot-ai/2026-11-02-module-build-measured-optimization.md
@@ -142,10 +143,10 @@ tags: []
 
 ## Зараз (2026-11-02)
 
-02.11: [[2026-11-02-module-build-deploy-rehearsal]] — `033f993` запушено на тій самій гілці, новий main збережено.
-Серверна staging-збірка та міграція на перевіреній копії PASS; production живий на попередній версії.
-Деплой дозволений, але 14 старих медіа-прив’язок не мають незалежного підтвердження; прохання до Богдана
-впізнати технічні записи не розв’язує дефіцит даних. Один сервер, multi-server поза scope.
+02.11: [[2026-11-02-module-build-production-deploy]] — `bd8ecc5` у main, робочій гілці та production.
+Міграція22/0, ready і public smoke PASS;227 старих медіафайлів цілі.14 непідтверджених media pairs
+поки не мають файлового доступу. Богдан повторно наказав деплой після пояснення; це не атестація прав.
+Один сервер, multi-server поза scope; попередній код/backup для rollback збережені.
 
 2026-10-29: [[vakhta]] — новий персональний проект для Awwwards: 3D-історія доглядача Воронцовського маяка Циховича,
 гравюра на папері (three.js WebGPU). За день: розбір nocturnaldream.com і daoism.systems → техніка `scene-flow` →

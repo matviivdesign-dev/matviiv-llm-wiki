@@ -5,6 +5,7 @@ created: 2026-10-03
 updated: 2026-11-02
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-11-02-module-build-production-deploy.md
   - raw/projects/penpot-ai/2026-11-02-module-build-deploy-rehearsal.md
   - raw/projects/penpot-ai/2026-11-02-module-build-single-server-resources.md
   - raw/projects/penpot-ai/2026-11-02-module-build-measured-optimization.md
@@ -282,11 +283,12 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
 
 ## Зараз (2026-11-02)
 
-02.11, **`033f993`** — останній огляд: [[2026-11-02-module-build-deploy-rehearsal]].
-Та сама `fix/audit-access-and-data`, merge нового main і push виконані; серверна staging-збірка успішна.
-1129 tests,95 access-PG,5 persistence-PG,6 browser,8 production smoke,3 full-stack PASS.
-SSH отримано; backup відновлено й міграцію перевірено на копії: 43 таблиці незмінні,42 thumbnail grants.
-Production `027988e` працює; cutover блокує відсутня provenance 14 legacy pairs, не відсутність дозволу на деплой.
+02.11, **`bd8ecc5`** — останній огляд: [[2026-11-02-module-build-production-deploy]].
+`main`, та сама `fix/audit-access-and-data` і production збігаються. Runtime зі збірки `033f993`;
+фінальний коміт лише документує delivery. Live migration22/0, ready OK, public browser/assets/access smoke PASS.
+Backup перевірено; усі227 медіафайлів збережені byte-for-byte.14 старих медіа-прив’язок не підтверджені:
+8 current і6 history-only поки недоступні через файловий доступ. Деплой дозволено повторно після пояснення.
+1129 tests,95 access-PG,5 persistence-PG,6 browser,8 production smoke,3 full-stack PASS до деплою.
 Один сервер, без production SLO; [[2026-11-02-module-build-single-server-resources]], [[module-build-log]].
 
 Попередні датовані snapshots:

@@ -192,3 +192,5 @@ _Порожньо._
 _Порожньо._
 
 - [[2026-11-02-module-build-deploy-rehearsal]] — push і серверна збірка; міграція на копії PASS, live cutover блокує legacy media provenance
+
+- [[2026-11-02-module-build-production-deploy]] — main і production bd8ecc5; міграція й smoke PASS, 14 legacy-прив’язок поки недоступні

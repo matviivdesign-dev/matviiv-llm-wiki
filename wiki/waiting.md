@@ -4,6 +4,7 @@ title: "Чекає на Богдана"
 created: 2026-10-12
 updated: 2026-11-02
 sources:
+  - raw/projects/penpot-ai/2026-11-02-module-build-production-deploy.md
   - raw/projects/penpot-ai/2026-11-02-module-build-deploy-rehearsal.md
   - raw/projects/penpot-ai/2026-11-02-module-build-single-server-resources.md
   - raw/projects/matviiv-design/2026-10-29-site-audit-and-fixes.md
@@ -281,9 +282,10 @@ ingest: що вирішено — закреслюється з датою й л
   Уточнення2026-11-02: Богдан має один сервер; multi-server поза поточним scope. [[2026-11-02-module-build-single-server-resources]]
   додає8 owned-PG profiles до100 сесій, але не1000 користувачів/SLO.
   Уточнення пізніше 02.11: [[2026-11-02-module-build-deploy-rehearsal]] — SSH отримано, commit/push/staging готові.
-  Деплой уже дозволений. Відкритий технічний блокер: 14 legacy media pairs без незалежної provenance;
-  відповідь «Звідки мені знати?» не є атестацією. Не чекати впізнавання UUID; потрібні джерела або
-  розгляд сумісної політики міграції. Production не перемикали.
+  Після «Ти в майн все пуш і заливай» деплой виконано: [[2026-11-02-module-build-production-deploy]], main/production `bd8ecc5`.
+  Відкрита робота — відновлення доступу до14 legacy media pairs без незалежної provenance (8 current,6 history-only).
+  Відповідь «Звідки мені знати?» і дозвіл на деплой не є атестацією. Не чекати впізнавання UUID;
+  потрібні джерела або розгляд сумісної політики міграції. Байти227 assets підтверджено збережені.
 
 - 2026-10-15 — Codex на паузі («кодекс поки не буде працювати», `raw/notes/2026-10-15-codex-paused.md`): що робити з його
   незакоміченою роботою в спільному дереві (lint, браузерний CI, еталони, renderer; 44 змінені + 16 нових файлів і його

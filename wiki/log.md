@@ -2432,3 +2432,9 @@ qmd update блокує dirty ddd-wiki; matviiv-wiki переіндексову�
 [[2026-11-02-module-build-deploy-rehearsal]]: `033f993` push, merge main, staging build і перевірена backup/migration rehearsal.
 Live cutover не виконано: 14 legacy pairs без незалежних доказів; user не атестував їх. Оновлено hub/log/me/theme/index/waiting.
 Міжпроєктного рішення немає; qmd оновлюється зі збереженням 16 contexts.
+
+## [2026-11-02] ingest | module.build main push і production deploy
+
+[[2026-11-02-module-build-production-deploy]]: повторний наказ виконано, main/production bd8ecc5; live22/0,ready/public smoke PASS.
+227 assets цілі,14 unverified pairs не adopted. Оновлено hub/log/me/theme/index/waiting; права не атестовано.
+Міжпроєктного рішення немає; qmd оновлюється зі збереженням16 contexts.

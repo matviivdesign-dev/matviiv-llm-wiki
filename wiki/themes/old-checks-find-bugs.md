@@ -4,6 +4,7 @@ title: Перенос старих перевірок знаходить спр�
 created: 2026-10-15
 updated: 2026-11-02
 sources:
+  - raw/projects/penpot-ai/2026-11-02-module-build-production-deploy.md
   - raw/projects/penpot-ai/2026-11-02-module-build-deploy-rehearsal.md
   - raw/projects/penpot-ai/2026-11-02-module-build-single-server-resources.md
   - raw/projects/penpot-ai/2026-11-02-module-build-measured-optimization.md
@@ -84,3 +85,6 @@ e2e, менші за старі, і пункт 8 етапу 4 [[module-build-rew
 02.11, [[2026-11-02-module-build-deploy-rehearsal]]: після merge новіших змін старий browser-тест виявив
 перенесення History з вкладки в меню; збережено всі recovery assertions. Окремо rehearsal backup/migration
 виявив дефіцит історичних provenance-даних: зелена збірка не робить live-міграцію сумісною.
+
+Пізніше 02.11, [[2026-11-02-module-build-production-deploy]]: дозволений cutover виконано з явним відомим обмеженням.
+Backup integrity, delivery і legacy availability — різні результати:227 файлів цілі,14 прив’язок недоступні.
