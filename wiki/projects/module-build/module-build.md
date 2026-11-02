@@ -2,9 +2,10 @@
 type: project
 title: "module.build"
 created: 2026-10-03
-updated: 2026-10-18
+updated: 2026-11-02
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-11-02-module-build-bug-audit.md
   - raw/notes/2026-10-18-module-build-chat-save-result.md
   - raw/notes/2026-10-18-module-build-request-budgets-result.md
   - raw/notes/2026-10-18-module-build-image-limits-result.md
@@ -270,7 +271,13 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
   [[module-build-setup]]). Рішення про сервер не прийнято — TBD. 2026-10-09 Богдан: «Можеш все фіксанути. І
   підготувати продукт до проду і спільного використання» — де й як саме сервер, ще TBD.
 
-## Зараз (2026-10-18)
+## Зараз (2026-11-02)
+
+02.11, `7459fdf`: аудит нового застосунку відтворив сім проблем доступу й втрати даних.
+1061 unit + 4 browser PASS; окремі HTTP/PG і model probes підтвердили дефекти.
+Код не змінено. Останній огляд і пріоритети — [[2026-11-02-module-build-bug-audit]].
+
+Попередні датовані snapshots:
 
 18.10, `42919ac`: видимі помилки збереження чату, Retry, JSON copy і послідовні PATCH.
 878 тестів + 5 owned-PG + clean build/5 production/3 browser/2 visual PASS.
@@ -458,6 +465,8 @@ Offline conflict policy й NFR — [[waiting]];
 ізольовані архітектурні тести за 2026-10-13 описано вище.
 
 ## Сторінки проєкту
+
+- [[2026-11-02-module-build-bug-audit]] — аудит 2026-11-02: сім відтворених багів, докази, репродукції й порядок виправлення
 
 - [[module-build-remaining-scope]] — що лишилось до 1 в 1 (2026-10-17): 226 пунктів по пакетах 26–29, план імпорту 28a–28h
 - [[module-build-handoff]] — як іншій сесії продовжити перенос: де що, чужі зміни в дереві, тести, коміт без чужого, запис у wiki

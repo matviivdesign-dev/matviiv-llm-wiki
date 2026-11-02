@@ -2,8 +2,9 @@
 type: journal
 title: "module.build — журнал"
 created: 2026-10-03
-updated: 2026-10-18
+updated: 2026-11-02
 sources:
+  - raw/projects/penpot-ai/2026-11-02-module-build-bug-audit.md
   - raw/notes/2026-10-18-module-build-chat-save-result.md
   - raw/notes/2026-10-18-module-build-chat-save-plan.md
   - raw/notes/2026-10-18-module-build-request-budgets-result.md
@@ -208,6 +209,12 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-11-02] Аудит доступу та втрати даних
+
+`7459fdf`: сім відтворених знахідок; 4 HTTP/owned-PG probes, two-client Yjs і cycle-code.
+1061 unit + 4 browser, typecheck/architecture PASS; lint має 4 помилки у сторонніх untracked probes.
+Код не змінено, production не тестовано. [[2026-11-02-module-build-bug-audit]].
 
 ## [2026-10-18] Видиме збереження чату та повторна спроба
 

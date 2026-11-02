@@ -2,8 +2,9 @@
 type: theme
 title: Перенос старих перевірок знаходить справжні баги нового застосунку
 created: 2026-10-15
-updated: 2026-10-15
+updated: 2026-11-02
 sources:
+  - raw/projects/penpot-ai/2026-11-02-module-build-bug-audit.md
   - raw/projects/penpot-ai/2026-10-15-grid-picker-palettes.md
   - raw/projects/penpot-ai/2026-10-13-module-tests-animate-nodes-parity.md
   - raw/projects/penpot-ai/2026-10-15-sitemap-notes-spaces-server-fix.md
@@ -41,3 +42,9 @@ e2e, менші за старі, і пункт 8 етапу 4 [[module-build-rew
 
 Кількість e2e на модуль не каже, наскільки модуль готовий: старі перевірки ходять в інші місця. Відкрите питання —
 чи проходити так само решту (Nodes: мінімапа, правки агентом) до того, як братись за етап 6 ([[waiting]]).
+
+## Доповнення 2026-11-02
+
+[[2026-11-02-module-build-bug-audit]]: 1061 unit і 4 browser tests пройшли, але нові probes знайшли сім багів.
+Це вже не перенос старих тестів: per-file access був покритий, а bulk move/trash і взаємодія cleanup з чужим Undo — ні.
+Повторюється межа висновку: зелені тести засвідчують перевірені сценарії, а не повноту поведінки.

@@ -2,8 +2,9 @@
 type: hub
 title: "Log"
 created: 2026-07-26
-updated: 2026-10-29
+updated: 2026-11-02
 sources:
+  - raw/projects/penpot-ai/2026-11-02-module-build-bug-audit.md
   - raw/projects/pomalu/2026-10-22-tilted-geometry-rule.md
   - raw/projects/pomalu/2026-10-22-mixed-composition-rule.md
   - raw/projects/pomalu/2026-10-22-dynamic-composition-rule.md
@@ -2368,3 +2369,8 @@ https://github.com/matviivdesign-dev/dream. Джерело — [raw](../raw/proj
 
 На «ось тут артефакти появляються»: A/B тіні → шум → AO; винен GTAO вдалині, тепер гасне за глибиною. Джерело —
 [raw](../raw/projects/paper-dream/2026-10-30-dream-realistic-artifacts.md). [[paper-dream]]: «Зараз».
+
+## [2026-11-02] query | module.build аудит доступу та втрати даних
+
+[[2026-11-02-module-build-bug-audit]]: сім відтворених багів на `7459fdf`, immutable evidence і повторно перевірені probes.
+Оновлено module-build hub/log, index і me. Waiting перечитано: нових питань чи рішень користувача немає; виправлення ще не починали.
