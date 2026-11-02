@@ -2403,3 +2403,7 @@ https://github.com/matviivdesign-dev/dream. Джерело — [raw](../raw/proj
 ## [2026-11-02] capture | module.build: викочено 1.2.4 і спільну кімнату ADE
 
 Push `523c236..d9817af`, деплой сервера, Mac-апка 1.2.4 на сервері ([raw](../raw/notes/2026-11-02-module-build-rollout-1-2-4.md)). Оновлено [[module-build]] («Зараз»), [[module-build-log]], [[waiting]] (викочування закреслено, додано адмінку), рішення [[2026-11-02-module-build-ade-shared-room]]. me.md — без змін: хід проекту.
+
+## [2026-11-02] capture | module.build: Vercel Integration створено
+
+Slug `module-build`, Unlisted, ключі на сервері ([raw](../raw/notes/2026-11-02-module-build-vercel-integration.md)). Оновлено [[module-build]] («Зараз»), [[module-build-log]], [[waiting]] (пункт Vercel закреслено). me.md — без змін: хід проекту.

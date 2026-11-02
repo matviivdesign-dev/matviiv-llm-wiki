@@ -276,7 +276,8 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
 
 02.11: на проді `d9817af` і Mac-апка 1.2.4 (підписана, нотаризована): Privacy/Terms, ADE як спільна кімната (хто де,
 Team/Local projects, worktree `<ім'я>/<задача>`, PR через GitHub App) — [[2026-11-02-module-build-ade-shared-room]].
-GitHub і Vercel простору — з `523c236`. Чекає: живе підключення GitHub, Vercel Integration, адмінка — [[waiting]].
+GitHub і Vercel простору — з `523c236`; Vercel Integration створено й увімкнено на проді (~05:10, slug `module-build`).
+Чекає: живе підключення GitHub і Vercel у налаштуваннях простору, адмінка — [[waiting]].
 
 
 18.10, `42919ac`: видимі помилки збереження чату, Retry, JSON copy і послідовні PATCH.

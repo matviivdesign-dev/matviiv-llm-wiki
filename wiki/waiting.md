@@ -111,10 +111,9 @@ ingest: що вирішено — закреслюється з датою й л
   ~~Дозвіл GitHub App «Pull requests: Read and write»~~ — дано 2026-11-02 (API застосунку: `pull_requests: write`).
   ~~Етапи 2–3~~ — зроблено й викочено 2026-11-02 (форк `c653f289` у Mac-апці 1.2.4).
 - 2026-11-02 — **створити скриньку `hello@module.build`** — вона вже вказана в Privacy і Terms.
-- 2026-11-02 — **Vercel Integration для інтеграцій простору** ([[2026-11-02-module-build-workspace-integrations]]):
-  руками в Integration Console (Connectable account, redirect `https://module.build/api/integrations/vercel/callback`,
-  scopes project/deployment/integration-configuration RW). ~~GitHub App~~ — зареєстровано 2026-11-02, ключі в 1Password.
-  EULA і Privacy для форми вже живі (2026-11-02): https://module.build/terms, https://module.build/privacy.
+- ~~2026-11-02 — **Vercel Integration для інтеграцій простору**~~ — створено 2026-11-02 (slug `module-build`, Unlisted),
+  ключі в 1Password і на сервері ([[module-build-log]]). Лишилось: натиснути «Підключити Vercel» у налаштуваннях простору.
+  ~~GitHub App~~ — зареєстровано 2026-11-02, ключі в 1Password.
 - 2026-11-02 — **підключити GitHub у налаштуваннях простору** (Налаштування → Інтеграції) і перевірити Start code —
   перша жива перевірка. ~~Реліз Mac-апки з новим ADE~~ — 1.2.4, 2026-11-02.
 - ~~2026-11-02 — **дозвіл злити `feat/workspace-integrations` у `main` і задеплоїти**~~ — зроблено 2026-11-02 (`523c236`, [[module-build-log]]): на `main` інша сесія має
