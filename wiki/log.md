@@ -2799,3 +2799,7 @@ Postgres) → `157ec61` — `raw/notes/2026-10-29-module-build-deleted-file-stor
 ## [2026-11-02] ingest | module.build: кеш приватних картинок і шрифтів
 
 `raw/notes/2026-11-02-module-build-private-media-cache.md` → [[module-build-log]]; у [[waiting]] закреслено «кеш приватних картинок і шрифтів», доповнено «пуш і деплой?». Хаб і `me.md` без змін.
+
+## [2026-11-02] ingest | module.build: пошта через Resend на проді
+
+`raw/notes/2026-11-02-module-build-resend-live.md` → [[module-build-log]]; у [[waiting]] закреслено «Resend для листів» і «пошта на проді не налаштована». Хаб і `me.md` без змін.
