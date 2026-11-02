@@ -4,6 +4,7 @@ title: "module.build: виправлення підтверджених знах
 created: 2026-11-02
 updated: 2026-11-02
 sources:
+  - raw/projects/penpot-ai/2026-11-02-module-build-measured-optimization.md
   - raw/projects/penpot-ai/2026-11-02-module-build-complete-audit-fixes.md
 tags: [module-build, audit, architecture]
 ---
@@ -12,6 +13,9 @@ tags: [module-build, audit, architecture]
 Питання Богдана: «можеш все абсолютно що найшов випрвити». Результат для [[module-build]] за
 [raw-доказами](../../raw/projects/penpot-ai/2026-11-02-module-build-complete-audit-fixes.md); вихідні огляди — [[2026-11-02-module-build-architecture-research]],
 [[2026-11-02-module-build-lifecycle-research]] і [[2026-11-02-module-build-server-media-research]].
+
+Оновлення 2026-11-02: [[2026-11-02-module-build-measured-optimization]] реалізує частину наступних performance-напрямів (`a17d75b`);
+нижче — попередній зріз `5a10a12`. LOD, GPU eviction та multi-server залишаються відкритими.
 
 ## Що виправлено
 

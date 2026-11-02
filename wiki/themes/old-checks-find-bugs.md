@@ -4,6 +4,7 @@ title: Перенос старих перевірок знаходить спр�
 created: 2026-10-15
 updated: 2026-11-02
 sources:
+  - raw/projects/penpot-ai/2026-11-02-module-build-measured-optimization.md
   - raw/projects/penpot-ai/2026-11-02-module-build-complete-audit-fixes.md
   - raw/projects/penpot-ai/2026-11-02-module-build-server-media-research.md
   - raw/projects/penpot-ai/2026-11-02-module-build-lifecycle-research.md
@@ -70,3 +71,6 @@ e2e, менші за старі, і пункт 8 етапу 4 [[module-build-rew
 
 02.11, [[2026-11-02-module-build-complete-audit-fixes]]: виправлення доступу перевірено разом із дозволеним copy/library/export,
 а не лише забороною витоку. Старий 413 з уже готовим final snapshot виявив ще один порядок втрати даних.
+
+02.11, [[2026-11-02-module-build-measured-optimization]]: оптимізація черги виявила reuse старої receipt між файлами/документами;
+окремий catch-and-retry тест спіймав регресію самого coalescing. Менше jobs не може замінити доказ правильного запису.

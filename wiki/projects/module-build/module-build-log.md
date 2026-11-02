@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-11-02
 sources:
+  - raw/projects/penpot-ai/2026-11-02-module-build-measured-optimization.md
   - raw/projects/penpot-ai/2026-11-02-module-build-complete-audit-fixes.md
   - raw/projects/penpot-ai/2026-11-02-module-build-server-media-research.md
   - raw/projects/penpot-ai/2026-11-02-module-build-lifecycle-research.md
@@ -215,6 +216,12 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-11-02] Виміряні оптимізації та capacity probes
+
+`a17d75b`, та сама гілка: decode 6→1, visible priority, scoped versions, 1000→1 pending saves і queue counters.
+1102 tests, 92 access-PG, 5 persistence-PG, 8 production, 5 browser, 3 full-stack та 8 capacity profiles PASS.
+[[2026-11-02-module-build-measured-optimization]]; без push/deploy. LOD/eviction/quotas/multi-server ще не реалізовано.
 
 ## [2026-11-02] Виправлення всіх підтверджених знахідок
 

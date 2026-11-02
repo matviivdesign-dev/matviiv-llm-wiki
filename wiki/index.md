@@ -19,6 +19,7 @@ tags: []
 
 ## Answers
 
+- [[2026-11-02-module-build-measured-optimization]] — decode/React/save оптимізації, 100-session owned-PG probes та обмеження
 - [[2026-11-02-module-build-complete-audit-fixes]] — виправлення дефектів аудиту, 1091 tests + 92 access-PG; міграція та межі
 - [[2026-11-02-module-build-server-media-research]] — private-media gap, board-only 404, public-view race та font 304; owned-PG докази
 

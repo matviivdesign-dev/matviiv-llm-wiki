@@ -2414,3 +2414,9 @@ qmd update зупинився на dirty ddd-wiki; matviiv-wiki переінде
 [[2026-11-02-module-build-complete-audit-fixes]]: raw/commit `5a10a12`, regression evidence та reviewed adoption без live grants.
 Оновлено hub/log/me/index/theme й історичні огляди; waiting перечитано, нових питань/міжпроєктних рішень немає.
 qmd update зупинився на dirty ddd-wiki; matviiv-wiki переіндексовується окремо зі збереженням 16 контекстів.
+
+## [2026-11-02] ingest | module.build виміряні оптимізації
+
+[[2026-11-02-module-build-measured-optimization]]: raw benchmark records і commit `a17d75b`; 1102 tests та 8 capacity profiles PASS.
+Оновлено hub/log/me/index/theme і попередній огляд; waiting перечитано, нових питань або міжпроєктних рішень немає.
+qmd update блокує dirty ddd-wiki; matviiv-wiki переіндексовується окремо зі збереженням 16 контекстів.
