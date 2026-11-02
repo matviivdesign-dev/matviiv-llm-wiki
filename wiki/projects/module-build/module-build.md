@@ -5,6 +5,7 @@ created: 2026-10-03
 updated: 2026-11-02
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-11-02-module-build-server-media-research.md
   - raw/projects/penpot-ai/2026-11-02-module-build-lifecycle-research.md
   - raw/projects/penpot-ai/2026-11-02-module-build-architecture-research.md
   - raw/projects/penpot-ai/2026-11-02-module-build-performance.md
@@ -277,7 +278,10 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
 
 ## Зараз (2026-11-02)
 
-02.11, `e94f46e` — останній огляд: [[2026-11-02-module-build-lifecycle-research]]. Workspace race відтворено в built UI;
+02.11, `26c63f0` — останній огляд: [[2026-11-02-module-build-server-media-research]]. 4 owned-PG probes: file-level media provenance,
+board resource decoder, public-view revocation і font 304. Далі — trusted file–asset зв’язки та typed resource reader; усе відкрите.
+
+02.11, `e94f46e` — попередній огляд: [[2026-11-02-module-build-lifecycle-research]]. Workspace race відтворено в built UI;
 queue/font probes знайшли втрату фінального save та late relayout. Відкрито; пріоритет — workspace identity і final-save barrier.
 
 02.11, `952ce67` — дослідження на runtime `eacfe7a`: відтворено дублікати медіа, зайву серіалізацію,

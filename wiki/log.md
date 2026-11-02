@@ -4,6 +4,7 @@ title: "Log"
 created: 2026-07-26
 updated: 2026-11-02
 sources:
+  - raw/projects/penpot-ai/2026-11-02-module-build-server-media-research.md
   - raw/projects/penpot-ai/2026-11-02-module-build-lifecycle-research.md
   - raw/projects/penpot-ai/2026-11-02-module-build-architecture-research.md
   - raw/projects/penpot-ai/2026-11-02-module-build-performance.md
@@ -2401,3 +2402,9 @@ qmd update заблокований dirty ddd-wiki; для matviiv-wiki вико
 [[2026-11-02-module-build-lifecycle-research]]: raw probes, чотири відкриті findings і план; product `e94f46e`, runtime незмінний.
 Оновлено хаб/log/me/index/theme; нових питань і міжпроєктних рішень немає, waiting без змін.
 qmd update заблокований dirty ddd-wiki; matviiv-wiki індексується окремо зі збереженням contexts.
+
+## [2026-11-02] ingest | module.build server media research
+
+[[2026-11-02-module-build-server-media-research]]: raw probes, 4 owned-PG findings, план `26c63f0`; runtime незмінний.
+Оновлено hub/log/me/index/theme; waiting без нових питань, міжпроєктного рішення немає.
+qmd update зупинився на dirty ddd-wiki; matviiv-wiki переіндексовується окремо зі збереженням 16 contexts.

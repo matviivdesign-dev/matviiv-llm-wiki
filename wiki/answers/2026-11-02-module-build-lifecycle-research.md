@@ -4,6 +4,7 @@ title: "module.build — асинхронні результати після з
 created: 2026-11-02
 updated: 2026-11-02
 sources:
+  - raw/projects/penpot-ai/2026-11-02-module-build-server-media-research.md
   - raw/projects/penpot-ai/2026-11-02-module-build-lifecycle-research.md
 tags: [module-build, architecture, lifecycle, research]
 ---
@@ -44,3 +45,5 @@ tags: [module-build, architecture, lifecycle, research]
 Тимчасові probes збережено в raw та вилучено з checkout; постійні тести не змінено.
 Heap/FPS/GPU/production capacity не виміряно. PostgreSQL suites цього проходу не запускались.
 Документацію закомічено локально; push і deployment не виконано.
+
+Продовження 02.11: [[2026-11-02-module-build-server-media-research]] — серверні межі медіа й відкликання перевірено на owned PostgreSQL.

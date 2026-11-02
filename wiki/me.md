@@ -4,6 +4,7 @@ title: "Me"
 created: 2026-07-26
 updated: 2026-11-02
 sources:
+  - raw/projects/penpot-ai/2026-11-02-module-build-server-media-research.md
   - raw/projects/penpot-ai/2026-11-02-module-build-lifecycle-research.md
   - raw/projects/penpot-ai/2026-11-02-module-build-architecture-research.md
   - raw/projects/penpot-ai/2026-11-02-module-build-performance.md
@@ -136,6 +137,9 @@ tags: []
 питання до wiki — [[questions]]; збережені відповіді — `answers/`.
 
 ## Зараз (2026-11-02)
+
+02.11: [[2026-11-02-module-build-server-media-research]] — owned-PG підтвердив private-media gap і board-only 404;
+public-view race та повні font reads на 304. Документація `26c63f0`, runtime без нових фіксів.
 
 02.11: [[2026-11-02-module-build-lifecycle-research]] — workspace race відтворено в UI, final-save race і шрифтові lifecycle gaps — у probes.
 Документація `e94f46e` на тій самій гілці; нових runtime-фіксів немає.

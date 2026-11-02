@@ -4,6 +4,7 @@ title: Перенос старих перевірок знаходить спр�
 created: 2026-10-15
 updated: 2026-11-02
 sources:
+  - raw/projects/penpot-ai/2026-11-02-module-build-server-media-research.md
   - raw/projects/penpot-ai/2026-11-02-module-build-lifecycle-research.md
   - raw/projects/penpot-ai/2026-11-02-module-build-architecture-research.md
   - raw/projects/penpot-ai/2026-11-02-module-build-performance.md
@@ -62,3 +63,6 @@ e2e, менші за старі, і пункт 8 етапу 4 [[module-build-rew
 
 02.11, [[2026-11-02-module-build-lifecycle-research]]: тест фінального save з idle-черги не покривав ACK старого in-flight запису.
 Перестановка двох completion змінює результат; guard початкового loading не захищає від старої відповіді іншого workspace.
+
+02.11, [[2026-11-02-module-build-server-media-research]]: пряма заборона private asset не покриває підставний reference у доступному файлі;
+тест JSON не покриває Yjs decode, а порожня 304-відповідь не доводить відсутність читання байтів на сервері.

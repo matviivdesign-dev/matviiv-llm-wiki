@@ -19,6 +19,8 @@ tags: []
 
 ## Answers
 
+- [[2026-11-02-module-build-server-media-research]] — private-media gap, board-only 404, public-view race та font 304; owned-PG докази
+
 - [[2026-11-02-module-build-lifecycle-research]] — workspace race, final-save ordering та шрифтові lifecycle gaps; план виправлень
 
 - [[2026-11-02-module-build-architecture-research]] — 952ce67: медіачерга, дерево, ревізії та поетапні межі редактора/сервера
