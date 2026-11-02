@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-11-02
 sources:
+  - raw/notes/2026-11-02-module-build-integrations-deploy.md
   - raw/notes/2026-11-02-module-build-workspace-integrations.md
   - raw/notes/2026-10-18-module-build-chat-save-result.md
   - raw/notes/2026-10-18-module-build-chat-save-plan.md
@@ -209,6 +210,14 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-11-02] Інтеграції простору на проді
+
+GitHub App **module.build** зареєстровано (`matviivdesign-dev`), ключі — 1Password, сейф `module.build`. Rebase на
+`main` → міграція `0012_team_integrations`; знову зелено (unit 1038, access-PG 76/76, migrations-PG 11/11). `main`
+запушено `cb23857..523c236` (з 18 комітами інших сесій), сервер: backup → pull/build → `GITHUB_APP_*` у `.env` →
+migrate (13/0) → restart, `/ready` ok. Форк злито в `module-build` (`906409b4`). Не зроблено: живе підключення,
+реліз Mac-апки з новим ADE, Vercel Integration. Джерело: `raw/notes/2026-11-02-module-build-integrations-deploy.md`.
 
 ## [2026-11-02] GitHub і Vercel робочого простору (MB-INTEGRATIONS-001)
 

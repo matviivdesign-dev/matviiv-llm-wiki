@@ -4,6 +4,7 @@ title: "Чекає на Богдана"
 created: 2026-10-12
 updated: 2026-11-02
 sources:
+  - raw/notes/2026-11-02-module-build-integrations-deploy.md
   - raw/notes/2026-11-02-module-build-workspace-integrations.md
   - raw/projects/matviiv-design/2026-10-29-site-audit-and-fixes.md
   - raw/notes/2026-10-23-pomalu-handheld-new-label.md
@@ -99,11 +100,13 @@ ingest: що вирішено — закреслюється з датою й л
 
 ## module.build — новий застосунок (`~/module.build-next`)
 
-- 2026-11-02 — **зареєструвати застосунки module.build для інтеграцій простору**
-  ([[2026-11-02-module-build-workspace-integrations]]): GitHub App — `node scripts/register-github-app.ts <APP_ORIGIN>`
-  у `~/module.build-next-integrations` (один клік у браузері); Vercel Integration — руками в Integration Console.
-  Без цього інтеграції не перевірити наживо.
-- 2026-11-02 — **дозвіл злити `feat/workspace-integrations` у `main` і задеплоїти**: на `main` інша сесія має
+- 2026-11-02 — **Vercel Integration для інтеграцій простору** ([[2026-11-02-module-build-workspace-integrations]]):
+  руками в Integration Console (Connectable account, redirect `https://module.build/api/integrations/vercel/callback`,
+  scopes project/deployment/integration-configuration RW). ~~GitHub App~~ — зареєстровано 2026-11-02, ключі в 1Password.
+- 2026-11-02 — **підключити GitHub у налаштуваннях простору** (Налаштування → Інтеграції) і перевірити Start code —
+  перша жива перевірка; і **реліз Mac-апки з новим ADE** (без нього ADE клонує через свій `gh`) — у `desktop/` зараз
+  працює інша сесія.
+- ~~2026-11-02 — **дозвіл злити `feat/workspace-integrations` у `main` і задеплоїти**~~ — зроблено 2026-11-02 (`523c236`, [[module-build-log]]): на `main` інша сесія має
   незакомічену міграцію `0011_font_library`, номер нашої `0011_team_integrations` доведеться переробити.
 - 2026-11-02 — **завтрашній девелопер до інтеграції**: його GitHub-логін, щоб тимчасово дати доступ до потрібних
   клієнтських репозиторіїв; «Start code» поки натискає Богдан.

@@ -2374,3 +2374,8 @@ https://github.com/matviivdesign-dev/dream. Джерело — [raw](../raw/proj
 Розмова про девелопера в ADE → рішення й код інтеграцій ([raw](../raw/notes/2026-11-02-module-build-workspace-integrations.md)). Нове: [[2026-11-02-module-build-workspace-integrations]];
 оновлено [[module-build]] («Зараз»), [[module-build-log]], [[waiting]] (три пункти), [[me]] («Зараз»). Тем не додано:
 патерн з одного джерела. qmd не оновлено — правки в окремому worktree.
+
+## [2026-11-02] capture | module.build: інтеграції простору на проді
+
+Ключі GitHub App — 1Password, `main` запушено й задеплоєно, міграція 0012 ([raw](../raw/notes/2026-11-02-module-build-integrations-deploy.md)). Оновлено [[module-build-log]],
+[[module-build]] («Зараз»), [[waiting]] (злиття закреслено, додано Vercel, живе підключення, реліз Mac-апки).
