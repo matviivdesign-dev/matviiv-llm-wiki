@@ -2430,3 +2430,7 @@ New project / From GitHub в ADE з питанням про дизайн-про�
 
 ## [2026-11-02] capture | module.build: викочено d31ef63
 Z-зум, перемальовка великого файлу, збереження чату, ⌘\ — на проді. me.md — без змін: хід проекту.
+
+## [2026-11-02] capture | module.build: 1.2.11 (старий Claude Code) і гілки колег в ADE
+Причина «не можуть підключити Claude» — старі версії Claude Code; фікс у 1.2.11. Гілки колег — сервер і форк готові,
+не викочено. me.md — без змін: хід проекту. Джерело: `raw/notes/2026-11-02-module-build-claude-versions-and-team-branches.md`.
