@@ -2,8 +2,9 @@
 type: journal
 title: "module.build — журнал"
 created: 2026-10-03
-updated: 2026-10-18
+updated: 2026-11-02
 sources:
+  - raw/notes/2026-11-02-module-build-workspace-integrations.md
   - raw/notes/2026-10-18-module-build-chat-save-result.md
   - raw/notes/2026-10-18-module-build-chat-save-plan.md
   - raw/notes/2026-10-18-module-build-request-budgets-result.md
@@ -208,6 +209,17 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-11-02] GitHub і Vercel робочого простору (MB-INTEGRATIONS-001)
+
+Привід: Богдан хоче дати девелоперу працювати з клієнтськими проектами в ADE. Рішення —
+[[2026-11-02-module-build-workspace-integrations]]: адмін простору підключає GitHub і Vercel агенції, будь-якої.
+`af8b3b0` (гілка `feat/workspace-integrations`, worktree `~/module.build-next-integrations`): налаштування
+«Інтеграції», підписаний state, Start code в організації агенції + Vercel-проект, git-токен на один репо на годину за
+роллю, `code_deploy`/`code_deployment`, `scripts/register-github-app.ts`. Форк `906409b4`: клон і push з токеном
+module.build. access-PG 76/76, migrations-PG 11/11, unit 1037/1039 + виправлений застарілий MIGRATION-AC2 окремо,
+форк 14/14. `arch:check` червоний і на `main` (не наше). Наживо не запускалось; не злито, не запушено.
+Джерело: `raw/notes/2026-11-02-module-build-workspace-integrations.md`.
 
 ## [2026-10-18] Видиме збереження чату та повторна спроба
 

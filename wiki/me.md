@@ -2,8 +2,9 @@
 type: hub
 title: "Me"
 created: 2026-07-26
-updated: 2026-10-30
+updated: 2026-11-02
 sources:
+  - raw/notes/2026-11-02-module-build-workspace-integrations.md
   - raw/projects/vakhta/2026-10-29-wahta-life-scenario.md
   - raw/projects/vakhta/2026-10-29-wahta-life-build-session.md
   - raw/projects/vakhta/2026-10-30-night-prologue-ledger-lighthouse.md
@@ -130,7 +131,10 @@ tags: []
 Хаб персональної wiki. Оновлюється після кожного ingest. Що чекає на мої рішення — [[waiting]]; контрольні
 питання до wiki — [[questions]]; збережені відповіді — `answers/`.
 
-## Зараз (2026-10-30)
+## Зараз (2026-11-02)
+
+2026-11-02: [[module-build]] готується до першого девелопера в ADE з клієнтськими проектами — вирішено, що GitHub і
+Vercel підключає робочий простір агенції ([[2026-11-02-module-build-workspace-integrations]]); код є в гілках, не злито.
 
 2026-10-29: [[vakhta]] — новий персональний проект для Awwwards: 3D-історія доглядача Воронцовського маяка Циховича,
 гравюра на папері (three.js WebGPU). За день: розбір nocturnaldream.com і daoism.systems → техніка `scene-flow` →

@@ -2,9 +2,10 @@
 type: project
 title: "module.build"
 created: 2026-10-03
-updated: 2026-10-18
+updated: 2026-11-02
 status: active
 sources:
+  - raw/notes/2026-11-02-module-build-workspace-integrations.md
   - raw/notes/2026-10-18-module-build-chat-save-result.md
   - raw/notes/2026-10-18-module-build-request-budgets-result.md
   - raw/notes/2026-10-18-module-build-image-limits-result.md
@@ -270,7 +271,11 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
   [[module-build-setup]]). Рішення про сервер не прийнято — TBD. 2026-10-09 Богдан: «Можеш все фіксанути. І
   підготувати продукт до проду і спільного використання» — де й як саме сервер, ще TBD.
 
-## Зараз (2026-10-18)
+## Зараз (2026-11-02)
+
+02.11: GitHub і Vercel робочого простору — `af8b3b0` + форк `906409b4` у гілках `feat/workspace-integrations`,
+не злито; чекає реєстрації застосунків — [[waiting]], рішення [[2026-11-02-module-build-workspace-integrations]].
+
 
 18.10, `42919ac`: видимі помилки збереження чату, Retry, JSON copy і послідовні PATCH.
 878 тестів + 5 owned-PG + clean build/5 production/3 browser/2 visual PASS.

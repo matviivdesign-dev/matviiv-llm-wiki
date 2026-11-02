@@ -2,8 +2,9 @@
 type: hub
 title: "Чекає на Богдана"
 created: 2026-10-12
-updated: 2026-10-30
+updated: 2026-11-02
 sources:
+  - raw/notes/2026-11-02-module-build-workspace-integrations.md
   - raw/projects/matviiv-design/2026-10-29-site-audit-and-fixes.md
   - raw/notes/2026-10-23-pomalu-handheld-new-label.md
   - raw/notes/2026-10-23-pomalu-3d-ai-experiments.md
@@ -97,6 +98,15 @@ ingest: що вирішено — закреслюється з датою й л
 - 2026-10-23 — Вибір кадрів із досліду [[2026-10-23-pomalu-3d-ai-experiments]]: які зберігати як напрям після окремого QA проєкції тексту. Поточні AI-серії не записані як прийняті майстри; команда зберегти експерименти не є прийманням.
 
 ## module.build — новий застосунок (`~/module.build-next`)
+
+- 2026-11-02 — **зареєструвати застосунки module.build для інтеграцій простору**
+  ([[2026-11-02-module-build-workspace-integrations]]): GitHub App — `node scripts/register-github-app.ts <APP_ORIGIN>`
+  у `~/module.build-next-integrations` (один клік у браузері); Vercel Integration — руками в Integration Console.
+  Без цього інтеграції не перевірити наживо.
+- 2026-11-02 — **дозвіл злити `feat/workspace-integrations` у `main` і задеплоїти**: на `main` інша сесія має
+  незакомічену міграцію `0011_font_library`, номер нашої `0011_team_integrations` доведеться переробити.
+- 2026-11-02 — **завтрашній девелопер до інтеграції**: його GitHub-логін, щоб тимчасово дати доступ до потрібних
+  клієнтських репозиторіїв; «Start code» поки натискає Богдан.
 
 - 2026-10-17 — **підтвердити доступ для точних номерів із приватного списку 42 ресурсів**:
   **Відкладено пізніше 17.10:** Богдан «переходь до наступної задачі»; без approvals/grants,

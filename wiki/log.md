@@ -2368,3 +2368,9 @@ https://github.com/matviivdesign-dev/dream. Джерело — [raw](../raw/proj
 
 На «ось тут артефакти появляються»: A/B тіні → шум → AO; винен GTAO вдалині, тепер гасне за глибиною. Джерело —
 [raw](../raw/projects/paper-dream/2026-10-30-dream-realistic-artifacts.md). [[paper-dream]]: «Зараз».
+
+## [2026-11-02] capture | module.build: GitHub і Vercel робочого простору
+
+Розмова про девелопера в ADE → рішення й код інтеграцій ([raw](../raw/notes/2026-11-02-module-build-workspace-integrations.md)). Нове: [[2026-11-02-module-build-workspace-integrations]];
+оновлено [[module-build]] («Зараз»), [[module-build-log]], [[waiting]] (три пункти), [[me]] («Зараз»). Тем не додано:
+патерн з одного джерела. qmd не оновлено — правки в окремому worktree.
