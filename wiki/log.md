@@ -2819,3 +2819,7 @@ Postgres) → `157ec61` — `raw/notes/2026-10-29-module-build-deleted-file-stor
 ## [2026-11-02] ingest | module.build: 502 під час деплою
 
 `raw/notes/2026-11-02-module-build-502-on-deploy.md` → [[module-build-log]]. Хаб, `me.md` і [[waiting]] без змін.
+
+## [2026-11-02] ingest | module.build: Caddy тримає запити; домік › сторінка
+
+`raw/notes/2026-11-02-module-build-caddy-hold-home-crumb.md` → [[module-build-log]]. Хаб, `me.md` і [[waiting]] без змін.
