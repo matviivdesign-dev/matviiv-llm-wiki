@@ -2759,3 +2759,7 @@ Postgres) → `157ec61` — `raw/notes/2026-10-29-module-build-deleted-file-stor
 ## [2026-11-02] ingest | module.build: шрифти назвою, відступ панелей, панель кольору
 
 `raw/notes/2026-11-02-module-build-font-previews-and-colour-picker.md` → [[module-build-log]]. Пропозиція про Font Library без відповіді — пропозиція, не питання до рішення, у `waiting.md` не виносив; хаб і `me.md` без змін.
+
+## [2026-11-02] ingest | module.build: Display P3 як профіль кольору файлу
+
+`raw/notes/2026-11-02-module-build-display-p3.md` → [[module-build-log]]. Нових питань до рішення нема (Богдан вибрав профіль на рівні файлу); хаб і `me.md` без змін.
