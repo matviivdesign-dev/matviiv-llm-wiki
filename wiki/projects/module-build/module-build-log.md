@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-11-02
 sources:
+  - raw/notes/2026-11-02-module-build-ade-team-projects.md
   - raw/notes/2026-11-02-module-build-ade-shared-room.md
   - raw/notes/2026-11-02-module-build-legal-pages-and-mac-signing.md
   - raw/notes/2026-11-02-module-build-integrations-deploy.md
@@ -212,6 +213,12 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-11-02] ADE: Team projects, Local projects і worktree на людину (етап 2)
+
+У дереві ADE — командні проекти над власними; Get клонує через GitHub агенції й одразу просить задачу в окремому
+worktree з гілкою `<ім'я>/<задача>`; видно, хто в якій гілці. module.build `2b7471e`, `da6c5e0`, форк `268e3ded`;
+перевірено на тестовому хості. Не викочено. Джерело: `raw/notes/2026-11-02-module-build-ade-team-projects.md`.
 
 ## [2026-11-02] ADE як спільна кімната — рішення і етап 1
 

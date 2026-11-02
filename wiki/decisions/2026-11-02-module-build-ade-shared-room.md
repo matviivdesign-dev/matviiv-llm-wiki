@@ -6,6 +6,7 @@ updated: 2026-11-02
 status: active
 sources:
   - raw/notes/2026-11-02-module-build-ade-shared-room.md
+  - raw/notes/2026-11-02-module-build-ade-team-projects.md
 tags: [module-build, ade, team]
 ---
 
@@ -18,5 +19,6 @@ tags: [module-build, ade, team]
 - **Чому:** команда має бачити одне одного як у дизайн-файлі; двоє на одному проекті не заважають одне одному, main
   лишається чистим, рев'ю — у GitHub.
 - **Очікую:** новий проект одного девелопера одразу видно всім; конфлікти — у PR, а не в робочих папках.
-- **Стан (2026-11-02):** етап 1 (присутність) зроблено в гілці `feat/workspace-presence`, не викочено; етапи 2–3 —
-  [[waiting]].
+- **Стан (2026-11-02, ~04:20):** етапи 1–2 зроблено, не викочено: присутність і Team/Local projects з worktree
+  `<ім'я>/<задача>` (module.build `da6c5e0` у `feat/workspace-presence`, форк `268e3ded`,
+  [raw](../../raw/notes/2026-11-02-module-build-ade-team-projects.md)). Етап 3 (PR) — [[waiting]].

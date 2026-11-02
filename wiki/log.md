@@ -2387,3 +2387,7 @@ https://github.com/matviivdesign-dev/dream. Джерело — [raw](../raw/proj
 ## [2026-11-02] capture | module.build: ADE як спільна кімната
 
 Рішення [[2026-11-02-module-build-ade-shared-room]] і етап 1 у гілці ([raw](../raw/notes/2026-11-02-module-build-ade-shared-room.md)). Оновлено [[module-build-log]], [[waiting]], index.
+
+## [2026-11-02] capture | module.build: ADE Team/Local projects і worktree на людину
+
+Етап 2 рішення [[2026-11-02-module-build-ade-shared-room]] ([raw](../raw/notes/2026-11-02-module-build-ade-team-projects.md)). Оновлено [[module-build-log]], [[waiting]] (етап 2 закреслено), рішення («Стан»). me.md — без змін: це хід проекту, не нове про Богдана.
