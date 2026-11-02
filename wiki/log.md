@@ -2751,3 +2751,7 @@ Postgres) → `157ec61` — `raw/notes/2026-10-29-module-build-deleted-file-stor
 ## [2026-11-02] ingest | module.build: вікно «Поділитися», плашка оновлення
 
 `raw/notes/2026-11-02-module-build-share-and-update-plaque.md` → [[module-build-log]]. Нових питань нема; хаб і `me.md` без змін.
+
+## [2026-11-02] ingest | module.build: роль у полі запрошення, панель шрифтів
+
+`raw/notes/2026-11-02-module-build-share-role-and-font-panel.md` → [[module-build-log]]. Пропозиція повернути третю опцію доступу — без відповіді, у `waiting.md` не виносив (це пропозиція, не питання до рішення); хаб і `me.md` без змін.
