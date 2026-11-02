@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-11-02
 sources:
+  - raw/notes/2026-11-02-module-build-ade-pull-requests.md
   - raw/notes/2026-11-02-module-build-ade-team-projects.md
   - raw/notes/2026-11-02-module-build-ade-shared-room.md
   - raw/notes/2026-11-02-module-build-legal-pages-and-mac-signing.md
@@ -213,6 +214,12 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-11-02] ADE: PR через GitHub агенції, main лише через PR (етап 3)
+
+Open PR у ADE для командного проекту відкриває GitHub App module.build (людині не треба свого доступу до GitHub
+агенції); клон агенції не пушить у main. module.build `f298635`, форк `c653f289`. Не викочено; потрібен дозвіл
+застосунку «Pull requests». Джерело: `raw/notes/2026-11-02-module-build-ade-pull-requests.md`.
 
 ## [2026-11-02] ADE: Team projects, Local projects і worktree на людину (етап 2)
 

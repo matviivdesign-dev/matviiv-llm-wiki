@@ -104,9 +104,9 @@ ingest: що вирішено — закреслюється з датою й л
 
 - 2026-11-02 — **викотити Privacy/Terms і Mac-апку 1.2.4 (підписана, нотаризована, новий ADE)** — гілки
   `feat/legal-pages`, `feat/desktop-signing`; Богдан: «паралельна сесія все зробить і тоді викочуємо».
-- 2026-11-02 — **ADE як спільна кімната, етап 3** ([[2026-11-02-module-build-ade-shared-room]]): «Віддати на рев'ю» → PR;
-  дати GitHub App дозвіл «Pull requests: Read and write» (до встановлень агенціями). ~~Етап 2~~ — зроблено 2026-11-02
-  (форк `268e3ded`), чекає викочування разом із Mac-апкою.
+- 2026-11-02 — **дати GitHub App «module.build» дозвіл «Pull requests: Read and write»** — без нього Open PR в ADE
+  каже, чого бракує ([[2026-11-02-module-build-ade-shared-room]]); і branch protection на main у репозиторіях агенції.
+  ~~Етапи 2–3~~ — зроблено 2026-11-02 (форк `268e3ded`, `c653f289`), чекають викочування разом із Mac-апкою.
 - 2026-11-02 — **створити скриньку `hello@module.build`** — вона вже вказана в Privacy і Terms.
 - 2026-11-02 — **Vercel Integration для інтеграцій простору** ([[2026-11-02-module-build-workspace-integrations]]):
   руками в Integration Console (Connectable account, redirect `https://module.build/api/integrations/vercel/callback`,
