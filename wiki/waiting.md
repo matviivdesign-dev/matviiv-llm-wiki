@@ -4,6 +4,7 @@ title: "Чекає на Богдана"
 created: 2026-10-12
 updated: 2026-11-02
 sources:
+  - raw/projects/penpot-ai/2026-11-02-module-build-deploy-rehearsal.md
   - raw/projects/penpot-ai/2026-11-02-module-build-single-server-resources.md
   - raw/projects/matviiv-design/2026-10-29-site-audit-and-fixes.md
   - raw/notes/2026-10-23-pomalu-handheld-new-label.md
@@ -278,7 +279,11 @@ ingest: що вирішено — закреслюється з датою й л
   метрики й перевірений backup/restore; multi-server/LB після вимірів та рішення про Yjs Pub/Sub
   або document sharding/ownership. Деталі: [[2026-10-14-module-build-user-capacity]].
   Уточнення2026-11-02: Богдан має один сервер; multi-server поза поточним scope. [[2026-11-02-module-build-single-server-resources]]
-  додає8 owned-PG profiles до100 сесій, але не1000 користувачів/SLO. Деплой запитаний; потрібен SSH-доступ.
+  додає8 owned-PG profiles до100 сесій, але не1000 користувачів/SLO.
+  Уточнення пізніше 02.11: [[2026-11-02-module-build-deploy-rehearsal]] — SSH отримано, commit/push/staging готові.
+  Деплой уже дозволений. Відкритий технічний блокер: 14 legacy media pairs без незалежної provenance;
+  відповідь «Звідки мені знати?» не є атестацією. Не чекати впізнавання UUID; потрібні джерела або
+  розгляд сумісної політики міграції. Production не перемикали.
 
 - 2026-10-15 — Codex на паузі («кодекс поки не буде працювати», `raw/notes/2026-10-15-codex-paused.md`): що робити з його
   незакоміченою роботою в спільному дереві (lint, браузерний CI, еталони, renderer; 44 змінені + 16 нових файлів і його

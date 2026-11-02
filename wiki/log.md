@@ -2426,3 +2426,9 @@ qmd update блокує dirty ddd-wiki; matviiv-wiki переіндексову�
 [[2026-11-02-module-build-single-server-resources]]: raw і `fc5c797`, LOD/GPU/exports/admission,1114 tests і8 capacity profiles PASS.
 Оновлено hub/log/me/index/theme/waiting; multi-server поза scope, деплой запитаний і чекає SSH-доступу.
 Міжпроєктного рішення немає; qmd оновлюється зі збереженням16 контекстів.
+
+## [2026-11-02] ingest | module.build підготовка деплою
+
+[[2026-11-02-module-build-deploy-rehearsal]]: `033f993` push, merge main, staging build і перевірена backup/migration rehearsal.
+Live cutover не виконано: 14 legacy pairs без незалежних доказів; user не атестував їх. Оновлено hub/log/me/theme/index/waiting.
+Міжпроєктного рішення немає; qmd оновлюється зі збереженням 16 contexts.

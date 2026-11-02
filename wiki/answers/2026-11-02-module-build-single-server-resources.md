@@ -4,6 +4,7 @@ title: "module.build: LOD, GPU-кеш і черги на одному серве
 created: 2026-11-02
 updated: 2026-11-02
 sources:
+  - raw/projects/penpot-ai/2026-11-02-module-build-deploy-rehearsal.md
   - raw/projects/penpot-ai/2026-11-02-module-build-single-server-resources.md
 tags: [module-build, performance, architecture]
 ---
@@ -43,3 +44,6 @@ Native pre-auth queue, кількість з'єднань/документів �
 На момент capture 2026-11-02: **не розгорнуто**. Деплой уже запитаний, SSH-доступ ще не отримано.
 Перед rollout перевірити backup, міграцію 0021 та незалежно підтверджені права на старі медіа; [[waiting]].
 [Технічний звіт](/Users/bogdanmatviiv/module.build-next-audit-fixes/docs/architecture/single-server-resources.md).
+
+Оновлення пізніше 02.11: [[2026-11-02-module-build-deploy-rehearsal]] — SSH отримано; `033f993` запушено й зібрано
+на сервері окремо. Міграція на копії пройшла, live cutover блокує provenance 14 старих медіа-прив’язок.

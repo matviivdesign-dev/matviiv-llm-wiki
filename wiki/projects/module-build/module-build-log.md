@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-11-02
 sources:
+  - raw/projects/penpot-ai/2026-11-02-module-build-deploy-rehearsal.md
   - raw/projects/penpot-ai/2026-11-02-module-build-single-server-resources.md
   - raw/projects/penpot-ai/2026-11-02-module-build-measured-optimization.md
   - raw/projects/penpot-ai/2026-11-02-module-build-complete-audit-fixes.md
@@ -2204,3 +2205,9 @@ Claude Design на однакових задачах, вирішити щодо 
 руху курсора часу в Animate. 2026-10-07, день: блимання при зміні значень вилікувано з виміром
 (див. статус вище); тести масштабу зелені; `main` у `~/penpot` знову має незапушені коміти (мої
 й сесії 23), wiki теж не запушено — обидва лише за командою.
+
+## 2026-11-02 — commit/push і репетиція деплою
+
+[[2026-11-02-module-build-deploy-rehearsal]]: `033f993`, merge main, push тієї самої гілки та серверна staging-збірка.
+Backup/restore/migration PASS: 43 таблиці незмінні,42 thumbnail grants; legacy14 без незалежних доказів.
+Production не змінено; «Звідки мені знати?» не є підтвердженням прав.

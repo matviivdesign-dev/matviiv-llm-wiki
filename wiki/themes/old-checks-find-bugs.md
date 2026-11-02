@@ -4,6 +4,7 @@ title: Перенос старих перевірок знаходить спр�
 created: 2026-10-15
 updated: 2026-11-02
 sources:
+  - raw/projects/penpot-ai/2026-11-02-module-build-deploy-rehearsal.md
   - raw/projects/penpot-ai/2026-11-02-module-build-single-server-resources.md
   - raw/projects/penpot-ai/2026-11-02-module-build-measured-optimization.md
   - raw/projects/penpot-ai/2026-11-02-module-build-complete-audit-fixes.md
@@ -79,3 +80,7 @@ e2e, менші за старі, і пункт 8 етапу 4 [[module-build-rew
 02.11, [[2026-11-02-module-build-single-server-resources]]: кількість queue slots треба звіряти з реальними службовими повідомленнями;
 256/file відмовляли100 hot sessions,512 пройшли. Саме видалення native image record не доводить GL cleanup;
 перевірені handles і export pixels дають окремі докази.
+
+02.11, [[2026-11-02-module-build-deploy-rehearsal]]: після merge новіших змін старий browser-тест виявив
+перенесення History з вкладки в меню; збережено всі recovery assertions. Окремо rehearsal backup/migration
+виявив дефіцит історичних provenance-даних: зелена збірка не робить live-міграцію сумісною.

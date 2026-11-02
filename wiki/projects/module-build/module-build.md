@@ -5,6 +5,7 @@ created: 2026-10-03
 updated: 2026-11-02
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-11-02-module-build-deploy-rehearsal.md
   - raw/projects/penpot-ai/2026-11-02-module-build-single-server-resources.md
   - raw/projects/penpot-ai/2026-11-02-module-build-measured-optimization.md
   - raw/projects/penpot-ai/2026-11-02-module-build-complete-audit-fixes.md
@@ -281,11 +282,12 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
 
 ## Зараз (2026-11-02)
 
-02.11, **`fc5c797`** — останній огляд: [[2026-11-02-module-build-single-server-resources]].
-Та сама `fix/audit-access-and-data`: viewport LOD, GPU eviction, original export pins та bounded queues із retry.
-1114 tests,93 access-PG,6 browser,8 capacity profiles PASS; один сервер, без production SLO.
-Деплой запитаний; на момент capture не виконаний, SSH очікує доступу. Міграція0021/adoption потребують перевірки.
-Multi-server поза scope за уточненням Богдана; історія — [[module-build-log]].
+02.11, **`033f993`** — останній огляд: [[2026-11-02-module-build-deploy-rehearsal]].
+Та сама `fix/audit-access-and-data`, merge нового main і push виконані; серверна staging-збірка успішна.
+1129 tests,95 access-PG,5 persistence-PG,6 browser,8 production smoke,3 full-stack PASS.
+SSH отримано; backup відновлено й міграцію перевірено на копії: 43 таблиці незмінні,42 thumbnail grants.
+Production `027988e` працює; cutover блокує відсутня provenance 14 legacy pairs, не відсутність дозволу на деплой.
+Один сервер, без production SLO; [[2026-11-02-module-build-single-server-resources]], [[module-build-log]].
 
 Попередні датовані snapshots:
 

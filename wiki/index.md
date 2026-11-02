@@ -190,3 +190,5 @@ _Порожньо._
 ## Sources
 
 _Порожньо._
+
+- [[2026-11-02-module-build-deploy-rehearsal]] — push і серверна збірка; міграція на копії PASS, live cutover блокує legacy media provenance
