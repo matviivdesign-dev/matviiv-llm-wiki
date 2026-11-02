@@ -2767,3 +2767,7 @@ Postgres) → `157ec61` — `raw/notes/2026-10-29-module-build-deleted-file-stor
 ## [2026-11-02] ingest | module.build: глобальна адмінка на admin.module.build
 
 `raw/notes/2026-11-02-module-build-global-admin.md` → [[module-build-log]], нове питання в [[waiting]] (A-запис, деплой, хто адмін). Хаб і `me.md` без змін: це продовження поточної роботи над module.build.
+
+## [2026-11-02] ingest | module.build: адмінка на проді, активний час, стан системи
+
+`raw/notes/2026-11-02-module-build-admin-active-time-system.md` → [[module-build-log]]; у [[waiting]] закреслено деплой адмінки, додано «пошта на проді не налаштована». Хаб і `me.md` без змін.
