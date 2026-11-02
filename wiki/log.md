@@ -2803,3 +2803,7 @@ Postgres) → `157ec61` — `raw/notes/2026-10-29-module-build-deleted-file-stor
 ## [2026-11-02] ingest | module.build: пошта через Resend на проді
 
 `raw/notes/2026-11-02-module-build-resend-live.md` → [[module-build-log]]; у [[waiting]] закреслено «Resend для листів» і «пошта на проді не налаштована». Хаб і `me.md` без змін.
+
+## [2026-11-02] ingest | module.build: реєстрація з запрошення — ім'я, прізвище, роль
+
+`raw/notes/2026-11-02-module-build-invite-signup-name-role.md` → [[module-build-log]]; у [[waiting]] доповнено «пуш і деплой?», нове «CI червоний: лагодити?». Хаб і `me.md` без змін.
