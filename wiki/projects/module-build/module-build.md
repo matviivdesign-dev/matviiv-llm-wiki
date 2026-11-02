@@ -5,6 +5,7 @@ created: 2026-10-03
 updated: 2026-11-02
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-11-02-module-build-single-server-resources.md
   - raw/projects/penpot-ai/2026-11-02-module-build-measured-optimization.md
   - raw/projects/penpot-ai/2026-11-02-module-build-complete-audit-fixes.md
   - raw/projects/penpot-ai/2026-11-02-module-build-server-media-research.md
@@ -280,11 +281,11 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
 
 ## Зараз (2026-11-02)
 
-02.11, **`a17d75b`** — останній огляд: [[2026-11-02-module-build-measured-optimization]].
-Та сама `fix/audit-access-and-data`: native raster lane/visible priority, React scopes, save coalescing та queue metrics.
-1102 tests + 92 access-PG; 8 workload profiles до 100 сесій/одного акаунта PASS. Не production SLO.
-Не розгорнуто; міграція 0021/adoption із [[2026-11-02-module-build-complete-audit-fixes]] лишаються потрібні.
-LOD/GPU eviction, mutation quotas та multi-server ownership ще не реалізовано; історія — [[module-build-log]].
+02.11, **`fc5c797`** — останній огляд: [[2026-11-02-module-build-single-server-resources]].
+Та сама `fix/audit-access-and-data`: viewport LOD, GPU eviction, original export pins та bounded queues із retry.
+1114 tests,93 access-PG,6 browser,8 capacity profiles PASS; один сервер, без production SLO.
+Деплой запитаний; на момент capture не виконаний, SSH очікує доступу. Міграція0021/adoption потребують перевірки.
+Multi-server поза scope за уточненням Богдана; історія — [[module-build-log]].
 
 Попередні датовані snapshots:
 

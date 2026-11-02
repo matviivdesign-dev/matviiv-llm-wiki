@@ -4,6 +4,7 @@ title: "Me"
 created: 2026-07-26
 updated: 2026-11-02
 sources:
+  - raw/projects/penpot-ai/2026-11-02-module-build-single-server-resources.md
   - raw/projects/penpot-ai/2026-11-02-module-build-measured-optimization.md
   - raw/projects/penpot-ai/2026-11-02-module-build-complete-audit-fixes.md
   - raw/projects/penpot-ai/2026-11-02-module-build-server-media-research.md
@@ -140,9 +141,9 @@ tags: []
 
 ## Зараз (2026-11-02)
 
-02.11: [[2026-11-02-module-build-measured-optimization]] — `a17d75b`, та сама гілка: decode 6→1, scopes React,
-1000→1 pending saves; 8 workload profiles до 100 сесій на owned PG. 1102 tests та браузер/Metal PASS.
-Не розгорнуто; 0021/adoption потрібні. LOD/GPU eviction, queue quotas і кілька серверів ще не реалізовано.
+02.11: [[2026-11-02-module-build-single-server-resources]] — `fc5c797`, та сама гілка: viewport LOD, GPU cleanup,
+оригінали для експорту й bounded queues із локальною чернеткою/авторетрай.1114 tests та8 capacity profiles PASS.
+Один сервер; multi-server поза scope. Деплой запитаний, на момент capture очікує SSH-доступу й перевірки міграції/adoption.
 
 2026-10-29: [[vakhta]] — новий персональний проект для Awwwards: 3D-історія доглядача Воронцовського маяка Циховича,
 гравюра на папері (three.js WebGPU). За день: розбір nocturnaldream.com і daoism.systems → техніка `scene-flow` →

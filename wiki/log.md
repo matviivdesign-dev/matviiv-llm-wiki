@@ -2420,3 +2420,9 @@ qmd update зупинився на dirty ddd-wiki; matviiv-wiki переінде
 [[2026-11-02-module-build-measured-optimization]]: raw benchmark records і commit `a17d75b`; 1102 tests та 8 capacity profiles PASS.
 Оновлено hub/log/me/index/theme і попередній огляд; waiting перечитано, нових питань або міжпроєктних рішень немає.
 qmd update блокує dirty ddd-wiki; matviiv-wiki переіндексовується окремо зі збереженням 16 контекстів.
+
+## [2026-11-02] ingest | module.build ресурси одного сервера
+
+[[2026-11-02-module-build-single-server-resources]]: raw і `fc5c797`, LOD/GPU/exports/admission,1114 tests і8 capacity profiles PASS.
+Оновлено hub/log/me/index/theme/waiting; multi-server поза scope, деплой запитаний і чекає SSH-доступу.
+Міжпроєктного рішення немає; qmd оновлюється зі збереженням16 контекстів.

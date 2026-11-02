@@ -4,6 +4,7 @@ title: "module.build: виміряні оптимізації редактора
 created: 2026-11-02
 updated: 2026-11-02
 sources:
+  - raw/projects/penpot-ai/2026-11-02-module-build-single-server-resources.md
   - raw/projects/penpot-ai/2026-11-02-module-build-measured-optimization.md
 tags: [module-build, performance, architecture]
 ---
@@ -12,6 +13,9 @@ tags: [module-build, performance, architecture]
 Богдан: «роби все» після запиту оптимізувати GPU/великі фото, React-підписки, серверні черги й масштабування.
 Продовження [[2026-11-02-module-build-complete-audit-fixes]] для [[module-build]];
 [raw із точними JSON-вимірюваннями](../../raw/projects/penpot-ai/2026-11-02-module-build-measured-optimization.md).
+
+Оновлення2026-11-02: [[2026-11-02-module-build-single-server-resources]] (`fc5c797`) реалізує LOD/GPU eviction та admission;
+кілька серверів вилучено зі scope за уточненням Богдана. Нижче — історичний зріз `a17d75b`.
 
 ## Реалізовано
 
