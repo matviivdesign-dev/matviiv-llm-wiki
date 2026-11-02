@@ -23,3 +23,7 @@
 Стан (2026-11-02): коміт `d31ef63` у гілці `fix/chat-save-panels` (~/module.build-next-share) поверх `08cd8b2` і
 `b2913e7`; typecheck/lint/arch, 1059 unit, persistence e2e (з новим OFFLINE-BROWSER5) і zoom-lens e2e — зелені.
 Не викочено, чекає дозволу.
+
+Оновлення (2026-11-02, ~14:20): на «викочуй все» `fix/chat-save-panels` злито в main (ff), запушено `d31ef63`, сервер
+оновлено (бекап success, міграції `{"applied":21,"pending":0}`, `/ready` ok, у збірці на module.build нові рядки).
+Mac-апка не перезбиралась. Незакомічена правка сусідньої сесії (`penpot-import.ts`) не входить.
