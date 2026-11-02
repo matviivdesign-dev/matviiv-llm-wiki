@@ -4,11 +4,16 @@ title: "module.build наступні зміни архітектури"
 created: 2026-11-02
 updated: 2026-11-02
 sources:
+  - raw/projects/penpot-ai/2026-11-02-module-build-complete-audit-fixes.md
   - raw/projects/penpot-ai/2026-11-02-module-build-lifecycle-research.md
   - raw/projects/penpot-ai/2026-11-02-module-build-architecture-research.md
 tags: [module-build, architecture, performance, research]
 ---
 # module.build наступні зміни архітектури
+
+> Оновлення 2026-11-02: конкретні відкриті дефекти виправлено локально в `5a10a12`;
+> [[2026-11-02-module-build-complete-audit-fixes]]. Нижче — історичний зріз, не поточний open status.
+
 
 Питання Богдана: «досліджуй далі як можна покращити та оптимізувати архітектуру проекту».
 Найближчі зміни мають прибрати дубльовану роботу в медіа, читанні дерева й серверному кеші.

@@ -4,11 +4,16 @@ title: "module.build аудит доступу та втрати даних"
 created: 2026-11-02
 updated: 2026-11-02
 sources:
+  - raw/projects/penpot-ai/2026-11-02-module-build-complete-audit-fixes.md
   - raw/projects/penpot-ai/2026-11-02-module-build-audit-fixes.md
   - raw/projects/penpot-ai/2026-11-02-module-build-bug-audit.md
 tags: [module-build, audit, security, collaboration, data-loss]
 ---
 # module.build аудит доступу та втрати даних
+
+> Оновлення 2026-11-02: конкретні відкриті дефекти виправлено локально в `5a10a12`;
+> [[2026-11-02-module-build-complete-audit-fixes]]. Нижче — історичний зріз, не поточний open status.
+
 
 Питання Богдана: «візьми в роботу build module та досліди глибино проект найди баги».
 У `~/module.build-next` на `7459fdf` відтворено сім проблем: чотири в авторизації та три у спільному редагуванні.

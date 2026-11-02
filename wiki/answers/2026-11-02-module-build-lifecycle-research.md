@@ -4,11 +4,16 @@ title: "module.build — асинхронні результати після з
 created: 2026-11-02
 updated: 2026-11-02
 sources:
+  - raw/projects/penpot-ai/2026-11-02-module-build-complete-audit-fixes.md
   - raw/projects/penpot-ai/2026-11-02-module-build-server-media-research.md
   - raw/projects/penpot-ai/2026-11-02-module-build-lifecycle-research.md
 tags: [module-build, architecture, lifecycle, research]
 ---
 # module.build — асинхронні результати після зміни контексту
+
+> Оновлення 2026-11-02: конкретні відкриті дефекти виправлено локально в `5a10a12`;
+> [[2026-11-02-module-build-complete-audit-fixes]]. Нижче — історичний зріз, не поточний open status.
+
 
 Питання Богдана: «дальше продовжуй дослідження». Продовження [[2026-11-02-module-build-architecture-research]]
 для [[module-build]] на тій самій **`fix/audit-access-and-data`**: документація **`e94f46e`**, runtime досі `eacfe7a`.

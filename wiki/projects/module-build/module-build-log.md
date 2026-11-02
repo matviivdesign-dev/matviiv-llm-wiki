@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-11-02
 sources:
+  - raw/projects/penpot-ai/2026-11-02-module-build-complete-audit-fixes.md
   - raw/projects/penpot-ai/2026-11-02-module-build-server-media-research.md
   - raw/projects/penpot-ai/2026-11-02-module-build-lifecycle-research.md
   - raw/projects/penpot-ai/2026-11-02-module-build-architecture-research.md
@@ -214,6 +215,12 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-11-02] Виправлення всіх підтверджених знахідок
+
+`5a10a12`, та сама гілка: file provenance + migration/adoption, lifecycle, scheduler, preview/export/index.
+1091 tests, 92 access-PG, 12 migrations, 5 persistence, 2 backup, 8 production, 4 browser, 3 full-stack PASS.
+[[2026-11-02-module-build-complete-audit-fixes]]; без push/deploy/live grants. Старі картинки потребують reviewed adoption.
 
 ## [2026-11-02] Серверні медіа та доступ
 

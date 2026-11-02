@@ -4,6 +4,7 @@ title: "Me"
 created: 2026-07-26
 updated: 2026-11-02
 sources:
+  - raw/projects/penpot-ai/2026-11-02-module-build-complete-audit-fixes.md
   - raw/projects/penpot-ai/2026-11-02-module-build-server-media-research.md
   - raw/projects/penpot-ai/2026-11-02-module-build-lifecycle-research.md
   - raw/projects/penpot-ai/2026-11-02-module-build-architecture-research.md
@@ -138,18 +139,9 @@ tags: []
 
 ## Зараз (2026-11-02)
 
-02.11: [[2026-11-02-module-build-server-media-research]] — owned-PG підтвердив private-media gap і board-only 404;
-public-view race та повні font reads на 304. Документація `26c63f0`, runtime без нових фіксів.
-
-02.11: [[2026-11-02-module-build-lifecycle-research]] — workspace race відтворено в UI, final-save race і шрифтові lifecycle gaps — у probes.
-Документація `e94f46e` на тій самій гілці; нових runtime-фіксів немає.
-
-02.11: [[module-build]] — дослідження `952ce67`: scheduler, єдиний обхід дерева та revision-first reads
-обґрунтовано пробами; нові фікси поки не реалізовані. [[2026-11-02-module-build-architecture-research]].
-
-02.11: [[module-build]] — після аудиту `b7265dc` додано оптимізації `eacfe7a` на тій самій гілці:
-дерево/експорт без повторних сканувань, JS входу −82,9%, 1075 unit та browser/full-stack PASS.
-Не розгорнуто; preview/photo performance і file-level media provenance ще відкриті. [[2026-11-02-module-build-performance]].
+02.11: [[2026-11-02-module-build-complete-audit-fixes]] — `5a10a12`, та сама гілка: підтверджені дефекти
+доступу/медіа, Dashboard, чату, assets, preview/export виправлено локально. 1091 tests + 92 access-PG;
+не розгорнуто. Потрібні міграція 0021 і reviewed adoption старих картинок; photo/GPU ще потребує профілювання.
 
 2026-10-29: [[vakhta]] — новий персональний проект для Awwwards: 3D-історія доглядача Воронцовського маяка Циховича,
 гравюра на папері (three.js WebGPU). За день: розбір nocturnaldream.com і daoism.systems → техніка `scene-flow` →

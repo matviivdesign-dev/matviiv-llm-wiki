@@ -2408,3 +2408,9 @@ qmd update заблокований dirty ddd-wiki; matviiv-wiki індексу�
 [[2026-11-02-module-build-server-media-research]]: raw probes, 4 owned-PG findings, план `26c63f0`; runtime незмінний.
 Оновлено hub/log/me/index/theme; waiting без нових питань, міжпроєктного рішення немає.
 qmd update зупинився на dirty ddd-wiki; matviiv-wiki переіндексовується окремо зі збереженням 16 contexts.
+
+## [2026-11-02] ingest | module.build закриття підтверджених дефектів
+
+[[2026-11-02-module-build-complete-audit-fixes]]: raw/commit `5a10a12`, regression evidence та reviewed adoption без live grants.
+Оновлено hub/log/me/index/theme й історичні огляди; waiting перечитано, нових питань/міжпроєктних рішень немає.
+qmd update зупинився на dirty ddd-wiki; matviiv-wiki переіндексовується окремо зі збереженням 16 контекстів.

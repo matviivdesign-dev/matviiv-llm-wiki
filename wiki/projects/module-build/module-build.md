@@ -5,6 +5,7 @@ created: 2026-10-03
 updated: 2026-11-02
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-11-02-module-build-complete-audit-fixes.md
   - raw/projects/penpot-ai/2026-11-02-module-build-server-media-research.md
   - raw/projects/penpot-ai/2026-11-02-module-build-lifecycle-research.md
   - raw/projects/penpot-ai/2026-11-02-module-build-architecture-research.md
@@ -278,25 +279,11 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
 
 ## Зараз (2026-11-02)
 
-02.11, `26c63f0` — останній огляд: [[2026-11-02-module-build-server-media-research]]. 4 owned-PG probes: file-level media provenance,
-board resource decoder, public-view revocation і font 304. Далі — trusted file–asset зв’язки та typed resource reader; усе відкрите.
-
-02.11, `e94f46e` — попередній огляд: [[2026-11-02-module-build-lifecycle-research]]. Workspace race відтворено в built UI;
-queue/font probes знайшли втрату фінального save та late relayout. Відкрито; пріоритет — workspace identity і final-save barrier.
-
-02.11, `952ce67` — дослідження на runtime `eacfe7a`: відтворено дублікати медіа, зайву серіалізацію,
-stack overflow глибокого export і різні дерева preview/editor. План: scheduler → canonical iterator → revision-first reads.
-Попередній огляд — [[2026-11-02-module-build-architecture-research]]; нові runtime-фікси ще не впроваджено.
-
-02.11, `eacfe7a`, та сама `fix/audit-access-and-data`: дерево/експорт без повторних сканувань, JS входу −82,9%, New file чекає даних.
-1075 unit, 4 browser, 6 built smoke та 2 цільові full-stack PASS. Попередній огляд — [[2026-11-02-module-build-performance]].
-Далі: preview serialization, фото/GPU та глибокі дерева; file-level media provenance також відкрита. Не розгорнуто.
-
-Попередній зріз аудиту:
-
-02.11, `b7265dc`: локальні виправлення email identity, проєктів/кошика, Undo, дерева та Variables; медіа — частково.
-1072 unit, 86 access-PG, 5 persistence-PG, 2 full-stack, 6 built smoke PASS. Не розгорнуто.
-Наступний крок: file-level media provenance та узгоджене оновлення клієнтів; [[2026-11-02-module-build-bug-audit]].
+02.11, **`5a10a12`** — останній огляд: [[2026-11-02-module-build-complete-audit-fixes]].
+Підтверджені дефекти аудиту/трьох досліджень виправлено на тій самій `fix/audit-access-and-data`.
+1091 основний тест, 92 access-PG та migration/backup/browser/full-stack gates PASS. Не розгорнуто.
+Потрібні міграція 0021, reviewed file-media adoption і узгоджений rollout; photo/GPU та SLO не доведені.
+Історичні результати `b7265dc`/`eacfe7a`/`952ce67`/`e94f46e`/`26c63f0` — у [[module-build-log]].
 
 Попередні датовані snapshots:
 
@@ -486,6 +473,8 @@ Offline conflict policy й NFR — [[waiting]];
 ізольовані архітектурні тести за 2026-10-13 описано вище.
 
 ## Сторінки проєкту
+
+- [[2026-11-02-module-build-complete-audit-fixes]] — реалізовані виправлення, перевірки й міграція старих медіа
 
 - [[2026-11-02-module-build-architecture-research]] — відтворені архітектурні слабкості та п'ять етапів покращення
 

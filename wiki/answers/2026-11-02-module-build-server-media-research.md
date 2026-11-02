@@ -4,10 +4,15 @@ title: "module.build — серверні медіа та межі доступ�
 created: 2026-11-02
 updated: 2026-11-02
 sources:
+  - raw/projects/penpot-ai/2026-11-02-module-build-complete-audit-fixes.md
   - raw/projects/penpot-ai/2026-11-02-module-build-server-media-research.md
 tags: [module-build, architecture, media, security, research]
 ---
 # module.build — серверні медіа та межі доступу
+
+> Оновлення 2026-11-02: конкретні відкриті дефекти виправлено локально в `5a10a12`;
+> [[2026-11-02-module-build-complete-audit-fixes]]. Нижче — історичний зріз, не поточний open status.
+
 
 Питання Богдана: «досліджуй далі». Для [[module-build]] продовжено [[2026-11-02-module-build-lifecycle-research]]
 на **`fix/audit-access-and-data`**. Коміт документації **`26c63f0`**, runtime лишився `eacfe7a`.
