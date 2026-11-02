@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-11-02
 sources:
+  - raw/notes/2026-11-02-module-build-ade-shared-room.md
   - raw/notes/2026-11-02-module-build-legal-pages-and-mac-signing.md
   - raw/notes/2026-11-02-module-build-integrations-deploy.md
   - raw/notes/2026-11-02-module-build-workspace-integrations.md
@@ -211,6 +212,12 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-11-02] ADE як спільна кімната — рішення і етап 1
+
+Богдан хоче бачити команду в ADE як у дизайн-файлі: worktree завжди, main лише через PR, Team/Local projects —
+[[2026-11-02-module-build-ade-shared-room]]. Етап 1 (хто де працює, MB-PRESENCE-001) — `3364b1d` у
+`feat/workspace-presence`, перевірено двома акаунтами наживо. Джерело: `raw/notes/2026-11-02-module-build-ade-shared-room.md`.
 
 ## [2026-11-02] Privacy/Terms і підпис Mac-апки (не викочено)
 

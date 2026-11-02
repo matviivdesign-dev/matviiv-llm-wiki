@@ -4,6 +4,7 @@ title: "Чекає на Богдана"
 created: 2026-10-12
 updated: 2026-11-02
 sources:
+  - raw/notes/2026-11-02-module-build-ade-shared-room.md
   - raw/notes/2026-11-02-module-build-legal-pages-and-mac-signing.md
   - raw/notes/2026-11-02-module-build-integrations-deploy.md
   - raw/notes/2026-11-02-module-build-workspace-integrations.md
@@ -103,6 +104,8 @@ ingest: що вирішено — закреслюється з датою й л
 
 - 2026-11-02 — **викотити Privacy/Terms і Mac-апку 1.2.4 (підписана, нотаризована, новий ADE)** — гілки
   `feat/legal-pages`, `feat/desktop-signing`; Богдан: «паралельна сесія все зробить і тоді викочуємо».
+- 2026-11-02 — **ADE як спільна кімната, етапи 2–3** ([[2026-11-02-module-build-ade-shared-room]]): Team/Local projects
+  і worktree в ADE; PR — дати GitHub App дозвіл «Pull requests: Read and write» (до встановлень агенціями).
 - 2026-11-02 — **створити скриньку `hello@module.build`** — вона вже вказана в Privacy і Terms.
 - 2026-11-02 — **Vercel Integration для інтеграцій простору** ([[2026-11-02-module-build-workspace-integrations]]):
   руками в Integration Console (Connectable account, redirect `https://module.build/api/integrations/vercel/callback`,

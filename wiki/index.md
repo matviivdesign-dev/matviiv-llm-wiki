@@ -124,6 +124,7 @@ _Порожньо._
 - [[module-build-handoff]] — як іншій сесії продовжити перенос: де що, чужі зміни в дереві, тести, коміт без чужого, запис у wiki
 - [[module-build-decisions]] — рішення з причинами, 2026-10-03 → 10-09: вбудовування, провайдери, WebGL, рендер, Animate, 3D, тема
 - [[2026-11-02-module-build-workspace-integrations]] — module.build: GitHub і Vercel підключає робочий простір будь-якої агенції
+- [[2026-11-02-module-build-ade-shared-room]] — module.build: ADE як спільна кімната; worktree завжди, main лише через PR.
 - [[module-build-open-issues]] — старий застосунок: ризики, знайдене аудитами й не виправлене, обмеження, ідеї
 - [[module-build-architecture]] — старий застосунок: nginx-інжект, SES-пісочниця, міст Claude Code, розкладка, WebGL-хук, модулі
 - [[module-build-architecture-audit]] — аудит 2026-10-09: 11 головних ризиків, проблеми по шарах, що виправлено

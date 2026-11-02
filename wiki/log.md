@@ -2383,3 +2383,7 @@ https://github.com/matviivdesign-dev/dream. Джерело — [raw](../raw/proj
 ## [2026-11-02] capture | module.build: Privacy/Terms і підпис Mac-апки
 
 Сторінки й підпис зроблено в гілках, не викочено ([raw](../raw/notes/2026-11-02-module-build-legal-pages-and-mac-signing.md)). Оновлено [[module-build-log]], [[waiting]].
+
+## [2026-11-02] capture | module.build: ADE як спільна кімната
+
+Рішення [[2026-11-02-module-build-ade-shared-room]] і етап 1 у гілці ([raw](../raw/notes/2026-11-02-module-build-ade-shared-room.md)). Оновлено [[module-build-log]], [[waiting]], index.
