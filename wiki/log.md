@@ -2807,3 +2807,7 @@ Postgres) → `157ec61` — `raw/notes/2026-10-29-module-build-deleted-file-stor
 ## [2026-11-02] ingest | module.build: реєстрація з запрошення — ім'я, прізвище, роль
 
 `raw/notes/2026-11-02-module-build-invite-signup-name-role.md` → [[module-build-log]]; у [[waiting]] доповнено «пуш і деплой?», нове «CI червоний: лагодити?». Хаб і `me.md` без змін.
+
+## [2026-11-02] ingest | module.build: викочено все, Mac 1.2.5
+
+`raw/notes/2026-11-02-module-build-rollout-1-2-5.md` → [[module-build-log]]; у [[waiting]] закреслено «пуш і деплой?», нове «рестарт може загубити правки». Хаб і `me.md` без змін.
