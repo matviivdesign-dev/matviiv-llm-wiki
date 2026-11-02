@@ -2811,3 +2811,7 @@ Postgres) → `157ec61` — `raw/notes/2026-10-29-module-build-deleted-file-stor
 ## [2026-11-02] ingest | module.build: викочено все, Mac 1.2.5
 
 `raw/notes/2026-11-02-module-build-rollout-1-2-5.md` → [[module-build-log]]; у [[waiting]] закреслено «пуш і деплой?», нове «рестарт може загубити правки». Хаб і `me.md` без змін.
+
+## [2026-11-02] ingest | module.build: changelog, складні паролі, рестарт без втрат
+
+`raw/notes/2026-11-02-module-build-changelog-passwords-shutdown.md` → [[module-build-log]]; у [[waiting]] закреслено «рестарт може загубити правки», доповнено «CI червоний». Хаб і `me.md` без змін: робота в межах наявних пунктів.
