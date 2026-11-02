@@ -4,6 +4,7 @@ title: "Log"
 created: 2026-07-26
 updated: 2026-11-02
 sources:
+  - raw/projects/penpot-ai/2026-11-02-module-build-architecture-research.md
   - raw/projects/penpot-ai/2026-11-02-module-build-performance.md
   - raw/projects/penpot-ai/2026-11-02-module-build-audit-fixes.md
   - raw/projects/penpot-ai/2026-11-02-module-build-bug-audit.md
@@ -2387,3 +2388,9 @@ https://github.com/matviivdesign-dev/dream. Джерело — [raw](../raw/proj
 [[2026-11-02-module-build-performance]]: eacfe7a на тій самій гілці; raw before/after, JS-бюджет, 10k/8 diagnostic і тести.
 Оновлено project hub/log, me, index і old-checks-find-bugs; waiting перечитано, нових питань/рішень між проєктами немає.
 Production/SLO не підтверджено. qmd update зупинився на dirty ddd-wiki; matviiv-wiki переіндексовано окремо зі збереженням 16 контекстів.
+
+## [2026-11-02] ingest | module.build наступні зміни архітектури
+
+[[2026-11-02-module-build-architecture-research]]: дві проби, source/AST graph і план 952ce67; runtime не змінено.
+Оновлено hub/log, попередній огляд, me, theme та index; waiting перечитано, нових питань і прийнятих міжпроєктних рішень немає.
+qmd update заблокований dirty ddd-wiki; для matviiv-wiki використано окреме переіндексування зі збереженням 16 контекстів.

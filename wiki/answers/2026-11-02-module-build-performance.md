@@ -4,6 +4,7 @@ title: "module.build архітектура та оптимізація прод
 created: 2026-11-02
 updated: 2026-11-02
 sources:
+  - raw/projects/penpot-ai/2026-11-02-module-build-architecture-research.md
   - raw/projects/penpot-ai/2026-11-02-module-build-performance.md
 tags: [module-build, architecture, performance, testing]
 ---
@@ -96,3 +97,9 @@ build, typecheck, lint, architecture, generated docs і diff check також PA
 Докази попередніх access/persistence-PG перевірок належать `b7265dc`; у цій сесії ці окремі suites не повторювали.
 Серверну реалізацію доступу/збереження не змінено. Не перевірено весь role/endpoint matrix, реальне photo-навантаження,
 усі lazy routes, desktop або production deployment. **Коміт локальний; push, PR і розгортання не виконувалися.**
+
+## Продовження дослідження 2026-11-02
+
+[[2026-11-02-module-build-architecture-research]] перетворює попередні кандидати на відтворені приклади:
+дублі завантажень медіа, повторне encode при cache hit, переповнення стека й різні правила preview.
+План `952ce67` документаційний; runtime-фікси `eacfe7a` з цієї сторінки лишаються останніми впровадженими.

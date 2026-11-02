@@ -4,6 +4,7 @@ title: "Me"
 created: 2026-07-26
 updated: 2026-11-02
 sources:
+  - raw/projects/penpot-ai/2026-11-02-module-build-architecture-research.md
   - raw/projects/penpot-ai/2026-11-02-module-build-performance.md
   - raw/projects/penpot-ai/2026-11-02-module-build-audit-fixes.md
   - raw/projects/penpot-ai/2026-11-02-module-build-bug-audit.md
@@ -134,6 +135,9 @@ tags: []
 питання до wiki — [[questions]]; збережені відповіді — `answers/`.
 
 ## Зараз (2026-11-02)
+
+02.11: [[module-build]] — дослідження `952ce67`: scheduler, єдиний обхід дерева та revision-first reads
+обґрунтовано пробами; нові фікси поки не реалізовані. [[2026-11-02-module-build-architecture-research]].
 
 02.11: [[module-build]] — після аудиту `b7265dc` додано оптимізації `eacfe7a` на тій самій гілці:
 дерево/експорт без повторних сканувань, JS входу −82,9%, 1075 unit та browser/full-stack PASS.

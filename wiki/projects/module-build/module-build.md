@@ -5,6 +5,7 @@ created: 2026-10-03
 updated: 2026-11-02
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-11-02-module-build-architecture-research.md
   - raw/projects/penpot-ai/2026-11-02-module-build-performance.md
   - raw/projects/penpot-ai/2026-11-02-module-build-audit-fixes.md
   - raw/projects/penpot-ai/2026-11-02-module-build-bug-audit.md
@@ -275,6 +276,10 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
 
 ## Зараз (2026-11-02)
 
+02.11, `952ce67` — дослідження на runtime `eacfe7a`: відтворено дублікати медіа, зайву серіалізацію,
+stack overflow глибокого export і різні дерева preview/editor. План: scheduler → canonical iterator → revision-first reads.
+Останній огляд — [[2026-11-02-module-build-architecture-research]]; нові runtime-фікси ще не впроваджено.
+
 02.11, `eacfe7a`, та сама `fix/audit-access-and-data`: дерево/експорт без повторних сканувань, JS входу −82,9%, New file чекає даних.
 1075 unit, 4 browser, 6 built smoke та 2 цільові full-stack PASS. Останній огляд — [[2026-11-02-module-build-performance]].
 Далі: preview serialization, фото/GPU та глибокі дерева; file-level media provenance також відкрита. Не розгорнуто.
@@ -473,6 +478,8 @@ Offline conflict policy й NFR — [[waiting]];
 ізольовані архітектурні тести за 2026-10-13 описано вище.
 
 ## Сторінки проєкту
+
+- [[2026-11-02-module-build-architecture-research]] — відтворені архітектурні слабкості та п'ять етапів покращення
 
 - [[2026-11-02-module-build-performance]] — виміряні оптимізації дерева, експорту й стартового JS; серверні та GPU обмеження
 
