@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-11-02
 sources:
+  - raw/projects/penpot-ai/2026-11-02-module-build-lifecycle-research.md
   - raw/projects/penpot-ai/2026-11-02-module-build-architecture-research.md
   - raw/projects/penpot-ai/2026-11-02-module-build-performance.md
   - raw/projects/penpot-ai/2026-11-02-module-build-audit-fixes.md
@@ -212,6 +213,12 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-11-02] Lifecycle-дослідження
+
+`e94f46e`, та сама `fix/audit-access-and-data`: чотири відкриті lifecycle findings, runtime незмінний.
+Built UI 2/2 workspace race; isolated queue/font probes; 1075 tests і static checks PASS.
+[[2026-11-02-module-build-lifecycle-research]]; без push/deploy.
 
 ## [2026-11-02] Подальше дослідження архітектури
 

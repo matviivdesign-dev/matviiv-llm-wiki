@@ -4,6 +4,7 @@ title: "module.build наступні зміни архітектури"
 created: 2026-11-02
 updated: 2026-11-02
 sources:
+  - raw/projects/penpot-ai/2026-11-02-module-build-lifecycle-research.md
   - raw/projects/penpot-ai/2026-11-02-module-build-architecture-research.md
 tags: [module-build, architecture, performance, research]
 ---
@@ -116,3 +117,6 @@ encode work та event-loop delay; потім вводити admission до му
 Тимчасові проби прибрано з checkout і збережено в raw з інструкціями відтворення.
 Browser і PG suites для документаційного коміту не повторювали; production FPS, memory budgets і SLO не встановлено.
 **План локально закомічений; runtime-фікси нових знахідок ще не реалізовані. Push/deploy не було.**
+
+Продовження 02.11: [[2026-11-02-module-build-lifecycle-research]] — scheduler має враховувати споживачів і lifecycle,
+а dashboard/chat потребують окремих identity/finalization guards. Нові знахідки ще не виправлені.

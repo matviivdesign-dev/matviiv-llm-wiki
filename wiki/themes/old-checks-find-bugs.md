@@ -4,6 +4,7 @@ title: Перенос старих перевірок знаходить спр�
 created: 2026-10-15
 updated: 2026-11-02
 sources:
+  - raw/projects/penpot-ai/2026-11-02-module-build-lifecycle-research.md
   - raw/projects/penpot-ai/2026-11-02-module-build-architecture-research.md
   - raw/projects/penpot-ai/2026-11-02-module-build-performance.md
   - raw/projects/penpot-ai/2026-11-02-module-build-bug-audit.md
@@ -58,3 +59,6 @@ e2e, менші за старі, і пункт 8 етапу 4 [[module-build-rew
 02.11, [[2026-11-02-module-build-architecture-research]]: тест одного asset in-flight був зелений, але два виклики
 з чергою по 12 картинок дали 18 fetch. Широкий export-тест не виявляв переповнення стека глибокого дерева.
 Узагальнення перевірки залежить від форми даних і перекриття життєвих циклів, не лише від кількості вузлів.
+
+02.11, [[2026-11-02-module-build-lifecycle-research]]: тест фінального save з idle-черги не покривав ACK старого in-flight запису.
+Перестановка двох completion змінює результат; guard початкового loading не захищає від старої відповіді іншого workspace.

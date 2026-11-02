@@ -19,6 +19,8 @@ tags: []
 
 ## Answers
 
+- [[2026-11-02-module-build-lifecycle-research]] — workspace race, final-save ordering та шрифтові lifecycle gaps; план виправлень
+
 - [[2026-11-02-module-build-architecture-research]] — 952ce67: медіачерга, дерево, ревізії та поетапні межі редактора/сервера
 - [[2026-11-02-module-build-performance]] — eacfe7a: швидші дерево й експорт, JS входу −82,9%; межі серверних і фото-вимірів
 - [[2026-11-02-module-build-bug-audit]] — сім знахідок і локальні фікси b7265dc; 1072 тести, медіаізоляція ще часткова

@@ -5,6 +5,7 @@ created: 2026-10-03
 updated: 2026-11-02
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-11-02-module-build-lifecycle-research.md
   - raw/projects/penpot-ai/2026-11-02-module-build-architecture-research.md
   - raw/projects/penpot-ai/2026-11-02-module-build-performance.md
   - raw/projects/penpot-ai/2026-11-02-module-build-audit-fixes.md
@@ -276,12 +277,15 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
 
 ## Зараз (2026-11-02)
 
+02.11, `e94f46e` — останній огляд: [[2026-11-02-module-build-lifecycle-research]]. Workspace race відтворено в built UI;
+queue/font probes знайшли втрату фінального save та late relayout. Відкрито; пріоритет — workspace identity і final-save barrier.
+
 02.11, `952ce67` — дослідження на runtime `eacfe7a`: відтворено дублікати медіа, зайву серіалізацію,
 stack overflow глибокого export і різні дерева preview/editor. План: scheduler → canonical iterator → revision-first reads.
-Останній огляд — [[2026-11-02-module-build-architecture-research]]; нові runtime-фікси ще не впроваджено.
+Попередній огляд — [[2026-11-02-module-build-architecture-research]]; нові runtime-фікси ще не впроваджено.
 
 02.11, `eacfe7a`, та сама `fix/audit-access-and-data`: дерево/експорт без повторних сканувань, JS входу −82,9%, New file чекає даних.
-1075 unit, 4 browser, 6 built smoke та 2 цільові full-stack PASS. Останній огляд — [[2026-11-02-module-build-performance]].
+1075 unit, 4 browser, 6 built smoke та 2 цільові full-stack PASS. Попередній огляд — [[2026-11-02-module-build-performance]].
 Далі: preview serialization, фото/GPU та глибокі дерева; file-level media provenance також відкрита. Не розгорнуто.
 
 Попередній зріз аудиту:

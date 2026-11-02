@@ -4,6 +4,7 @@ title: "Me"
 created: 2026-07-26
 updated: 2026-11-02
 sources:
+  - raw/projects/penpot-ai/2026-11-02-module-build-lifecycle-research.md
   - raw/projects/penpot-ai/2026-11-02-module-build-architecture-research.md
   - raw/projects/penpot-ai/2026-11-02-module-build-performance.md
   - raw/projects/penpot-ai/2026-11-02-module-build-audit-fixes.md
@@ -135,6 +136,9 @@ tags: []
 питання до wiki — [[questions]]; збережені відповіді — `answers/`.
 
 ## Зараз (2026-11-02)
+
+02.11: [[2026-11-02-module-build-lifecycle-research]] — workspace race відтворено в UI, final-save race і шрифтові lifecycle gaps — у probes.
+Документація `e94f46e` на тій самій гілці; нових runtime-фіксів немає.
 
 02.11: [[module-build]] — дослідження `952ce67`: scheduler, єдиний обхід дерева та revision-first reads
 обґрунтовано пробами; нові фікси поки не реалізовані. [[2026-11-02-module-build-architecture-research]].
