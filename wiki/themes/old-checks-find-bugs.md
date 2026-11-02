@@ -4,6 +4,7 @@ title: Перенос старих перевірок знаходить спр�
 created: 2026-10-15
 updated: 2026-11-02
 sources:
+  - raw/projects/penpot-ai/2026-11-02-module-build-commercial-assessment.md
   - raw/projects/penpot-ai/2026-11-02-module-build-production-deploy.md
   - raw/projects/penpot-ai/2026-11-02-module-build-deploy-rehearsal.md
   - raw/projects/penpot-ai/2026-11-02-module-build-single-server-resources.md
@@ -88,3 +89,6 @@ e2e, менші за старі, і пункт 8 етапу 4 [[module-build-rew
 
 Пізніше 02.11, [[2026-11-02-module-build-production-deploy]]: дозволений cutover виконано з явним відомим обмеженням.
 Backup integrity, delivery і legacy availability — різні результати:227 файлів цілі,14 прив’язок недоступні.
+
+02.11, [[2026-11-02-module-build-commercial-assessment]]: регресійні/навантажувальні перевірки підтверджують лише свої сценарії.
+Готовність продавати потребує окремого доказу користі, оплати й повторного використання; тестовий лічильник цього не доводить.

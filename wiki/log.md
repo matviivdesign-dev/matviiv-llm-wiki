@@ -2438,3 +2438,9 @@ Live cutover не виконано: 14 legacy pairs без незалежних 
 [[2026-11-02-module-build-production-deploy]]: повторний наказ виконано, main/production bd8ecc5; live22/0,ready/public smoke PASS.
 227 assets цілі,14 unverified pairs не adopted. Оновлено hub/log/me/theme/index/waiting; права не атестовано.
 Міжпроєктного рішення немає; qmd оновлюється зі збереженням16 contexts.
+
+## [2026-11-02] query | module.build комерційний потенціал
+
+[[2026-11-02-module-build-commercial-assessment]]: raw із первинними джерелами, платний пілот як гіпотеза; старий selling-огляд позначено історичним.
+Оновлено hub/log/me/theme/index/waiting. Рішення про продаж/тариф не прийнято; billing і runtime незмінні.
+qmd query виконано; індекс оновлюється зі збереженням16 contexts.

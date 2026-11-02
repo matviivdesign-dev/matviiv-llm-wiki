@@ -194,3 +194,5 @@ _Порожньо._
 - [[2026-11-02-module-build-deploy-rehearsal]] — push і серверна збірка; міграція на копії PASS, live cutover блокує legacy media provenance
 
 - [[2026-11-02-module-build-production-deploy]] — main і production bd8ecc5; міграція й smoke PASS, 14 legacy-прив’язок поки недоступні
+
+- [[2026-11-02-module-build-commercial-assessment]] — комерційна оцінка: вузький платний пілот, перевірка користі й ціни; запуск ще не погоджено

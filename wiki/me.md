@@ -4,6 +4,7 @@ title: "Me"
 created: 2026-07-26
 updated: 2026-11-02
 sources:
+  - raw/projects/penpot-ai/2026-11-02-module-build-commercial-assessment.md
   - raw/projects/penpot-ai/2026-11-02-module-build-production-deploy.md
   - raw/projects/penpot-ai/2026-11-02-module-build-deploy-rehearsal.md
   - raw/projects/penpot-ai/2026-11-02-module-build-single-server-resources.md
@@ -142,6 +143,9 @@ tags: []
 питання до wiki — [[questions]]; збережені відповіді — `answers/`.
 
 ## Зараз (2026-11-02)
+
+02.11: Богдан оцінює продаж [[module-build]]; [[2026-11-02-module-build-commercial-assessment]] пропонує платний пілот для дизайнерів/студій.
+Це рекомендація, не ухвалений тариф чи дозвіл запускати оплату.
 
 02.11: [[2026-11-02-module-build-production-deploy]] — `bd8ecc5` у main, робочій гілці та production.
 Міграція22/0, ready і public smoke PASS;227 старих медіафайлів цілі.14 непідтверджених media pairs

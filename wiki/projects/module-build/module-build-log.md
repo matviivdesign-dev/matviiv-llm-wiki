@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-11-02
 sources:
+  - raw/projects/penpot-ai/2026-11-02-module-build-commercial-assessment.md
   - raw/projects/penpot-ai/2026-11-02-module-build-production-deploy.md
   - raw/projects/penpot-ai/2026-11-02-module-build-deploy-rehearsal.md
   - raw/projects/penpot-ai/2026-11-02-module-build-single-server-resources.md
@@ -219,6 +220,11 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## 2026-11-02 — комерційна оцінка
+
+[[2026-11-02-module-build-commercial-assessment]]: актуальні конкурентні сторінки/умови й поточний rewrite; пропозиція платного пілоту.
+Попит/ціна не доведені; жодних billing, продажів, повідомлень чи product code змін. Старий selling-огляд позначено історичним.
 
 ## [2026-11-02] LOD, GPU cleanup і bounded queues для одного сервера
 

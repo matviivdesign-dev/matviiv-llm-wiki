@@ -2,13 +2,26 @@
 type: project
 title: "module.build — чи можна продавати"
 created: 2026-10-06
-updated: 2026-10-08
+updated: 2026-11-02
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-11-02-module-build-commercial-assessment.md
   - raw/projects/penpot-ai/2026-10-06-selling-research.md
 tags: []
 ---
 # module.build — чи можна продавати
+
+## Поточна оцінка — 2026-11-02
+
+[[2026-11-02-module-build-commercial-assessment]]: для нинішнього module.build-next запропоновано вузький платний пілот,
+а не підтверджено масовий запуск. Попит, ціна й unit economics не виміряні; Богдан не ухвалював тариф/запуск.
+Перед платною експлуатацією — media availability, чистий onboarding/export, операційна підтримка та
+ліцензійна перевірка фактичної збірки. Поточні Terms не описують платежі/повернення.
+
+**Нижче — історичний огляд 06–08.10 старого Penpot-форку.** Його конкретні файли, статуси й висновки
+не є поточною комерційною або юридичною перевіркою rewrite; провайдерні умови перевірено повторно у новому огляді.
+
+## Історичне дослідження старого форку
 
 Частина [[module-build]]. Джерело: `raw/projects/penpot-ai/2026-10-06-selling-research.md`
 (дослідження 2026-10-06: перевірка коду в `~/penpot`, ліцензія Penpot, торгова марка, MPL-2.0,

@@ -4,6 +4,7 @@ title: "Чекає на Богдана"
 created: 2026-10-12
 updated: 2026-11-02
 sources:
+  - raw/projects/penpot-ai/2026-11-02-module-build-commercial-assessment.md
   - raw/projects/penpot-ai/2026-11-02-module-build-production-deploy.md
   - raw/projects/penpot-ai/2026-11-02-module-build-deploy-rehearsal.md
   - raw/projects/penpot-ai/2026-11-02-module-build-single-server-resources.md
@@ -507,3 +508,6 @@ ingest: що вирішено — закреслюється з датою й л
 - 2026-10-12 — qmd: колекція `ddd-wiki` має update-cmd `git pull --rebase`, який падає на гілці без upstream і обриває
   `qmd update` для всіх колекцій. Прибрати команду (`qmd collection update-cmd ddd-wiki ''`) або дати гілці upstream —
   рішення за тобою, бо це налаштування робочої wiki.
+
+- 2026-11-02 — [[2026-11-02-module-build-commercial-assessment]]: для рішення про продаж треба обрати першу аудиторію/сценарій
+  і погодити формат платного пілоту.5–10 users,$19–29/місяць — пропозиція асистента, не рішення Богдана; оплата не запущена.
