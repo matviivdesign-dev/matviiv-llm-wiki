@@ -125,6 +125,7 @@ _Порожньо._
 - [[module-build-decisions]] — рішення з причинами, 2026-10-03 → 10-09: вбудовування, провайдери, WebGL, рендер, Animate, 3D, тема
 - [[2026-11-02-module-build-workspace-integrations]] — module.build: GitHub і Vercel підключає робочий простір будь-якої агенції
 - [[2026-11-02-module-build-ade-shared-room]] — module.build: ADE як спільна кімната; worktree завжди, main лише через PR.
+- [[2026-11-03-module-build-agent-quality-measured]] — module.build: якість агента міряємо до/після; малює auto layout або HTML, не координатами.
 - [[module-build-open-issues]] — старий застосунок: ризики, знайдене аудитами й не виправлене, обмеження, ідеї
 - [[module-build-architecture]] — старий застосунок: nginx-інжект, SES-пісочниця, міст Claude Code, розкладка, WebGL-хук, модулі
 - [[module-build-architecture-audit]] — аудит 2026-10-09: 11 головних ризиків, проблеми по шарах, що виправлено
@@ -142,6 +143,7 @@ _Порожньо._
 - [[module-build-flow]] — Nodes-файли: ноди для картинок як у Weavy, React Flow + ComfyUI (FLUX.2), дослідження open source
 - [[module-build-pen3d]] — Pen 3D: 3D-редактор як Spline окремим типом файлу, сцени як шари в макетах, генерація, якість рендера
 - [[module-build-make]] — Make-файли: робочий React-застосунок, який будує агент, як у Figma Make; превʼю в пісочниці
+- [[module-build-agent-quality]] — план якості генерації агента: чесні інструменти, мірило, auto layout і HTML → шари, приклади, відбір
 - [[module-build-3d-research]] — дослідження 2026-10-07: open-source редактори 3D, бібліотеки, генерація моделей
 - [[module-build-linkedin]] — пости для LinkedIn: бортовий журнал розробника, 7 записів 2026-10-03 → 09
 
