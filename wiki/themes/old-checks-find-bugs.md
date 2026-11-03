@@ -2,8 +2,9 @@
 type: theme
 title: Перенос старих перевірок знаходить справжні баги нового застосунку
 created: 2026-10-15
-updated: 2026-11-02
+updated: 2026-11-03
 sources:
+  - raw/projects/penpot-ai/2026-11-03-module-build-server-economics.md
   - raw/projects/penpot-ai/2026-11-02-module-build-commercial-assessment.md
   - raw/projects/penpot-ai/2026-11-02-module-build-production-deploy.md
   - raw/projects/penpot-ai/2026-11-02-module-build-deploy-rehearsal.md
@@ -92,3 +93,6 @@ Backup integrity, delivery і legacy availability — різні результ�
 
 02.11, [[2026-11-02-module-build-commercial-assessment]]: регресійні/навантажувальні перевірки підтверджують лише свої сценарії.
 Готовність продавати потребує окремого доказу користі, оплати й повторного використання; тестовий лічильник цього не доводить.
+
+03.11, [[2026-11-03-module-build-server-economics]]: навіть реальні low-load CPU/RAM metrics не встановлюють user-capacity.
+Фіксовані ресурси дешево діляться на платників, але30повних копій множать storage; сценарій витрат потребує retention і пікових тимчасових файлів.

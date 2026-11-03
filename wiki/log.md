@@ -2,7 +2,7 @@
 type: hub
 title: "Log"
 created: 2026-07-26
-updated: 2026-11-02
+updated: 2026-11-03
 sources:
   - raw/projects/penpot-ai/2026-11-02-module-build-server-media-research.md
   - raw/projects/penpot-ai/2026-11-02-module-build-lifecycle-research.md
@@ -2444,3 +2444,8 @@ Live cutover не виконано: 14 legacy pairs без незалежних 
 [[2026-11-02-module-build-commercial-assessment]]: raw із первинними джерелами, платний пілот як гіпотеза; старий selling-огляд позначено історичним.
 Оновлено hub/log/me/theme/index/waiting. Рішення про продаж/тариф не прийнято; billing і runtime незмінні.
 qmd query виконано; індекс оновлюється зі збереженням16 contexts.
+
+## [2026-11-03] query | module.build: економіка сервера
+
+[[2026-11-03-module-build-server-economics]] — read-only probe production`06b5cec`, агрегати SQL/sysstat, публічні ціни й модель retention.
+Оновлено project hub/log/selling, me/waiting/index/theme; нового cross-project рішення немає. Production не змінено; output локальний.

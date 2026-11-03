@@ -2,8 +2,9 @@
 type: hub
 title: "Me"
 created: 2026-07-26
-updated: 2026-11-02
+updated: 2026-11-03
 sources:
+  - raw/projects/penpot-ai/2026-11-03-module-build-server-economics.md
   - raw/projects/penpot-ai/2026-11-02-module-build-commercial-assessment.md
   - raw/projects/penpot-ai/2026-11-02-module-build-production-deploy.md
   - raw/projects/penpot-ai/2026-11-02-module-build-deploy-rehearsal.md
@@ -142,7 +143,11 @@ tags: []
 Хаб персональної wiki. Оновлюється після кожного ingest. Що чекає на мої рішення — [[waiting]]; контрольні
 питання до wiki — [[questions]]; збережені відповіді — `answers/`.
 
-## Зараз (2026-11-02)
+## Зараз (2026-11-03)
+
+03.11: [[2026-11-03-module-build-server-economics]] — Богдан оцінює витрати й запас module.build; read-only probe та умовна модель.
+Найближчий видимий ризик росту —30повних локальних бекапів, не нинішній середній CPU.
+Тариф, покупку сховища й інфраструктурні зміни не ухвалено.
 
 02.11: Богдан оцінює продаж [[module-build]]; [[2026-11-02-module-build-commercial-assessment]] пропонує платний пілот для дизайнерів/студій.
 Це рекомендація, не ухвалений тариф чи дозвіл запускати оплату.

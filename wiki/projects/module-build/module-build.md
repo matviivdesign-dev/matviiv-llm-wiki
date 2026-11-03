@@ -2,9 +2,10 @@
 type: project
 title: "module.build"
 created: 2026-10-03
-updated: 2026-11-02
+updated: 2026-11-03
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-11-03-module-build-server-economics.md
   - raw/projects/penpot-ai/2026-11-02-module-build-commercial-assessment.md
   - raw/projects/penpot-ai/2026-11-02-module-build-production-deploy.md
   - raw/projects/penpot-ai/2026-11-02-module-build-deploy-rehearsal.md
@@ -282,11 +283,14 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
   [[module-build-setup]]). Рішення про сервер не прийнято — TBD. 2026-10-09 Богдан: «Можеш все фіксанути. І
   підготувати продукт до проду і спільного використання» — де й як саме сервер, ще TBD.
 
-## Зараз (2026-11-02)
+## Зараз (2026-11-03)
 
-Остання оцінка: [[2026-11-02-module-build-commercial-assessment]] — платний пілот запропоновано; попит/ціна не підтверджені, запуск не погоджений.
+Останній огляд: [[2026-11-03-module-build-server-economics]] — live2vCPU/4GB/80GB, production`06b5cec`;
+CPU/RAM мають запас, але30повних локальних копій прискорюють заповнення диска. Це умовна економічна модель, не user-capacity гарантія.
 
-02.11, **`bd8ecc5`** — останній огляд: [[2026-11-02-module-build-production-deploy]].
+Попередня комерційна оцінка: [[2026-11-02-module-build-commercial-assessment]] — платний пілот запропоновано; попит/ціна не підтверджені, запуск не погоджений.
+
+Історичний стан02.11, **`bd8ecc5`** — огляд: [[2026-11-02-module-build-production-deploy]].
 `main`, та сама `fix/audit-access-and-data` і production збігаються. Runtime зі збірки `033f993`;
 фінальний коміт лише документує delivery. Live migration22/0, ready OK, public browser/assets/access smoke PASS.
 Backup перевірено; усі227 медіафайлів збережені byte-for-byte.14 старих медіа-прив’язок не підтверджені:

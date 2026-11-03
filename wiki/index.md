@@ -2,7 +2,7 @@
 type: hub
 title: "Index"
 created: 2026-07-26
-updated: 2026-11-02
+updated: 2026-11-03
 sources: []
 tags: []
 ---
@@ -18,6 +18,8 @@ tags: []
 - [[questions]] — 10 контрольних питань до wiki і результати перевірок на Lint
 
 ## Answers
+
+- [[2026-11-03-module-build-server-economics]] — ресурси live-сервера, витрати, 30 повних бекапів і умовний строк заповнення диска
 
 - [[2026-11-02-module-build-single-server-resources]] — LOD, GPU cleanup, original export і bounded queues для одного сервера; тести й межі
 - [[2026-11-02-module-build-measured-optimization]] — decode/React/save оптимізації, 100-session owned-PG probes та обмеження

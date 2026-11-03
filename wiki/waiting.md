@@ -2,8 +2,9 @@
 type: hub
 title: "Чекає на Богдана"
 created: 2026-10-12
-updated: 2026-11-02
+updated: 2026-11-03
 sources:
+  - raw/projects/penpot-ai/2026-11-03-module-build-server-economics.md
   - raw/projects/penpot-ai/2026-11-02-module-build-commercial-assessment.md
   - raw/projects/penpot-ai/2026-11-02-module-build-production-deploy.md
   - raw/projects/penpot-ai/2026-11-02-module-build-deploy-rehearsal.md
@@ -89,6 +90,9 @@ sources:
 tags: []
 ---
 # Чекає на Богдана
+
+- [ ] 2026-11-03: для [[2026-11-03-module-build-server-economics]] уточнити фактичний місячний рахунок Hetzner і чи є Cloud Backups.
+  Поки використано публічний CPX22€19,99 ізIPv4 безПДВ; це не підтверджений рахунок.
 
 Одна сторінка на всю wiki: рішення й відповіді, яких бракує, з датою, коли питання виникло. Оновлюється на кожен
 ingest: що вирішено — закреслюється з датою й лінком на рішення; що висить понад місяць — Lint підсвічує.

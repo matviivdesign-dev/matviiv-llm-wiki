@@ -2,16 +2,23 @@
 type: project
 title: "module.build — чи можна продавати"
 created: 2026-10-06
-updated: 2026-11-02
+updated: 2026-11-03
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-11-03-module-build-server-economics.md
   - raw/projects/penpot-ai/2026-11-02-module-build-commercial-assessment.md
   - raw/projects/penpot-ai/2026-10-06-selling-research.md
 tags: []
 ---
 # module.build — чи можна продавати
 
-## Поточна оцінка — 2026-11-02
+## Оновлення економіки — 2026-11-03
+
+[[2026-11-03-module-build-server-economics]]: виміряно нинішні ресурси й модель диска/витрат;30локальних повних копій множать ріст медіа.
+€19,99/month — публічний орієнтир CPX22; реальний рахунок і витрати AI/support не підтверджені.
+Операційна модель не доводить willingness-to-pay чи місткість на100людей.
+
+## Попередня оцінка — 2026-11-02
 
 [[2026-11-02-module-build-commercial-assessment]]: для нинішнього module.build-next запропоновано вузький платний пілот,
 а не підтверджено масовий запуск. Попит, ціна й unit economics не виміряні; Богдан не ухвалював тариф/запуск.
