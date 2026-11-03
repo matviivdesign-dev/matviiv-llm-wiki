@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-11-03
 sources:
+  - raw/projects/penpot-ai/2026-11-03-module-build-subscription-economics.md
   - raw/projects/penpot-ai/2026-11-03-module-build-server-economics.md
   - raw/projects/penpot-ai/2026-11-02-module-build-commercial-assessment.md
   - raw/projects/penpot-ai/2026-11-02-module-build-production-deploy.md
@@ -221,6 +222,12 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-11-03] Економіка підписок
+
+[[2026-11-03-module-build-subscription-economics]]: комісії, повернення, підтримка, AI, річна оплата й залучення.
+Сценарій €29 BYO дає €23,47 внеску/платника і €2297 при 100 платниках до marketing/development/taxes.
+€50 fixed і змінні витрати — явні припущення, не рахунки; тарифи не ухвалено, billing/runtime не змінено.
 
 ## [2026-11-03] Економіка сервера та retention
 

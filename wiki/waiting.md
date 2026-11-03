@@ -4,6 +4,7 @@ title: "Чекає на Богдана"
 created: 2026-10-12
 updated: 2026-11-03
 sources:
+  - raw/projects/penpot-ai/2026-11-03-module-build-subscription-economics.md
   - raw/projects/penpot-ai/2026-11-03-module-build-server-economics.md
   - raw/projects/penpot-ai/2026-11-02-module-build-commercial-assessment.md
   - raw/projects/penpot-ai/2026-11-02-module-build-production-deploy.md
@@ -90,6 +91,9 @@ sources:
 tags: []
 ---
 # Чекає на Богдана
+
+- [ ] 2026-11-03: для [[2026-11-03-module-build-subscription-economics]] вибрати напрям пілоту: власний AI користувача чи включений обмежений AI-бюджет.
+  €19/29/49 — сценарії, не затверджені тарифи; реальні AI/support/CAC ще треба виміряти.
 
 - [ ] 2026-11-03: для [[2026-11-03-module-build-server-economics]] уточнити фактичний місячний рахунок Hetzner і чи є Cloud Backups.
   Поки використано публічний CPX22€19,99 ізIPv4 безПДВ; це не підтверджений рахунок.

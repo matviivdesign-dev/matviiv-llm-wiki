@@ -4,6 +4,7 @@ title: Перенос старих перевірок знаходить спр�
 created: 2026-10-15
 updated: 2026-11-03
 sources:
+  - raw/projects/penpot-ai/2026-11-03-module-build-subscription-economics.md
   - raw/projects/penpot-ai/2026-11-03-module-build-server-economics.md
   - raw/projects/penpot-ai/2026-11-02-module-build-commercial-assessment.md
   - raw/projects/penpot-ai/2026-11-02-module-build-production-deploy.md
@@ -96,3 +97,6 @@ Backup integrity, delivery і legacy availability — різні результ�
 
 03.11, [[2026-11-03-module-build-server-economics]]: навіть реальні low-load CPU/RAM metrics не встановлюють user-capacity.
 Фіксовані ресурси дешево діляться на платників, але30повних копій множать storage; сценарій витрат потребує retention і пікових тимчасових файлів.
+
+03.11, [[2026-11-03-module-build-subscription-economics]]: покриття сервера двома платниками не дорівнює окупності продукту.
+Комісії, support time, AI та вартість заміни відписок змінюють поріг; усі припущення відокремлені від фактичних рахунків.

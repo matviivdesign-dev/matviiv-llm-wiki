@@ -19,6 +19,8 @@ tags: []
 
 ## Answers
 
+- [[2026-11-03-module-build-subscription-economics]] — тарифи, комісії, AI, підтримка, річна оплата та пороги окупності
+
 - [[2026-11-03-module-build-server-economics]] — ресурси live-сервера, витрати, 30 повних бекапів і умовний строк заповнення диска
 
 - [[2026-11-02-module-build-single-server-resources]] — LOD, GPU cleanup, original export і bounded queues для одного сервера; тести й межі

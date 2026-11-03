@@ -5,12 +5,18 @@ created: 2026-10-06
 updated: 2026-11-03
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-11-03-module-build-subscription-economics.md
   - raw/projects/penpot-ai/2026-11-03-module-build-server-economics.md
   - raw/projects/penpot-ai/2026-11-02-module-build-commercial-assessment.md
   - raw/projects/penpot-ai/2026-10-06-selling-research.md
 tags: []
 ---
 # module.build — чи можна продавати
+
+## Підписки — 2026-11-03
+
+[[2026-11-03-module-build-subscription-economics]]: €19 пілот / €29 стандарт із власним AI; €49 із AI-собівартістю ≤€10 — гіпотези.
+Модель включає платіжну комісію, резерв повернень, підтримку та витрати сховища; це не чистий прибуток чи підтверджений попит.
 
 ## Оновлення економіки — 2026-11-03
 

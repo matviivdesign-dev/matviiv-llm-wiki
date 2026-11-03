@@ -2449,3 +2449,8 @@ qmd query виконано; індекс оновлюється зі збере�
 
 [[2026-11-03-module-build-server-economics]] — read-only probe production`06b5cec`, агрегати SQL/sysstat, публічні ціни й модель retention.
 Оновлено project hub/log/selling, me/waiting/index/theme; нового cross-project рішення немає. Production не змінено; output локальний.
+
+## [2026-11-03] query | module.build: економіка підписок
+
+[[2026-11-03-module-build-subscription-economics]] — явні припущення, розрахунок Decimal, поточні платіжні тарифи й sensitivity.
+Оновлено hub/log/selling/me/waiting/index/theme; нового рішення немає. Тарифи, billing і сервер не змінено.

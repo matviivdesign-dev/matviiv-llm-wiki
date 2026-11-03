@@ -4,6 +4,7 @@ title: "Me"
 created: 2026-07-26
 updated: 2026-11-03
 sources:
+  - raw/projects/penpot-ai/2026-11-03-module-build-subscription-economics.md
   - raw/projects/penpot-ai/2026-11-03-module-build-server-economics.md
   - raw/projects/penpot-ai/2026-11-02-module-build-commercial-assessment.md
   - raw/projects/penpot-ai/2026-11-02-module-build-production-deploy.md
@@ -144,6 +145,9 @@ tags: []
 питання до wiki — [[questions]]; збережені відповіді — `answers/`.
 
 ## Зараз (2026-11-03)
+
+03.11: [[2026-11-03-module-build-subscription-economics]] — Богдан рахує тарифну економіку module.build.
+Розглянуто BYO та обмежений AI-бюджет; тариф/модель AI ще не вибрані, платежів не запускали.
 
 03.11: [[2026-11-03-module-build-server-economics]] — Богдан оцінює витрати й запас module.build; read-only probe та умовна модель.
 Найближчий видимий ризик росту —30повних локальних бекапів, не нинішній середній CPU.
