@@ -4,6 +4,7 @@ title: Перенос старих перевірок знаходить спр�
 created: 2026-10-15
 updated: 2026-11-04
 sources:
+  - raw/projects/penpot-ai/2026-11-04-figma-image-storage-sources.md
   - raw/projects/penpot-ai/2026-11-04-module-build-image-storage-research.md
   - raw/projects/penpot-ai/2026-11-04-module-build-offsite-backup-plan.md
   - raw/projects/penpot-ai/2026-11-03-module-build-capacity-followup.md
@@ -116,3 +117,6 @@ Backup integrity, delivery і legacy availability — різні результ�
 
 04.11, [[2026-11-04-module-build-image-storage]]:36,74% повторного payload доведено hash census, але це не unused media.
 Фізична дедуплікація має зберегти логічні права/історію; previews додають storage заради меншого трафіку, а LOD не замінює derivatives.
+
+04.11, [[2026-11-04-module-build-image-storage]]: API hash/reuse не доводить глобальну фізичну дедуплікацію.
+Figma high-res може бути вже зменшеним імпортом; не плутати швидкий display pipeline з архівом оригіналів.

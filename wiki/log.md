@@ -2475,3 +2475,8 @@ Production config/data не змінено; probe власного heap cap не
 
 Read-only hash census і live source:400files/202contents,148,28MB repeat payload; окрема відповідь про dedup/previews/cleanup.
 Оновлено me, хаб, журнал, index і тему; waiting без нового рішення. Жодних product/prod змін; технічний план не впроваджено.
+
+## [2026-11-04] query | Figma: зберігання зображень
+
+Офіційні S3/imageHash/high-low/4096px джерела додано до відповіді про module media; backend dedup scope лишається невідомим.
+Оновлено хаб/me/index/журнал/тему; waiting без нових питань. Жодних product/production змін.

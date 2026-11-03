@@ -4,6 +4,7 @@ title: "module.build: оптимізація зберігання зображе
 created: 2026-11-04
 updated: 2026-11-04
 sources:
+  - raw/projects/penpot-ai/2026-11-04-figma-image-storage-sources.md
   - raw/projects/penpot-ai/2026-11-04-module-build-image-storage-research.md
   - raw/projects/penpot-ai/2026-11-04-module-build-offsite-backup-plan.md
 tags: [module-build, media, storage, performance]
@@ -56,3 +57,24 @@ PNG становлять355,08MB (~88%); JPEG47,64MB. Найбільший фа�
 **Перший крок саме для медіа — дедуплікація збережених байтів; наступний — серверні прев'ю.**
 37% — виміряний потенціал поточної вибірки, не гарантія майбутньої економії або user-capacity.
 План збережено; нічого не впроваджено чи розгорнуто. Історія — [[module-build-log]], патерн — [[old-checks-find-bugs]].
+
+## Як це влаштовано у Figma — перевірено04.11
+
+Богдан: «як фігма працює з зображеннями. як вони їх зберігають?».
+[Джерела й межі висновків](../../raw/projects/penpot-ai/2026-11-04-figma-image-storage-sources.md).
+
+- **Окреме object storage:** [Governance+](https://help.figma.com/hc/en-us/articles/31825370509591-Governance-for-Figma)
+  прямо вказує AWS S3 для uploaded images/videos і file checkpoints.
+- **Посилання за вмістом:** [Image API](https://developers.figma.com/docs/plugins/api/Image/) визначає hash вмісту;
+  байти завантажуються окремо від документа. [ImagePaint](https://developers.figma.com/docs/plugins/api/Paint/)
+  містить imageHash і параметри crop/scale/filters. Кілька фігур можуть використовувати один ресурс із різними параметрами.
+- **Різні роздільності:** [Image loading](https://help.figma.com/hc/en-us/articles/360052988373-Image-loading-and-performance)
+  підтверджує high/low variants, якісні зображення у viewport, нижчу якість поза ним і high-res перед експортом.
+- **Обмеження імпорту:** [Add images](https://help.figma.com/hc/en-us/articles/360040028034-Add-images-and-videos-to-designs)
+  описує пропорційне зменшення великих assets до4096px по довшій стороні, з можливою втратою metadata.
+  Отже, high-res у Figma не гарантує початкової роздільності завантаженого оригіналу.
+
+Public API показує логічне повторне використання; глобальну фізичну дедуплікацію між командами/регіонами,
+точний набір розмірів/кодеків і retention ці джерела не встановлюють. Не називати наш256/512/1024/2048 plan точним Figma pipeline.
+Для module варто взяти розділення документа/байтів і готові display variants, а зберігання незмінного оригіналу для експорту
+залишити окремим продуктовим рішенням. Нової реалізації чи зміни даних немає.

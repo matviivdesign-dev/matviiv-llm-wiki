@@ -5,6 +5,7 @@ created: 2026-10-03
 updated: 2026-11-04
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-11-04-figma-image-storage-sources.md
   - raw/projects/penpot-ai/2026-11-04-module-build-image-storage-research.md
   - raw/projects/penpot-ai/2026-11-04-module-build-offsite-backup-plan.md
   - raw/projects/penpot-ai/2026-11-03-module-build-capacity-followup.md
@@ -290,7 +291,7 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
 
 ## Зараз (2026-11-04)
 
-Останній огляд: [[2026-11-04-module-build-image-storage]] —36,74% повторних байтів; запропоновано dedup і server previews, без змін production.
+Останній огляд: [[2026-11-04-module-build-image-storage]] —36,74% повторних байтів, план dedup/previews і перевірена схема Figma (S3/hash/variants/4096px). Production без змін.
 
 Ресурси: [[2026-11-03-module-build-server-economics]] — місткість VPS і бюджет ресурсів;10 одночасних запропоновано для пілота, максимум не виміряно.
 

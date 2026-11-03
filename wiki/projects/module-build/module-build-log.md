@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-11-04
 sources:
+  - raw/projects/penpot-ai/2026-11-04-figma-image-storage-sources.md
   - raw/projects/penpot-ai/2026-11-04-module-build-image-storage-research.md
   - raw/projects/penpot-ai/2026-11-04-module-build-offsite-backup-plan.md
   - raw/projects/penpot-ai/2026-11-03-module-build-capacity-followup.md
@@ -226,6 +227,11 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-11-04] Як Figma зберігає зображення
+
+[[2026-11-04-module-build-image-storage]]: офіційні джерела підтверджують S3, content hash, окремі bytes, high/low variants і4096px import cap.
+Глобальна фізична дедуплікація/кодеки/retention не встановлені; no module code/prod changes.
 
 ## [2026-11-04] Оптимізація зберігання зображень
 
