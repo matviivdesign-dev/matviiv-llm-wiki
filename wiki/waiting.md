@@ -148,6 +148,10 @@ ingest: що вирішено — закреслюється з датою й л
   [уточнення](../raw/notes/2026-11-03-module-build-design-kinds-thinking.md).
 - 2026-11-03 — **«Забули пароль?» (`decd294`, гілка feat/forgot-password)**: сказати «деплой»; стоїть одразу після прод
   `06b5cec` — `git push origin decd294:main` — [raw](../raw/notes/2026-11-03-module-build-forgot-password.md).
+- 2026-11-03 — **картка підключення «План / API» (`3d005db`, feat/connect-tabs)**: сказати «деплой»; частина bridge
+  («Відкрити ще раз») дійде лише з наступною збіркою Mac-апки — [raw](../raw/notes/2026-11-03-module-build-connect-tabs-share-bell.md).
+- 2026-11-03 — **поширений файл у дзвіночку (`35a32c4`, feat/share-bell)**: сказати «деплой»; і чи сповіщати ще про
+  додавання в проект і зміну ролі — [raw](../raw/notes/2026-11-03-module-build-connect-tabs-share-bell.md).
 - 2026-11-03 — **агент бачить усі сторінки (`090c4e3`)**: сказати «деплой»; лише цей фікс — `git push origin 090c4e3:main`
   (стоїть одразу після прод `06b5cec`) — [raw](../raw/notes/2026-11-03-module-build-agent-eyes-offpage.md).
 - 2026-11-03 — **режим шаблонів-прикладів для агента**: копія чи інстанс прикладу; приклади на рівні файлу чи проекту —
