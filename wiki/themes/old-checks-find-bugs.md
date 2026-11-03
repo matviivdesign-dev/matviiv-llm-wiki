@@ -4,6 +4,7 @@ title: Перенос старих перевірок знаходить спр�
 created: 2026-10-15
 updated: 2026-11-03
 sources:
+  - raw/projects/penpot-ai/2026-11-03-module-build-role-pricing.md
   - raw/projects/penpot-ai/2026-11-03-module-build-subscription-economics.md
   - raw/projects/penpot-ai/2026-11-03-module-build-server-economics.md
   - raw/projects/penpot-ai/2026-11-02-module-build-commercial-assessment.md
@@ -100,3 +101,6 @@ Backup integrity, delivery і legacy availability — різні результ�
 
 03.11, [[2026-11-03-module-build-subscription-economics]]: покриття сервера двома платниками не дорівнює окупності продукту.
 Комісії, support time, AI та вартість заміни відписок змінюють поріг; усі припущення відокремлені від фактичних рахунків.
+
+03.11, [[2026-11-03-module-build-subscription-economics]]: при $7/$20 важливі склад команди й одна комісія за її рахунок.
+Пороги потрібно рахувати за paid-role mix і support cost, а не лише загальною кількістю акаунтів.

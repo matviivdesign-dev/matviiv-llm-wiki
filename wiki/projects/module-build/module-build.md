@@ -5,6 +5,7 @@ created: 2026-10-03
 updated: 2026-11-03
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-11-03-module-build-role-pricing.md
   - raw/projects/penpot-ai/2026-11-03-module-build-subscription-economics.md
   - raw/projects/penpot-ai/2026-11-03-module-build-server-economics.md
   - raw/projects/penpot-ai/2026-11-02-module-build-commercial-assessment.md
@@ -286,7 +287,7 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
 
 ## Зараз (2026-11-03)
 
-Останній огляд: [[2026-11-03-module-build-subscription-economics]] — сценарії €19/29 BYO та €49 із лімітом AI-витрат.
+Останній огляд: [[2026-11-03-module-build-subscription-economics]] — актуальний сценарій за запитом Богдана: $7 користувач / $20 адмін.
 Усі тарифи й витрати підтримки — гіпотези; жодної оплати не ввімкнено.
 
 Ресурси сервера: [[2026-11-03-module-build-server-economics]] — live2vCPU/4GB/80GB, production`06b5cec`;

@@ -2454,3 +2454,8 @@ qmd query виконано; індекс оновлюється зі збере�
 
 [[2026-11-03-module-build-subscription-economics]] — явні припущення, розрахунок Decimal, поточні платіжні тарифи й sensitivity.
 Оновлено hub/log/selling/me/waiting/index/theme; нового рішення немає. Тарифи, billing і сервер не змінено.
+
+## [2026-11-03] query | module.build: $7 користувач / $20 адмін
+
+Оновлено [[2026-11-03-module-build-subscription-economics]] за уточненням Богдана; EUR-гіпотези позначено історичними.
+Окремі USD-припущення, комісія за команду, Decimal-перевірки. Hub/log/selling/me/waiting/index/theme узгоджено; billing/server не змінено.
