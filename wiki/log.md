@@ -2453,3 +2453,6 @@ Scale (K), Auto layout як у Figma, відступи на великих ст�
 
 ## [2026-11-03] capture | module.build: картинки без миготіння, назви бордів, Figma на вільне місце, AI place/arrange
 Три коміти поверх `5301411`, не викочені. me.md — без змін: хід проекту. Джерело: `raw/notes/2026-11-03-module-build-image-swap-names-figma-placement.md`.
+
+## [2026-11-03] capture | module.build: клік по верхньому шару, чат без сміття імпорту, помічники AI
+Чотири коміти до `b3263a2`, не викочені. me.md — без змін: хід проекту. Джерело: `raw/notes/2026-11-03-module-build-click-top-chat-trim-team.md`.
