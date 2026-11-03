@@ -2462,3 +2462,6 @@ Scale (K), Auto layout як у Figma, відступи на великих ст�
 
 ## [2026-11-03] capture | module.build: Mac-апка 1.2.15, огляд файлу-гайдбука
 `93a64f8` на проді, апка 1.2.15 опублікована. me.md — без змін: хід проекту. Джерело: `raw/notes/2026-11-03-module-build-1215-agent-busy-file-review.md`.
+
+## [2026-11-03] capture | module.build: сторінки без просвічування, чат зберігає текст
+Два коміти до `f2d6879`, не викочені. me.md — без змін: хід проекту. Джерело: `raw/notes/2026-11-03-module-build-page-switch-chat-keep.md`.
