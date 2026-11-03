@@ -4,6 +4,7 @@ title: "Me"
 created: 2026-07-26
 updated: 2026-11-04
 sources:
+  - raw/projects/penpot-ai/2026-11-04-module-build-image-storage-research.md
   - raw/projects/penpot-ai/2026-11-04-module-build-offsite-backup-plan.md
   - raw/projects/penpot-ai/2026-11-03-module-build-capacity-followup.md
   - raw/projects/penpot-ai/2026-11-03-module-build-role-pricing.md
@@ -147,7 +148,10 @@ tags: []
 Хаб персональної wiki. Оновлюється після кожного ingest. Що чекає на мої рішення — [[waiting]]; контрольні
 питання до wiki — [[questions]]; збережені відповіді — `answers/`.
 
-## Зараз (2026-11-03)
+## Зараз (2026-11-04)
+
+04.11: [[2026-11-04-module-build-image-storage]] —148,28MB повторних байтів у403,55MB assets (36,74%).
+Запропоновано спільні immutable blobs і серверні прев’ю зі збереженням оригіналів/прав; не впроваджено.
 
 03.11: [[2026-11-03-module-build-subscription-economics]] — Богдан рахує тарифну економіку module.build.
 Після заперечення ціни рівня Figma Богдан попросив сценарій $7 користувач / $20 адмін.

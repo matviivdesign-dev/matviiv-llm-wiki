@@ -2470,3 +2470,8 @@ Production config/data не змінено; probe власного heap cap не
 
 Перевірено production backup.sh і офіційні Storage Box/restic джерела; запропоновано offsite, restore, retention2/30 й media accounting.
 Оновлено відповідь/хаб/me/index/тему/журнал; waiting без нових питань, рішення про покупку відсутнє. Production не змінено.
+
+## [2026-11-04] query | module.build: оптимізація зберігання зображень
+
+Read-only hash census і live source:400files/202contents,148,28MB repeat payload; окрема відповідь про dedup/previews/cleanup.
+Оновлено me, хаб, журнал, index і тему; waiting без нового рішення. Жодних product/prod змін; технічний план не впроваджено.
