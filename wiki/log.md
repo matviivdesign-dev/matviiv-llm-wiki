@@ -2459,3 +2459,6 @@ Scale (K), Auto layout як у Figma, відступи на великих ст�
 
 ## [2026-11-03] capture | module.build: викочено b3263a2
 Вісім змін дня на проді, рушій fdfa577f98e8. me.md — без змін: хід проекту.
+
+## [2026-11-03] capture | module.build: Mac-апка 1.2.15, огляд файлу-гайдбука
+`93a64f8` на проді, апка 1.2.15 опублікована. me.md — без змін: хід проекту. Джерело: `raw/notes/2026-11-03-module-build-1215-agent-busy-file-review.md`.

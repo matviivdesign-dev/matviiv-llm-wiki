@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-11-03
 sources:
+  - raw/notes/2026-11-03-module-build-1215-agent-busy-file-review.md
   - raw/notes/2026-11-03-module-build-click-top-chat-trim-team.md
   - raw/notes/2026-11-03-module-build-image-swap-names-figma-placement.md
   - raw/notes/2026-11-02-module-build-accounts-1-2-14.md
@@ -227,6 +228,14 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-11-03] Викочено `93a64f8` і Mac-апка 1.2.15: «агент ще працює» при закритті
+
+Bogdan: «Зібрати 1.2.15 … роби». `d86c370`: поки агент файлу працює, закриття таба чи апки питає «The agent is
+still working in this file.». `93a64f8` — версія й нотатки за день. main ← fast-forward, сервер задеплоєно
+(ready ok), апку підписано, нотаризовано й опубліковано ~18:57 (ADE з форку `ed2101bf`, без team branches).
+Огляд файлу-гайдбука в продукті: нема стилів, змінних, auto layout; дробові кеглі після масштабування — ідея
+округлювати кегль у Scale. Джерело: `raw/notes/2026-11-03-module-build-1215-agent-busy-file-review.md`.
 
 ## [2026-11-03] Викочено `b3263a2`: вісім змін дня
 
