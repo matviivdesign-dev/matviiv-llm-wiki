@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-11-03
 sources:
+  - raw/notes/2026-11-03-module-build-tab-pages-agent-names.md
   - raw/notes/2026-11-03-module-build-page-switch-chat-keep.md
   - raw/notes/2026-11-03-module-build-1215-agent-busy-file-review.md
   - raw/notes/2026-11-03-module-build-click-top-chat-trim-team.md
@@ -229,6 +230,11 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-11-03] Не викочено: стрілка сторінок біля Layers, імена й кольори помічників
+
+`37b63b2` — на іншій вкладці стрілка біля Layers відкриває меню сторінок. `df9f5c5` — помічники з іменами (Noodle,
+Pickle…) і шістьма своїми кольорами. Джерело: `raw/notes/2026-11-03-module-build-tab-pages-agent-names.md`.
 
 ## [2026-11-03] Не викочено: сторінки не просвічують одна крізь одну, чат зберігає текст
 

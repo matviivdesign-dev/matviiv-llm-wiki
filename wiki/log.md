@@ -2465,3 +2465,6 @@ Scale (K), Auto layout як у Figma, відступи на великих ст�
 
 ## [2026-11-03] capture | module.build: сторінки без просвічування, чат зберігає текст
 Два коміти до `f2d6879`, не викочені. me.md — без змін: хід проекту. Джерело: `raw/notes/2026-11-03-module-build-page-switch-chat-keep.md`.
+
+## [2026-11-03] capture | module.build: стрілка сторінок біля Layers, імена помічників
+Два коміти до `df9f5c5`, не викочені. me.md — без змін: хід проекту. Джерело: `raw/notes/2026-11-03-module-build-tab-pages-agent-names.md`.
