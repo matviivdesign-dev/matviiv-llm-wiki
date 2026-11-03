@@ -5,6 +5,7 @@ created: 2026-10-03
 updated: 2026-11-04
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-11-04-module-build-offsite-backup-plan.md
   - raw/projects/penpot-ai/2026-11-03-module-build-capacity-followup.md
   - raw/projects/penpot-ai/2026-11-03-module-build-role-pricing.md
   - raw/projects/penpot-ai/2026-11-03-module-build-subscription-economics.md
@@ -292,6 +293,8 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
 
 Тарифи: [[2026-11-03-module-build-subscription-economics]] — актуальний сценарій за запитом Богдана: $7 користувач / $20 адмін.
 Усі тарифи й витрати підтримки — гіпотези; жодної оплати не ввімкнено.
+
+04.11: запропоновано offsite Storage Box, перевірений restore,2 локальні копії й daily media accounting; не налаштовано.
 
 Ресурси сервера: [[2026-11-03-module-build-server-economics]] — live2vCPU/4GB/80GB, production`06b5cec`;
 CPU/RAM мають запас, але30повних локальних копій прискорюють заповнення диска. Це умовна економічна модель, не user-capacity гарантія.

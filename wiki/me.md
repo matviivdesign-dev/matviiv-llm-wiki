@@ -4,6 +4,7 @@ title: "Me"
 created: 2026-07-26
 updated: 2026-11-04
 sources:
+  - raw/projects/penpot-ai/2026-11-04-module-build-offsite-backup-plan.md
   - raw/projects/penpot-ai/2026-11-03-module-build-capacity-followup.md
   - raw/projects/penpot-ai/2026-11-03-module-build-role-pricing.md
   - raw/projects/penpot-ai/2026-11-03-module-build-subscription-economics.md
@@ -155,6 +156,7 @@ tags: []
 03.11: [[2026-11-03-module-build-server-economics]] — Богдан оцінює витрати й запас module.build; read-only probe та умовна модель.
 Окремий VPS probe:5,83/56,87MB Yjs heap на1k/10k об’єктів;10 одночасних — пропозиція пілота, не capacity гарантія.
 Найближчий видимий ризик росту —30повних локальних бекапів, не нинішній середній CPU.
+04.11 запропоновано Storage Box1TB (€3,20 безПДВ), restore до скорочення локальних копій і облік приросту.
 Тариф, покупку сховища й інфраструктурні зміни не ухвалено.
 
 02.11: Богдан оцінює продаж [[module-build]]; [[2026-11-02-module-build-commercial-assessment]] пропонує платний пілот для дизайнерів/студій.

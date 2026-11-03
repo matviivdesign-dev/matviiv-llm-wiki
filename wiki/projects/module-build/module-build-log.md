@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-11-04
 sources:
+  - raw/projects/penpot-ai/2026-11-04-module-build-offsite-backup-plan.md
   - raw/projects/penpot-ai/2026-11-03-module-build-capacity-followup.md
   - raw/projects/penpot-ai/2026-11-03-module-build-role-pricing.md
   - raw/projects/penpot-ai/2026-11-03-module-build-subscription-economics.md
@@ -224,6 +225,11 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-11-04] Зовнішнє зберігання бекапів
+
+[[2026-11-03-module-build-server-economics]]: Storage Box1TB€3,20 безПДВ, existing encrypted SFTP, restore перед retention2/30.
+Облік uploads/deletions/net growth і restic — запропоновані наступні кроки; нічого не куплено/видалено/перенесено.
 
 ## [2026-11-03] Ресурси документа на VPS
 

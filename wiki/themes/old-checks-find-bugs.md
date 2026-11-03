@@ -4,6 +4,7 @@ title: Перенос старих перевірок знаходить спр�
 created: 2026-10-15
 updated: 2026-11-04
 sources:
+  - raw/projects/penpot-ai/2026-11-04-module-build-offsite-backup-plan.md
   - raw/projects/penpot-ai/2026-11-03-module-build-capacity-followup.md
   - raw/projects/penpot-ai/2026-11-03-module-build-role-pricing.md
   - raw/projects/penpot-ai/2026-11-03-module-build-subscription-economics.md
@@ -108,3 +109,6 @@ Backup integrity, delivery і legacy availability — різні результ�
 
 03.11, [[2026-11-03-module-build-server-economics]]: навіть server-side heap/document не є RAM/user або capacity.
 Потрібно враховувати одночасні унікальні файли, тимчасові копії й затримки; малий pilot target не видавати за tested limit.
+
+04.11, [[2026-11-03-module-build-server-economics]]: успішне завантаження бекапа ще не доводить відновлення БД разом із медіа.
+Скорочення локального retention має спиратися на перевірений restore; перенесення full copies не усуває remote duplication.

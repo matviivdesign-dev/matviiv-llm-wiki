@@ -2465,3 +2465,8 @@ qmd query виконано; індекс оновлюється зі збере�
 VPS probe1k/10k Yjs:5,83/56,87MB retained heap/document; межа людей невідома,10 simultaneous — пропозиція пілота.
 Оновлено відповідь, хаб, me, журнал, index і тему; waiting перечитано, нових питань/рішень немає.
 Production config/data не змінено; probe власного heap cap не вплинув на ready/restarts.
+
+## [2026-11-04] query | module.build: зовнішні бекапи
+
+Перевірено production backup.sh і офіційні Storage Box/restic джерела; запропоновано offsite, restore, retention2/30 й media accounting.
+Оновлено відповідь/хаб/me/index/тему/журнал; waiting без нових питань, рішення про покупку відсутнє. Production не змінено.

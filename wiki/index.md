@@ -21,7 +21,7 @@ tags: []
 
 - [[2026-11-03-module-build-subscription-economics]] — сценарій $7 користувач / $20 адмін, склад команди й пороги окупності
 
-- [[2026-11-03-module-build-server-economics]] — VPS, пам’ять документа, межі оцінки людей, витрати й 30 повних бекапів
+- [[2026-11-03-module-build-server-economics]] — VPS, місткість, пам’ять документа, витрати й план зовнішніх бекапів
 
 - [[2026-11-02-module-build-single-server-resources]] — LOD, GPU cleanup, original export і bounded queues для одного сервера; тести й межі
 - [[2026-11-02-module-build-measured-optimization]] — decode/React/save оптимізації, 100-session owned-PG probes та обмеження
