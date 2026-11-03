@@ -2,7 +2,7 @@
 type: hub
 title: "Log"
 created: 2026-07-26
-updated: 2026-11-03
+updated: 2026-11-04
 sources:
   - raw/projects/penpot-ai/2026-11-02-module-build-server-media-research.md
   - raw/projects/penpot-ai/2026-11-02-module-build-lifecycle-research.md
@@ -2459,3 +2459,9 @@ qmd query виконано; індекс оновлюється зі збере�
 
 Оновлено [[2026-11-03-module-build-subscription-economics]] за уточненням Богдана; EUR-гіпотези позначено історичними.
 Окремі USD-припущення, комісія за команду, Decimal-перевірки. Hub/log/selling/me/waiting/index/theme узгоджено; billing/server не змінено.
+
+## [2026-11-04] query | module.build: люди та ресурси
+
+VPS probe1k/10k Yjs:5,83/56,87MB retained heap/document; межа людей невідома,10 simultaneous — пропозиція пілота.
+Оновлено відповідь, хаб, me, журнал, index і тему; waiting перечитано, нових питань/рішень немає.
+Production config/data не змінено; probe власного heap cap не вплинув на ready/restarts.

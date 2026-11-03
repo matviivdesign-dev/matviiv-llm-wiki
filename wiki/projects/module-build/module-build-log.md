@@ -2,8 +2,9 @@
 type: journal
 title: "module.build — журнал"
 created: 2026-10-03
-updated: 2026-11-03
+updated: 2026-11-04
 sources:
+  - raw/projects/penpot-ai/2026-11-03-module-build-capacity-followup.md
   - raw/projects/penpot-ai/2026-11-03-module-build-role-pricing.md
   - raw/projects/penpot-ai/2026-11-03-module-build-subscription-economics.md
   - raw/projects/penpot-ai/2026-11-03-module-build-server-economics.md
@@ -223,6 +224,12 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-11-03] Ресурси документа на VPS
+
+[[2026-11-03-module-build-server-economics]]: ізольований Yjs probe —5,83/56,87MB heap на1k/10k об’єктів.
+Перший probe вичерпав власний256MB cap; повтор із2docs пройшов, production ready/no restarts.
+10 одночасних — пропозиція пілота;50–100 seats лише при припущенні10–20% overlap. Квот/деплою немає.
 
 ## [2026-11-03] Нижчі ціни: $7 користувач / $20 адміністратор
 

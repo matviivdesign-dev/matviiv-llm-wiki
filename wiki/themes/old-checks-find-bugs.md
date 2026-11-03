@@ -2,8 +2,9 @@
 type: theme
 title: Перенос старих перевірок знаходить справжні баги нового застосунку
 created: 2026-10-15
-updated: 2026-11-03
+updated: 2026-11-04
 sources:
+  - raw/projects/penpot-ai/2026-11-03-module-build-capacity-followup.md
   - raw/projects/penpot-ai/2026-11-03-module-build-role-pricing.md
   - raw/projects/penpot-ai/2026-11-03-module-build-subscription-economics.md
   - raw/projects/penpot-ai/2026-11-03-module-build-server-economics.md
@@ -104,3 +105,6 @@ Backup integrity, delivery і legacy availability — різні результ�
 
 03.11, [[2026-11-03-module-build-subscription-economics]]: при $7/$20 важливі склад команди й одна комісія за її рахунок.
 Пороги потрібно рахувати за paid-role mix і support cost, а не лише загальною кількістю акаунтів.
+
+03.11, [[2026-11-03-module-build-server-economics]]: навіть server-side heap/document не є RAM/user або capacity.
+Потрібно враховувати одночасні унікальні файли, тимчасові копії й затримки; малий pilot target не видавати за tested limit.
