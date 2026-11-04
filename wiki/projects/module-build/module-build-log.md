@@ -2,8 +2,9 @@
 type: journal
 title: "module.build — журнал"
 created: 2026-10-03
-updated: 2026-11-03
+updated: 2026-11-04
 sources:
+  - raw/notes/2026-11-04-module-build-memory-refresh.md
   - raw/notes/2026-11-03-module-build-memory-lean.md
   - raw/notes/2026-11-03-module-build-connect-tabs-share-bell.md
   - raw/notes/2026-11-03-module-build-forgot-password.md
@@ -233,6 +234,11 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-11-04] Не викочено: уся пам'ять заново раз на 20 повідомлень
+
+`7c4e392` (feat/memory-hygiene, поверх `7a37783`): захист від стиснення розмови в Claude Code — кожне 20-те
+повідомлення несе всю пам'ять. Тести й e2e зелені (2026-11-04). Джерело: `raw/notes/2026-11-04-module-build-memory-refresh.md`.
 
 ## [2026-11-03] Не викочено: пам'ять проекту не засмічується
 
