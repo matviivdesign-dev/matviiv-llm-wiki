@@ -25,6 +25,7 @@ tags: []
 - [[2026-10-23-pomalu-render-series]] — 6 серій Pomalu, світла пляшка в руках v2, нова етикетка, походження файлів і межі QA
 - [[2026-10-23-pomalu-3d-ai-experiments]] — досліди Blender → AI: пляшка й банка, результати, дефекти, межі QA та артефакти
 
+- [[2026-11-05-module-build-ade-git]] — як проект module.build зв'язується з GitHub і папкою в ADE: Start code, імпорт, токен на годину, PR
 - [[2026-10-14-module-build-product-evaluation]] — оцінка продукту module.build: feature completeness, UX, performance, collab, licensing, blockers, roadmap
 - [[2026-10-15-codex-work-review]] — що зробив Codex у module.build-next (26 комітів, lint/CI), що це змінює для продукту, ризики
 - [[2026-10-14-module-build-analysis]] — аналіз module.build: два треки, ≈85–90 % до переїзду, блокери не в коді, ризики й 5 кроків
