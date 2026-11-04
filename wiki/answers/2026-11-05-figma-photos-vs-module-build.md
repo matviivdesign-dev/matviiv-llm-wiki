@@ -4,6 +4,7 @@ title: "Як Figma працює з фото і що з цього взяти в 
 created: 2026-11-05
 updated: 2026-11-05
 sources:
+  - raw/notes/2026-11-05-module-build-photos-like-figma.md
   - raw/projects/penpot-ai/2026-11-04-figma-image-storage-sources.md
   - raw/notes/2026-11-05-module-build-photos-vanish.md
 tags: [module-build, figma, images]
@@ -39,4 +40,5 @@ Figma ([Image loading and performance](https://help.figma.com/hc/en-us/articles/
 3. Хеш вмісту: те саме фото двічі — один файл.
 4. Межа 4096 px — продуктове рішення: Figma втрачає оригінал, огляд 2026-11-04 радив не копіювати бездумно.
 
-Рішення Bogdan — у [[waiting]].
+Рішення Bogdan (2026-11-05): пункти 1–3 робити, 4 відкласти. Зроблено того ж дня, не викочено: `7f2360a`, `a30ca97`,
+`ddda778` ([[module-build-log]]). Межа 4096 px — у [[waiting]].
