@@ -2,9 +2,10 @@
 type: project
 title: "module.build"
 created: 2026-10-03
-updated: 2026-11-04
+updated: 2026-11-05
 status: active
 sources:
+  - raw/notes/2026-11-05-module-build-agent-brief-replies.md
   - raw/notes/2026-11-04-module-build-tab-peek.md
   - raw/notes/2026-11-02-module-build-rollout-1-2-13.md
   - raw/notes/2026-11-02-module-build-storage-and-rollout.md
@@ -290,6 +291,7 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
 прокрутки до виділеного й суцільною смугою — `1edf86a` ([[module-build-log]]).
 Не викочено (гілка feat/tab-peek, Mac-апка): картка файлу при наведенні на таб, як у Figma — `6e20b13`; дійде лише
 з 1.2.17 ([[module-build-log]]).
+Не викочено (гілка fix/agent-brief-replies, 2026-11-05): агент у чаті відповідає коротко — `e06b4ef` ([[module-build-log]]).
 План якості генерації агента (2026-11-03) — [[module-build-agent-quality]].
 ~18:57: на проді `93a64f8` і Mac-апка 1.2.15 — закриття файлу, поки працює його агент, питає про це
 ([[module-build-log]]).
