@@ -2,8 +2,9 @@
 type: hub
 title: "Чекає на Богдана"
 created: 2026-10-12
-updated: 2026-11-02
+updated: 2026-11-04
 sources:
+  - raw/notes/2026-11-04-module-build-tab-peek.md
   - raw/notes/2026-11-02-module-build-accounts-1-2-14.md
   - raw/notes/2026-11-02-module-build-rollout-1-2-13.md
   - raw/notes/2026-11-02-module-build-storage-and-rollout.md
@@ -159,6 +160,8 @@ ingest: що вирішено — закреслюється з датою й л
   `35a32c4`, викочено 2026-11-04) — [raw](../raw/notes/2026-11-03-module-build-connect-tabs-share-bell.md).
 - 2026-11-04 — **фрейм у борді вибирається кліком; панель шарів без прокрутки й суцільною смугою** (`e65b041`, `1edf86a`,
   гілка fix/nested-board-click від `e4b8588`): сказати «деплой» — [raw](../raw/notes/2026-11-04-module-build-rollout-1-2-16.md).
+- 2026-11-04 — **картка файлу при наведенні на таб (`6e20b13`, feat/tab-peek)**: це Mac-апка — випускати 1.2.17?
+  Разом з веб-фіксами вище чи окремо — [raw](../raw/notes/2026-11-04-module-build-tab-peek.md).
 - ~~2026-11-03 — **агент бачить усі сторінки (`090c4e3`)**: сказати «деплой»; лише цей фікс — `git push origin 090c4e3:main`
   (стоїть одразу після прод `06b5cec`) — [raw](../raw/notes/2026-11-03-module-build-agent-eyes-offpage.md).~~ — викочено 2026-11-04 (`e4b8588`, Mac-апка 1.2.16) — [raw](../raw/notes/2026-11-04-module-build-rollout-1-2-16.md).
 - 2026-11-03 — **режим шаблонів-прикладів для агента**: копія чи інстанс прикладу; приклади на рівні файлу чи проекту —
