@@ -6,6 +6,7 @@ updated: 2026-11-05
 status: active
 sources:
   - raw/notes/2026-11-05-module-build-web-update-heic.md
+  - raw/notes/2026-11-05-module-build-photos-vanish.md
   - raw/notes/2026-11-05-module-build-agent-brief-replies.md
   - raw/notes/2026-11-04-module-build-tab-peek.md
   - raw/notes/2026-11-02-module-build-rollout-1-2-13.md
@@ -295,6 +296,8 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
 Не викочено (гілка fix/agent-brief-replies, 2026-11-05): агент у чаті відповідає коротко — `e06b4ef` ([[module-build-log]]).
 Не викочено (гілка feat/web-update-heic, 2026-11-05): плашка оновлення у веб-апці — `9799043`; фото HEIC — `c77741a`
 ([[module-build-log]]).
+Не викочено (гілка fix/photos-reappear, 2026-11-05): фото на канвасі не лишаються обводкою, учасники команди бачать фото
+файлу — `7f8b00a` ([[module-build-log]]).
 План якості генерації агента (2026-11-03) — [[module-build-agent-quality]].
 ~18:57: на проді `93a64f8` і Mac-апка 1.2.15 — закриття файлу, поки працює його агент, питає про це
 ([[module-build-log]]).
