@@ -4,6 +4,7 @@ title: "Чекає на Богдана"
 created: 2026-10-12
 updated: 2026-11-05
 sources:
+  - raw/notes/2026-11-05-module-build-web-update-heic.md
   - raw/notes/2026-11-05-module-build-agent-brief-replies.md
   - raw/notes/2026-11-04-module-build-tab-peek.md
   - raw/notes/2026-11-02-module-build-accounts-1-2-14.md
@@ -161,6 +162,10 @@ ingest: що вирішено — закреслюється з датою й л
   `35a32c4`, викочено 2026-11-04) — [raw](../raw/notes/2026-11-03-module-build-connect-tabs-share-bell.md).
 - 2026-11-04 — **фрейм у борді вибирається кліком; панель шарів без прокрутки й суцільною смугою** (`e65b041`, `1edf86a`,
   гілка fix/nested-board-click від `e4b8588`): сказати «деплой» — [raw](../raw/notes/2026-11-04-module-build-rollout-1-2-16.md).
+- 2026-11-05 — **плашка оновлення у веб-апці (`9799043`) і фото HEIC (`c77741a`), feat/web-update-heic**: сказати
+  «деплой» (лише веб) — [raw](../raw/notes/2026-11-05-module-build-web-update-heic.md).
+- 2026-11-05 — **шар із фото 720×1280: прев'ю видно, канвас порожній** — причина не знайдена: дозволити одне читання
+  з прода або скинути оригінал фото й сказати, як його ставив — [raw](../raw/notes/2026-11-05-module-build-web-update-heic.md).
 - 2026-11-05 — **агент у чаті відповідає коротко (`e06b4ef`, fix/agent-brief-replies)**: сказати «деплой» (лише веб) —
   [raw](../raw/notes/2026-11-05-module-build-agent-brief-replies.md).
 - 2026-11-04 — **картка файлу при наведенні на таб (`6e20b13`, feat/tab-peek)**: це Mac-апка — випускати 1.2.17?
