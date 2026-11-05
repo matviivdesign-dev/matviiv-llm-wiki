@@ -2,8 +2,12 @@
 type: journal
 title: "module.build — журнал"
 created: 2026-10-03
-updated: 2026-11-05
+updated: 2026-11-06
 sources:
+  - raw/notes/2026-11-06-find-blender-six-checks.md
+  - raw/notes/2026-11-05-find-blender-verification.md
+  - raw/notes/2026-11-05-find-blender.md
+  - raw/notes/2026-11-05-runpod-what-is-it.md
   - raw/notes/2026-11-05-canvas-audit-deploy.md
   - raw/notes/2026-11-05-claude-canvas-audit-fixes.md
   - raw/projects/penpot-ai/2026-11-05-codex-canvas-components-audit.md
@@ -234,6 +238,19 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-11-06] Пошук Blender: шість перевірок
+
+Локальна гілка `feat/find-blender` (`4ab70ac`, на `2dbd5a4`). Підписана копія застосунку рендерить, зокрема зі справжньої сторінки у своєму вікні. Запитів macOS про Downloads, Documents і Desktop нема; контрольний застосунок показав, що журнал такі запити бачить. Виправлено падіння від EPERM.
+Рушій Safari блокує `ws://127.0.0.1` з `https://module.build`, Chromium 153 питає дозвіл. Mac без Blender і вимкнений Spotlight перевірено лише симуляцією. [Запис](../../../raw/notes/2026-11-06-find-blender-six-checks.md).
+
+## [2026-11-05] Пошук Blender на всьому комп'ютері
+
+За «нехай шкає по всьому комппютеру»: міст знаходить Blender через Spotlight і запускає лише застосунок із підписом Blender Foundation. `npm test`, e2e (56 перевірок), справжній Spotlight. Три падіння Blender спричинили тести Claude. [Запис](../../../raw/notes/2026-11-05-find-blender.md), [перевірка](../../../raw/notes/2026-11-05-find-blender-verification.md).
+
+## [2026-11-05] RunPod: план і перший крок
+
+План картинок через RunPod serverless: [[module-build-runpod-plan]]. Нічого не розгорнуто, акаунта ще нема ([[waiting]]). [Запис](../../../raw/notes/2026-11-05-runpod-what-is-it.md).
 
 ## [2026-11-05] Викочено: аудит Codex, favorites, user-select
 

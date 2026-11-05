@@ -2,7 +2,7 @@
 type: hub
 title: "Me"
 created: 2026-07-26
-updated: 2026-11-05
+updated: 2026-11-06
 sources:
   - raw/projects/penpot-ai/2026-11-05-codex-canvas-components-audit.md
   - raw/projects/penpot-ai/2026-11-05-codex-canvas-audit-continuation.md
@@ -154,7 +154,9 @@ tags: []
 Хаб персональної wiki. Оновлюється після кожного ingest. Що чекає на мої рішення — [[waiting]]; контрольні
 питання до wiki — [[questions]]; збережені відповіді — `answers/`.
 
-## Зараз (2026-11-05)
+## Зараз (2026-11-06)
+
+06.11: [[module-build]]: у Safari сторінка до моста не підключається, Chromium спершу питає дозвіл. Пошук Blender по всьому Mac перевірено, лежить локально в `feat/find-blender` і чекає на рішення: [[waiting]].
 
 Аудит від **Codex** готовий для **Claude Code**: [[module-build-codex-canvas-audit]]. На `a04b24b`: 19 відкритих сценаріїв; останні 4 — nested booleans, strokes, masks і component propagation.
 

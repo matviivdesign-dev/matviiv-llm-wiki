@@ -2,7 +2,7 @@
 type: project
 title: "module.build"
 created: 2026-10-03
-updated: 2026-11-05
+updated: 2026-11-06
 status: active
 sources:
   - raw/projects/penpot-ai/2026-11-05-codex-canvas-components-audit.md
@@ -294,7 +294,11 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
   [[module-build-setup]]). Рішення про сервер не прийнято — TBD. 2026-10-09 Богдан: «Можеш все фіксанути. І
   підготувати продукт до проду і спільного використання» — де й як саме сервер, ще TBD.
 
-## Зараз (2026-11-05)
+## Зараз (2026-11-06)
+
+06.11: **у Safari сторінка module.build до моста не підключається взагалі** (перевірено рушієм Safari, не самим застосунком), Chromium 153 спершу питає дозвіл Local Network Access, застосунок для Mac дає його сам. Що казати людині — [[waiting]].
+
+06.11: міст шукає Blender на всьому Mac: `feat/find-blender` (`4ab70ac`), локально, не в main. Підписана копія застосунку рендерить, запитів macOS про папки нема. Деталі — [[module-build-pen3d]].
 
 Аудит від **Codex** готовий для **Claude Code**: [[module-build-codex-canvas-audit]]. На `a04b24b`: 19 відкритих сценаріїв; останні 4 — nested booleans, strokes, masks і component propagation.
 
