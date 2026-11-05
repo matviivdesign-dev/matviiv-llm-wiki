@@ -4,6 +4,7 @@ title: "module.build аудит канвасу від Codex"
 created: 2026-11-05
 updated: 2026-11-05
 sources:
+  - raw/notes/2026-11-05-claude-canvas-audit-fixes.md
   - raw/notes/2026-11-05-codex-canvas-components-request.md
   - raw/projects/penpot-ai/2026-11-05-codex-canvas-components-audit.md
   - raw/projects/penpot-ai/2026-11-05-codex-canvas-continuation-verification.md
@@ -19,6 +20,11 @@ tags: [module-build, canvas, architecture, audit, performance]
 
 **Поточний результат на `a04b24b`: 19 відкритих відтворених сценаріїв** — 11 з першого проходу й 8 нових.
 Два первинні сценарії (08/10) тепер проходять. Деталі продовження нижче; статус перевірено локально 05.11.
+
+**Оновлення 05.11, вечір:** Claude виправив усі 19 (і додав регресії 08/10) у локальній гілці `fix/canvas-audit`,
+HEAD `285bede`; кожен ID — тест, червоний без виправлення й зелений з ним. Не запушено й не задеплоєно.
+Коміти по ID — у [[module-build-codex-canvas-audit#Стан виправлень (Claude, 05.11)]], причини й межі —
+у [capture Claude](../../raw/notes/2026-11-05-claude-canvas-audit-fixes.md). Реєстр нижче — стан до виправлень.
 
 Перший прохід: на **`d51d3a2`** відтворено **13 проблемних сценаріїв** у канвасі: п’ять у браузері та вісім у тестах
 адаптерів із контрольованими залежностями. Найперше варто виправляти керування ресурсами, завершення

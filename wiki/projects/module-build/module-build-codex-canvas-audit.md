@@ -5,6 +5,7 @@ created: 2026-11-05
 updated: 2026-11-05
 status: active
 sources:
+  - raw/notes/2026-11-05-claude-canvas-audit-fixes.md
   - raw/notes/2026-11-05-codex-canvas-components-request.md
   - raw/projects/penpot-ai/2026-11-05-codex-canvas-components-audit.md
   - raw/projects/penpot-ai/2026-11-05-codex-canvas-continuation-verification.md
@@ -19,7 +20,27 @@ tags: [module-build, canvas, codex, claude, handoff]
 **Автор аудиту: Codex. Адресат виправлень: Claude Code.** Це точка входу для роботи над
 [[2026-11-05-module-build-canvas-audit]] у [[module-build]], за
 [прямим запитом Богдана](../../../raw/notes/2026-11-05-codex-canvas-audit-handoff.md).
-Статус на 05.11, `a04b24b`: **19 відкритих відтворених сценаріїв** (11 з першого проходу + 8 нових); Claude цією сесією не запускався, призначення виконавця не підтверджено.
+Статус на 05.11, `a04b24b`: **19 відкритих відтворених сценаріїв** (11 з першого проходу + 8 нових).
+**Оновлення 05.11, вечір:** Claude виправив усі 19 у локальній гілці `fix/canvas-audit` (`285bede`, не запушена, не
+задеплоєна) — див. [Стан виправлень](#стан-виправлень-claude-0511).
+
+## Стан виправлень (Claude, 05.11)
+
+Кожен ID — тест червоний без виправлення і зелений з ним; деталі, причини й межі — у
+[capture Claude](../../../raw/notes/2026-11-05-claude-canvas-audit-fixes.md).
+
+| ID | Коміт | Тест |
+|---|---|---|
+| 15, 16, 17, 18, 20 | `e288fa3` | `history-amend`, `derived-steps`, e2e `canvas-derived` |
+| 23 | `d495f5b` | `component-sync-order` |
+| 06 / 07 / 11 / 13 | `6252086` / `2266b7a` / `fd4876a` / `6679b2f` | `render-loop-failure`; `gesture-cancel` + e2e `canvas-gestures`; e2e `canvas-place`; `offpage-originals` |
+| 01, 02, 03, 12 | `5294a92` | `image-budget`, `assets-subset` |
+| 04, 05 | `7d2a22c` | `image-shown` |
+| 09, 21, 22 (+ регресії 08, 10) | `0bc55c2`, `795cbfd` | e2e `canvas-picking` |
+| Побічно: лічильник завантаження сторінки | `285bede` | e2e `canvas-gestures` |
+
+Гілка стоїть на `feat/favorites` (міграція 0023) і `a04b24b`; деплой — разом із ними, за командою Богдана
+([[waiting]]).
 
 ## Почати тут
 

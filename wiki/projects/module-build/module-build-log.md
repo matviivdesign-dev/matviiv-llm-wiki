@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-11-05
 sources:
+  - raw/notes/2026-11-05-claude-canvas-audit-fixes.md
   - raw/projects/penpot-ai/2026-11-05-codex-canvas-components-audit.md
   - raw/projects/penpot-ai/2026-11-05-codex-canvas-audit-continuation.md
   - raw/notes/2026-11-05-codex-canvas-audit-handoff.md
@@ -232,6 +233,14 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-11-05] Claude: виправлено всі 19 сценаріїв аудиту Codex
+
+Локальна гілка `fix/canvas-audit` (HEAD `285bede`, на `feat/favorites`): 15–18/20, 23, 06/07/11/13, 01–03/12, 04/05,
+09/21/22 + регресії 08/10; кожен ID — тест червоний без виправлення, зелений з ним. Unit 1169/1169, typecheck, lint, arch OK.
+Побічно: тест міграцій не знав про 0023 (`bac9a2e`), e2e image-edit не блокував `?size=512` (`d75e4fa`);
+сторінка, покинута посеред завантаження, збивала лічильник наступної в −1 — та не «осідала» (заставка, мініатюра) (`285bede`).
+Деталі — [[module-build-codex-canvas-audit]] і [capture](../../../raw/notes/2026-11-05-claude-canvas-audit-fixes.md). Не запушено.
 
 ## [2026-11-05] Codex: вкладена геометрія та компоненти
 

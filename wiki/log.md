@@ -2506,3 +2506,8 @@ Codex продовжує аудит `a04b24b`; Claude не запущено. wai
 Capture запиту, raw і4-file archive: нові20–23,19 відкритих сценаріїв;95 tests,3 browser cases, arch check379/1602/0/45.
 Оновлено answer/handoff (детальні15–18), хаб/me/index/project log і тему; waiting без нових питань, decisions без змін.
 Product implementation/production не змінювались; початковий APP-AC1 setup failure і його виправлення задокументовано.
+
+## [2026-11-05] capture | Claude: виправлення за аудитом Codex
+
+Capture `raw/notes/2026-11-05-claude-canvas-audit-fixes.md`: усі 19 сценаріїв виправлено в `fix/canvas-audit` (`285bede`), red→green по кожному ID.
+Оновлено хаб аудиту, answer, project log і waiting (пуш/деплой разом із favorites 0023). me/decisions/themes: нових фактів про Богдана немає.
