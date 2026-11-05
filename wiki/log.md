@@ -2531,3 +2531,8 @@ waiting: питання про некомерційний 4x-UltraSharp у но�
 
 Raw `raw/projects/penpot-ai/2026-11-05-self-hosted-image-svg-research.md`, answer [[2026-11-05-module-build-self-hosted-image-svg]]: план Klein 4B + VTracer, SVG-моделі лише після порівняння; нічого не розгорнуто.
 waiting: вибір RunPod чи Hetzner GEX45. me/decisions/themes: рішення ще немає, бажання Богдана записане в raw.
+
+## [2026-11-05] query | module.build: план RunPod serverless
+
+Raw `raw/projects/penpot-ai/2026-11-05-runpod-serverless-plan-research.md`, сторінка [[module-build-runpod-plan]]: етапи 0–5, пастки звірені з кодом і `handler.py`; нічого не реалізовано.
+waiting: вибір RunPod закрито, нове — акаунт і ключ. me/decisions/themes: рішення стосується одного проекту, нових фактів про Богдана немає.

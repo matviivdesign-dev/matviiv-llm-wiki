@@ -4,6 +4,7 @@ title: "Чекає на Богдана"
 created: 2026-10-12
 updated: 2026-11-05
 sources:
+  - raw/projects/penpot-ai/2026-11-05-runpod-serverless-plan-research.md
   - raw/projects/penpot-ai/2026-11-05-self-hosted-image-svg-research.md
   - raw/projects/penpot-ai/2026-11-05-image-models-research.md
   - raw/projects/penpot-ai/2026-11-03-module-build-role-pricing.md
@@ -113,8 +114,9 @@ ingest: що вирішено — закреслюється з датою й л
 
 ## module.build — новий застосунок (`~/module.build-next`)
 
-- [ ] 2026-11-05 — **де запускати свій AI для картинок і SVG: RunPod serverless чи постійний Hetzner GEX45?**
-  Рекомендація й ціни — [[2026-11-05-module-build-self-hosted-image-svg]].
+- [ ] 2026-11-05 — **створити акаунт RunPod (баланс $25 без auto-pay) і дати API-ключ** для етапу 0 плану [[module-build-runpod-plan]].
+- [x] ~~2026-11-05 — **де запускати свій AI для картинок і SVG: RunPod serverless чи постійний Hetzner GEX45?**~~ —
+  2026-11-05 Богдан попросив план через RunPod serverless: [[module-build-runpod-plan]].
 - [ ] 2026-11-05 — **замінити 4x-UltraSharp у ноді Upscale перед продажем?** Ліцензія CC-BY-NC-SA-4.0 некомерційна
   ([[2026-11-05-module-build-image-models]]).
 - [x] ~~2026-11-05 — **пуш і деплой виправлень аудиту Codex** (`fix/canvas-audit`, HEAD `285bede`) разом із favorites
