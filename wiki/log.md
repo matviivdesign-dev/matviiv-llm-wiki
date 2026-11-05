@@ -3493,3 +3493,7 @@ module.build, нового стану нема. Нових сторінок, р�
 `raw/notes/2026-11-06-module-build-features-and-prod-check.md` → [[module-build-features]] (замітки: застаріле позначено; коментарі, стеження), [[module-build-agent-quality]], [[module-build-decisions]],
 [[module-build-testing]], [[module-build-log]], [[module-build]], [[me]], [[waiting]] (три нові питання). Кандидат у теми, не створено (поки одне джерело): «тест, що
 падає інколи, показує справжню ваду». qmd не оновлював: гілка не злита. Останній lint — 2026-10-12: пора.
+
+## [2026-11-06] capture | module.build: що готове й чи все на проді
+
+`raw/notes/2026-11-06-module-build-what-is-not-on-prod.md` → [[waiting]]: питання про «все інше гуд імплементуй» закрито, три пункти про деплой закреслено (код уже в `1a532f0`), три нові. Інших сторінок це не змінює.
