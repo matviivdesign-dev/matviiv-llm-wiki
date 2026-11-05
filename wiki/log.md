@@ -10,6 +10,7 @@ sources:
   - raw/projects/penpot-ai/2026-11-02-module-build-performance.md
   - raw/projects/penpot-ai/2026-11-02-module-build-audit-fixes.md
   - raw/projects/penpot-ai/2026-11-02-module-build-bug-audit.md
+  - raw/projects/matviiv-design/2026-11-01-home-rebuild-chess-products.md
   - raw/projects/pomalu/2026-10-22-tilted-geometry-rule.md
   - raw/projects/pomalu/2026-10-22-mixed-composition-rule.md
   - raw/projects/pomalu/2026-10-22-dynamic-composition-rule.md
@@ -2516,3 +2517,16 @@ Read-only hash census і live source:400files/202contents,148,28MB repeat payloa
 Джерело `raw/projects/penpot-ai/2026-11-05-module-build-posthog-sentry.md`, рішення [[2026-11-05-posthog-sentry-separate-from-fluxo]]; оновлено журнал, хаб, me, waiting (+2), index.
 Теми не додано: патерн «спільний ключ між проєктами» поки в одному джерелі. Fluxo-частина — `raw/notes/2026-11-05-fluxo-posthog-disconnected.md`
 (за словами Богдана, усе пишемо в matviiv wiki, не в ddd). Сорс-мапи Sentry на проді `19d97ad`.
+
+## [2026-11-01] capture | matviiv.design — головна за Figma 7735, 3D-шахи, Products, промо Otie
+
+Та сама сесія, що й аудит, з вечора 2026-10-29 до ночі 2026-11-01, запит «зафіксуй все у wiki що ми зробили».
+Записано [raw](../raw/projects/matviiv-design/2026-11-01-home-rebuild-chess-products.md): запити Богдана дослівно, коміти гілок `feat/layout-7735-807` (`ec17231..899d875`) і `feat/chess-3d` (`fe5bf6b..c6ade6c`), шлях стилю шахів, перевірки, відкрите. Нічого не запушено.
+
+## [2026-11-01] ingest | matviiv.design — нова головна, рішення про 3D-модель
+
+[[matviiv-design-log]]: запис 2026-11-01. [[matviiv-design]]: «Зараз» і «Наступний крок» на 2026-11-01. Чесно позначено, що Lighthouse 100 з аудиту міряно на старій головній, а `SPEC.md` її й описує.
+Рішення [[2026-11-01-open-source-3d-asset-over-hand-built]]: Богдан сам попросив відкриту дошку замість зібраної Claude. Рішення стосується способу роботи, бо збігається з правилом «зрілі бібліотеки для складного UI».
+Тема [[parallel-claude-sessions]]: приклад 2026-11-01, окремі worktree для сайту й wiki. [[me]]: «Зараз», рядок проекту, теми, питання. [[waiting]]: сім нових питань по matviiv.design, рух у двох старих (знімок `ec17231`, worktree).
+Кандидат у теми, не створено: «новий напрям на окремій гілці», бо 3D-шахи пішли на окрему гілку на прохання Богдана. Другий можливий приклад — гілка realistic у paper-dream, але чи її просив Богдан, тут не перевірено. Розглянути на lint.
+Пошук: запис зроблено в worktree `~/matviiv-llm-wiki-matviiv-design` на гілці `ingest/matviiv-design-home-2026-11-01`, бо основний checkout wiki на гілці іншої сесії. Колекція qmd дивиться на основний checkout, тож `qmd update` і `embed` не запускались. Переіндексувати після злиття.

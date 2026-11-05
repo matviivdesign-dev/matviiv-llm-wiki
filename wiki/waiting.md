@@ -13,6 +13,7 @@ sources:
   - raw/projects/penpot-ai/2026-11-02-module-build-production-deploy.md
   - raw/projects/penpot-ai/2026-11-02-module-build-deploy-rehearsal.md
   - raw/projects/penpot-ai/2026-11-02-module-build-single-server-resources.md
+  - raw/projects/matviiv-design/2026-11-01-home-rebuild-chess-products.md
   - raw/projects/matviiv-design/2026-10-29-site-audit-and-fixes.md
   - raw/notes/2026-10-23-pomalu-handheld-new-label.md
   - raw/notes/2026-10-23-pomalu-3d-ai-experiments.md
@@ -344,7 +345,8 @@ ingest: що вирішено — закреслюється з датою й л
 - 2026-10-13 — Паралельні сесії ([[parallel-claude-sessions]]; архітектурна — це Codex, уточнено 2026-10-15): архітектурна й продуктова сесії працюють в одному
   `~/module.build-next`, а спільний checkout wiki стоїть на гілці `ingest/module-build-executable-architecture` — туди
   ж ліг і запис про лінійки. Давати кожній сесії окремий worktree (код і wiki) чи лишати спільний з правилом «лише свої
-  файли»?
+  файли»? Рух 2026-11-01: сесія matviiv.design сама працювала в окремих worktree коду й wiki
+  ([[parallel-claude-sessions]]). Рішення Богдана досі нема.
 - ~~2026-10-11 — створити репозиторій на GitHub; назва (`module.build-next` у `matviivdesign-dev`?). Поки лише локально.~~
   Зроблено (видно 2026-10-15): `origin` = `matviivdesign-dev/module.build-next`; чи пушити — питання вище.
 - 2026-10-11 — з якого моменту старий module.build отримує лише виправлення.
@@ -471,8 +473,23 @@ ingest: що вирішено — закреслюється з датою й л
 
 ## matviiv.design
 
+- 2026-11-01 — Яка гілка стає основною: `feat/chess-3d` (`c6ade6c`) містить усю `feat/layout-7735-807` (`899d875`).
+  Злити в `main` і пушити? Чекає на команду, нічого не запушено.
+- 2026-11-01 — Кредит CC BY моделі шахів Khronos є лише в `public/chess3d/README.md`. Де показати його на сайті?
+  Див. [[2026-11-01-open-source-3d-asset-over-hand-built]].
+- 2026-11-01 — «Додатковий інтерфейс для взаємодії з шахматами» при відкритій дошці: що саме там має бути? Зараз є
+  лише хрестик, UI кінця партії нема.
+- 2026-11-01 — Кадр 7735-1203 ставить темний слаб на x 325, сайт на 397. Звести до кадру чи лишити?
+- 2026-11-01 — Що означають біла крапка зліва на екрані продукту 7735-1073 і що далі після нього: сторінка зараз
+  закінчується цим екраном.
+- 2026-11-01 — Промо Otie 5.5 МБ лежить у git без постера. Лишити в репозиторії чи перенести на відеохостинг
+  [[matviiv-video]]?
+- 2026-11-01 — Safari, мобільні й тач не перевірені. Окремо: `ring.svg` малює градієнт через foreignObject, Safari може
+  його не показати.
 - 2026-10-29 — Правки аудиту в `~/matviiv.design` не закомічені, у дереві чужі зміни іншої сесії: закомітити по шляхах
   (список файлів у [raw](../raw/projects/matviiv-design/2026-10-29-site-audit-and-fixes.md)) чи доручити мені.
+  Рух 2026-11-01: увесь спільний checkout, з правками аудиту й чужими змінами, скопійовано в коміт `ec17231` на
+  `feat/layout-7735-807`. Сам checkout досі незакомічений.
 - 2026-10-29 — В українській версії hero («Design Engineer», «Research / Design / Build»), заголовки секцій і Contact
   англійські. Свідомо чи перекладати?
 - 2026-10-29 — Контент-плейсхолдери: кейси 3–9, пошта hello@, CV, LinkedIn/Behance, Contact-лінки й Download, лічильники
