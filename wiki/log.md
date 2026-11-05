@@ -2541,3 +2541,8 @@ waiting: вибір RunPod закрито, нове — акаунт і ключ
 
 Raw `raw/notes/2026-11-05-runpod-what-is-it.md`, два нові розділи в [[module-build-runpod-plan]]. Опис Pods — із пам'яті, позначено.
 waiting: старт із $10 замість $25, ключ у 1Password. me/decisions/themes: рішень і нових фактів про Богдана немає.
+
+## [2026-11-05] capture | module.build шукає Blender по всьому комп'ютеру
+
+Raw `raw/notes/2026-11-05-find-blender.md`, розділ у [[module-build-pen3d]]; код у локальній гілці `feat/find-blender`, `91433db`.
+waiting: merge і решта станів без Blender. me/decisions/themes: рішення стосується одного проекту, нових фактів про Богдана немає.
