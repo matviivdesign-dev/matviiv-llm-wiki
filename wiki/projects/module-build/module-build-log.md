@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-11-05
 sources:
+  - raw/notes/2026-11-05-codex-canvas-audit-handoff.md
   - raw/projects/penpot-ai/2026-11-05-module-build-canvas-audit.md
   - raw/projects/penpot-ai/2026-11-05-module-build-replay-canvas.md
   - raw/projects/penpot-ai/2026-11-04-figma-image-storage-sources.md
@@ -229,6 +230,11 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-11-05] Передача аудиту Codex для Claude
+
+[[module-build-codex-canvas-audit]]: авторство,13 IDs, regression criteria і portable probes; код не змінено.
+Codex продовжує на `a04b24b` в окремому checkout; Claude цією сесією не запущено.
 
 ## [2026-11-05] Аудит архітектури та багів канвасу
 

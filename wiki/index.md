@@ -204,3 +204,5 @@ _Порожньо._
 - [[2026-11-02-module-build-production-deploy]] — main і production bd8ecc5; міграція й smoke PASS, 14 legacy-прив’язок поки недоступні
 
 - [[2026-11-02-module-build-commercial-assessment]] — комерційна оцінка: вузький платний пілот, перевірка користі й ціни; запуск ще не погоджено
+
+- [[module-build-codex-canvas-audit]] — передача аудиту Codex для Claude:13 IDs, probes, порядок і критерії виправлень

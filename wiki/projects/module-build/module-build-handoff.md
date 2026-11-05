@@ -2,14 +2,18 @@
 type: project
 title: "module.build — передача роботи наступній сесії"
 created: 2026-10-17
-updated: 2026-10-17
+updated: 2026-11-05
 status: active
 sources:
+  - raw/notes/2026-11-05-codex-canvas-audit-handoff.md
   - raw/projects/penpot-ai/2026-10-15-package26-agent.md
   - raw/projects/penpot-ai/2026-10-15-package25-dashboard-teams-account.md
   - raw/projects/penpot-ai/2026-10-15-reaudit-module-features.md
 tags: [module-build, handoff, how-to]
 ---
+
+**Актуальна передача 05.11 від Codex:** [[module-build-codex-canvas-audit]].
+Нижче — історична передача переносу 17.10, не поточний стан checkout чи живих сервісів.
 
 Як іншій сесії Claude Code продовжити перенос [[module-build-next]] 1 в 1 зі старого module.build: де що лежить,
 хто ще працює в тому самому дереві, як запускати тести й комітити, щоб не зачепити чужого. Що саме лишилось —

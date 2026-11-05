@@ -1,14 +1,17 @@
 ---
 type: answer
-title: "module.build архітектура та баги канвасу"
+title: "module.build аудит канвасу від Codex"
 created: 2026-11-05
 updated: 2026-11-05
 sources:
+  - raw/notes/2026-11-05-codex-canvas-audit-handoff.md
   - raw/projects/penpot-ai/2026-11-05-module-build-canvas-audit.md
   - raw/projects/penpot-ai/2026-11-05-module-build-canvas-audit-verification.md
 tags: [module-build, canvas, architecture, audit, performance]
 ---
-# module.build архітектура та баги канвасу
+# module.build аудит канвасу від Codex
+
+**Автор: Codex. Передача Claude Code:** [[module-build-codex-canvas-audit]] — пакети, переносимі probes і критерії закриття.
 
 На **`d51d3a2`** відтворено **13 проблемних сценаріїв** у канвасі: п’ять у браузері та вісім у тестах
 адаптерів із контрольованими залежностями. Найперше варто виправляти керування ресурсами, завершення

@@ -4,6 +4,7 @@ title: "Me"
 created: 2026-07-26
 updated: 2026-11-05
 sources:
+  - raw/notes/2026-11-05-codex-canvas-audit-handoff.md
   - raw/projects/penpot-ai/2026-11-05-module-build-canvas-audit.md
   - raw/projects/penpot-ai/2026-11-05-module-build-replay-canvas.md
   - raw/projects/penpot-ai/2026-11-04-figma-image-storage-sources.md
@@ -152,6 +153,8 @@ tags: []
 питання до wiki — [[questions]]; збережені відповіді — `answers/`.
 
 ## Зараз (2026-11-05)
+
+Аудит від **Codex** готовий для **Claude Code**: [[module-build-codex-canvas-audit]]. Продовження перевірок — `a04b24b`.
 
 05.11: [[2026-11-05-module-build-canvas-audit]] —13 відтворених canvas-сценаріїв у локальному `d51d3a2`;
 630 tests, план resource/lifecycle/hit-testing fixes. Реалізація і production без змін цієї сесії.

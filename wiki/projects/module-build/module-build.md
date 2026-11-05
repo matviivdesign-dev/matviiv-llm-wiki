@@ -5,6 +5,7 @@ created: 2026-10-03
 updated: 2026-11-05
 status: active
 sources:
+  - raw/notes/2026-11-05-codex-canvas-audit-handoff.md
   - raw/projects/penpot-ai/2026-11-05-module-build-canvas-audit.md
   - raw/projects/penpot-ai/2026-11-05-module-build-replay-canvas.md
   - raw/projects/penpot-ai/2026-11-04-figma-image-storage-sources.md
@@ -292,6 +293,8 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
   підготувати продукт до проду і спільного використання» — де й як саме сервер, ще TBD.
 
 ## Зараз (2026-11-05)
+
+Аудит від **Codex** готовий для **Claude Code**: [[module-build-codex-canvas-audit]]. Продовження перевірок — `a04b24b`.
 
 05.11: записи сесій PostHog показують полотно (`b3b8816`, production 05.11) — щоб бачити баги; дизайни в записах не масковані. Деталі — [[module-build-log]].
 

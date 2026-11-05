@@ -2490,3 +2490,8 @@ waiting без нових питань; decisions/themes не зачеплено
 
 Captured isolated `d51d3a2`:13 сценаріїв,630 tests, Chromium/WASM і arch check; відповідь, хаб, me, index та дві теми оновлено.
 waiting переглянуто: нових продуктових рішень немає; міжпроєктних decisions немає. Чужий hover WIP збережено; product/production не змінювались.
+
+## [2026-11-05] capture | Аудит Codex для Claude
+
+На прямий запит Богдана додано авторство, handoff, portable probes і критерії13 fixes; актуалізовано навігацію й me.
+Codex продовжує аудит `a04b24b`; Claude не запущено. waiting без нових питань; cross-project decisions відсутні.
