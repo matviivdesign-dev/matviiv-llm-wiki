@@ -5,6 +5,7 @@ created: 2026-11-05
 updated: 2026-11-05
 status: active
 sources:
+  - raw/notes/2026-11-05-canvas-audit-deploy.md
   - raw/notes/2026-11-05-claude-canvas-audit-fixes.md
   - raw/notes/2026-11-05-codex-canvas-components-request.md
   - raw/projects/penpot-ai/2026-11-05-codex-canvas-components-audit.md
@@ -21,8 +22,8 @@ tags: [module-build, canvas, codex, claude, handoff]
 [[2026-11-05-module-build-canvas-audit]] у [[module-build]], за
 [прямим запитом Богдана](../../../raw/notes/2026-11-05-codex-canvas-audit-handoff.md).
 Статус на 05.11, `a04b24b`: **19 відкритих відтворених сценаріїв** (11 з першого проходу + 8 нових).
-**Оновлення 05.11, вечір:** Claude виправив усі 19 у локальній гілці `fix/canvas-audit` (`285bede`, не запушена, не
-задеплоєна) — див. [Стан виправлень](#стан-виправлень-claude-0511).
+**Оновлення 05.11, вечір:** Claude виправив усі 19 у локальній гілці `fix/canvas-audit` (`285bede`); **2026-11-05 викочено на прод** (main `285bede`,
+[запис](../../../raw/notes/2026-11-05-canvas-audit-deploy.md)) — див. [Стан виправлень](#стан-виправлень-claude-0511).
 
 ## Стан виправлень (Claude, 05.11)
 

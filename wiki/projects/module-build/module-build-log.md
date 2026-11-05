@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-11-05
 sources:
+  - raw/notes/2026-11-05-canvas-audit-deploy.md
   - raw/notes/2026-11-05-claude-canvas-audit-fixes.md
   - raw/projects/penpot-ai/2026-11-05-codex-canvas-components-audit.md
   - raw/projects/penpot-ai/2026-11-05-codex-canvas-audit-continuation.md
@@ -233,6 +234,12 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-11-05] Викочено: аудит Codex, favorites, user-select
+
+За «тоді коміт пуш і викочуй все»: main `c36288a..285bede` (15 комітів), бекап `2026-11-05-143227`, міграція 0023
+(`file_pins`), `/ready` 200, live-бандл має `/favorites`. Unit 1169/1169 перед пушем. Mac-апка без нової версії.
+[Запис](../../../raw/notes/2026-11-05-canvas-audit-deploy.md).
 
 ## [2026-11-05] Claude: виправлено всі 19 сценаріїв аудиту Codex
 

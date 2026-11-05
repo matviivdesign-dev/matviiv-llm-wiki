@@ -2511,3 +2511,8 @@ Product implementation/production не змінювались; початков�
 
 Capture `raw/notes/2026-11-05-claude-canvas-audit-fixes.md`: усі 19 сценаріїв виправлено в `fix/canvas-audit` (`285bede`), red→green по кожному ID.
 Оновлено хаб аудиту, answer, project log і waiting (пуш/деплой разом із favorites 0023). me/decisions/themes: нових фактів про Богдана немає.
+
+## [2026-11-05] capture | Викочено аудит Codex, favorites, user-select
+
+Capture `raw/notes/2026-11-05-canvas-audit-deploy.md`: main `285bede`, міграція 0023, `/ready` 200. waiting: пункт деплою закреслено,
+додано питання про віддалену гілку `fix/canvas-hover-layers-reveal`. me/decisions/themes: нових фактів про Богдана немає.
