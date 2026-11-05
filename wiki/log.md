@@ -2536,3 +2536,8 @@ waiting: вибір RunPod чи Hetzner GEX45. me/decisions/themes: рішенн
 
 Raw `raw/projects/penpot-ai/2026-11-05-runpod-serverless-plan-research.md`, сторінка [[module-build-runpod-plan]]: етапи 0–5, пастки звірені з кодом і `handler.py`; нічого не реалізовано.
 waiting: вибір RunPod закрито, нове — акаунт і ключ. me/decisions/themes: рішення стосується одного проекту, нових фактів про Богдана немає.
+
+## [2026-11-05] capture | RunPod: що це за платформа і перший крок
+
+Raw `raw/notes/2026-11-05-runpod-what-is-it.md`, два нові розділи в [[module-build-runpod-plan]]. Опис Pods — із пам'яті, позначено.
+waiting: старт із $10 замість $25, ключ у 1Password. me/decisions/themes: рішень і нових фактів про Богдана немає.
