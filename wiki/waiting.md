@@ -4,6 +4,7 @@ title: "Чекає на Богдана"
 created: 2026-10-12
 updated: 2026-11-05
 sources:
+  - raw/notes/2026-11-05-module-build-favorites.md
   - raw/notes/2026-11-05-module-build-no-text-select.md
   - raw/notes/2026-11-05-module-build-rollout-canvas.md
   - raw/notes/2026-11-05-module-build-canvas-feel.md
@@ -198,6 +199,9 @@ ingest: що вирішено — закреслюється з датою й л
   — викочено 2026-11-05 (`c36288a`) — [raw](../raw/notes/2026-11-05-module-build-rollout-canvas.md).
 - 2026-11-05 — **інтерфейсний текст не виділяється (`a04b24b`, fix/ui-no-text-select)**: сказати «деплой» (лише веб) —
   [raw](../raw/notes/2026-11-05-module-build-no-text-select.md).
+- 2026-11-05 — **«Обране» і список файлів як на дизайні (`e26cf4e`, feat/favorites, містить і `a04b24b`)**: сказати
+  «пуш і деплой». На сервері потрібна міграція 0023 (`file_pins`) —
+  [raw](../raw/notes/2026-11-05-module-build-favorites.md).
 - 2026-11-05 — **«нова версі апки не відривається»**: що саме не відкривається — Mac-апка 1.2.17, веб чи файл? —
   [raw](../raw/notes/2026-11-05-module-build-canvas-feel.md).
 - ~~2026-11-04 — **картка файлу при наведенні на таб (`6e20b13`, feat/tab-peek)**: це Mac-апка — випускати 1.2.17?
