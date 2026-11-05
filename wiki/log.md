@@ -24,6 +24,10 @@ sources:
   - raw/notes/2026-10-17-module-build-fullstack-readiness.md
   - raw/notes/2026-10-17-module-build-recovery-runtime-gates.md
   - raw/notes/2026-10-17-module-build-http-close-verification.md
+  - raw/projects/europa-1939/2026-10-29-model-economy-session.md
+  - raw/projects/europa-1939/2026-10-25-project-overview.md
+  - raw/projects/europa-1939/2026-10-25-gameplay-review.md
+  - raw/projects/europa-1939/2026-10-25-finland-game-analysis.md
   - raw/notes/2026-10-14-module-build-1000-concurrent-users.md
   - raw/projects/matviiv-video/2026-09-29-build-session.md
   - raw/projects/matviiv-video/2026-09-29-ui-session.md
@@ -2530,3 +2534,31 @@ Read-only hash census і live source:400files/202contents,148,28MB repeat payloa
 Тема [[parallel-claude-sessions]]: приклад 2026-11-01, окремі worktree для сайту й wiki. [[me]]: «Зараз», рядок проекту, теми, питання. [[waiting]]: сім нових питань по matviiv.design, рух у двох старих (знімок `ec17231`, worktree).
 Кандидат у теми, не створено: «новий напрям на окремій гілці», бо 3D-шахи пішли на окрему гілку на прохання Богдана. Другий можливий приклад — гілка realistic у paper-dream, але чи її просив Богдан, тут не перевірено. Розглянути на lint.
 Пошук: запис зроблено в worktree `~/matviiv-llm-wiki-matviiv-design` на гілці `ingest/matviiv-design-home-2026-11-01`, бо основний checkout wiki на гілці іншої сесії. Колекція qmd дивиться на основний checkout, тож `qmd update` і `embed` не запускались. Переіндексувати після злиття.
+
+## [2026-10-25] ingest | europa-1939: новий проект, рецензія геймплею, партія за Фінляндію
+
+Три джерела в новій папці `raw/projects/europa-1939/`: огляд проекту, рецензія з відповіддю Claude, розбір партії за Фінляндію. Нові сторінки: хаб [[europa-1939]], [[europa-1939-log]],
+[[2026-10-25-europa-1939-gameplay-review]], [[2026-10-25-europa-1939-finland-game]]. Оновлено me.md («Зараз», проекти, теми), waiting (три питання), index, тему [[outside-product-as-yardstick]]. Окремого рішення нема: порядок робіт ще не вирішено.
+qmd після злиття: `qmd context add qmd://matviiv-wiki/raw/projects/europa-1939 "джерела по грі europa-1939"` і `qmd context add qmd://matviiv-wiki/wiki/projects/europa-1939 "хаб і журнал europa-1939"`, потім embed.
+
+## [2026-10-25] query | europa-1939: баланс гри
+
+`raw/projects/europa-1939/2026-10-25-balance-check.md`: три партії з Arc і правила коду. Нова відповідь [[2026-10-25-europa-1939-balance]]; оновлено хаб, журнал, index, waiting (питання про виправлення балансу). me.md перечитано — без змін: це той самий проект і день.
+
+## [2026-10-25] query | europa-1939: партія за СРСР
+
+`raw/projects/europa-1939/2026-10-25-ussr-game-analysis.md`: збереження з Arc і правила коду. Нова відповідь [[2026-10-25-europa-1939-ussr-game]]; оновлено хаб, журнал, index, waiting (закреслено питання про баланс, нове — про утому й стелю армій ШІ). me.md перечитано — без змін: той самий проект і день.
+
+## [2026-10-25] query | europa-1939: 10 партій плейтесту
+
+`raw/projects/europa-1939/2026-10-25-playtest-10-games.md`: статистика логів і звіти 10 агентів. Нова відповідь [[2026-10-25-europa-1939-playtest]]; оновлено хаб, журнал, index, waiting (закреслено питання про утому й стелю армій, нове — що виправляти з плейтесту). me.md перечитано — без змін: той самий проект і день.
+
+## [2026-10-29] ingest | europa-1939: локальна модель, вартість ходу, гілка simplify-model-calls
+
+`raw/projects/europa-1939/2026-10-29-model-economy-session.md` (Capture сесії 2026-10-29). Нові сторінки: [[europa-1939-model-economy]], рішення [[2026-10-29-europa-model-on-triggers]].
+Оновлено хаб [[europa-1939]] («Зараз», «Наступний крок», сторінки), [[europa-1939-log]], me («Зараз», проекти), waiting (три питання),
+index (проект, Decisions), тему [[outside-product-as-yardstick]] (AI Dungeon як мірило ціни). Нова тема не створена: патерн
+«правила ведуть будні, модель — події» поки з одного джерела. Гілка wiki `ingest/europa-1939-model-economy-2026-10-29`
+відгалужена від незлитої `ingest/europa-1939` в окремому worktree (`~/matviiv-llm-wiki-europa`), бо основний checkout стоїть на
+чужій гілці pomalu; qmd не оновлювався (колекція дивиться на основний checkout) — після злиття `qmd update` і `qmd embed`.
+Lint-примітка: у index «Decisions» було порожньо, хоча в `wiki/decisions/` п'ять сторінок 2026-10-13…15; додано лише нову.

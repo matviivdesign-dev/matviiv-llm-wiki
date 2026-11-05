@@ -2,8 +2,10 @@
 type: theme
 title: Чужий продукт як мірило для module.build
 created: 2026-10-16
-updated: 2026-10-16
+updated: 2026-10-29
 sources:
+  - raw/projects/europa-1939/2026-10-29-model-economy-session.md
+  - raw/projects/europa-1939/2026-10-25-project-overview.md
   - raw/articles/2026-10-16-shaders-com.md
   - raw/projects/penpot-ai/2026-10-16-shader-layers.md
   - raw/articles/2026-10-13-raspberry-luruke-com.md
@@ -25,11 +27,14 @@ Claude розбирає бандл або код і пише відповідь 
 | 2026-10-15 | Webflow / Framer | [[2026-10-15-webflow-framer-builder]] | пропозиція; рішення — у [[waiting]] |
 | 2026-10-15 | бічний браузер | `raw/notes/2026-10-15-side-browser-port.md` | перенесено (пакети 14–17) |
 | 2026-10-16 | shaders.com | [[2026-10-16-shaders-com-for-module-build]] | реалізацію попросив того ж дня; шейдерні шари зроблено в гілці (`56bbc4b`, `0a6829d`) |
+| 2026-10-24 | Pax Historia (гра) | `raw/projects/europa-1939/2026-10-25-project-overview.md` | поза module.build: «ми моежмо це зробити?» — окремий проект [[europa-1939]], за ніч до повної гри |
+| 2026-10-29 | AI Dungeon (тарифи $9.99–$49.99) | `raw/projects/europa-1939/2026-10-29-model-economy-session.md` | мірило ціни підписки для [[europa-1939]]: хід здешевлено до 0.2–1.8 ¢ — [[2026-10-29-europa-model-on-triggers]] |
 
 ## Що повторюється
 
 - Розбір щоразу повний (бандл, ліцензії, порівняння з нашим кодом) і закінчується «рекомендую X». Частіше X стає
   питанням у [[waiting]], ніж задачею; shaders.com (2026-10-16) — виняток: «імплементуй» прийшло посеред дослідження.
+- 2026-10-24 патерн вийшов за межі module.build: розбір чужої гри одразу став власним проектом [[europa-1939]].
 - Нові модулі з таких відповідей конкурують за час із головним треком — переносом до 100 %
   ([[2026-10-15-module-build-port-to-100]]). Прямо цей конфлікт ніхто не називав.
 - Рекомендації повторюють один архітектурний хід: чуже — як **шар у макеті зі знімком і живим режимом** (3D-шар,

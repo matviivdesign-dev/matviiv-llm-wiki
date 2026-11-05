@@ -86,6 +86,10 @@ sources:
   - raw/notes/2026-10-17-module-build-architecture-continuation.md
   - raw/notes/2026-10-17-module-build-release-security-shutdown.md
   - raw/projects/penpot-ai/2026-10-17-module-build-next-audit.md
+  - raw/projects/europa-1939/2026-10-29-model-economy-session.md
+  - raw/projects/europa-1939/2026-10-25-project-overview.md
+  - raw/projects/europa-1939/2026-10-25-gameplay-review.md
+  - raw/projects/europa-1939/2026-10-25-finland-game-analysis.md
   - raw/projects/penpot-ai/2026-10-16-shader-layers-paste-code-motion.md
   - raw/projects/penpot-ai/2026-10-16-shader-layers-improvements.md
   - raw/projects/penpot-ai/2026-10-16-shader-layers.md
@@ -288,6 +292,18 @@ legacy ownership/cache cutover та deployment ще окремі.
 2026-10-17: аудит усього [[module-build-next]] — [[module-build-next-audit]]: 40 знахідок, з них must — безпека
 сервера (1, 2, 3, 22) і втрата роботи в редакторі й моделі; що й на якому треку виправляти — у [[waiting]].
 
+2026-10-29: [[europa-1939]] — ніч на локальній моделі (llama-server, Gemma 26B) і питання «чи це житєздатна економіка?
+якщо по підписці продаваи гру?»: хід на Sonnet коштував 2–5 ¢, тепер у гілці `simplify-model-calls` модель грає лише на
+тригери й лише сцену, Haiku скрізь, крім судді: 0.2–1.8 ¢ за хід, ≈ $1.4 за 100 ходів замість $3.2. Гра вперше
+закомічена, лише в цій гілці. Рішення — [[2026-10-29-europa-model-on-triggers]], деталі — [[europa-1939-model-economy]];
+злиття й жива партія — [[waiting]].
+
+2026-10-24 → 25: новий особистий проект [[europa-1939]] — історична стратегія «Європа, 1936», де Claude веде штаб,
+решту країн, суддю й дипломатів, а числа рахує код. Почався з розбору Pax Historia і за ніч виріс до повної гри.
+2026-10-25 приніс рецензію геймплею ([[2026-10-25-europa-1939-gameplay-review]]) і попросив розібрати свою партію за
+Фінляндію ([[2026-10-25-europa-1939-finland-game]]): 1936–1944, мир лише 1944 року після відмови від миру в 1940-му,
+стабільність 75 → 18.5. Порядок наступних робіт чекає мого слова — [[waiting]].
+
 2026-10-16: попросив розібрати shaders.com «в рамках module build» і того ж дня — вбудувати їхній рушій: у
 [[module-build-next]] є шейдерні шари (кнопка ✦ Shader, Play, живі в Present; на «Роби» — вибір із мініатюрами, пресети,
 стос ефектів, фото й логотипи, інструмент агента), гілка не в `main` —
@@ -438,6 +454,8 @@ TBD — немає жодного джерела у `raw/journal`, `raw/notes`, 
   ([[seo-content-pipeline]]) без руху з 2026-09-12.
 - [[costter]] — особистий фінансовий застосунок (ex-costkeeper); прод живий, цикл редизайну (стан на 2026-07-27, з тих
   пір без ingest).
+- [[europa-1939]] — прототип історичної стратегії на Next.js і Claude або локальній моделі (`~/projects/europa-1939`,
+  з 2026-10-24); 126 тестів, уся гра в гілці `simplify-model-calls`, `main` порожній (стан на 2026-10-29).
 
 ## Люди
 
@@ -448,8 +466,10 @@ TBD — у джерелах лише згадки колег по module.build �
 - [[parallel-claude-sessions]] — кілька сесій Claude одночасно над module.build в одних каталогах (2026-10-09 → 13);
   2026-11-01 те саме на matviiv.design, обійдено окремими worktree.
 - [[as-penpot-in-comment-not-in-code]] — «як у Penpot» з пам'яті виявляється наближенням; звіряти з кодом (2026-10-15).
+- [[outside-product-as-yardstick]] — чужий продукт як мірило; 2026-10-24 з такого розбору (Pax Historia) виріс окремий
+  проект [[europa-1939]].
 
-Кандидати без сторінок: робота ночами; рішення «переписати все», ухвалене після десяти днів надбудови над чужим кодом.
+Кандидати без сторінок: робота ночами (ще приклад: партію в europa-1939 збережено 2026-10-25 о 04:10); рішення «переписати все», ухвалене після десяти днів надбудови над чужим кодом.
 
 ## Відкриті питання
 
