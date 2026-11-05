@@ -25,6 +25,22 @@ sources:
   - raw/projects/penpot-ai/2026-11-02-module-build-performance.md
   - raw/projects/penpot-ai/2026-11-02-module-build-audit-fixes.md
   - raw/projects/penpot-ai/2026-11-02-module-build-bug-audit.md
+  - raw/notes/2026-11-05-module-build-photos-like-figma.md
+  - raw/notes/2026-11-05-module-build-web-update-heic.md
+  - raw/notes/2026-11-05-module-build-photos-vanish.md
+  - raw/notes/2026-11-05-module-build-agent-brief-replies.md
+  - raw/notes/2026-11-04-module-build-tab-peek.md
+  - raw/notes/2026-11-02-module-build-rollout-1-2-13.md
+  - raw/notes/2026-11-02-module-build-storage-and-rollout.md
+  - raw/notes/2026-11-02-module-build-save-failed.md
+  - raw/notes/2026-11-02-module-build-claude-versions-and-team-branches.md
+  - raw/notes/2026-11-02-module-build-zoom-and-delete-lag.md
+  - raw/notes/2026-11-02-module-build-rollout-1-2-10.md
+  - raw/notes/2026-11-02-module-build-rollout-1-2-9.md
+  - raw/notes/2026-11-02-module-build-rollout-1-2-8.md
+  - raw/notes/2026-11-02-module-build-rollout-1-2-7.md
+  - raw/notes/2026-11-02-module-build-integrations-deploy.md
+  - raw/notes/2026-11-02-module-build-workspace-integrations.md
   - raw/notes/2026-10-18-module-build-chat-save-result.md
   - raw/notes/2026-10-18-module-build-request-budgets-result.md
   - raw/notes/2026-10-18-module-build-image-limits-result.md
@@ -324,6 +340,51 @@ Backup перевірено; усі227 медіафайлів збережені
 
 Попередні датовані snapshots:
 
+~23:27: на проді `e4b8588` і Mac-апка 1.2.16 — «очі» на всіх сторінках, «Design:», «Забули пароль?», картка
+підключення «План / API», поширений файл у дзвіночку, пам'ять раз на чат ([[module-build-log]]).
+Не викочено (гілка fix/nested-board-click): клік вибирає фрейм у борді, як у Figma — `e65b041`; панель шарів без
+прокрутки до виділеного й суцільною смугою — `1edf86a` ([[module-build-log]]).
+Не викочено (гілка feat/tab-peek, Mac-апка): картка файлу при наведенні на таб, як у Figma — `6e20b13`; дійде лише
+з 1.2.17 ([[module-build-log]]).
+Не викочено (гілка fix/agent-brief-replies, 2026-11-05): агент у чаті відповідає коротко — `e06b4ef` ([[module-build-log]]).
+Не викочено (гілка feat/web-update-heic, 2026-11-05): плашка оновлення у веб-апці — `9799043`; фото HEIC — `c77741a`
+([[module-build-log]]).
+Не викочено (гілка fix/photos-reappear, 2026-11-05): фото на канвасі не лишаються обводкою, учасники команди бачать фото
+файлу — `7f8b00a` ([[module-build-log]]).
+Не викочено (гілка feat/photo-previews поверх неї, 2026-11-05): фото як у Figma. Малі копії показуються першими
+(`7f2360a`), нове фото видно одразу (`a30ca97`), однакові фото лежать одним файлом (`ddda778`, міграція 0022)
+([[module-build-log]]).
+План якості генерації агента (2026-11-03) — [[module-build-agent-quality]].
+~18:57: на проді `93a64f8` і Mac-апка 1.2.15 — закриття файлу, поки працює його агент, питає про це
+([[module-build-log]]).
+2026-11-03: викочено `b3263a2` (8 комітів) — картинки без миготіння, назви бордів, імпорт з Figma на
+вільне місце, AI place/arrange, клік по верхньому шару, чат без сміття імпорту, помічники AI ([[module-build-log]]).
+~23:27: на проді `5301411` і Mac-апка 1.2.14 — кожен акаунт має свої таби й свої Team-проекти в ADE, зум без
+миготіння ([[module-build-log]]).
+~21:00: на проді `027988e` і Mac-апка 1.2.13 — інструмент Scale, Auto layout як у Figma, відступи тягнуться й на
+великих сторінках, History у меню, бейдж людей у рядку вкладок ([[module-build-log]]).
+~16:35: на проді `566331a` — без хибного «save failed» (переглядач, сон Мака), сервер прибирає невикористані картинки
+й старі прев'ю ([[module-build-log]]).
+02.11, ~15:40: Mac-апка 1.2.11 — старий Claude Code оновлюється сам (у Саші й Юрія був 2.1.217/2.1.247). Гілки колег в
+ADE готові, не викочено: сервер `eb37399` + Mac-апка 1.2.12 ([[module-build-log]]).
+Раніше, 02.11, ~12:30: на проді `bf75dfe` і Mac-апка 1.2.10 — New project / From GitHub в ADE з питанням про дизайн-проект,
+AI-чат користується Sources, позначка GitHub у дашборді. ~14:20 викочено `d31ef63`: збереження чату
+не губиться після збою і при виході з файлу; ⌘\ ховає бічні панелі файлу; Z-зум плавний і великий файл не
+перемальовується після правок ([[module-build-log]]).
+Раніше, ~11:20: на проді `9e6cdb8` і Mac-апка 1.2.9 — в ADE «+» біля Team projects бере репозиторій GitHub агенції як
+Team-проєкт; панель Projects нарешті за розмірами дизайну, згортається в картку 54 px; ⌘\ для доків; поле AI без
+стрибка ([[module-build-log]]).
+Раніше, ~10:10: на проді `1d96345` і Mac-апка 1.2.8 — GitHub Connect знаходить застосунок, уже встановлений на
+організації (на проді підключено ddd-agency); великі фрейми Figma. «Панель Projects за дизайном» у 1.2.8 — неправда,
+Богдан показав різницю; переробено в 1.2.9.
+Раніше, ~09:15: на проді `6a08581` і Mac-апка 1.2.7 — запит доступу до файлу з відповіддю в дзвіночку, гості за
+відкритим посиланням у Share, сильний пароль, changelog у меню ([[module-build-log]]). Figma-плагін зв'язано з апкою.
+Раніше 02.11: Privacy/Terms, ADE як спільна кімната (хто де,
+Team/Local projects, worktree `<ім'я>/<задача>`, PR через GitHub App) — [[2026-11-02-module-build-ade-shared-room]].
+GitHub і Vercel простору — з `523c236`; Vercel Integration створено й увімкнено на проді (~05:10, slug `module-build`).
+Чекає: живе підключення GitHub і Vercel у налаштуваннях простору, адмінка — [[waiting]].
+
+
 18.10, `42919ac`: видимі помилки збереження чату, Retry, JSON copy і послідовні PATCH.
 878 тестів + 5 owned-PG + clean build/5 production/3 browser/2 visual PASS.
 Далі create/load/delete errors; offline chat recovery ще немає. Без live/grants/push/deploy;
@@ -516,6 +577,8 @@ Offline conflict policy й NFR — [[waiting]];
 ізольовані архітектурні тести за 2026-10-13 описано вище.
 
 ## Сторінки проєкту
+
+- [[module-build-agent-quality]] — план якості генерації агента (2026-11-03): основа, мірило, мова малювання, приклади, перевірки, відбір, блоки
 
 - [[2026-11-02-module-build-measured-optimization]] — ресурси, React, черги, 100-session workload і межі результату
 

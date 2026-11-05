@@ -14,6 +14,23 @@ sources:
   - raw/projects/penpot-ai/2026-11-02-module-build-deploy-rehearsal.md
   - raw/projects/penpot-ai/2026-11-02-module-build-single-server-resources.md
   - raw/projects/matviiv-design/2026-11-01-home-rebuild-chess-products.md
+  - raw/notes/2026-11-05-module-build-web-update-heic.md
+  - raw/notes/2026-11-05-module-build-agent-brief-replies.md
+  - raw/notes/2026-11-04-module-build-tab-peek.md
+  - raw/notes/2026-11-02-module-build-accounts-1-2-14.md
+  - raw/notes/2026-11-02-module-build-rollout-1-2-13.md
+  - raw/notes/2026-11-02-module-build-storage-and-rollout.md
+  - raw/notes/2026-11-02-module-build-save-failed.md
+  - raw/notes/2026-11-02-module-build-claude-versions-and-team-branches.md
+  - raw/notes/2026-11-02-module-build-zoom-and-delete-lag.md
+  - raw/notes/2026-11-02-module-build-rollout-1-2-10.md
+  - raw/notes/2026-11-02-module-build-rollout-1-2-9.md
+  - raw/notes/2026-11-02-module-build-rollout-1-2-8.md
+  - raw/notes/2026-11-02-module-build-rollout-1-2-7.md
+  - raw/notes/2026-11-02-module-build-ade-shared-room.md
+  - raw/notes/2026-11-02-module-build-legal-pages-and-mac-signing.md
+  - raw/notes/2026-11-02-module-build-integrations-deploy.md
+  - raw/notes/2026-11-02-module-build-workspace-integrations.md
   - raw/projects/matviiv-design/2026-10-29-site-audit-and-fixes.md
   - raw/notes/2026-10-23-pomalu-handheld-new-label.md
   - raw/notes/2026-10-23-pomalu-3d-ai-experiments.md
@@ -128,6 +145,106 @@ ingest: що вирішено — закреслюється з датою й л
 - 2026-10-23 — Вибір кадрів із досліду [[2026-10-23-pomalu-3d-ai-experiments]]: які зберігати як напрям після окремого QA проєкції тексту. Поточні AI-серії не записані як прийняті майстри; команда зберегти експерименти не є прийманням.
 
 ## module.build — новий застосунок (`~/module.build-next`)
+
+- ~~2026-11-02 — **викотити Privacy/Terms і Mac-апку 1.2.4**~~ — викочено 2026-11-02 (`d9817af`, 1.2.4 на сервері,
+  [raw](../raw/notes/2026-11-02-module-build-rollout-1-2-4.md)). Після оновлення macOS може раз спитати про «module.build
+  Safe Storage» — Always Allow.
+- 2026-11-02 — **увімкнути глобальну адмінку** (паралельна сесія, задеплоєна вимкненою): A-запис `admin` → сервер,
+  `ADMIN_ORIGIN` і `AI_ADMINS` у `.env`, сайт адмінки в Caddy.
+- 2026-11-02 — **branch protection на main у репозиторіях агенції** ([[2026-11-02-module-build-ade-shared-room]]).
+  ~~Дозвіл GitHub App «Pull requests: Read and write»~~ — дано 2026-11-02 (API застосунку: `pull_requests: write`).
+  ~~Етапи 2–3~~ — зроблено й викочено 2026-11-02 (форк `c653f289` у Mac-апці 1.2.4).
+- 2026-11-02 — **створити скриньку `hello@module.build`** — вона вже вказана в Privacy і Terms.
+- 2026-11-02 — **запит доступу до файлу: так лишити?** «Надати доступ» дає лише перегляд; на відмову листа нема,
+  тільки дзвіночок ([raw](../raw/notes/2026-11-02-module-build-rollout-1-2-7.md)).
+- 2026-11-02 — **запушити вікі-гілку сусідньої сесії** `ingest/module-build-audit-fixes-2026-10-24` (dd39bfb, 3f4e674,
+  00ae93e) — разом з іншими, коли скажеш.
+- ~~2026-11-02 — **Vercel Integration для інтеграцій простору**~~ — створено 2026-11-02 (slug `module-build`, Unlisted),
+  ключі в 1Password і на сервері ([[module-build-log]]). Лишилось: натиснути «Підключити Vercel» у налаштуваннях простору.
+  ~~GitHub App~~ — зареєстровано 2026-11-02, ключі в 1Password.
+- 2026-11-02 — **підключити GitHub у налаштуваннях простору** (Налаштування → Інтеграції) і перевірити Start code —
+  перша жива перевірка. Перша спроба (2026-11-02) не дійшла до module.build: застосунок уже стояв на ddd-agency;
+  виправлено в 1.2.8 — натиснути Connect ще раз. **GitHub підключено** (на проді `ddd-agency`, 2026-11-02 08:12 UTC);
+  Vercel ще ні.
+- ~~2026-11-02 — **викотити ⌘\ для доків ADE, поле AI без стрибка, блок інструмента в межах панелі**~~ — викочено в 1.2.9
+  разом з імпортом репозиторіїв і панеллю Projects, 2026-11-02 ([[module-build-log]]).
+- ~~2026-11-03 — **викотити картинки без миготіння, назви бордів, Figma на вільне місце й AI place/arrange, клік по
+  верхньому шару, обрізання чату, помічників AI**~~ — викочено 2026-11-03 (`b3263a2`) — [[module-build-log]].
+- ~~2026-11-03 — **викотити `ac4c9f4`…`06b5cec`** (сторінки без просвічування, чат зберігає текст, стрілка сторінок,
+  імена помічників, помічники не «думають» після перезапуску, чат не впирається в 64 МБ, фото чіткі й не зникають
+  при зумі, меню чатів із трьома крапками)~~ — запушено в main і викочено
+  2026-11-03 (`06b5cec`, ready ok) — [[module-build-log]].
+- ~~2026-11-03 — **запушити нотатки 1.2.16 разом із наступною збіркою Mac-апки**: `fb37795` (був `0d49a3c`, `0c07031`) лише локально в
+  `~/module.build-next-release` (гілка fix/page-switch-blink, останній коміт, поверх `45623f9`); версію в `desktop/package.json` (ще 1.2.15) і
+  дату в нотатках виставити в день збірки — [[module-build-log]].~~ — викочено 2026-11-04 (`e4b8588`, Mac-апка 1.2.16) — [raw](../raw/notes/2026-11-04-module-build-rollout-1-2-16.md).
+- ~~2026-11-03 — **«Design:» над полем вводу (`9a8c994`, `45623f9`; були `6cfee1a`, `198fd25`)**: подивитись, як думає кожен тип, і сказати «деплой»; пушити
+  без нотаток 1.2.16 (`git push origin 45623f9:main`) — [raw](../raw/notes/2026-11-03-module-build-design-kinds.md),
+  [уточнення](../raw/notes/2026-11-03-module-build-design-kinds-thinking.md).~~ — викочено 2026-11-04 (`e4b8588`, Mac-апка 1.2.16) — [raw](../raw/notes/2026-11-04-module-build-rollout-1-2-16.md).
+- ~~2026-11-03 — **«Забули пароль?» (`decd294`, гілка feat/forgot-password)**: сказати «деплой»; стоїть одразу після прод
+  `06b5cec` — `git push origin decd294:main` — [raw](../raw/notes/2026-11-03-module-build-forgot-password.md).~~ — викочено 2026-11-04 (`e4b8588`, Mac-апка 1.2.16) — [raw](../raw/notes/2026-11-04-module-build-rollout-1-2-16.md).
+- ~~2026-11-03 — **картка підключення «План / API» (`3d005db`, feat/connect-tabs)**: сказати «деплой»; частина bridge
+  («Відкрити ще раз») дійде лише з наступною збіркою Mac-апки — [raw](../raw/notes/2026-11-03-module-build-connect-tabs-share-bell.md).~~ — викочено 2026-11-04 (`e4b8588`, Mac-апка 1.2.16) — [raw](../raw/notes/2026-11-04-module-build-rollout-1-2-16.md).
+- ~~2026-11-03 — **поширений файл у дзвіночку (`35a32c4`, feat/share-bell)**: сказати «деплой»; і чи сповіщати ще про
+  додавання в проект і зміну ролі — [raw](../raw/notes/2026-11-03-module-build-connect-tabs-share-bell.md).~~ — викочено 2026-11-04 (`e4b8588`, Mac-апка 1.2.16) — [raw](../raw/notes/2026-11-04-module-build-rollout-1-2-16.md).
+- ~~2026-11-03 — **пам'ять проекту раз на чат (`7a37783`, `7c4e392`, feat/memory-hygiene)**: сказати «деплой» —
+  [raw](../raw/notes/2026-11-03-module-build-memory-lean.md). Чи слати всю пам'ять заново раз на N повідомлень —
+  так, раз на 20 (2026-11-04, [raw](../raw/notes/2026-11-04-module-build-memory-refresh.md)).~~ — викочено 2026-11-04 (`e4b8588`, Mac-апка 1.2.16) — [raw](../raw/notes/2026-11-04-module-build-rollout-1-2-16.md).
+- 2026-11-03 — **чи сповіщати в дзвіночку ще про додавання в проект і зміну ролі** (поширений файл уже сповіщає,
+  `35a32c4`, викочено 2026-11-04) — [raw](../raw/notes/2026-11-03-module-build-connect-tabs-share-bell.md).
+- 2026-11-04 — **фрейм у борді вибирається кліком; панель шарів без прокрутки й суцільною смугою** (`e65b041`, `1edf86a`,
+  гілка fix/nested-board-click від `e4b8588`): сказати «деплой» — [raw](../raw/notes/2026-11-04-module-build-rollout-1-2-16.md).
+- 2026-11-05 — **плашка оновлення у веб-апці (`9799043`) і фото HEIC (`c77741a`), feat/web-update-heic**: сказати
+  «деплой» (лише веб) — [raw](../raw/notes/2026-11-05-module-build-web-update-heic.md).
+- ~~2026-11-05 — **шар із фото 720×1280: прев'ю видно, канвас порожній** — причина не знайдена: дозволити одне читання
+  з прода або скинути оригінал фото й сказати, як його ставив — [raw](../raw/notes/2026-11-05-module-build-web-update-heic.md).~~
+  — знайдено 2026-11-05 без прода: невдалий запит канвасу на фото не повторювався — [raw](../raw/notes/2026-11-05-module-build-photos-vanish.md).
+- ~~2026-11-05 — **фото як у Figma: що робити** — мала копія + одразу видно нове фото (рекомендую), хеш вмісту, межа
+  4096 px — [[2026-11-05-figma-photos-vs-module-build]].~~ — 2026-11-05: Bogdan сказав робити все, крім 4096 px;
+  зроблено `7f2360a`, `a30ca97`, `ddda778` — [raw](../raw/notes/2026-11-05-module-build-photos-like-figma.md).
+- 2026-11-05 — **межа 4096 px для фото**: різати при вставці, як Figma (оригінал втрачається), чи ні (я би не різав) —
+  [[2026-11-05-figma-photos-vs-module-build]].
+- 2026-11-05 — **фото як у Figma (`7f2360a`, `a30ca97`, `ddda778`, feat/photo-previews поверх fix/photos-reappear)**:
+  сказати «деплой». Це веб і сервер: міграція 0022 і `npm ci` (новий sharp). Після бекапу окремий дозвіл на
+  `scripts/media-blobs.ts --apply`, щоб старі фото на проді лягли одним файлом — [raw](../raw/notes/2026-11-05-module-build-photos-like-figma.md).
+- 2026-11-05 — **файл 1be78159 з проблемними фото**: прогнати діагностику в консолі свого браузера або дозволити читання
+  з прода (заблоковано автоматичним захистом сесії) — [raw](../raw/notes/2026-11-05-module-build-photos-vanish.md).
+- 2026-11-05 — **фото лишаються обводкою; учасники команди не бачать фото файлу (`7f8b00a`, fix/photos-reappear)**: сказати
+  «деплой» (веб і сервер, без міграції) — [raw](../raw/notes/2026-11-05-module-build-photos-vanish.md).
+- 2026-11-05 — **агент у чаті відповідає коротко (`e06b4ef`, fix/agent-brief-replies)**: сказати «деплой» (лише веб) —
+  [raw](../raw/notes/2026-11-05-module-build-agent-brief-replies.md).
+- 2026-11-04 — **картка файлу при наведенні на таб (`6e20b13`, feat/tab-peek)**: це Mac-апка — випускати 1.2.17?
+  Разом з веб-фіксами вище чи окремо — [raw](../raw/notes/2026-11-04-module-build-tab-peek.md).
+- ~~2026-11-03 — **агент бачить усі сторінки (`090c4e3`)**: сказати «деплой»; лише цей фікс — `git push origin 090c4e3:main`
+  (стоїть одразу після прод `06b5cec`) — [raw](../raw/notes/2026-11-03-module-build-agent-eyes-offpage.md).~~ — викочено 2026-11-04 (`e4b8588`, Mac-апка 1.2.16) — [raw](../raw/notes/2026-11-04-module-build-rollout-1-2-16.md).
+- 2026-11-03 — **режим шаблонів-прикладів для агента**: копія чи інстанс прикладу; приклади на рівні файлу чи проекту —
+  [raw](../raw/notes/2026-11-03-module-build-agent-eyes-offpage.md).
+- 2026-11-03 — **другий клік по активному табу ховає панель** (так з `0212028`, 2026-10-29): лишити чи прибрати? —
+  [raw](../raw/notes/2026-11-03-module-build-helpers-chat-size.md).
+- 2026-11-03 — **Scale (K) і дробові кеглі**: округлювати кегль до 0.5 при масштабуванні? (огляд файлу-гайдбука —
+  [raw](../raw/notes/2026-11-03-module-build-1215-agent-busy-file-review.md)).
+- 2026-11-02 — **перевірити Figma-плагін на великому фреймі** (Homepage 1920): helper має сказати `parts:true`, фрейм
+  приходить цілим (просить сусідня сесія).
+- ~~2026-11-02 — **викотити фікс збереження чату, ⌘\ для бічних панелей і плавний Z-зум**~~ — викочено 2026-11-02
+  (`d31ef63`) — [[module-build-log]].
+- ~~2026-11-02 — **викотити фікси «save failed»**~~ — викочено 02.11 разом із прибиранням картинок (`566331a`),
+  [[module-build-log]].
+- 2026-11-02 — **дублікати картинок**: однаковий файл, завантажений двічі, займає місце двічі (46 МБ в Alom). Робити
+  дедуплікацію? — [[module-build-log]].
+- 2026-11-02 — **викотити гілки колег в ADE**: деплой сервера `eb37399` (гілка `feat/team-branches`) і Mac-апка
+  1.2.12 з форку `608402a9` — [[module-build-log]]. 02.11 ~21:00: живе вже 1.2.13 (без гілок колег), тож для них
+  потрібна нова збірка ≥ 1.2.14 поверх `027988e`. 02.11 пізно: 1.2.14 вийшла без них (ADE по акаунтах), форк
+  `module-build` = `2f585bd5` (гілки колег + акаунти) — наступна збірка ≥ 1.2.15 і сервер `eb37399` поверх `5301411`.
+- 2026-11-02 — **Саша і Юрій: оновитись до 1.2.11** і написати в чат ще раз (Claude Code оновиться сам); чи пройшло?
+- 2026-11-02 — **після викатки: чи лишився чорний кадр на Z-зумі** у файлі «In Progress»? Локально не відтворився.
+- 2026-11-02 — **зниклий чат «можеш перенести Homepage 1920»**: прив'язати його до сесії Claude Code `8b9c1c95…`, щоб
+  Claude пам'ятав розмову? І чи був у панелі червоний напис «Chat saving failed» або вічне «Saving chat…» — це покаже,
+  чим була перша невдача.
+- 2026-11-02 — **подивитись панель Projects у 1.2.9** (оновити Mac-апку): збігається з дизайном? Відомі відхилення:
+  відступи 10/22 px → 8/24 (шкала форку), вік «1h» замість «3 h», ширина ~336 px замість 320.
+- ~~2026-11-02 — **дозвіл злити `feat/workspace-integrations` у `main` і задеплоїти**~~ — зроблено 2026-11-02 (`523c236`, [[module-build-log]]): на `main` інша сесія має
+  незакомічену міграцію `0011_font_library`, номер нашої `0011_team_integrations` доведеться переробити.
+- 2026-11-02 — **завтрашній девелопер до інтеграції**: його GitHub-логін, щоб тимчасово дати доступ до потрібних
+  клієнтських репозиторіїв; «Start code» поки натискає Богдан.
 
 - ~~2026-10-16 — шейдерні шари ([[2026-10-16-shaders-com-for-module-build]], `raw/projects/penpot-ai/2026-10-16-shader-layers.md`):
   гілка `feat/shader-layer` (`56bbc4b`, `0a6829d`) не злита в `main`, бо в `~/module.build-next` 82 незакомічені

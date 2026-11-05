@@ -2562,3 +2562,180 @@ index (проект, Decisions), тему [[outside-product-as-yardstick]] (AI D
 відгалужена від незлитої `ingest/europa-1939` в окремому worktree (`~/matviiv-llm-wiki-europa`), бо основний checkout стоїть на
 чужій гілці pomalu; qmd не оновлювався (колекція дивиться на основний checkout) — після злиття `qmd update` і `qmd embed`.
 Lint-примітка: у index «Decisions» було порожньо, хоча в `wiki/decisions/` п'ять сторінок 2026-10-13…15; додано лише нову.
+
+## [2026-11-02] capture | module.build: GitHub і Vercel робочого простору
+
+Розмова про девелопера в ADE → рішення й код інтеграцій ([raw](../raw/notes/2026-11-02-module-build-workspace-integrations.md)). Нове: [[2026-11-02-module-build-workspace-integrations]];
+оновлено [[module-build]] («Зараз»), [[module-build-log]], [[waiting]] (три пункти), [[me]] («Зараз»). Тем не додано:
+патерн з одного джерела. qmd не оновлено — правки в окремому worktree.
+
+## [2026-11-02] capture | module.build: інтеграції простору на проді
+
+Ключі GitHub App — 1Password, `main` запушено й задеплоєно, міграція 0012 ([raw](../raw/notes/2026-11-02-module-build-integrations-deploy.md)). Оновлено [[module-build-log]],
+[[module-build]] («Зараз»), [[waiting]] (злиття закреслено, додано Vercel, живе підключення, реліз Mac-апки).
+
+## [2026-11-02] capture | module.build: Privacy/Terms і підпис Mac-апки
+
+Сторінки й підпис зроблено в гілках, не викочено ([raw](../raw/notes/2026-11-02-module-build-legal-pages-and-mac-signing.md)). Оновлено [[module-build-log]], [[waiting]].
+
+## [2026-11-02] capture | module.build: ADE як спільна кімната
+
+Рішення [[2026-11-02-module-build-ade-shared-room]] і етап 1 у гілці ([raw](../raw/notes/2026-11-02-module-build-ade-shared-room.md)). Оновлено [[module-build-log]], [[waiting]], index.
+
+## [2026-11-02] capture | module.build: ADE Team/Local projects і worktree на людину
+
+Етап 2 рішення [[2026-11-02-module-build-ade-shared-room]] ([raw](../raw/notes/2026-11-02-module-build-ade-team-projects.md)). Оновлено [[module-build-log]], [[waiting]] (етап 2 закреслено), рішення («Стан»). me.md — без змін: це хід проекту, не нове про Богдана.
+
+## [2026-11-02] capture | module.build: ADE відкриває PR через GitHub агенції
+
+Етап 3 рішення [[2026-11-02-module-build-ade-shared-room]] ([raw](../raw/notes/2026-11-02-module-build-ade-pull-requests.md)). Оновлено [[module-build-log]], [[waiting]] (етапи 2–3 закреслено, додано дозвіл застосунку і branch protection), рішення («Стан»). me.md — без змін: хід проекту.
+
+## [2026-11-02] capture | module.build: GitHub App може відкривати PR
+
+Богдан дав застосунку «Pull requests: Read and write» — «зробив»; API `/apps/module-build` показує `pull_requests: write`. Оновлено [[waiting]].
+
+## [2026-11-02] capture | module.build: викочено 1.2.4 і спільну кімнату ADE
+
+Push `523c236..d9817af`, деплой сервера, Mac-апка 1.2.4 на сервері ([raw](../raw/notes/2026-11-02-module-build-rollout-1-2-4.md)). Оновлено [[module-build]] («Зараз»), [[module-build-log]], [[waiting]] (викочування закреслено, додано адмінку), рішення [[2026-11-02-module-build-ade-shared-room]]. me.md — без змін: хід проекту.
+
+## [2026-11-02] capture | module.build: Vercel Integration створено
+
+Slug `module-build`, Unlisted, ключі на сервері ([raw](../raw/notes/2026-11-02-module-build-vercel-integration.md)). Оновлено [[module-build]] («Зараз»), [[module-build-log]], [[waiting]] (пункт Vercel закреслено). me.md — без змін: хід проекту.
+
+## [2026-11-02] capture | module.build: викочено 6a08581 і Mac-апку 1.2.7
+
+Запит доступу, гості за посиланням, робота сусідньої сесії; міграція 0019, 1.2.7 на сервері ([raw](../raw/notes/2026-11-02-module-build-rollout-1-2-7.md)). Оновлено [[module-build]] («Зараз»), [[module-build-log]], [[waiting]] (два нові питання). me.md — без змін: хід проекту.
+
+## [2026-11-02] capture | module.build: викочено 1d96345 і Mac-апку 1.2.8
+GitHub Connect знаходить застосунок, уже встановлений на організації; панель Projects в ADE; коміти сусідньої сесії.
+Після релізу, не викочено: ⌘\ для доків ADE, поле AI без стрибка. Джерело: `raw/notes/2026-11-02-module-build-rollout-1-2-8.md`.
+
+## [2026-11-02] capture | module.build: викочено 9e6cdb8 і Mac-апку 1.2.9
+Імпорт репозиторіїв агенції прямо в ADE; панель Projects переробено за розмірами дизайну (1.2.8 цього не робила).
+me.md — без змін: хід проекту. Джерело: `raw/notes/2026-11-02-module-build-rollout-1-2-9.md`.
+
+## [2026-11-02] capture | module.build: викочено bf75dfe і Mac-апку 1.2.10
+New project / From GitHub в ADE з питанням про дизайн-проект, Sources в AI-чаті; зниклий чат розслідувано, фікс і ⌘\
+для панелей — у гілці, не викочено. me.md — без змін: хід проекту. Джерело: `raw/notes/2026-11-02-module-build-rollout-1-2-10.md`.
+
+## [2026-11-02] capture | module.build: ривки на Z-зумі й затримка видалення
+Причина — локальна копія перемальовувала весь файл на кожен запис; виправлено в `d31ef63`, не викочено. Чорний кадр
+не відтворився. me.md — без змін: хід проекту. Джерело: `raw/notes/2026-11-02-module-build-zoom-and-delete-lag.md`.
+
+## [2026-11-02] capture | module.build: викочено d31ef63
+Z-зум, перемальовка великого файлу, збереження чату, ⌘\ — на проді. me.md — без змін: хід проекту.
+
+## [2026-11-02] capture | module.build: 1.2.11 (старий Claude Code) і гілки колег в ADE
+Причина «не можуть підключити Claude» — старі версії Claude Code; фікс у 1.2.11. Гілки колег — сервер і форк готові,
+не викочено. me.md — без змін: хід проекту. Джерело: `raw/notes/2026-11-02-module-build-claude-versions-and-team-branches.md`.
+
+## [2026-11-02] capture | module.build: чому інколи «save failed»
+Переглядач і пізні відповіді сервера; заміри запису на проді (9–40 мс). Фікси в гілці, не викочено. me.md — без змін:
+хід проекту. Джерело: `raw/notes/2026-11-02-module-build-save-failed.md`.
+
+## [2026-11-02] capture | module.build: Storage, прибирання картинок, викатка 566331a
+Чому росте Storage (картинки ніколи не видалялись); нове прев'ю видаляє старе, щоденне прибирання 30+ днів; викочено
+разом із фіксами «save failed». me.md — без змін: хід проекту. Джерело: `raw/notes/2026-11-02-module-build-storage-and-rollout.md`.
+
+## [2026-11-02] capture | module.build: викатка 027988e і Mac-апка 1.2.13
+Scale (K), Auto layout як у Figma, відступи на великих сторінках, History у меню, бейдж людей; гілки колег не викочено
+(ADE та сама, що в 1.2.11). me.md — без змін: хід проекту. Джерело: `raw/notes/2026-11-02-module-build-rollout-1-2-13.md`.
+
+## [2026-11-02] capture | module.build: таби й ADE під акаунт, зум без миготіння, 1.2.14
+Кожен акаунт у Mac-апці має свої таби й свої Team-проекти в ADE; дві причини миготіння зуму виправлено; викочено
+`5301411` і 1.2.14. me.md — без змін: хід проекту. Джерело: `raw/notes/2026-11-02-module-build-accounts-1-2-14.md`.
+
+## [2026-11-03] capture | module.build: картинки без миготіння, назви бордів, Figma на вільне місце, AI place/arrange
+Три коміти поверх `5301411`, не викочені. me.md — без змін: хід проекту. Джерело: `raw/notes/2026-11-03-module-build-image-swap-names-figma-placement.md`.
+
+## [2026-11-03] capture | module.build: клік по верхньому шару, чат без сміття імпорту, помічники AI
+Чотири коміти до `b3263a2`, не викочені. me.md — без змін: хід проекту. Джерело: `raw/notes/2026-11-03-module-build-click-top-chat-trim-team.md`.
+
+## [2026-11-03] capture | module.build: викочено b3263a2
+Вісім змін дня на проді, рушій fdfa577f98e8. me.md — без змін: хід проекту.
+
+## [2026-11-03] capture | module.build: Mac-апка 1.2.15, огляд файлу-гайдбука
+`93a64f8` на проді, апка 1.2.15 опублікована. me.md — без змін: хід проекту. Джерело: `raw/notes/2026-11-03-module-build-1215-agent-busy-file-review.md`.
+
+## [2026-11-03] capture | module.build: сторінки без просвічування, чат зберігає текст
+Два коміти до `f2d6879`, не викочені. me.md — без змін: хід проекту. Джерело: `raw/notes/2026-11-03-module-build-page-switch-chat-keep.md`.
+
+## [2026-11-03] capture | module.build: стрілка сторінок біля Layers, імена помічників
+Два коміти до `df9f5c5`, не викочені. me.md — без змін: хід проекту. Джерело: `raw/notes/2026-11-03-module-build-tab-pages-agent-names.md`.
+
+## [2026-11-03] capture | module.build: помічники «Thinking», чат понад 64 МБ
+Картинки кроків роздували чат; помічники не закривались після перезапуску; `d6a7e0e`, не викочено.
+
+## [2026-11-03] capture | module.build: піксельність і зникання фото при зумі
+Бюджет копій фото рахував квадрат на крок більший; фото за екраном вивантажувались; `d456c82`, не викочено.
+
+## [2026-11-03] capture | module.build: меню чатів
+Новий чат у списку, три крапки з видаленням, без очищення історії; `06b5cec`, не викочено.
+
+## [2026-11-03] capture | module.build: викочено `06b5cec`
+Сім комітів дня (сторінки, чат, стрілка, помічники, фото при зумі, меню чатів) запушено й задеплоєно.
+
+## [2026-11-03] capture | module.build: нотатки 1.2.16 чекають збірки
+`0c07031` локально; пуш разом із наступною збіркою Mac-апки.
+
+## [2026-11-03] capture | module.build: режими «Design:» в AI-чаті
+`6cfee1a`, не запушено; нотатки 1.2.16 тепер `7950975`.
+
+## [2026-11-03] capture | module.build: режими «Design:» як способи думати
+`198fd25`, не запушено; нотатки 1.2.16 тепер `0d49a3c`.
+
+## [2026-11-03] capture | module.build: агент бачить усі сторінки
+Знімок і рецензія агента працюють з будь-якою сторінкою (другий рушій, `090c4e3`, не запушено); ідея режиму шаблонів-прикладів — у [[waiting]].
+Сире: `raw/notes/2026-11-03-module-build-agent-eyes-offpage.md`.
+
+## [2026-11-03] capture | module.build: план якості генерації агента
+Прийнято план ([[module-build-agent-quality]]) і рішення ([[2026-11-03-module-build-agent-quality-measured]]): мірило до/після, інша мова малювання, приклади, перевірки, відбір, блоки, навчання, фото.
+me.md не змінював: це робочий план продукту, а не новий стан Богдана. Сире: `raw/notes/2026-11-03-module-build-agent-quality-plan.md`.
+
+## [2026-11-03] capture | module.build: «Забули пароль?»
+Зроблено й перевірено e2e, не викочено (`decd294`); пам'ять проекту поставлено на паузу. me.md не змінював: робоча функція продукту.
+Сире: `raw/notes/2026-11-03-module-build-forgot-password.md`.
+
+## [2026-11-03] capture | module.build: картка підключення на два таби; поширений файл у дзвіночку
+`3d005db` і `35a32c4`, e2e зелені, не викочено. me.md не змінював: робочі функції продукту.
+Сире: `raw/notes/2026-11-03-module-build-connect-tabs-share-bell.md`.
+
+## [2026-11-03] capture | module.build: пам'ять проекту не засмічується
+`7a37783`, e2e і юніт-тести зелені, не викочено. me.md не змінював: робоча функція продукту.
+Сире: `raw/notes/2026-11-03-module-build-memory-lean.md`.
+
+## [2026-11-04] capture | module.build: уся пам'ять заново раз на 20 повідомлень
+`7c4e392`, тести й e2e зелені, не викочено. me.md не змінював: робоча функція продукту.
+Сире: `raw/notes/2026-11-04-module-build-memory-refresh.md`.
+
+## [2026-11-04] capture | module.build: викочено `e4b8588` і Mac-апка 1.2.16; фрейм у борді й панель шарів
+Шість змін на проді, 1.2.16 опублікована; `e65b041`, `1edf86a` не викочено. Суперечність: прокрутку шарів просив 2026-11-02,
+тепер прибрати. me.md не змінював: робота над продуктом.
+Сире: `raw/notes/2026-11-04-module-build-rollout-1-2-16.md`.
+
+## [2026-11-04] capture | module.build: картка файлу при наведенні на таб
+`6e20b13` на feat/tab-peek, не викочено; дійде лише з Mac-апкою 1.2.17 — питання в waiting. me.md не змінював:
+робота над продуктом. Сире: `raw/notes/2026-11-04-module-build-tab-peek.md`.
+
+## [2026-11-05] query | module.build: зв'язок папки проекту з гітом в ADE
+З коду `e4b8588` і форку `ed2101bf`. Збережено: [[2026-11-05-module-build-ade-git]].
+
+## [2026-11-05] capture | module.build: агент у чаті відповідає коротко
+`e06b4ef`, не викочено. me.md не змінював: робота над продуктом.
+Сире: `raw/notes/2026-11-05-module-build-agent-brief-replies.md`.
+
+## [2026-11-05] capture | module.build: плашка оновлення у веб-апці; фото HEIC
+`9799043`, `c77741a`, не викочено; HEIC через libheif у браузері замість сервера. me.md не змінював: робота над продуктом.
+Сире: `raw/notes/2026-11-05-module-build-web-update-heic.md`.
+
+## [2026-11-05] capture | module.build: фото лише обводкою, поки не перезавантажиш
+`7f8b00a`, не викочено: учасники команди не бачили фото файлу з 2026-11-02; невдалий запит фото не повторювався.
+Питання про шар 720×1280 у waiting закрите. me.md не змінював: робота над продуктом.
+Сире: `raw/notes/2026-11-05-module-build-photos-vanish.md`.
+
+## [2026-11-05] query | Як Figma працює з фото і що взяти в module.build
+Відповідь: [[2026-11-05-figma-photos-vs-module-build]] (довідка Figma + огляд 2026-11-04 + код `e4b8588`). Два питання в waiting.
+
+## [2026-11-05] capture | module.build: фото як у Figma — малі копії, нове фото одразу, однакові фото одним файлом
+`7f2360a`, `a30ca97`, `ddda778`, не викочено. Межа 4096 px — нове питання в waiting, пункт «що робити» закреслено.
+me.md не змінював: робота над продуктом. Сире: `raw/notes/2026-11-05-module-build-photos-like-figma.md`.

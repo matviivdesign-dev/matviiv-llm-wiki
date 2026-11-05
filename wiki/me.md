@@ -25,6 +25,7 @@ sources:
   - raw/projects/penpot-ai/2026-11-02-module-build-performance.md
   - raw/projects/penpot-ai/2026-11-02-module-build-audit-fixes.md
   - raw/projects/penpot-ai/2026-11-02-module-build-bug-audit.md
+  - raw/notes/2026-11-02-module-build-workspace-integrations.md
   - raw/projects/vakhta/2026-10-29-wahta-life-scenario.md
   - raw/projects/vakhta/2026-10-29-wahta-life-build-session.md
   - raw/projects/vakhta/2026-10-30-night-prologue-ledger-lighthouse.md
@@ -186,6 +187,9 @@ Figma docs підтверджують S3, imageHash і high/low variants; їх40
 Міграція22/0, ready і public smoke PASS;227 старих медіафайлів цілі.14 непідтверджених media pairs
 поки не мають файлового доступу. Богдан повторно наказав деплой після пояснення; це не атестація прав.
 Один сервер, multi-server поза scope; попередній код/backup для rollback збережені.
+
+2026-11-02: [[module-build]] готується до першого девелопера в ADE з клієнтськими проектами — вирішено, що GitHub і
+Vercel підключає робочий простір агенції ([[2026-11-02-module-build-workspace-integrations]]); код є в гілках, не злито.
 
 2026-10-29: [[vakhta]] — новий персональний проект для Awwwards: 3D-історія доглядача Воронцовського маяка Циховича,
 гравюра на папері (three.js WebGPU). За день: розбір nocturnaldream.com і daoism.systems → техніка `scene-flow` →
