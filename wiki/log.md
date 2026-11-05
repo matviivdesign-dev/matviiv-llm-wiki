@@ -3478,3 +3478,7 @@ Postgres) → `157ec61` — `raw/notes/2026-10-29-module-build-deleted-file-stor
 `raw/notes/2026-11-05-module-build-comments-export-drag-deploy.md` → [[module-build-log]], [[module-build]] («Зараз»), [[module-build-agent-quality]] (рішення, наступний крок),
 [[waiting]] (закреслено агента, фото, короткі відповіді; нове — Mac 1.2.19). `me.md`: рядок 05.11 і так про module.build,
 нового стану нема. Нових сторінок, рішень поза проектом і тем нема.
+
+## [2026-11-05] capture | module.build: 1.2.19 і прод 7ff38ff
+
+Богдан: «все на проді». Інша сесія викотила веб `7ff38ff` (поверх `470d578`) і Mac 1.2.19 — пункт у [[waiting]] закреслено.
