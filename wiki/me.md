@@ -2,8 +2,89 @@
 type: hub
 title: "Me"
 created: 2026-07-26
-updated: 2026-10-16
+updated: 2026-11-05
 sources:
+  - raw/notes/2026-11-05-fluxo-posthog-disconnected.md
+  - raw/projects/penpot-ai/2026-11-05-module-build-posthog-sentry.md
+  - raw/projects/penpot-ai/2026-11-04-figma-image-storage-sources.md
+  - raw/projects/penpot-ai/2026-11-04-module-build-image-storage-research.md
+  - raw/projects/penpot-ai/2026-11-04-module-build-offsite-backup-plan.md
+  - raw/projects/penpot-ai/2026-11-03-module-build-capacity-followup.md
+  - raw/projects/penpot-ai/2026-11-03-module-build-role-pricing.md
+  - raw/projects/penpot-ai/2026-11-03-module-build-subscription-economics.md
+  - raw/projects/penpot-ai/2026-11-03-module-build-server-economics.md
+  - raw/projects/penpot-ai/2026-11-02-module-build-commercial-assessment.md
+  - raw/projects/penpot-ai/2026-11-02-module-build-production-deploy.md
+  - raw/projects/penpot-ai/2026-11-02-module-build-deploy-rehearsal.md
+  - raw/projects/penpot-ai/2026-11-02-module-build-single-server-resources.md
+  - raw/projects/penpot-ai/2026-11-02-module-build-measured-optimization.md
+  - raw/projects/penpot-ai/2026-11-02-module-build-complete-audit-fixes.md
+  - raw/projects/penpot-ai/2026-11-02-module-build-server-media-research.md
+  - raw/projects/penpot-ai/2026-11-02-module-build-lifecycle-research.md
+  - raw/projects/penpot-ai/2026-11-02-module-build-architecture-research.md
+  - raw/projects/penpot-ai/2026-11-02-module-build-performance.md
+  - raw/projects/penpot-ai/2026-11-02-module-build-audit-fixes.md
+  - raw/projects/penpot-ai/2026-11-02-module-build-bug-audit.md
+  - raw/projects/vakhta/2026-10-29-wahta-life-scenario.md
+  - raw/projects/vakhta/2026-10-29-wahta-life-build-session.md
+  - raw/projects/vakhta/2026-10-30-night-prologue-ledger-lighthouse.md
+  - raw/projects/vakhta/2026-10-30-dawn-sea-weather.md
+  - raw/projects/vakhta/2026-10-30-tower-sea-sound.md
+  - raw/projects/vakhta/2026-10-30-cover-day-cycle-wordmark.md
+  - raw/projects/vakhta/2026-10-29-3d-draft-session.md
+  - raw/projects/paper-dream/2026-10-29-nocturnaldream-teardown-and-paper-dream.md
+  - raw/projects/matviiv-design/2026-10-29-site-audit-and-fixes.md
+  - raw/notes/2026-10-23-pomalu-handheld-new-label.md
+  - raw/notes/2026-10-23-pomalu-3d-ai-experiments.md
+  - raw/projects/pomalu/2026-10-22-mixed-composition-rule.md
+  - raw/projects/pomalu/2026-10-22-dynamic-composition-rule.md
+  - raw/projects/pomalu/2026-10-22-shape-only-reference-clarification.md
+  - raw/projects/pomalu/2026-10-22-composition-geometry-clarification.md
+  - raw/projects/pomalu/2026-10-22-distinct-angles-rule.md
+  - raw/projects/pomalu/2026-10-22-cap-geometry-rule.md
+  - raw/projects/pomalu/2026-10-22-dark-bottle-reference-selection.md
+  - raw/projects/pomalu/2026-10-22-visual-rules.md
+  - raw/notes/2026-10-18-module-build-chat-save-result.md
+  - raw/notes/2026-10-18-module-build-request-budgets-result.md
+  - raw/notes/2026-10-18-module-build-image-limits-result.md
+  - raw/notes/2026-10-18-module-build-attachment-limits-result.md
+  - raw/notes/2026-10-18-module-build-docx-limits-result.md
+  - raw/notes/2026-10-18-otie-app-store-readiness.md
+  - raw/notes/2026-10-18-module-build-mammoth-security-result.md
+  - raw/notes/2026-10-18-module-build-drizzle-security-result.md
+  - raw/notes/2026-10-18-module-build-katex-result.md
+  - raw/notes/2026-10-18-module-build-security-refresh-result.md
+  - raw/notes/2026-10-18-module-build-readiness-pool-result.md
+  - raw/notes/2026-10-18-module-build-http-pool-result.md
+  - raw/notes/2026-10-17-module-build-auth-deadline-result.md
+  - raw/notes/2026-10-17-module-build-auth-shutdown-result.md
+  - raw/notes/2026-10-17-module-build-pool-shutdown-result.md
+  - raw/notes/2026-10-17-module-build-multidoc-shutdown-result.md
+  - raw/notes/2026-10-17-module-build-debounce-shutdown-result.md
+  - raw/notes/2026-10-17-module-build-ws-shutdown-result.md
+  - raw/notes/2026-10-17-module-build-shutdown-faults-result.md
+  - raw/notes/2026-10-17-module-build-inflight-shutdown-result.md
+  - raw/notes/2026-10-17-module-build-backup-preflight-result.md
+  - raw/notes/2026-10-17-module-build-owner-review-result.md
+  - raw/notes/2026-10-17-module-build-adoption-rehearsal-result.md
+  - raw/notes/2026-10-17-module-build-adoption-preparation-result.md
+  - raw/notes/2026-10-17-module-build-shader-media-implementation.md
+  - raw/notes/2026-10-17-module-build-schema-provenance-result.md
+  - raw/notes/2026-10-17-module-build-local-media-copy-result.md
+  - raw/notes/2026-10-17-module-build-media-inventory-implementation.md
+  - raw/notes/2026-10-17-module-build-private-media-implementation.md
+  - raw/notes/2026-10-17-module-build-private-media-plan.md
+  - raw/notes/2026-10-17-module-build-preview-refresh-implementation.md
+  - raw/notes/2026-10-17-module-build-protected-preview-implementation.md
+  - raw/notes/2026-10-17-module-build-invite-registration-implementation.md
+  - raw/notes/2026-10-17-module-build-invite-only-figma-sharing.md
+  - raw/notes/2026-10-17-module-build-release-gates-commit.md
+  - raw/notes/2026-10-17-module-build-http-close-verification.md
+  - raw/notes/2026-10-17-module-build-recovery-runtime-gates.md
+  - raw/projects/penpot-ai/2026-10-17-remaining-scope-audit.md
+  - raw/notes/2026-10-17-module-build-architecture-continuation.md
+  - raw/notes/2026-10-17-module-build-release-security-shutdown.md
+  - raw/projects/penpot-ai/2026-10-17-module-build-next-audit.md
   - raw/projects/penpot-ai/2026-10-16-shader-layers-paste-code-motion.md
   - raw/projects/penpot-ai/2026-10-16-shader-layers-improvements.md
   - raw/projects/penpot-ai/2026-10-16-shader-layers.md
@@ -74,7 +155,135 @@ tags: []
 Хаб персональної wiki. Оновлюється після кожного ingest. Що чекає на мої рішення — [[waiting]]; контрольні
 питання до wiki — [[questions]]; збережені відповіді — `answers/`.
 
-## Зараз (2026-10-16)
+## Зараз (2026-11-05)
+
+05.11: [[2026-11-05-posthog-sentry-separate-from-fluxo]] — увімкнув записи сесій module.build (тексти видно) і Sentry EU; на проді.
+Клієнтський Fluxo писав у той самий PostHog: відключений, його записи видалено; власної аналітики в Fluxo поки нема.
+
+04.11: [[2026-11-04-module-build-image-storage]] —148,28MB повторних байтів у403,55MB assets (36,74%).
+Запропоновано спільні immutable blobs і серверні прев’ю зі збереженням оригіналів/прав; не впроваджено.
+Figma docs підтверджують S3, imageHash і high/low variants; їх4096px import limit не є нашою вимогою.
+
+03.11: [[2026-11-03-module-build-subscription-economics]] — Богдан рахує тарифну економіку module.build.
+Після заперечення ціни рівня Figma Богдан попросив сценарій $7 користувач / $20 адмін.
+Тариф не затверджений; AI окремо — припущення моделі, платежів не запускали.
+
+03.11: [[2026-11-03-module-build-server-economics]] — Богдан оцінює витрати й запас module.build; read-only probe та умовна модель.
+Окремий VPS probe:5,83/56,87MB Yjs heap на1k/10k об’єктів;10 одночасних — пропозиція пілота, не capacity гарантія.
+Найближчий видимий ризик росту —30повних локальних бекапів, не нинішній середній CPU.
+04.11 запропоновано Storage Box1TB (€3,20 безПДВ), restore до скорочення локальних копій і облік приросту.
+Тариф, покупку сховища й інфраструктурні зміни не ухвалено.
+
+02.11: Богдан оцінює продаж [[module-build]]; [[2026-11-02-module-build-commercial-assessment]] пропонує платний пілот для дизайнерів/студій.
+Це рекомендація, не ухвалений тариф чи дозвіл запускати оплату.
+
+02.11: [[2026-11-02-module-build-production-deploy]] — `bd8ecc5` у main, робочій гілці та production.
+Міграція22/0, ready і public smoke PASS;227 старих медіафайлів цілі.14 непідтверджених media pairs
+поки не мають файлового доступу. Богдан повторно наказав деплой після пояснення; це не атестація прав.
+Один сервер, multi-server поза scope; попередній код/backup для rollback збережені.
+
+2026-10-29: [[vakhta]] — новий персональний проект для Awwwards: 3D-історія доглядача Воронцовського маяка Циховича,
+гравюра на папері (three.js WebGPU). За день: розбір nocturnaldream.com і daoism.systems → техніка `scene-flow` →
+сайт [[paper-dream]] → вибір історії ([[2026-10-29-vakhta-story-tsykhovych]]) → драфт на сім розділів (`main`, `5315d79`).
+Увечері Богдан написав сценарій [[wahta-life-scenario]] (пролог, шість розділів, епілог, правила світу); план розробки
+за ним — `PLAN.md` на гілці `wahta-life`, 7 етапів. Того ж вечора сценарій зібрано начорно від гейта до фінального
+рядка (коміти `6fd29ea`, `9d43381`, етапи 0–6; етап 7 не починали). Уночі 2026-10-30 Богдан дивився результат і
+кидав правки: ніч у пролозі з променем, світанок, перепустка, журнал-книга, маяк за фото, кілометр молу, світло на
+воді, чайки з запису, сцена у воді за його текстом (коміти `7af91da` → `6c659a3`); уранці — світанок із сонцем і
+хмарами, море з п'яти хвиль і фізичними відблисками, дощ і сніг частинками (`7f51fc2`), і знайдена помилка з першого
+дня: небо ніколи не темнішало. Удень — бриф Богдана на вежу між дорогою і журналом (сходи, лінза, промінь крізь
+глядача, берег), світло на воді за променем, море з форми хвиль, запис моря, промінь без зрізу і денний друк щільний,
+як нічний (`7d6c923` → `6472266`). Увечері — двадцять правок по рядку: обкладинка вдень з вежею праворуч і
+«Старт», добовий цикл на 3 хв із стовпчиком пір доби і променем уночі, напис WAHTA на все небо (Jockey One, 30 %,
+кольори неба в градієнті, свій відтінок на пору), III від маяка з дрейфом у море й повіками, погода з I в IV,
+V без чорного екрана, VI без фігурок, погляд мишею на сходах, день із синім зенітом і кольоровим морем, звук з
+обкладинки (`98a3e88`, `c9a7405`); мій титульний блок відхилено («не казав тексти добавляти»). Далі — його прохід
+зі звуком від обкладинки і калібрування; питання — [[waiting]].
+
+2026-10-29: [[matviiv-design]] — аудит і виправлення сайту: сторінки статичні, Lighthouse mobile 70 → 100, a11y 91 → 96, стартовий JS 324 → 189 KB; написано `SPEC.md`. Правки не закомічені, контент досі плейсхолдери. Огляд — [[2026-10-29-matviiv-design-audit]], рішення — [[2026-10-29-site-static-lazy-sentry-woff2]], питання — [[waiting]].
+
+2026-10-23: [[pomalu]] — збережено [[2026-10-23-pomalu-render-series|каталог рендерів і handheld v2]] з новою етикеткою світлої пляшки; вісім кадрів, приймання майстра не зафіксовано.
+
+23.10: [[pomalu]] — зафіксовано досліди 3D → AI для пляшки й банки 330 ml. Прямі рендери відділено від AI та апскейлу; приймання й точність проєкції тексту не підтверджені. [[2026-10-23-pomalu-3d-ai-experiments]].
+
+22.10: [[pomalu]] — продуктові візуалізації безалкогольного напою. Зафіксовано правила
+геометрії тари, максимальної якості етикетки, рівних відступів, кернінгу, деталей і світла.
+Темну серію v5 відхилено через іншу форму пляшки; останній збережений референс задає лише форму скла, оформлення й виправлена кришка залишаються попередніми.
+Додано перевірку кришки й вимогу міксувати статику/динаміку та загальні/крупні плани: діагоналі, масштаб, кропи, асиметрія; геометрія має бути правильною в кожному кадрі. Файл і вимоги — у [правилах pomalu](projects/pomalu/AGENTS.md).
+
+18.10: [[otie]] ще не готова до Mac App Store за висновком аудиту: чотири P1 щодо аудіо й
+адресата чату, чернеткові матеріали та непідтверджена валідація архіву.
+Докази й критерії подання — [[2026-10-18-otie-app-store-readiness]].
+
+18.10, `42919ac`: видимі chat save errors/Retry, JSON copy й послідовні записи.
+878 тестів + 5 owned-PG + clean UI PASS. Далі create/load/delete errors; offline chat recovery ще немає.
+[[module-build-executable-architecture]], рішення — [[waiting]].
+
+17.10, `4bdc515`: незавершена перевірка доступу не дозволяє правці пройти після shutdown close.
+797 основних + 13 full-stack тестів PASS; runtime незмінний. Deadline gate закрито пізніше `caf1004`;
+[[module-build-executable-architecture]], owners відкладено — [[waiting]].
+
+17.10, `d940800`: queued save при зайнятому DB pool перевірено через окремий процес;
+795 основних + 5 PostgreSQL тестів PASS, runtime незмінний. Authorization-pending/release закрито пізніше `4bdc515` —
+[[module-build-executable-architecture]]; owners відкладено — [[waiting]].
+
+17.10, `40b5b8a`: перевірено незалежне збереження трьох документів під час shutdown, зокрема
+timeout одного. 794 основні + 12 full-stack тести PASS; runtime незмінний.
+Pool gate закрито пізніше `d940800` — [[module-build-executable-architecture]]; owners — [[waiting]].
+
+17.10, `502701f`: shutdown pre-store/forced debounce flush перевірено; 794 основні + 10 full-stack
+тести PASS, runtime незмінний. Multi-document gate закрито пізніше `40b5b8a` — [[module-build-executable-architecture]];
+owners лишаються відкладеними — [[waiting]].
+
+17.10, `c3c5a8c`: pending WS edits перевірено на commit/deadline під час shutdown;
+793 основні + 9 full-stack тести PASS, runtime незмінний. Запланований pre-store gate закрито пізніше (`502701f`) —
+[[module-build-executable-architecture]], owners відкладені — [[waiting]].
+
+17.10, `1b168a2`: перевірено SQL failure/timeout під час shutdown — чесний exit 1, попередні дані
+й recovery versions збережені. 793 основні + 7 full-stack тести PASS; runtime незмінний.
+Запланований pending WS gate продовжено пізніше (`c3c5a8c`, вище); owners відкладені — [[waiting]].
+
+17.10, `eb36b2c`: додано автоматичну перевірку штатного shutdown під час незавершеного PG commit.
+793 тести + 5 full-stack cases PASS; runtime вже витримав сценарій, реальні дані/права незмінні.
+[[module-build-executable-architecture]]; запланований failure/timeout drain закрито пізніше (`1b168a2`, вище).
+
+17.10, `c96115f`: перейшли від відкладеного owner review до backup preflight: неповні/пошкоджені копії
+зупиняються до target writes у synthetic drill. 793 тести + PG drill PASS; реальні дані/права незмінні.
+[[module-build-executable-architecture]], [[waiting]].
+
+17.10: підготовлено приватний offline список 42 media-ресурсів із прев’ю та командами-кандидатами.
+11 byte matches із локальними архівами — не ownership proof; 0 grants. Потрібне моє рішення за точними
+номерами/командами — [[waiting]], докази — [[module-build-executable-architecture]].
+
+17.10, на `f42848b`: дозволену migration/adoption rehearsal на новому restore реальної копії завершено.
+26 старих таблиць / 202 колонки збережено; stamp rollback і repeat apply пройшли, нові grants відсутні.
+Оригінал/retained capture незмінні. Owners 42 ресурсів і rollout gates — [[waiting]], докази — [[module-build-executable-architecture]].
+
+17.10, `f8662a6`: shader extraction виправлено; preview не відкриває старі кадри.
+775 основних + 71 PostgreSQL тест пройшли; scan копії підтвердив 42 assets для ownership review,
+31 orphan file і 4 580 rows без відомих зв'язків. Оригінал/права незмінні; adoption rehearsal завершена вище, owners review залишається:
+[[waiting]], [[module-build-executable-architecture]].
+
+17.10, `191d749` локально: погоджено приватність картинок документа й custom fonts; реалізовано ownership + fresh access,
+обмеження binary для preview, захист export і перенесення ресурсів. [[module-build-executable-architecture]].
+771 основний тест, PG/full-stack і pinned UI пройшли. Старе питання media policy закрите у [[waiting]];
+legacy ownership/cache cutover та deployment ще окремі.
+
+17.10, `2210186` локально: preview не застрягає на видаленому слайді, скидає navigation scope й звільняє thumbnail URL;
+4 full-stack, 770 основних і pinned UI пройшли — [[module-build-executable-architecture]]. Media policy не змінено.
+
+17.10: після invite-only (`d986c18`) реалізовано protected preview (`8eb3fd4`) — сервер віддає лише вибрані
+сторінки без source WS/history; 770 основних, 52 access PG, 3 persistence PG, 4 full-stack і pinned UI пройшли.
+[[module-build-executable-architecture]] містить межі й початкові timing failures. Без push/deploy;
+доля старих прямих media URL згодом вирішена на користь приватності (вище); повна сумісність embedded content ще не закрита.
+
+2026-10-17: новою командою відновлено архітектурний трек [[module-build-executable-architecture]]:
+послідовно закривати локальні задачі. Додано full-stack, readiness, versioned migrations, backup drill і runtime fixes;
+`f898290` локально: 764 тести, 56 PG перевірок і 3 full-stack scenarios пройшли окремими прогонами. Це не production certification чи дозвіл на push/deploy.
+Пауза 15.10 нижче — історичний стан; продуктовий перенос залишається окремим треком.
+
+2026-10-17: аудит усього [[module-build-next]] — [[module-build-next-audit]]: 40 знахідок, з них must — безпека
+сервера (1, 2, 3, 22) і втрата роботи в редакторі й моделі; що й на якому треку виправляти — у [[waiting]].
 
 2026-10-16: попросив розібрати shaders.com «в рамках module build» і того ж дня — вбудувати їхній рушій: у
 [[module-build-next]] є шейдерні шари (кнопка ✦ Shader, Play, живі в Present; на «Роби» — вибір із мініатюрами, пресети,
@@ -85,7 +294,9 @@ tags: []
 2026-10-15: архітектурний трек (Codex) на паузі; головна робота — перенести [[module-build-next]] з Penpot до 100 %
 ([[2026-10-15-module-build-port-to-100]]): усі 13 пакетів зроблено (13 закрито `d726f1f`); повторна звірка зі старим модулем знайшла ще ~500 розбіжностей — пакети 14–28 ([[module-build-parity]]), 14–25, більша частина 26 (агент як у старому модулі, 26a–26g — `bc367d5`) і бічний браузер зроблено (2026-10-15); еталон — сам
 старий модуль з його латкою, не стоковий Penpot ([[2026-10-15-parity-target-is-old-module]]); після всіх — звірка
-кожної функції зі старим модулем 1 в 1. Сесія 2026-10-15 ішла ~8 годин у режимі «бери наступне» — я спитав чому;
+кожної функції зі старим модулем 1 в 1. 2026-10-17 весь залишок перевірено по коду й зафіксовано —
+[[module-build-remaining-scope]] (226 пунктів, пакети 26–29) і [[module-build-handoff]] для іншої сесії. Сесія
+2026-10-15 ішла ~8 годин у режимі «бери наступне» — я спитав чому;
 зупинено на чистій точці, чи продовжувати так само — питання в [[waiting]]. Нові питання до мене — у [[waiting]].
 
 Ціль 1000 одночасних користувачів зафіксована як напрям для capacity-дослідження, не як перевірена місткість.
@@ -205,6 +416,10 @@ TBD — немає жодного джерела у `raw/journal`, `raw/notes`, 
 
 ## Активні проекти
 
+- [[vakhta]] — некомерційний 3D-сайт для Awwwards про доглядача Воронцовського маяка (з 2026-10-29): драфт «The Long
+  Watch» на `main`; сценарій wahta.life на гілці `wahta-life` (етапи 0–6 плюс ніч, книга, маяк за фото, кілометр молу,
+  вежа між I і II, море з хвиль, день у дві фарби — HEAD `6472266`, 2026-10-30); далі прохід Богдана зі звуком,
+  калібрування й етап 7. Рушій — з [[paper-dream]] (експеримент того ж дня, на паузі).
 - [[module-build]] — дизайн-редактор з Claude-чатом як у Pencil для команди ~10 дизайнерів. Старий на Penpot
   (`~/module.build`, з 2026-10-03, не змінюється з 2026-10-11) і новий власний (`~/module.build-next`, з 2026-10-11,
   етапи 0–1 зроблено, 2–3 майже, 4 майже: усі модулі є на 2026-10-13 — дошка, Sitemap, Nodes, 3D, Animate, Slides, Figma, Fonts, Icon / Ref Library;
@@ -215,8 +430,8 @@ TBD — немає жодного джерела у `raw/journal`, `raw/notes`, 
   напрямні, сітки й повернута рамка групи — етап 2 закрито 2026-10-13, ніч; зміна пароля). Огляд — [[2026-10-12-module-build-overview]].
 - [[matviiv-video]] — відеохостинг замість Vimeo + програма запису [[matviiv-recorder]]; прод на Vercel з 2026-09-29,
   дизайн v5 з 2026-10-01; лишились DNS/CORS, прод-гілка Vercel (стан на 2026-10-01, з тих пір без ingest).
-- [[matviiv-design]] — особистий сайт; у розробці, з 2026-09-12 конвеєр SEO-статей ([[seo-content-pipeline]])
-  (стан на 2026-09-12, з тих пір без ingest).
+- [[matviiv-design]] — особистий сайт; після аудиту 2026-10-29 код статичний і швидкий, описаний у `SPEC.md`, контент —
+  плейсхолдери, правки не закомічені; конвеєр SEO-статей ([[seo-content-pipeline]]) без руху з 2026-09-12.
 - [[costter]] — особистий фінансовий застосунок (ex-costkeeper); прод живий, цикл редизайну (стан на 2026-07-27, з тих
   пір без ingest).
 
@@ -233,4 +448,6 @@ TBD — у джерелах лише згадки колег по module.build �
 
 ## Відкриті питання
 
-Усі — у [[waiting]]. На 2026-10-12 найстарше висить з 2026-10-04.
+Усі — у [[waiting]]. На 2026-10-29 найстарше висить з 2026-10-01 ([[matviiv-video]]); по [[matviiv-design]] — шість
+нових від 2026-10-29 і два перенесені з хаба від 2026-09-12; по [[vakhta]] — шість від 2026-10-29 (мова й назва, UI,
+погойдування, сходи, лічильник проти джерел, згода героя).

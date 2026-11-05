@@ -2,9 +2,69 @@
 type: project
 title: "module.build"
 created: 2026-10-03
-updated: 2026-10-17
+updated: 2026-11-05
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-11-05-module-build-posthog-sentry.md
+  - raw/projects/penpot-ai/2026-11-04-figma-image-storage-sources.md
+  - raw/projects/penpot-ai/2026-11-04-module-build-image-storage-research.md
+  - raw/projects/penpot-ai/2026-11-04-module-build-offsite-backup-plan.md
+  - raw/projects/penpot-ai/2026-11-03-module-build-capacity-followup.md
+  - raw/projects/penpot-ai/2026-11-03-module-build-role-pricing.md
+  - raw/projects/penpot-ai/2026-11-03-module-build-subscription-economics.md
+  - raw/projects/penpot-ai/2026-11-03-module-build-server-economics.md
+  - raw/projects/penpot-ai/2026-11-02-module-build-commercial-assessment.md
+  - raw/projects/penpot-ai/2026-11-02-module-build-production-deploy.md
+  - raw/projects/penpot-ai/2026-11-02-module-build-deploy-rehearsal.md
+  - raw/projects/penpot-ai/2026-11-02-module-build-single-server-resources.md
+  - raw/projects/penpot-ai/2026-11-02-module-build-measured-optimization.md
+  - raw/projects/penpot-ai/2026-11-02-module-build-complete-audit-fixes.md
+  - raw/projects/penpot-ai/2026-11-02-module-build-server-media-research.md
+  - raw/projects/penpot-ai/2026-11-02-module-build-lifecycle-research.md
+  - raw/projects/penpot-ai/2026-11-02-module-build-architecture-research.md
+  - raw/projects/penpot-ai/2026-11-02-module-build-performance.md
+  - raw/projects/penpot-ai/2026-11-02-module-build-audit-fixes.md
+  - raw/projects/penpot-ai/2026-11-02-module-build-bug-audit.md
+  - raw/notes/2026-10-18-module-build-chat-save-result.md
+  - raw/notes/2026-10-18-module-build-request-budgets-result.md
+  - raw/notes/2026-10-18-module-build-image-limits-result.md
+  - raw/notes/2026-10-18-module-build-attachment-limits-result.md
+  - raw/notes/2026-10-18-module-build-docx-limits-result.md
+  - raw/notes/2026-10-18-module-build-mammoth-security-result.md
+  - raw/notes/2026-10-18-module-build-drizzle-security-result.md
+  - raw/notes/2026-10-18-module-build-katex-result.md
+  - raw/notes/2026-10-18-module-build-security-refresh-result.md
+  - raw/notes/2026-10-18-module-build-readiness-pool-result.md
+  - raw/notes/2026-10-18-module-build-http-pool-result.md
+  - raw/notes/2026-10-17-module-build-auth-deadline-result.md
+  - raw/notes/2026-10-17-module-build-auth-shutdown-result.md
+  - raw/notes/2026-10-17-module-build-pool-shutdown-result.md
+  - raw/notes/2026-10-17-module-build-multidoc-shutdown-result.md
+  - raw/notes/2026-10-17-module-build-debounce-shutdown-result.md
+  - raw/notes/2026-10-17-module-build-ws-shutdown-result.md
+  - raw/notes/2026-10-17-module-build-shutdown-faults-result.md
+  - raw/notes/2026-10-17-module-build-inflight-shutdown-result.md
+  - raw/notes/2026-10-17-module-build-backup-preflight-result.md
+  - raw/notes/2026-10-17-module-build-owner-review-result.md
+  - raw/notes/2026-10-17-module-build-adoption-rehearsal-result.md
+  - raw/notes/2026-10-17-module-build-adoption-preparation-result.md
+  - raw/notes/2026-10-17-module-build-shader-media-implementation.md
+  - raw/notes/2026-10-17-module-build-schema-provenance-result.md
+  - raw/notes/2026-10-17-module-build-local-media-copy-result.md
+  - raw/notes/2026-10-17-module-build-media-inventory-implementation.md
+  - raw/notes/2026-10-17-module-build-private-media-implementation.md
+  - raw/notes/2026-10-17-module-build-private-media-plan.md
+  - raw/notes/2026-10-17-module-build-preview-refresh-implementation.md
+  - raw/notes/2026-10-17-module-build-protected-preview-implementation.md
+  - raw/notes/2026-10-17-module-build-invite-registration-implementation.md
+  - raw/notes/2026-10-17-module-build-invite-only-figma-sharing.md
+  - raw/notes/2026-10-17-module-build-release-gates-commit.md
+  - raw/notes/2026-10-17-module-build-http-close-verification.md
+  - raw/notes/2026-10-17-module-build-recovery-runtime-gates.md
+  - raw/projects/penpot-ai/2026-10-17-remaining-scope-audit.md
+  - raw/notes/2026-10-17-module-build-architecture-continuation.md
+  - raw/notes/2026-10-17-module-build-release-security-shutdown.md
+  - raw/projects/penpot-ai/2026-10-17-module-build-next-audit.md
   - raw/projects/penpot-ai/2026-10-17-shader-layers-merge.md
   - raw/projects/penpot-ai/2026-10-17-shader-layers-drag-fixes.md
   - raw/projects/penpot-ai/2026-10-16-shader-layers-paste-code-motion.md
@@ -236,7 +296,105 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
   [[module-build-setup]]). Рішення про сервер не прийнято — TBD. 2026-10-09 Богдан: «Можеш все фіксанути. І
   підготувати продукт до проду і спільного використання» — де й як саме сервер, ще TBD.
 
-## Зараз (2026-10-17)
+## Зараз (2026-11-05)
+
+Аналітика й помилки: [[2026-11-05-posthog-sentry-separate-from-fluxo]] — PostHog (події + записи сесій) лише для module.build, Sentry EU; на проді `3cee810`.
+
+Останній огляд: [[2026-11-04-module-build-image-storage]] —36,74% повторних байтів, план dedup/previews і перевірена схема Figma (S3/hash/variants/4096px). Production без змін.
+
+Ресурси: [[2026-11-03-module-build-server-economics]] — місткість VPS і бюджет ресурсів;10 одночасних запропоновано для пілота, максимум не виміряно.
+
+Тарифи: [[2026-11-03-module-build-subscription-economics]] — актуальний сценарій за запитом Богдана: $7 користувач / $20 адмін.
+Усі тарифи й витрати підтримки — гіпотези; жодної оплати не ввімкнено.
+
+04.11: запропоновано offsite Storage Box, перевірений restore,2 локальні копії й daily media accounting; не налаштовано.
+
+Ресурси сервера: [[2026-11-03-module-build-server-economics]] — live2vCPU/4GB/80GB, production`06b5cec`;
+CPU/RAM мають запас, але30повних локальних копій прискорюють заповнення диска. Це умовна економічна модель, не user-capacity гарантія.
+
+Попередня комерційна оцінка: [[2026-11-02-module-build-commercial-assessment]] — платний пілот запропоновано; попит/ціна не підтверджені, запуск не погоджений.
+
+Історичний стан02.11, **`bd8ecc5`** — огляд: [[2026-11-02-module-build-production-deploy]].
+`main`, та сама `fix/audit-access-and-data` і production збігаються. Runtime зі збірки `033f993`;
+фінальний коміт лише документує delivery. Live migration22/0, ready OK, public browser/assets/access smoke PASS.
+Backup перевірено; усі227 медіафайлів збережені byte-for-byte.14 старих медіа-прив’язок не підтверджені:
+8 current і6 history-only поки недоступні через файловий доступ. Деплой дозволено повторно після пояснення.
+1129 tests,95 access-PG,5 persistence-PG,6 browser,8 production smoke,3 full-stack PASS до деплою.
+Один сервер, без production SLO; [[2026-11-02-module-build-single-server-resources]], [[module-build-log]].
+
+Попередні датовані snapshots:
+
+18.10, `42919ac`: видимі помилки збереження чату, Retry, JSON copy і послідовні PATCH.
+878 тестів + 5 owned-PG + clean build/5 production/3 browser/2 visual PASS.
+Далі create/load/delete errors; offline chat recovery ще немає. Без live/grants/push/deploy;
+докази/межі — [[module-build-executable-architecture]], рішення — [[waiting]].
+
+17.10, `4bdc515`: shutdown відхиляє edit із незавершеною перевіркою доступу; late allow не оживляє handler.
+797 основних + 13 full-stack тестів PASS, runtime незмінний. Deadline gate закрито пізніше `caf1004`;
+докази/межі — [[module-build-executable-architecture]], owners — [[waiting]].
+
+17.10, `d940800`: queued save при зайнятих 10 DB connections перевірено на release/deadline,
+795 основних + 5 PostgreSQL тестів PASS. Direct-input тест, не full-stack; runtime незмінний.
+Authorization-pending/release gate закрито пізніше `4bdc515` — [[module-build-executable-architecture]]; owners — [[waiting]].
+
+17.10, `40b5b8a`: два документи зберігаються навіть під час блокування третього при shutdown;
+обидва commits пережили його timeout і restart. 794 основні + 12 full-stack тести PASS, runtime незмінний.
+Pool gate закрито пізніше `d940800`; межі — [[module-build-executable-architecture]], owners — [[waiting]].
+
+17.10, `502701f`: перевірено shutdown після WS acceptance до SQL attempt і forced debounce flush.
+794 основні + 10 full-stack тести PASS; runtime незмінний. Multi-document drain закрито пізніше `40b5b8a`;
+докази/межі — [[module-build-executable-architecture]], owners відкладено — [[waiting]].
+
+17.10, `c3c5a8c`: pending WS edit витримує shutdown/restart після commit; при deadline лишається
+попередній записаний стан без хибного saved. 793 основні + 9 full-stack тести PASS, runtime незмінний.
+Докази/межі — [[module-build-executable-architecture]]; owners відкладені — [[waiting]].
+
+17.10, `1b168a2`: shutdown при SQL rejection/blocked save завершується кодом 1 без хибного saved;
+попередні committed data/recovery versions витримали restart. 793 основні + 7 full-stack тести PASS.
+Runtime незмінний; межі доказу — [[module-build-executable-architecture]], owners відкладені — [[waiting]].
+
+17.10, `eb36b2c`: actual main.ts дочекався admitted restore/PG commit під SIGTERM, exit 0,
+чистий браузер прочитав результат. 793 тести + 5 full-stack cases PASS; runtime незмінний.
+[[module-build-executable-architecture]]; owner review відкладено — [[waiting]].
+
+17.10, `c96115f`: backup preflight відхиляє неповні копії й hard links до target writes.
+793 основні тести + owned PG drill із 6 negative cases PASS; [[module-build-executable-architecture]].
+42 owner decisions відкладено за командою перейти далі, без нових дозволів; [[waiting]].
+
+17.10: готовий приватний список 42 ресурсів із картинками й candidate team/file labels (6 файлів / 2 команди).
+11 збігів із локальними архівами не доводять ownership; 0 approvals/grants. Потрібні рішення власника:
+[[waiting]], докази й шлях до списку — [[module-build-executable-architecture]].
+
+17.10, на `f42848b`: після дозволу виконано adoption + 0001/0002 на новому restore реальної копії.
+26 старих таблиць / 202 колонки збережено; stamp rollback і повторний запуск пройшли, нові grants відсутні.
+Оригінал/retained capture незмінні, тимчасові DB прибрано. Далі owners review і rollout gates:
+[[waiting]], [[module-build-executable-architecture]].
+
+17.10, `f8662a6`: виправлено пропуск shader current/recent pictures без розширення guest preview.
+775 основних + 71 PostgreSQL тест пройшли; scan копії підтвердив 42 assets для review, 4 580 без відомих
+зв'язків, 31 файл без DB row. Baseline збігається; journal adoption на копії виконано пізніше (вище), owners ще не погоджені.
+Докази й межі: [[module-build-executable-architecture]], [[waiting]].
+
+17.10, `191d749`: погоджено й реалізовано локальний зріз private media — серверні ownership/access checks для картинок
+і custom fonts, selected-page preview scope, захист export, provenance при upload/import/move.
+Перед production потрібні legacy ownership bindings, migration 0002 і cache cutover; без push/deploy.
+771 основний тест, 58 access PG, 8 migration PG, backup/persistence, 4 full-stack і pinned UI пройшли.
+Контракт і межі перевірок — [[module-build-executable-architecture]].
+
+17.10, `2210186` локально: виправлено preview-навігацію після видалення слайда/зміни доступних сторінок і очищення
+thumbnail URL; 4 full-stack, 770 основних і pinned UI пройшли. Докази — [[module-build-executable-architecture]].
+
+17.10, `8eb3fd4` локально: після invite-only (`d986c18`) реалізовано server-protected preview вибраних сторінок,
+без source WS/history. 770 основних, 52 access PG, 3 persistence PG, 4 full-stack і pinned UI пройшли;
+межі та початкові timing failures — [[module-build-executable-architecture]]. Без push/deploy.
+
+Архітектурний трек, 17.10 (`f898290`, локально): full-stack/readiness, міграції, backup drill і runtime security додано до release/shutdown;
+764 тести, 56 PG перевірок і 3 full-stack scenarios пройшли. [[module-build-executable-architecture]] містить докази
+та межі; push/deploy і повна production-готовність не підтверджені. Продуктовий стан нижче — зріз 15.10.
+
+Аудит Ponytail усього репо (2026-10-17, `c520fb5` + робоче дерево) — [[module-build-next-audit]]: 40 знахідок,
+перед виходом в інтернет закрити 1, 22, 2, 3. Зріз ~02:50 збережено в аудиті; пізніше архітектурний трек
+закрив SVG execution (#1), посилив production start (#2), частково обмежив binary bodies (#22). Це не всі 40 findings.
 
 2026-10-16: шейдерні шари — кнопка ✦ Shader на Rail, ефекти бібліотеки shaders.com (MIT, WebGPU), Play на полотні й живі в
 Present, вибір із мініатюрами й 13 пресетів, стос ефектів, своя картинка й форма з логотипа, інструмент агента, вставка зі shaders.com, код для сайту, рух на полотні;
@@ -249,10 +407,10 @@ Present, вибір із мініатюрами й 13 пресетів, стос
 ще ~500 розбіжностей і 8 вад — нові пакети 14–28 у [[module-build-parity]]; 14–25, 26a–26g і бічний браузер
 зроблено (`d8e03fa`…`bc367d5`, 2026-10-15); далі — решта 26 (курсори агента, картинки/SVG/контури для агента,
 підказки під тип файла, плаваючий чат), потім 27–28. Звірка з живим старим модулем: ціль —
-він, не стоковий Penpot ([[2026-10-15-parity-target-is-old-module]]). Архітектурний трек (Codex) на паузі; його
-незакомічені зміни лежать у дереві.
+він, не стоковий Penpot ([[2026-10-15-parity-target-is-old-module]]). На 15.10 архітектурний трек (Codex) був на паузі;
+17.10 відновлено, див. вище; локальні зміни лежать у дереві.
 
-Поточний архітектурний результат — `c3bfbf3`: lost receipt/SIGKILL і нові peer edits до stale draft reconnect.
+Архітектурний результат на 14.10 — `c3bfbf3`: lost receipt/SIGKILL і нові peer edits до stale draft reconnect.
 Чиста копія: 547 основних тестів + 46 PG, type/arch/docs. Retry приймає новий peer revision без повернення
 видалених фігур/snapshot replay/нових recovery-пар. Returning draft без нових offline writes; не conflict policy.
 Runtime/кеш незмінні; [[module-build-executable-architecture]]. Не DB/host/disk crash чи всі crash windows.
@@ -294,13 +452,35 @@ retry; 356 тестів + 2 PostgreSQL-тести й ізольований brow
 Дослідження полотна — [[2026-10-14-module-build-photo-performance]]: 10k фото, веб-Figma й доцільність; спершу дослідити, реалізацію не почато.
 Останнє дослідження — [[2026-10-16-shaders-com-for-module-build]] (2026-10-16): як працює shaders.com і що взяти — шейдерний шар, зроблено того ж дня.
 Дослідження місткості — [[2026-10-14-module-build-user-capacity]]: ціль 1000 одночасних користувачів потребує визначення профілів і SLO та навантажувального тесту; поточні перевірки до 8 клієнтів її не підтверджують.
-Прогрес у відсотках на 2026-10-13 — [[2026-10-13-progress-percent]].
+Прогрес у відсотках на 2026-10-13 — [[2026-10-13-progress-percent]]. Скільки лишилось до «перенесено 1 в 1» і до
+переїзду — [[2026-10-17-module-build-remaining-estimate]] (2026-10-17: ~90 % пунктів, ~17–26 год роботи без етапу 6).
 
 ## Наступний крок (записано 2026-10-13, ніч, після рамки групи й зміни пароля)
 
+Архітектура, 17.10: deployment/legacy migration/off-host restore, monitoring, ширша security matrix та workload
+після узгодження targets. Черга — `module.build-next/docs/architecture/release-readiness.md`; рішення — [[waiting]].
+17.10 invite-only (`d986c18`) і server-protected preview (`8eb3fd4`) реалізовані локально.
+Private media policy погоджено й реалізовано локально; інвентаризаційний інструмент готовий (`744e5da`).
+Scan, schema comparison, shader extraction fix (`f8662a6`) і погоджену adoption rehearsal на копії виконано 17.10.
+Owner review відкладено 17.10 за командою перейти далі, без grants. Backup preflight закрито `c96115f`;
+In-flight HTTP shutdown gate закрито `eb36b2c`, storage failure/timeout — `1b168a2`.
+WS edit, вже в SQL, закрито `c3c5a8c`; pre-store/forced debounce flush — `502701f`.
+Три документи/один blocked writer — `40b5b8a`; direct-input pool saturation — `d940800`.
+Authorization-pending/release — `4bdc515`; deadline — `caf1004`.
+18.10 HTTP pool release/deadline закрито `6fdf434`, readiness/recovery — `5b2fb57`.
+Security gates повторно пройдено `d6e528c`; KaTeX `08b534f`, esbuild `126d392`, Mammoth-chain `552c434`:
+audit 0 known findings на 18.10. DOCX limits/worker додано `40b1242`, PDF/text/HTML і batch admission — `69873c6`;
+image limits/cancellation — `1adf25e`; серверні JSON/text budgets — `55a4f22`.
+Chat save errors/retry закрито `42919ac`; далі create/load/delete errors, без live probes.
+Це не load/SLO claim.
+Rollout ownership/cache й embedded SVG/plugin content лишаються окремими задачами;
+докази й обмеження — [[module-build-executable-architecture]].
+
 2026-10-15 (після `bc367d5`): решта пакета 26 — курсори агента й рамкування варіантів; картинки, контури, булеві,
 SVG і веб-картинки для агента; підказки під тип файла й 3D-критик; контекст із кожним повідомленням; плаваючий чат.
-Далі 27–28 [[module-build-parity]]. Чи вести далі в режимі «бери наступне» — у [[waiting]];
+Далі 27–28 [[module-build-parity]]. 2026-10-17: увесь залишок перевірено по коду й зафіксовано —
+[[module-build-remaining-scope]] (226 пунктів, пакети 26–29, план імпорту), як продовжити іншій сесії —
+[[module-build-handoff]]. Чи вести далі в режимі «бери наступне» — у [[waiting]];
 питання — у [[waiting]]. Бічний браузер у живому застосунку — після перезапуску мосту (`npm run dev:bridge`).
 
 Архітектурний трек на 2026-10-13: checks, restore/durable save, schema, shared application apply, safe batches
@@ -337,6 +517,19 @@ Offline conflict policy й NFR — [[waiting]];
 
 ## Сторінки проєкту
 
+- [[2026-11-02-module-build-measured-optimization]] — ресурси, React, черги, 100-session workload і межі результату
+
+- [[2026-11-02-module-build-complete-audit-fixes]] — реалізовані виправлення, перевірки й міграція старих медіа
+
+- [[2026-11-02-module-build-architecture-research]] — відтворені архітектурні слабкості та п'ять етапів покращення
+
+- [[2026-11-02-module-build-performance]] — виміряні оптимізації дерева, експорту й стартового JS; серверні та GPU обмеження
+
+- [[2026-11-02-module-build-bug-audit]] — аудит 2026-11-02: сім відтворених багів, докази, репродукції й порядок виправлення
+
+- [[module-build-remaining-scope]] — що лишилось до 1 в 1 (2026-10-17): 226 пунктів по пакетах 26–29, план імпорту 28a–28h
+- [[module-build-handoff]] — як іншій сесії продовжити перенос: де що, чужі зміни в дереві, тести, коміт без чужого, запис у wiki
+- [[module-build-next-audit]] — аудит усього `~/module.build-next` (2026-10-17): 40 знахідок за рівнями, перевірки, що не читали
 - [[module-build-executable-architecture]] — план, критерії готовності й результати перевірюваної архітектури нового застосунку
 - [[module-build-durable-save]] — наступний зріз: підтверджений запис, помилки БД, retry без повторного restore
 - [[module-build-schema-separation]] — модель без залежності від рендерера: контракт, перевірки й стан

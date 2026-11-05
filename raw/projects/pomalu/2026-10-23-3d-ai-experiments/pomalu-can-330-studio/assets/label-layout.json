@@ -1,0 +1,21 @@
+{
+  "canvas": [
+    8192,
+    3400
+  ],
+  "font": "Geist",
+  "logo_weight": 700,
+  "logo_whole_word_rotation_degrees": 9,
+  "copy": [
+    "FREE SPIRIT APERITIVO",
+    "330 ML",
+    "pomalu",
+    "Still",
+    "Ready to mix",
+    "turn slowly \u2192"
+  ],
+  "wrap": "360 degrees, seam at back, all copy composed within front 60mm",
+  "label_height_mm": 86,
+  "upper_lower_copy_inset_px": 240,
+  "adaptation": "330ml can variant; raw bottle artwork unchanged"
+}

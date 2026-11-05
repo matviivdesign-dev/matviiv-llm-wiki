@@ -2,8 +2,60 @@
 type: hub
 title: "Чекає на Богдана"
 created: 2026-10-12
-updated: 2026-10-17
+updated: 2026-11-05
 sources:
+  - raw/notes/2026-11-05-fluxo-posthog-disconnected.md
+  - raw/projects/penpot-ai/2026-11-05-module-build-posthog-sentry.md
+  - raw/projects/penpot-ai/2026-11-03-module-build-role-pricing.md
+  - raw/projects/penpot-ai/2026-11-03-module-build-subscription-economics.md
+  - raw/projects/penpot-ai/2026-11-03-module-build-server-economics.md
+  - raw/projects/penpot-ai/2026-11-02-module-build-commercial-assessment.md
+  - raw/projects/penpot-ai/2026-11-02-module-build-production-deploy.md
+  - raw/projects/penpot-ai/2026-11-02-module-build-deploy-rehearsal.md
+  - raw/projects/penpot-ai/2026-11-02-module-build-single-server-resources.md
+  - raw/projects/matviiv-design/2026-10-29-site-audit-and-fixes.md
+  - raw/notes/2026-10-23-pomalu-handheld-new-label.md
+  - raw/notes/2026-10-23-pomalu-3d-ai-experiments.md
+  - raw/notes/2026-10-18-module-build-chat-save-result.md
+  - raw/notes/2026-10-18-module-build-request-budgets-result.md
+  - raw/notes/2026-10-18-module-build-image-limits-result.md
+  - raw/notes/2026-10-18-module-build-attachment-limits-result.md
+  - raw/notes/2026-10-18-module-build-docx-limits-result.md
+  - raw/notes/2026-10-18-module-build-mammoth-security-result.md
+  - raw/notes/2026-10-18-module-build-drizzle-security-result.md
+  - raw/notes/2026-10-18-module-build-katex-result.md
+  - raw/notes/2026-10-18-module-build-security-refresh-result.md
+  - raw/notes/2026-10-18-module-build-readiness-pool-result.md
+  - raw/notes/2026-10-18-module-build-http-pool-result.md
+  - raw/notes/2026-10-17-module-build-auth-deadline-result.md
+  - raw/notes/2026-10-17-module-build-auth-shutdown-result.md
+  - raw/notes/2026-10-17-module-build-pool-shutdown-result.md
+  - raw/notes/2026-10-17-module-build-multidoc-shutdown-result.md
+  - raw/notes/2026-10-17-module-build-debounce-shutdown-result.md
+  - raw/notes/2026-10-17-module-build-ws-shutdown-result.md
+  - raw/notes/2026-10-17-module-build-shutdown-faults-result.md
+  - raw/notes/2026-10-17-module-build-inflight-shutdown-result.md
+  - raw/notes/2026-10-17-module-build-backup-preflight-result.md
+  - raw/notes/2026-10-17-module-build-owner-review-result.md
+  - raw/notes/2026-10-17-module-build-adoption-rehearsal-result.md
+  - raw/notes/2026-10-17-module-build-adoption-rehearsal-approval.md
+  - raw/notes/2026-10-17-module-build-adoption-preparation-result.md
+  - raw/notes/2026-10-17-module-build-shader-media-implementation.md
+  - raw/notes/2026-10-17-module-build-schema-provenance-result.md
+  - raw/notes/2026-10-17-module-build-local-media-copy-result.md
+  - raw/notes/2026-10-17-module-build-local-media-copy-plan.md
+  - raw/notes/2026-10-17-module-build-media-inventory-implementation.md
+  - raw/notes/2026-10-17-module-build-private-media-implementation.md
+  - raw/notes/2026-10-17-module-build-private-media-plan.md
+  - raw/notes/2026-10-17-module-build-preview-refresh-implementation.md
+  - raw/notes/2026-10-17-module-build-protected-preview-implementation.md
+  - raw/notes/2026-10-17-module-build-invite-registration-implementation.md
+  - raw/notes/2026-10-17-module-build-invite-only-figma-sharing.md
+  - raw/notes/2026-10-17-module-build-recovery-runtime-gates.md
+  - raw/projects/penpot-ai/2026-10-17-remaining-scope-audit.md
+  - raw/notes/2026-10-17-module-build-architecture-continuation.md
+  - raw/notes/2026-10-17-module-build-release-security-shutdown.md
+  - raw/projects/penpot-ai/2026-10-17-module-build-next-audit.md
   - raw/projects/penpot-ai/2026-10-17-shader-layers-merge.md
   - raw/projects/penpot-ai/2026-10-17-shader-layers-drag-fixes.md
   - raw/projects/penpot-ai/2026-10-16-shader-layers-paste-code-motion.md
@@ -49,9 +101,27 @@ tags: []
 ---
 # Чекає на Богдана
 
+- [ ] 2026-11-05: [[2026-11-05-posthog-sentry-separate-from-fluxo]] — чи повідомляти користувачів module.build про запис екрана (Privacy обіцяє повідомляти про важливі зміни).
+
+- [x] ~~2026-11-05: [[2026-11-05-posthog-sentry-separate-from-fluxo]] — створити org auth token Sentry і покласти в 1Password (сейф module.build, «Sentry Auth Token»), щоб завантажувати сорс-мапи.~~ Вирішено 2026-11-05: токен збережено, сорс-мапи на проді (`19d97ad`).
+
+- [ ] 2026-11-05: [[2026-11-05-posthog-sentry-separate-from-fluxo]] — чи потрібна Fluxo власна аналітика (окремий PostHog клієнта чи агенції) і чи прибрати PostHog з банера згоди fluxoreal.com.
+
+- [ ] 2026-11-03: для [[2026-11-03-module-build-subscription-economics]] вибрати напрям пілоту: власний AI користувача чи включений обмежений AI-бюджет.
+  Актуальний приклад Богдана — $7 користувач / $20 адмін; це ще не затверджений тариф. Реальні AI/support/CAC треба виміряти.
+
+- [ ] 2026-11-03: для [[2026-11-03-module-build-server-economics]] уточнити фактичний місячний рахунок Hetzner і чи є Cloud Backups.
+  Поки використано публічний CPX22€19,99 ізIPv4 безПДВ; це не підтверджений рахунок.
+
 Одна сторінка на всю wiki: рішення й відповіді, яких бракує, з датою, коли питання виникло. Оновлюється на кожен
 ingest: що вирішено — закреслюється з датою й лінком на рішення; що висить понад місяць — Lint підсвічує.
 Джерела: хаби проектів, [[module-build-rewrite-plan]], [[module-build-open-issues]], [[me]].
+
+## pomalu
+
+- 2026-10-23 — Вибір фінальних кадрів/майстра з [[2026-10-23-pomalu-render-series]], зокрема handheld v2 після перенесення нової етикетки. Збереження у wiki не є підтвердженням приймання; поточні файли доступні для перегляду.
+
+- 2026-10-23 — Вибір кадрів із досліду [[2026-10-23-pomalu-3d-ai-experiments]]: які зберігати як напрям після окремого QA проєкції тексту. Поточні AI-серії не записані як прийняті майстри; команда зберегти експерименти не є прийманням.
 
 ## module.build — новий застосунок (`~/module.build-next`)
 
@@ -73,6 +143,88 @@ ingest: що вирішено — закреслюється з датою й л
   архітектурному треку? Джерело — `raw/projects/penpot-ai/2026-10-16-shader-layers-improvements.md`.
 - 2026-10-16 — посилання shaders.com/design-editor/5492a72f…: що саме в цьому проекті подобається? Без входу його не
   видно; потрібен JSON шарів (Copy в редакторі), посилання на прев'ю або підключене розширення Chrome.
+- 2026-10-17 — **підтвердити доступ для точних номерів із приватного списку 42 ресурсів**:
+  **Відкладено пізніше 17.10:** Богдан «переходь до наступної задачі»; без approvals/grants,
+  продовжено незалежні synthetic backup checks (`c96115f`). Це не блокер всього архітектурного треку.
+  Пізніше додано in-flight shutdown gate (`eb36b2c`), без owner approvals чи звернень до real data.
+  Storage-fault gate також закрито (`1b168a2`, 17.10): 7 full-stack cases; це не змінює відкладені owner decisions.
+  WS shutdown gate (`c3c5a8c`, 17.10): 9 full-stack cases; debounce gate закрито пізніше (`502701f`, 10 cases).
+  Multi-document gate (`40b5b8a`, 17.10): 12 cases, healthy commits пережили blocked writer timeout/restart.
+  Pool gate (`d940800`, 17.10): 5 persistence cases, queued save release/deadline і fresh-process reload PASS.
+  Authorization-pending/release (`4bdc515`, 17.10): 13 full-stack cases; guard late allow/denial окремо перевірено.
+  Authorization deadline (`caf1004`, 17.10): 14 full-stack cases; database timeout/exit 1, prior state пережив restart.
+  HTTP pool (`6fdf434`, 18.10): 16 full-stack cases; admitted PATCH release/deadline/fresh reload PASS.
+  Readiness recovery (`5b2fb57`, 18.10): 17 full-stack cases; два pool cycles без restart, prefs незмінні.
+  Security refresh (`d6e528c`, 18.10): secret/dependency gates PASS; три advisories не усунені, grants незмінні.
+  KaTeX mitigation (`08b534f`, 18.10): одну advisory усунено, дві залишилися; owner decisions/grants незмінні.
+  Esbuild mitigation (`126d392`, 18.10): ще одну advisory усунено, sprintf лишилася; grants незмінні.
+  Mammoth mitigation (`552c434`, 18.10): audit 0 known findings, Word regression PASS; це не закриває owner decisions.
+  DOCX limits (`40b1242`, 18.10): worker/ZIP budgets перевірено локально; owner decisions/grants незмінні.
+  PDF/text/HTML/batch limits (`69873c6`, 18.10): 841 тест і clean UI PASS; owner decisions/grants незмінні.
+  Image limits/cancellation (`1adf25e`, 18.10): 865 тестів і clean UI PASS; owner decisions/grants незмінні.
+  Request budgets (`55a4f22`, 18.10): 874 тести + 61 owned-PG + 17 full-stack PASS; owner decisions/grants незмінні.
+  Chat save/retry (`42919ac`, 18.10): 878 тестів + 5 owned-PG + clean UI PASS; owner decisions/grants незмінні.
+  Ці synthetic перевірки не змінюють відкладені owner decisions і не створюють grants.
+  `module.build-next/test-results/ownership-review-pO8wuZ/review.html` (42 previews, 6 файлів, 2 команди).
+  Вказати номери → дозволена команда → підстава; сумнівні залишити закритими. JSON прив’язаний до hashes,
+  усі рішення зараз null. 11 matches із архівами не є дозволом. «Далі» не означає approve-all.
+  Джерело: `raw/notes/2026-10-17-module-build-owner-review-result.md`; [[module-build-executable-architecture]].
+  Навіть погоджений mapping спершу перевіряється на ізольованій копії, не застосовується до оригіналу.
+- 2026-10-17 — ~~погодити journal adoption + 0001/0002 лише на новому disposable restore?~~
+  **Вирішено й виконано 17.10:** «давай»; stamp/upgrade/repeat checks пройшли на копії `local-media-copy-Ge2G92`.
+  26 старих таблиць / 202 колонки незмінні; grants порожні, оригінал не підключали, temporary DB прибрано.
+  Дозвіл: `raw/notes/2026-10-17-module-build-adoption-rehearsal-approval.md`; докази:
+  `raw/notes/2026-10-17-module-build-adoption-rehearsal-result.md`, [[module-build-executable-architecture]].
+  Owners 42 ресурсів, оригінальний rollout/cache cutover/deploy потребують окремого погодження.
+- 2026-10-17 — legacy media rollout: ~~дозвіл на окрему копію локальної бази та assets для scan~~.
+  **Вирішено пізніше 17.10:** «давай»; копію створено/відновлено, SELECT-only scan виконано без міграції оригіналу.
+  Пізніша перевірка копії: baseline catalog збігається, а review уточнено до **42 assets / 6 файлів**
+  (ще 15 — shader recent pictures); **4 580** rows без відомих зв'язків. Потрібні незалежні import/upload
+  докази або явне asset-by-asset рішення власника; у наявному capture їх немає, 0 grants approved.
+  31 orphan file не видаляти. Baseline adoption rehearsal виконано пізніше 17.10 (вище); reviewed mapping ще не погоджено.
+  Джерело уточнення: `raw/notes/2026-10-17-module-build-schema-provenance-result.md`.
+  Технічний пропуск shader refs закрито `f8662a6`: повторний scan підтвердив ті самі 42 кандидати,
+  але не їхніх owners; `raw/notes/2026-10-17-module-build-shader-media-implementation.md`.
+  Дозвіл на copy не означає дозвіл на grants/migration/cache cutover/deploy або cleanup приватної копії.
+  Джерело: `raw/notes/2026-10-17-module-build-local-media-copy-result.md`; [[module-build-executable-architecture]].
+- 2026-10-17 — ~~залишати старі прямі URL на картинки/custom fonts публічними чи закрити перевіркою доступу?~~
+  **Вирішено 17.10:** після пояснення про картинки всередині документа Богдан погодив приватну доставку:
+  «окей давай робити». План — `raw/notes/2026-10-17-module-build-private-media-plan.md`;
+  реалізація й межі — [[module-build-executable-architecture]]. Public catalogue/UI fonts не закриваємо.
+  Перед production потрібні окремі перевірені ownership bindings для legacy assets, migration 0002 і cache cutover.
+  Уже доставлені/закешовані bytes відкликати неможливо; дозволу на live migration/deploy цей крок не дає.
+- 2026-10-17 — runtime security після локальних fixes ([[module-build-executable-architecture]]):
+  ~~signup лише для запрошеної команди чи public signup? Як має працювати sharing?~~
+  **Вирішено 17.10:** реєстрація лише за запрошенням; sharing як у Figma — file access і окремий
+  prototype-only access, не page navigation як security boundary. План/межі — [[module-build-executable-architecture]],
+  джерело `raw/notes/2026-10-17-module-build-invite-only-figma-sharing.md`; invite-only реалізовано `d986c18`,
+  protected preview пізніше 17.10 — `8eb3fd4` (межі у [[module-build-executable-architecture]]).
+  Це не окреме рішення про право кожного запрошеного витрачати спільний AI key.
+  Off-host backup потребує вибору storage, key custody, retention
+  та дозволу на live restore drill; локальний synthetic drill цього не замінює.
+- 2026-10-17 — аудит [[module-build-next-audit]] (40 знахідок, `raw/projects/penpot-ai/2026-10-17-module-build-next-audit.md`):
+  (1) що виправляти й на якому треку — продуктова сесія чи архітектурний трек; аудит пропонував передати звіт сесії
+  архітектури, 38 і 39 стосуються її змін у дереві; (2) коли сервер вийде в інтернет — до того закрити 1, 22, 2, 3
+  (вердикт аудиту); (3) 30 — чи потрібна агенту окрема історія undo: `AgentTab.tsx:6` хоче кроки Claude в undo;
+  (4) 19 — спайки видалити чи лишити як запис (`docs/decisions.md` каже лишити).
+- 2026-10-17 — пакет 28, перенос даних старого модуля ([[module-build-remaining-scope]], інвентар — розділ «Package 28»
+  `raw/projects/penpot-ai/2026-10-17-remaining-scope-audit.md`; розгортає питання (6) від 2026-10-15 нижче). 28a–28f
+  робляться без рішень. Рішення: (1) переносити дані взагалі — пропозиція: так, усе, що у файлах, і скриптом решту;
+  (2) шлях — один прогін розширеного `cli.ts --mirror` по старому серверу, `.penpot` лише для решти; (3) зберегти id
+  файлів Penpot (пропозиція) чи нові з картою; (4) вікно заморозки: коли старий модуль стає лише на читання, скільки
+  ще живе і як саме «лише читання»; (5) чати: переносити? ключі API — вводити заново (пропозиція); (6) акаунти: створити
+  всім учасникам скриптом чи кожен реєструється сам (залежить від SMTP); (7) коментарі — усі чи лише невирішені;
+  версії — ні (пропозиція); (8) використання Claude за місяць — переносити чи з нуля, `limits.json` копіювати;
+  (9) видалені рефи / іконки, чужі улюблені іконки, open-source набори; (10) файли контексту Sitemap (`ctx:`) — після
+  Sitemap#88 чи складати як є; (11) формат даних модулів у нашому `.penpot` — простори імен старого модуля з
+  `shared/` (пропозиція) чи свій.
+- 2026-10-17 — архітектурний трек відновлено: дозвіл працювати послідовно локально отримано
+  (`raw/notes/2026-10-17-module-build-architecture-continuation.md`); це не дозвіл на push/deploy.
+  Перед зміною offline/restore поведінки лишається вибір: обидві версії + ручний вибір,
+  автоматичний CRDT merge чи restored version основна + offline recovery copy. Старе питання 13.10 нижче не закрито.
+  Для цілі 1000 users потрібні частка активних редакторів і максимум редакторів одного файла;
+  SLO/RPO/RTO та бюджет ще не визначені. Нові тести не підміняють ці рішення.
+
 - 2026-10-15 — пакет 26 ([[module-build-parity]], `raw/projects/penpot-ai/2026-10-15-package26-agent.md`): решту
   (курсори агента й рамкування варіантів; картинки, контури, булеві, SVG і веб-картинки для агента; підказки під тип
   файла й 3D-критик; плаваючий чат), потім 27–28 — вести далі в режимі «бери наступне» (остання сесія тривала ~8
@@ -169,6 +321,14 @@ ingest: що вирішено — закреслюється з датою й л
   Наявні 2–8 synthetic clients не доводять цю місткість. Початковий напрям — один сервер + PostgreSQL,
   метрики й перевірений backup/restore; multi-server/LB після вимірів та рішення про Yjs Pub/Sub
   або document sharding/ownership. Деталі: [[2026-10-14-module-build-user-capacity]].
+  Уточнення2026-11-02: Богдан має один сервер; multi-server поза поточним scope. [[2026-11-02-module-build-single-server-resources]]
+  додає8 owned-PG profiles до100 сесій, але не1000 користувачів/SLO.
+  Уточнення пізніше 02.11: [[2026-11-02-module-build-deploy-rehearsal]] — SSH отримано, commit/push/staging готові.
+  Після «Ти в майн все пуш і заливай» деплой виконано: [[2026-11-02-module-build-production-deploy]], main/production `bd8ecc5`.
+  Відкрита робота — відновлення доступу до14 legacy media pairs без незалежної provenance (8 current,6 history-only).
+  Відповідь «Звідки мені знати?» і дозвіл на деплой не є атестацією. Не чекати впізнавання UUID;
+  потрібні джерела або розгляд сумісної політики міграції. Байти227 assets підтверджено збережені.
+
 - 2026-10-15 — Codex на паузі («кодекс поки не буде працювати», `raw/notes/2026-10-15-codex-paused.md`): що робити з його
   незакоміченою роботою в спільному дереві (lint, браузерний CI, еталони, renderer; 44 змінені + 16 нових файлів і його
   записи у wiki) — перевірити й закомітити як є, лишити до його повернення чи відкласти окремою гілкою?
@@ -309,8 +469,76 @@ ingest: що вирішено — закреслюється з датою й л
 - 2026-10-04 — стікери над світлим дизайном: кольори з бібліотеки «Pencil»? Потрібен скриншот.
 - 2026-10-04 — чи додати лінійкам напівпрозору підкладку.
 
+## matviiv.design
+
+- 2026-10-29 — Правки аудиту в `~/matviiv.design` не закомічені, у дереві чужі зміни іншої сесії: закомітити по шляхах
+  (список файлів у [raw](../raw/projects/matviiv-design/2026-10-29-site-audit-and-fixes.md)) чи доручити мені.
+- 2026-10-29 — В українській версії hero («Design Engineer», «Research / Design / Build»), заголовки секцій і Contact
+  англійські. Свідомо чи перекладати?
+- 2026-10-29 — Контент-плейсхолдери: кейси 3–9, пошта hello@, CV, LinkedIn/Behance, Contact-лінки й Download, лічильники
+  меню, текст About. Що й коли буде справжнім?
+- 2026-10-29 — Ліцензійний файл Helvetica Neue (display досі Geist) і чи потрібен окремий вузький layout для телефонів
+  (зараз — масштабований кадр 1920).
+- 2026-10-29 — Чи переносити три правила з [[2026-10-29-site-static-lazy-sentry-woff2]] у стартер-кіт
+  `matviiv-starter-kit`; чи достатньо Sentry лише з error boundary (помилки поза React губляться).
+- 2026-10-29 — Перед деплоєм на Vercel: `NEXT_PUBLIC_SITE_URL` на реальний домен, увімкнути Web Analytics і Speed
+  Insights, Sentry DSN.
+- 2026-09-12 (перенесено з хаба 2026-10-29) — Домен, дата запуску, чи є щось у проді.
+- 2026-09-12 (перенесено з хаба 2026-10-29) — Куди публікувати перші 3–5 SEO-статей до появи блог-роуту: LinkedIn /
+  dev.to / чекати на сайт.
+
+## Вахта (wahta.life)
+
+Питання з `~/projects/vakhta/PLAN.md` (гілка `wahta-life`); блокують не початок, а етапи.
+
+- 2026-10-29 — назва і мова: `wahta.life` українською (сценарій) чи «The Long Watch» англійською першою (відповідь про
+  іноземну аудиторію того ж дня)? Впливає на етап 1 і всі тексти.
+- ~~2026-10-29 — рейка розділів і перемикач виду «зсередини / збоку»~~ — зроблено за пропозицією 2026-10-29 (коміт
+  `6fd29ea`): тонка рейка I–VI, перемикач прибрано. Переграти, якщо не так.
+- ~~2026-10-29 — погойдування ходи в розділі I~~ — зроблено від пройденої відстані, не від часу (`6fd29ea`); рухається
+  лише зі скролом. Перевірити на відчуття.
+- 2026-10-29 — рядок сценарію «А що, як життя — це одна дорога, яку ти обрав і не зрадив?» має 13 слів проти правила
+  «≤ 12 слів»; лишено дослівно. Скоротити чи лишити?
+- ~~2026-10-29 — шторм у III: камера відходить до берега, дивлячись назад на лампу як на «єдиний орієнтир». Так, чи
+  дивитись уперед у темряву, а лампу лишити за спиною?~~ — вирішено 2026-10-30 словами Богдана «в 3 частині ми йдемо
+  від маяка»: хода від маяка обличчям до берега, падіння дрейфує в море (`98a3e88`).
+- ~~2026-10-29 — сходи на маяк (запит «добав сцену підніманя по сходах маяка»): у сценарії підйому на вежу нема~~ —
+  зроблено 2026-10-30 за брифом Богдана на перехідну сцену (`7d6c923`): вежа між I і II, сцена 2 … 3 потоку.
+- 2026-10-29 — лічильник ~23 000 км у розділі I й «двічі на день» у IV проти `STORY.md` (після 1957-го вахту міняли
+  катерами, після реле зимою не ходили): лишати як інтерпретацію чи рахувати лише роки до реле? Етап 1.
+- 2026-10-29 — згода: Цихович або родина (доньки), через Держгідрографію чи Адміністрацію порту; чи живий після
+  вересня 2021, невідомо. Без згоди етапи можна робити, запуск — ні.
+- 2026-10-30 — журнал-книга відкривається і гортається колесом (єдиний ввід на сайті), не кліком по книзі. Так, чи
+  потрібен клік?
+- 2026-10-30 — промінь маяка обертається раз на 4 с; реальна характеристика Воронцовського — Fl(3) 12 с (три спалахи).
+  Лишати обертання як образ чи відтворити характеристику?
+- 2026-10-30 — гучність запису чайок (trim 0.35) і доріжки світла на воді не калібровані на слух і на око Богдана.
+- 2026-10-30 — після виправлення `uv().y` туш неба вперше працює; значення `sky` у палітрах (NIGHT 1, DAWN 0.75,
+  GALE 1, DAY 0.12, ROOM 0.3, EVENING 1) підбирали наосліп. Пройти розділи й сказати, де небо надто темне чи світле.
+- 2026-10-30 — сонце на світанку поставлено ліворуч від ходи на мол (схід, якщо мол іде на південний схід).
+  Так за реальною географією Воронцовського молу?
+- 2026-10-30 — бриф на вежу просить щонайменше два спалахи в ліхтарні; при звичайному темпі біт триває ~4–5 с, а
+  промінь обертається раз на 4 с — спалах один. Сповільнити промінь у ліхтарні, подовжити біт чи лишити?
+- 2026-10-30 — «світло занадто шумне» прочитано як зернистість доріжки на воді і зроблено довгими штрихами
+  (`7d6c923`). Якщо йшлося про мерехтіння лампи (набухання ×2,5 на проході променя) — сказати.
+- 2026-10-30 — денний друк зроблено щільним, як нічний, лише для палітри `DAY` (`6472266`); `WHITE` (берег після
+  води) і `ROOM` (кімната) лишились світлими. Теж переробити, чи берег має лишатись білим навмисно?
+- 2026-10-30 — тон зеніту вдень (`sky 0.3`, хмарні смуги 0.7) підібрано з одного кадру зими на повній роздільності;
+  на кадрах 0,6 масштабу штрих дає муар. Не надто темно? Напис на камені в I на кадрі Богдана двоїться — причину
+  не шукав.
+- 2026-10-30 — обкладинка: палітра вечора `DUSK` і відтінки напису WAHTA для вечора (`#d9b9c6`), ночі (`#8fa8c2`)
+  і ранку (`#f1d7c2`) підібрано наосліп з одного кадру кожен (`c9a7405`); день — `#aed3ef` за запитом. Пройти цикл
+  (`?cycle=40`) і сказати, що не так.
+- 2026-10-30 — стовпчик пір доби зліва лише показує поточну; клік по порі не просили — зробити, щоб перемикав?
+  На мобільному стовпчик і напис не перевіряли.
+- 2026-10-30 — звук на обкладинці стартує на `ready` і відновлюється на першому дотику чи клавіші; чи грає він
+  до «Старт» у твоєму Arc проти політики автоплею — перевірити на слух.
+
 ## Інші проекти
 
+- 2026-10-29 — [[paper-dream]]: смикання 150–200 мс перші 15–30 с після завантаження — бачиш їх в Orca чи Arc? З
+  розширення Chrome не відрізнити від артефакту захоплення. Лабораторія `~/technique-lab` досі без жодного коміту —
+  комітити?
 - 2026-10-01 (за [[me]]) — [[matviiv-video]]: DNS/CORS і прод-гілка Vercel.
 
 ## Сама wiki
@@ -321,3 +549,6 @@ ingest: що вирішено — закреслюється з датою й л
 - 2026-10-12 — qmd: колекція `ddd-wiki` має update-cmd `git pull --rebase`, який падає на гілці без upstream і обриває
   `qmd update` для всіх колекцій. Прибрати команду (`qmd collection update-cmd ddd-wiki ''`) або дати гілці upstream —
   рішення за тобою, бо це налаштування робочої wiki.
+
+- 2026-11-02 — [[2026-11-02-module-build-commercial-assessment]]: для рішення про продаж треба обрати першу аудиторію/сценарій
+  і погодити формат платного пілоту.5–10 users,$19–29/місяць — пропозиція асистента, не рішення Богдана; оплата не запущена.

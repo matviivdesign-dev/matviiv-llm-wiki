@@ -1,0 +1,124 @@
+{
+  "method": "Built-in image_gen, anchored by individual labeled Blender renders and prior unbranded scene references; scene 04 was regenerated from the original masters to reduce coarse paper texture.",
+  "geometry_limit": "AI output visually reviewed; not mathematically identical to source mesh. Blender bases preserve actual shared geometry.",
+  "user_approved": false,
+  "scenes": [
+    {
+      "id": "01-studio",
+      "title": "Світла студія",
+      "native_size": [
+        1672,
+        941
+      ],
+      "original": "originals/01-studio.png",
+      "reference": "bases/01-studio.png",
+      "source_sha256": "e40bc0d3eedd5254a7757dec9b5ca0ba6ce30c4d1cf23df817b51f14126af9cd",
+      "exports": "Lanczos resize with negligible aspect crop to exact 16:9; no added native detail",
+      "label": "red full-wrap Pomalu master, 330 ML, Still / Ready to mix",
+      "qa": {
+        "full_frame": "visually inspected",
+        "native_details": "visible label text, boundaries and metal rims visually inspected",
+        "label_wrap": "Boundaries and copy visually compared to the projected cylinder in the Blender master. No obvious separate tilt or lifted paper edge observed. Ice partially occludes right contour in scene 03.",
+        "text": "FREE SPIRIT APERITIVO, 330 ML, pomalu, Still, Ready to mix, turn slowly arrow visually checked.",
+        "emboss": "Subtle edge relief on black wordmark; small copy remains flat. Amount is visually inferred, not metrically verified in AI pixels.",
+        "lid": "Closed lid, one tab and rivet, continuous rim visually checked.",
+        "geometry": "No obvious body bend observed. AI pixels do not guarantee mathematical identity with the source mesh.",
+        "limitations": "Generated textures and fine typography may differ slightly from master. Rear wrap and hidden lid surfaces not visible."
+      }
+    },
+    {
+      "id": "02-wet-stone",
+      "title": "Мокрий базальт",
+      "native_size": [
+        1672,
+        941
+      ],
+      "original": "originals/02-wet-stone.png",
+      "reference": "bases/02-wet-stone.png",
+      "source_sha256": "7b64bcbd1aeff772fdf0d23295037ffb719a026fa944c493eeea258a535c9498",
+      "exports": "Lanczos resize with negligible aspect crop to exact 16:9; no added native detail",
+      "label": "red full-wrap Pomalu master, 330 ML, Still / Ready to mix",
+      "qa": {
+        "full_frame": "visually inspected",
+        "native_details": "visible label text, boundaries and metal rims visually inspected",
+        "label_wrap": "Boundaries and copy visually compared to the projected cylinder in the Blender master. No obvious separate tilt or lifted paper edge observed. Ice partially occludes right contour in scene 03.",
+        "text": "FREE SPIRIT APERITIVO, 330 ML, pomalu, Still, Ready to mix, turn slowly arrow visually checked.",
+        "emboss": "Subtle edge relief on black wordmark; small copy remains flat. Amount is visually inferred, not metrically verified in AI pixels.",
+        "lid": "Visible rolled rim checked; lid face hidden by camera angle and cannot be evaluated.",
+        "geometry": "No obvious body bend observed. AI pixels do not guarantee mathematical identity with the source mesh.",
+        "limitations": "Generated textures and fine typography may differ slightly from master. Rear wrap and hidden lid surfaces not visible."
+      }
+    },
+    {
+      "id": "03-ice-overhead",
+      "title": "Лід · вигляд зверху",
+      "native_size": [
+        1672,
+        941
+      ],
+      "original": "originals/03-ice-overhead.png",
+      "reference": "bases/03-ice-overhead.png",
+      "source_sha256": "7d270ef46bd08eeb89716d2836990326b1406f174ebbcd998cdd21bfa13a63f1",
+      "exports": "Lanczos resize with negligible aspect crop to exact 16:9; no added native detail",
+      "label": "red full-wrap Pomalu master, 330 ML, Still / Ready to mix",
+      "qa": {
+        "full_frame": "visually inspected",
+        "native_details": "visible label text, boundaries and metal rims visually inspected",
+        "label_wrap": "Boundaries and copy visually compared to the projected cylinder in the Blender master. No obvious separate tilt or lifted paper edge observed. Ice partially occludes right contour in scene 03.",
+        "text": "FREE SPIRIT APERITIVO, 330 ML, pomalu, Still, Ready to mix, turn slowly arrow visually checked.",
+        "emboss": "Subtle edge relief on black wordmark; small copy remains flat. Amount is visually inferred, not metrically verified in AI pixels.",
+        "lid": "Visible rolled rim checked; lid face hidden by camera angle and cannot be evaluated.",
+        "geometry": "No obvious body bend observed. AI pixels do not guarantee mathematical identity with the source mesh.",
+        "limitations": "Generated textures and fine typography may differ slightly from master. Rear wrap and hidden lid surfaces not visible."
+      }
+    },
+    {
+      "id": "04-concrete-low",
+      "title": "Бетон · низький ракурс",
+      "native_size": [
+        1672,
+        941
+      ],
+      "original": "originals/04-concrete-low.png",
+      "reference": "bases/04-concrete-low.png",
+      "source_sha256": "211a46da09d9fb4310d15d5f51415b006fdb5385989036866abc739c9608911e",
+      "exports": "Lanczos resize with negligible aspect crop to exact 16:9; no added native detail",
+      "label": "red full-wrap Pomalu master, 330 ML, Still / Ready to mix",
+      "qa": {
+        "full_frame": "visually inspected",
+        "native_details": "visible label text, boundaries and metal rims visually inspected",
+        "label_wrap": "Boundaries and copy visually compared to the projected cylinder in the Blender master. No obvious separate tilt or lifted paper edge observed. Ice partially occludes right contour in scene 03.",
+        "text": "FREE SPIRIT APERITIVO, 330 ML, pomalu, Still, Ready to mix, turn slowly arrow visually checked.",
+        "emboss": "Subtle edge relief on black wordmark; small copy remains flat. Amount is visually inferred, not metrically verified in AI pixels.",
+        "lid": "Visible rolled rim checked; lid face hidden by camera angle and cannot be evaluated.",
+        "geometry": "No obvious body bend observed. AI pixels do not guarantee mathematical identity with the source mesh.",
+        "limitations": "Generated textures and fine typography may differ slightly from master. Rear wrap and hidden lid surfaces not visible."
+      }
+    },
+    {
+      "id": "05-lid-macro",
+      "title": "Кришка · макро",
+      "native_size": [
+        1672,
+        941
+      ],
+      "original": "originals/05-lid-macro.png",
+      "reference": "bases/05-lid-macro.png",
+      "source_sha256": "5a4ebb09fd763a0d917cc18bd36c03604378c7e544bfcc28eb63fe320d8d5c04",
+      "exports": "Lanczos resize with negligible aspect crop to exact 16:9; no added native detail",
+      "label": "red full-wrap Pomalu master, 330 ML, Still / Ready to mix",
+      "qa": {
+        "full_frame": "visually inspected",
+        "native_details": "visible label text, boundaries and metal rims visually inspected",
+        "label_wrap": "Boundaries and copy visually compared to the projected cylinder in the Blender master. No obvious separate tilt or lifted paper edge observed. Ice partially occludes right contour in scene 03.",
+        "text": "FREE SPIRIT APERITIVO and 330 ML checked; wordmark and bottom copy intentionally cropped by close composition.",
+        "emboss": "Subtle edge relief on black wordmark; small copy remains flat. Amount is visually inferred, not metrically verified in AI pixels.",
+        "lid": "Closed lid, one tab and rivet, continuous rim visually checked.",
+        "geometry": "No obvious body bend observed. AI pixels do not guarantee mathematical identity with the source mesh.",
+        "limitations": "Generated textures and fine typography may differ slightly from master. Rear wrap and hidden lid surfaces not visible."
+      }
+    }
+  ],
+  "master": "../../blender/pomalu-can-330-studio/pomalu-can-330.blend",
+  "set_review": "Compared all five frames: two upright general views, two lying diagonals with different elevations, one upper-can close crop. Five distinct environments."
+}

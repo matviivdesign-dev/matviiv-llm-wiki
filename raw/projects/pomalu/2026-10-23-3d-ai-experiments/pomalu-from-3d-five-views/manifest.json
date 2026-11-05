@@ -1,0 +1,68 @@
+{
+  "method": "AI editing of per-view Blender raster using built-in image_gen; .blend mesh not ingested by AI",
+  "acceptance": "Visually reviewed candidates; not user-approved masters",
+  "native_size": [
+    1672,
+    941
+  ],
+  "exports": {
+    "fullhd": [
+      1920,
+      1080
+    ],
+    "4k": [
+      3840,
+      2160
+    ],
+    "resampling": "Lanczos enlargement, subpixel fit to exact 16:9, not native 4K"
+  },
+  "checks": [
+    "Full-frame visual comparison with source render",
+    "Native 100 percent cap, label, shoulder and heel inspection",
+    "Set-level composition comparison"
+  ],
+  "limitations": [
+    "AI outputs do not carry a mathematical geometry guarantee. Source shared 3D model remains authoritative.",
+    "Small text and cap detail in distant views are limited by native resolution; these are product visuals, not print proofs.",
+    "Optical appearance assessed visually; AI reflections and caustics are not verified physical simulation.",
+    "Minor differences in paper grain, highlights, cap ring detail and contour pixels remain between views."
+  ],
+  "images": [
+    {
+      "id": "01-upright-hero",
+      "composition": "Upright full bottle, right of center, empty space left",
+      "geometry": "Visually straight coaxial silhouette; original placement preserved",
+      "cap": "Reviewed at native scale; aligned; small native cap limits microdetail",
+      "label": "Wrap and full logo retained; tiny print limited by native size"
+    },
+    {
+      "id": "02-overhead",
+      "composition": "Full bottle from overhead, heel lower-left and cap upper-right",
+      "geometry": "Straight rigid axis and overhead projection retained",
+      "cap": "Native crop reviewed; regular knurl and concentric rim",
+      "label": "Coarse leather-like paper removed; small bottom copy repaired; full logo retained"
+    },
+    {
+      "id": "03-from-heel",
+      "composition": "Perspective from large foreground heel to receding cap",
+      "geometry": "Foreshortening and axial alignment visually retained",
+      "cap": "Native crop reviewed; distant cap limits microdetail",
+      "label": "Cylindrical wrap retained, logo readable, flat small print"
+    },
+    {
+      "id": "04-from-cap",
+      "composition": "Opposite diagonal, cap upper-left foreground, heel lower-right",
+      "geometry": "Coaxial body and perspective from cap retained",
+      "cap": "Native crop reviewed; top ellipse and knurl aligned",
+      "label": "Logo and main copy retained. Small turn slowly line is still malformed after multiple local repairs and restart. Not accepted as finished label.",
+      "status": "draft: unresolved small label-copy artifact"
+    },
+    {
+      "id": "05-label-macro",
+      "composition": "Label close-up; cap and most neck intentionally outside frame",
+      "geometry": "Original crop, body axis, shoulder contour and heel retained",
+      "cap": "Not in frame by design",
+      "label": "Complete pomalu logo, subtle logo-only emboss, flat small print; glass reflection artifacts reduced"
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "method": "AI generation with built-in image_gen, individually anchored by five Blender camera renders of the same blank can",
+  "geometry_limit": "AI output visually reviewed; not mathematically identical to source mesh. Blender bases preserve actual shared geometry.",
+  "user_approved": false,
+  "scenes": [
+    {
+      "id": "01-studio",
+      "title": "Світла студія",
+      "native_size": [
+        1672,
+        941
+      ],
+      "original": "originals/01-studio.png",
+      "reference": "bases/01-studio.png",
+      "source_sha256": "2522751d673bd4f9e42239b9509bd94bd19dd751fa1d37ae48fe6890ff0b853c",
+      "exports": "Lanczos resize with negligible aspect crop to exact 16:9; no added native detail",
+      "label": "none, as requested",
+      "qa": {
+        "full_frame": "visually reviewed",
+        "native_detail_crop": "visually reviewed",
+        "geometry": "Straight full silhouette; continuous rolled rim; closed lid and one pull tab visible. Bottom contact and highlight transitions reviewed.",
+        "lid": "visible construction reviewed",
+        "label_wrap": "not applicable: blank can requested",
+        "limitations": "Visual comparison only; AI may subtly change shape or fine metal geometry."
+      }
+    },
+    {
+      "id": "02-wet-stone",
+      "title": "Мокрий базальт",
+      "native_size": [
+        1672,
+        941
+      ],
+      "original": "originals/02-wet-stone.png",
+      "reference": "bases/02-wet-stone.png",
+      "source_sha256": "0680165143caf824966afbf56ea9d7b9ebd517d6402f3edf18448f9a2fe36fba",
+      "exports": "Lanczos resize with negligible aspect crop to exact 16:9; no added native detail",
+      "label": "none, as requested",
+      "qa": {
+        "full_frame": "visually reviewed",
+        "native_detail_crop": "visually reviewed",
+        "geometry": "Rigid diagonal axis and paired contours retained. End rims reviewed at native scale; lid face and tab occluded by angle. Wet surface contact visually plausible.",
+        "lid": "visible rim reviewed; hidden lid face cannot be assessed",
+        "label_wrap": "not applicable: blank can requested",
+        "limitations": "Visual comparison only; AI may subtly change shape or fine metal geometry."
+      }
+    },
+    {
+      "id": "03-ice-overhead",
+      "title": "Лід · вигляд зверху",
+      "native_size": [
+        1672,
+        941
+      ],
+      "original": "originals/03-ice-overhead.png",
+      "reference": "bases/03-ice-overhead.png",
+      "source_sha256": "55861966bb7f8d4b281b8e05547ff3c8f922c611f27f075092b617f74a1edadf",
+      "exports": "Lanczos resize with negligible aspect crop to exact 16:9; no added native detail",
+      "label": "none, as requested",
+      "qa": {
+        "full_frame": "visually reviewed",
+        "native_detail_crop": "visually reviewed",
+        "geometry": "Rigid overhead diagonal silhouette; rolled rim and bottom edge reviewed. Lid face hidden by side-on viewing. Ice contacts reviewed; small droplets alter edge texture.",
+        "lid": "visible rim reviewed; hidden lid face cannot be assessed",
+        "label_wrap": "not applicable: blank can requested",
+        "limitations": "Visual comparison only; AI may subtly change shape or fine metal geometry."
+      }
+    },
+    {
+      "id": "04-concrete-low",
+      "title": "Бетон · низький ракурс",
+      "native_size": [
+        1672,
+        941
+      ],
+      "original": "originals/04-concrete-low.png",
+      "reference": "bases/04-concrete-low.png",
+      "source_sha256": "572a771e36d2b535c634bd05b02d14b66efff89f8098d9464d15b0f6ce04f169",
+      "exports": "Lanczos resize with negligible aspect crop to exact 16:9; no added native detail",
+      "label": "none, as requested",
+      "qa": {
+        "full_frame": "visually reviewed",
+        "native_detail_crop": "visually reviewed",
+        "geometry": "Straight upright body and low camera angle retained. Top rim and bottom contact reviewed; lid face and tab not visible. Warm reflected color consistent with environment.",
+        "lid": "visible rim reviewed; hidden lid face cannot be assessed",
+        "label_wrap": "not applicable: blank can requested",
+        "limitations": "Visual comparison only; AI may subtly change shape or fine metal geometry."
+      }
+    },
+    {
+      "id": "05-lid-macro",
+      "title": "Кришка · макро",
+      "native_size": [
+        1672,
+        941
+      ],
+      "original": "originals/05-lid-macro.png",
+      "reference": "bases/05-lid-macro.png",
+      "source_sha256": "1305f3c0657306730e7f9ab382b2d10d9eace603e32582edaa421f2a33f283e4",
+      "exports": "Lanczos resize with negligible aspect crop to exact 16:9; no added native detail",
+      "label": "none, as requested",
+      "qa": {
+        "full_frame": "visually reviewed",
+        "native_detail_crop": "visually reviewed",
+        "geometry": "Lid fully visible and inspected at native scale: one tab, one finger hole, one rivet, sealed score, continuous concentric rim. Lower body intentionally cropped.",
+        "lid": "visible construction reviewed",
+        "label_wrap": "not applicable: blank can requested",
+        "limitations": "Visual comparison only; AI may subtly change shape or fine metal geometry."
+      }
+    }
+  ],
+  "set_review": "Reviewed together: two upright full views, two lying diagonal views with distinct camera elevations, one macro crop; five different environments."
+}

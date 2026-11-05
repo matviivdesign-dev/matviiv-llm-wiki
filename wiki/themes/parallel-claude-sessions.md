@@ -5,6 +5,7 @@ created: 2026-10-13
 updated: 2026-10-17
 sources:
   - raw/projects/penpot-ai/2026-10-17-shader-layers-merge.md
+  - raw/projects/penpot-ai/2026-10-17-module-build-next-audit.md
   - raw/projects/penpot-ai/2026-10-09-penpot-2.18.3-upgrade.md
   - raw/projects/penpot-ai/2026-10-09-architecture-fixes-session.md
   - raw/projects/penpot-ai/2026-10-11-option-drag-duplicate.md
@@ -53,6 +54,11 @@ tags: [module-build, workflow]
   зміну (`raw/projects/penpot-ai/2026-10-15-sitemap-notes-spaces-server-fix.md`). Уточнення того ж дня: «паралельна
   сесія» — Codex, тож повідомлення пішло іншій сесії Claude, а до Codex не дійшло; агенти різних виробників не мають
   спільного каналу, і передає між ними Богдан (`raw/notes/2026-10-15-codex-work-review.md`).
+- 2026-10-17 — аудит [[module-build-next-audit]] читав робоче дерево, поки архітектурний трек у тому ж checkout
+  правив `ci.yml`, lint і config: незакомічених змін за ніч стало 82 → ~136, другий прогін тестів упав саме на
+  `release-ci`, а lint став зеленим лише разом із чужими незакоміченими файлами. Причину shutdown-flake, яку
+  архітектурний запис того ж дня називає «не доведеною», знайшов аудит (знахідка 38)
+  (`raw/projects/penpot-ai/2026-10-17-module-build-next-audit.md`).
 
 ## Що з цього випливає
 

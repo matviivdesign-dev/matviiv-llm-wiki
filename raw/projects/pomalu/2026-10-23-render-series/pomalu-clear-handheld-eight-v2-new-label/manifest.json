@@ -1,0 +1,293 @@
+{
+  "method": "ImageGen",
+  "images": [
+    {
+      "id": "01-yellow-sky",
+      "title": "Жовтий рукав · пляшка до сонця",
+      "original_size": [
+        1122,
+        1402
+      ],
+      "export_size": [
+        1080,
+        1350
+      ],
+      "original": "originals/01-yellow-sky.png",
+      "export": "1080x1350/01-yellow-sky.png",
+      "actual_composition": "Спокійний загальний кадр, жовтий рукав, багато неба.",
+      "visual_observation": "Low viewpoint, close full bottle held upright high in sky by one adult tan hand entering lower left in a vivid yellow textured linen sleeve. Bottle occupies 72% height, slightly right of center, all stopper/base visible. White cloud banks at sides, sunlight from upper left, relaxed natural fingers at rear and sides. Closest to reference but current complete logo.",
+      "status": "visually-reviewed; not user-approved",
+      "limits": "Raster visual review only; exact cylindrical projection and physical master kerning not numerically verified. Cropped areas cannot be assessed. Not user-approved.",
+      "qa": {
+        "id": "01-yellow-sky",
+        "composition": "Спокійний загальний кадр, жовтий рукав, багато неба.",
+        "geometry": "Візуально пряма вісь корпусу/горлечка; прихована за руками частина контуру не оцінена. Математична точність не підтверджувалась.",
+        "cap": "Видимі корок, прокладка й горлечко співвісні; металеві петлі мають неперервні контури. Заднє кріплення приховане.",
+        "hands": "Видимі пальці та місця контакту переглянуто; зайвих чи злитих пальців не виявлено. Приховані частини рук не оцінено.",
+        "text": {
+          "top_line": "Верхній рядок злегка підіймається до центру; 700 ML стиснений праворуч.",
+          "volume": "Верхній рядок злегка підіймається до центру; 700 ML стиснений праворуч.",
+          "logo": "Компактне повне слово з білими боковими полями; тонкий рельєф і тінь під o/m/a. Бічні літери слабко скорочені.",
+          "bottom_left": "Лівий напис іде догори до центру; центральний майже горизонтальний; правий опускається до краю.",
+          "bottom_center": "Лівий напис іде догори до центру; центральний майже горизонтальний; правий опускається до краю.",
+          "bottom_right": "Лівий напис іде догори до центру; центральний майже горизонтальний; правий опускається до краю."
+        },
+        "wrap": "Папір доходить до бокових контурів, переднього вертикального шва не видно; задня поверхня прихована.",
+        "limits": "Растровий візуальний огляд, не числове підтвердження фізичної проєкції або точного кернінгу майстер-макета. Не затверджено користувачем.",
+        "label_revision": "Нова компактна композиція за попереднім світлим рендером 01-ice-hero; поточна копія Slightly sparkling / Ready to drink. Фізичну висоту та інтервали не виміряно."
+      }
+    },
+    {
+      "id": "02-coral-diagonal",
+      "title": "Кораловий рукав · діагональ",
+      "original_size": [
+        1122,
+        1402
+      ],
+      "export_size": [
+        1080,
+        1350
+      ],
+      "original": "originals/02-coral-diagonal.png",
+      "export": "1080x1350/02-coral-diagonal.png",
+      "actual_composition": "Діагональна пляшка, темна шкіра, кораловий рукав.",
+      "visual_observation": "Dynamic full bottle rotated as one rigid object 25 degrees clockwise (neck upper right), held by one adult dark-brown hand from lower right in coral cotton sleeve. Wrist supports lower clear glass/base; label clear. Fill 76% height, asymmetric left negative sky, crisp sunshine and wispy clouds. Bottle fully visible.",
+      "status": "visually-reviewed; not user-approved",
+      "limits": "Raster visual review only; exact cylindrical projection and physical master kerning not numerically verified. Cropped areas cannot be assessed. Not user-approved.",
+      "qa": {
+        "id": "02-coral-diagonal",
+        "composition": "Діагональна пляшка, темна шкіра, кораловий рукав.",
+        "geometry": "Візуально пряма вісь корпусу/горлечка; прихована за руками частина контуру не оцінена. Математична точність не підтверджувалась.",
+        "cap": "Видимі корок, прокладка й горлечко співвісні; металеві петлі мають неперервні контури. Заднє кріплення приховане.",
+        "hands": "Видимі пальці та місця контакту переглянуто; зайвих чи злитих пальців не виявлено. Приховані частини рук не оцінено.",
+        "text": {
+          "top_line": "Нахил верхнього рядка й 700 ML відповідає нахилу верхньої дуги етикетки.",
+          "volume": "Нахил верхнього рядка й 700 ML відповідає нахилу верхньої дуги етикетки.",
+          "logo": "Лого зменшене, повністю між пальцями; базова лінія та вертикалі повертаються з циліндром, помірний рельєф.",
+          "bottom_left": "Три написи нахилені разом із циліндром; правий має сильніше скорочення.",
+          "bottom_center": "Три написи нахилені разом із циліндром; правий має сильніше скорочення.",
+          "bottom_right": "Три написи нахилені разом із циліндром; правий має сильніше скорочення."
+        },
+        "wrap": "Папір доходить до бокових контурів, переднього вертикального шва не видно; задня поверхня прихована.",
+        "limits": "Растровий візуальний огляд, не числове підтвердження фізичної проєкції або точного кернінгу майстер-макета. Не затверджено користувачем.",
+        "label_revision": "Нова компактна композиція за попереднім світлим рендером 01-ice-hero; поточна копія Slightly sparkling / Ready to drink. Фізичну висоту та інтервали не виміряно."
+      }
+    },
+    {
+      "id": "03-white-linen-portrait",
+      "title": "Портрет · білий льон",
+      "original_size": [
+        1122,
+        1402
+      ],
+      "export_size": [
+        1080,
+        1350
+      ],
+      "original": "originals/03-white-linen-portrait.png",
+      "export": "1080x1350/03-white-linen-portrait.png",
+      "actual_composition": "Людина в білому льоні з пляшкою в передньому плані.",
+      "visual_observation": "Editorial waist-up partial portrait of adult woman about30 in white linen shirt outdoors, joyful natural expression at left in softer focus. She extends one hand with bottle toward camera on right at chest-to-face height; product and complete label tack sharp, full bottle visible 65% frame height. Blue summer sky and clouds behind, human lifestyle rather than packshot. Natural perspective 65mm, no giant distorted fingers.",
+      "status": "visually-reviewed; not user-approved",
+      "limits": "Raster visual review only; exact cylindrical projection and physical master kerning not numerically verified. Cropped areas cannot be assessed. Not user-approved.",
+      "qa": {
+        "id": "03-white-linen-portrait",
+        "composition": "Людина в білому льоні з пляшкою в передньому плані.",
+        "geometry": "Візуально пряма вісь корпусу/горлечка; прихована за руками частина контуру не оцінена. Математична точність не підтверджувалась.",
+        "cap": "Видимі корок, прокладка й горлечко співвісні; металеві петлі мають неперервні контури. Заднє кріплення приховане.",
+        "hands": "Видимі пальці та місця контакту переглянуто; зайвих чи злитих пальців не виявлено. Приховані частини рук не оцінено.",
+        "text": {
+          "top_line": "Рядок вигинається до центру, об’єм опускається на правій стороні.",
+          "volume": "Рядок вигинається до центру, об’єм опускається на правій стороні.",
+          "logo": "Повна назва віддалена від пальців; біля u видно скорочення поверхні; тонкі тіні рельєфу узгоджені.",
+          "bottom_left": "Центральний напис слабко нахилений, крайні йдуть уздовж нижньої дуги.",
+          "bottom_center": "Центральний напис слабко нахилений, крайні йдуть уздовж нижньої дуги.",
+          "bottom_right": "Центральний напис слабко нахилений, крайні йдуть уздовж нижньої дуги."
+        },
+        "wrap": "Папір доходить до бокових контурів, переднього вертикального шва не видно; задня поверхня прихована.",
+        "limits": "Растровий візуальний огляд, не числове підтвердження фізичної проєкції або точного кернінгу майстер-макета. Не затверджено користувачем.",
+        "label_revision": "Нова компактна композиція за попереднім світлим рендером 01-ice-hero; поточна копія Slightly sparkling / Ready to drink. Фізичну висоту та інтервали не виміряно."
+      }
+    },
+    {
+      "id": "04-label-hand-close",
+      "title": "Крупний план · етикетка в руці",
+      "original_size": [
+        1122,
+        1402
+      ],
+      "export_size": [
+        1080,
+        1350
+      ],
+      "original": "originals/04-label-hand-close.png",
+      "export": "1080x1350/04-label-hand-close.png",
+      "actual_composition": "Крупний план етикетки, блакитний рукав; корок поза кадром.",
+      "visual_observation": "Tight tactile close-up: white label and entire red pomalu word dominate center at 65% image width, bottle held by adult light freckled hand with pale blue cuff entering left gripping behind its side. Camera near label height, bottle axis tilted 12 degrees counterclockwise as a single rigid object. All label rows visible, glass shoulders and base visible, ceramic stopper intentionally above frame. Rich sky and blurred cloud background, grazing sunlight reveals logo-only emboss and fine paper.",
+      "status": "visually-reviewed; not user-approved",
+      "limits": "Raster visual review only; exact cylindrical projection and physical master kerning not numerically verified. Cropped areas cannot be assessed. Not user-approved.",
+      "qa": {
+        "id": "04-label-hand-close",
+        "composition": "Крупний план етикетки, блакитний рукав; корок поза кадром.",
+        "geometry": "Візуально пряма вісь корпусу/горлечка; прихована за руками частина контуру не оцінена. Математична точність не підтверджувалась.",
+        "cap": "Не оцінено: корок поза кадром; видно лише нижні фрагменти кріплення.",
+        "hands": "Видимі пальці та місця контакту переглянуто; зайвих чи злитих пальців не виявлено. Приховані частини рук не оцінено.",
+        "text": {
+          "top_line": "Верхня копія та об’єм мають різний закономірний нахил на лівій/правій поверхні.",
+          "volume": "Верхня копія та об’єм мають різний закономірний нахил на лівій/правій поверхні.",
+          "logo": "Компактний логотип у крупному кадрі: всі літери видимі; тонкі верхні світлі грані та нижні тіні; u повертається до правого краю.",
+          "bottom_left": "Лівий напис підіймається, центр і правий опускаються відповідно до перспективи обгортки.",
+          "bottom_center": "Лівий напис підіймається, центр і правий опускаються відповідно до перспективи обгортки.",
+          "bottom_right": "Лівий напис підіймається, центр і правий опускаються відповідно до перспективи обгортки."
+        },
+        "wrap": "Папір доходить до бокових контурів, переднього вертикального шва не видно; задня поверхня прихована.",
+        "limits": "Растровий візуальний огляд, не числове підтвердження фізичної проєкції або точного кернінгу майстер-макета. Не затверджено користувачем.",
+        "label_revision": "Нова компактна композиція за попереднім світлим рендером 01-ice-hero; поточна копія Slightly sparkling / Ready to drink. Фізичну висоту та інтервали не виміряно."
+      }
+    },
+    {
+      "id": "05-raised-arm-wide",
+      "title": "Загальний план · піднята рука",
+      "original_size": [
+        1092,
+        1440
+      ],
+      "export_size": [
+        1080,
+        1350
+      ],
+      "original": "originals/05-raised-arm-wide.png",
+      "export": "1080x1350/05-raised-arm-wide.png",
+      "actual_composition": "Загальний план з обличчям унизу і витягнутою рукою.",
+      "visual_observation": "Airy wide low-angle scene: adult olive-skinned man in washed blue short-sleeve shirt partly visible at lower left from shoulder/back, raising a full bottle high with one extended bare arm toward upper right. Bottle 52% image height with label facing camera completely readable, lots of blue sky and billowing white clouds. Strong diagonal arm leading line, bottle itself upright, all bottle visible; premium natural daylight.",
+      "status": "visually-reviewed; not user-approved",
+      "limits": "Raster visual review only; exact cylindrical projection and physical master kerning not numerically verified. Cropped areas cannot be assessed. Not user-approved.",
+      "qa": {
+        "id": "05-raised-arm-wide",
+        "composition": "Загальний план з обличчям унизу і витягнутою рукою.",
+        "geometry": "Візуально пряма вісь корпусу/горлечка; прихована за руками частина контуру не оцінена. Математична точність не підтверджувалась.",
+        "cap": "Видимі корок, прокладка й горлечко співвісні; металеві петлі мають неперервні контури. Заднє кріплення приховане.",
+        "hands": "Видимі пальці та місця контакту переглянуто; зайвих чи злитих пальців не виявлено. Приховані частини рук не оцінено.",
+        "text": {
+          "top_line": "Верхній рядок та об’єм читаються в оригіналі; дрібний масштаб обмежує точність оцінки інтервалів.",
+          "volume": "Верхній рядок та об’єм читаються в оригіналі; дрібний масштаб обмежує точність оцінки інтервалів.",
+          "logo": "Компактне повне слово, крайові літери не обрізані; рельєф посилено після першого проходу, на масштабі кадру дрібний.",
+          "bottom_left": "Усі три тексти читаються; лівий/правий скорочуються до боків. Точний кернінг дрібного тексту не оцінено.",
+          "bottom_center": "Усі три тексти читаються; лівий/правий скорочуються до боків. Точний кернінг дрібного тексту не оцінено.",
+          "bottom_right": "Усі три тексти читаються; лівий/правий скорочуються до боків. Точний кернінг дрібного тексту не оцінено."
+        },
+        "wrap": "Папір доходить до бокових контурів, переднього вертикального шва не видно; задня поверхня прихована.",
+        "limits": "Растровий візуальний огляд, не числове підтвердження фізичної проєкції або точного кернінгу майстер-макета. Не затверджено користувачем.",
+        "label_revision": "Нова компактна композиція за попереднім світлим рендером 01-ice-hero; поточна копія Slightly sparkling / Ready to drink. Фізичну висоту та інтервали не виміряно."
+      }
+    },
+    {
+      "id": "06-palm-support",
+      "title": "Низький ракурс · опора на долоню",
+      "original_size": [
+        1092,
+        1441
+      ],
+      "export_size": [
+        1080,
+        1350
+      ],
+      "original": "originals/06-palm-support.png",
+      "export": "1080x1350/06-palm-support.png",
+      "actual_composition": "Ближній низький ракурс, зелений рукав, опора нижньої частини на долоню.",
+      "visual_observation": "Low three-quarter close full bottle standing firmly supported on open adult brown palm from lower left, fingers gently curved around lower clear glass below label, muted sage linen cuff. Bottle held nearly upright on right, 78% frame height. Camera below base sees subtle underside ellipse with believable perspective, NO fisheye. Sky ultramarine and fluffy cloud upper left, luminous orange sun through clear glass.",
+      "status": "visually-reviewed; not user-approved",
+      "limits": "Raster visual review only; exact cylindrical projection and physical master kerning not numerically verified. Cropped areas cannot be assessed. Not user-approved.",
+      "qa": {
+        "id": "06-palm-support",
+        "composition": "Ближній низький ракурс, зелений рукав, опора нижньої частини на долоню.",
+        "geometry": "Візуально пряма вісь корпусу/горлечка; прихована за руками частина контуру не оцінена. Математична точність не підтверджувалась.",
+        "cap": "Видимі корок, прокладка й горлечко співвісні; металеві петлі мають неперервні контури. Заднє кріплення приховане.",
+        "hands": "Видимі пальці та місця контакту переглянуто; зайвих чи злитих пальців не виявлено. Приховані частини рук не оцінено.",
+        "text": {
+          "top_line": "Верхня копія вигнута вгору, об’єм повернутий на правій поверхні.",
+          "volume": "Верхня копія вигнута вгору, об’єм повернутий на правій поверхні.",
+          "logo": "Білі поля ліворуч і праворуч; компактне слово з тонким рельєфом, права частина стиснена перспективою.",
+          "bottom_left": "Лівий підіймається до центру, правий опускається; центральна копія майже горизонтальна.",
+          "bottom_center": "Лівий підіймається до центру, правий опускається; центральна копія майже горизонтальна.",
+          "bottom_right": "Лівий підіймається до центру, правий опускається; центральна копія майже горизонтальна."
+        },
+        "wrap": "Папір доходить до бокових контурів, переднього вертикального шва не видно; задня поверхня прихована.",
+        "limits": "Растровий візуальний огляд, не числове підтвердження фізичної проєкції або точного кернінгу майстер-макета. Не затверджено користувачем.",
+        "label_revision": "Нова компактна композиція за попереднім світлим рендером 01-ice-hero; поточна копія Slightly sparkling / Ready to drink. Фізичну висоту та інтервали не виміряно."
+      }
+    },
+    {
+      "id": "07-sunset-person",
+      "title": "Тепле сонце · портрет",
+      "original_size": [
+        1092,
+        1440
+      ],
+      "export_size": [
+        1080,
+        1350
+      ],
+      "original": "originals/07-sunset-person.png",
+      "export": "1080x1350/07-sunset-person.png",
+      "actual_composition": "Теплий портрет із пляшкою ліворуч, персикова сорочка.",
+      "visual_observation": "Adult man about35 in soft peach casual shirt smiling subtly, shoulders/head softly visible on right behind product. Foreground full bottle held in his left hand on left, slightly tilted 10 degrees clockwise, 68% image height, full label visible, fingers around back below label. Late afternoon still BRIGHT BLUE sky with sunlit cream clouds, warm rim light on fingers, close editorial lifestyle photograph 85mm.",
+      "status": "visually-reviewed; not user-approved",
+      "limits": "Raster visual review only; exact cylindrical projection and physical master kerning not numerically verified. Cropped areas cannot be assessed. Not user-approved.",
+      "qa": {
+        "id": "07-sunset-person",
+        "composition": "Теплий портрет із пляшкою ліворуч, персикова сорочка.",
+        "geometry": "Візуально пряма вісь корпусу/горлечка; прихована за руками частина контуру не оцінена. Математична точність не підтверджувалась.",
+        "cap": "Видимі корок, прокладка й горлечко співвісні; металеві петлі мають неперервні контури. Заднє кріплення приховане.",
+        "hands": "Видимі пальці та місця контакту переглянуто; зайвих чи злитих пальців не виявлено. Приховані частини рук не оцінено.",
+        "text": {
+          "top_line": "Рядок ліворуч ближчий до горизонталі, 700 ML нахилений на правому краї.",
+          "volume": "Рядок ліворуч ближчий до горизонталі, 700 ML нахилений на правому краї.",
+          "logo": "Лого відсунуте від пальців, повністю видиме; m/a/u мають послідовні грані рельєфу та праве скорочення.",
+          "bottom_left": "Тексти поступово нахиляються до правого краю разом із нижньою дугою.",
+          "bottom_center": "Тексти поступово нахиляються до правого краю разом із нижньою дугою.",
+          "bottom_right": "Тексти поступово нахиляються до правого краю разом із нижньою дугою."
+        },
+        "wrap": "Папір доходить до бокових контурів, переднього вертикального шва не видно; задня поверхня прихована.",
+        "limits": "Растровий візуальний огляд, не числове підтвердження фізичної проєкції або точного кернінгу майстер-макета. Не затверджено користувачем.",
+        "label_revision": "Нова компактна композиція за попереднім світлим рендером 01-ice-hero; поточна копія Slightly sparkling / Ready to drink. Фізичну висоту та інтервали не виміряно."
+      }
+    },
+    {
+      "id": "08-two-hand-offer",
+      "title": "Дві руки · жест подачі",
+      "original_size": [
+        1122,
+        1402
+      ],
+      "export_size": [
+        1080,
+        1350
+      ],
+      "original": "originals/08-two-hand-offer.png",
+      "export": "1080x1350/08-two-hand-offer.png",
+      "actual_composition": "Дві руки підтримують основу й плечі, жовті рукави.",
+      "visual_observation": "A single full bottle offered toward camera by two hands of ONE adult person, one palm supporting base and second hand stabilizing rear shoulder below neck; no fingers across label. Only arms visible, warm light skin and lemon yellow short sleeves at lower corners. Bottle held rigid at 18 degrees counterclockwise, central large 80% image height, complete stopper/base and all label text in frame. Bright blue sky, clouds at lower edges, sparkling sunlight, intimate tactile campaign image with natural asymmetry.",
+      "status": "visually-reviewed; not user-approved",
+      "limits": "Raster visual review only; exact cylindrical projection and physical master kerning not numerically verified. Cropped areas cannot be assessed. Not user-approved.",
+      "qa": {
+        "id": "08-two-hand-offer",
+        "composition": "Дві руки підтримують основу й плечі, жовті рукави.",
+        "geometry": "Візуально пряма вісь корпусу/горлечка; прихована за руками частина контуру не оцінена. Математична точність не підтверджувалась.",
+        "cap": "Видимі корок, прокладка й горлечко співвісні; металеві петлі мають неперервні контури. Заднє кріплення приховане.",
+        "hands": "Видимі пальці та місця контакту переглянуто; зайвих чи злитих пальців не виявлено. Приховані частини рук не оцінено.",
+        "text": {
+          "top_line": "Верхній рядок та об’єм повторюють дугу верхнього краю.",
+          "volume": "Верхній рядок та об’єм повторюють дугу верхнього краю.",
+          "logo": "Компактне повне слово, права u не доходить до силуету; рельєф і базова лінія узгоджені з обгорткою.",
+          "bottom_left": "Ліва копія стиснена на боці, центр слабко нахилений, правий рядок опускається до краю.",
+          "bottom_center": "Ліва копія стиснена на боці, центр слабко нахилений, правий рядок опускається до краю.",
+          "bottom_right": "Ліва копія стиснена на боці, центр слабко нахилений, правий рядок опускається до краю."
+        },
+        "wrap": "Папір доходить до бокових контурів, переднього вертикального шва не видно; задня поверхня прихована.",
+        "limits": "Растровий візуальний огляд, не числове підтвердження фізичної проєкції або точного кернінгу майстер-макета. Не затверджено користувачем.",
+        "label_revision": "Нова компактна композиція за попереднім світлим рендером 01-ice-hero; поточна копія Slightly sparkling / Ready to drink. Фізичну висоту та інтервали не виміряно."
+      }
+    }
+  ]
+}

@@ -2,8 +2,95 @@
 type: journal
 title: "module.build — журнал"
 created: 2026-10-03
-updated: 2026-10-17
+updated: 2026-11-05
 sources:
+  - raw/notes/2026-11-05-fluxo-posthog-disconnected.md
+  - raw/projects/penpot-ai/2026-11-05-module-build-posthog-sentry.md
+  - raw/projects/penpot-ai/2026-11-04-figma-image-storage-sources.md
+  - raw/projects/penpot-ai/2026-11-04-module-build-image-storage-research.md
+  - raw/projects/penpot-ai/2026-11-04-module-build-offsite-backup-plan.md
+  - raw/projects/penpot-ai/2026-11-03-module-build-capacity-followup.md
+  - raw/projects/penpot-ai/2026-11-03-module-build-role-pricing.md
+  - raw/projects/penpot-ai/2026-11-03-module-build-subscription-economics.md
+  - raw/projects/penpot-ai/2026-11-03-module-build-server-economics.md
+  - raw/projects/penpot-ai/2026-11-02-module-build-commercial-assessment.md
+  - raw/projects/penpot-ai/2026-11-02-module-build-production-deploy.md
+  - raw/projects/penpot-ai/2026-11-02-module-build-deploy-rehearsal.md
+  - raw/projects/penpot-ai/2026-11-02-module-build-single-server-resources.md
+  - raw/projects/penpot-ai/2026-11-02-module-build-measured-optimization.md
+  - raw/projects/penpot-ai/2026-11-02-module-build-complete-audit-fixes.md
+  - raw/projects/penpot-ai/2026-11-02-module-build-server-media-research.md
+  - raw/projects/penpot-ai/2026-11-02-module-build-lifecycle-research.md
+  - raw/projects/penpot-ai/2026-11-02-module-build-architecture-research.md
+  - raw/projects/penpot-ai/2026-11-02-module-build-performance.md
+  - raw/projects/penpot-ai/2026-11-02-module-build-audit-fixes.md
+  - raw/projects/penpot-ai/2026-11-02-module-build-bug-audit.md
+  - raw/notes/2026-10-18-module-build-chat-save-result.md
+  - raw/notes/2026-10-18-module-build-chat-save-plan.md
+  - raw/notes/2026-10-18-module-build-request-budgets-result.md
+  - raw/notes/2026-10-18-module-build-request-budgets-plan.md
+  - raw/notes/2026-10-18-module-build-image-limits-result.md
+  - raw/notes/2026-10-18-module-build-image-limits-plan.md
+  - raw/notes/2026-10-18-module-build-attachment-limits-result.md
+  - raw/notes/2026-10-18-module-build-attachment-limits-plan.md
+  - raw/notes/2026-10-18-module-build-docx-limits-result.md
+  - raw/notes/2026-10-18-module-build-docx-limits-plan.md
+  - raw/notes/2026-10-18-module-build-mammoth-security-result.md
+  - raw/notes/2026-10-18-module-build-mammoth-security-plan.md
+  - raw/notes/2026-10-18-module-build-mammoth-security-approach.md
+  - raw/notes/2026-10-18-module-build-drizzle-security-result.md
+  - raw/notes/2026-10-18-module-build-drizzle-security-plan.md
+  - raw/notes/2026-10-18-module-build-drizzle-security-approach.md
+  - raw/notes/2026-10-18-module-build-katex-result.md
+  - raw/notes/2026-10-18-module-build-katex-plan.md
+  - raw/notes/2026-10-18-module-build-security-refresh-result.md
+  - raw/notes/2026-10-18-module-build-security-refresh-plan.md
+  - raw/notes/2026-10-18-module-build-readiness-pool-result.md
+  - raw/notes/2026-10-18-module-build-readiness-pool-plan.md
+  - raw/notes/2026-10-18-module-build-http-pool-result.md
+  - raw/notes/2026-10-18-module-build-http-pool-plan.md
+  - raw/notes/2026-10-17-module-build-auth-deadline-result.md
+  - raw/notes/2026-10-17-module-build-auth-deadline-plan.md
+  - raw/notes/2026-10-17-module-build-auth-shutdown-result.md
+  - raw/notes/2026-10-17-module-build-auth-shutdown-plan.md
+  - raw/notes/2026-10-17-module-build-pool-shutdown-result.md
+  - raw/notes/2026-10-17-module-build-pool-shutdown-plan.md
+  - raw/notes/2026-10-17-module-build-multidoc-shutdown-result.md
+  - raw/notes/2026-10-17-module-build-multidoc-shutdown-plan.md
+  - raw/notes/2026-10-17-module-build-debounce-shutdown-result.md
+  - raw/notes/2026-10-17-module-build-debounce-shutdown-plan.md
+  - raw/notes/2026-10-17-module-build-ws-shutdown-result.md
+  - raw/notes/2026-10-17-module-build-ws-shutdown-plan.md
+  - raw/notes/2026-10-17-module-build-shutdown-faults-result.md
+  - raw/notes/2026-10-17-module-build-shutdown-faults-plan.md
+  - raw/notes/2026-10-17-module-build-inflight-shutdown-result.md
+  - raw/notes/2026-10-17-module-build-inflight-shutdown-plan.md
+  - raw/notes/2026-10-17-module-build-backup-preflight-result.md
+  - raw/notes/2026-10-17-module-build-backup-preflight-plan.md
+  - raw/notes/2026-10-17-module-build-owner-review-result.md
+  - raw/notes/2026-10-17-module-build-owner-review-plan.md
+  - raw/notes/2026-10-17-module-build-adoption-rehearsal-result.md
+  - raw/notes/2026-10-17-module-build-adoption-rehearsal-approval.md
+  - raw/notes/2026-10-17-module-build-adoption-preparation-result.md
+  - raw/notes/2026-10-17-module-build-adoption-preparation-plan.md
+  - raw/notes/2026-10-17-module-build-shader-media-implementation.md
+  - raw/notes/2026-10-17-module-build-shader-media-plan.md
+  - raw/notes/2026-10-17-module-build-schema-provenance-result.md
+  - raw/notes/2026-10-17-module-build-schema-provenance-plan.md
+  - raw/notes/2026-10-17-module-build-local-media-copy-result.md
+  - raw/notes/2026-10-17-module-build-local-media-copy-plan.md
+  - raw/notes/2026-10-17-module-build-media-inventory-implementation.md
+  - raw/notes/2026-10-17-module-build-media-inventory-plan.md
+  - raw/notes/2026-10-17-module-build-private-media-implementation.md
+  - raw/notes/2026-10-17-module-build-private-media-plan.md
+  - raw/notes/2026-10-17-module-build-preview-refresh-implementation.md
+  - raw/notes/2026-10-17-module-build-protected-preview-implementation.md
+  - raw/notes/2026-10-17-module-build-invite-registration-implementation.md
+  - raw/notes/2026-10-17-module-build-invite-only-figma-sharing.md
+  - raw/notes/2026-10-17-module-build-release-gates-commit.md
+  - raw/notes/2026-10-17-module-build-http-close-verification.md
+  - raw/notes/2026-10-17-module-build-recovery-runtime-gates.md
+  - raw/projects/penpot-ai/2026-10-17-module-build-next-audit.md
   - raw/projects/penpot-ai/2026-10-17-shader-layers-merge.md
   - raw/projects/penpot-ai/2026-10-17-shader-layers-drag-fixes.md
   - raw/projects/penpot-ai/2026-10-16-shader-layers-paste-code-motion.md
@@ -149,6 +236,427 @@ tags: []
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
 
+## [2026-11-05] PostHog із записами сесій і Sentry на проді
+
+[[2026-11-05-posthog-sentry-separate-from-fluxo]]: Default project PostHog тепер лише module.build (Fluxo відключено у Vercel, 500 його записів видалено); записи
+сесій з текстами, без полів вводу/canvas/консолі; Sentry EU `home-z9u` для сторінок і сервера. Прод `3cee810` (2026-11-05),
+перевірено живим записом і помилками APP-2/SERVER-2. Сорс-мапи сторінок на проді з `19d97ad`. Fluxo: `raw/notes/2026-11-05-fluxo-posthog-disconnected.md`.
+
+## [2026-11-04] Як Figma зберігає зображення
+
+[[2026-11-04-module-build-image-storage]]: офіційні джерела підтверджують S3, content hash, окремі bytes, high/low variants і4096px import cap.
+Глобальна фізична дедуплікація/кодеки/retention не встановлені; no module code/prod changes.
+
+## [2026-11-04] Оптимізація зберігання зображень
+
+[[2026-11-04-module-build-image-storage]]: live SHA-256 census400files/202contents,148,28MB repeated bytes.
+План immutable blobs зі старими assetID/правами, on-demand previews, originals для export; LOD/ETag і cleanup уже є.
+Нічого не видалено/перекодовано/розгорнуто,37% — потенціал payload, не фактичне звільнення диска.
+
+## [2026-11-04] Зовнішнє зберігання бекапів
+
+[[2026-11-03-module-build-server-economics]]: Storage Box1TB€3,20 безПДВ, existing encrypted SFTP, restore перед retention2/30.
+Облік uploads/deletions/net growth і restic — запропоновані наступні кроки; нічого не куплено/видалено/перенесено.
+
+## [2026-11-03] Ресурси документа на VPS
+
+[[2026-11-03-module-build-server-economics]]: ізольований Yjs probe —5,83/56,87MB heap на1k/10k об’єктів.
+Перший probe вичерпав власний256MB cap; повтор із2docs пройшов, production ready/no restarts.
+10 одночасних — пропозиція пілота;50–100 seats лише при припущенні10–20% overlap. Квот/деплою немає.
+
+## [2026-11-03] Нижчі ціни: $7 користувач / $20 адміністратор
+
+Богдан відхилив орієнтир рівня Figma й попросив цей приклад. [[2026-11-03-module-build-subscription-economics]] оновлено:
+1 адмін + 5 користувачів = $55 виторгу, $32,65 внеску; дві команди покривають модельні $60 fixed.
+64 команди цього складу дають $2029,60 до маркетингу/розробки/податків. Нові USD-припущення, одна оплата/команду; тариф не активовано.
+
+## [2026-11-03] Економіка підписок
+
+[[2026-11-03-module-build-subscription-economics]]: комісії, повернення, підтримка, AI, річна оплата й залучення.
+Сценарій €29 BYO дає €23,47 внеску/платника і €2297 при 100 платниках до marketing/development/taxes.
+€50 fixed і змінні витрати — явні припущення, не рахунки; тарифи не ухвалено, billing/runtime не змінено.
+
+## [2026-11-03] Економіка сервера та retention
+
+[[2026-11-03-module-build-server-economics]]: read-only live probe,2vCPU/4GB/80GB,19GBused/58GBavailable.
+30повних локальних копій: при100MB/day поріг20%резерву через24дні; CPU mean2,68%на малому навантаженні.
+CPX22≈€19,99/month ізIPv4 безПДВ — оцінка, не рахунок. Платники/сесії/активні документи розділені.
+Додано локальний інтерактивний калькулятор; prod/config/billing не змінено.
+
+
+## 2026-11-02 — комерційна оцінка
+
+[[2026-11-02-module-build-commercial-assessment]]: актуальні конкурентні сторінки/умови й поточний rewrite; пропозиція платного пілоту.
+Попит/ціна не доведені; жодних billing, продажів, повідомлень чи product code змін. Старий selling-огляд позначено історичним.
+
+
+## [2026-11-02] LOD, GPU cleanup і bounded queues для одного сервера
+
+`fc5c797`, та сама гілка.1114 tests,93 access-PG,5 persistence-PG,8 production,6 browser,3 full-stack,
+8 capacity profiles PASS. [[2026-11-02-module-build-single-server-resources]]; multi-server поза scope.
+Деплой запитаний окремо, на момент capture SSH-доступ не отримано; live змін немає.
+
+## [2026-11-02] Виміряні оптимізації та capacity probes
+
+`a17d75b`, та сама гілка: decode 6→1, visible priority, scoped versions, 1000→1 pending saves і queue counters.
+1102 tests, 92 access-PG, 5 persistence-PG, 8 production, 5 browser, 3 full-stack та 8 capacity profiles PASS.
+[[2026-11-02-module-build-measured-optimization]]; без push/deploy. LOD/eviction/quotas/multi-server ще не реалізовано.
+
+## [2026-11-02] Виправлення всіх підтверджених знахідок
+
+`5a10a12`, та сама гілка: file provenance + migration/adoption, lifecycle, scheduler, preview/export/index.
+1091 tests, 92 access-PG, 12 migrations, 5 persistence, 2 backup, 8 production, 4 browser, 3 full-stack PASS.
+[[2026-11-02-module-build-complete-audit-fixes]]; без push/deploy/live grants. Старі картинки потребують reviewed adoption.
+
+## [2026-11-02] Серверні медіа та доступ
+
+`26c63f0`, та сама гілка; 4 targeted owned-PG probes та 1075 основних тестів PASS.
+Відтворено same-team private asset через чужий scope, board-only 404, public-view race і зайві font reads.
+[[2026-11-02-module-build-server-media-research]]; лише документація, без push/deploy.
+
+## [2026-11-02] Lifecycle-дослідження
+
+`e94f46e`, та сама `fix/audit-access-and-data`: чотири відкриті lifecycle findings, runtime незмінний.
+Built UI 2/2 workspace race; isolated queue/font probes; 1075 tests і static checks PASS.
+[[2026-11-02-module-build-lifecycle-research]]; без push/deploy.
+
+## [2026-11-02] Подальше дослідження архітектури
+
+`952ce67`, та сама гілка: план п'яти змін, уточнено реальний контракт preview-кешу; runtime лишився `eacfe7a`.
+Дві проби підтвердили 18 fetch/12 images, зайве encode, deep export RangeError та різні дерева preview/editor.
+1075 unit і статичні перевірки PASS; [[2026-11-02-module-build-architecture-research]], без push/deploy.
+
+## [2026-11-02] Архітектура та продуктивність
+
+`eacfe7a`, та сама `fix/audit-access-and-data`: індекс дерева/експорту, lazy routes, захист раннього New file.
+1075 unit, 4 browser, 6 built smoke, 2 targeted full-stack PASS; синтетичні 10k/8-client checks PASS.
+Preview serialization, photo/GPU, deep consumers та media provenance лишаються; без push/deploy.
+[[2026-11-02-module-build-performance]].
+
+## [2026-11-02] Локальні виправлення аудиту
+
+`b7265dc`, `fix/audit-access-and-data`: доступ, Undo/дерево/Variables; прямий media bypass закрито, file-level provenance ще немає.
+1072 unit, 86 access-PG, 5 persistence-PG, 2 full-stack, 6 built smoke PASS; browser timeout пройшов окремо.
+Окрема робоча копія, без push/deploy; [[2026-11-02-module-build-bug-audit]].
+
+## [2026-11-02] Аудит доступу та втрати даних
+
+`7459fdf`: сім відтворених знахідок; 4 HTTP/owned-PG probes, two-client Yjs і cycle-code.
+1061 unit + 4 browser, typecheck/architecture PASS; lint має 4 помилки у сторонніх untracked probes.
+Код не змінено, production не тестовано. [[2026-11-02-module-build-bug-audit]].
+
+## [2026-10-18] Видиме збереження чату та повторна спроба
+
+`42919ac`: MB-CHAT-SAVE-001 — серійні snapshots, видимі failure/413, Retry без AI replay,
+JSON copy і підтвердження відкидання. 878 тестів + 5 owned-PG + clean build/5 production/
+3 browser/2 visual PASS. Початкову fixture-помилку збережено в доказах; assertions не послаблювали.
+Не offline chat journal/CAS; далі create/load/delete errors. Без live/grants/push/deploy.
+Джерела: `raw/notes/2026-10-18-module-build-chat-save-plan.md`,
+`raw/notes/2026-10-18-module-build-chat-save-result.md`; [[module-build-executable-architecture]].
+
+## [2026-10-18] Ліміти серверних JSON і текстових запитів
+
+`55a4f22`: MB-REQUEST-BUDGETS-001, streamed JSON/chat/SVG/auth/AI caps;413 не маскується fallback.
+874 тести + 61 owned-PG + 17 full-stack + 5 production PASS; build/type/lint/arch і security gates PASS.
+Після oversized запиту дані незмінні, retry/signup працюють; AI звільняє слот після read/parse failure.
+Далі видимі chat autosave errors/retry; heap/concurrency/slow-body окремо. Без live/grants/push/deploy.
+Джерела: `raw/notes/2026-10-18-module-build-request-budgets-plan.md`,
+`raw/notes/2026-10-18-module-build-request-budgets-result.md`; [[module-build-executable-architecture]].
+
+## [2026-10-18] Обмежені картинки та скасування імпорту
+
+`1adf25e`: MB-IMAGES-001, image preflight/worker/output budgets, серійні captures і Cancel для image/PDF/Word.
+865 тестів, clean build/5 production/3 browser/2 visual PASS; audit 0 known findings.
+Анімації відхиляються явно; це не heap quota, тест Cancel не симулює завислий native decoder.
+Далі серверні JSON/text body budgets; owner review відкладений, без live/grants/push/deploy.
+Джерела: `raw/notes/2026-10-18-module-build-image-limits-plan.md`,
+`raw/notes/2026-10-18-module-build-image-limits-result.md`; [[module-build-executable-architecture]].
+
+## [2026-10-18] Ліміти інших документів і пакетів вкладень
+
+`69873c6`: MB-ATTACHMENTS-001, PDF input/pages/native worker/deadline, text/HTML bounds, batch admission.
+841 основний тест, clean build/4 production/3 browser/2 visual PASS; audit 0 known findings.
+Перевірено actual composer overlap/new-chat/retry; не heap quota й не фізичне скасування всіх decoder jobs.
+Далі decoded-image limits/cancellation. Без live/grants/push/deploy, owner review відкладений.
+Джерела: `raw/notes/2026-10-18-module-build-attachment-limits-plan.md`,
+`raw/notes/2026-10-18-module-build-attachment-limits-result.md`; [[module-build-executable-architecture]].
+
+## [2026-10-18] Обмежений Word-імпорт у worker
+
+`40b1242`: MB-DOCX-001, ліміти вхідного ZIP/фактичного розпакування, один worker і deadline 15 с.
+821 основний тест, clean build/3 production/3 browser/2 visual PASS; audit 0 known findings.
+Не hard heap quota і не захист усіх форматів; далі PDF/text/HTML та batch limits. Без live/grants/push/deploy.
+Джерела: `raw/notes/2026-10-18-module-build-docx-limits-plan.md`,
+`raw/notes/2026-10-18-module-build-docx-limits-result.md`; [[module-build-executable-architecture]].
+
+## [2026-10-18] Mammoth dependency mitigation
+
+`552c434`: scoped argparse 2.0.1, sprintf-js видалено; Mammoth і app extractor незмінні.
+806 основних, clean build/2 production/3 browser/2 visual і 3 Linux CLI tests PASS; audit 0 known findings.
+Gitleaks 230 commits/worktree без збігів; owner decisions незмінні, без live/grants/push/deploy.
+Далі attachment resource limits, не твердження про повну безпеку Word-файлів.
+Джерела: `raw/notes/2026-10-18-module-build-mammoth-security-plan.md`,
+`raw/notes/2026-10-18-module-build-mammoth-security-approach.md`,
+`raw/notes/2026-10-18-module-build-mammoth-security-result.md`; [[module-build-executable-architecture]].
+
+## [2026-10-18] Drizzle/esbuild mitigation
+
+`126d392`: scoped esbuild 0.25.12, SECURITY-AC6/7; Kit/ORM/міграції незмінні, deprecated loader лишився.
+803 основні + фінальні 10 focused, 11 owned PostgreSQL checks, clean build/UI і 7 Linux tooling/schema tests PASS.
+Audit лишає одну advisory (3 moderate entries); Gitleaks 229 local commits без збігів. Перші failures збережено.
+Далі sprintf/Mammoth review; без live/grants/push/deploy, owners відкладені.
+Джерела: `raw/notes/2026-10-18-module-build-drizzle-security-plan.md`,
+`raw/notes/2026-10-18-module-build-drizzle-security-approach.md`,
+`raw/notes/2026-10-18-module-build-drizzle-security-result.md`; [[module-build-executable-architecture]].
+
+## [2026-10-18] KaTeX mitigation і regression gates
+
+`08b534f`: scoped KaTeX 0.18.2 override, нові SECURITY-AC4/5; старий inherited-trust дефект відтворено тестом.
+799 основних + фінальні 6 focused тестів PASS; два clean UI runs (build/production/browser/visual) PASS.
+Audit: 7 moderate package entries / дві advisories; high/critical/low 0. Gitleaks 228 local commits без збігів.
+Перші test/typecheck failures і npm resolution limitation збережено в джерелі; lock diff лише KaTeX.
+Далі Drizzle/tooling review; без live/grants/push/deploy, owners відкладено.
+Джерела: `raw/notes/2026-10-18-module-build-katex-plan.md`, `raw/notes/2026-10-18-module-build-katex-result.md`;
+[[module-build-executable-architecture]].
+
+## [2026-10-18] Security gates refresh
+
+`d6e528c`: Gitleaks 227 local commits/Git-visible worktree без знайдених збігів секретів;
+audit 0 high/critical, 7 moderate + 4 low package entries / три advisories. Installed paths перевірено.
+1 security + 5 focused тестів, arch/docs PASS; runtime/packages незмінні, повні suite не перезапускалися.
+Далі KaTeX compatibility/trust-regression pilot. Без live/grants/push/deploy; owners відкладено.
+Джерела: `raw/notes/2026-10-18-module-build-security-refresh-plan.md`,
+`raw/notes/2026-10-18-module-build-security-refresh-result.md`; [[module-build-executable-architecture]].
+
+## [2026-10-18] Readiness pool recovery gate
+
+`5b2fb57`: два full-pool cycles, `/ready` 503 + `/health` 200, unlock → readiness 200 без restart.
+Preference rows незмінні; exact logical probe counts/cancel-rejection recovery — окремий unit test.
+798 основних + 17 full-stack тестів, build/type/lint/arch/docs PASS; runtime незмінний, test DB прибрано.
+Далі secret/dependency gates. Без live data/grants/push/deploy; owners відкладено.
+Джерела: `raw/notes/2026-10-18-module-build-readiness-pool-plan.md`,
+`raw/notes/2026-10-18-module-build-readiness-pool-result.md`; [[module-build-executable-architecture]].
+
+## [2026-10-18] HTTP pool shutdown gate
+
+`6fdf434`: 10 blocked HTTP reads + admitted PATCH; release → commit/exit 0,
+deadline → HTTP-phase exit 1 без final success, попередні prefs незмінні. Обидва fresh reload PASS.
+797 основних + 16 full-stack тестів, build/type/lint/arch/docs PASS; runtime незмінний, test DB прибрано.
+Далі readiness/liveness при зайнятому pool. Без real data/grants/push/deploy; owners відкладено.
+Джерела: `raw/notes/2026-10-18-module-build-http-pool-plan.md`,
+`raw/notes/2026-10-18-module-build-http-pool-result.md`; [[module-build-executable-architecture]].
+
+## [2026-10-17] Authorization deadline gate
+
+`caf1004`: session SELECT лишається заблокованим після native close аж до database-phase timeout/exit 1.
+Немає хибного acceptance/saved; попередні bytes/timestamps пережили fresh-process/browser reload.
+797 основних + 14 full-stack тестів, build/type/lint/arch/docs PASS. Runtime незмінний, test DB прибрано.
+Далі — authenticated HTTP work за зайнятим DB pool. Без real data/grants/push/deploy, owners відкладено.
+Джерела: `raw/notes/2026-10-17-module-build-auth-deadline-plan.md`,
+`raw/notes/2026-10-17-module-build-auth-deadline-result.md`; [[module-build-executable-architecture]].
+
+## [2026-10-17] Authorization-pending shutdown gate
+
+`4bdc515`: browser edit/blocked session SELECT → native close → DB release без acceptance/save;
+попередній стан пережив restart. Окремий native test відхиляє late allow/denial після close.
+797 основних + 13 full-stack тестів, build/type/lint/arch/docs PASS. Runtime незмінний, test DB прибрано.
+Далі — authorization SQL утримувати до deadline. Без real data/grants/push/deploy, owners відкладено.
+Джерела: `raw/notes/2026-10-17-module-build-auth-shutdown-plan.md`,
+`raw/notes/2026-10-17-module-build-auth-shutdown-result.md`; [[module-build-executable-architecture]].
+
+## [2026-10-17] Pool-saturated shutdown gate
+
+`d940800`: queued native save за 10 зайнятими production pool connections, release/deadline,
+fresh-child reload PASS. 795 основних + 5 PostgreSQL тестів, type/lint/arch/docs PASS.
+Початкову test-typecheck помилку виправлено; runtime незмінний, test containers/volumes прибрано.
+Direct-input/minimal-schema, не auth/HTTP/browser чи capacity proof. Далі authorization-pending WS.
+Джерела: `raw/notes/2026-10-17-module-build-pool-shutdown-plan.md`,
+`raw/notes/2026-10-17-module-build-pool-shutdown-result.md`; [[module-build-executable-architecture]].
+
+## [2026-10-17] Multi-document shutdown gate
+
+`40b5b8a`: три browser edits, два commits під час блокування третього; release/timeout і fresh reload PASS.
+794 основні + 12 full-stack тести, build/type/lint/arch/docs PASS; runtime незмінний, без failed attempts.
+Owned container/volume прибрано; real data/grants незмінні, без push/deploy. Далі pool saturation/queued writes.
+Три файли з вільними connections — не atomic save чи capacity evidence; owners лишаються відкладеними.
+Джерела: `raw/notes/2026-10-17-module-build-multidoc-shutdown-plan.md`,
+`raw/notes/2026-10-17-module-build-multidoc-shutdown-result.md`; [[module-build-executable-architecture]].
+
+## [2026-10-17] Pre-store debounce shutdown gate
+
+`502701f`: accepted WS edit/no INSERT witness перед SIGTERM, commit/restart; окремий native test
+доводить forced flush без просування debounce clock. 794 основні + 10 full-stack тести,
+build/type/lint/arch/docs PASS; runtime незмінний. Initial focused 10 PASS/1 timeout збережено:
+після виправлення fake-clock zero-delay unload — 11/11 PASS, без довших deadlines/retries.
+Owned container/volume прибрано; real data/grants незмінні, без push/deploy. Далі multi-document drain.
+Джерела: `raw/notes/2026-10-17-module-build-debounce-shutdown-plan.md`,
+`raw/notes/2026-10-17-module-build-debounce-shutdown-result.md`; [[module-build-executable-architecture]].
+
+## [2026-10-17] Pending WebSocket shutdown gate
+
+`c3c5a8c`: real key-edit → SQL barrier → SIGTERM; commit дає exit 0 і fresh-browser read,
+deadline дає exit 1 без receipt і зберігає попередні bytes/timestamps. Runtime незмінний.
+793 основні + 9 full-stack тести, build/type/lint/arch/docs PASS. Початкові 2 failures збережено:
+subscription CLOSE відрізняється від physical socket close; observer/контракт уточнено без retries.
+Owned containers/volumes прибрано; real data/grants незмінні, без push/deploy. Далі pre-store debounce.
+Джерела: `raw/notes/2026-10-17-module-build-ws-shutdown-plan.md`,
+`raw/notes/2026-10-17-module-build-ws-shutdown-result.md`; [[module-build-executable-architecture]].
+
+## [2026-10-17] Shutdown storage-fault gate
+
+`1b168a2`: SQL rejection і blocked save у actual main.ts/PG/browser завершилися кодом 1 без saved;
+last-committed bytes/timestamps і recovery versions збереглися після restart. Runtime не змінено.
+793 основні + 7 full-stack тести, type/lint/arch/docs PASS. Initial run 6 PASS/1 FAIL: ECONNRESET у
+success-control probe; failure evidence збережено, probe виправлено без retries/довшого deadline.
+Контейнери/volumes прибрано; без real data/grants/push/deploy. Далі WS pending edits, owners відкладено.
+Джерела: `raw/notes/2026-10-17-module-build-shutdown-faults-{plan,result}.md`; [[module-build-executable-architecture]].
+
+## [2026-10-17] In-flight HTTP shutdown gate
+
+`5bbc61b` + `eb36b2c`: actual main.ts під SIGTERM дочекався заблокованого PG commit admitted restore,
+повернув saved, exit 0; новий процес/браузер прочитав результат. Runtime незмінний.
+793 тести, 5 full-stack cases двічі, фінальні type/lint/arch/docs PASS. Початковий typecheck failure
+у fixture port і передчасний запис про його успіх виправлено та збережено в доказах.
+Джерела: `raw/notes/2026-10-17-module-build-inflight-shutdown-plan.md`,
+`raw/notes/2026-10-17-module-build-inflight-shutdown-result.md`.
+Owned containers/volumes прибрано; no original data/grants/push/deploy. Далі failed/timed-out storage drain.
+
+## [2026-10-17] Backup restore preflight
+
+`c96115f` локально: hard links і неповний bundle з matching manifest відхиляються; 6 negative variants
+у PG drill не створили target DB/files, повна копія відновилась. 21 focused / 793 основні тести,
+1 PG drill, lint/type/arch/docs PASS; початкові 16 failures збережено в джерелі.
+План/докази: `raw/notes/2026-10-17-module-build-backup-preflight-plan.md`,
+`raw/notes/2026-10-17-module-build-backup-preflight-result.md`.
+Owner review відкладено за командою перейти далі; без original DB, grants, push/deploy.
+Temporary synthetic PG/volume прибрано; це не production CLI/off-host backup.
+
+## [2026-10-17] Приватний owner-review packet
+
+На `f42848b`, без runtime changes: 42 numbered previews + candidate file/team labels у приватних HTML/JSON.
+6 файлів / 2 команди, 0 approvals/grants. 16 local archives: 14 readable, 1 109 image entries,
+11 candidate byte matches; це content evidence, не право команди. 2 unsupported залишено явним обмеженням.
+SELECT-only metadata зі свіжої restored copy, unchanged table/capture checks; temporary DB прибрано.
+Chromium QA: 42 cards/images, no external requests/errors. План/докази:
+`raw/notes/2026-10-17-module-build-owner-review-plan.md`, `raw/notes/2026-10-17-module-build-owner-review-result.md`.
+Далі точні owner decisions у [[waiting]]; без app suites, original DB, grants, push/deploy.
+
+## [2026-10-17] Погоджена adoption rehearsal на копії реальних даних
+
+На `f42848b`: після явного «давай» новий disposable restore пройшов baseline catalog/data gates,
+stamp rollback control, committed stamp 0000, actual 0001/0002 і repeat check/apply.
+Старі 26 таблиць / 202 колонки незмінні, public/journal schema збігається з fresh install; нові grants/jobs порожні.
+SELECT-only inventory: 42 review / 4 580 unreferenced / 31 orphan; лише schema/journal warnings зникли.
+Першу спробу зупинив Result/Array prototype mismatch до stamp; окремий виправлений запуск пройшов.
+Оригінал не підключали, retained dump/assets незмінні, обидва temporary containers прибрано; runtime не змінено.
+Дозвіл/докази: `raw/notes/2026-10-17-module-build-adoption-rehearsal-approval.md`,
+`raw/notes/2026-10-17-module-build-adoption-rehearsal-result.md`; [[module-build-executable-architecture]].
+Owners/original rollout/cache/deploy не погоджені. Без повторного запуску app suites і без push/deploy.
+
+## [2026-10-17] Підготовка baseline adoption і synthetic upgrade rollback
+
+`f42848b`: runbook з approval/hash/target gates та interruption states; runtime/migrator незмінні.
+Нові MIGRATION-AC10/11: exact untracked baseline відхилено без записів; fault у реальній 0002 відкочує
+обидві pending migrations/data/history, explicit retry зберігає old columns і не створює ownership.
+775 основних + 11 migration/inventory PG, lint/type/arch/docs PASS. Дві початкові помилки fixture/assertion
+виправлено й записано, не production bugs. Оригінал/retained real copy не підключали; дозвіл на її
+окремий restore/adoption — [[waiting]]. План/докази:
+`raw/notes/2026-10-17-module-build-adoption-preparation-plan.md`,
+`raw/notes/2026-10-17-module-build-adoption-preparation-result.md`. Без push/deploy.
+
+## [2026-10-17] Shader media references — tests-first fix і повторний scan
+
+`f8662a6` локально: відомі shader current/recent pictures включено до documentMedia; preview scope незмінний.
+Move переносить лише source-owned bytes; foreign/unowned metadata IDs не отримують grants.
+До fix нові model/inventory/access тести падали; після — 775 основних, 9 migration/inventory,
+59 access і 3 persistence PG, lint/type/arch/docs PASS. SELECT-only scan retained copy підтвердив усі 15
+пропущених assets: 42 review / 4 580 unreferenced / 31 orphan. Оригінал/права незмінні, тимчасову DB прибрано.
+План і докази: `raw/notes/2026-10-17-module-build-shader-media-plan.md`,
+`raw/notes/2026-10-17-module-build-shader-media-implementation.md`; [[module-build-executable-architecture]].
+Без browser Undo/export parity, push/deploy; owners і approved adoption rehearsal залишаються.
+
+## [2026-10-17] Schema/provenance review на збереженій копії
+
+Frozen baseline catalog збігається: 26 tables / 202 columns / 61 constraints / 45 indexes;
+untracked check відмовляє, journal/grants не додавали. Знайдено 15 shader recent picture refs поза extractor:
+review 27 → 42 assets у 6 файлах, unclassified 4 595 → 4 580. 2 421 byte-identical thumbnail candidates — не право видалення.
+Приватний worksheet: 0 approved owners. Докази/послідовність fix → review → adoption rehearsal → окремий rollout:
+`raw/notes/2026-10-17-module-build-schema-provenance-result.md`; [[module-build-executable-architecture]], [[waiting]].
+Обидва тимчасові DB targets прибрано, dump збережено. Оригінал не підключали; runtime/tests незмінні, suites не перезапускали.
+
+## [2026-10-17] Локальна restored copy та реальна інвентаризація media
+
+Дозвіл «давай» зафіксовано до операції. 26 таблиць/4 691 файл скопійовано, дані restored DB й SHA-256 assets
+звірено; SELECT-only inventory: 38 thumbnail bindings, 27 unresolved assets, 4 595 без відомих зв'язків,
+31 orphan file. База без migration journal. Ніяких grants/міграції оригіналу/видалення assets/deploy.
+Оригінальний сервер не зупиняли: це діагностична копія, не атомарний backup. Приватний dump/assets/report
+збережено локально; тимчасову DB прибрано. Докази: `raw/notes/2026-10-17-module-build-local-media-copy-result.md`.
+[[module-build-executable-architecture]], [[waiting]]. Runtime/tests не змінено; suite не перезапускали.
+
+## [2026-10-17] Read-only інвентаризація legacy media
+
+`744e5da` локально: explicit-target DB/disk report, pre/post-0002, current/History/profile hints окремо від
+trusted grants; disk hashes/проблеми, read-only credentials, без apply/backfill. MEDIA-AC10/11.
+773 основні тести, 9 migration/inventory PG, 3 persistence PG, type/lint/arch/docs пройшли;
+UI/access/full-stack не перезапускали — runtime незмінний. Початкові missing-module/typecheck failures збережено.
+План: `raw/notes/2026-10-17-module-build-media-inventory-plan.md`; докази й межі:
+`raw/notes/2026-10-17-module-build-media-inventory-implementation.md`. [[module-build-executable-architecture]].
+Реальної інвентаризації ще немає; restored copy/provenance потрібні у [[waiting]]. Без push/deploy/live migration.
+
+## [2026-10-17] Приватні картинки документа й custom fonts
+
+`191d749` локально: trusted resource provenance, fresh access і selected-page media scope, export guard,
+upload/import/move bindings, migration 0002. MB-MEDIA-001 / AC1–9. Пройшли 771 основний тест, 58 access PG,
+8 migration PG, 1 backup, 3 persistence PG, 4 full-stack та pinned UI; snapshots незмінні.
+Tests-first public reads і проміжні test-fixture failures збережені в capture; жодних послаблень access expectations.
+Рішення про private media погоджено — [[waiting]]. Legacy adoption/cache cutover, nonatomic transfer та workload
+межі — [[module-build-executable-architecture]]. Без push/deploy/live migration; чужі правки не включено.
+План: `raw/notes/2026-10-17-module-build-private-media-plan.md`;
+докази: `raw/notes/2026-10-17-module-build-private-media-implementation.md`.
+
+## [2026-10-17] Preview refresh/navigation і thumbnail lifecycle
+
+`2210186` локально: fallback після видалення активного слайда, свіжа navigation scope при зміні сторінок,
+revoke thumbnail URL при unmount. Новий browser case спочатку відтворив зависання; після fix 4 full-stack,
+770 основних, lint/type/arch/docs і pinned UI пройшли. PREVIEW-AC6; snapshots незмінні, без push/deploy.
+План і докази — `raw/notes/2026-10-17-module-build-preview-refresh-plan.md`,
+`raw/notes/2026-10-17-module-build-preview-refresh-implementation.md`; [[module-build-executable-architecture]].
+Media policy у [[waiting]] лишається відкритою; long-lived-view memory budget не заявлено виконаним.
+
+## [2026-10-17] Protected preview реалізовано й перевірено
+
+`8eb3fd4` локально: selected-page HTTP DTO, source WS denial, scoped comments + queued revocation,
+ephemeral viewer із fail-closed refresh. 770 основних, 52 access PG, 3 persistence PG, 4 full-stack і pinned UI пройшли.
+Початкові timing failures збережено; старі media URL незмінні, embedded content має compatibility limits.
+План записано до коду; результат — `raw/notes/2026-10-17-module-build-protected-preview-implementation.md`;
+[[module-build-executable-architecture]], рішення про media — [[waiting]]. Без push/deploy.
+
+## [2026-10-17] Invite-only реалізовано й перевірено
+
+`d986c18` локально: server account-write gate, UI запрошення, транзакційне одноразове прийняття.
+764 основні, 48 access PG, 3 full-stack та pinned-container UI перевірки пройшли; snapshots не оновлювали.
+Preview лишається наступним зрізом; рішення про старі public media URL — [[waiting]]. Без push/deploy.
+Джерело `raw/notes/2026-10-17-module-build-invite-registration-implementation.md`; [[module-build-executable-architecture]].
+
+## [2026-10-17] Реєстрація за запрошенням і sharing як у Figma
+
+Богдан обрав invite-only. Офіційний опис Figma уточнює два режими: доступ до файла з навігаційним
+page/frame link і prototype-only без доступу до design file. Напрям записано до реалізації у
+[[module-build-executable-architecture]]; runtime не змінено. Джерело `raw/notes/2026-10-17-module-build-invite-only-figma-sharing.md`.
+
+## [2026-10-17] Архітектура: full-stack, recovery і runtime gates
+
+[[module-build-executable-architecture]]: міграції, backup drill, readiness, real-browser durable restart,
+Flow ownership, SVG sandbox, bounded binary uploads, forced production start і HTTP-close barrier.
+Коміт `f898290` локально: 764 тести на чистій staged-копії; PG/browser evidence та негативні lifecycle experiments у raw notes цього дня.
+Не production certification; policies/off-host/deployment лишаються відкритими у [[waiting]].
+
+## [2026-10-17] Аудит Ponytail усього репо (два проходи)
+
+Сесія Claude `a1b2d107`, HEAD `c520fb5` + незакомічені зміни інших сесій; код не змінювався. 40 знахідок і 38 дрібніших
+— [[module-build-next-audit]], джерело `raw/projects/penpot-ai/2026-10-17-module-build-next-audit.md`. Перевірки:
+typecheck зелений, тести 727/729 → 729/729, причину flake `CHURN-AC4` знайдено (знахідка 38). Посеред аудиту
+архітектурний трек правив `ci.yml`, lint і config; п'ять агентів другого проходу раз упали на оплаті API й перезапущені.
 
 ## [2026-10-17] Шейдерні шари злито в main
 
@@ -1807,3 +2315,14 @@ Claude Design на однакових задачах, вирішити щодо 
 руху курсора часу в Animate. 2026-10-07, день: блимання при зміні значень вилікувано з виміром
 (див. статус вище); тести масштабу зелені; `main` у `~/penpot` знову має незапушені коміти (мої
 й сесії 23), wiki теж не запушено — обидва лише за командою.
+
+## 2026-11-02 — commit/push і репетиція деплою
+
+[[2026-11-02-module-build-deploy-rehearsal]]: `033f993`, merge main, push тієї самої гілки та серверна staging-збірка.
+Backup/restore/migration PASS: 43 таблиці незмінні,42 thumbnail grants; legacy14 без незалежних доказів.
+Production не змінено; «Звідки мені знати?» не є підтвердженням прав.
+
+## 2026-11-02 — main і production оновлені
+
+[[2026-11-02-module-build-production-deploy]]: після повторного наказу main/production `bd8ecc5`, runtime033f993;22 migrations/0 pending,ready OK.
+Public login/reload/WASM/font/denials PASS;227 assets byte-identical backup.14 unverified pairs не adopted і недоступні.

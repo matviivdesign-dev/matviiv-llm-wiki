@@ -1,0 +1,357 @@
+---
+type: project
+title: "module.build — що лишилось до переносу 1 в 1 (скоуп)"
+created: 2026-10-17
+updated: 2026-10-17
+status: active
+sources:
+  - raw/projects/penpot-ai/2026-10-17-remaining-scope-audit.md
+  - raw/projects/penpot-ai/2026-10-15-reaudit-shortcuts.md
+  - raw/projects/penpot-ai/2026-10-15-reaudit-menus.md
+  - raw/projects/penpot-ai/2026-10-15-reaudit-panels.md
+  - raw/projects/penpot-ai/2026-10-15-reaudit-module-features.md
+tags: [module-build, parity, scope, handoff]
+---
+
+Робочий чек-лист переносу [[module-build-next]] 1 в 1 зі старого module.build: кожен пункт, що на 2026-10-17
+(HEAD `c520fb5`) ще не зроблений, з пакетом. Складено перевіркою коду, не за записами пакетів:
+`raw/projects/penpot-ai/2026-10-17-remaining-scope-audit.md` — там до кожного пункту що будувати, де, посилання на
+старий модуль і яким e2e перевіряти (шукати за `ref`). Як працювати в репозиторії — [[module-build-handoff]];
+оцінка часу — [[2026-10-17-module-build-remaining-estimate]]; пакети 1–26 — [[module-build-parity]]; хаб — [[module-build]].
+
+## Підсумок перевірки (2026-10-17)
+
+Із 575 пунктів, відкритих звіркою 2026-10-15, зроблено 350, лишилось 226: частково 149, немає 56, чекає рішення 21.
+
+| Пакет | Пунктів | Що це |
+|---|---:|---|
+| 26 (решта) | 21 | агент: курсори на полотні, рамкування варіантів, картинки / SVG / контури / булеві й веб-картинки, підказки під тип файла, 3D-критик, контекст кожного повідомлення (файл, сторінка, виділення, sitemap, Nodes, анімації), зупинка при відкритті іншого файла |
+| 27 | 86 | модулі: дошка, Animate, Pen 3D (разом ~60), Sitemap, Nodes, Slides, перемикач Edit / Preview |
+| 28 | 3 + 4 рішення + інвентар | дані старого модуля й повний round-trip `.penpot`: 40 видів даних, план 28a–28h (нижче) |
+| 29 | 95 | решта оболонки, полотна, меню, панелей, клавіш, dashboard |
+| Рішення | 21 | чекають Богдана ([[waiting]]) |
+
+## Як брати в роботу
+
+1. Взяти пакет і групу з чек-листа нижче; деталі пункту — у сирому записі за `ref` (розділ шматка вказано біля
+   групи). Перед початком перечитати місце в коді: записи робились на `c520fb5`, номери рядків пливуть.
+2. Зробити, покрити e2e (сценарій названо в сирому записі), закомітити за рецептом [[module-build-handoff]].
+3. Тут поставити `[x]` і коміт, напр. `- [x] … — PARTIAL → ✅ abc1234`; пакет записати в журнал як завжди.
+4. Порядок, що пропонується: 26 → 27 (дошка, Animate, Pen 3D, потім Sitemap, Nodes, Slides) → 29 (групами за
+   областю) → 28 за планом 28a–28h (28a–28f не чекають рішень) → фінальна звірка всього 1 в 1 і повна регресія.
+
+## Чек-лист
+
+### Пакет 26 (решта): агент — 21
+
+**Агент, Sitemap, Nodes, Slides** (`07-module-agent-sitemap-nodes-slides.md`)
+
+- [ ] `module/Chat#29` Composer keeps Send whole in a narrow panel; chips give way; mode chip is its bolt alone — PARTIAL
+- [ ] `module/Chat#55` File header says "generating" (breathing dot) while the agent works — PARTIAL
+- [ ] `module/Chat#57` Chat keeps running and keeps its state while another left tab is open — PARTIAL
+- [ ] `module/Chat#62` Agent cursor on the canvas: named coloured pointer, glides to what it made/changed/looked at, pinned on pan,… — OPEN
+- [ ] `module/Chat#63` Cursor states thinking → editing → looking → reviewing → done — OPEN
+- [ ] `module/Chat#64` Variant cursors "Claude 1/2/3" in their colours, retired after fading — OPEN
+- [ ] `module/Chat#66` While variants work, the view frames all their lanes — OPEN
+- [ ] `module/Chat#67` After: everything each agent left in its lane lined up side by side, selected, zoomed into — PARTIAL
+- [ ] `module/Chat#72` 3D art-director critic in a 3D file (CRITIC_PROMPT_3D) — OPEN
+- [ ] `module/Chat#74` System prompt per kind of file (design / 3D / Nodes) with a 3D quality bar — PARTIAL
+- [ ] `module/Chat#78` Agent can make anything the plugin API allows (images, SVG, paths, booleans…) — PARTIAL
+- [ ] `module/Chat#79` Web images only from IMAGE_HOSTS or sites the designer typed in the chat — OPEN
+- [ ] `module/Chat#83` Opening another file stops the run ("Stopped: another file was opened."); calls refused in the other file — PARTIAL
+- [ ] `module/Chat#85` Message context: file, page, selection (with contexts), user, notes — PARTIAL
+- [ ] `module/Sitemap#74` The sitemap goes with every message on a sitemap page — PARTIAL
+- [ ] `module/Nodes#73` Agent sees the flow with every message — PARTIAL
+- [ ] `module/Nodes#74` Agent rules in a Nodes file: can't edit flows, never create layers there — PARTIAL
+
+**Дошка, Animate, Pen 3D** (`08-module-board-animate-3d.md`)
+
+- [ ] `module/Animate#110` Each message carries the selection board's animations and stage — PARTIAL
+- [ ] `module/Animate#111` Agent guidance: the motion quality bar — PARTIAL
+- [ ] `module/Pen3D#71` Each message carries the scene in brief and the designer's pick — PARTIAL
+- [ ] `module/Pen3D#72` Prompt section for 3D files — PARTIAL
+
+### Пакет 27: модулі — 86
+
+**Клавіші** (`01-shortcuts.md`)
+
+- [ ] `old/design: \ / Esc in 3D, Animate` Edit / Preview switch; Esc leaves Preview — PARTIAL
+- [ ] `3D ↑ ↓ (⇧ ×10)` 3D number fields step — PARTIAL
+- [ ] `slides ⌫ (extra, not counted)` ⌫ in a slideshow of a page with interactions — PARTIAL
+
+**Меню робочого простору (полотно, головне, шапка)** (`02-menus-workspace.md`)
+
+- [ ] `menus 2b#12` Edit / Preview switch on 3D pages and in Animate — OPEN
+
+**Оболонка, латка Penpot, інструменти полотна, нотатки** (`06-module-chrome-canvas.md`)
+
+- [ ] `module/Chrome#78` Edit / Preview switch at the top centre, in a 3D file and in the Animate mode — OPEN
+- [ ] `module/Chrome#79` Preview = the design alone (no handles, hover, guides, board names; 3D grid / gizmo off) — PARTIAL
+- [ ] `module/Chrome#80` Escape leaves the preview; leaving the mode brings the workspace back — OPEN
+
+**Агент, Sitemap, Nodes, Slides** (`07-module-agent-sitemap-nodes-slides.md`)
+
+- [ ] `module/Chat#90` Project context (sitemap briefs and context files) on every page of the file — OPEN
+- [ ] `module/Sitemap#3` Sitemap page: layers list hidden — PARTIAL
+- [ ] `module/Sitemap#12` Bar's "Add context" chip and menu item "Add context…" — OPEN
+- [ ] `module/Sitemap#13` Files dropped on a bar attach as that sitemap's context — OPEN
+- [ ] `module/Sitemap#65` A page whose sitemap was deleted meanwhile falls back to the first — OPEN
+- [ ] `module/Sitemap#69` Design-tab "Project context" section — OPEN
+- [ ] `module/Sitemap#78` sitemap tool "context" op: context files whole, from any page — OPEN
+- [ ] `module/Sitemap#79` Project context in Claude's context on every page — OPEN
+- [ ] `module/Sitemap#80` Generate sitemap / page tell Claude to read the context files first — OPEN
+- [ ] `module/Sitemap#84` Context file reading: PDF (pdf.js, on demand) — PARTIAL
+- [ ] `module/Sitemap#85` Context file reading: Word .docx (mammoth) — PARTIAL
+- [ ] `module/Sitemap#86` Context file reading: text/MD/CSV/TSV/JSON/YAML/XML; HTML as visible text — PARTIAL
+- [ ] `module/Sitemap#87` Context limits and refusals — PARTIAL
+- [ ] `module/Sitemap#88` Context files kept per sitemap in the file (`ctx:<id>`), gone with Delete sitemap — OPEN
+- [ ] `module/Nodes#4` New file named "Untitled Nodes" — PARTIAL
+- [ ] `module/Nodes#11` Layers list hidden on a Nodes page — PARTIAL
+- [ ] `module/Nodes#12` Right panel hidden by default in a Nodes file; own remembered show/hide — PARTIAL
+- [ ] `module/Nodes#29` ⋯ → Open (new tab) / Download for read-only viewers — PARTIAL
+- [ ] `module/Nodes#64` View (pan/zoom) kept per page across reloads — PARTIAL
+- [ ] `module/Nodes#66` React Flow attribution kept — OPEN
+- [ ] `module/Slides#9` + Add slide: right of the last, its size — PARTIAL
+- [ ] `module/Slides#21` Click: left third goes back, elsewhere on — PARTIAL
+
+**Дошка, Animate, Pen 3D** (`08-module-board-animate-3d.md`)
+
+- [ ] `module/Animate#5` Tool bar keeps only Move and Hand while the mode is open — OPEN
+- [ ] `module/Animate#6` Page minimap hidden while the mode is open — OPEN
+- [ ] `module/Animate#8` Edit / Preview switch in the mode — OPEN
+- [ ] `module/Animate#12` Mode opened with nothing picked has no scene — PARTIAL
+- [ ] `module/Animate#14` No scene: a line over the canvas "Select a board to animate it" — OPEN
+- [ ] `module/Animate#16` View goes to the scene on open, on a scene change and on a stage chosen — PARTIAL
+- [ ] `module/Animate#24` A change plays once right after it is made — OPEN
+- [ ] `module/Animate#47` ⌘ + wheel zooms about the moment under the pointer — PARTIAL
+- [ ] `module/Animate#61` Drag snapping of bars and keys + auto-scroll at the lane edge — OPEN
+- [ ] `module/Animate#64` Shift-click toggles a key in and out of the picked — PARTIAL
+- [ ] `module/Animate#68` Closed layer's lane: a click on a block-span mark moves the cursor — PARTIAL
+- [ ] `module/Animate#78` During a moment the design's selection marks hidden; picked layers and the scope outlined where they are then — OPEN
+- [ ] `module/Animate#82` Staged moment: the page round the stage covered — PARTIAL
+- [ ] `module/Animate#83` Leaving a staged moment keeps the picture put — PARTIAL
+- [ ] `module/Animate#84` While exporting: canvas covered "Rendering the video…", presses blocked — PARTIAL
+- [ ] `module/Animate#85` Easing bar (Spring, Bezier, Curve) for the whole mode — PARTIAL
+- [ ] `module/Animate#87` Target list atop the curves window — OPEN
+- [ ] `module/Animate#89` Bezier presets: module names + 11 CSS curves — PARTIAL
+- [ ] `module/Animate#91` Faint line of the current easing + a note when it is another kind — OPEN
+- [ ] `module/Animate#93` Curve editor: 2–12 points, corner / smooth, double click — PARTIAL
+- [ ] `module/Animate#98` Behind a board without a fill: the page's colour — PARTIAL
+- [ ] `module/Animate#104` Two people animating one layer don't overwrite each other — PARTIAL
+- [ ] `module/Animate#107` Agent: keyframes(layer) read; removeKeyframe by time; stagger default 60 ms — PARTIAL
+- [ ] `module/Animate#108` Agent mistakes refused in words — PARTIAL
+- [ ] `module/Board#14` Empty board's welcome text — OPEN
+- [ ] `module/Board#17` Frame tool on the bar — PARTIAL (key: DECISION)
+- [ ] `module/Board#18` "Shapes and connectors" flyout (FigJam) — PARTIAL (keys: DECISION)
+- [ ] `module/Board#21` Image tool and its key — PARTIAL (key: DECISION)
+- [ ] `module/Board#23` Export image: Excalidraw's dialog (PNG / SVG / clipboard, background, scale, selection) — PARTIAL
+- [ ] `module/Board#25` Sticky tool armed: a ghost follows, a click drops, Esc or another tool disarms — PARTIAL (S: DECISION)
+- [ ] `module/Board#26` Sticky lands open for typing; keys typed that instant go into it — PARTIAL
+- [ ] `module/Board#29` Sticky text: Inter 16 / 1.5, top left, 20 px in, room for the author — PARTIAL
+- [ ] `module/Board#30` Cream sticky's text in the Note's brown #6B4E16 — OPEN
+- [ ] `module/Board#32` Author line and hint "Type anything, @mention anyone" — PARTIAL
+- [ ] `module/Board#33` FigJam's soft shadow under stickies — OPEN
+- [ ] `module/Board#34` After typing, the whole sticky is selected (was not verified) — PARTIAL
+- [ ] `module/Board#36` Selected sticky, FigJam style: outline + 4 corner squares scaling sticky and text — OPEN
+- [ ] `module/Board#37` Side "+" dot adds a same-size, same-colour sticky 40 px away, open for typing — OPEN
+- [ ] `module/Board#38` Drag from a side dot draws an elbow connector bound to the sticky — OPEN
+- [ ] `module/Board#43` Dot grid 16 px at 100 %, every other dot dropped under 12 px — PARTIAL
+- [ ] `module/Board#44` Light theme board: dark ink — PARTIAL
+- [ ] `module/Board#53` Board view kept per page and over a reload, for every reader — PARTIAL
+- [ ] `module/Board#54` Opening a board shows its kept zoom in the pill and the dots from the first frame (was not verified) — PARTIAL
+- [ ] `module/Board#61` The app's keys on a board: ? ⌥L ⌥I ⌥⌘H G D — PARTIAL
+- [ ] `module/Board#65` Right panel on board pages remembered apart from design pages — PARTIAL
+- [ ] `module/Board#67` Unsaved strokes flushed on leaving the tab — PARTIAL
+- [ ] `module/Pen3D#9` Card picture retaken ~2.5 s after each change of the first scene — PARTIAL
+- [ ] `module/Pen3D#15` Design tools step aside in a 3D file — PARTIAL
+- [ ] `module/Pen3D#16` Right panel keeps a shown / hidden choice of its own in 3D files — PARTIAL
+- [ ] `module/Pen3D#18` Edit / Preview on a 3D page: the viewport's grid, gizmo, bulbs, size frame hidden — PARTIAL
+- [ ] `module/Pen3D#19` Floor grid with dark lines in the light theme — PARTIAL
+- [ ] `module/Pen3D#77` Picker closing: Esc, click outside, the tool again — PARTIAL
+- [ ] `module/Pen3D#78` Picker notes: a file that can't be read says why — PARTIAL
+- [ ] `module/Pen3D#81` Placed layer named "File · Scene" — PARTIAL
+- [ ] `module/Pen3D#92` "Open 3D file" opens it on that scene — PARTIAL
+- [ ] `module/Pen3D#93` Section status: "Taking the picture…" and the last error — OPEN
+- [ ] `module/Pen3D#96` Edit view bar: Scene's view inside, a turned layer followed, see-through on its board's colour — PARTIAL
+
+### Пакет 28: дані старого модуля — 3
+
+**Оболонка, латка Penpot, інструменти полотна, нотатки** (`06-module-chrome-canvas.md`)
+
+- [ ] `module/Patch#14` Penpot token sets shown as one-mode collections — PARTIAL
+- [ ] `module/Patch#19` Variables travel in a `.penpot` export and back — OPEN
+
+**Агент, Sitemap, Nodes, Slides** (`07-module-agent-sitemap-nodes-slides.md`)
+
+- [ ] `module/Sitemap#94` The sitemap travels in the file's .penpot download / import — OPEN
+
+### Пакет 29: решта оболонки, полотна, меню, панелей, клавіш — 95
+
+**Клавіші** (`01-shortcuts.md`)
+
+- [ ] `ws/Tools I` eyedropper → selection's fill — PARTIAL
+- [ ] `viewer ⌘A` select every layer of the board — PARTIAL
+- [ ] `old/design: letters on any layout` Cyrillic (non-Latin) letter = the Latin key at that place — PARTIAL
+- [ ] `dashboard extras: project row` ↵ / F2 on a focused project row — OPEN
+- [ ] `dashboard extras: sources group row` ↵ / F2 on a focused set/folder row — PARTIAL
+- [ ] `side browser` every key goes to the bridge's Chromium — PARTIAL
+- [ ] `path ↑↓←→ (extra, not counted)` arrows with no node picked — PARTIAL
+
+**Меню робочого простору (полотно, головне, шапка)** (`02-menus-workspace.md`)
+
+- [ ] `menus 1#8` Shape menu › Create annotation — PARTIAL
+- [ ] `menus 1#9` Shape menu › Restore main component — PARTIAL
+- [ ] `menus 1#10` Shape menu › Restore variant — OPEN
+- [ ] `menus 1#12` Shape menu › Update main component (library copy) — PARTIAL
+- [ ] `menus 1#13` Shape menu › Create variant — PARTIAL
+- [ ] `menus 2#1` File › Add as Shared Library — PARTIAL
+- [ ] `menus 2#2` File › Unpublish Library — PARTIAL
+- [ ] `menus 2#4` File › Export (⇧⌘E) — PARTIAL
+- [ ] `menus 2#6` File › Export boards as PDF — PARTIAL
+- [ ] `menus 2#7` Preferences › Nudge amount (and theme) kept in the profile — PARTIAL
+- [ ] `menus 2b#5` Comments › Show only your comments ("Yours") — PARTIAL
+
+**Меню: шари / сторінки / ассети, dashboard, команди, Sources, перегляд, акаунт** (`03-menus-sidebar-dashboard.md`)
+
+- [ ] `menus 3#6` Assets › Components › Duplicate main with several picked — PARTIAL
+- [ ] `menus 3#7` Assets › Components › Show main component with several picked — PARTIAL
+- [ ] `menus 3#8` Assets › linked library typography › "show info" — OPEN
+- [ ] `menus 3#9` Libraries dialog: sample libraries when the team has none — PARTIAL
+- [ ] `menus 3#10` Variables › Import… / Export… as the old module's — PARTIAL
+- [ ] `menus 3#12` Variables window › collection dropdown: Rename / Delete collection — PARTIAL
+- [ ] `menus 3#13` Variables window › mode header right-click menu — PARTIAL
+- [ ] `menus 3#15` Variables window › variable row ⋯ menu — PARTIAL
+- [ ] `menus 3#17` Colour popover › Variables tab on Selected colors (and every fill/stroke row) — PARTIAL
+- [ ] `menus 4a#9` File menu (multi) › Move N files to on UI Libraries and search results — PARTIAL
+- [ ] `menus 4a#12` File menu (multi) › Delete N files on search results — PARTIAL
+- [ ] `menus 5#2` Viewer › Previous / Next buttons in the comments section — PARTIAL
+- [ ] `menus 5#3` Viewer › Reset (back to the first board) — PARTIAL
+- [ ] `menus 5#7` Viewer › Log in or sign up before Comments / Inspect — PARTIAL
+
+**Панелі Design і піпетка** (`04-panels-design.md`)
+
+- [ ] `panels A#13` Multi-selection: shared sections with Mixed — PARTIAL
+- [ ] `panels A#20` Bind a field to a variable — PARTIAL
+- [ ] `panels A#21` Selection title with the kind's icon — PARTIAL
+- [ ] `panels A#24` Title row adds / folds — PARTIAL
+- [ ] `panels B#34` Layout "+" on non-board shapes and on several layers — PARTIAL
+- [ ] `panels B#35` Several layout boards edited together — PARTIAL
+- [ ] `panels C#15` Stroke caps + swap: when the row shows — PARTIAL
+- [ ] `panels C#25` Selected colors: the variable (token) colours group — PARTIAL
+- [ ] `panels C#29` Variable button on a colour row — PARTIAL
+- [ ] `panels C#33` Group fill / group stroke: section titles — PARTIAL
+- [ ] `panels D#17` Fields show the selection's style while editing — PARTIAL
+- [ ] `panels D#21` Applied typography entry — PARTIAL
+- [ ] `panels E#9` Variant errors, property order — PARTIAL
+- [ ] `panels F#11` Colour / Variables switch in the picker: where it shows — PARTIAL
+- [ ] `panels F#16` Image in the picker: keep aspect ratio on a new picture — PARTIAL
+- [ ] `panels F#22` Gradient stop rows — PARTIAL
+
+**Панелі: прототип, Inspect, шари, ассети, змінні, історія, полотно** (`05-panels-other.md`)
+
+- [ ] `panels H13` Wider panel for code — PARTIAL
+- [ ] `panels I23` Pages block: fold and height kept — PARTIAL
+- [ ] `panels I29` Left panel width — PARTIAL
+- [ ] `panels I32` Copy structure: no moves into a copy; valid parents — PARTIAL
+- [ ] `panels J4` Component thumbnails for every main — PARTIAL
+- [ ] `panels K10` Bind variables to shape attributes — PARTIAL
+- [ ] `panels K13` Import variables (token files) — PARTIAL
+- [ ] `panels K14` Export variables — PARTIAL
+- [ ] `panels L2` Versions: autosaves grouped by day — PARTIAL
+
+**Оболонка, латка Penpot, інструменти полотна, нотатки** (`06-module-chrome-canvas.md`)
+
+- [ ] `module/Dashboard#19` No flash of "empty" states while a list loads — OPEN
+- [ ] `module/Chrome#6` Menus / dropdowns never clipped by a panel edge — PARTIAL
+- [ ] `module/Chrome#16` Board / 3D / Nodes pages keep their own right-panel state (hidden at first), no glide on switch — OPEN
+- [ ] `module/Chrome#29` "generating" state, dot breathing, while the agent works — PARTIAL
+- [ ] `module/Chrome#30` "Library" chip after the project name for a shared library — OPEN
+- [ ] `module/Chrome#50` Tip on a vertical bar: 8 px right; to the next button it is there at once and slides — PARTIAL
+- [ ] `module/Chrome#51` A tip goes above its element when there's no room below — OPEN
+- [ ] `module/Chrome#59` A click on the avatars opens the people list — OPEN
+- [ ] `module/Chrome#60` Profile photos on avatars and in the list — PARTIAL
+- [ ] `module/Chrome#63` One cursor everywhere: the arrow on panels, buttons, panes; I-beam in text fields — OPEN
+- [ ] `module/Chrome#68` Canvas colour remembered per file: first frame (load, page switch) has it — PARTIAL
+- [ ] `module/Chrome#70` Page canvas colour as an 8-digit hex (alpha); dragging in the picker doesn't blink — PARTIAL
+- [ ] `module/Chrome#73` A field Penpot turns off dimmed to 40 % with the not-allowed pointer — PARTIAL
+- [ ] `module/Chrome#83` The page colour from the very first frame (no white page) — PARTIAL
+- [ ] `module/Chrome#84` Loading skeleton of the workspace at last time's layout, swapped with nothing moving — OPEN
+- [ ] `module/Chrome#85` Skeleton again when a file is opened from the dashboard; it never stays — OPEN
+- [ ] `module/Chrome#92` Shortcuts on any keyboard layout — PARTIAL
+- [ ] `module/Canvas#5` A second click on the Hand button turns it off — OPEN
+- [ ] `module/Canvas#6` Cursor `grab` over the canvas, `grabbing` during the drag — PARTIAL
+- [ ] `module/Canvas#18` Alt's measured distances (selection → hovered shape) survive a lens zoom — PARTIAL
+- [ ] `module/Canvas#37` Our render-wasm build: tiles while moving, shapes onto tiles, ⅓ GPU memory, no ghosts, fresh index buffers — PARTIAL
+- [ ] `module/Canvas#41` A preview is taken only once the page is complete (fonts, images) — OPEN
+- [ ] `module/Canvas#42` Lost GPU context: the renderer restarts; a note after 8 s or 3 losses in 10 min — OPEN
+- [ ] `module/Canvas#44` A buffer left taken after an engine error doesn't kill the canvas ("Bytes already allocated") — OPEN
+- [ ] `module/Canvas#61` Exposure ±2 stops in linear light, exact per-value table (brighter never darkens) — PARTIAL
+- [ ] `module/Canvas#63` Each adjustment's number shown and typeable — PARTIAL
+- [ ] `module/Canvas#64` Double-click sets 0 on the slider or on the name — PARTIAL
+- [ ] `module/Canvas#71` A picture that fails to load says so and is loaded again next time — PARTIAL
+- [ ] `module/Patch#13` Variable row ⋮: Rename, Duplicate, Delete — PARTIAL
+- [ ] `module/Patch#18` Many modes: scrollbars visible, wheel along the modes, Name column stays — PARTIAL
+- [ ] `module/Patch#26` Number variables on numeric fields — PARTIAL
+- [ ] `module/Patch#35` Fonts while a file loads: a failed font retried after 2 s and 10 s; 30 s timeout; images time out — PARTIAL
+- [ ] `module/Patch#45` Favicon (72 px png, .ico 16/32/48) and link preview (1200×630) — OPEN
+
+**Агент, Sitemap, Nodes, Slides** (`07-module-agent-sitemap-nodes-slides.md`)
+
+- [ ] `module/Chat#100` A deleted board leaves nothing behind on the WebGL canvas — PARTIAL
+- [ ] `module/Chat#101` One pointer cursor everywhere; a resize handle keeps its cursor through the drag — OPEN
+
+**Дошка, Animate, Pen 3D** (`08-module-board-animate-3d.md`)
+
+- [ ] `module/Board#9` A page name's tooltip only when the name is cut off — OPEN
+- [ ] `module/Board#69` Pictures ≤ 10 MB, read by who can open the file, written by who can edit — PARTIAL
+- [ ] `module/Board#72` Unused pictures' bytes deleted by the server a month later — OPEN
+
+### Чекає рішення Богдана — 21
+
+- [ ] `ws/Main menu ⌘'` show/hide guides: keyCode-219 alias — ⌘' (Workspace.tsx:921, `Quote`) and ⇧⌘\ (same line) are done. Left: Penpot's mousetrap keyCode 219 = **⌘[** on a US layout toggles guides; here ⌘[ is…
+- [ ] `ws/Main menu ⇧⌘'` snap to guides: keyCode-219 alias — ⇧⌘' works (Workspace.tsx:915). ⇧⌘[ (keyCode 219 + ⇧⌘) sends to back here (Canvas.tsx:1103). Same decision as the row above.
+- [ ] `ws/Theme ⌥⌘P` plugin manager — Not bound anywhere (no Meta+Alt+KeyP in Workspace.tsx:869-929). Waits on "plugins / MCP server menu". Once a manager exists, bind ⌥⌘P in Workspace.ts…
+- [ ] `board S` arm the sticky tool — Waits on "S on the board". Now: S drops a sticky at once under the pointer (BoardPage.tsx:674-695; board-tools.mjs:84-89). Old: S toggles an armed st…
+- [ ] `board: app keys` `\ ? ⌥L ⌥I ⌥P ⌥T ⌥M ⌥⌘H ⌥⌘P, G D` on a board page — `\` (Workspace.tsx:873), `?`, ⌥L, ⌥I, ⌥M, ⌥⌘H and G D now pass through (Workspace.tsx:883; board-penpot-keys.mjs:129). Left: ⌥P / ⌥T (Palettes is not…
+- [ ] `board tool letters (extra, re-audit N/A, not counted)` Penpot letters on the board (A/B board, E ellipse, ⇧L arrow, ⇧K image, I = colour picker)… — Open question "board tool letters". Today Excalidraw's letters (decisions.md "The board dressed as the old one on Penpot"; c0dac10: "Excalidraw's too…
+- [ ] `menus 2#8` Help & info › About module.build: version, build date, Source code / Licenses — Waits on Bogdan: "About window version / Source code / Licenses". The new dialog shows only "Penpot 2.18.3", the credit, and links to Penpot and MPL…
+- [ ] `menus 4b#1` Profile menu › About module.build: version, build, Source code, Licenses — Waits on "About window version / Source code / Licenses" (decisions "The library pages and the sources…" Not done: "the app has no versions or public…
+- [ ] `menus 4b#8` Team settings › Team organization block — Waits on the team "organization" block question: confirm a non-port (organizations need Penpot's licensed admin console; the old module hides the org…
+- [ ] `menus 6#4` Settings › Select UI language — The account part is done (language kept in user_prefs, taken over on sign-in: accountPrefs.ts:21-34, server prefs.ts:18,28). Left: the number of lang…
+- [ ] `panels H11` Right tab name: "Code" vs "Inspect" — Open question for Bogdan. The old module's tab says "Inspect"; ours says "Code" (decision "Prototype, Inspect and the viewer as Penpot's", "Kept: the…
+- [ ] `module/Dashboard#22` Plugins button opens Penpot's plugin manager card — Waits on the plugin-API / "plugins and MCP server menu" question (waiting.md 2026-10-11, 2026-10-15). If ported: a card by the rail's Plugins tool —…
+- [ ] `module/Canvas#72` Layers edited in the old module (aichat/imageEdits + kept-original stroke) keep their edi… — Import reads only aichat/layout, context, note (packages/model/src/penpot-import.ts:317-319, 471). Waits on "importing old-module data". If yes: map… (28)
+- [ ] `module/Patch#42` Sign-in pages: "module.build is a modified version of Penpot (MPL-2.0). Source code · Lic… — routes/Login.tsx has the mark, no notice. The sentence can go in now; its "Source code" and "Licenses" links wait on the About / Source code / Licens… (29)
+- [ ] `module/Patch#44` About dialog: build tag, Penpot version + commit, patch hash, build date; MPL; own source… — ui/AboutDialog.tsx shows the Penpot version, a credit and Penpot / MPL links; decisions package 25d: "Not done: … the About dialog's build tag, Sourc… (29)
+- [ ] `module/Nodes#72` Old module's Nodes files open (carrier "Nodes data", aichat/fileType) — Waits on "importing old-module data". If yes: penpot-import reads page carrier "Nodes data"/"Flow data" (ns `aiflow`: `node:<id>`, `node:<id>:result`… (then 28)
+- [ ] `module/Animate#105` Animations made in the old module read (aianim plugin data) — Waits on "importing old-module data". If yes: penpot-import reads the shapes' shared plugin data namespace `aianim` — `block:<id>` and `keys:<prop>`… (then 28)
+- [ ] `module/Board#42` Selection box picks what it touches — Excalidraw picks only what the box encloses. Waits on waiting.md 2026-10-15 "Дошка: рамка виділення…" (decisions.md "## Board: the old module's check…
+- [ ] `module/Board#75` The old module's board pages carried into the new app (.penpot import) — Waits on "importing old-module data". If yes: the import reads a page's `aichat/pageType` "board" and the hidden carrier's "Board data" (per-element… (then 28)
+- [ ] `module/Pen3D#86` Glass on a see-through picture: the glass shows what's under, the rest stays clear — A see-through scene with glass is taken whole on the colour under the layer (scene3dView.ts:1019): no clear corners. Waits on "live 3D in Present and…
+- [ ] `module/Pen3D#102` Live in Present for every 3D layer: turned ones and see-through ones over any content — A turned layer, or a see-through one over anything but a flat colour, stays a still picture. Same open question. If yes: rotate the live canvas with…
+
+## Пакет 28: дані старого модуля (інвентар 2026-10-17)
+
+Повний інвентар — розділ «Package 28» сирого запису: 40 видів даних (у файлах Penpot як plugin data, в ai-store, на
+сервері Penpot, у браузері, на Mac), для кожного — де лежить, формат, чи імпортується й експортується зараз, що
+будувати й чим тестувати. Головне: імпорт зараз читає лише позначки контексту, нотаток і auto layout, і лише у
+формі ключів живого API; `.penpot` зберігає їх як `shared/aichat`, а читач архіву губить напрямні сторінки й
+plugin data сторінок і файла.
+
+- [ ] **28a** — основа читача (без рішень): обидві форми ключів у кожному читачі; архів передає напрямні, піксельну
+  сітку, сітки за замовчуванням, plugin data сторінки й файла, `tokens.json`; приховані обведення, штрих, blur фону.
+- [ ] **28b** — види файлів і сторінок (без рішень): `kind` файла і `pageType` сторінки туди й назад; розпізнавання й
+  злиття «носіїв» у новому `model/src/old-module-import.ts`; носії більше не імпортуються шарами.
+- [ ] **28c** — дані сторінок в обидва боки: Sitemap, Nodes, 3D-сцени, елементи дошки (без байтів), Make і інше meta —
+  у форматі носіїв старого модуля (рішення 11).
+- [ ] **28d** — дані шарів в обидва боки: анімації, правки зображень, 3D-шари, контекст / нотатки / auto layout.
+- [ ] **28e** — змінні в `.penpot`.
+- [ ] **28f** — картинки дошки й Nodes у `.penpot` як медіа.
+- [ ] **28g** — скрипт переносу з живого старого сервера (після рішень 2–4, 6–9): ті самі id, бібліотеки з
+  зв'язками, ai-store, recent, прев'ю, учасники, коментарі, піни, використання й ліміти; `--dry-run`.
+- [ ] **28h** — дані з браузера й Mac (після рішення 5): експорт зі старого origin, «Import from the old
+  module.build…» в акаунті, копія записів розмов Claude Code.
+- [ ] Регламент заморозки (рішення 4): кожен дизайнер відкриває старий модуль і експортує браузерні дані → пробний
+  прогін скрипта на копії → справжній → вибіркова перевірка → старий сервер лише на читання.
+
+11 рішень для пакета 28 — у [[waiting]].

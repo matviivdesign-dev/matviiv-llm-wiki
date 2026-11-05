@@ -2,8 +2,27 @@
 type: hub
 title: "Log"
 created: 2026-07-26
-updated: 2026-10-14
+updated: 2026-11-04
 sources:
+  - raw/projects/penpot-ai/2026-11-02-module-build-server-media-research.md
+  - raw/projects/penpot-ai/2026-11-02-module-build-lifecycle-research.md
+  - raw/projects/penpot-ai/2026-11-02-module-build-architecture-research.md
+  - raw/projects/penpot-ai/2026-11-02-module-build-performance.md
+  - raw/projects/penpot-ai/2026-11-02-module-build-audit-fixes.md
+  - raw/projects/penpot-ai/2026-11-02-module-build-bug-audit.md
+  - raw/projects/pomalu/2026-10-22-tilted-geometry-rule.md
+  - raw/projects/pomalu/2026-10-22-mixed-composition-rule.md
+  - raw/projects/pomalu/2026-10-22-dynamic-composition-rule.md
+  - raw/projects/pomalu/2026-10-22-visual-rules.md
+  - raw/notes/2026-10-17-module-build-preview-refresh-implementation.md
+  - raw/notes/2026-10-17-module-build-protected-preview-implementation.md
+  - raw/notes/2026-10-17-module-build-invite-registration-implementation.md
+  - raw/notes/2026-10-17-module-build-invite-only-figma-sharing.md
+  - raw/notes/2026-10-17-module-build-release-gates-commit.md
+  - raw/notes/2026-10-17-module-build-continue-until-complete.md
+  - raw/notes/2026-10-17-module-build-fullstack-readiness.md
+  - raw/notes/2026-10-17-module-build-recovery-runtime-gates.md
+  - raw/notes/2026-10-17-module-build-http-close-verification.md
   - raw/notes/2026-10-14-module-build-1000-concurrent-users.md
   - raw/projects/matviiv-video/2026-09-29-build-session.md
   - raw/projects/matviiv-video/2026-09-29-ui-session.md
@@ -1725,6 +1744,18 @@ Failed receipts, пізніші edits і save-only Retry без нового mer
 Зафіксовано, що 8 synthetic clients не доводять місткість до 1000. Описано різні профілі навантаження, потрібні SLO/метрики й поетапний тест на цільовій інфраструктурі.
 Стартовий напрям — один app + PostgreSQL; LB/multi-server після вимірів та рішення про Yjs Pub/Sub або sharding. [[2026-10-14-module-build-user-capacity]], [[waiting]]. Джерело: `raw/notes/2026-10-14-module-build-1000-concurrent-users.md`.
 
+## [2026-10-14] ingest | module.build-next — JS/TS lint у CI
+
+Додано MB-LINT-001: 395 файлів без lint-помилок; локально 550 основних і 46 PostgreSQL тестів пройшли. Крок CI підготовлений, ще не запушений.
+Оновлено [[module-build-executable-architecture]] та [[index]]; джерело — `raw/notes/2026-10-14-module-build-ci-lint.md`.
+`me.md` не потребує змін: це технічна перевірка поточного проєкту; нових особистих фактів або питань до власника немає. Пошуковий індекс у цій задачі не оновлювався.
+
+## [2026-10-14] ingest | module.build-next — браузерний CI та visual snapshots
+
+MB-UI-CI-001: renderer із перевіркою хешів, окремий Linux ARM64 UI-job, Workspace-регресія та 4 visual-еталони. Локальний контейнерний прогін і 554 основні тести пройшли; негативні visual-контролі спрацювали.
+Оновлено [[module-build-executable-architecture]] та [[index]]; джерело — `raw/notes/2026-10-14-module-build-browser-ci.md`. Зміни не запушені, remote CI/merge enforcement не підтверджено.
+Нових особистих фактів чи питань немає, тому `me.md`/`waiting.md` незмінні. Пошуковий індекс не оновлювався.
+
 ## [2026-10-15] ingest | module.build-next — Sitemap дотягнуто до старого модуля; падіння dev-сервера
 
 `cf83cfc`, `a249924`: Z-лупа, нотатки на полотні sitemap (до Claude як context notes) і кілька мап на сторінці; e2e `sitemap-more` 17, `sitemap-tools` 14, `sitemap-spaces` 20, 578 unit. `58934d4`: `onStateless` більше не валить спільний сервер.
@@ -1924,3 +1955,564 @@ waiting); окреме рішення й тема не потрібні.
 
 `raw/projects/penpot-ai/2026-10-17-shader-layers-merge.md`: код — `main` = `c520fb5`, робота архітектурного треку перенесена поверх; wiki `main` наздогнав гілки (290 комітів).
 Оновлено waiting (закреслено питання злиття), хаб, module-build-next, журнал, тему [[parallel-claude-sessions]]. me.md — без змін.
+
+## [2026-10-17] query | module.build — скільки лишилось доробити й перенести
+
+Відповідь збережено: [[2026-10-17-module-build-remaining-estimate]] — ~90 % пунктів звірки (за зусиллями ~75–80 %),
+~17–26 год роботи до «перенесено 1 в 1» (решта 26, 27, 28, фінальна звірка); етап 6 (переїзд) окремо. Хаб посилається.
+
+## [2026-10-17] ingest | module.build — відновлення архітектури, release/security/shutdown
+
+Capture та evidence: `raw/notes/2026-10-17-module-build-architecture-continuation.md`, `raw/notes/2026-10-17-module-build-release-security-shutdown.md`.
+Оновлено [[module-build-executable-architecture]], [[module-build]], [[me]], [[waiting]], [[index]]: 745 тестів, clean UI, scoped dependency fixes, startup/shutdown; не production certification.
+Нової міжпроєктної policy/теми немає: це виконання наявного рішення; pause 15.10 замінено новою командою, parity track не змінено. Пошук qmd ще не переіндексовано.
+
+## [2026-10-17] ingest | module.build — увесь залишок до 1 в 1 перевірено й зафіксовано
+
+Сирий запис `raw/projects/penpot-ai/2026-10-17-remaining-scope-audit.md` (дев'ять агентів, HEAD `c520fb5`): із 575
+відкритих пунктів звірки 2026-10-15 зроблено 350, лишилось 226; інвентар даних старого модуля для пакета 28. Нові сторінки
+[[module-build-remaining-scope]] (чек-лист за пакетами 26–29, план 28a–28h) і [[module-build-handoff]] (як іншій сесії
+продовжити). Оновлено хаб, parity, оцінку, me; у waiting — 11 рішень пакета 28. Рішення на кілька проєктів і нової теми нема.
+
+## [2026-10-17] ingest | module.build-next: аудит Ponytail усього репо
+
+Джерело `raw/projects/penpot-ai/2026-10-17-module-build-next-audit.md` (обидва звіти й дев'ять звітів агентів дослівно), сторінка [[module-build-next-audit]] (40 знахідок таблицею, перевірки, сумніви).
+Оновлено [[module-build]], [[module-build-log]], [[parallel-claude-sessions]], [[me]], [[waiting]] (4 питання), [[index]]. Нового рішення нема: аудит нічого не вирішує, лише пропонує.
+
+## [2026-10-17] ingest | module.build — full-stack, recovery/runtime gates і HTTP close
+
+Джерела: `raw/notes/2026-10-17-module-build-recovery-runtime-gates.md`, `raw/notes/2026-10-17-module-build-http-close-verification.md` і capture продовження; оновлено [[module-build-executable-architecture]], hubs, [[waiting]], [[index]], audit delta.
+764 unit/contract tests, PG/browser drills; negative lifecycle evidence збережено, не all-done. Нової міжпроєктної policy/теми немає: реалізація існуючого рішення.
+qmd не переіндексовано: CLI update запускає сторонні custom commands, включно з git pull; це не авторизовано цим ingest.
+
+## [2026-10-17] ingest | module.build — commit і clean-input verification
+
+Код `f898290` локально; fresh staged copy: npm ci/lint/type/arch/docs і 764 тести PASS; повторні PG/full-stack PASS. Джерело `raw/notes/2026-10-17-module-build-release-gates-commit.md`.
+Audit #39 закрито локально, #38 не оголошено повністю вирішеним; нові wiki links валідні, два старі log targets відсутні. Push/deploy не виконано; policies у [[waiting]].
+
+## [2026-10-17] ingest | module.build — invite-only і sharing як у Figma
+
+Capture: `raw/notes/2026-10-17-module-build-invite-only-figma-sharing.md`; invite-only погоджено, Figma file navigation відокремлено від prototype-only за офіційною документацією.
+Оновлено [[module-build-executable-architecture]], [[module-build]], журнал, [[me]], [[waiting]], [[index]]. Це план доступу, не виконана зміна runtime; міжпроєктної policy/нової теми немає.
+qmd refresh лишається невиконаним через сторонні custom update commands (див. попередній ingest); код застосунку не змінювався.
+
+## [2026-10-17] ingest | module.build — invite-only runtime
+
+Код `d986c18` локально: signup gate + atomic accept; 764 основні, 48 PG, 3 full-stack і pinned UI пройшли. Capture: `raw/notes/2026-10-17-module-build-invite-registration-implementation.md`.
+Оновлено architecture/hub/log/me/waiting/index; preview не закрито, запитано policy старих public media URL. Міжпроєктної decision/нової theme немає; без push/deploy.
+qmd refresh не виконано через описані вище сторонні custom update commands; це не заважає файловій wiki, але пошуковий індекс може відставати.
+
+## [2026-10-17] ingest | module.build — protected preview
+
+Код `8eb3fd4` локально: server-side selected-page DTO, source WS denial, scoped comments/revocation; 770 основних, 52 access PG, 3 persistence PG, 4 full-stack і pinned UI пройшли. Початкові failures збережено в capture.
+План — `raw/notes/2026-10-17-module-build-protected-preview-plan.md`, результат — `raw/notes/2026-10-17-module-build-protected-preview-implementation.md`; оновлено architecture/hub/log/me/waiting/index. Нової міжпроєктної decision/theme немає: реалізація погодженого доступу.
+Public media policy й embedded compatibility лишаються відкритими; без push/deploy. qmd refresh пропущено через сторонні custom git-pull commands, пошуковий індекс може відставати.
+
+## [2026-10-17] ingest | module.build — preview refresh/navigation
+
+Код `2210186` локально: видалений слайд/scope reset, thumbnail URL cleanup, PREVIEW-AC6. До fix новий browser case падав; після — 4 full-stack, 770 основних і pinned UI PASS, snapshots незмінні.
+План і результат: `raw/notes/2026-10-17-module-build-preview-refresh-plan.md`, `raw/notes/2026-10-17-module-build-preview-refresh-implementation.md`; оновлено architecture/hub/project log/me/waiting/index. Нової міжпроєктної decision/theme немає.
+Public media policy лишається відкритою; без push/deploy. qmd refresh пропущено через сторонні custom git-pull commands, індекс може відставати.
+
+## [2026-10-17] ingest | module.build — private document media
+
+`191d749` локально: ownership, selected-page binary scope, export guard і migration 0002; 771 основний тест, 58 access PG, 8 migration PG, backup/persistence, 4 full-stack і pinned UI пройшли. Capture: `raw/notes/2026-10-17-module-build-private-media-implementation.md`, план: `raw/notes/2026-10-17-module-build-private-media-plan.md`.
+Оновлено architecture/hub/project log/me/waiting/index; рішення media policy погоджене, legacy ownership/cache rollout лишається окремим. Початкові failures і межі записано; без push/deploy, нової міжпроєктної decision/theme немає.
+qmd refresh пропущено через сторонні custom git-pull commands: індекс може відставати. Frontmatter, нові links/sources, raw immutability і diff whitespace перевірено.
+
+## [2026-10-17] ingest | module.build — read-only legacy media inventory
+
+`744e5da` локально: DB/disk inventory без автоматичних grants; 773 основні, 9 migration/inventory PG і 3 persistence PG пройшли. План/докази: `raw/notes/2026-10-17-module-build-media-inventory-plan.md`, `raw/notes/2026-10-17-module-build-media-inventory-implementation.md`.
+Оновлено architecture/hub/project log/me/waiting/index; runtime незмінний, реальні дані не сканували, потрібна restored copy та незалежний ownership review. Без push/deploy; нової міжпроєктної decision/theme немає.
+Frontmatter/new links/sources/raw immutability/whitespace перевірено. qmd refresh пропущено через сторонні custom git-pull commands, індекс може відставати.
+
+## [2026-10-17] ingest | module.build — authorized local media copy and scan
+
+За дозволом «давай» скопійовано локальні DB/assets; 26 таблиць і 4 691 файл звірено, SELECT-only scan відновленої копії завершено. 27 assets потребують review, 31 orphan file, 4 595 rows без відомих зв'язків; немає migration journal. Джерела: `raw/notes/2026-10-17-module-build-local-media-copy-plan.md`, `raw/notes/2026-10-17-module-build-local-media-copy-result.md`.
+Оновлено architecture/hub/project log/me/waiting/index; оригінал/ownership незмінні, тимчасову DB прибрано, приватні artifacts не в git. Не атомарний backup; schema adoption/provenance/rollout залишаються. Нової міжпроєктної decision/theme немає.
+qmd refresh пропущено через сторонні custom git-pull commands, індекс може відставати. Runtime не змінено, application suites не перезапускали; copy/restore/inventory, цілісність dump/assets, frontmatter/new links/sources/raw immutability/append-only log/whitespace перевірено.
+
+## [2026-10-17] ingest | module.build — restored schema and provenance review
+
+План/результат: `raw/notes/2026-10-17-module-build-schema-provenance-plan.md`, `raw/notes/2026-10-17-module-build-schema-provenance-result.md`. Catalog baseline match на копії; untracked check відмовляє. Ще 15 shader recent refs: review тепер 42 assets, unclassified 4 580; owners не підтверджено.
+Оновлено architecture/hub/project log/me/waiting/index, historical capture збережено. Оригінал не підключали, grants/journal не писали, тимчасові DB прибрано. Runtime/suites незмінні; нової міжпроєктної decision/theme немає.
+qmd refresh пропущено через сторонні custom git-pull commands, індекс може відставати. Подальший план: tests-first shader extraction, незалежний ownership review, погоджена adoption rehearsal на копії; без push/deploy.
+
+## [2026-10-17] ingest | module.build — shader media extraction and rescan
+
+`f8662a6`: shader current/recent refs без ширшого preview; 775 основних + 71 PG, lint/type/arch/docs PASS. План/докази: `raw/notes/2026-10-17-module-build-shader-media-plan.md`, `raw/notes/2026-10-17-module-build-shader-media-implementation.md`.
+Оновлено architecture/hub/project log/me/waiting/index. Retained-copy scan підтвердив 15 додаткових assets (42 review); оригінал/права незмінні, тимчасову DB прибрано. Без push/deploy; owners/adoption відкриті, нової міжпроєктної decision/theme немає.
+Frontmatter/new links/sources/raw immutability/append-only log/whitespace перевірено. qmd refresh пропущено через сторонні custom git-pull commands, індекс може відставати.
+
+## [2026-10-17] ingest | module.build — baseline adoption preparation
+
+`f42848b`: runbook і synthetic 0001/0002 rollback/retry; 775 основних + 11 migration/inventory PG, lint/type/arch/docs PASS. Джерела: `raw/notes/2026-10-17-module-build-adoption-preparation-plan.md`, `raw/notes/2026-10-17-module-build-adoption-preparation-result.md`.
+Оновлено architecture/hub/project log/me/waiting/index; на реальних даних нічого не запускали, runtime незмінний. Окремий дозвіл на disposable restore/adoption очікується; owners/rollout не погоджені. Без push/deploy; нової міжпроєктної decision/theme немає.
+Frontmatter/new links/sources/raw immutability/append-only log/whitespace перевірено; qmd refresh пропущено через сторонні git-pull commands, індекс може відставати.
+
+## [2026-10-17] ingest | module.build — approved real-copy adoption rehearsal
+
+Дозвіл/докази: `raw/notes/2026-10-17-module-build-adoption-rehearsal-approval.md`, `raw/notes/2026-10-17-module-build-adoption-rehearsal-result.md`. На `f42848b` новий restore пройшов stamp rollback/adoption/0001–0002/repeat checks; старі 26 таблиць/202 колонки збережено, grants порожні.
+Оновлено architecture/hub/project log/me/waiting/index; дозвіл на rehearsal закрито. Original DB не підключали, retained bytes незмінні, temporary DB прибрано. Owners/rollout відкриті; runtime і app suites незмінні, без push/deploy, нової міжпроєктної decision/theme немає.
+Початковий one-off comparison failure збережено; frontmatter/new links/sources/raw immutability/append-only log/whitespace перевірено. qmd refresh пропущено через сторонні git-pull commands, індекс може відставати.
+
+## [2026-10-17] ingest | module.build — private owner-review packet
+
+Джерела: `raw/notes/2026-10-17-module-build-owner-review-plan.md`, `raw/notes/2026-10-17-module-build-owner-review-result.md`. 42 offline previews, 6 files/2 teams; 11 archive byte matches, 0 owner approvals/grants. Chromium report QA пройшло; tracked runtime незмінний.
+Оновлено architecture/hub/project log/me/waiting/index. Private reports поза Git; restored metadata read-only, original/capture незмінні, temporary DB прибрано. Потрібні точні owner decisions; без push/deploy, нової міжпроєктної decision/theme немає.
+Frontmatter/new links/sources/raw immutability/append-only log/whitespace перевірено. qmd refresh пропущено через сторонні git-pull commands, індекс може відставати.
+
+## [2026-10-17] ingest | module.build — backup restore preflight
+
+`c96115f`: 793 основні тести + 1 owned PG drill із 6 відмовами до target writes; hard links та неповні bundles закрито. Джерела: `raw/notes/2026-10-17-module-build-backup-preflight-plan.md`, `raw/notes/2026-10-17-module-build-backup-preflight-result.md`.
+Оновлено architecture/hub/project log/me/waiting/index. Owner review відкладено за командою перейти далі; grants/original DB незмінні. Synthetic container/volume прибрано; без push/deploy, нової міжпроєктної decision/theme немає.
+Frontmatter/new links/sources/raw immutability/append-only log/whitespace перевірено; qmd refresh пропущено через сторонні git-pull commands, індекс може відставати.
+
+## [2026-10-17] ingest | module.build — in-flight shutdown
+
+`5bbc61b` + `eb36b2c`: SIGTERM дочекався admitted restore/PG commit; 793 тести + 5 full-stack cases, фінальні type/lint/arch/docs PASS. Джерела: `raw/notes/2026-10-17-module-build-inflight-shutdown-plan.md`, `raw/notes/2026-10-17-module-build-inflight-shutdown-result.md`.
+Оновлено architecture/hub/project log/me/waiting/index; початковий fixture typecheck failure і виправлення збережено. Runtime/original data/grants незмінні, temporary containers/volumes прибрано; без push/deploy, нової міжпроєктної decision/theme немає.
+Frontmatter/new links/sources/raw immutability/append-only log/whitespace перевірено; qmd refresh пропущено через сторонні git-pull commands, індекс може відставати.
+
+## [2026-10-17] ingest | module.build — shutdown storage faults
+
+`1b168a2`: SQL rejection/blocked save дають exit 1 без saved; committed data/recovery збережені. 793 основні + 7 full-stack тести, type/lint/arch/docs PASS. План/докази: `raw/notes/2026-10-17-module-build-shutdown-faults-plan.md`, `raw/notes/2026-10-17-module-build-shutdown-faults-result.md`.
+Оновлено architecture/hub/project log/me/waiting/index. Початковий run 6 PASS/1 FAIL і виправлення TCP probe задокументовано; runtime/real data/grants незмінні, owned containers/volumes прибрано. Без push/deploy, нової міжпроєктної decision/theme немає; owners відкладено.
+Frontmatter/new links/sources/raw immutability/append-only log/whitespace перевірено; qmd refresh пропущено через сторонні git-pull hooks, індекс може відставати.
+
+## [2026-10-17] ingest | module.build — pending WebSocket shutdown
+
+`c3c5a8c`: pending WS commit/deadline gate, 793 основні + 9 full-stack тести, build/type/lint/arch/docs PASS. Джерела: `raw/notes/2026-10-17-module-build-ws-shutdown-plan.md`, `raw/notes/2026-10-17-module-build-ws-shutdown-result.md`; початкові 2 failures й уточнення subscription/transport close збережено.
+Оновлено architecture/hub/project log/me/waiting/index; runtime/real data/grants незмінні, owned containers/volumes прибрано. Без push/deploy, нової міжпроєктної decision/theme немає; owners відкладені, далі pre-store debounce.
+Frontmatter/new links/sources/raw immutability/append-only log/whitespace перевірено; qmd refresh пропущено через сторонні git-pull hooks, індекс може відставати.
+
+## [2026-10-17] ingest | module.build — pre-store debounce shutdown
+
+`502701f`: accepted/pre-SQL signal gate + frozen-clock native flush, 794 основні + 10 full-stack тести, build/type/lint/arch/docs PASS. Джерела: `raw/notes/2026-10-17-module-build-debounce-shutdown-plan.md`, `raw/notes/2026-10-17-module-build-debounce-shutdown-result.md`; initial AC9 timeout/zero-delay correction збережено.
+Оновлено architecture/hub/project log/me/waiting/index; runtime/real data/grants незмінні, owned container/volume прибрано. Без push/deploy, нової міжпроєктної decision/theme немає; owners відкладені, далі multi-document drain.
+Frontmatter/new links/sources/raw immutability/append-only log/whitespace перевірено; qmd refresh пропущено через сторонні git-pull hooks, індекс може відставати.
+
+## [2026-10-17] ingest | module.build — multi-document shutdown
+
+`40b5b8a`: два документи commit під час блокування третього; release/deadline та fresh reload PASS. 794 основні + 12 full-stack тести, build/type/lint/arch/docs PASS. Джерела: `raw/notes/2026-10-17-module-build-multidoc-shutdown-plan.md`, `raw/notes/2026-10-17-module-build-multidoc-shutdown-result.md`.
+Оновлено architecture/hub/project log/me/waiting/index; runtime/real data/grants незмінні, owned container/volume прибрано. Без push/deploy, нової міжпроєктної decision/theme немає; owners відкладені, далі pool saturation/queued writes, не capacity target.
+Frontmatter/new links/sources/raw immutability/append-only log/whitespace перевірено; qmd refresh пропущено через сторонні git-pull hooks, індекс може відставати.
+
+## [2026-10-17] ingest | module.build — pool-saturated shutdown
+
+`d940800`: queued save release/deadline під зайнятим пулом, 795 основних + 5 PG тестів, type/lint/arch/docs PASS; initial typecheck correction збережено. Джерела: `raw/notes/2026-10-17-module-build-pool-shutdown-plan.md`, `raw/notes/2026-10-17-module-build-pool-shutdown-result.md`.
+Оновлено architecture/hub/project log/me/waiting/index; runtime/real data/grants незмінні, owned containers/volumes прибрано. Без push/deploy, нової міжпроєктної decision/theme немає; owners відкладені, далі authorization-pending WS. Direct-input gate не замінює full-stack.
+Frontmatter/new links/sources/raw immutability/append-only log/whitespace перевірено; qmd refresh пропущено через сторонні git-pull hooks, індекс може відставати.
+
+## [2026-10-17] ingest | module.build — authorization-pending shutdown
+
+`4bdc515`: blocked session check/browser edit і native late allow/denial, 797 основних + 13 full-stack тестів, build/type/lint/arch/docs PASS. Джерела: `raw/notes/2026-10-17-module-build-auth-shutdown-plan.md`, `raw/notes/2026-10-17-module-build-auth-shutdown-result.md`.
+Оновлено architecture/hub/project log/me/waiting/index; runtime/real data/grants незмінні, owned container/volume прибрано. Без push/deploy, нової міжпроєктної decision/theme немає; owners відкладені. Далі authorization SQL до deadline; guard cancellation не означає SQL cancellation.
+Frontmatter/new links/sources/raw immutability/append-only log/whitespace перевірено; qmd refresh пропущено через сторонні git-pull hooks, індекс може відставати.
+
+## [2026-10-17] ingest | module.build — authorization deadline
+
+`caf1004`: blocked session SELECT до database deadline/exit 1, без хибного saved, prior state пережив restart. 797 основних + 14 full-stack тестів, build/type/lint/arch/docs PASS. Джерела: `raw/notes/2026-10-17-module-build-auth-deadline-plan.md`, `raw/notes/2026-10-17-module-build-auth-deadline-result.md`.
+Оновлено architecture/hub/project log/me/waiting/index; runtime/real data/grants незмінні, owned container/volume прибрано. Без push/deploy, нової міжпроєктної decision/theme немає; owners відкладені, далі authenticated HTTP за зайнятим DB pool.
+Frontmatter/new links/sources/raw immutability/append-only log/whitespace перевірено; qmd refresh пропущено через сторонні git-pull hooks, індекс може відставати.
+
+## [2026-10-18] ingest | module.build — HTTP pool shutdown
+
+`6fdf434`: 10 blocked readers + admitted PATCH, release/deadline/fresh reload PASS; 797 основних + 16 full-stack тестів, build/type/lint/arch/docs PASS. Джерела: `raw/notes/2026-10-18-module-build-http-pool-plan.md`, `raw/notes/2026-10-18-module-build-http-pool-result.md`.
+Оновлено architecture/hub/project log/me/waiting/index; runtime/real data/grants незмінні, обидві test DB прибрано. Без push/deploy, нової міжпроєктної decision/theme немає; owners відкладені, далі readiness/liveness за зайнятим pool.
+Frontmatter/new links/sources/raw immutability/append-only log/whitespace перевірено; qmd refresh пропущено через сторонні git-pull hooks, індекс може відставати.
+
+## [2026-10-18] ingest | module.build — readiness pool recovery
+
+`5b2fb57`: два full-pool cycles, readiness/liveness/recovery без restart PASS; 798 основних + 17 full-stack тестів, build/type/lint/arch/docs PASS. Джерела: `raw/notes/2026-10-18-module-build-readiness-pool-plan.md`, `raw/notes/2026-10-18-module-build-readiness-pool-result.md`.
+Оновлено architecture/hub/project log/me/waiting/index; runtime/real data/grants незмінні, test DB прибрано. Без push/deploy, нової міжпроєктної decision/theme немає; owners відкладені, далі актуалізація secret/dependency gates.
+Frontmatter/new links/sources/raw immutability/append-only log/whitespace перевірено; qmd refresh пропущено через сторонні git-pull hooks, індекс може відставати.
+
+## [2026-10-18] ingest | module.build — security gates refresh
+
+`d6e528c`: Gitleaks 227 local commits/Git-visible worktree без знайдених збігів секретів; audit 0 high/critical, три залишкові advisories. 1 security + 5 focused тестів, arch/docs PASS; runtime/packages незмінні, повні suite не перезапускалися.
+Джерела: `raw/notes/2026-10-18-module-build-security-refresh-plan.md`, `raw/notes/2026-10-18-module-build-security-refresh-result.md`.
+Оновлено architecture/hub/project log/me/waiting/index; без live/grants/push/deploy, нової міжпроєктної decision/theme немає. Далі KaTeX compatibility/trust-regression pilot; owners відкладені.
+Frontmatter/new links/sources/raw immutability/append-only log/whitespace перевірено; qmd refresh пропущено через сторонні git-pull hooks, індекс може відставати.
+
+## [2026-10-18] ingest | module.build — KaTeX mitigation
+
+`08b534f`: KaTeX 0.18.2, trust/Mermaid gates, 799 основних + 6 focused тестів і два clean UI runs PASS; audit лишає дві advisories, 0 high/critical/low. Джерела: `raw/notes/2026-10-18-module-build-katex-plan.md`, `raw/notes/2026-10-18-module-build-katex-result.md`.
+Оновлено architecture/hub/project log/me/waiting/index; без live/grants/push/deploy. Наступне — Drizzle/tooling review; owners відкладені, нової міжпроєктної decision/theme немає.
+Frontmatter/sources/new links/raw immutability/append-only log/whitespace перевірено; qmd refresh пропущено через сторонні pull hooks, індекс може відставати.
+
+## [2026-10-18] ingest | module.build — Drizzle/esbuild mitigation
+
+`126d392`: scoped esbuild 0.25.12, 803 основні тести, 11 PG і clean UI/tooling checks PASS; одна advisory лишилася. Джерела: `raw/notes/2026-10-18-module-build-drizzle-security-plan.md`, `raw/notes/2026-10-18-module-build-drizzle-security-approach.md`, `raw/notes/2026-10-18-module-build-drizzle-security-result.md`.
+Оновлено architecture/hub/project log/me/waiting/index; без live/grants/push/deploy. Далі sprintf/Mammoth review; owners відкладені, нової міжпроєктної decision/theme немає.
+Frontmatter/sources/new links/raw immutability/append-only log/whitespace перевірено; qmd refresh пропущено через сторонні pull hooks, індекс може відставати.
+
+## [2026-10-18] ingest | module.build — Mammoth dependency mitigation
+
+`552c434`: sprintf-js видалено scoped argparse override, Mammoth незмінний; 806 основних і clean UI/CLI checks PASS, audit 0 known findings. Джерела: `raw/notes/2026-10-18-module-build-mammoth-security-plan.md`, `raw/notes/2026-10-18-module-build-mammoth-security-approach.md`, `raw/notes/2026-10-18-module-build-mammoth-security-result.md`.
+Оновлено architecture/hub/project log/me/waiting/index; без live/grants/push/deploy. Далі attachment resource limits; owners відкладені, нової міжпроєктної decision/theme немає.
+Frontmatter/sources/new links/raw immutability/append-only log/whitespace перевірено; qmd refresh пропущено через сторонні pull hooks, індекс може відставати.
+
+## [2026-10-18] ingest | Otie — готовність до Mac App Store
+
+Джерело: `raw/notes/2026-10-18-otie-app-store-readiness.md`; створено [[otie]], [[otie-log]] і [[2026-10-18-otie-app-store-readiness]], оновлено me/index.
+Чотири P1 і критерії подання зафіксовано; waiting перечитано, нових питань до власника не виникло; міжпроєктного рішення чи нового наскрізного патерну немає.
+Посилання/frontmatter/raw immutability/append-only log/whitespace перевірено; qmd refresh пропущено через відомі сторонні update hooks, індекс може відставати.
+
+## [2026-10-18] ingest | module.build — обмежений Word-імпорт
+
+`40b1242`: MB-DOCX-001, worker/ZIP budgets/deadline; 821 основний тест, clean build/production-worker/browser/visual PASS, audit 0 known findings. Джерела: `raw/notes/2026-10-18-module-build-docx-limits-plan.md`, `raw/notes/2026-10-18-module-build-docx-limits-result.md`.
+Оновлено architecture/hub/project log/me/waiting/index зі збереженням Otie ingest; без live/grants/push/deploy. Далі PDF/text/HTML і batch limits; нової міжпроєктної decision/theme немає.
+Frontmatter/sources/new links/raw immutability/append-only log/whitespace перевірено; qmd refresh пропущено через сторонні pull hooks, індекс може відставати.
+
+## [2026-10-18] ingest | module.build — ліміти документів і пакетів вкладень
+
+`69873c6`: MB-ATTACHMENTS-001, PDF/text/HTML/batch guards; 841 тест і clean build/4 production/3 browser/2 visual PASS. Джерела: `raw/notes/2026-10-18-module-build-attachment-limits-plan.md`, `raw/notes/2026-10-18-module-build-attachment-limits-result.md`.
+Оновлено architecture/hub/project log/me/waiting/index, Otie збережено; без live/grants/push/deploy. Далі decoded-image limits/cancellation; нових owner questions, міжпроєктної decision/theme немає.
+Frontmatter/sources/links/raw immutability/append-only log/whitespace перевірено; qmd refresh пропущено через сторонні pull hooks, індекс може відставати.
+
+## [2026-10-18] ingest | module.build — картинки й скасування імпорту
+
+`1adf25e`: MB-IMAGES-001, image worker/preflight/output budgets і Cancel; 865 тестів та clean build/5 production/3 browser/2 visual PASS. Джерела: `raw/notes/2026-10-18-module-build-image-limits-plan.md`, `raw/notes/2026-10-18-module-build-image-limits-result.md`.
+Оновлено architecture/hub/project log/me/waiting/index, Otie збережено; без live/grants/push/deploy. Далі серверні JSON/text budgets; нових owner questions чи міжпроєктної decision/theme немає.
+Frontmatter/sources/links/raw immutability/append-only log/whitespace перевірено; qmd refresh пропущено через сторонні pull hooks, індекс може відставати.
+
+## [2026-10-18] ingest | module.build — серверні JSON/text ліміти
+
+`55a4f22`: MB-REQUEST-BUDGETS-001; 874 тести + 61 owned-PG + 17 full-stack + 5 production PASS. Джерела: `raw/notes/2026-10-18-module-build-request-budgets-plan.md`, `raw/notes/2026-10-18-module-build-request-budgets-result.md`.
+Оновлено architecture/hub/project log/me/waiting/index, Otie збережено; без live/grants/push/deploy. Далі chat autosave errors/retry; нових owner questions чи міжпроєктної decision/theme немає.
+Frontmatter/sources/new links/raw immutability/append-only log/whitespace перевірено; qmd refresh пропущено через сторонні pull hooks, індекс може відставати.
+
+## [2026-10-18] ingest | module.build — видиме збереження чату
+
+`42919ac`: MB-CHAT-SAVE-001; 878 тестів + 5 owned-PG + clean build/5 production/3 browser/2 visual PASS. Джерела: `raw/notes/2026-10-18-module-build-chat-save-plan.md`, `raw/notes/2026-10-18-module-build-chat-save-result.md`.
+Оновлено architecture/hub/project log/me/waiting/index, Otie збережено; без live/grants/push/deploy. Далі create/load/delete errors; нових owner questions чи міжпроєктної decision/theme немає.
+Frontmatter/sources/links/raw immutability/append-only log/whitespace перевірено; qmd refresh пропущено через сторонні pull hooks, індекс може відставати.
+
+## [2026-10-22] ingest | pomalu — правила продуктових візуалізацій
+
+Capture вимог у `raw/projects/pomalu/2026-10-22-visual-rules.md`; створено [[pomalu]], [[pomalu-log]] і AGENTS.md проєкту з маршрутом із кореня. Оновлено [[me]] та [[index]].
+Перевірено [[waiting]]: нових питань до власника не додано, поточні вимоги достатні для роботи. Якість останнього рендера не позначена як прийнята.
+
+## [2026-10-22] ingest | pomalu — еталон темної пляшки
+
+Збережено оригінал вибраної користувачем пляшки й capture у `raw/projects/pomalu/2026-10-22-dark-bottle-reference-selection.md`. Оновлено AGENTS.md, [[pomalu]], [[pomalu-log]], [[me]] та [[index]]; v5 позначено як невідповідну еталону форми.
+Перевірено [[waiting]]: нових питань немає; міжпроєктних рішень/тем цей вибір не додає.
+
+## [2026-10-22] ingest | pomalu — контроль кришки
+
+Capture і два оригінальні приклади дефекту збережено в raw/projects/pomalu; AGENTS.md доповнено окремою перевіркою кришки. Оновлено [[pomalu]], [[pomalu-log]], [[me]], [[index]]. Нових питань у [[waiting]] та міжпроєктних рішень немає.
+
+## [2026-10-22] ingest | pomalu — різні ракурси
+
+Capture і скриншот надто подібної серії збережено; оновлено AGENTS.md, [[pomalu]], [[pomalu-log]], [[me]], [[index]]. Реальний кут камери перевіряти за результатом; кроп і зсув не вважати новим ракурсом. Нових питань у [[waiting]] або міжпроєктних рішень немає.
+
+## [2026-10-22] ingest | pomalu — зсув і масштаб дозволені
+
+Capture уточнення збережено; AGENTS.md, [[pomalu]], [[pomalu-log]], [[me]], [[index]] виправлено. Різноманітність дозволена через кут, зсув, масштаб і кроп; правильна геометрія обов’язкова всюди. Нових питань у [[waiting]] та міжпроєктних рішень немає.
+
+## [2026-10-22] ingest | pomalu — референс лише форми
+
+Новий референс і дослівне уточнення збережено в raw/projects/pomalu; AGENTS.md, [[pomalu]], [[pomalu-log]], [[me]], [[index]] оновлено. З референсу переносити лише форму скла; червона етикетка й виправлена кришка лишаються. Питання про білу етикетку вирішене в чаті, нового запису в [[waiting]] не потрібно.
+
+## [2026-10-22] ingest | pomalu — динаміка композицій
+
+[Capture](../raw/projects/pomalu/2026-10-22-dynamic-composition-rule.md): діагоналі, сильні зміни масштабу, крупні кропи й асиметрія замість статичної серії. Оновлено правила, [[pomalu]], [[pomalu-log]], [[me]], [[index]] та окрему нотатку пам’яті агента. Нових питань у [[waiting]] чи міжпроєктних рішень немає.
+
+## [2026-10-22] ingest | pomalu — змішана серія
+
+[Capture](../raw/projects/pomalu/2026-10-22-mixed-composition-rule.md): мікс статики/динаміки й загальних/крупних планів замість суцільної динаміки. Оновлено AGENTS.md, [[pomalu]], [[pomalu-log]], [[me]], [[index]] і нотатку пам’яті. Нових питань у [[waiting]] або міжпроєктних рішень немає.
+
+## [2026-10-22] ingest | pomalu — геометрія в нахилі
+
+[Capture](../raw/projects/pomalu/2026-10-22-tilted-geometry-rule.md): посилити контроль прямої осі тари й геометрії етикетки в нахилених кадрах. Оновлено AGENTS.md, [[pomalu-log]], [[index]]. [[me]] перечитано: чинна вимога правильної геометрії охоплює уточнення, нової зміни стану немає; нових питань у [[waiting]] немає.
+
+## [2026-10-22] ingest | pomalu: копія за варіантом
+
+[Джерело](../raw/projects/pomalu/2026-10-22-variant-copy-rule.md): світлий Slightly sparkling / Ready to drink; темний Still / Ready to mix. Оновлено [[pomalu]], правила та [[pomalu-log]]. Me перечитано, загальний стан не змінився; нових питань для waiting немає. Виправлено шість світлих кадрів банки, старі світлі пляшки залишаються історичними.
+Пошук: qmd update перервано до matviiv-wiki через відсутній upstream у сторонній ddd-wiki; переіндексація цього запису не підтверджена.
+
+## [2026-10-22] ingest | pomalu — етикетка за геометрією банки
+
+[Capture та негативні приклади](../raw/projects/pomalu/2026-10-22-can-label-conformity-rule.md) збережено. Оновлено AGENTS.md, [[pomalu]], [[pomalu-log]] та [[index]]: контроль прилягання, кривизни країв і типографіки за поверхнею банки, особливо в нахилі й макро. Два показані кадри відхилені; перегенерації не було.
+[[me]] перечитано: загальний стан не змінився; нових питань у [[waiting]] і міжпроєктних рішень немає.
+Пошук: qmd update знову зупинився на сторонній ddd-wiki без upstream до індексації matviiv-wiki; пошуковий індекс цього уточнення не оновлено.
+
+## [2026-10-22] ingest | pomalu — текст на поверхні банки
+
+За прямою вимогою Богдана збережено дефект і правило проєкції всіх написів на циліндр; оновлено AGENTS.md, хаб, журнал та індекс. `me.md` перечитано: активний pomalu вже відображений, зміна технічна; нових питань для waiting немає. Правило стосується лише pomalu, окреме міжпроєктне рішення чи тема не потрібні.
+
+## [2026-10-23] ingest | pomalu — експерименти Blender → AI
+
+[Capture](../raw/notes/2026-10-23-pomalu-3d-ai-experiments.md) і знімок метаданих/прев’ю збережено; [[2026-10-23-pomalu-3d-ai-experiments]] пов’язано з [[pomalu]], [[pomalu-log]], [[me]], [[waiting]] та [[index]].
+Прямі рендери відділено від AI й апскейлу; загальні звіти не є по-рядковим QA тексту. Нових міжпроєктних рішень або окремої наскрізної теми немає: матеріал стосується одного паковання; повні бінарні артефакти лишаються локальними.
+
+## [2026-10-23] ingest | pomalu — каталог серій і handheld v2
+
+[Capture](../raw/notes/2026-10-23-pomalu-handheld-new-label.md) і знімок metadata/SHA-256 шести серій збережено; [[2026-10-23-pomalu-render-series]] пов’язано з хабом, журналом, правилами, me, waiting та index. Handheld v2 — остання видана редакція; не затверджений майстер.
+Робочі PNG/ZIP лишаються локально, у git — документація, метадані та референси. Окреме міжпроєктне рішення чи тема не створюються: уточнення стосується одного проєкту.
+Перевірено локальні посилання, 102 SHA-256, незмінність попередніх raw і записів журналів; Whitespace змінених wiki-сторінок чистий; staged-перевірка показала 5 кінцевих порожніх рядків у дослівних raw-копіях export.py — джерела не нормалізовано. `qmd update` успішний; `qmd embed -c matviiv-wiki` оновив 296 chunks / 9 документів.
+
+## [2026-10-29] capture | matviiv.design — аудит, виправлення, SPEC.md
+
+Сесія в `~/matviiv.design` («запусти сайт matviiv design» → «досліди баги і як можна оптимізувати сайт» → «фіксани все» → «напиши спеки до проекту» → «і зафіксуй всю роботу у wiki»).
+Записано [raw](../raw/projects/matviiv-design/2026-10-29-site-audit-and-fixes.md): 12 знахідок, правки по файлах, Lighthouse до/після (mobile 70 → 100, a11y 91 → 96, JS 324 → 189 KB gzip), SPEC.md, що лишилось Богдану. Зміни в репозиторії сайту не закомічені.
+
+## [2026-10-29] ingest | matviiv.design — хаб у формат «Зараз / Наступний крок», журнал, огляд, рішення
+
+Хаб [[matviiv-design]] перебудовано: стан 2026-09-12 і старі «Відкриті питання» перенесено у новий [[matviiv-design-log]] і [[waiting]]. Огляд — [[2026-10-29-matviiv-design-audit]]. Рішення [[2026-10-29-site-static-lazy-sentry-woff2]] (статика, Sentry лише з error boundary, woff2) — ухвалене Claude під «фіксани все», міжпроєктним стане лише після переносу у стартер-кіт, це питання у [[waiting]].
+[[me]]: «Зараз (2026-10-29)», рядок активного проекту, найстарше питання. [[waiting]]: розділ matviiv.design — шість питань від 2026-10-29 і два від 2026-09-12 з хаба. Тема не створена: «документація відстає від коду» (README сайту) поки з одним джерелом.
+Пошук: `qmd update` знову обірвався на сторонній `ddd-wiki` (тепер через unstaged changes у тій wiki, не upstream); колекцію `matviiv-wiki` перестворено — 456 файлів, 11 контекстів повернуто і 2 додано (`raw/projects/matviiv-design`, `wiki/projects/matviiv-design`); `qmd embed -c matviiv-wiki` переембедив лише змінене: 281 chunks / 9 документів за 1 хв 28 с, решта векторів збереглась за хешами; пошук по нових сторінках працює (перевірено).
+
+## [2026-10-29] capture | paper-dream і Вахта — розбори сайтів, рушій, вибір історії, 3D-драфт
+
+Сесія почалась у wiki, робота йшла в `~/technique-lab`, `~/projects/paper-dream`, `~/projects/cher-ami`, `~/projects/vakhta`
+(«ти можеш повторити то як це зроблені сцени nocturnaldream.com» → … → «зафіксуй все у wiki що ми зробили»).
+Записано [paper-dream](../raw/projects/paper-dream/2026-10-29-nocturnaldream-teardown-and-paper-dream.md) (розбори
+nocturnaldream.com і daoism.systems, техніка scene-flow, сайт, ресерч Awwwards) і
+[vakhta](../raw/projects/vakhta/2026-10-29-3d-draft-session.md) (вибір історії, коміти 77fd147 → 5315d79, що зроблено
+за запитами, що не перевірено); копії `STORY.md` і відкинутого драфту Cher Ami — у `raw/projects/vakhta/`.
+
+## [2026-10-29] capture | wahta.life — сценарій
+
+Богдан надіслав документ Claude Docs «wahta.life — сценарій» («ознайомся з ось цим сценарієм та заплануй розробку. роби
+на окремій гілці»). Текст переведено в markdown як є: [raw](../raw/projects/vakhta/2026-10-29-wahta-life-scenario.md).
+План розробки — `~/projects/vakhta/PLAN.md`, гілка `wahta-life`, коміт `6dfbbb4` (поза wiki).
+
+## [2026-10-29] ingest | paper-dream і Вахта — хаби, журнал, сценарій, рішення
+
+Нові сторінки: [[paper-dream]] (на паузі, рушій пішов у Вахту), [[vakhta]] (хаб «Зараз / Наступний крок»),
+[[vakhta-log]], [[wahta-life-scenario]] (тип source, з суперечностями проти `STORY.md`),
+[[2026-10-29-vakhta-story-tsykhovych]] (рішення про історію; очікування — міжнародне прочитання і ризик згоди).
+[[me]]: «Зараз», активний проект, відкриті питання. [[waiting]]: розділ «Вахта» з шістьма питаннями плану, paper-dream у
+«Інших проектах». Тема не створена: «скріншоти розширення брешуть для WebGPU-канви» має лише одне raw-джерело у цій wiki
+(друге — у пам'яті Claude Code про module.build-next, не у `raw/`). Сторінки `analysis/` для розборів чужих сайтів не
+створені: розбори лежать усередині [[paper-dream]] як «Звідки».
+
+## [2026-10-29] capture | wahta.life — збірка за сценарієм
+
+«Роби тоді по сценарію»: сесія у `~/projects/vakhta`, гілка `wahta-life`, коміти `6fd29ea` (каркас усього сценарію) і
+`9d43381` (розділ VI). Записано як [raw](../raw/projects/vakhta/2026-10-29-wahta-life-build-session.md): що зроблено за
+етапами, що перевірено кадрами, пастки, що не зроблено.
+
+## [2026-10-29] ingest | Вахта — збірка за сценарієм у хаб, журнал, me, waiting
+
+[[vakhta]]: «Зараз» — етапи 0–6 начорно, наступний крок — прохід Богдана зі звуком і калібрування. [[vakhta-log]]: запис
+сесії. [[me]]: «Зараз» і активний проект. [[waiting]]: два питання плану закреслено як зроблені за пропозицією (рейка і
+перемикач, погойдування), два нові (рядок на 13 слів, напрям ходи у шторм). Рішень і тем не додано: усе в межах одного
+проекту, патерн «автозаміна зачепила сам контейнер» має одне джерело.
+
+
+## [2026-10-30] capture | Вахта — світанок, фізика моря, дощ і сніг у повітрі, перепустка
+
+Ранкові правки Богдана у `~/projects/vakhta`, гілка `wahta-life`, коміт `7f51fc2`. Записано як
+[raw](../raw/projects/vakhta/2026-10-30-dawn-sea-weather.md): запит дослівно, знайдена помилка з `uv().y`, що
+зроблено, кадри, що під питанням.
+
+## [2026-10-30] ingest | Вахта — світанок і море у хаб, журнал, me, waiting
+
+[[vakhta]]: «Зараз» доповнено ранковою правкою і знайденою помилкою, у наступний крок додано тони неба;
+[[vakhta-log]] — новий запис; [[me]] — HEAD `7f51fc2`; [[waiting]] — два питання (тони неба, сторона сонця).
+
+## [2026-10-30] capture | Вахта — ніч у пролозі, журнал-книга, маяк за фото, кілометр молу
+
+Правки Богдана за ніч у `~/projects/vakhta`, гілка `wahta-life`, коміти `7af91da`, `b533ad4`, `c24af0e`,
+`65f8b1c`, `6c659a3` (сцена у воді за його текстом, двері, огляд кімнати). Записано як [raw](../raw/projects/vakhta/2026-10-30-night-prologue-ledger-lighthouse.md): запити
+дослівно, що зроблено, що перевірено кадрами, пастки, що під питанням.
+
+## [2026-10-30] ingest | Вахта — ніч, книга, маяк у хаб, журнал, me, waiting
+
+[[vakhta]]: «Зараз» доповнено нічною сесією, наступний крок — прохід Богдана зі звуком плюс два нові питання.
+[[vakhta-log]]: запис сесії. [[me]]: дата і рядок проекту. [[waiting]]: книга колесом чи кліком, гучність чайок,
+промінь 4 с чи Fl(3). Рішень і тем не додано: усе в межах одного проекту; пастка «інша людина у тій самій
+вкладці» має одне джерело — поки в raw.
+
+## [2026-10-30] capture | Вахта — вежа між дорогою і журналом, світло за променем, море з хвиль, запис моря, день
+
+Денна сесія в `~/projects/vakhta`, гілка `wahta-life`, коміти `7d6c923` (вежа за брифом, промінь на воді, море з форми
+хвиль, запис моря, промінь без зрізу, день у дві фарби) і `6472266` (денний друк щільний як нічний, сніг без кілець).
+Записано як [raw](../raw/projects/vakhta/2026-10-30-tower-sea-sound.md): бриф дослівно, п'ять запитів дослівно,
+що зроблено, що перевірено кадрами, пастки, що не зроблено.
+
+## [2026-10-30] ingest | Вахта — вежа, море, день у хаб, журнал, me, waiting
+
+[[vakhta]]: «Зараз» доповнено денною сесією, «Не перевірено» переписано, наступний крок — прохід вежі з `?at=`.
+[[vakhta-log]]: запис сесії. [[me]]: абзац «Зараз» і рядок проекту (HEAD `6472266`). [[waiting]]: сходи на маяк
+закреслено (зроблено за брифом), чотири нові питання (два спалахи, «шумне світло», `WHITE`/`ROOM`, тон зеніту).
+[[index]]: рядки vakhta. Рішень і тем не додано: усе в межах одного проекту.
+
+## [2026-10-30] capture | Вахта — обкладинка зі «Старт» і циклом доби, напис WAHTA, III від маяка, погода в IV
+
+Вечірня сесія в `~/projects/vakhta`, гілка `wahta-life`, коміти `98a3e88` (обкладинка, цикл, напис, III, IV, V, VI,
+сходи, день, звук) і `c9a7405` (кольори неба в градієнті напису). Записано як
+[raw](../raw/projects/vakhta/2026-10-30-cover-day-cycle-wordmark.md): двадцять запитів дослівно, що зроблено, що
+перевірено кадрами, пастки (clearRect під трансформацією, площина за кораблем), що не зроблено, відхилений
+титульний блок.
+
+## [2026-10-30] ingest | Вахта — обкладинка і напис у хаб, журнал, me, waiting
+
+[[vakhta]]: «Зараз» доповнено вечірньою сесією, «Не перевірено» переписано, наступний крок — прохід від обкладинки
+з повним циклом. [[vakhta-log]]: запис сесії. [[me]]: абзац «Зараз» (HEAD `c9a7405`). [[waiting]]: напрям ходи в III
+закреслено (вирішено словами Богдана), три нові питання (відтінки `DUSK` і напису, клік по порі доби й мобільний,
+звук до «Старт»). [[index]]: рядки vakhta. Рішень і тем не додано: усе в межах одного проекту; «тексти не додавати
+без запиту» має одне джерело — поки в raw і в пам'яті сесії.
+
+## [2026-10-30] ingest | paper-dream → dream: Vercel і GitHub
+
+На прохання Богдана проєкт перейменовано на `dream` (`3970422`) і залито: production
+https://dream-smoky-five.vercel.app у його команді Vercel `matviivdesign`, приватний репозиторій
+https://github.com/matviivdesign-dev/dream. Джерело — [raw](../raw/projects/paper-dream/2026-10-30-dream-vercel-github.md).
+[[paper-dream]]: шапка, «Зараз», сторінки проекту. [[index]]: рядок paper-dream. Рішень і тем не додано.
+
+## [2026-10-30] ingest | dream: репозиторій приєднано до Vercel
+
+На прохання Богдана `vercel git connect`: matviivdesign-dev/dream ↔ проєкт `dream` у `matviivdesign`; пуш у `main`
+деплоїть production. Джерело — [raw](../raw/projects/paper-dream/2026-10-30-dream-vercel-git-connect.md). [[paper-dream]]: «Зараз».
+
+## [2026-10-30] ingest | dream: звуки на сцену і музична скринька
+
+На «добав інші і різні звуки» і «ти якусь музику добав»: чотири голоси по сценах і музична скринька синтезом, коміт
+`f4c4735` у `~/projects/paper-dream`, не запушений. Джерело — [raw](../raw/projects/paper-dream/2026-10-30-dream-sounds-and-music.md).
+[[paper-dream]]: «Зараз». [[waiting]] без змін: прослухати — у наступному кроці хаба.
+
+## [2026-10-30] ingest | dream: звуки запушено, production оновлено
+
+На «коміт і пуш»: `f4c4735` у GitHub, деплой з GitHub READY на https://dream-smoky-five.vercel.app. [[paper-dream]]: позначку «не запушений» знято.
+
+## [2026-10-30] ingest | dream: голос міста і музика на сцену
+
+На «дай містові інший звук» і «кожна сцена має мати свій звук»: вулиця — ліхтар, кроки, собака; музика одна на
+сцену у gain сцени. Коміт `eaed57f` у `~/projects/paper-dream`, не запушений. Джерело —
+[raw](../raw/projects/paper-dream/2026-10-30-dream-city-voice-music-per-scene.md). [[paper-dream]]: «Зараз».
+
+## [2026-10-30] ingest | dream: голос міста і музика на сцену запушено
+
+На «коміт і пуш»: `eaed57f` у GitHub, production збирає інтеграція Vercel. [[paper-dream]]: позначку «не запушений» знято.
+
+## [2026-10-30] ingest | dream: реалістична версія на гілці realistic
+
+На «перезбери кардинально в іншій стилістиці максимально реалістичній» / «на окремій гілці»: гілка `realistic`,
+коміт `ab646e7` у `~/projects/paper-dream`, не запушена. Джерело —
+[raw](../raw/projects/paper-dream/2026-10-30-dream-realistic-branch.md). [[paper-dream]]: «Зараз», джерела.
+
+## [2026-10-30] ingest | dream realistic: різкість, AO, тіні
+
+На «тут дуже мильна графіка, покращь»: повний DPR, багатооктавний рельєф через екранні похідні, GTAO, тіні місяця за
+камерою. Джерело — [raw](../raw/projects/paper-dream/2026-10-30-dream-realistic-sharpen.md). [[paper-dream]]: «Зараз».
+
+## [2026-10-30] ingest | dream realistic: сітка на пагорбах = GTAO
+
+На «ось тут артефакти появляються»: A/B тіні → шум → AO; винен GTAO вдалині, тепер гасне за глибиною. Джерело —
+[raw](../raw/projects/paper-dream/2026-10-30-dream-realistic-artifacts.md). [[paper-dream]]: «Зараз».
+
+## [2026-11-02] query | module.build аудит доступу та втрати даних
+
+[[2026-11-02-module-build-bug-audit]]: сім відтворених багів на `7459fdf`, immutable evidence і повторно перевірені probes.
+Оновлено module-build hub/log, index і me. Waiting перечитано: нових питань чи рішень користувача немає; виправлення ще не починали.
+
+## [2026-11-02] ingest | module.build локальні виправлення аудиту
+
+`b7265dc`: [[2026-11-02-module-build-bug-audit]] доповнено результатами, UI/access policy та відкритою межею медіа.
+Оновлено hub/log/me/index; waiting перечитано, нових питань до користувача немає. Нових міжпроєктних рішень чи тем цей fix не вводить.
+
+## [2026-11-02] ingest | module.build архітектура та продуктивність
+
+[[2026-11-02-module-build-performance]]: eacfe7a на тій самій гілці; raw before/after, JS-бюджет, 10k/8 diagnostic і тести.
+Оновлено project hub/log, me, index і old-checks-find-bugs; waiting перечитано, нових питань/рішень між проєктами немає.
+Production/SLO не підтверджено. qmd update зупинився на dirty ddd-wiki; matviiv-wiki переіндексовано окремо зі збереженням 16 контекстів.
+
+## [2026-11-02] ingest | module.build наступні зміни архітектури
+
+[[2026-11-02-module-build-architecture-research]]: дві проби, source/AST graph і план 952ce67; runtime не змінено.
+Оновлено hub/log, попередній огляд, me, theme та index; waiting перечитано, нових питань і прийнятих міжпроєктних рішень немає.
+qmd update заблокований dirty ddd-wiki; для matviiv-wiki використано окреме переіндексування зі збереженням 16 контекстів.
+
+## [2026-11-02] ingest | module.build lifecycle research
+
+[[2026-11-02-module-build-lifecycle-research]]: raw probes, чотири відкриті findings і план; product `e94f46e`, runtime незмінний.
+Оновлено хаб/log/me/index/theme; нових питань і міжпроєктних рішень немає, waiting без змін.
+qmd update заблокований dirty ddd-wiki; matviiv-wiki індексується окремо зі збереженням contexts.
+
+## [2026-11-02] ingest | module.build server media research
+
+[[2026-11-02-module-build-server-media-research]]: raw probes, 4 owned-PG findings, план `26c63f0`; runtime незмінний.
+Оновлено hub/log/me/index/theme; waiting без нових питань, міжпроєктного рішення немає.
+qmd update зупинився на dirty ddd-wiki; matviiv-wiki переіндексовується окремо зі збереженням 16 contexts.
+
+## [2026-11-02] ingest | module.build закриття підтверджених дефектів
+
+[[2026-11-02-module-build-complete-audit-fixes]]: raw/commit `5a10a12`, regression evidence та reviewed adoption без live grants.
+Оновлено hub/log/me/index/theme й історичні огляди; waiting перечитано, нових питань/міжпроєктних рішень немає.
+qmd update зупинився на dirty ddd-wiki; matviiv-wiki переіндексовується окремо зі збереженням 16 контекстів.
+
+## [2026-11-02] ingest | module.build виміряні оптимізації
+
+[[2026-11-02-module-build-measured-optimization]]: raw benchmark records і commit `a17d75b`; 1102 tests та 8 capacity profiles PASS.
+Оновлено hub/log/me/index/theme і попередній огляд; waiting перечитано, нових питань або міжпроєктних рішень немає.
+qmd update блокує dirty ddd-wiki; matviiv-wiki переіндексовується окремо зі збереженням 16 контекстів.
+
+## [2026-11-02] ingest | module.build ресурси одного сервера
+
+[[2026-11-02-module-build-single-server-resources]]: raw і `fc5c797`, LOD/GPU/exports/admission,1114 tests і8 capacity profiles PASS.
+Оновлено hub/log/me/index/theme/waiting; multi-server поза scope, деплой запитаний і чекає SSH-доступу.
+Міжпроєктного рішення немає; qmd оновлюється зі збереженням16 контекстів.
+
+## [2026-11-02] ingest | module.build підготовка деплою
+
+[[2026-11-02-module-build-deploy-rehearsal]]: `033f993` push, merge main, staging build і перевірена backup/migration rehearsal.
+Live cutover не виконано: 14 legacy pairs без незалежних доказів; user не атестував їх. Оновлено hub/log/me/theme/index/waiting.
+Міжпроєктного рішення немає; qmd оновлюється зі збереженням 16 contexts.
+
+## [2026-11-02] ingest | module.build main push і production deploy
+
+[[2026-11-02-module-build-production-deploy]]: повторний наказ виконано, main/production bd8ecc5; live22/0,ready/public smoke PASS.
+227 assets цілі,14 unverified pairs не adopted. Оновлено hub/log/me/theme/index/waiting; права не атестовано.
+Міжпроєктного рішення немає; qmd оновлюється зі збереженням16 contexts.
+
+## [2026-11-02] query | module.build комерційний потенціал
+
+[[2026-11-02-module-build-commercial-assessment]]: raw із первинними джерелами, платний пілот як гіпотеза; старий selling-огляд позначено історичним.
+Оновлено hub/log/me/theme/index/waiting. Рішення про продаж/тариф не прийнято; billing і runtime незмінні.
+qmd query виконано; індекс оновлюється зі збереженням16 contexts.
+
+## [2026-11-03] query | module.build: економіка сервера
+
+[[2026-11-03-module-build-server-economics]] — read-only probe production`06b5cec`, агрегати SQL/sysstat, публічні ціни й модель retention.
+Оновлено project hub/log/selling, me/waiting/index/theme; нового cross-project рішення немає. Production не змінено; output локальний.
+
+## [2026-11-03] query | module.build: економіка підписок
+
+[[2026-11-03-module-build-subscription-economics]] — явні припущення, розрахунок Decimal, поточні платіжні тарифи й sensitivity.
+Оновлено hub/log/selling/me/waiting/index/theme; нового рішення немає. Тарифи, billing і сервер не змінено.
+
+## [2026-11-03] query | module.build: $7 користувач / $20 адмін
+
+Оновлено [[2026-11-03-module-build-subscription-economics]] за уточненням Богдана; EUR-гіпотези позначено історичними.
+Окремі USD-припущення, комісія за команду, Decimal-перевірки. Hub/log/selling/me/waiting/index/theme узгоджено; billing/server не змінено.
+
+## [2026-11-04] query | module.build: люди та ресурси
+
+VPS probe1k/10k Yjs:5,83/56,87MB retained heap/document; межа людей невідома,10 simultaneous — пропозиція пілота.
+Оновлено відповідь, хаб, me, журнал, index і тему; waiting перечитано, нових питань/рішень немає.
+Production config/data не змінено; probe власного heap cap не вплинув на ready/restarts.
+
+## [2026-11-04] query | module.build: зовнішні бекапи
+
+Перевірено production backup.sh і офіційні Storage Box/restic джерела; запропоновано offsite, restore, retention2/30 й media accounting.
+Оновлено відповідь/хаб/me/index/тему/журнал; waiting без нових питань, рішення про покупку відсутнє. Production не змінено.
+
+## [2026-11-04] query | module.build: оптимізація зберігання зображень
+
+Read-only hash census і live source:400files/202contents,148,28MB repeat payload; окрема відповідь про dedup/previews/cleanup.
+Оновлено me, хаб, журнал, index і тему; waiting без нового рішення. Жодних product/prod змін; технічний план не впроваджено.
+
+## [2026-11-04] query | Figma: зберігання зображень
+
+Офіційні S3/imageHash/high-low/4096px джерела додано до відповіді про module media; backend dedup scope лишається невідомим.
+Оновлено хаб/me/index/журнал/тему; waiting без нових питань. Жодних product/production змін.
+
+## [2026-11-05] capture | module.build: PostHog, записи сесій і Sentry
+
+Джерело `raw/projects/penpot-ai/2026-11-05-module-build-posthog-sentry.md`, рішення [[2026-11-05-posthog-sentry-separate-from-fluxo]]; оновлено журнал, хаб, me, waiting (+2), index.
+Теми не додано: патерн «спільний ключ між проєктами» поки в одному джерелі. Fluxo-частина — `raw/notes/2026-11-05-fluxo-posthog-disconnected.md`
+(за словами Богдана, усе пишемо в matviiv wiki, не в ddd). Сорс-мапи Sentry на проді `19d97ad`.

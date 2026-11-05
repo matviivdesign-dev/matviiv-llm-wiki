@@ -2,8 +2,26 @@
 type: theme
 title: Перенос старих перевірок знаходить справжні баги нового застосунку
 created: 2026-10-15
-updated: 2026-10-17
+updated: 2026-11-04
 sources:
+  - raw/projects/penpot-ai/2026-11-04-figma-image-storage-sources.md
+  - raw/projects/penpot-ai/2026-11-04-module-build-image-storage-research.md
+  - raw/projects/penpot-ai/2026-11-04-module-build-offsite-backup-plan.md
+  - raw/projects/penpot-ai/2026-11-03-module-build-capacity-followup.md
+  - raw/projects/penpot-ai/2026-11-03-module-build-role-pricing.md
+  - raw/projects/penpot-ai/2026-11-03-module-build-subscription-economics.md
+  - raw/projects/penpot-ai/2026-11-03-module-build-server-economics.md
+  - raw/projects/penpot-ai/2026-11-02-module-build-commercial-assessment.md
+  - raw/projects/penpot-ai/2026-11-02-module-build-production-deploy.md
+  - raw/projects/penpot-ai/2026-11-02-module-build-deploy-rehearsal.md
+  - raw/projects/penpot-ai/2026-11-02-module-build-single-server-resources.md
+  - raw/projects/penpot-ai/2026-11-02-module-build-measured-optimization.md
+  - raw/projects/penpot-ai/2026-11-02-module-build-complete-audit-fixes.md
+  - raw/projects/penpot-ai/2026-11-02-module-build-server-media-research.md
+  - raw/projects/penpot-ai/2026-11-02-module-build-lifecycle-research.md
+  - raw/projects/penpot-ai/2026-11-02-module-build-architecture-research.md
+  - raw/projects/penpot-ai/2026-11-02-module-build-performance.md
+  - raw/projects/penpot-ai/2026-11-02-module-build-bug-audit.md
   - raw/projects/penpot-ai/2026-10-17-shader-layers-drag-fixes.md
   - raw/projects/penpot-ai/2026-10-15-grid-picker-palettes.md
   - raw/projects/penpot-ai/2026-10-13-module-tests-animate-nodes-parity.md
@@ -45,3 +63,64 @@ e2e, менші за старі, і пункт 8 етапу 4 [[module-build-rew
 
 Кількість e2e на модуль не каже, наскільки модуль готовий: старі перевірки ходять в інші місця. Відкрите питання —
 чи проходити так само решту (Nodes: мінімапа, правки агентом) до того, як братись за етап 6 ([[waiting]]).
+
+## Доповнення 2026-11-02
+
+[[2026-11-02-module-build-bug-audit]]: 1061 unit і 4 browser tests пройшли, але нові probes знайшли сім багів.
+Це вже не перенос старих тестів: per-file access був покритий, а bulk move/trash і взаємодія cleanup з чужим Undo — ні.
+Повторюється межа висновку: зелені тести засвідчують перевірені сценарії, а не повноту поведінки.
+
+02.11, наступний прохід: [[2026-11-02-module-build-performance]] — старий full-stack сценарій створення файлу
+виявив ранній клік без результату під час завантаження проєктів. Контрольована затримка справжнього запиту
+перетворила випадкове падіння на відтворюваний тест; виправлено доступність кнопки, не збільшено timeout (`eacfe7a`).
+
+02.11, [[2026-11-02-module-build-architecture-research]]: тест одного asset in-flight був зелений, але два виклики
+з чергою по 12 картинок дали 18 fetch. Широкий export-тест не виявляв переповнення стека глибокого дерева.
+Узагальнення перевірки залежить від форми даних і перекриття життєвих циклів, не лише від кількості вузлів.
+
+02.11, [[2026-11-02-module-build-lifecycle-research]]: тест фінального save з idle-черги не покривав ACK старого in-flight запису.
+Перестановка двох completion змінює результат; guard початкового loading не захищає від старої відповіді іншого workspace.
+
+02.11, [[2026-11-02-module-build-server-media-research]]: пряма заборона private asset не покриває підставний reference у доступному файлі;
+тест JSON не покриває Yjs decode, а порожня 304-відповідь не доводить відсутність читання байтів на сервері.
+
+02.11, [[2026-11-02-module-build-complete-audit-fixes]]: виправлення доступу перевірено разом із дозволеним copy/library/export,
+а не лише забороною витоку. Старий 413 з уже готовим final snapshot виявив ще один порядок втрати даних.
+
+02.11, [[2026-11-02-module-build-measured-optimization]]: оптимізація черги виявила reuse старої receipt між файлами/документами;
+окремий catch-and-retry тест спіймав регресію самого coalescing. Менше jobs не може замінити доказ правильного запису.
+
+02.11, [[2026-11-02-module-build-single-server-resources]]: кількість queue slots треба звіряти з реальними службовими повідомленнями;
+256/file відмовляли100 hot sessions,512 пройшли. Саме видалення native image record не доводить GL cleanup;
+перевірені handles і export pixels дають окремі докази.
+
+02.11, [[2026-11-02-module-build-deploy-rehearsal]]: після merge новіших змін старий browser-тест виявив
+перенесення History з вкладки в меню; збережено всі recovery assertions. Окремо rehearsal backup/migration
+виявив дефіцит історичних provenance-даних: зелена збірка не робить live-міграцію сумісною.
+
+Пізніше 02.11, [[2026-11-02-module-build-production-deploy]]: дозволений cutover виконано з явним відомим обмеженням.
+Backup integrity, delivery і legacy availability — різні результати:227 файлів цілі,14 прив’язок недоступні.
+
+02.11, [[2026-11-02-module-build-commercial-assessment]]: регресійні/навантажувальні перевірки підтверджують лише свої сценарії.
+Готовність продавати потребує окремого доказу користі, оплати й повторного використання; тестовий лічильник цього не доводить.
+
+03.11, [[2026-11-03-module-build-server-economics]]: навіть реальні low-load CPU/RAM metrics не встановлюють user-capacity.
+Фіксовані ресурси дешево діляться на платників, але30повних копій множать storage; сценарій витрат потребує retention і пікових тимчасових файлів.
+
+03.11, [[2026-11-03-module-build-subscription-economics]]: покриття сервера двома платниками не дорівнює окупності продукту.
+Комісії, support time, AI та вартість заміни відписок змінюють поріг; усі припущення відокремлені від фактичних рахунків.
+
+03.11, [[2026-11-03-module-build-subscription-economics]]: при $7/$20 важливі склад команди й одна комісія за її рахунок.
+Пороги потрібно рахувати за paid-role mix і support cost, а не лише загальною кількістю акаунтів.
+
+03.11, [[2026-11-03-module-build-server-economics]]: навіть server-side heap/document не є RAM/user або capacity.
+Потрібно враховувати одночасні унікальні файли, тимчасові копії й затримки; малий pilot target не видавати за tested limit.
+
+04.11, [[2026-11-03-module-build-server-economics]]: успішне завантаження бекапа ще не доводить відновлення БД разом із медіа.
+Скорочення локального retention має спиратися на перевірений restore; перенесення full copies не усуває remote duplication.
+
+04.11, [[2026-11-04-module-build-image-storage]]:36,74% повторного payload доведено hash census, але це не unused media.
+Фізична дедуплікація має зберегти логічні права/історію; previews додають storage заради меншого трафіку, а LOD не замінює derivatives.
+
+04.11, [[2026-11-04-module-build-image-storage]]: API hash/reuse не доводить глобальну фізичну дедуплікацію.
+Figma high-res може бути вже зменшеним імпортом; не плутати швидкий display pipeline з архівом оригіналів.

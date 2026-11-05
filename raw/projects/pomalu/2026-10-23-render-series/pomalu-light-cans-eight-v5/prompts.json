@@ -1,0 +1,184 @@
+{
+  "method": "Built-in ImageGen",
+  "reference": "/Users/bogdanmatviiv/matviiv-llm-wiki/output/imagegen/pomalu-light-cans-imagegen-v4/originals/02-label-close.png",
+  "format": "1080x1350",
+  "reviewScope": "Visual review of all eight native raster images. This does not establish exact 3D projection or manufacturing geometry. No user approval inferred. Small text in shot 08 has limited geometric assessability. Paper texture remains pronounced in macro.",
+  "shots": [
+    {
+      "id": "01-ice-hero",
+      "title": "Загальний серед льоду",
+      "prompt": "Use case: product-mockup. Create ONE premium photorealistic product photograph, portrait 4:5. Reference image is ONLY product identity and proportions: same slim 330 ml silver aluminum CAN with white wrap label and red pomalu logo. Create the NEW scene specified below, not the reference composition.\nPACKAGING: rigid straight circular cylinder, consistent diameter, coaxial round lid/base, authentic silver single pull-tab closed lid, no dents or bent body. Smooth white matte paper full 360-degree wrap conforming tightly to cylinder; fine subtle paper fibers, NO leather grain. Moderate RED raised emboss ONLY lowercase bold sans-serif word 'pomalu', fully legible, natural kerning. All small text flat black ink. Upper text 'FREE SPIRIT APERITIVO' and '330 ML'; bottom text 'Slightly sparkling', 'Ready to drink', 'turn slowly →'. Keep same physical label layout and equal top/bottom text insets.\nCRITICAL TEXT GEOMETRY: do not copy the reference's nearly flat upper line. EVERY text row must be physically printed on the cylindrical label and projected through the camera. Each glyph has its local tangent orientation; widths compress progressively toward sides. The header baseline tracks a circular constant-height ring parallel to the upper label edge, NOT a straight screen-space overlay or a merely rotated flat sentence. At camera level it may be nearly straight but side glyph foreshortening must remain. Volume on right and lower left/right copy turn away naturally with the cylinder. Do not artificially bend individual letters or draw decorative arcs. Logo, upper/lower text and label edges share the exact same rigid surface and camera projection. Label upper/lower edges are circles in parallel cross-section planes normal to the can axis; no skew or floating paper. Rotate WHOLE rigid can when tilted. Prioritize physically credible contours, lid and cylindrical typography over dramatic distortion.\nArt direction: fresh pale silver/white/ice blue campaign, bright refined light, delicate condensation, natural optical reflections, accurate shadows, restrained microdetail, product remains hero. One can only. No bottle, no collage, no tray, no extra text.\nNEW SCENE: Full upright can centered, 70% frame height, camera at middle of label with long product lens. Standing firmly among a few large clear irregular ice chunks, white-to-pale-blue seamless background, luminous side softboxes and softly blurred ice foreground. Entire top and bottom visible. Calm hero shot.",
+      "source": "/Users/bogdanmatviiv/.codex/generated_images/01a15f47-cf20-7d71-aa9a-06ba6de7f758/exec-f6c3266d-aa59-47c7-9d6d-3fe2a033333d.png",
+      "revisionPrompt": null,
+      "review": {
+        "body": "Rigid center axis and paired wall contours visually reviewed; no obvious body bend observed.",
+        "lid": "Visible lid ellipse and rim visually reviewed; no obvious broken rim observed.",
+        "wrap": "Label reaches both side contours; visible edges reviewed against can axis. Exact mapping not numerically verified.",
+        "text": {
+          "header": "Header slopes slightly down from left toward center; left glyphs narrower than middle.",
+          "volume": "330 ML turns up slightly toward right flank; letters compressed.",
+          "logo": "Side p/u narrower than central m/a; red raised edge visible.",
+          "slightlySparkling": "Left phrase descends toward center.",
+          "readyToDrink": "Central phrase near horizontal.",
+          "turnSlowly": "Right phrase rises toward edge."
+        },
+        "emboss": "Red relief on logo; small black type flat.",
+        "status": "visual candidate; not user-approved"
+      }
+    },
+    {
+      "id": "02-frosted-pedestal",
+      "title": "Верхній ракурс на матовому склі",
+      "prompt": "Use case: product-mockup. Create ONE premium photorealistic product photograph, portrait 4:5. Reference image is ONLY product identity and proportions: same slim 330 ml silver aluminum CAN with white wrap label and red pomalu logo. Create the NEW scene specified below, not the reference composition.\nPACKAGING: rigid straight circular cylinder, consistent diameter, coaxial round lid/base, authentic silver single pull-tab closed lid, no dents or bent body. Smooth white matte paper full 360-degree wrap conforming tightly to cylinder; fine subtle paper fibers, NO leather grain. Moderate RED raised emboss ONLY lowercase bold sans-serif word 'pomalu', fully legible, natural kerning. All small text flat black ink. Upper text 'FREE SPIRIT APERITIVO' and '330 ML'; bottom text 'Slightly sparkling', 'Ready to drink', 'turn slowly →'. Keep same physical label layout and equal top/bottom text insets.\nCRITICAL TEXT GEOMETRY: do not copy the reference's nearly flat upper line. EVERY text row must be physically printed on the cylindrical label and projected through the camera. Each glyph has its local tangent orientation; widths compress progressively toward sides. The header baseline tracks a circular constant-height ring parallel to the upper label edge, NOT a straight screen-space overlay or a merely rotated flat sentence. At camera level it may be nearly straight but side glyph foreshortening must remain. Volume on right and lower left/right copy turn away naturally with the cylinder. Do not artificially bend individual letters or draw decorative arcs. Logo, upper/lower text and label edges share the exact same rigid surface and camera projection. Label upper/lower edges are circles in parallel cross-section planes normal to the can axis; no skew or floating paper. Rotate WHOLE rigid can when tilted. Prioritize physically credible contours, lid and cylindrical typography over dramatic distortion.\nArt direction: fresh pale silver/white/ice blue campaign, bright refined light, delicate condensation, natural optical reflections, accurate shadows, restrained microdetail, product remains hero. One can only. No bottle, no collage, no tray, no extra text.\nNEW SCENE: Full upright can at right third standing on a frosted glass plinth, high camera three-quarter view at 25 degrees showing authentic pulltab lid clearly. Airy powder-blue background, generous empty space left, clean geometric shadows and softly transmitted light through plinth. Sparse tiny condensation, mostly dry paper.",
+      "source": "/Users/bogdanmatviiv/.codex/generated_images/01a15f47-cf20-7d71-aa9a-06ba6de7f758/exec-714f1126-7ba1-4c9c-9dfa-17202a960b5b.png",
+      "revisionPrompt": null,
+      "review": {
+        "body": "Rigid center axis and paired wall contours visually reviewed; no obvious body bend observed.",
+        "lid": "Visible lid ellipse and rim visually reviewed; no obvious broken rim observed.",
+        "wrap": "Label reaches both side contours; visible edges reviewed against can axis. Exact mapping not numerically verified.",
+        "text": {
+          "header": "Header follows downward arc toward middle; left letters narrower.",
+          "volume": "Right volume angles up with upper ring.",
+          "logo": "Logo baseline dips at center; side glyphs turn away.",
+          "slightlySparkling": "Left phrase noticeably descends toward middle.",
+          "readyToDrink": "Central phrase almost level, slightly curved.",
+          "turnSlowly": "Right phrase climbs toward flank."
+        },
+        "emboss": "Red relief on logo; small black type flat.",
+        "status": "visual candidate; not user-approved"
+      }
+    },
+    {
+      "id": "03-ice-flatlay",
+      "title": "Діагональ у льоді",
+      "prompt": "Use case: product-mockup. Create ONE premium photorealistic product photograph, portrait 4:5. Reference image is ONLY product identity and proportions: same slim 330 ml silver aluminum CAN with white wrap label and red pomalu logo. Create the NEW scene specified below, not the reference composition.\nPACKAGING: rigid straight circular cylinder, consistent diameter, coaxial round lid/base, authentic silver single pull-tab closed lid, no dents or bent body. Smooth white matte paper full 360-degree wrap conforming tightly to cylinder; fine subtle paper fibers, NO leather grain. Moderate RED raised emboss ONLY lowercase bold sans-serif word 'pomalu', fully legible, natural kerning. All small text flat black ink. Upper text 'FREE SPIRIT APERITIVO' and '330 ML'; bottom text 'Slightly sparkling', 'Ready to drink', 'turn slowly →'. Keep same physical label layout and equal top/bottom text insets.\nCRITICAL TEXT GEOMETRY: do not copy the reference's nearly flat upper line. EVERY text row must be physically printed on the cylindrical label and projected through the camera. Each glyph has its local tangent orientation; widths compress progressively toward sides. The header baseline tracks a circular constant-height ring parallel to the upper label edge, NOT a straight screen-space overlay or a merely rotated flat sentence. At camera level it may be nearly straight but side glyph foreshortening must remain. Volume on right and lower left/right copy turn away naturally with the cylinder. Do not artificially bend individual letters or draw decorative arcs. Logo, upper/lower text and label edges share the exact same rigid surface and camera projection. Label upper/lower edges are circles in parallel cross-section planes normal to the can axis; no skew or floating paper. Rotate WHOLE rigid can when tilted. Prioritize physically credible contours, lid and cylindrical typography over dramatic distortion.\nArt direction: fresh pale silver/white/ice blue campaign, bright refined light, delicate condensation, natural optical reflections, accurate shadows, restrained microdetail, product remains hero. One can only. No bottle, no collage, no tray, no extra text.\nNEW SCENE: Can lies diagonally lower left to upper right on a dense bed of irregular transparent ice, viewed from overhead at modest three-quarter angle, full rigid can visible and label facing camera. Ice fills frame edge-to-edge with no tray. Crisp cold daylight, natural meltwater. Can occupies 80% frame diagonal, no exaggerated perspective.",
+      "source": "/Users/bogdanmatviiv/.codex/generated_images/01a15f47-cf20-7d71-aa9a-06ba6de7f758/exec-5683e3c1-40a9-4ccd-81cb-8a2b25968c40.png",
+      "revisionPrompt": "Edit this exact product photo. Preserve scene, can silhouette, pose, framing, silver lid, white/red branding and all words. FIX CYLINDRICAL TYPOGRAPHY, especially upper header: currently FREE SPIRIT APERITIVO is too flat, like a straight rotated overlay. Reproject the complete label artwork onto the actual cylinder. The upper header baseline must follow the same constant-height ring as the top white label edge at an even physical inset: its left part falls more steeply toward center and then flattens toward center, matching that visible curved edge; do NOT just rotate the sentence. Glyph widths compress at the left flank and each glyph aligns to its local surface. 330 ML belongs to same circular row, turns away at right. Same coherent cylindrical projection for pomalu and all three bottom phrases. Do not change spelling, typography, kerning, sizes, embossed RED logo only, or reshape can. Keep exact 'FREE SPIRIT APERITIVO', '330 ML', 'pomalu', 'Slightly sparkling', 'Ready to drink', 'turn slowly →'. Make paper smooth fine-grained matte white, remove oversized leather-like grain. Photorealistic print attached to surface; no arbitrary curved decorative text or distorted glyphs. Same portrait4:5.",
+      "review": {
+        "body": "Rigid center axis and paired wall contours visually reviewed; no obvious body bend observed.",
+        "lid": "Visible lid ellipse and rim visually reviewed; no obvious broken rim observed.",
+        "wrap": "Label reaches both side contours; visible edges reviewed against can axis. Exact mapping not numerically verified.",
+        "text": {
+          "header": "After edit, header slope changes gradually toward middle; less pronounced than edge arc, exact projection not measurable from raster.",
+          "volume": "Right volume is foreshortened and follows diagonal upper region.",
+          "logo": "Logo follows global tilt; p/u narrower; fine glyph projection approximate.",
+          "slightlySparkling": "Left phrase slopes down with lower wrap.",
+          "readyToDrink": "Central phrase follows diagonal surface.",
+          "turnSlowly": "Right phrase turns toward flank; narrow final glyphs."
+        },
+        "emboss": "Red relief on logo; small black type flat.",
+        "status": "visual candidate; not user-approved"
+      }
+    },
+    {
+      "id": "04-water-stone",
+      "title": "Загальний на мокрому камені",
+      "prompt": "Use case: product-mockup. Create ONE premium photorealistic product photograph, portrait 4:5. Reference image is ONLY product identity and proportions: same slim 330 ml silver aluminum CAN with white wrap label and red pomalu logo. Create the NEW scene specified below, not the reference composition.\nPACKAGING: rigid straight circular cylinder, consistent diameter, coaxial round lid/base, authentic silver single pull-tab closed lid, no dents or bent body. Smooth white matte paper full 360-degree wrap conforming tightly to cylinder; fine subtle paper fibers, NO leather grain. Moderate RED raised emboss ONLY lowercase bold sans-serif word 'pomalu', fully legible, natural kerning. All small text flat black ink. Upper text 'FREE SPIRIT APERITIVO' and '330 ML'; bottom text 'Slightly sparkling', 'Ready to drink', 'turn slowly →'. Keep same physical label layout and equal top/bottom text insets.\nCRITICAL TEXT GEOMETRY: do not copy the reference's nearly flat upper line. EVERY text row must be physically printed on the cylindrical label and projected through the camera. Each glyph has its local tangent orientation; widths compress progressively toward sides. The header baseline tracks a circular constant-height ring parallel to the upper label edge, NOT a straight screen-space overlay or a merely rotated flat sentence. At camera level it may be nearly straight but side glyph foreshortening must remain. Volume on right and lower left/right copy turn away naturally with the cylinder. Do not artificially bend individual letters or draw decorative arcs. Logo, upper/lower text and label edges share the exact same rigid surface and camera projection. Label upper/lower edges are circles in parallel cross-section planes normal to the can axis; no skew or floating paper. Rotate WHOLE rigid can when tilted. Prioritize physically credible contours, lid and cylindrical typography over dramatic distortion.\nArt direction: fresh pale silver/white/ice blue campaign, bright refined light, delicate condensation, natural optical reflections, accurate shadows, restrained microdetail, product remains hero. One can only. No bottle, no collage, no tray, no extra text.\nNEW SCENE: Upright full can on pale grey natural stone with shallow surrounding meltwater and a few clear ice fragments far behind. Camera near label height, can at left third and 60% frame height. Side sunlight casts crisp soft-edged shadow, water caustics in background, label evenly lit. Grounded calm editorial scene.",
+      "source": "/Users/bogdanmatviiv/.codex/generated_images/01a15f47-cf20-7d71-aa9a-06ba6de7f758/exec-7120301b-22c7-422a-86e1-6acb5790e53b.png",
+      "revisionPrompt": null,
+      "review": {
+        "body": "Rigid center axis and paired wall contours visually reviewed; no obvious body bend observed.",
+        "lid": "Visible lid ellipse and rim visually reviewed; no obvious broken rim observed.",
+        "wrap": "Label reaches both side contours; visible edges reviewed against can axis. Exact mapping not numerically verified.",
+        "text": {
+          "header": "Header has shallow left-to-center descent, consistent with nearly frontal view.",
+          "volume": "Right volume compressed relative to middle type.",
+          "logo": "Logo centered with narrowed side glyphs and red relief.",
+          "slightlySparkling": "Left phrase drops toward middle.",
+          "readyToDrink": "Central phrase level near center.",
+          "turnSlowly": "Right phrase rises toward side."
+        },
+        "emboss": "Red relief on logo; small black type flat.",
+        "status": "visual candidate; not user-approved"
+      }
+    },
+    {
+      "id": "05-logo-detail",
+      "title": "Макро тиснення",
+      "prompt": "Use case: product-mockup. Create ONE premium photorealistic product photograph, portrait 4:5. Reference image is ONLY product identity and proportions: same slim 330 ml silver aluminum CAN with white wrap label and red pomalu logo. Create the NEW scene specified below, not the reference composition.\nPACKAGING: rigid straight circular cylinder, consistent diameter, coaxial round lid/base, authentic silver single pull-tab closed lid, no dents or bent body. Smooth white matte paper full 360-degree wrap conforming tightly to cylinder; fine subtle paper fibers, NO leather grain. Moderate RED raised emboss ONLY lowercase bold sans-serif word 'pomalu', fully legible, natural kerning. All small text flat black ink. Upper text 'FREE SPIRIT APERITIVO' and '330 ML'; bottom text 'Slightly sparkling', 'Ready to drink', 'turn slowly →'. Keep same physical label layout and equal top/bottom text insets.\nCRITICAL TEXT GEOMETRY: do not copy the reference's nearly flat upper line. EVERY text row must be physically printed on the cylindrical label and projected through the camera. Each glyph has its local tangent orientation; widths compress progressively toward sides. The header baseline tracks a circular constant-height ring parallel to the upper label edge, NOT a straight screen-space overlay or a merely rotated flat sentence. At camera level it may be nearly straight but side glyph foreshortening must remain. Volume on right and lower left/right copy turn away naturally with the cylinder. Do not artificially bend individual letters or draw decorative arcs. Logo, upper/lower text and label edges share the exact same rigid surface and camera projection. Label upper/lower edges are circles in parallel cross-section planes normal to the can axis; no skew or floating paper. Rotate WHOLE rigid can when tilted. Prioritize physically credible contours, lid and cylindrical typography over dramatic distortion.\nArt direction: fresh pale silver/white/ice blue campaign, bright refined light, delicate condensation, natural optical reflections, accurate shadows, restrained microdetail, product remains hero. One can only. No bottle, no collage, no tray, no extra text.\nNEW SCENE: Tight tactile close-up of central WHITE cylindrical label, entire red pomalu word visible, subtle camera angle from just above logo makes cylindrical typography wrapping evident. Top lid cropped out, bottom text row and bottom label edge remain visible. Pale icy background bokeh. Grazing soft light shows moderate red embossed logo edges, very fine paper texture and sparse tiny droplets. Keep logo complete, not oversized plastic letters.",
+      "source": "/Users/bogdanmatviiv/.codex/generated_images/01a15f47-cf20-7d71-aa9a-06ba6de7f758/exec-b7bfd7e7-f4e4-48b9-a706-e4eb7e6eea5a.png",
+      "revisionPrompt": null,
+      "review": {
+        "body": "Rigid center axis and paired wall contours visually reviewed; no obvious body bend observed.",
+        "lid": "Lid out of frame intentionally; cannot assess.",
+        "wrap": "Label reaches both side contours; visible edges reviewed against can axis. Exact mapping not numerically verified.",
+        "text": {
+          "header": "Header descends from left and levels toward center; visible curved baseline.",
+          "volume": "Right volume rises toward flank; compressed widths.",
+          "logo": "Entire logo visible; p/u rotate away from center; tactile red edge.",
+          "slightlySparkling": "Left phrase descends toward center.",
+          "readyToDrink": "Center phrase near level at lowest part of ring.",
+          "turnSlowly": "Right phrase rises with lower edge."
+        },
+        "emboss": "Red relief on logo; small black type flat.",
+        "status": "visual candidate; not user-approved"
+      }
+    },
+    {
+      "id": "06-floating-ice",
+      "title": "Динамічна діагональ",
+      "prompt": "Use case: product-mockup. Create ONE premium photorealistic product photograph, portrait 4:5. Reference image is ONLY product identity and proportions: same slim 330 ml silver aluminum CAN with white wrap label and red pomalu logo. Create the NEW scene specified below, not the reference composition.\nPACKAGING: rigid straight circular cylinder, consistent diameter, coaxial round lid/base, authentic silver single pull-tab closed lid, no dents or bent body. Smooth white matte paper full 360-degree wrap conforming tightly to cylinder; fine subtle paper fibers, NO leather grain. Moderate RED raised emboss ONLY lowercase bold sans-serif word 'pomalu', fully legible, natural kerning. All small text flat black ink. Upper text 'FREE SPIRIT APERITIVO' and '330 ML'; bottom text 'Slightly sparkling', 'Ready to drink', 'turn slowly →'. Keep same physical label layout and equal top/bottom text insets.\nCRITICAL TEXT GEOMETRY: do not copy the reference's nearly flat upper line. EVERY text row must be physically printed on the cylindrical label and projected through the camera. Each glyph has its local tangent orientation; widths compress progressively toward sides. The header baseline tracks a circular constant-height ring parallel to the upper label edge, NOT a straight screen-space overlay or a merely rotated flat sentence. At camera level it may be nearly straight but side glyph foreshortening must remain. Volume on right and lower left/right copy turn away naturally with the cylinder. Do not artificially bend individual letters or draw decorative arcs. Logo, upper/lower text and label edges share the exact same rigid surface and camera projection. Label upper/lower edges are circles in parallel cross-section planes normal to the can axis; no skew or floating paper. Rotate WHOLE rigid can when tilted. Prioritize physically credible contours, lid and cylindrical typography over dramatic distortion.\nArt direction: fresh pale silver/white/ice blue campaign, bright refined light, delicate condensation, natural optical reflections, accurate shadows, restrained microdetail, product remains hero. One can only. No bottle, no collage, no tray, no extra text.\nNEW SCENE: Full rigid can hovering just above a translucent frosted ice slab, tilted LEFT 22 degrees, soft coherent shadow below. Bright pale-blue seamless studio, strong clean rim light plus soft front illumination, entire product at 64% frame height. A few ice pieces on slab, no splash obscuring package. Whole cylinder rotated, no bending.",
+      "source": "/Users/bogdanmatviiv/.codex/generated_images/01a15f47-cf20-7d71-aa9a-06ba6de7f758/exec-8904ea88-5e5c-4ad2-9b2b-901f7c9a71e4.png",
+      "revisionPrompt": null,
+      "review": {
+        "body": "Rigid center axis and paired wall contours visually reviewed; no obvious body bend observed.",
+        "lid": "Visible lid ellipse and rim visually reviewed; no obvious broken rim observed.",
+        "wrap": "Label reaches both side contours; visible edges reviewed against can axis. Exact mapping not numerically verified.",
+        "text": {
+          "header": "Header follows left-tilted can; left part flatter than right segment.",
+          "volume": "Right volume angles upward with upper edge.",
+          "logo": "Logo rotates as a whole; edge glyphs narrower.",
+          "slightlySparkling": "Left phrase near level at outer arc.",
+          "readyToDrink": "Middle phrase rises with tilted cylinder.",
+          "turnSlowly": "Right phrase rises more sharply toward side."
+        },
+        "emboss": "Red relief on logo; small black type flat.",
+        "status": "visual candidate; not user-approved"
+      }
+    },
+    {
+      "id": "07-diagonal-close",
+      "title": "Крупний діагональний",
+      "prompt": "Use case: product-mockup. Create ONE premium photorealistic product photograph, portrait 4:5. Reference image is ONLY product identity and proportions: same slim 330 ml silver aluminum CAN with white wrap label and red pomalu logo. Create the NEW scene specified below, not the reference composition.\nPACKAGING: rigid straight circular cylinder, consistent diameter, coaxial round lid/base, authentic silver single pull-tab closed lid, no dents or bent body. Smooth white matte paper full 360-degree wrap conforming tightly to cylinder; fine subtle paper fibers, NO leather grain. Moderate RED raised emboss ONLY lowercase bold sans-serif word 'pomalu', fully legible, natural kerning. All small text flat black ink. Upper text 'FREE SPIRIT APERITIVO' and '330 ML'; bottom text 'Slightly sparkling', 'Ready to drink', 'turn slowly →'. Keep same physical label layout and equal top/bottom text insets.\nCRITICAL TEXT GEOMETRY: do not copy the reference's nearly flat upper line. EVERY text row must be physically printed on the cylindrical label and projected through the camera. Each glyph has its local tangent orientation; widths compress progressively toward sides. The header baseline tracks a circular constant-height ring parallel to the upper label edge, NOT a straight screen-space overlay or a merely rotated flat sentence. At camera level it may be nearly straight but side glyph foreshortening must remain. Volume on right and lower left/right copy turn away naturally with the cylinder. Do not artificially bend individual letters or draw decorative arcs. Logo, upper/lower text and label edges share the exact same rigid surface and camera projection. Label upper/lower edges are circles in parallel cross-section planes normal to the can axis; no skew or floating paper. Rotate WHOLE rigid can when tilted. Prioritize physically credible contours, lid and cylindrical typography over dramatic distortion.\nArt direction: fresh pale silver/white/ice blue campaign, bright refined light, delicate condensation, natural optical reflections, accurate shadows, restrained microdetail, product remains hero. One can only. No bottle, no collage, no tray, no extra text.\nNEW SCENE: Dynamic close photograph of can lying on wet pale blue-grey stone, axis tilts RIGHT 25 degrees. Can fills 95% frame height, entire label and logo visible, top and bottom still inside frame. Camera three-quarter above, sparse clear ice at distant corners, soft afternoon light. Distinct perspective of pulltab and cylinder; keep all type following curvature rather than flat overlay.",
+      "source": "/Users/bogdanmatviiv/.codex/generated_images/01a15f47-cf20-7d71-aa9a-06ba6de7f758/exec-7c6f82ec-e0ec-4b36-b991-0b2de0d7fc38.png",
+      "revisionPrompt": "Edit this exact product photo. Preserve scene, can silhouette, pose, framing, silver lid, white/red branding and all words. FIX CYLINDRICAL TYPOGRAPHY, especially upper header: currently FREE SPIRIT APERITIVO is too flat, like a straight rotated overlay. Reproject the complete label artwork onto the actual cylinder. The upper header baseline must follow the same constant-height ring as the top white label edge at an even physical inset: its left part falls more steeply toward center and then flattens toward center, matching that visible curved edge; do NOT just rotate the sentence. Glyph widths compress at the left flank and each glyph aligns to its local surface. 330 ML belongs to same circular row, turns away at right. Same coherent cylindrical projection for pomalu and all three bottom phrases. Do not change spelling, typography, kerning, sizes, embossed RED logo only, or reshape can. Keep exact 'FREE SPIRIT APERITIVO', '330 ML', 'pomalu', 'Slightly sparkling', 'Ready to drink', 'turn slowly →'. Make paper smooth fine-grained matte white, remove oversized leather-like grain. Photorealistic print attached to surface; no arbitrary curved decorative text or distorted glyphs. Same portrait4:5.",
+      "review": {
+        "body": "Rigid center axis and paired wall contours visually reviewed; no obvious body bend observed.",
+        "lid": "Visible lid ellipse and rim visually reviewed; no obvious broken rim observed.",
+        "wrap": "Label reaches both side contours; visible edges reviewed against can axis. Exact mapping not numerically verified.",
+        "text": {
+          "header": "After edit, header descends progressively less toward center; exact cylinder mapping remains a visual estimate.",
+          "volume": "Volume compressed on right flank and steeper than central header.",
+          "logo": "Logo rotates with can; red raised surfaces maintain word.",
+          "slightlySparkling": "Left phrase follows lower arc into center.",
+          "readyToDrink": "Middle phrase descends with tilted can.",
+          "turnSlowly": "Right phrase flattens toward outer flank, final arrow compressed."
+        },
+        "emboss": "Red relief on logo; small black type flat.",
+        "status": "visual candidate; not user-approved"
+      }
+    },
+    {
+      "id": "08-distant-glass",
+      "title": "Віддалений кадр із простором",
+      "prompt": "Use case: product-mockup. Create ONE premium photorealistic product photograph, portrait 4:5. Reference image is ONLY product identity and proportions: same slim 330 ml silver aluminum CAN with white wrap label and red pomalu logo. Create the NEW scene specified below, not the reference composition.\nPACKAGING: rigid straight circular cylinder, consistent diameter, coaxial round lid/base, authentic silver single pull-tab closed lid, no dents or bent body. Smooth white matte paper full 360-degree wrap conforming tightly to cylinder; fine subtle paper fibers, NO leather grain. Moderate RED raised emboss ONLY lowercase bold sans-serif word 'pomalu', fully legible, natural kerning. All small text flat black ink. Upper text 'FREE SPIRIT APERITIVO' and '330 ML'; bottom text 'Slightly sparkling', 'Ready to drink', 'turn slowly →'. Keep same physical label layout and equal top/bottom text insets.\nCRITICAL TEXT GEOMETRY: do not copy the reference's nearly flat upper line. EVERY text row must be physically printed on the cylindrical label and projected through the camera. Each glyph has its local tangent orientation; widths compress progressively toward sides. The header baseline tracks a circular constant-height ring parallel to the upper label edge, NOT a straight screen-space overlay or a merely rotated flat sentence. At camera level it may be nearly straight but side glyph foreshortening must remain. Volume on right and lower left/right copy turn away naturally with the cylinder. Do not artificially bend individual letters or draw decorative arcs. Logo, upper/lower text and label edges share the exact same rigid surface and camera projection. Label upper/lower edges are circles in parallel cross-section planes normal to the can axis; no skew or floating paper. Rotate WHOLE rigid can when tilted. Prioritize physically credible contours, lid and cylindrical typography over dramatic distortion.\nArt direction: fresh pale silver/white/ice blue campaign, bright refined light, delicate condensation, natural optical reflections, accurate shadows, restrained microdetail, product remains hero. One can only. No bottle, no collage, no tray, no extra text.\nNEW SCENE: Small full upright can, only 40% frame height, placed lower right on milky translucent glass. Expansive softly luminous grey-blue background with abstract refracted ice light patterns, subtle reflection below. No foreground clutter, no added words, calm premium editorial composition. Product geometry and print remain coherent despite smaller scale.",
+      "source": "/Users/bogdanmatviiv/.codex/generated_images/01a15f47-cf20-7d71-aa9a-06ba6de7f758/exec-1aa60a23-e0d0-40aa-a33b-2837b667c965.png",
+      "revisionPrompt": null,
+      "review": {
+        "body": "Rigid center axis and paired wall contours visually reviewed; no obvious body bend observed.",
+        "lid": "Lid visible at small scale; fine mechanical details not reliably assessed.",
+        "wrap": "Label reaches both side contours; visible edges reviewed against can axis. Exact mapping not numerically verified.",
+        "text": {
+          "header": "Header readable but small; exact side glyph tangent geometry not assessed reliably.",
+          "volume": "Volume readable, fine geometry limited by small pixel size.",
+          "logo": "Full red logo readable; narrowed end glyphs visible.",
+          "slightlySparkling": "Readable; exact local projection not assessed at this scale.",
+          "readyToDrink": "Readable central row; exact local projection not assessed.",
+          "turnSlowly": "Readable right phrase; exact local projection not assessed."
+        },
+        "emboss": "Red relief on logo; small black type flat.",
+        "status": "visual candidate; not user-approved"
+      }
+    }
+  ]
+}

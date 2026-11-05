@@ -1,0 +1,149 @@
+{
+  "method": "ImageGen",
+  "images": [
+    {
+      "id": "01-floating-diagonal",
+      "title": "Діагональ над поверхнею",
+      "original_size": [
+        1672,
+        941
+      ],
+      "export_size": [
+        1920,
+        1080
+      ],
+      "original": "originals/01-floating-diagonal.png",
+      "export": "1920x1080/01-floating-diagonal.png",
+      "actual_composition": "Діагональ над поверхнею",
+      "visual_observation": "FULL BOTTLE suspended5cm above cobalt tabletop, long axis tilted22degrees RIGHT, centered left, entire cap and base inside frame. Soft elliptical cast shadow below, warm light through thick base, rich navy negative space right. Whole bottle rigidly rotated; label and typography rotate with it. Product occupies80percent image height. No props.",
+      "status": "visual-review-candidate",
+      "limits": "Raster visual review only; exact cylindrical projection and physical master kerning not numerically verified. Cropped areas cannot be assessed. Not user-approved."
+    },
+    {
+      "id": "02-front-hero",
+      "title": "Фронтальний загальний",
+      "original_size": [
+        1672,
+        941
+      ],
+      "export_size": [
+        1920,
+        1080
+      ],
+      "original": "originals/02-front-hero.png",
+      "export": "1920x1080/02-front-hero.png",
+      "actual_composition": "Фронтальний загальний",
+      "visual_observation": "Calm full upright bottle at center-right, camera at mid-label level, product78percent frame height with generous margins. Polished navy tabletop with restrained physically consistent reflection, cyan light bloom upper-left and warm amber edge light right. Complete label, cap and base visible.",
+      "status": "visual-review-candidate",
+      "limits": "Raster visual review only; exact cylindrical projection and physical master kerning not numerically verified. Cropped areas cannot be assessed. Not user-approved."
+    },
+    {
+      "id": "03-resting-three-quarter",
+      "title": "Пляшка лежачи",
+      "original_size": [
+        1672,
+        941
+      ],
+      "export_size": [
+        1920,
+        1080
+      ],
+      "original": "originals/03-resting-three-quarter.png",
+      "export": "1920x1080/03-resting-three-quarter.png",
+      "actual_composition": "Пляшка лежачи",
+      "visual_observation": "Full bottle lying diagonally across dark cobalt satin-matte tabletop, base lower-left, cap upper-right, long axis25degrees above image horizontal. Camera elevated three-quarter35degrees, label faces lens, all artwork physically rotated with bottle. Entire bottle with margins, soft contact shadow and restrained warm caustics. No full mirror reflection.",
+      "status": "visual-review-candidate",
+      "limits": "Raster visual review only; exact cylindrical projection and physical master kerning not numerically verified. Cropped areas cannot be assessed. Not user-approved."
+    },
+    {
+      "id": "04-label-close",
+      "title": "Крупний план етикетки",
+      "original_size": [
+        1672,
+        941
+      ],
+      "export_size": [
+        1920,
+        1080
+      ],
+      "original": "originals/04-label-close.png",
+      "export": "1920x1080/04-label-close.png",
+      "actual_composition": "Крупний план етикетки",
+      "visual_observation": "TRUE CLOSEUP of red label and embossed black pomalu on lower bottle body. Bottle upright at right third, entire word visible and all header/footer copy visible. Crop neck out of frame above shoulders; include glass base below label at bottom. Label occupies60percent image height. Deep blue negative space left, controlled grazing light reveals thin black emboss, fine smooth paper.",
+      "status": "visual-review-candidate",
+      "limits": "Raster visual review only; exact cylindrical projection and physical master kerning not numerically verified. Cropped areas cannot be assessed. Not user-approved."
+    },
+    {
+      "id": "05-elevated-platform",
+      "title": "Ракурс зверху на подіумі",
+      "original_size": [
+        1672,
+        941
+      ],
+      "export_size": [
+        1920,
+        1080
+      ],
+      "original": "originals/05-elevated-platform.png",
+      "export": "1920x1080/05-elevated-platform.png",
+      "actual_composition": "Ракурс зверху на подіумі",
+      "visual_observation": "Entire upright bottle on a low navy block, at left third of frame. Camera distinctly elevated30degrees above label, black cap top visible in correct ellipse, bottle70percent frame height. Cyan light on diagonal front edge of block. Front label faces lens with correct curved edges and text projection. No wide-angle distortion.",
+      "status": "visual-review-candidate",
+      "limits": "Raster visual review only; exact cylindrical projection and physical master kerning not numerically verified. Cropped areas cannot be assessed. Not user-approved."
+    },
+    {
+      "id": "06-diagonal-macro",
+      "title": "Діагональний крупний план",
+      "original_size": [
+        1672,
+        941
+      ],
+      "export_size": [
+        1920,
+        1080
+      ],
+      "original": "originals/06-diagonal-macro.png",
+      "export": "1920x1080/06-diagonal-macro.png",
+      "actual_composition": "Діагональний крупний план",
+      "visual_observation": "TIGHT diagonal product photograph: bottle and whole label rotated20degrees LEFT. Top cap and bottom base deliberately extend outside image frame; neck shoulder and full red label dominate left and center. Entire black pomalu word visible with natural kerning. Cobalt gradient negative space right. Rigid body with straight parallel cylindrical sides, no banana curve. Macro red paper and black emboss.",
+      "status": "visual-review-candidate",
+      "limits": "Raster visual review only; exact cylindrical projection and physical master kerning not numerically verified. Cropped areas cannot be assessed. Not user-approved."
+    },
+    {
+      "id": "07-airy-wide",
+      "title": "Загальний із простором",
+      "original_size": [
+        1672,
+        941
+      ],
+      "export_size": [
+        1920,
+        1080
+      ],
+      "original": "originals/07-airy-wide.png",
+      "export": "1920x1080/07-airy-wide.png",
+      "actual_composition": "Загальний із простором",
+      "visual_observation": "Small full upright bottle just55percent image height placed at right third, ample navy negative space left and top. Cyan soft glow behind bottle, dark tabletop and short warm reflection. Label facing viewer, complete product, serene advertising wide shot. No text outside label.",
+      "status": "visual-review-candidate",
+      "limits": "Raster visual review only; exact cylindrical projection and physical master kerning not numerically verified. Cropped areas cannot be assessed. Not user-approved."
+    },
+    {
+      "id": "08-cap-detail",
+      "title": "Кришка і горлечко",
+      "original_size": [
+        1672,
+        941
+      ],
+      "export_size": [
+        1920,
+        1080
+      ],
+      "original": "originals/08-cap-detail.png",
+      "export": "1920x1080/08-cap-detail.png",
+      "actual_composition": "Кришка і горлечко",
+      "visual_observation": "TRUE MACRO HARDWARE DETAIL of black screw cap and upper amber glass neck on RIGHT half of landscape. Cap top elliptical, uniformly spaced fine vertical knurling, concentric straight coaxial thread bands and intact tamper ring, clean cylindrical machined construction. Bottle label outside frame entirely. Blue cyan rim left, warm amber edge right, beautiful deep navy bokeh negative space left. Only ONE subtle fluid meniscus visible below cap, continuous fluid beneath.",
+      "status": "visual-review-candidate",
+      "limits": "Raster visual review only; exact cylindrical projection and physical master kerning not numerically verified. Cropped areas cannot be assessed. Not user-approved."
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Pomalu — wrap labels 700 ml</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@600;700&amp;display=swap">
+<style>
+body { margin: 0; padding: 40px; background: #e5e5e5; display: grid; gap: 40px; justify-content: start; }
+
+/* Wrap label 940×480, print artwork: fixed size, absolute layout as in Figma */
+.label {
+  position: relative; width: 940px; height: 480px; overflow: hidden;
+  background: var(--bg); color: #000;
+  font-family: 'Geist', system-ui, sans-serif; line-height: 1; white-space: nowrap;
+}
+.label__row {
+  position: absolute; left: 32px; right: 32px;
+  display: flex; justify-content: space-between; align-items: baseline;
+  font-weight: 600;
+}
+.label__row--top { top: 30px; font-size: 9.5px; letter-spacing: 0.22em; }
+.label__row--bottom { bottom: 30px; font-size: 10px; letter-spacing: 0.04em; }
+.label__word {
+  position: absolute; left: 286px; top: 178px; margin: 0;
+  font-size: 98px; font-weight: 700; line-height: 1; color: var(--ink);
+}
+
+/* Figma 5:88 */
+.label--white { --bg: #FFFFFF; --ink: #EE282C; }
+/* Figma 2:40 */
+.label--red { --bg: #C70C10; --ink: #0A0908; }
+</style>
+</head>
+<body>
+<div class="label label--white">
+  <div class="label__row label__row--top"><span>FREE SPIRIT APERITIVO</span><span>700 ML</span></div>
+  <h1 class="label__word">pomalu</h1>
+  <div class="label__row label__row--bottom"><span>Still</span><span>Ready to stir</span><span>turn slowly →</span></div>
+</div>
+<div class="label label--red">
+  <div class="label__row label__row--top"><span>FREE SPIRIT APERITIVO</span><span>700 ML</span></div>
+  <h1 class="label__word">pomalu</h1>
+  <div class="label__row label__row--bottom"><span>Still</span><span>Ready to stir</span><span>turn slowly →</span></div>
+</div>
+</body>
+</html>

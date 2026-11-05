@@ -2,7 +2,7 @@
 type: hub
 title: "Index"
 created: 2026-07-26
-updated: 2026-10-14
+updated: 2026-11-05
 sources: []
 tags: []
 ---
@@ -19,8 +19,29 @@ tags: []
 
 ## Answers
 
+- [[2026-11-05-posthog-sentry-separate-from-fluxo]] — PostHog лише module.build (записи з текстами), Sentry EU, Fluxo відключено
+- [[2026-11-04-module-build-image-storage]] —148MB повторів, dedup/прев’ю, оригінали та перевірена схема зображень Figma
+
+- [[2026-11-03-module-build-subscription-economics]] — сценарій $7 користувач / $20 адмін, склад команди й пороги окупності
+
+- [[2026-11-03-module-build-server-economics]] — VPS, місткість, пам’ять документа, витрати й план зовнішніх бекапів
+
+- [[2026-11-02-module-build-single-server-resources]] — LOD, GPU cleanup, original export і bounded queues для одного сервера; тести й межі
+- [[2026-11-02-module-build-measured-optimization]] — decode/React/save оптимізації, 100-session owned-PG probes та обмеження
+- [[2026-11-02-module-build-complete-audit-fixes]] — виправлення дефектів аудиту, 1091 tests + 92 access-PG; міграція та межі
+- [[2026-11-02-module-build-server-media-research]] — private-media gap, board-only 404, public-view race та font 304; owned-PG докази
+
+- [[2026-11-02-module-build-lifecycle-research]] — workspace race, final-save ordering та шрифтові lifecycle gaps; план виправлень
+
+- [[2026-11-02-module-build-architecture-research]] — 952ce67: медіачерга, дерево, ревізії та поетапні межі редактора/сервера
+- [[2026-11-02-module-build-performance]] — eacfe7a: швидші дерево й експорт, JS входу −82,9%; межі серверних і фото-вимірів
+- [[2026-11-02-module-build-bug-audit]] — сім знахідок і локальні фікси b7265dc; 1072 тести, медіаізоляція ще часткова
+
 Збережені відповіді: огляди, порівняння, синтез. Нова відповідь — нова сторінка з датою.
 
+- [[2026-10-29-matviiv-design-audit]] — аудит сайту 2026-10-29: 12 знахідок, що виправлено, Lighthouse mobile 70 → 100, що лишилось Богдану
+- [[2026-10-23-pomalu-render-series]] — 6 серій Pomalu, світла пляшка в руках v2, нова етикетка, походження файлів і межі QA
+- [[2026-10-23-pomalu-3d-ai-experiments]] — досліди Blender → AI: пляшка й банка, результати, дефекти, межі QA та артефакти
 - [[2026-10-16-shaders-com-for-module-build]] — як працює shaders.com (MIT-рушій WebGPU + редактор) і що взяти: шейдерний шар, зроблено того ж дня
 - [[2026-10-14-module-build-product-evaluation]] — оцінка продукту module.build: feature completeness, UX, performance, collab, licensing, blockers, roadmap
 - [[2026-10-15-codex-work-review]] — що зробив Codex у module.build-next (26 комітів, lint/CI), що це змінює для продукту, ризики
@@ -31,14 +52,39 @@ tags: []
 - [[2026-10-15-webflow-framer-builder]] — що з open source для збирання як Webflow / Framer: правки поверх Make з логікою Onlook, не GrapesJS
 - [[2026-10-12-module-build-overview]] — загальний огляд module.build: два етапи, стан етапів плану, продаж, сервер, що чекає
 - [[2026-10-13-progress-percent]] — скільки зроблено з плану переписування на 2026-10-13: ≈ 65–70 % до переїзду, ≈ 55 % з етапом 7
+- [[2026-10-17-module-build-remaining-estimate]] — скільки лишилось до «перенесено 1 в 1» на 2026-10-17: ~90 % пунктів, ~17–26 год роботи, етап 6 окремо
 - [[2026-10-13-raspberry-3d-for-module-build]] — малина raspberry.luruke.com: як зроблена, 5 речей, яких бракує Pen 3D, 3 шляхи до предметів, Meshy з фото
 - [[2026-10-12-oss-tools-for-wiki]] — open-source інструменти для бази знань: 13 пропозицій за пріоритетом, qmd і українська, чого не брати
+
+- [[2026-10-18-otie-app-store-readiness]] — чотири P1, матеріали подання і перевірка архіву перед Mac App Store
 
 ## Areas
 
 _Порожньо._
 
 ## Projects
+
+### Вахта (wahta.life)
+
+- [[vakhta]] — 3D-історія доглядача Воронцовського маяка для Awwwards: обкладинка з циклом доби і написом WAHTA, вежа, море з хвиль
+- [[vakhta-log]] — журнал сесій: драфт, сценарій, збірка (2026-10-29); ніч, книга, світанок, море, вежа, день, обкладинка (2026-10-30)
+- [[wahta-life-scenario]] — сценарій Богдана: ідея, мотиви, пролог + 6 розділів + епілог, правила світу, пріоритети
+- [[2026-10-29-vakhta-story-tsykhovych]] — рішення: реальна історія на документах, Цихович замість Cher Ami; ризик згоди
+
+### paper-dream
+
+- [[paper-dream]] — сон на three.js WebGPU: чотири сцени чорнилом на папері (main, dream-smoky-five.vercel.app) і реалістична гілка realistic
+
+### pomalu
+
+- [[pomalu]] — безалкогольний напій: еталон лише форми скла, окремі правила етикетки/кришки й продуктових кадрів
+- [pomalu — AGENTS.md](projects/pomalu/AGENTS.md) — геометрія тари, обгинання етикетки й кожного рядка тексту; окремий контроль перед видачею
+- [[pomalu-log]] — журнал вимог та змін pomalu
+
+### Otie
+
+- [[otie]] — транскрипція й переклад дзвінків на Mac; готовність до App Store та наступний крок
+- [[otie-log]] — журнал аудиту й змін стану Otie
 
 ### costter
 
@@ -53,7 +99,9 @@ _Порожньо._
 
 ### matviiv.design
 
-- [[matviiv-design]] — особистий сайт-портфоліо (Next.js 16, en/uk, п'ять анкорів, акцент-шейдер); у розробці, стартує SEO-контент
+- [[matviiv-design]] — особистий сайт-портфоліо (Next.js 16, en/uk, акцент-шейдер); після аудиту 2026-10-29 статичний і швидкий, контент — плейсхолдери
+- [[matviiv-design-log]] — журнал сесій: стартовий стан 2026-09-12, аудит і виправлення 2026-10-29
+- [[2026-10-29-site-static-lazy-sentry-woff2]] — рішення: статичний рендер через setRequestLocale, Sentry лише з error boundary, лише woff2
 - [[seo-content-pipeline]] — конвеєр SEO-статей: скіл seo-content, агенти researcher / writer / editor, рішення по мові й кластерах
 - [[ai-responsive-design]] — стаття №1 «AI і адаптивність»: ключ, прогалини видачі, структура, питання інтерв'ю
 
@@ -77,7 +125,7 @@ _Порожньо._
 - [[module-build-access-boundary]] — реалізовано: fresh sessions, HTTP/WS admission, file/chat isolation; 15 real access tests і межі
 - [[module-build-safe-batches]] — реалізовано: невалідний пакет без запису, надійне undo; 391 тест + 2 PG і browser; межі атомарності
 - [[module-build-application-edits]] — спільний UI/AI apply без renderer; frozen поведінка й undo; failed batches посилено окремим зрізом
-- [[module-build-executable-architecture]] — stale retry зберігає нові peer edits/deletion після lost receipt; 547 тестів + 46 PG
+- [[module-build-executable-architecture]] — chat save/retry; 878 тестів + 5 PG + clean UI PASS; далі create/load/delete errors (18.10)
 - [[module-build-durable-save]] — реалізовано: DB receipt, чесний saved-status, retry; 356 тестів + 2 PostgreSQL-тести й browser check
 - [[module-build-schema-separation]] — реалізовано: model без canvas, 14 → 2 exceptions; 361 тест + 2 PG, старі документи й API сумісні
 - [[2026-10-13-executable-architecture]] — рішення про AI-розробку через перевірювані правила та тести
@@ -90,10 +138,13 @@ _Порожньо._
 - [[module-build-rewrite-plan]] — план переписування у власний застосунок (2026-10-11): етапи 0–7, їхній стан, ризики, ліцензії
 - [[module-build-next]] — новий застосунок `~/module.build-next`: як влаштовано, що працює, числа, як запустити, чого немає
 - [[module-build-parity]] — паритет зі старим модулем: звірки 761 і 2034 пунктів; пакети 1–13 зроблено, 14–28 після повторної звірки
+- [[module-build-remaining-scope]] — що лишилось до 1 в 1 на 2026-10-17: 226 пунктів по пакетах 26–29 з чек-листом, план імпорту 28a–28h
+- [[module-build-handoff]] — як іншій сесії продовжити перенос: де що, чужі зміни в дереві, тести, коміт без чужого, запис у wiki
 - [[module-build-decisions]] — рішення з причинами, 2026-10-03 → 10-09: вбудовування, провайдери, WebGL, рендер, Animate, 3D, тема
 - [[module-build-open-issues]] — старий застосунок: ризики, знайдене аудитами й не виправлене, обмеження, ідеї
 - [[module-build-architecture]] — старий застосунок: nginx-інжект, SES-пісочниця, міст Claude Code, розкладка, WebGL-хук, модулі
 - [[module-build-architecture-audit]] — аудит 2026-10-09: 11 головних ризиків, проблеми по шарах, що виправлено
+- [[module-build-next-audit]] — аудит Ponytail `~/module.build-next` 2026-10-17: 40 знахідок (безпека, втрата роботи, швидкість), перевірки, межі
 - [[module-build-features]] — старий застосунок: повний перелік функцій чату й переробленого інтерфейсу
 - [[module-build-setup]] — Docker/Colima, compose, nginx, launchd, команди; оцінка сервера й вартість утримання (2026-10-07)
 - [[module-build-testing]] — headless-тести на `lib.mjs`, прогін на WebGL, черга тестів, що реально перевірено
@@ -138,7 +189,7 @@ _Порожньо._
 
 ## Decisions
 
-_Порожньо._
+Рішення лежать у групах проектів вище (module.build, matviiv.design, Вахта).
 
 ## Journal
 
@@ -147,3 +198,9 @@ _Порожньо._
 ## Sources
 
 _Порожньо._
+
+- [[2026-11-02-module-build-deploy-rehearsal]] — push і серверна збірка; міграція на копії PASS, live cutover блокує legacy media provenance
+
+- [[2026-11-02-module-build-production-deploy]] — main і production bd8ecc5; міграція й smoke PASS, 14 legacy-прив’язок поки недоступні
+
+- [[2026-11-02-module-build-commercial-assessment]] — комерційна оцінка: вузький платний пілот, перевірка користі й ціни; запуск ще не погоджено

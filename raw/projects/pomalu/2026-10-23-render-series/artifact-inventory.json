@@ -1,0 +1,558 @@
+{
+  "date": "2026-10-23",
+  "scope": "Six existing series metadata; full PNG/ZIP files remain local in output. Hashes identify exact current assets. This inventory is not fresh visual QA of older series.",
+  "series": [
+    {
+      "series": "pomalu-clear-handheld-eight-v1",
+      "count": 8,
+      "gallery": "output/imagegen/pomalu-clear-handheld-eight-v1/index.html",
+      "files": [
+        {
+          "path": "output/imagegen/pomalu-clear-handheld-eight-v1/1080x1350/01-yellow-sky.png",
+          "bytes": 1955167,
+          "sha256": "544a6dd151a5de782bf8e5fb0c85f3b3ec9a8c5f081efdde426ef94c1b7db71d"
+        },
+        {
+          "path": "output/imagegen/pomalu-clear-handheld-eight-v1/1080x1350/02-coral-diagonal.png",
+          "bytes": 1931351,
+          "sha256": "edf20512eb880aee0521035f65f857e71cf36560d605d662b31c30f3342c8731"
+        },
+        {
+          "path": "output/imagegen/pomalu-clear-handheld-eight-v1/1080x1350/03-white-linen-portrait.png",
+          "bytes": 1999722,
+          "sha256": "b8b465bbd06c8fc31e7a4bd823edd81f777412442f1198b3e578e5259123fe5e"
+        },
+        {
+          "path": "output/imagegen/pomalu-clear-handheld-eight-v1/1080x1350/04-label-hand-close.png",
+          "bytes": 2172027,
+          "sha256": "38a7eb8356fc6846408003c1be9cf4482fa5f0de07af702ba51f2e70e2a11ec8"
+        },
+        {
+          "path": "output/imagegen/pomalu-clear-handheld-eight-v1/1080x1350/05-raised-arm-wide.png",
+          "bytes": 2012112,
+          "sha256": "8eea2c0d4ac372692358b32faa2484ddc5cc118c110122698cca0422e529dd2b"
+        },
+        {
+          "path": "output/imagegen/pomalu-clear-handheld-eight-v1/1080x1350/06-palm-support.png",
+          "bytes": 2081615,
+          "sha256": "bad28049ae37712d3b08ef6b3f3392ad96048a5bfc9a79cfb7a7fe52397b73b8"
+        },
+        {
+          "path": "output/imagegen/pomalu-clear-handheld-eight-v1/1080x1350/07-sunset-person.png",
+          "bytes": 2047129,
+          "sha256": "2ecc1457fa55b8e7d447ddd47e66852a3bc98f6e49792c1258dda4492b798e2a"
+        },
+        {
+          "path": "output/imagegen/pomalu-clear-handheld-eight-v1/1080x1350/08-two-hand-offer.png",
+          "bytes": 2062617,
+          "sha256": "166bb0be38aba031bfa2f6190c213d2a0e39e5615bd6c28111c69158b598382e"
+        },
+        {
+          "path": "output/imagegen/pomalu-clear-handheld-eight-v1/originals/01-yellow-sky.png",
+          "bytes": 1894824,
+          "sha256": "c398e08ce693dc7f91f7c6095bc911391b3d4b8ba362f9cd4f792da1e897286b"
+        },
+        {
+          "path": "output/imagegen/pomalu-clear-handheld-eight-v1/originals/02-coral-diagonal.png",
+          "bytes": 1909906,
+          "sha256": "f936151be4254873feb94694a80a4cbe3fb5c538443b5286e81ae59b1c8019a9"
+        },
+        {
+          "path": "output/imagegen/pomalu-clear-handheld-eight-v1/originals/03-white-linen-portrait.png",
+          "bytes": 1955642,
+          "sha256": "c26a480269bdcb487c6559b3e57f98a71acead19ee53e4fa4537faaaaceb14fa"
+        },
+        {
+          "path": "output/imagegen/pomalu-clear-handheld-eight-v1/originals/04-label-hand-close.png",
+          "bytes": 2137025,
+          "sha256": "0699dd3f0a69db9753b0da96b66c211c0b0bbfd575c983db72c781887f8127cc"
+        },
+        {
+          "path": "output/imagegen/pomalu-clear-handheld-eight-v1/originals/05-raised-arm-wide.png",
+          "bytes": 2049338,
+          "sha256": "c33e12b90c6ad191022074ea8a1c29e76118f21c4412460286dab9857f2570ba"
+        },
+        {
+          "path": "output/imagegen/pomalu-clear-handheld-eight-v1/originals/06-palm-support.png",
+          "bytes": 2115810,
+          "sha256": "6d7782b98111ee96a691acc0f63e509d1e1690360540c6316730c0bc276f5c61"
+        },
+        {
+          "path": "output/imagegen/pomalu-clear-handheld-eight-v1/originals/07-sunset-person.png",
+          "bytes": 2051735,
+          "sha256": "afcf5828d7ea6b672223c5e0f68aaad147615ad246ea84b8a546f4306a30698d"
+        },
+        {
+          "path": "output/imagegen/pomalu-clear-handheld-eight-v1/originals/08-two-hand-offer.png",
+          "bytes": 2020076,
+          "sha256": "04bba89ba03a69a0d1149b7ad4cb58b91f1c170608cbd52beab94ccd71b26c9f"
+        },
+        {
+          "path": "output/imagegen/pomalu-clear-handheld-eight-v1/pomalu-clear-handheld-eight.zip",
+          "bytes": 35270904,
+          "sha256": "766c7e266ed2408dfc3c35f19ed1fb5127f6031e53c2fad42d968106f73d8743"
+        }
+      ]
+    },
+    {
+      "series": "pomalu-clear-handheld-eight-v2-new-label",
+      "count": 8,
+      "gallery": "output/imagegen/pomalu-clear-handheld-eight-v2-new-label/index.html",
+      "files": [
+        {
+          "path": "output/imagegen/pomalu-clear-handheld-eight-v2-new-label/1080x1350/01-yellow-sky.png",
+          "bytes": 1961173,
+          "sha256": "5d98d954e13ad7956c9ebd97f7c91b69f9c9d5ab23effd62320d81ab684491ea"
+        },
+        {
+          "path": "output/imagegen/pomalu-clear-handheld-eight-v2-new-label/1080x1350/02-coral-diagonal.png",
+          "bytes": 1918230,
+          "sha256": "a2b252ab2361be2c3179da81bfada70a410ff45e281abfcdfb8b7b7526271838"
+        },
+        {
+          "path": "output/imagegen/pomalu-clear-handheld-eight-v2-new-label/1080x1350/03-white-linen-portrait.png",
+          "bytes": 2007383,
+          "sha256": "74605291a14a87a4db95ea16f01a69e42d9813b0840e4d3ae953196d74937c7d"
+        },
+        {
+          "path": "output/imagegen/pomalu-clear-handheld-eight-v2-new-label/1080x1350/04-label-hand-close.png",
+          "bytes": 2134979,
+          "sha256": "7c2de1875dfc25ef552da517f857dbdb81cce6e78e4284c61ac1cfce06414858"
+        },
+        {
+          "path": "output/imagegen/pomalu-clear-handheld-eight-v2-new-label/1080x1350/05-raised-arm-wide.png",
+          "bytes": 1971060,
+          "sha256": "68d7ef25e212955871552243d52bf245044bec35810af9018eb7ff770561ad4d"
+        },
+        {
+          "path": "output/imagegen/pomalu-clear-handheld-eight-v2-new-label/1080x1350/06-palm-support.png",
+          "bytes": 2087975,
+          "sha256": "5cda966e6a7aae8cc66590e40737634106ccd9334d952393462f88b6f8b5a1b4"
+        },
+        {
+          "path": "output/imagegen/pomalu-clear-handheld-eight-v2-new-label/1080x1350/07-sunset-person.png",
+          "bytes": 2021284,
+          "sha256": "ad11648b6a48f3080bfc30acff7852b9548c9a0b3dc2cfadcd1fa335f557d2bc"
+        },
+        {
+          "path": "output/imagegen/pomalu-clear-handheld-eight-v2-new-label/1080x1350/08-two-hand-offer.png",
+          "bytes": 1981464,
+          "sha256": "711d42a0b43f898ac5ba00f872f0c99357cef21ab37f04f3043c542e7fba47ce"
+        },
+        {
+          "path": "output/imagegen/pomalu-clear-handheld-eight-v2-new-label/originals/01-yellow-sky.png",
+          "bytes": 1897227,
+          "sha256": "c76a9f87501451a88cb4529ccb72fe6ab6054f0632d00e3c0ad4b846b7d99fc1"
+        },
+        {
+          "path": "output/imagegen/pomalu-clear-handheld-eight-v2-new-label/originals/02-coral-diagonal.png",
+          "bytes": 1887108,
+          "sha256": "ebd2b0e4c16ad1dbb79fb52c54a68c72db9ed17f53c61b7f1a979f6859a97dfb"
+        },
+        {
+          "path": "output/imagegen/pomalu-clear-handheld-eight-v2-new-label/originals/03-white-linen-portrait.png",
+          "bytes": 1957083,
+          "sha256": "a546a67b5acc6a6653b3471df0fff52b3c9562b5d8560358294853423a15e3d2"
+        },
+        {
+          "path": "output/imagegen/pomalu-clear-handheld-eight-v2-new-label/originals/04-label-hand-close.png",
+          "bytes": 2077370,
+          "sha256": "92426731e89e3bfe683ba278abf651bcf7c88ef998c54e7cd9635a30e0ce8f79"
+        },
+        {
+          "path": "output/imagegen/pomalu-clear-handheld-eight-v2-new-label/originals/05-raised-arm-wide.png",
+          "bytes": 1959987,
+          "sha256": "6a46064f3a20e273abd84026999dcf76fc6dff131484a3311683969c8df8001c"
+        },
+        {
+          "path": "output/imagegen/pomalu-clear-handheld-eight-v2-new-label/originals/06-palm-support.png",
+          "bytes": 2068117,
+          "sha256": "7294561234392e7cbb876b0561f5a6e7f3fc392bb0e5dc69818f90721bdaa13d"
+        },
+        {
+          "path": "output/imagegen/pomalu-clear-handheld-eight-v2-new-label/originals/07-sunset-person.png",
+          "bytes": 2002421,
+          "sha256": "ac2ec5e9557121d6b640cfbbebe34440d256cbe24e815b5151f05890b2881bcc"
+        },
+        {
+          "path": "output/imagegen/pomalu-clear-handheld-eight-v2-new-label/originals/08-two-hand-offer.png",
+          "bytes": 1914000,
+          "sha256": "545addb7b525b1019c3ecd94835c628be192016440aee2e08842d40ceeafc395"
+        },
+        {
+          "path": "output/imagegen/pomalu-clear-handheld-eight-v2-new-label/pomalu-clear-handheld-eight-v2.zip",
+          "bytes": 33722662,
+          "sha256": "05fac687c692af2443aa5172d37ef692519369ce0e8ce0a03c446c4b819b2606"
+        }
+      ]
+    },
+    {
+      "series": "pomalu-clear-glass-eight-v6",
+      "count": 8,
+      "gallery": "output/imagegen/pomalu-clear-glass-eight-v6/index.html",
+      "files": [
+        {
+          "path": "output/imagegen/pomalu-clear-glass-eight-v6/1920x1080/01-ice-hero.png",
+          "bytes": 2658268,
+          "sha256": "1feafa1dccf39f56063e17f82d8cee3c6f03cdc83b8637d64c493ce536f1ab89"
+        },
+        {
+          "path": "output/imagegen/pomalu-clear-glass-eight-v6/1920x1080/02-label-macro.png",
+          "bytes": 3049417,
+          "sha256": "7613784bd40f03850bbc7bcdfcfa5bbc0edc20c3270efbe2fa7f5f3e87a51d24"
+        },
+        {
+          "path": "output/imagegen/pomalu-clear-glass-eight-v6/1920x1080/03-diagonal-ice.png",
+          "bytes": 4183159,
+          "sha256": "af6cbeeab672f4550158c4cb8db95c5a89067d18542679da6633f6006d70009f"
+        },
+        {
+          "path": "output/imagegen/pomalu-clear-glass-eight-v6/1920x1080/04-low-hero.png",
+          "bytes": 2548610,
+          "sha256": "8cc6835b43520282f2fa8d2b6c1280281c8f3849bfd084698cd447bf2f1bbbfd"
+        },
+        {
+          "path": "output/imagegen/pomalu-clear-glass-eight-v6/1920x1080/05-rolled-close.png",
+          "bytes": 3124390,
+          "sha256": "4f2fdcbf251804f02e6beba7a5fb3344ca6d7d9c8a7310b4b79ba1d081dbda31"
+        },
+        {
+          "path": "output/imagegen/pomalu-clear-glass-eight-v6/1920x1080/06-stopper-detail.png",
+          "bytes": 2951033,
+          "sha256": "684fcd697feeda8d112d5643b68193fe8d47b9eb1131e5c631fb740a3addc7aa"
+        },
+        {
+          "path": "output/imagegen/pomalu-clear-glass-eight-v6/1920x1080/07-wide-air.png",
+          "bytes": 2504267,
+          "sha256": "5a11884e4ce32a059e785b55aaea1d9e51bcf9253052a35c127fd94e556174d2"
+        },
+        {
+          "path": "output/imagegen/pomalu-clear-glass-eight-v6/1920x1080/08-ice-three-quarter.png",
+          "bytes": 3562843,
+          "sha256": "463aa772576558bf1bb31a4e52817743e20bd9818e015112326caaa323c62d72"
+        },
+        {
+          "path": "output/imagegen/pomalu-clear-glass-eight-v6/originals/01-ice-hero.png",
+          "bytes": 2148577,
+          "sha256": "a04260967eed27a035a740058d81f90f0a5c7e58b38c74ca00f7f3b2f1e1ac4c"
+        },
+        {
+          "path": "output/imagegen/pomalu-clear-glass-eight-v6/originals/02-label-macro.png",
+          "bytes": 2403200,
+          "sha256": "d684e941a5f9077c0782fbb0c5b0a5fead029a24013c833789ce405195c0ffad"
+        },
+        {
+          "path": "output/imagegen/pomalu-clear-glass-eight-v6/originals/03-diagonal-ice.png",
+          "bytes": 3950248,
+          "sha256": "2f17ffc3537ec839573b06b143080dee5c36a4d5377725e91e4e77d73826a8eb"
+        },
+        {
+          "path": "output/imagegen/pomalu-clear-glass-eight-v6/originals/04-low-hero.png",
+          "bytes": 1968327,
+          "sha256": "40bb015e5071d8c4ebee71d9fc042fe4d653de39db42d177915a1b1d5e75513c"
+        },
+        {
+          "path": "output/imagegen/pomalu-clear-glass-eight-v6/originals/05-rolled-close.png",
+          "bytes": 2504776,
+          "sha256": "a5f21aab87e8bbbbec4f895668d6de21f427f8226ee8690ed8c042d209385155"
+        },
+        {
+          "path": "output/imagegen/pomalu-clear-glass-eight-v6/originals/06-stopper-detail.png",
+          "bytes": 2225644,
+          "sha256": "166cfac6d00c5e40b0d991a0a4b2254620adffc5f4bbe7106ace1e9bd7f0cae7"
+        },
+        {
+          "path": "output/imagegen/pomalu-clear-glass-eight-v6/originals/07-wide-air.png",
+          "bytes": 2021359,
+          "sha256": "739e7ecf7a7374f340d52da4991e62bc4cb409d7827d079af82ebd0d028dac27"
+        },
+        {
+          "path": "output/imagegen/pomalu-clear-glass-eight-v6/originals/08-ice-three-quarter.png",
+          "bytes": 2967600,
+          "sha256": "e33fa89ed848e4914d77220462930080861f09e006cc575e445dbfcc4a6562e5"
+        },
+        {
+          "path": "output/imagegen/pomalu-clear-glass-eight-v6/pomalu-clear-glass-eight.zip",
+          "bytes": 46052173,
+          "sha256": "2852e77ddb0909f369302ef12337037e99e8973c3a5aac17fad939975fa8f86b"
+        }
+      ]
+    },
+    {
+      "series": "pomalu-dark-glass-eight-v7",
+      "count": 8,
+      "gallery": "output/imagegen/pomalu-dark-glass-eight-v7/index.html",
+      "files": [
+        {
+          "path": "output/imagegen/pomalu-dark-glass-eight-v7/1920x1080/01-floating-diagonal.png",
+          "bytes": 1980205,
+          "sha256": "1be9f8de401b16994500698c58d4613c4f9cf75a8256c163c327d4e062a3a2fb"
+        },
+        {
+          "path": "output/imagegen/pomalu-dark-glass-eight-v7/1920x1080/02-front-hero.png",
+          "bytes": 1912827,
+          "sha256": "47c02ebd7d85de37fe182b60c9b6228a270dd95fa28190fdc24053e0eae17fff"
+        },
+        {
+          "path": "output/imagegen/pomalu-dark-glass-eight-v7/1920x1080/03-resting-three-quarter.png",
+          "bytes": 2581989,
+          "sha256": "5cfeb901a92de787c947905354769ae681e1d83766d27e76be201c1d48470fe9"
+        },
+        {
+          "path": "output/imagegen/pomalu-dark-glass-eight-v7/1920x1080/04-label-close.png",
+          "bytes": 2168021,
+          "sha256": "81ee86c3f94ac5611bd292c24a68a96bcecf4574b2d406befac818f5bffbaa77"
+        },
+        {
+          "path": "output/imagegen/pomalu-dark-glass-eight-v7/1920x1080/05-elevated-platform.png",
+          "bytes": 2030791,
+          "sha256": "e4963ca1e2c9bd403eb2617971dc6e4d4a7708bb68d7c350204ca5b839f93d05"
+        },
+        {
+          "path": "output/imagegen/pomalu-dark-glass-eight-v7/1920x1080/06-diagonal-macro.png",
+          "bytes": 2105844,
+          "sha256": "cd4cfb91dfddd30d35e4c1034d7c7e5a0d64ef65febd3260ddba33c878f8bb6f"
+        },
+        {
+          "path": "output/imagegen/pomalu-dark-glass-eight-v7/1920x1080/07-airy-wide.png",
+          "bytes": 1911042,
+          "sha256": "51ec1e322b2d98d50d016ac3950a2600403c2b79951cff9d38389be0936973fb"
+        },
+        {
+          "path": "output/imagegen/pomalu-dark-glass-eight-v7/1920x1080/08-cap-detail.png",
+          "bytes": 2002525,
+          "sha256": "cf6bf3dc6423c843d04bfd5cad9d250e7cbef6768f6e8c183314d8575a6c5d6b"
+        },
+        {
+          "path": "output/imagegen/pomalu-dark-glass-eight-v7/originals/01-floating-diagonal.png",
+          "bytes": 1541263,
+          "sha256": "2e149a7120818933f567abfdeab2ee7b53ab9164abf9ccf81bc6492ad7b6b574"
+        },
+        {
+          "path": "output/imagegen/pomalu-dark-glass-eight-v7/originals/02-front-hero.png",
+          "bytes": 1510851,
+          "sha256": "8be6163bda87a74e1da81b76e65c950f75aa69f14b5c391c6731b80fb7e3e2b6"
+        },
+        {
+          "path": "output/imagegen/pomalu-dark-glass-eight-v7/originals/03-resting-three-quarter.png",
+          "bytes": 1987195,
+          "sha256": "722a250025087384d9e5cdef5174bd24f17ed9e1598d5e26c95e916dfab332ff"
+        },
+        {
+          "path": "output/imagegen/pomalu-dark-glass-eight-v7/originals/04-label-close.png",
+          "bytes": 1707021,
+          "sha256": "368e54cf9354ffef192ee72159ed0a6eca69848ebec22e1cfd730c68bc19b0ad"
+        },
+        {
+          "path": "output/imagegen/pomalu-dark-glass-eight-v7/originals/05-elevated-platform.png",
+          "bytes": 1590942,
+          "sha256": "0d501fe5dd528ea7cb174ed6a2cb144e7f55134ba77169f495d2b7c41bee420d"
+        },
+        {
+          "path": "output/imagegen/pomalu-dark-glass-eight-v7/originals/06-diagonal-macro.png",
+          "bytes": 1651303,
+          "sha256": "464ad1a9d5eace1a3231d15908c523777cd1647bc24b7b2ba7f2bb0a2f60a5ec"
+        },
+        {
+          "path": "output/imagegen/pomalu-dark-glass-eight-v7/originals/07-airy-wide.png",
+          "bytes": 1510221,
+          "sha256": "9ab5eb44029a312c09726d086a591e552cd80e595b850942b2b48b00173bbb59"
+        },
+        {
+          "path": "output/imagegen/pomalu-dark-glass-eight-v7/originals/08-cap-detail.png",
+          "bytes": 1573821,
+          "sha256": "4f61e0bd43a2ec602f1dfb004078c3e3a9f580181dd6f8cbfa132a7dcb12bad0"
+        },
+        {
+          "path": "output/imagegen/pomalu-dark-glass-eight-v7/pomalu-dark-glass-eight.zip",
+          "bytes": 29180086,
+          "sha256": "93819a952f46b6507cc489756725654c4d1f3e357e5716d43d8b52377e34cc0e"
+        }
+      ]
+    },
+    {
+      "series": "pomalu-light-cans-eight-v5",
+      "count": 8,
+      "gallery": "output/imagegen/pomalu-light-cans-eight-v5/index.html",
+      "files": [
+        {
+          "path": "output/imagegen/pomalu-light-cans-eight-v5/1080x1350/01-ice-hero.png",
+          "bytes": 2133670,
+          "sha256": "642e4e3b188c8fd2f3bde4aed1ffea547cb981dbf45b324836e8a8b62b66a5c0"
+        },
+        {
+          "path": "output/imagegen/pomalu-light-cans-eight-v5/1080x1350/02-frosted-pedestal.png",
+          "bytes": 2022927,
+          "sha256": "feeacfbd71d9a62a13b80541f69d1831e1aba889e41833f71b843d7324c9f0a4"
+        },
+        {
+          "path": "output/imagegen/pomalu-light-cans-eight-v5/1080x1350/03-ice-flatlay.png",
+          "bytes": 2690981,
+          "sha256": "a47b974179777595ec37d8d049ae6885ec4db8a55d9274b945307f85094da410"
+        },
+        {
+          "path": "output/imagegen/pomalu-light-cans-eight-v5/1080x1350/04-water-stone.png",
+          "bytes": 2142188,
+          "sha256": "227a86c5ae24645defca0b60a3ce79dd11886a65ccc717c3bf5170ed54b9c5b3"
+        },
+        {
+          "path": "output/imagegen/pomalu-light-cans-eight-v5/1080x1350/05-logo-detail.png",
+          "bytes": 2283512,
+          "sha256": "6a20b679900af1a43011caaf9aaf1ee03ba60dde76916be62201255693b708d4"
+        },
+        {
+          "path": "output/imagegen/pomalu-light-cans-eight-v5/1080x1350/06-floating-ice.png",
+          "bytes": 2096592,
+          "sha256": "54b29594b58a789c16a7f447a19d5d1be853b2d5f7c2e71026f9574354dfc33d"
+        },
+        {
+          "path": "output/imagegen/pomalu-light-cans-eight-v5/1080x1350/07-diagonal-close.png",
+          "bytes": 2429898,
+          "sha256": "6de74cf5ecf8c08dc67904fa61a7b45e436c3334f2671f9287b01320daaeafc8"
+        },
+        {
+          "path": "output/imagegen/pomalu-light-cans-eight-v5/1080x1350/08-distant-glass.png",
+          "bytes": 1795991,
+          "sha256": "13946bfdb346ec855cebf36be6114d3e9bb9c69e6f0c6e1b7e5b20d4877e7349"
+        },
+        {
+          "path": "output/imagegen/pomalu-light-cans-eight-v5/originals/01-ice-hero.png",
+          "bytes": 2278804,
+          "sha256": "c7056283c93f5f61a3dd2ae6f7e10051fea89d35f39f97b57d83e6a488d6759f"
+        },
+        {
+          "path": "output/imagegen/pomalu-light-cans-eight-v5/originals/02-frosted-pedestal.png",
+          "bytes": 2148366,
+          "sha256": "40b30873fb8e72278935b13558d6bb0468864426d804b4615f5ac3a2cb4fd39b"
+        },
+        {
+          "path": "output/imagegen/pomalu-light-cans-eight-v5/originals/03-ice-flatlay.png",
+          "bytes": 3018882,
+          "sha256": "0133dcafddc70c08158b4488acbac8c79094e5ee99572d730ca7cf430fa2e315"
+        },
+        {
+          "path": "output/imagegen/pomalu-light-cans-eight-v5/originals/04-water-stone.png",
+          "bytes": 2284589,
+          "sha256": "fbcc3aa98396466bbc90854fdde0c13dd7fce7d520bb35e2e7b60c57907916f9"
+        },
+        {
+          "path": "output/imagegen/pomalu-light-cans-eight-v5/originals/05-logo-detail.png",
+          "bytes": 2515082,
+          "sha256": "2d947f961c2ffa4ec302628467895ccba271516a0b27757732ee2308adc92657"
+        },
+        {
+          "path": "output/imagegen/pomalu-light-cans-eight-v5/originals/06-floating-ice.png",
+          "bytes": 2224954,
+          "sha256": "d25f7ccb053843dae5aa5522b261cadf366cc1c39b31de84ceec7b3db81a540e"
+        },
+        {
+          "path": "output/imagegen/pomalu-light-cans-eight-v5/originals/07-diagonal-close.png",
+          "bytes": 2677894,
+          "sha256": "29a11bb76e3d7a45e9a1a21e648988074c63ac2a54fb65fefc4a5dcaf3c9f9c0"
+        },
+        {
+          "path": "output/imagegen/pomalu-light-cans-eight-v5/originals/08-distant-glass.png",
+          "bytes": 1857273,
+          "sha256": "a8d634aeb043ef527d2267a0550e38dfa42779bb452995d9c634618cb4b5e62d"
+        },
+        {
+          "path": "output/imagegen/pomalu-light-cans-eight-v5/pomalu-light-cans-eight.zip",
+          "bytes": 35926590,
+          "sha256": "a2179d7c71620987c7562873a88d716e788e7a584336d5190ab1b43b2b4c4e85"
+        }
+      ]
+    },
+    {
+      "series": "pomalu-dark-cans-editorial-v3",
+      "count": 8,
+      "gallery": "output/imagegen/pomalu-dark-cans-editorial-v3/index.html",
+      "files": [
+        {
+          "path": "output/imagegen/pomalu-dark-cans-editorial-v3/1080x1350/01-sculpted-hero.png",
+          "bytes": 2037882,
+          "sha256": "270dbc750009b84fefacab4056a400c9ae2b75c43b5e3e850725742db9320e06"
+        },
+        {
+          "path": "output/imagegen/pomalu-dark-cans-editorial-v3/1080x1350/02-leaning-hero.png",
+          "bytes": 2058375,
+          "sha256": "55919cbc7a4ecaf9b91e16d0284268559135a5ef895027756261ddceb2d2b3a9"
+        },
+        {
+          "path": "output/imagegen/pomalu-dark-cans-editorial-v3/1080x1350/03-emboss-crop.png",
+          "bytes": 2506978,
+          "sha256": "a667f12a37c999967d17bfce060259789017630674ad6015b915bd2b5f4de457"
+        },
+        {
+          "path": "output/imagegen/pomalu-dark-cans-editorial-v3/1080x1350/04-diagonal-resting.png",
+          "bytes": 2321930,
+          "sha256": "2ece22781566b49bc6410df06adb56406c538981c178e1554c146d6ff9f58931"
+        },
+        {
+          "path": "output/imagegen/pomalu-dark-cans-editorial-v3/1080x1350/05-elevated-medium.png",
+          "bytes": 1944650,
+          "sha256": "370e60b384ca22e3b4dce8ade201c2436617a9b0b5ccf16ed376e8c0488acead"
+        },
+        {
+          "path": "output/imagegen/pomalu-dark-cans-editorial-v3/1080x1350/06-low-label.png",
+          "bytes": 2513756,
+          "sha256": "2928618c2ff7f2664ebd5829fb5979970c56a99169005e19ad6aa622b05fb724"
+        },
+        {
+          "path": "output/imagegen/pomalu-dark-cans-editorial-v3/1080x1350/07-airy-wide.png",
+          "bytes": 1860580,
+          "sha256": "1f5771cfc70ee9b32e22889af48074056208c370972554675eeb60b5ae5512a1"
+        },
+        {
+          "path": "output/imagegen/pomalu-dark-cans-editorial-v3/1080x1350/08-diagonal-medium.png",
+          "bytes": 2445479,
+          "sha256": "861b55bab2e1ff4d46b8bb268063535dbb063aa17056a3c01de5cda449a0531e"
+        },
+        {
+          "path": "output/imagegen/pomalu-dark-cans-editorial-v3/originals/01-sculpted-hero.png",
+          "bytes": 2036938,
+          "sha256": "05a7bd20baa0702d815e24b796bbcc48393b60bc4ed620e54663fbb07ba5cf58"
+        },
+        {
+          "path": "output/imagegen/pomalu-dark-cans-editorial-v3/originals/02-leaning-hero.png",
+          "bytes": 2030187,
+          "sha256": "e7b9b7d05318f0ce1c8317953a197e877d30277aa48b0392f970cf3ec1930c5a"
+        },
+        {
+          "path": "output/imagegen/pomalu-dark-cans-editorial-v3/originals/03-emboss-crop.png",
+          "bytes": 2566976,
+          "sha256": "cb3ad65f0ef52125d508809342e656b9041d67d86d09b6458ac2e4585dda590c"
+        },
+        {
+          "path": "output/imagegen/pomalu-dark-cans-editorial-v3/originals/04-diagonal-resting.png",
+          "bytes": 2292082,
+          "sha256": "564a86312bd1652b373c0e6dc2de3bb2ffc062a249484f3fd2e27f95830c698e"
+        },
+        {
+          "path": "output/imagegen/pomalu-dark-cans-editorial-v3/originals/05-elevated-medium.png",
+          "bytes": 1951850,
+          "sha256": "345956f436904b9d463c6d338f42c639f3db11efbcf5dccf76868789031009df"
+        },
+        {
+          "path": "output/imagegen/pomalu-dark-cans-editorial-v3/originals/06-low-label.png",
+          "bytes": 2622430,
+          "sha256": "2e0c3636e1ac9b7e38617345dfa9e9722aef8819d5542ad78e8f23a53ecfd564"
+        },
+        {
+          "path": "output/imagegen/pomalu-dark-cans-editorial-v3/originals/07-airy-wide.png",
+          "bytes": 1887057,
+          "sha256": "3aae137af0e9b3073b79b162a3f41d154e2a0e651dde45879eb0a7de0c6de6ff"
+        },
+        {
+          "path": "output/imagegen/pomalu-dark-cans-editorial-v3/originals/08-diagonal-medium.png",
+          "bytes": 2483038,
+          "sha256": "2458240ee0a6df8c14eb18ff33b1a746cfecc9383d9eca3a8864dbadab6311b3"
+        },
+        {
+          "path": "output/imagegen/pomalu-dark-cans-editorial-v3/pomalu-dark-cans-editorial.zip",
+          "bytes": 34948623,
+          "sha256": "094083f624cdab2f342ecceb0edc626f9022eb883fa43c1226f1aae5f359847b"
+        }
+      ]
+    }
+  ]
+}

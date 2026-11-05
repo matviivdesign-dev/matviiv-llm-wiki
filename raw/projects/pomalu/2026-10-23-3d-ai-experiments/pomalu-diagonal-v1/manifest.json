@@ -1,0 +1,66 @@
+{
+  "project": "pomalu",
+  "version": "blender-diagonal-v1",
+  "date": "2026-10-22",
+  "method": "Native Blender 5.0.1 / Cycles / Metal GPU. No image generation, no AI upscaling.",
+  "user_approved": false,
+  "sources": {
+    "composition": "assets/composition-reference.png",
+    "glass_silhouette": "assets/bottle-silhouette-reference.png",
+    "label": "raw/projects/pomalu/2026-10-22-labels-700ml-source.html",
+    "rules": "wiki/projects/pomalu/AGENTS.md"
+  },
+  "deliverables": {
+    "scene": "pomalu-diagonal.blend",
+    "full_hd": {
+      "file": "pomalu-diagonal-1920x1080.png",
+      "native_pixels": [
+        1920,
+        1080
+      ],
+      "samples_max": 192
+    },
+    "4k": {
+      "file": "pomalu-diagonal-3840x2160.png",
+      "native_pixels": [
+        3840,
+        2160
+      ],
+      "samples_max": 256
+    }
+  },
+  "geometry_checks": {
+    "glass": "Closed manifold mesh; zero boundary edges, zero non-manifold edges. One revolved profile.",
+    "liquid": "Single closed manifold mesh; world-horizontal free surface. Static geometry.",
+    "cap": "Closed manifold shell; concentric rings and 80 uniformly spaced knurls.",
+    "label": "360-degree wrap with underside seam; only logo has 0.11 mm mesh relief.",
+    "dimensions": "Assumed 75 mm body diameter and 300.5 mm overall height. Not manufacturing measurements."
+  },
+  "visual_checks": {
+    "full_hd": "Viewed entire native 1920x1080 render. Straight bottle axis, consistent shoulder and cap ellipses, intact pomalu word, blue textured surface, amber glass.",
+    "cap": "Viewed 4K cap crop at 100%: consistent circular silhouette and concentric rings; uniformly spaced knurls; aligned with the neck.",
+    "4k": "Viewed the whole native 3840x2160 image and 100% crops of label, cap, heel and shoulders. Logo intact, small approved copy present, relief limited to logo, wrap consistent, no bent bottle axis."
+  },
+  "limitations": [
+    "Visual reconstruction from raster sources; not a recovered exact 3D model or pixel-identical lighting.",
+    "Source label small side copy moved into the visible front zone; Ready to stir changed to the approved Ready to mix. See assets/label-layout.json.",
+    "Small peripheral copy is strongly foreshortened in this perspective.",
+    "Two selective studio lights for glass and cap; not a calibrated optical simulation.",
+    "No user acceptance has been recorded."
+  ],
+  "status": "Created and checked; awaiting user review.",
+  "delivery_files": {
+    "pomalu-diagonal.blend": {
+      "bytes": 21692130,
+      "sha256": "ed880584396e5b31696e8372dd06f362a0a9cc0b951e252394cd6f3ee0d19960"
+    },
+    "pomalu-diagonal-1920x1080.png": {
+      "bytes": 2296701,
+      "sha256": "857b91cd84730f3895b5270adeeaa9245920d4c6582e118d2cfcef9f0f966dfe"
+    },
+    "pomalu-diagonal-3840x2160.png": {
+      "bytes": 9750353,
+      "sha256": "8c0e0b1181e993b1bfa90701adacc55650315d3b10bdfdba101a0e73c6549f8c"
+    }
+  }
+}

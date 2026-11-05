@@ -1,0 +1,225 @@
+{
+  "identical_packaging_geometry": true,
+  "views": [
+    {
+      "view": "01-upright-hero",
+      "packaging_geometry_and_local_transforms_sha256": "c483c99e984a9f28035d1f54f2cf2fb04a36a65c194e7b42d7d998f054a1fd96",
+      "packaging_mesh_count": 84,
+      "geometry": {
+        "Bottle • continuous thick glass shell": {
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "local_volume_m3": 0.00013021711901015418,
+          "components": 1
+        },
+        "Cap • concentric screw closure": {
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "local_volume_m3": 4.3306729569819895e-06,
+          "components": 1
+        },
+        "Liquid • one volume with horizontal free surface": {
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "local_volume_m3": 0.0007290184990081093,
+          "components": 1
+        }
+      },
+      "packed_images": [
+        {
+          "name": "label-color.png.001",
+          "packed": true
+        },
+        {
+          "name": "logo-relief.png",
+          "packed": true
+        },
+        {
+          "name": "reference-floor-height.png",
+          "packed": true
+        }
+      ],
+      "rig_axis_world": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "view": "02-overhead",
+      "packaging_geometry_and_local_transforms_sha256": "c483c99e984a9f28035d1f54f2cf2fb04a36a65c194e7b42d7d998f054a1fd96",
+      "packaging_mesh_count": 84,
+      "geometry": {
+        "Bottle • continuous thick glass shell": {
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "local_volume_m3": 0.00013021711901015418,
+          "components": 1
+        },
+        "Cap • concentric screw closure": {
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "local_volume_m3": 4.3306729569819895e-06,
+          "components": 1
+        },
+        "Liquid • one volume with horizontal free surface": {
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "local_volume_m3": 0.0007244767709905188,
+          "components": 1
+        }
+      },
+      "packed_images": [
+        {
+          "name": "label-color.png.001",
+          "packed": true
+        },
+        {
+          "name": "logo-relief.png",
+          "packed": true
+        },
+        {
+          "name": "reference-floor-height.png",
+          "packed": true
+        }
+      ],
+      "rig_axis_world": [
+        0.7799899578094482,
+        0.6257920265197754,
+        7.549790126404332e-08
+      ]
+    },
+    {
+      "view": "03-from-heel",
+      "packaging_geometry_and_local_transforms_sha256": "c483c99e984a9f28035d1f54f2cf2fb04a36a65c194e7b42d7d998f054a1fd96",
+      "packaging_mesh_count": 84,
+      "geometry": {
+        "Bottle • continuous thick glass shell": {
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "local_volume_m3": 0.00013021711901015418,
+          "components": 1
+        },
+        "Cap • concentric screw closure": {
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "local_volume_m3": 4.3306729569819895e-06,
+          "components": 1
+        },
+        "Liquid • one volume with horizontal free surface": {
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "local_volume_m3": 0.0007244767709905188,
+          "components": 1
+        }
+      },
+      "packed_images": [
+        {
+          "name": "label-color.png.001",
+          "packed": true
+        },
+        {
+          "name": "logo-relief.png",
+          "packed": true
+        },
+        {
+          "name": "reference-floor-height.png",
+          "packed": true
+        }
+      ],
+      "rig_axis_world": [
+        0.7799899578094482,
+        0.6257920265197754,
+        7.549790126404332e-08
+      ]
+    },
+    {
+      "view": "04-from-cap",
+      "packaging_geometry_and_local_transforms_sha256": "c483c99e984a9f28035d1f54f2cf2fb04a36a65c194e7b42d7d998f054a1fd96",
+      "packaging_mesh_count": 84,
+      "geometry": {
+        "Bottle • continuous thick glass shell": {
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "local_volume_m3": 0.00013021711901015418,
+          "components": 1
+        },
+        "Cap • concentric screw closure": {
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "local_volume_m3": 4.3306729569819895e-06,
+          "components": 1
+        },
+        "Liquid • one volume with horizontal free surface": {
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "local_volume_m3": 0.0007244767709905188,
+          "components": 1
+        }
+      },
+      "packed_images": [
+        {
+          "name": "label-color.png.001",
+          "packed": true
+        },
+        {
+          "name": "logo-relief.png",
+          "packed": true
+        },
+        {
+          "name": "reference-floor-height.png",
+          "packed": true
+        }
+      ],
+      "rig_axis_world": [
+        0.7799899578094482,
+        0.6257920265197754,
+        7.549790126404332e-08
+      ]
+    },
+    {
+      "view": "05-label-macro",
+      "packaging_geometry_and_local_transforms_sha256": "c483c99e984a9f28035d1f54f2cf2fb04a36a65c194e7b42d7d998f054a1fd96",
+      "packaging_mesh_count": 84,
+      "geometry": {
+        "Bottle • continuous thick glass shell": {
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "local_volume_m3": 0.00013021711901015418,
+          "components": 1
+        },
+        "Cap • concentric screw closure": {
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "local_volume_m3": 4.3306729569819895e-06,
+          "components": 1
+        },
+        "Liquid • one volume with horizontal free surface": {
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "local_volume_m3": 0.0007244767709905188,
+          "components": 1
+        }
+      },
+      "packed_images": [
+        {
+          "name": "label-color.png.001",
+          "packed": true
+        },
+        {
+          "name": "logo-relief.png",
+          "packed": true
+        },
+        {
+          "name": "reference-floor-height.png",
+          "packed": true
+        }
+      ],
+      "rig_axis_world": [
+        0.7799899578094482,
+        0.6257920265197754,
+        7.549790126404332e-08
+      ]
+    }
+  ]
+}

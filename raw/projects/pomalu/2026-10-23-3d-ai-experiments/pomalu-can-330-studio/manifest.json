@@ -1,0 +1,88 @@
+{
+  "method": "Blender Cycles direct 3D rendering; no image generation",
+  "working_dimensions_mm": {
+    "diameter": 66,
+    "height": 115,
+    "label_height": 86
+  },
+  "dimensional_note": "Generic 330ml visual mockup, not manufacturer-verified engineering dimensions or certified internal volume",
+  "geometry": {
+    "radial_segments": 512,
+    "body_subdivision": 0,
+    "profile_smoothing": "Explicit local quadratic fillets, 7 samples per junction",
+    "pull_tab": "separate solid mesh with open finger hole, beveled edges and rivet",
+    "lid": "closed score panel, countersink, rolled double seam",
+    "label": "constant radius .033065m, z .013 to .099m, UV seam at rear; edge planes perpendicular to Z",
+    "logo_relief": "Actual 0.09mm displacement of label surface from exact logo mask; continuous watertight shell",
+    "label_grid": [
+      2048,
+      1024
+    ],
+    "evaluated_label_faces": 4198400,
+    "label_nonmanifold_edges": 0,
+    "label_boundary_edges": 0
+  },
+  "label_copy": {
+    "canvas": [
+      8192,
+      3400
+    ],
+    "font": "Geist",
+    "logo_weight": 700,
+    "logo_whole_word_rotation_degrees": 9,
+    "copy": [
+      "FREE SPIRIT APERITIVO",
+      "330 ML",
+      "pomalu",
+      "Still",
+      "Ready to mix",
+      "turn slowly →"
+    ],
+    "wrap": "360 degrees, seam at back, all copy composed within front 60mm",
+    "label_height_mm": 86,
+    "upper_lower_copy_inset_px": 240,
+    "adaptation": "330ml can variant; raw bottle artwork unchanged"
+  },
+  "texture_packing": "Packed in blend",
+  "quality_checks": {
+    "geometry": "Body, lid, tab, rim and evaluated label have no boundary/nonmanifold edges; full audit in qa/geometry-audit.json",
+    "label_wrap": "Constant cylindrical base radius, UV seam behind, coplanar horizontal label boundaries, flat small print",
+    "label_copy": "All six required strings rendered from the font master; volume adapted to 330 ML",
+    "logo": "Intact Geist Bold wordmark; actual displacement relief only under logo; no separate overlapping text shells",
+    "lid": "Closed panel score, true pull-tab hole, rivet, concentric rolled rim; full and native crop inspected",
+    "visual": "Final native 4K hero checked full frame and at 100 percent: lid, wordmark, upper copy, lower copy, heel; blank and lid-detail renders also inspected."
+  },
+  "user_approved": false,
+  "render_settings": {
+    "engine": "Cycles",
+    "hero_native": [
+      3840,
+      2160
+    ],
+    "hero_max_samples": 512,
+    "adaptive_noise_threshold": 0.005,
+    "denoised": true,
+    "other_native": [
+      1920,
+      1080
+    ],
+    "other_max_samples": 256,
+    "fullhd_hero": "downsampled from native 4K"
+  },
+  "files": {
+    "labeled_model": "pomalu-can-330.blend",
+    "plain_model": "pomalu-can-330-blank.blend",
+    "main_render": "renders/hero-3840x2160.png",
+    "gallery": "index.html"
+  },
+  "limitations": [
+    "Generic product visualization dimensions, not supplier-certified production CAD or volume certificate",
+    "Paper seam and back regulatory artwork not designed; full wrap is continuous with seam behind",
+    "Plain model hides the ARTWORK collection; it retains editable artwork data"
+  ],
+  "sha256": {
+    "pomalu-can-330.blend": "3e6ac013ce797841a8082179d8c7a3820b30ac3dad610bc6d7ed1c3813e27f1a",
+    "pomalu-can-330-blank.blend": "5e6014c8aeaf193f05bbabd74ecb88747941f26ceac7ed12f2b5ae4d6593538b",
+    "renders/hero-3840x2160.png": "1936db5d07d652fe1d03614170583bd1824dc2458310f141655b89ddfa1598fd"
+  }
+}

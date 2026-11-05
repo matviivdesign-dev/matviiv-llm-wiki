@@ -1,0 +1,149 @@
+{
+  "method": "ImageGen",
+  "images": [
+    {
+      "id": "01-ice-hero",
+      "title": "Загальний у льоді",
+      "original_size": [
+        1672,
+        941
+      ],
+      "export_size": [
+        1920,
+        1080
+      ],
+      "original": "originals/01-ice-hero.png",
+      "export": "1920x1080/01-ice-hero.png",
+      "actual_composition": "Загальний у льоді",
+      "visual_observation": "Calm full-bottle hero at eye level, upright bottle centered slightly left, occupies70percent image height, complete white swingtop and heavy clear base visible. Crystal ice bed across bottom quarter; soft pale blue-grey cloudy studio backdrop. Balanced clean margins and horizontal landscape.",
+      "status": "visual-review-candidate",
+      "limits": "Raster visual review only; exact cylindrical projection and physical master kerning not numerically verified. Cropped areas cannot be assessed. Not user-approved."
+    },
+    {
+      "id": "02-label-macro",
+      "title": "Крупний план етикетки",
+      "original_size": [
+        1672,
+        941
+      ],
+      "export_size": [
+        1920,
+        1080
+      ],
+      "original": "originals/02-label-macro.png",
+      "export": "1920x1080/02-label-macro.png",
+      "actual_composition": "Крупний план етикетки",
+      "visual_observation": "TRUE MACRO PRODUCT CLOSEUP: bottle label fills most of image height, bottle positioned right of center. Entire red word pomalu visible on curved white label. Top neck and bottom base OUTSIDE frame. Show exact header and footer if space allows. Sparkling defocused ice on left and foreground. Slightly oblique camera to show curved wrap, no wide-angle distortion.",
+      "status": "visual-review-candidate",
+      "limits": "Raster visual review only; exact cylindrical projection and physical master kerning not numerically verified. Cropped areas cannot be assessed. Not user-approved."
+    },
+    {
+      "id": "03-diagonal-ice",
+      "title": "Діагональ серед льоду",
+      "original_size": [
+        1672,
+        941
+      ],
+      "export_size": [
+        1920,
+        1080
+      ],
+      "original": "originals/03-diagonal-ice.png",
+      "export": "1920x1080/03-diagonal-ice.png",
+      "actual_composition": "Діагональ серед льоду",
+      "visual_observation": "Direct overhead full bottle lying in crushed clear ice, rigid straight bottle long axis from lower-left base to upper-right stopper, 45degrees image diagonal, entire bottle visible with margins. Label facing camera squarely. All label artwork rotates WITH bottle, do not keep logo horizontal on screen. Ice fills entire background, no tray.",
+      "status": "visual-review-candidate",
+      "limits": "Raster visual review only; exact cylindrical projection and physical master kerning not numerically verified. Cropped areas cannot be assessed. Not user-approved."
+    },
+    {
+      "id": "04-low-hero",
+      "title": "Низький ракурс",
+      "original_size": [
+        1672,
+        941
+      ],
+      "export_size": [
+        1920,
+        1080
+      ],
+      "original": "originals/04-low-hero.png",
+      "export": "1920x1080/04-low-hero.png",
+      "actual_composition": "Низький ракурс",
+      "visual_observation": "LOW CAMERA near the ice surface, looking up only10degrees, 100mm lens. Full upright bottle on right third, occupies85percent image height, white stopper fully in frame. Large defocused ice foreground left; smooth bluegrey light gradient behind. Bottle tall but physically unchanged, no perspective stretching. Label fully readable.",
+      "status": "visual-review-candidate",
+      "limits": "Raster visual review only; exact cylindrical projection and physical master kerning not numerically verified. Cropped areas cannot be assessed. Not user-approved."
+    },
+    {
+      "id": "05-rolled-close",
+      "title": "Діагональний крупний план",
+      "original_size": [
+        1672,
+        941
+      ],
+      "export_size": [
+        1920,
+        1080
+      ],
+      "original": "originals/05-rolled-close.png",
+      "export": "1920x1080/05-rolled-close.png",
+      "actual_composition": "Діагональний крупний план",
+      "visual_observation": "A dramatic close product photograph with whole bottle axis rolled20degrees LEFT relative to image vertical. The large full label and red pomalu dominate center, bottle neck and base extend outside opposite frame edges. Clear sparkling ice behind, no other props. Entire rigid bottle and label rotate together. Long lens, straight cylindrical sidewalls.",
+      "status": "visual-review-candidate",
+      "limits": "Raster visual review only; exact cylindrical projection and physical master kerning not numerically verified. Cropped areas cannot be assessed. Not user-approved."
+    },
+    {
+      "id": "06-stopper-detail",
+      "title": "Корок і скло",
+      "original_size": [
+        1672,
+        941
+      ],
+      "export_size": [
+        1920,
+        1080
+      ],
+      "original": "originals/06-stopper-detail.png",
+      "export": "1920x1080/06-stopper-detail.png",
+      "actual_composition": "Корок і скло",
+      "visual_observation": "Extreme detail of white ceramic swingtop stopper, red silicone gasket and silver wire bail, upper bottle neck and ONE red liquid meniscus. Stopper and neck occupy right half of landscape, left half is beautiful pale blue ice bokeh. Crop below shoulder; NO label/logo in this deliberate hardware detail. Authentic symmetrical mechanically credible closed swingtop, single central axis, no duplicated wire arms.",
+      "status": "visual-review-candidate",
+      "limits": "Raster visual review only; exact cylindrical projection and physical master kerning not numerically verified. Cropped areas cannot be assessed. Not user-approved."
+    },
+    {
+      "id": "07-wide-air",
+      "title": "Загальний із простором",
+      "original_size": [
+        1672,
+        941
+      ],
+      "export_size": [
+        1920,
+        1080
+      ],
+      "original": "originals/07-wide-air.png",
+      "export": "1920x1080/07-wide-air.png",
+      "actual_composition": "Загальний із простором",
+      "visual_observation": "Quiet wide editorial product photograph: entire upright bottle at right third, just50percent image height, much pale blue-grey negative space upper left. Fine clear ice crystals in shallow foreground layer, smooth frosted clear glass slab supporting bottle, subtle reflected red caustic. Full product visible and small logo readable. No additional wording.",
+      "status": "visual-review-candidate",
+      "limits": "Raster visual review only; exact cylindrical projection and physical master kerning not numerically verified. Cropped areas cannot be assessed. Not user-approved."
+    },
+    {
+      "id": "08-ice-three-quarter",
+      "title": "Три чверті на льоді",
+      "original_size": [
+        1672,
+        941
+      ],
+      "export_size": [
+        1920,
+        1080
+      ],
+      "original": "originals/08-ice-three-quarter.png",
+      "export": "1920x1080/08-ice-three-quarter.png",
+      "actual_composition": "Три чверті на льоді",
+      "visual_observation": "Elevated three-quarter camera about35degrees above subject. Full bottle resting in a shallow diagonal cradle of large clear ice blocks, axis nearly horizontal from lower-left base to upper-right white stopper, about25degrees above horizontal. Bottle itself straight rigid, entire label faces lens, artwork rotated with body. Close medium view with generous margin, bright side light, pale icy background, no tray or metal surface.",
+      "status": "visual-review-candidate",
+      "limits": "Raster visual review only; exact cylindrical projection and physical master kerning not numerically verified. Cropped areas cannot be assessed. Not user-approved."
+    }
+  ]
+}

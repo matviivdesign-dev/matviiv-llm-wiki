@@ -2,9 +2,10 @@
 type: project
 title: module.build-next — паритет з Penpot: звірка й пакети переносу
 created: 2026-10-15
-updated: 2026-10-15
+updated: 2026-10-17
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-10-17-remaining-scope-audit.md
   - raw/projects/penpot-ai/2026-10-15-package26-agent.md
   - raw/projects/penpot-ai/2026-10-15-package25-dashboard-teams-account.md
   - raw/projects/penpot-ai/2026-10-15-package24-history-comments-header.md
@@ -170,6 +171,9 @@ page» пропонується на сторінках Sitemap, Nodes, 3D і Ma
     Запис — `raw/projects/penpot-ai/2026-10-15-package26-agent.md`.
 27. Модулі: решта Animate, Board, Sitemap, Nodes, Pen 3D, Slides.
 28. Імпорт даних старого модуля (бібліотеки, анімації, дошки, sitemap, Nodes) і повний round-trip `.penpot`.
+
+Залишок пакетів 26–28 і новий пакет 29 (решта оболонки, полотна, меню, панелей, клавіш) перевірено по коду
+2026-10-17 (HEAD `c520fb5`): 226 пунктів — чек-лист у [[module-build-remaining-scope]].
 
 Що потребує рішення Богдана (літери інструментів дошки, S на дошці, ⌘[ як напрямні, 49 мов, блок «organization»,
 плагіни) — у [[waiting]].

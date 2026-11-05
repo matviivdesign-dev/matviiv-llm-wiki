@@ -1,0 +1,383 @@
+{
+  "created": "2026-10-22T17:31:13.590985",
+  "status": "rendered_and_visually_reviewed_not_user_approved",
+  "method": "Direct native Blender Cycles renders, same packaging meshes and artwork, no generative reshaping and no upscaling.",
+  "source": "../pomalu-diagonal-v2/pomalu-diagonal.blend",
+  "source_sha256": "b518a02532c0827c7b2f38edc3dfa739758ece70ddbd23e7d2f7210fe7d4820f",
+  "views": [
+    {
+      "id": "01-upright-hero",
+      "title": "Вертикальний студійний кадр",
+      "pose": "upright",
+      "pos": [
+        0,
+        -0.9,
+        0.36
+      ],
+      "target": [
+        0,
+        0,
+        0.15
+      ],
+      "roll": 0,
+      "fill": [
+        0.74,
+        0.8
+      ],
+      "center": [
+        0.6,
+        0.5
+      ],
+      "lens_mm": 51.871612548828125,
+      "camera_world": [
+        0.0,
+        -0.9585000276565552,
+        0.3582000136375427
+      ],
+      "packaging_mesh_sha256": "433b94bc98805fe98f5a770c319839dbcbefbcaafe65f81aa292ea4f80a0322d",
+      "projected_landmarks": {
+        "cap": [
+          0.6000000238418579,
+          0.13280481100082397
+        ],
+        "label": [
+          0.6000000238418579,
+          0.6658391356468201
+        ],
+        "heel": [
+          0.5999999642372131,
+          0.8426841050386429
+        ],
+        "shoulder": [
+          0.6000000238418579,
+          0.42726272344589233
+        ]
+      }
+    },
+    {
+      "id": "02-overhead",
+      "title": "Згори — пласка діагональ",
+      "pose": "lying",
+      "pos": [
+        0,
+        -0.85,
+        0.15
+      ],
+      "target": [
+        0,
+        0,
+        0.15
+      ],
+      "roll": 68,
+      "fill": [
+        0.82,
+        0.8
+      ],
+      "center": [
+        0.5,
+        0.5
+      ],
+      "lens_mm": 89.3310317993164,
+      "camera_world": [
+        -3.265252956907716e-08,
+        -6.851450962130912e-08,
+        0.9453366994857788
+      ],
+      "packaging_mesh_sha256": "433b94bc98805fe98f5a770c319839dbcbefbcaafe65f81aa292ea4f80a0322d",
+      "projected_landmarks": {
+        "cap": [
+          0.8624570965766907,
+          0.20508265495300293
+        ],
+        "label": [
+          0.36302852630615234,
+          0.5638066530227661
+        ],
+        "heel": [
+          0.1559087187051773,
+          0.7125743329524994
+        ],
+        "shoulder": [
+          0.5989623069763184,
+          0.3943427801132202
+        ]
+      }
+    },
+    {
+      "id": "03-from-heel",
+      "title": "Перспектива від дна",
+      "pose": "lying",
+      "pos": [
+        0.025,
+        -0.52,
+        -0.34
+      ],
+      "target": [
+        0,
+        0,
+        0.14
+      ],
+      "roll": 48,
+      "fill": [
+        0.8,
+        0.83
+      ],
+      "center": [
+        0.54,
+        0.5
+      ],
+      "lens_mm": 62.24908447265625,
+      "camera_world": [
+        -0.36553341150283813,
+        -0.3274053633213043,
+        0.5938865542411804
+      ],
+      "packaging_mesh_sha256": "433b94bc98805fe98f5a770c319839dbcbefbcaafe65f81aa292ea4f80a0322d",
+      "projected_landmarks": {
+        "cap": [
+          0.7471055388450623,
+          0.16137158870697021
+        ],
+        "label": [
+          0.5551741719245911,
+          0.4567705988883972
+        ],
+        "heel": [
+          0.3804161250591278,
+          0.7483380734920502
+        ],
+        "shoulder": [
+          0.6662064790725708,
+          0.28198033571243286
+        ]
+      }
+    },
+    {
+      "id": "04-from-cap",
+      "title": "Ракурс від кришки",
+      "pose": "lying",
+      "pos": [
+        -0.025,
+        -0.7,
+        0.65
+      ],
+      "target": [
+        0,
+        0,
+        0.15
+      ],
+      "roll": -52,
+      "fill": [
+        0.8,
+        0.81
+      ],
+      "center": [
+        0.47,
+        0.5
+      ],
+      "lens_mm": 73.59480285644531,
+      "camera_world": [
+        0.373333215713501,
+        0.3336631655693054,
+        0.7855866551399231
+      ],
+      "packaging_mesh_sha256": "433b94bc98805fe98f5a770c319839dbcbefbcaafe65f81aa292ea4f80a0322d",
+      "projected_landmarks": {
+        "cap": [
+          0.2491144835948944,
+          0.18708020448684692
+        ],
+        "label": [
+          0.6005468368530273,
+          0.6678165793418884
+        ],
+        "heel": [
+          0.6669765114784241,
+          0.7674706280231476
+        ],
+        "shoulder": [
+          0.4590372145175934,
+          0.4722678065299988
+        ]
+      }
+    },
+    {
+      "id": "05-label-macro",
+      "title": "Макро етикетки й тиснення",
+      "pose": "lying",
+      "pos": [
+        0.015,
+        -0.42,
+        0.155
+      ],
+      "target": [
+        0,
+        0,
+        0.096
+      ],
+      "roll": 68,
+      "fill": [
+        0.83,
+        0.78
+      ],
+      "center": [
+        0.5,
+        0.5
+      ],
+      "macro": true,
+      "lens_mm": 64.38545989990234,
+      "camera_world": [
+        0.013896958902478218,
+        -0.00933141354471445,
+        0.4873866140842438
+      ],
+      "packaging_mesh_sha256": "433b94bc98805fe98f5a770c319839dbcbefbcaafe65f81aa292ea4f80a0322d",
+      "projected_landmarks": {
+        "cap": [
+          1.2585418224334717,
+          -0.038983702659606934
+        ],
+        "label": [
+          0.48657849431037903,
+          0.50355663895607
+        ],
+        "heel": [
+          0.21139928698539734,
+          0.7131463587284088
+        ],
+        "shoulder": [
+          0.8499351739883423,
+          0.24458026885986328
+        ]
+      }
+    }
+  ],
+  "geometry_audit": "geometry-audit.json",
+  "identical_packaging_geometry": true,
+  "visual_review": {
+    "all_full_frames": true,
+    "native_pixel_details": [
+      "cap where visible",
+      "full-wrap label and wordmark",
+      "heel",
+      "shoulders"
+    ],
+    "cap": "Same concentric cap with 80 knurls. Reviewed in four complete-bottle views; outside the frame by design in label macro.",
+    "label": "Same intact wordmark and full wrap throughout; small print remains flat, only logo raised.",
+    "limitations": [
+      "Inherited dimensions and source label adaptation remain visualization estimates.",
+      "Standing liquid surface adjusted to gravity; no fluid simulation or certified fill-volume claim.",
+      "Warm floor accents are art-directed; MNEE caustics disabled.",
+      "Macro intentionally excludes the cap; upright image uses darker studio lighting."
+    ]
+  },
+  "render": {
+    "engine": "Blender 5.0.1 Cycles",
+    "device": "Metal",
+    "fullhd_samples_max": 128,
+    "4k_samples_max": 192,
+    "adaptive_threshold": 0.01
+  },
+  "outputs": [
+    {
+      "view": "01-upright-hero",
+      "file": "fullhd/01-upright-hero.png",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "native_render": true,
+      "sha256": "7a5df0ae3cde7998b56c02d5d21dba3149f99aa8e8a89dfdb589da55d74e411c"
+    },
+    {
+      "view": "02-overhead",
+      "file": "fullhd/02-overhead.png",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "native_render": true,
+      "sha256": "2bc9c79ec8cdf5b55df402e1aa105e8ee99079611340485b7aa052764f3ec49a"
+    },
+    {
+      "view": "03-from-heel",
+      "file": "fullhd/03-from-heel.png",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "native_render": true,
+      "sha256": "c219116881cf6d7363ab1f53d4eb29f965ab816cd47de49cf05fee87f7e75b68"
+    },
+    {
+      "view": "04-from-cap",
+      "file": "fullhd/04-from-cap.png",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "native_render": true,
+      "sha256": "578063842726aa2609ce73adc894726fe416458a1d7c79842bf29785ada87491"
+    },
+    {
+      "view": "05-label-macro",
+      "file": "fullhd/05-label-macro.png",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "native_render": true,
+      "sha256": "a3a4eb6ec0e865beff4b5af04717f3f25a6c73d58138a3b3e09621e1785b9ecb"
+    },
+    {
+      "view": "01-upright-hero",
+      "file": "4k/01-upright-hero.png",
+      "dimensions": [
+        3840,
+        2160
+      ],
+      "native_render": true,
+      "sha256": "e1b2fbc35a2afc2faa5f4ecdcf3f53d15e6161c4f975e312e6301416fcb57a38"
+    },
+    {
+      "view": "02-overhead",
+      "file": "4k/02-overhead.png",
+      "dimensions": [
+        3840,
+        2160
+      ],
+      "native_render": true,
+      "sha256": "ad1ee7e36174cd3819cf1f888be0358502d9bbe00407e9ac68edacfdf43a5efe"
+    },
+    {
+      "view": "03-from-heel",
+      "file": "4k/03-from-heel.png",
+      "dimensions": [
+        3840,
+        2160
+      ],
+      "native_render": true,
+      "sha256": "13adbd911e322effebf77a4d70039ce516ad53f2d6f02c15b170ebbedef909bb"
+    },
+    {
+      "view": "04-from-cap",
+      "file": "4k/04-from-cap.png",
+      "dimensions": [
+        3840,
+        2160
+      ],
+      "native_render": true,
+      "sha256": "fd956e47158555d15dc5875806300884f373f71a347412d70736eaccc1a1807d"
+    },
+    {
+      "view": "05-label-macro",
+      "file": "4k/05-label-macro.png",
+      "dimensions": [
+        3840,
+        2160
+      ],
+      "native_render": true,
+      "sha256": "433b56e58fbbaaae4eee87aae3a9c7b64062640f1e92c51adf82c2945cab2484"
+    }
+  ]
+}
