@@ -2,7 +2,7 @@
 type: hub
 title: "Log"
 created: 2026-07-26
-updated: 2026-11-04
+updated: 2026-11-05
 sources:
   - raw/projects/penpot-ai/2026-11-02-module-build-server-media-research.md
   - raw/projects/penpot-ai/2026-11-02-module-build-lifecycle-research.md
@@ -2516,3 +2516,8 @@ Capture `raw/notes/2026-11-05-claude-canvas-audit-fixes.md`: усі 19 сцен�
 
 Capture `raw/notes/2026-11-05-canvas-audit-deploy.md`: main `285bede`, міграція 0023, `/ready` 200. waiting: пункт деплою закреслено,
 додано питання про віддалену гілку `fix/canvas-hover-layers-reveal`. me/decisions/themes: нових фактів про Богдана немає.
+
+## [2026-11-05] query | module.build: вартість FLUX з оплатою за роботу
+
+Raw `raw/projects/penpot-ai/2026-11-05-flux-serverless-cost-research.md`, answer [[2026-11-05-module-build-flux-cost]]: Klein 4B на RunPod serverless ≈ $0,001–0,008 за картинку (ціни 05.11, час не виміряно).
+Застарілу ціну GEX44 у [[module-build-setup]] позначено. me/decisions/themes/waiting: рішення немає, нових фактів про Богдана й питань немає.

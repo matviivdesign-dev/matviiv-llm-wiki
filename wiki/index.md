@@ -19,6 +19,8 @@ tags: []
 
 ## Answers
 
+- [[2026-11-05-module-build-flux-cost]] — FLUX.2 Klein 4B з оплатою за роботу: RunPod, API BFL і постійний GPU; ліцензія й ризик диска
+
 - [[2026-11-05-module-build-canvas-audit]] — аудит Codex:19 відкритих сценаріїв; nested geometry, picking, компоненти й докази
 
 - [[2026-11-04-module-build-image-storage]] —148MB повторів, dedup/прев’ю, оригінали та перевірена схема зображень Figma

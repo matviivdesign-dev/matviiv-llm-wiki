@@ -2,9 +2,10 @@
 type: project
 title: "module.build — розгортання й запуск"
 created: 2026-10-03
-updated: 2026-10-09
+updated: 2026-11-05
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-11-05-flux-serverless-cost-research.md
   - raw/projects/penpot-ai/2026-10-03-build-session.md
   - raw/projects/penpot-ai/2026-10-04-audit-stickies-dashboard-session.md
   - raw/projects/penpot-ai/2026-10-04-load-perf-fonts-wasm-session.md
@@ -158,6 +159,8 @@ localhost, підключитися може лише Claude на цьому Mac
 - **Генерація картинок (Nodes)** — FLUX.2 Klein 4B через API BFL $0,014 за картинку (~$3 на дизайнера при 200 на
   місяць); свій GPU Hetzner GEX44 (RTX 4000 SFF Ada 20 ГБ) €184 + €79 за встановлення окупається від ~13 тис.
   картинок на місяць; RunPod serverless RTX 4090 ≈ $0,009 за 30 с.
+  **Оновлено 05.11:** GEX44 у переліку Hetzner більше немає, найдешчий GPU — GEX45 (24 ГБ) €214 + €209; RunPod
+  RTX 4090 тепер ≈ $0,011 за 30 с. Порівняння з оплатою лише за роботу — [[2026-11-05-module-build-flux-cost]].
 - **Разом при середньому використанні**: 1 дизайнер ≈ $105–195 на місяць (Sonnet / Opus), 10 ≈ $950–1 850,
   50 ≈ $4,7–9,2 тис.; сервер у цьому — 1–10 %. Якщо кожен дизайнер працює зі своїм API-ключем чи своєю
   підпискою Claude, платформа коштує лише сервер (підписка через продукт — сіра зона, [[module-build-selling]]).
