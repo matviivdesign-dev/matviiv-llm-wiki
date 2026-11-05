@@ -5,6 +5,7 @@ created: 2026-10-03
 updated: 2026-11-05
 status: active
 sources:
+  - raw/notes/2026-11-05-module-build-canvas-feel.md
   - raw/notes/2026-11-05-module-build-rollout-home-screen.md
   - raw/notes/2026-11-05-module-build-e2e-check-all.md
   - raw/notes/2026-11-05-module-build-home-screen.md
@@ -291,6 +292,15 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
   підготувати продукт до проду і спільного використання» — де й як саме сервер, ще TBD.
 
 ## Зараз (2026-11-05)
+
+~06:10: локально `fix/canvas-hover-layers-reveal` (`c36288a`, не запушено). Що змінено:
+- наведення — те, що під курсором;
+- кілька бордів тягнуться за будь-яке місце;
+- зум без ривка;
+- рядок шару — по центру панелі;
+- новий рушій: зум без розмитих і білих плиток (чіткість 0.17 → 0.84).
+
+Деплой чекає — [[waiting]], [[module-build-log]].
 
 На проді `d51d3a2`: головний екран за макетом Home screen (звірено поруч). Додано тести HEIC через Color, виправлено
 slides, e2e, що падали, тепер зелені ([[module-build-log]]).

@@ -2,8 +2,10 @@
 type: theme
 title: Перенос старих перевірок знаходить справжні баги нового застосунку
 created: 2026-10-15
-updated: 2026-10-15
+updated: 2026-11-05
 sources:
+  - raw/notes/2026-11-05-module-build-e2e-check-all.md
+  - raw/notes/2026-11-05-module-build-canvas-feel.md
   - raw/projects/penpot-ai/2026-10-15-grid-picker-palettes.md
   - raw/projects/penpot-ai/2026-10-13-module-tests-animate-nodes-parity.md
   - raw/projects/penpot-ai/2026-10-15-sitemap-notes-spaces-server-fix.md
@@ -36,6 +38,14 @@ e2e, менші за старі, і пункт 8 етапу 4 [[module-build-rew
   (`8a7ae28`; `raw/projects/penpot-ai/2026-10-15-grid-picker-palettes.md`, [[2026-10-15-recapture-fixture-on-intended-change]]).
 - 2026-10-15 — Дошка: зсув стрілками не був кроком undo — ⌘Z стирав останню фігуру; файл після перезавантаження завжди
   відкривався на першій сторінці (`raw/projects/penpot-ai/2026-10-15-slides-zoom-lens-board-parity.md`).
+
+## Те саме з власними e2e (2026-11-05)
+
+Тести, які після зміни не проганяли, відстають від продукту. У двох сесіях за день повний прогін знайшов таке:
+- **Застарілі тести.** Панель звузили 2026-10-31. Подвійний клік відкриває редактор шляху. У меню додався пункт.
+- **Справжній баг.** ⌥⌘H у Preview з 2026-11-02 відкривав «Історію» під схованим інтерфейсом.
+
+Джерела: `raw/notes/2026-11-05-module-build-e2e-check-all.md`, `raw/notes/2026-11-05-module-build-canvas-feel.md`.
 
 ## Що з цього випливає
 

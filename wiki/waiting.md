@@ -4,6 +4,7 @@ title: "Чекає на Богдана"
 created: 2026-10-12
 updated: 2026-11-05
 sources:
+  - raw/notes/2026-11-05-module-build-canvas-feel.md
   - raw/notes/2026-11-05-module-build-web-update-heic.md
   - raw/notes/2026-11-05-module-build-agent-brief-replies.md
   - raw/notes/2026-11-04-module-build-tab-peek.md
@@ -189,6 +190,11 @@ ingest: що вирішено — закреслюється з датою й л
   «деплой» (веб і сервер, без міграції) — [raw](../raw/notes/2026-11-05-module-build-photos-vanish.md).~~ — викочено 2026-11-05 (`ad2d72f`, Mac-апка 1.2.17) — [raw](../raw/notes/2026-11-05-module-build-rollout-1-2-17.md).
 - ~~2026-11-05 — **агент у чаті відповідає коротко (`e06b4ef`, fix/agent-brief-replies)**: сказати «деплой» (лише веб) —
   [raw](../raw/notes/2026-11-05-module-build-agent-brief-replies.md).~~ — викочено 2026-11-05 (`ad2d72f`, Mac-апка 1.2.17) — [raw](../raw/notes/2026-11-05-module-build-rollout-1-2-17.md).
+- 2026-11-05 — **канвас: наведення, перетягування кількох бордів, зум без ривка й артефактів, панель шарів, новий рушій
+  (fix/canvas-hover-layers-reveal, 10 комітів поверх `d51d3a2`, до `c36288a`)**: сказати «пуш і деплой». На сервері
+  перед `restore:render-wasm` прибрати старий розпакований рушій — [raw](../raw/notes/2026-11-05-module-build-canvas-feel.md).
+- 2026-11-05 — **«нова версі апки не відривається»**: що саме не відкривається — Mac-апка 1.2.17, веб чи файл? —
+  [raw](../raw/notes/2026-11-05-module-build-canvas-feel.md).
 - ~~2026-11-04 — **картка файлу при наведенні на таб (`6e20b13`, feat/tab-peek)**: це Mac-апка — випускати 1.2.17?
   Разом з веб-фіксами вище чи окремо — [raw](../raw/notes/2026-11-04-module-build-tab-peek.md).~~ — викочено 2026-11-05 (`ad2d72f`, Mac-апка 1.2.17) — [raw](../raw/notes/2026-11-05-module-build-rollout-1-2-17.md).
 - ~~2026-11-03 — **агент бачить усі сторінки (`090c4e3`)**: сказати «деплой»; лише цей фікс — `git push origin 090c4e3:main`
