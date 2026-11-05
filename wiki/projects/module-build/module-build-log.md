@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-11-05
 sources:
+  - raw/projects/penpot-ai/2026-11-05-module-build-canvas-audit.md
   - raw/projects/penpot-ai/2026-11-05-module-build-replay-canvas.md
   - raw/projects/penpot-ai/2026-11-04-figma-image-storage-sources.md
   - raw/projects/penpot-ai/2026-11-04-module-build-image-storage-research.md
@@ -228,6 +229,12 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-11-05] Аудит архітектури та багів канвасу
+
+[[2026-11-05-module-build-canvas-audit]]: isolated `d51d3a2`, 13 сценаріїв —5 browser і8 helper probes; 630 tests, arch check PASS.
+Головне: resource ownership, зависання render loop, скасування drag, stale imports і неповний export.
+Інша сесія має hover/clipping WIP; його збережено. Продукт не змінено, production не перевірено.
 
 ## [2026-11-05] Полотно в записах PostHog
 

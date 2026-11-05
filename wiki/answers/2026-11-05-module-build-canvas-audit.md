@@ -1,0 +1,192 @@
+---
+type: answer
+title: "module.build архітектура та баги канвасу"
+created: 2026-11-05
+updated: 2026-11-05
+sources:
+  - raw/projects/penpot-ai/2026-11-05-module-build-canvas-audit.md
+  - raw/projects/penpot-ai/2026-11-05-module-build-canvas-audit-verification.md
+tags: [module-build, canvas, architecture, audit, performance]
+---
+# module.build архітектура та баги канвасу
+
+На **`d51d3a2`** відтворено **13 проблемних сценаріїв** у канвасі: п’ять у браузері та вісім у тестах
+адаптерів із контрольованими залежностями. Найперше варто виправляти керування ресурсами, завершення
+асинхронних операцій та скасування жестів. Підстав для повного переписування рендерера цей аудит не дає.
+Проєкт — [[module-build]]. [Повні результати, код відтворень і SHA-256 джерел](../../raw/projects/penpot-ai/2026-11-05-module-build-canvas-audit.md).
+[Уточнення перевірки](../../raw/projects/penpot-ai/2026-11-05-module-build-canvas-audit-verification.md).
+
+Питання Богдана дослівно: «досліди глибино архітекстуру та баши канвасу module build найди всі моливі баги і що можн фіксанути та покращити».
+
+## Межі аудиту
+
+Перевірено актуальний локальний committed snapshot із `~/module.build-next-release` в окремому
+`/tmp/module-build-canvas-audit-2026-11-05`. Звичайний `~/module.build-next` відставав на 76 комітів;
+старий Penpot-проєкт `~/module.build` не є предметом цього аудиту. Поточний production не перевірявся.
+
+У релізному каталозі інша сесія вже змінює `Canvas.tsx`: зокрема, точність вибору path і clipping.
+Тому пункти 08 і 10 описують дефекти **закоміченої версії**; WIP містить спроби їх виправити,
+але цей аудит їх не сертифікує. Всі чужі правки збережено. Реалізація продукту тут не змінювалася.
+
+Перевірено React/TypeScript-оркестрацію, модель, scene projection, WASM ABI-адаптер, завантаження ресурсів,
+експорт, preview, pointer lifecycle та page switching. Використано pinned WASM зі звіркою SHA-256.
+Внутрішній Rust/Skia не перебудовували; Safari, Firefox, реальний GPU, production, багатокористувацьке
+малювання та довгий memory soak потребують окремого проходу. Це не доказ відсутності інших багів.
+
+## Як влаштований канвас
+
+```mermaid
+flowchart LR
+  UI[UI та агент] --> E[Editor]
+  E --> A[Application EditSession]
+  A --> D[Document Yjs та History]
+  D --> C[Canvas observer та rAF]
+  C --> S[toScene та toShape]
+  S --> R[TypeScript Renderer]
+  R --> W[WASM Rust Skia]
+  W --> G[WebGL2]
+  C --> H[SVG overlays та JS hit testing]
+  C --> I[Image residency та assets]
+  I --> R
+  R --> E
+```
+
+Останній зв’язок — обчислені layout/boolean/text geometry повертаються в модель через Editor.
+Зображення мають три режими: інтерактивний LOD, preview через `shown()` та оригінали через `originals()`.
+Для іншої сторінки `offpage.ts` створює окремий WASM engine. Саме різниця між цими шляхами породжує
+частину дефектів: вони мають різні правила помилок, перевірки актуальності та очищення.
+
+**Сильні сторони:** schema/model відділені від DOM/WASM; спільний EditSession для UI й агента;
+оновлення документа групуються в animation frame; є lifetime cancellation для assets, окрема черга
+decode, LOD і pin оригіналів для експорту. Архітектурна перевірка пройшла: **379 модулів,
+1437 локальних зв’язків, 0 exact exceptions, 45 features**.
+
+**Слабке місце:** життєвий цикл розподілений між великим `Canvas.tsx` (4298 рядків), Editor (1707),
+Renderer (1418), глобальним registry `renderers.ts` і кількома чергами. Розмір сам по собі не баг;
+проблема — різні власники кешів і різні умови «операція завершена».
+
+## Реєстр дефектів
+
+Позначення: **B** — реальний React Canvas/WASM у Chromium із синтетичними даними;
+**H** — executable helper/adapter probe з контрольованими залежностями.
+P1 — першочергове виправлення; P2 — наступний пакет. Це інженерний пріоритет, не оцінка частоти на production.
+Шляхи й рядки нижче належать `d51d3a2`.
+
+| ID | Пріоритет | Проблема і доказ | Де |
+|---|---|---|---|
+| 01 | P2 | **Фото лишається розмитим після тимчасової помилки.** Preview 512 px успішний, якісна копія падає. Через 10 хвилин і повторний update того самого view — жодної нової спроби. H. | `image-residency.ts:85` |
+| 02 | P1 | **Перехід між сторінками губить облік GPU-текстур.** Новий owner має порожній `resident`, старі textures залишаються. Native browser підтверджує кеш після switch; helper-модель шести сторінок утримує 384 MiB без eviction. H+B. | `image-residency.ts:12,205`, `Canvas.tsx:788` |
+| 03 | P1 | **Preview обходить спільний бюджет пам’яті.** Шість послідовних `shown()` із великими картинками утримують модельовані 384 MiB проти retention cap 256 MiB; eviction не викликається. H. | `image-residency.ts:152` |
+| 04 | P2 | **Preview успішний без завантажених фото.** Loader повертає `failed:1`, але render callback викликається. SlidesTab може зберегти картинку без фото як актуальну за fingerprint. H; кешування підтверджено кодом. | `image-residency.ts:166`, `SlidesTab.tsx:108` |
+| 05 | P2 | **Preview не перевіряє ревізію сцени.** Поки image load чекає, сцена замінена; старий callback усе одно викликається. H; це доведена race на контракті, не показаний пошкоджений PNG. | `image-residency.ts:152` |
+| 06 | P1 | **Виняток рендера назавжди підвішує render promise.** Ін’єкція throw із native render залишає promise pending, наступних кадрів немає, новий redraw повертає той самий promise. H. | `driver.ts:451` |
+| 07 | P1 | **Скасований drag усе одно комітить рух.** Після ін’єкції `pointercancel`, руху та release координата x змінюється зі 100 на 180. B. | `Canvas.tsx:2272,3333` |
+| 08 | P2 | **Вибирається частина шару, якої не видно через clipping.** Дитина виходить за frame 100–200; Cmd-click на x=260 вибирає її за межами видимого frame. B. WIP іншої сесії вже торкається цього. | `Canvas.tsx:1433` |
+| 09 | P2 | **Lock предка не захищає дочірній шар від редагування.** Cmd-click заходить у locked frame, ArrowRight рухає дитину з x=120 до 121. B. Це блокування шару в редакторі, не серверні права. | `Canvas.tsx:1427,1440` |
+| 10 | P2 | **Path вибирається в порожньому куті його bounding box.** Трикутник із вершинами (100,100), (200,100), (100,200) вибирається в (190,190). B. WIP містить path hit test. | `Canvas.tsx:1443` |
+| 11 | P1 | **Імпорт фото продовжується після переходу сторінки.** Відкладено native Image.onload; після switch вставка йде на стару сторінку, а selection поточної отримує ID чужої сторінки. B. | `Canvas.tsx:2951,3006,3025` |
+| 12 | P1 | **Частковий quality map несподівано завантажує інший fill в оригіналі.** Для shape з двома image fills запит preview одного 512 px також вантажить другий 4096 px без resize. H. | `assets.ts:93,96,130` |
+| 13 | P1 | **Експорт іншої сторінки мовчки приймає відсутні оригінали.** `loadImages` повертає failure, але `shapePixels` повертає зображення. Для поточної сторінки `originals()` таку ситуацію відхиляє. H. | `offpage.ts:52` |
+
+Файли без префікса лежать у `packages/app/src/workspace/`; `driver.ts` — у `packages/canvas/src/`.
+Відтворення з точними assertions є в raw-джерелі; це перевірки наявності дефектів, а не acceptance tests виправлення.
+
+## Що конкретно виправляти
+
+### Ресурси та якість фото
+
+Для **01** завершення плану повинно перевіряти досягнуту якість: фактичний resident edge проти потрібного,
+з урахуванням розміру оригіналу. Самого `isImageCached()` недостатньо — кеш може містити тільки preview.
+Невдале підвищення якості має повторюватись навіть при незмінному viewport.
+
+Для **02–03** потрібен **один облік текстур на весь Renderer**, який переживає зміну page owner.
+Інтерактивний view, thumbnail, Present і local insertion мають проходити через цей облік.
+Можна зберігати теплий кеш між сторінками, але кожна копія повинна мати owner/reference, фактичний розмір
+і правила eviction. Оригінали експорту — явно pin, після завершення повернення під загальний бюджет.
+Перший мінімальний захист — прибрати некеровані textures на page change і застосувати budget після `shown()`;
+довгостроковий варіант — спільний bounded cache без зайвого перезавантаження.
+
+Для **12** відокремити список дозволених asset IDs від quality map: якщо виклик є subset-запитом,
+loader не має тлумачити відсутній ID як «завантаж оригінал». Зараз preview first pass фільтрує shapes,
+а loader обходить **всі fills** цих shapes. Додати regression із великим і малим fill в одному shape,
+не тільки тест «один shape — одне фото».
+
+Загальний GPU budget повинен спиратися на облік власних allocations; вільну VRAM портативно запитати не можна.
+Це відповідає [рекомендаціям WebGL](https://developer.mozilla.org/en-US/docs/Web/API/WebGL_API/WebGL_best_practices#budget_vram_conservatively).
+Модельовані 384 MiB вище не включають Skia tiles, framebuffer, decode buffers і не є заміром RSS.
+
+### Єдиний контракт експорту і preview
+
+Для **04–05,13** запровадити спільний шлях: зафіксувати document/page/scene revision → завантажити потрібні
+ресурси → перевірити успіх і наявність → повторно перевірити revision → render → перевірити результат
+перед публікацією чи кешуванням. Зберегти відмінність якості preview/original, але однакові правила помилок.
+Якщо preview навмисно допускає placeholder, результат має позначати incomplete і не отримувати фінальний fingerprint.
+
+Для **06** `renderUntilFull()` має відхиляти promise і скидати `loop` при будь-якому винятку в rAF callback.
+Всі очікувачі повинні завершитись помилкою; після цього можна показати recovery UI або перевідкрити engine.
+Лічильники на кшталт `rendering.current` звільняти в `finally`. Окремо перевірити dispose/context loss і
+очікування кадрів у background tab — поточний тест доводить лише шлях native exception.
+
+### Жести, вибір і асинхронний імпорт
+
+Для **07** виділити спільний `cancelGesture`: прибрати modifiers, preview, guides, capture і provisional copies
+без фінального commit. Викликати при `pointercancel`, неочікуваному `lostpointercapture`, page change,
+unmount і відповідному blur. Нормальний `pointerup` має окремо завершувати commit.
+[Специфікація Pointer Events](https://www.w3.org/TR/pointerevents3/#the-pointercancel-event) визначає cancellation
+як припинення потоку; очікувати після нього звичайного pointerup недостатньо.
+
+Для **08–10** об’єднати правила hit testing: effective hidden/locked від предків, clipping і masks,
+геометрія path/fill/stroke у правильній системі координат. Перевірити rotated/skewed paths, stroke alignment,
+fill rule та прозорі fills. WIP іншої сесії треба доповнити цими регресіями, а не дублювати його другим patch.
+
+Для **11** зафіксувати owner `{document, pageId, renderer, generation}` на старті імпорту і перевіряти
+після **кожного await** перед записом у модель, selection, upload та local residency. Скасована операція
+не повинна використовувати новий `imagesRef.current` зі старим layer ID. Аналогічно пройти SVG/HEIC/clipboard.
+
+## Продуктивність
+
+Синтетичний Chromium probe викликав реальний pointermove handler у порожньому місці: 20 вимірювань
+після двох прогрівів, без selection. Виміряно синхронний JS, не повний кадр і не FPS користувача.
+
+| Документ | Середній handler | Максимум |
+|---|---:|---:|
+| 1000 плоских фігур | 0,065 мс | 0,200 мс |
+| 5000 плоских фігур | 0,200 мс | 0,300 мс |
+| 5000 фігур під 100 групами | 5,855 мс | 6,300 мс |
+
+`underPoint()` обходить усі shapes і для кожного будує ancestors через `hiddenDeep`; `selectedAt()` може
+повторювати ці обходи. Вкладеність істотно дорожча за плоский документ. Спершу кешувати effective flags
+і transformed bounds на scene revision, потім додавати просторовий індекс кандидатів і точний geometry test.
+Перед зміною — regression для parent move, clipping, reparent та приховування предка. Обіцяти 60 FPS із цих чисел не можна.
+
+Окремі наступні вимірювання: масове завантаження реальних фото, drag/resize зі selection, text/font reflow,
+контекст WebGL після тривалої роботи, original export peak і overhead `preserveDrawingBuffer` та PostHog recording.
+Останні два налаштування вже існують; їхню ціну цей аудит не вимірював.
+
+## Архітектурні поліпшення
+
+1. Відділити від React компонента контролери жесту, scene synchronization і media jobs. React показує UI,
+   контролер має явні переходи start/update/commit/cancel та перевірку generation.
+2. Звести `refresh/shown/originals/offPage/local` до спільного менеджера ресурсів з різними політиками якості.
+3. Замість окремих global getter/waiter використовувати session handle з document/page/revision/disposed.
+   Асинхронний callback повинен працювати зі своїм handle, а не з довільним «поточним» renderer.
+4. Додати behavioral checks до архітектурних контрактів. Зараз feature contract обіцяє **64 MiB**,
+   код планує **128 MiB**, retention допускає **256 MiB**, а `arch:check` проходить.
+5. Додати тести матриці станів: switch/unmount/cancel/error × loading/rendering/drag/export;
+   multi-fill, nested locked/clipped, preview success плюс original failure. Сьогодні основні helper-тести
+   можуть проходити без цих перетинів.
+
+## Порядок роботи і перевірки
+
+**Пакет 1:** 06, 07, 11, 13 — зависання, небажані зміни документа, lifecycle та неповний експорт.
+**Пакет 2:** 01–03, 12 — якість фото, точний набір ресурсів і єдиний memory accounting.
+**Пакет 3:** 04–05, 08–10 — достовірність preview і точний вибір; узгодити з наявним hover WIP.
+**Пакет 4:** виміряне прискорення hit testing і поділ Canvas на контролери після regression coverage.
+
+Підсумок перевірок на 05.11: **630 tests / 73 files PASS** у двох цільових запусках
+(55 наявних canvas/resource tests + 8 audit probes + 567 model/application/schema/editor tests).
+Browser harness відтворив п’ять UI-сценаріїв і native texture retention; JS pageerrors — 0.
+Окрема підозра про старий path після очищення `pathData` **не підтвердилась**: WASM повернув порожню геометрію.
+Архітектурний check — PASS. Це не повна тестова батарея продукту й не сертифікація релізу.
+
+Звіт і відтворення збережено локально. Виправлення продукту, push, PR і deployment у цьому дослідженні не виконувались.

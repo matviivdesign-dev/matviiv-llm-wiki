@@ -2485,3 +2485,8 @@ Read-only hash census і live source:400files/202contents,148,28MB repeat payloa
 
 Записано рішення Богдана й деплой `b3b8816` (recordCanvas, приватність, e2e) у raw, журнал проекту, хаб і me.
 waiting без нових питань; decisions/themes не зачеплено — рішення одного проекту, патерн в одному джерелі.
+
+## [2026-11-05] query | module.build архітектура та баги канвасу
+
+Captured isolated `d51d3a2`:13 сценаріїв,630 tests, Chromium/WASM і arch check; відповідь, хаб, me, index та дві теми оновлено.
+waiting переглянуто: нових продуктових рішень немає; міжпроєктних decisions немає. Чужий hover WIP збережено; product/production не змінювались.

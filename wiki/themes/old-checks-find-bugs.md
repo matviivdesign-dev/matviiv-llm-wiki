@@ -2,8 +2,9 @@
 type: theme
 title: Перенос старих перевірок знаходить справжні баги нового застосунку
 created: 2026-10-15
-updated: 2026-11-04
+updated: 2026-11-05
 sources:
+  - raw/projects/penpot-ai/2026-11-05-module-build-canvas-audit.md
   - raw/projects/penpot-ai/2026-11-04-figma-image-storage-sources.md
   - raw/projects/penpot-ai/2026-11-04-module-build-image-storage-research.md
   - raw/projects/penpot-ai/2026-11-04-module-build-offsite-backup-plan.md
@@ -120,3 +121,7 @@ Backup integrity, delivery і legacy availability — різні результ�
 
 04.11, [[2026-11-04-module-build-image-storage]]: API hash/reuse не доводить глобальну фізичну дедуплікацію.
 Figma high-res може бути вже зменшеним імпортом; не плутати швидкий display pipeline з архівом оригіналів.
+
+05.11, [[2026-11-05-module-build-canvas-audit]]: 630 цільових тестів проходять, але нові fault/race probes відтворюють
+13 прогалин. `arch:check` перевіряє граф, тоді як 64 MiB у контракті вже розходяться з 128/256 MiB у коді.
+Бюджет і lifetime потребують перевірки поведінки на межах page switch, preview, export та failure.

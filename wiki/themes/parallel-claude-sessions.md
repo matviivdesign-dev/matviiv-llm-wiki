@@ -2,8 +2,9 @@
 type: theme
 title: Кілька агентів (сесії Claude і Codex) паралельно над одним проектом
 created: 2026-10-13
-updated: 2026-10-17
+updated: 2026-11-05
 sources:
+  - raw/projects/penpot-ai/2026-11-05-module-build-canvas-audit.md
   - raw/projects/penpot-ai/2026-10-17-module-build-next-audit.md
   - raw/projects/penpot-ai/2026-10-09-penpot-2.18.3-upgrade.md
   - raw/projects/penpot-ai/2026-10-09-architecture-fixes-session.md
@@ -61,3 +62,7 @@ tags: [module-build, workflow]
 незавершені зміни й змінюють одна одній правила посеред роботи. Спільний живий сервер робить це гострішим: помилка
 однієї сесії зупиняє роботу всіх і самого Богдана, а виявити її може інша сесія (2026-10-15).
 Чи давати кожній сесії свій checkout (окремий worktree для коду й wiki) — у джерелах рішення немає; питання в [[waiting]].
+
+05.11, [[2026-11-05-module-build-canvas-audit]]: основний checkout відставав на76 комітів, релізний мав чужий
+незакомічений hover/clipping patch. Аудит ізолював committed `d51d3a2`; дефекти цього snapshot
+відокремлено від WIP, який одночасно намагається їх виправити.

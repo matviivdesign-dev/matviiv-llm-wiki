@@ -2,7 +2,7 @@
 type: hub
 title: "Index"
 created: 2026-07-26
-updated: 2026-11-04
+updated: 2026-11-05
 sources: []
 tags: []
 ---
@@ -18,6 +18,8 @@ tags: []
 - [[questions]] — 10 контрольних питань до wiki і результати перевірок на Lint
 
 ## Answers
+
+- [[2026-11-05-module-build-canvas-audit]] —13 canvas-сценаріїв, архітектура, 630 tests, Chromium і порядок виправлень
 
 - [[2026-11-04-module-build-image-storage]] —148MB повторів, dedup/прев’ю, оригінали та перевірена схема зображень Figma
 

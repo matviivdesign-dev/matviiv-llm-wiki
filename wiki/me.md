@@ -4,6 +4,7 @@ title: "Me"
 created: 2026-07-26
 updated: 2026-11-05
 sources:
+  - raw/projects/penpot-ai/2026-11-05-module-build-canvas-audit.md
   - raw/projects/penpot-ai/2026-11-05-module-build-replay-canvas.md
   - raw/projects/penpot-ai/2026-11-04-figma-image-storage-sources.md
   - raw/projects/penpot-ai/2026-11-04-module-build-image-storage-research.md
@@ -151,6 +152,9 @@ tags: []
 питання до wiki — [[questions]]; збережені відповіді — `answers/`.
 
 ## Зараз (2026-11-05)
+
+05.11: [[2026-11-05-module-build-canvas-audit]] —13 відтворених canvas-сценаріїв у локальному `d51d3a2`;
+630 tests, план resource/lifecycle/hit-testing fixes. Реалізація і production без змін цієї сесії.
 
 05.11: [[module-build]] пише полотно в записи PostHog (`b3b8816`, на production): Богдан хоче бачити баги на полотні.
 Дизайни користувачів тепер видно в записах без маскування; сторінку приватності оновлено.
