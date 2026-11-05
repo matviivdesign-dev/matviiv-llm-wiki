@@ -2495,3 +2495,8 @@ waiting переглянуто: нових продуктових рішень �
 
 На прямий запит Богдана додано авторство, handoff, portable probes і критерії13 fixes; актуалізовано навігацію й me.
 Codex продовжує аудит `a04b24b`; Claude не запущено. waiting без нових питань; cross-project decisions відсутні.
+
+## [2026-11-05] ingest | Продовження canvas-аудиту Codex для Claude
+
+На `a04b24b`:11 старих+4 нових сценарії, вихідні08/10 проходять;589 tests, Chromium, arch check. Raw і9-file archive збережено.
+Оновлено answer/handoff, хаб, me, project log, index і тему; waiting переглянуто, нових рішень немає. Product/production без змін.

@@ -19,7 +19,7 @@ tags: []
 
 ## Answers
 
-- [[2026-11-05-module-build-canvas-audit]] —13 canvas-сценаріїв, архітектура, 630 tests, Chromium і порядок виправлень
+- [[2026-11-05-module-build-canvas-audit]] — аудит Codex:15 відкритих сценаріїв на a04b24b,589 tests, Chromium і порядок fixes
 
 - [[2026-11-04-module-build-image-storage]] —148MB повторів, dedup/прев’ю, оригінали та перевірена схема зображень Figma
 
@@ -205,4 +205,4 @@ _Порожньо._
 
 - [[2026-11-02-module-build-commercial-assessment]] — комерційна оцінка: вузький платний пілот, перевірка користі й ціни; запуск ще не погоджено
 
-- [[module-build-codex-canvas-audit]] — передача аудиту Codex для Claude:13 IDs, probes, порядок і критерії виправлень
+- [[module-build-codex-canvas-audit]] — для Claude:15 відкритих сценаріїв, portable probes, recheck і критерії виправлень

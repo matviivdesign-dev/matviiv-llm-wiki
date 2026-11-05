@@ -5,6 +5,8 @@ created: 2026-11-05
 updated: 2026-11-05
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-11-05-codex-canvas-continuation-verification.md
+  - raw/projects/penpot-ai/2026-11-05-codex-canvas-audit-continuation.md
   - raw/notes/2026-11-05-codex-canvas-audit-handoff.md
   - raw/projects/penpot-ai/2026-11-05-module-build-canvas-audit.md
 tags: [module-build, canvas, codex, claude, handoff]
@@ -13,7 +15,7 @@ tags: [module-build, canvas, codex, claude, handoff]
 **Автор аудиту: Codex. Адресат виправлень: Claude Code.** Це точка входу для роботи над
 [[2026-11-05-module-build-canvas-audit]] у [[module-build]], за
 [прямим запитом Богдана](../../../raw/notes/2026-11-05-codex-canvas-audit-handoff.md).
-Статус на 05.11: backlog підготовлений; Claude цією сесією не запускався, призначення виконавця не підтверджено.
+Статус на 05.11, `a04b24b`: **15 відкритих відтворених сценаріїв** (11 старих + 4 нових); Claude цією сесією не запускався, призначення виконавця не підтверджено.
 
 ## Почати тут
 
@@ -21,11 +23,28 @@ tags: [module-build, canvas, codex, claude, handoff]
 2. Зафіксувати HEAD і `git status`. Перший аудит — **`d51d3a2`**, wiki-коміт **`ab15f2f`**.
    Продовження Codex — **`a04b24b`**: відтоді вже з’явилися hover/clipping і native zoom changes.
 3. Прочитати повний звіт і immutable raw із відтвореннями. Старі findings не оголошувати актуальними
-   без повторного тесту: зокрема, 08/10 міг змінити `d28f657`.
+   без повторного тесту. На `a04b24b` вихідні 08/10 уже проходять; 11 інших старих дефектів відтворюються.
 4. Виправляти у своїй ізольованій product-гілці. Codex продовжує аудит окремо;
    `/tmp/module-build-canvas-audit2-2026-11-05` — його дослідницький checkout, не місце спільних правок.
 
-## Відтворення без історії чату
+## Актуальний пакет `a04b24b`
+
+[Raw продовження](../../../raw/projects/penpot-ai/2026-11-05-codex-canvas-audit-continuation.md) містить 4 нові findings,
+результати recheck і SHA-256. [Архів 9 файлів для нового snapshot](../../../raw/projects/penpot-ai/2026-11-05-codex-canvas-continuation-probes.tar.gz)
+містить unit probes, спільну React fixture й два runners. Розпаковувати у disposable **`a04b24b`**, не поверх чужих правок.
+Node 22, pinned WASM зі звіркою hash, залежності з lockfile. Новий font runner читає локальний macOS Arial.ttf;
+на іншій ОС вказати доступний TTF у відповідному рядку, не прибирати керовану затримку font response.
+
+```sh
+node node_modules/vitest/vitest.mjs run packages/app/src/workspace/canvas-audit-restore.test.ts
+node packages/e2e/canvas-audit-recheck.mjs
+node packages/e2e/canvas-audit-continuation.mjs
+```
+
+Повна команда 589 tests у raw. `recheck` очікує вже виправлені 08/10, решта diagnostic assertions очікують
+відтворені дефекти.19 — контроль відкинутої гіпотези. Спочатку змінити потрібні assertions на desired behavior.
+
+## Відтворення першого проходу без історії чату
 
 [Архів семи probe-файлів](../../../raw/projects/penpot-ai/2026-11-05-codex-canvas-probes.tar.gz)
 містить чотири unit/helper-файли, React fixture та браузерний runner. SHA-256 — у raw-запиті передачі.
@@ -51,10 +70,12 @@ Browser runner запускає власний loopback Vite, Chromium/SwiftShad
 
 ## Пакети для виправлення
 
-ID зберігаються з первинного звіту. **Відтворено** означає на первинному `d51d3a2`, не автоматично на target HEAD.
+ID стабільні. Стан на `a04b24b`: 01–07, 09, 11–13 та 15–18 відтворено; 08/10 проходять у вихідних простих випадках.
+14/19 не підтверджені й не входять у backlog. Перед fix на новішому HEAD повторити перевірку.
 
 | Пакет | ID | Бажана регресійна перевірка |
 |---|---|---|
+| 0 — дані іншої сторінки | **15** | Edit boolean на B при активній A не стирає path; export до відкриття B, undo/redo, nested bools |
 | 1 — завершення і lifecycle | 06 | Throw у native render відхиляє всіх waiters, звільняє loop; наступний виклик не зависає |
 | 1 | 07 | `pointercancel`/lost capture не комітять drag; modifiers/preview/copies очищені |
 | 1 | 11 | Page/file switch під час image measurement/decode не змінює старий документ або чужий selection |
@@ -65,9 +86,12 @@ ID зберігаються з первинного звіту. **Відтвор
 | 2 | 12 | Subset quality request не вантажить інші fills у необмеженій original quality |
 | 3 — preview | 04 | Incomplete image load не кешується як фінальний thumbnail |
 | 3 | 05 | Scene revision змінилася під час `shown()` → старий callback/результат не публікується |
-| 3 — picking | 08 | Clipped-out child не вибирається; звірити з `d28f657` |
+| Регресія, вихідний випадок проходить | 08 | Clipped-out child не вибирається; розширити transforms/masks |
 | 3 | 09 | Lock предка враховується в deep pick і keyboard move |
-| 3 | 10 | Path вибирається за намальованою геометрією; перевірити transforms, strokes і masks |
+| Регресія, вихідний випадок проходить | 10 | Path вибирається за намальованою геометрією; перевірити transforms, strokes і masks |
+| 2 — derived geometry | **16** | Off-page layout job збережено/обчислено; stored positions і export коректні до page visit |
+| 2 | **17** | Font delay + interleaved edit не додають хибний Undo step; undo/redo повертають і стиль, і коректні bounds |
+| 2 | **18** | Changed restore очищає queued text measurements; свіжі post-restore edits працюють |
 
 Пакет 4 — кеш effective visibility/locks/bounds і spatial index після correctness tests.
 Не переписувати весь Renderer для усунення цих дефектів без окремого вимірювання необхідності.

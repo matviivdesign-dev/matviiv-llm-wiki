@@ -4,6 +4,7 @@ title: Перенос старих перевірок знаходить спр�
 created: 2026-10-15
 updated: 2026-11-05
 sources:
+  - raw/projects/penpot-ai/2026-11-05-codex-canvas-audit-continuation.md
   - raw/projects/penpot-ai/2026-11-05-module-build-canvas-audit.md
   - raw/projects/penpot-ai/2026-11-04-figma-image-storage-sources.md
   - raw/projects/penpot-ai/2026-11-04-module-build-image-storage-research.md
@@ -125,3 +126,8 @@ Figma high-res може бути вже зменшеним імпортом; н�
 05.11, [[2026-11-05-module-build-canvas-audit]]: 630 цільових тестів проходять, але нові fault/race probes відтворюють
 13 прогалин. `arch:check` перевіряє граф, тоді як 64 MiB у контракті вже розходяться з 128/256 MiB у коді.
 Бюджет і lifetime потребують перевірки поведінки на межах page switch, preview, export та failure.
+
+05.11, продовження того ж аудиту на `a04b24b`: контракт restore обіцяє очищення pending renderer work,
+але його тест перевіряє лише reflow/bools. Нова перевірка text measure знаходить пропущену чергу.
+Окремо загальна document queue губиться або псує geometry при споживанні Canvas однієї сторінки.
+Потрібні перевірки повноти сімейства робіт і їхніх власників, а не лише наявності окремих reset-викликів.
