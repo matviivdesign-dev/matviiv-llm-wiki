@@ -175,8 +175,8 @@ ingest: що вирішено — закреслюється з датою й л
   захист сесії. Дозволити або запустити самому: `cd /opt/module.build-next/packages/server && sudo -u deploy node
   --env-file=.env ../../scripts/media-blobs.ts --apply`. Звіт: 450 фото → 243 файли, мінус 151 МБ; бекап
   `2026-11-05-004647` — [raw](../raw/notes/2026-11-05-module-build-rollout-1-2-17.md).
-- 2026-11-05 — **головний екран за макетом — викочувати?** `fix/after-1.2.17` (`d51d3a2`, усі e2e зелені), локально. Відкрите:
-  «Team up!» лишив, хрестика «сховати» в нижній картці нема — [raw](../raw/notes/2026-11-05-module-build-home-screen.md).
+- ~~2026-11-05 — **головний екран за макетом — викочувати?** `fix/after-1.2.17` (`d51d3a2`, усі e2e зелені), локально. Відкрите:
+  «Team up!» лишив, хрестика «сховати» в нижній картці нема — [raw](../raw/notes/2026-11-05-module-build-home-screen.md).~~ — викочено 2026-11-05 (`d51d3a2`) — [raw](../raw/notes/2026-11-05-module-build-rollout-home-screen.md).
 - 2026-11-05 — **межа 4096 px для фото**: різати при вставці, як Figma (оригінал втрачається), чи ні (я би не різав) —
   [[2026-11-05-figma-photos-vs-module-build]].
 - ~~2026-11-05 — **фото як у Figma, HEIC і плашка оновлення (feat/photos-stack: `7f2360a`…`804c881` з feat/photo-previews
