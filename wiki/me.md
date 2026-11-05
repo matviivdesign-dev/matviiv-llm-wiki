@@ -2,8 +2,9 @@
 type: hub
 title: "Me"
 created: 2026-07-26
-updated: 2026-11-05
+updated: 2026-11-06
 sources:
+  - raw/notes/2026-11-06-module-build-features-and-prod-check.md
   - raw/notes/2026-11-05-module-build-agent-measure-rollout-1-2-18.md
   - raw/notes/2026-11-05-fluxo-posthog-disconnected.md
   - raw/projects/penpot-ai/2026-11-05-module-build-posthog-sentry.md
@@ -177,7 +178,9 @@ tags: []
 Хаб персональної wiki. Оновлюється після кожного ingest. Що чекає на мої рішення — [[waiting]]; контрольні
 питання до wiki — [[questions]]; збережені відповіді — `answers/`.
 
-## Зараз (2026-11-05)
+## Зараз (2026-11-06)
+
+06.11, ніч: на проді module.build `1a532f0`: бульбашки коментарів видно поза режимом, нові замітки, стеження за людиною, AI-коментарі — [[module-build]].
 
 05.11: агент module.build будує екрани з auto layout і вміє малювати HTML/CSS, що стають шарами (прототип етапу 2
 плану якості; на проді з 05.11 ввечері, `470d578`) — [[module-build-agent-quality]].

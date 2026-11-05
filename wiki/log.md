@@ -3487,3 +3487,9 @@ Postgres) → `157ec61` — `raw/notes/2026-10-29-module-build-deleted-file-stor
 
 `raw/notes/2026-11-06-module-build-comments-visible-deploy.md` → [[module-build-log]], [[module-build]] («Зараз»), [[waiting]] (два нові питання). `me.md`: рядок 05.11 і так про
 module.build, нового стану нема. Нових сторінок, рішень поза проектом і тем нема. qmd не оновлював: гілка ще не злита.
+
+## [2026-11-06] capture | module.build: подробиці `1a532f0` і перевірка файлів проду
+
+`raw/notes/2026-11-06-module-build-features-and-prod-check.md` → [[module-build-features]] (замітки: застаріле позначено; коментарі, стеження), [[module-build-agent-quality]], [[module-build-decisions]],
+[[module-build-testing]], [[module-build-log]], [[module-build]], [[me]], [[waiting]] (три нові питання). Кандидат у теми, не створено (поки одне джерело): «тест, що
+падає інколи, показує справжню ваду». qmd не оновлював: гілка не злита. Останній lint — 2026-10-12: пора.

@@ -5,6 +5,7 @@ created: 2026-10-03
 updated: 2026-11-06
 status: active
 sources:
+  - raw/notes/2026-11-06-module-build-features-and-prod-check.md
   - raw/notes/2026-11-06-module-build-comments-visible-deploy.md
   - raw/notes/2026-11-05-module-build-comments-export-drag-deploy.md
   - raw/notes/2026-11-05-module-build-agent-measure-rollout-1-2-18.md
@@ -368,6 +369,8 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
 - бульбашки коментарів видно поза режимом коментування;
 - замітки: хрестик із привидом, пишеш одразу, типу не вибрати;
 - стеження за людиною, AI-коментарі, агент уточнює абстрактний запит.
+
+Файли проду перевірено на даних стенду (2026-11-06, 15 із 15); на живому акаунті — ні, див. [[waiting]]. Подробиці — [[module-build-features]].
 
 Раніше, 05.11 ~19:30: на проді `470d578` ([[module-build-log]]):
 - агент будує з layout і сам обирає мову (HTML чи шари);
