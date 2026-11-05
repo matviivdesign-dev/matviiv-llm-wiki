@@ -160,8 +160,8 @@ ingest: що вирішено — закреслюється з датою й л
   так, раз на 20 (2026-11-04, [raw](../raw/notes/2026-11-04-module-build-memory-refresh.md)).~~ — викочено 2026-11-04 (`e4b8588`, Mac-апка 1.2.16) — [raw](../raw/notes/2026-11-04-module-build-rollout-1-2-16.md).
 - 2026-11-03 — **чи сповіщати в дзвіночку ще про додавання в проект і зміну ролі** (поширений файл уже сповіщає,
   `35a32c4`, викочено 2026-11-04) — [raw](../raw/notes/2026-11-03-module-build-connect-tabs-share-bell.md).
-- 2026-11-04 — **фрейм у борді вибирається кліком; панель шарів без прокрутки й суцільною смугою** (`e65b041`, `1edf86a`,
-  гілка fix/nested-board-click від `e4b8588`): сказати «деплой» — [raw](../raw/notes/2026-11-04-module-build-rollout-1-2-16.md).
+- ~~2026-11-04 — **фрейм у борді вибирається кліком; панель шарів без прокрутки й суцільною смугою** (`e65b041`, `1edf86a`,
+  гілка fix/nested-board-click від `e4b8588`): сказати «деплой» — [raw](../raw/notes/2026-11-04-module-build-rollout-1-2-16.md).~~ — викочено 2026-11-05 (`ad2d72f`, Mac-апка 1.2.17) — [raw](../raw/notes/2026-11-05-module-build-rollout-1-2-17.md).
 - ~~2026-11-05 — **плашка оновлення у веб-апці (`9799043`) і фото HEIC (`c77741a`), feat/web-update-heic**: сказати
   «деплой» (лише веб) — [raw](../raw/notes/2026-11-05-module-build-web-update-heic.md).~~ — 2026-11-05: увійшло у
   feat/photos-stack, деплой разом з фото (пункт нижче) — [raw](../raw/notes/2026-11-05-module-build-photos-stack.md).
@@ -171,20 +171,24 @@ ingest: що вирішено — закреслюється з датою й л
 - ~~2026-11-05 — **фото як у Figma: що робити** — мала копія + одразу видно нове фото (рекомендую), хеш вмісту, межа
   4096 px — [[2026-11-05-figma-photos-vs-module-build]].~~ — 2026-11-05: Bogdan сказав робити все, крім 4096 px;
   зроблено `7f2360a`, `a30ca97`, `ddda778` — [raw](../raw/notes/2026-11-05-module-build-photos-like-figma.md).
+- 2026-11-05 — **перенос старих фото на проді (`media-blobs.ts --apply`)**: мій запуск заблокував автоматичний
+  захист сесії. Дозволити або запустити самому: `cd /opt/module.build-next/packages/server && sudo -u deploy node
+  --env-file=.env ../../scripts/media-blobs.ts --apply`. Звіт: 450 фото → 243 файли, мінус 151 МБ; бекап
+  `2026-11-05-004647` — [raw](../raw/notes/2026-11-05-module-build-rollout-1-2-17.md).
 - 2026-11-05 — **межа 4096 px для фото**: різати при вставці, як Figma (оригінал втрачається), чи ні (я би не різав) —
   [[2026-11-05-figma-photos-vs-module-build]].
-- 2026-11-05 — **фото як у Figma, HEIC і плашка оновлення (feat/photos-stack: `7f2360a`…`804c881` з feat/photo-previews
+- ~~2026-11-05 — **фото як у Figma, HEIC і плашка оновлення (feat/photos-stack: `7f2360a`…`804c881` з feat/photo-previews
   поверх fix/photos-reappear, плюс `e43af1f`, `3955f0b`, `64e18e9`)**: сказати «деплой». Оновлено 2026-11-05: одна гілка
   замість двох — [raw](../raw/notes/2026-11-05-module-build-photos-stack.md). Це веб і сервер: міграція 0022 і `npm ci` (sharp, heic-decode). Після бекапу окремий дозвіл на
-  `scripts/media-blobs.ts --apply`, щоб старі фото на проді лягли одним файлом — [raw](../raw/notes/2026-11-05-module-build-photos-like-figma.md).
+  `scripts/media-blobs.ts --apply`, щоб старі фото на проді лягли одним файлом — [raw](../raw/notes/2026-11-05-module-build-photos-like-figma.md).~~ — викочено 2026-11-05 (`ad2d72f`, Mac-апка 1.2.17) — [raw](../raw/notes/2026-11-05-module-build-rollout-1-2-17.md).
 - 2026-11-05 — **файл 1be78159 з проблемними фото**: прогнати діагностику в консолі свого браузера або дозволити читання
   з прода (заблоковано автоматичним захистом сесії) — [raw](../raw/notes/2026-11-05-module-build-photos-vanish.md).
-- 2026-11-05 — **фото лишаються обводкою; учасники команди не бачать фото файлу (`7f8b00a`, fix/photos-reappear)**: сказати
-  «деплой» (веб і сервер, без міграції) — [raw](../raw/notes/2026-11-05-module-build-photos-vanish.md).
-- 2026-11-05 — **агент у чаті відповідає коротко (`e06b4ef`, fix/agent-brief-replies)**: сказати «деплой» (лише веб) —
-  [raw](../raw/notes/2026-11-05-module-build-agent-brief-replies.md).
-- 2026-11-04 — **картка файлу при наведенні на таб (`6e20b13`, feat/tab-peek)**: це Mac-апка — випускати 1.2.17?
-  Разом з веб-фіксами вище чи окремо — [raw](../raw/notes/2026-11-04-module-build-tab-peek.md).
+- ~~2026-11-05 — **фото лишаються обводкою; учасники команди не бачать фото файлу (`7f8b00a`, fix/photos-reappear)**: сказати
+  «деплой» (веб і сервер, без міграції) — [raw](../raw/notes/2026-11-05-module-build-photos-vanish.md).~~ — викочено 2026-11-05 (`ad2d72f`, Mac-апка 1.2.17) — [raw](../raw/notes/2026-11-05-module-build-rollout-1-2-17.md).
+- ~~2026-11-05 — **агент у чаті відповідає коротко (`e06b4ef`, fix/agent-brief-replies)**: сказати «деплой» (лише веб) —
+  [raw](../raw/notes/2026-11-05-module-build-agent-brief-replies.md).~~ — викочено 2026-11-05 (`ad2d72f`, Mac-апка 1.2.17) — [raw](../raw/notes/2026-11-05-module-build-rollout-1-2-17.md).
+- ~~2026-11-04 — **картка файлу при наведенні на таб (`6e20b13`, feat/tab-peek)**: це Mac-апка — випускати 1.2.17?
+  Разом з веб-фіксами вище чи окремо — [raw](../raw/notes/2026-11-04-module-build-tab-peek.md).~~ — викочено 2026-11-05 (`ad2d72f`, Mac-апка 1.2.17) — [raw](../raw/notes/2026-11-05-module-build-rollout-1-2-17.md).
 - ~~2026-11-03 — **агент бачить усі сторінки (`090c4e3`)**: сказати «деплой»; лише цей фікс — `git push origin 090c4e3:main`
   (стоїть одразу після прод `06b5cec`) — [raw](../raw/notes/2026-11-03-module-build-agent-eyes-offpage.md).~~ — викочено 2026-11-04 (`e4b8588`, Mac-апка 1.2.16) — [raw](../raw/notes/2026-11-04-module-build-rollout-1-2-16.md).
 - 2026-11-03 — **режим шаблонів-прикладів для агента**: копія чи інстанс прикладу; приклади на рівні файлу чи проекту —
