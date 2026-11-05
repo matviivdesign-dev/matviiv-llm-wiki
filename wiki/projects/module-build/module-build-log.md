@@ -67,6 +67,123 @@ sources:
   - raw/notes/2026-10-18-module-build-attachment-limits-plan.md
   - raw/notes/2026-10-18-module-build-docx-limits-result.md
   - raw/notes/2026-10-18-module-build-docx-limits-plan.md
+  - raw/notes/2026-11-02-module-build-rollout-1-2-5.md
+  - raw/notes/2026-11-02-module-build-invite-signup-name-role.md
+  - raw/notes/2026-11-02-module-build-plugin-3d-card-menu-fonts.md
+  - raw/notes/2026-11-02-module-build-restart-ai-loader-3d-frame.md
+  - raw/notes/2026-11-02-module-build-hand-plus-menu-sources.md
+  - raw/notes/2026-11-02-module-build-display-p3.md
+  - raw/notes/2026-11-02-module-build-font-previews-and-colour-picker.md
+  - raw/notes/2026-11-02-module-build-share-role-and-font-panel.md
+  - raw/notes/2026-11-02-module-build-share-and-update-plaque.md
+  - raw/notes/2026-11-02-module-build-blender-frame-kept.md
+  - raw/notes/2026-11-02-module-build-tabs-account-activity.md
+  - raw/notes/2026-11-01-module-build-icon-library-design.md
+  - raw/notes/2026-11-01-module-build-canvas-under-panels.md
+  - raw/notes/2026-11-01-module-build-menu-and-thumbnails.md
+  - raw/notes/2026-11-01-module-build-ade-tab-ponytail-loading.md
+  - raw/notes/2026-11-01-module-build-bigger-file-cards.md
+  - raw/notes/2026-11-01-module-build-ref-library-icons-fonts.md
+  - raw/notes/2026-11-01-module-build-ade-sees-design.md
+  - raw/notes/2026-11-01-module-build-desktop-1-2-2.md
+  - raw/notes/2026-11-01-module-build-deploy-1-2-1.md
+  - raw/notes/2026-11-01-ade-claude-only-via-claude-code.md
+  - raw/notes/2026-11-01-module-build-new-app-icon.md
+  - raw/notes/2026-11-01-module-build-ade-picker-tabs.md
+  - raw/notes/2026-11-01-module-build-no-templates-row.md
+  - raw/notes/2026-11-01-module-build-stale-site-cache.md
+  - raw/notes/2026-11-01-module-build-deploy-1-2-0.md
+  - raw/notes/2026-11-01-module-build-connect-card-v2-ade-in-app.md
+  - raw/notes/2026-11-01-module-build-connect-deploy.md
+  - raw/notes/2026-11-01-module-build-connect-card-helper.md
+  - raw/notes/2026-10-31-module-build-claude-on-live-site.md
+  - raw/notes/2026-10-31-module-build-share-dialog-design.md
+  - raw/notes/2026-10-31-module-build-constraints-one-side.md
+  - raw/notes/2026-10-31-module-build-desktop-update.md
+  - raw/notes/2026-10-31-module-build-bug-review-fixes.md
+  - raw/notes/2026-10-31-module-build-desktop-deploy.md
+  - raw/notes/2026-10-31-module-build-desktop-tabs-more.md
+  - raw/notes/2026-10-31-module-build-desktop-tabs.md
+  - raw/notes/2026-10-31-module-build-desktop-app.md
+  - raw/notes/2026-10-31-module-build-file-sharing.md
+  - raw/notes/2026-10-31-module-build-constraints-and-no-file-invite.md
+  - raw/notes/2026-10-31-module-build-session-21-days.md
+  - raw/notes/2026-10-31-module-build-account-switch.md
+  - raw/notes/2026-10-31-module-build-load-test.md
+  - raw/notes/2026-10-31-module-build-workspaces.md
+  - raw/notes/2026-10-31-module-build-server-live.md
+  - raw/notes/2026-10-31-module-build-ws-compression.md
+  - raw/notes/2026-10-31-module-build-deploy-prep-code.md
+  - raw/notes/2026-10-31-code-stays-on-mac.md
+  - raw/notes/2026-10-31-module-build-code-projects-github-vercel.md
+  - raw/notes/2026-10-31-module-build-ade-design.md
+  - raw/notes/2026-10-31-module-build-project-memory-and-ade-link.md
+  - raw/notes/2026-10-31-module-build-ade-white-flash.md
+  - raw/notes/2026-10-31-module-build-ade-thinkrail-fork-claude-code.md
+  - raw/notes/2026-10-31-module-build-ade-tab-thinkrail.md
+  - raw/notes/2026-10-31-module-build-blender-reload-cache-animation-size.md
+  - raw/notes/2026-10-31-module-build-blender-ai-drafts-report-comments.md
+  - raw/notes/2026-10-31-module-build-chat-title-and-mode-frame.md
+  - raw/notes/2026-10-31-module-build-stuck-reply-and-blender-export.md
+  - raw/notes/2026-10-31-module-build-blender-script-tool.md
+  - raw/notes/2026-10-31-module-build-codex-step-limit.md
+  - raw/notes/2026-10-31-module-build-codex-in-picker.md
+  - raw/notes/2026-10-31-module-build-blender-render-settings-sharp.md
+  - raw/notes/2026-10-31-module-build-blender-fullscreen-and-scene3d-tool.md
+  - raw/notes/2026-10-31-module-build-blender-mode.md
+  - raw/notes/2026-10-31-module-build-boolean-drag-and-icons.md
+  - raw/notes/2026-10-31-module-build-space-after-pages-and-board-flash.md
+  - raw/notes/2026-10-31-module-build-booleans-in-menu.md
+  - raw/notes/2026-10-31-module-build-quiet-checkboxes.md
+  - raw/notes/2026-10-31-module-build-position-section.md
+  - raw/notes/2026-10-31-module-build-design-panel-edges-layout-size.md
+  - raw/notes/2026-10-31-module-build-tooltip-clip-and-palette-removed.md
+  - raw/notes/2026-10-31-module-build-create-component-muted-and-palette-why.md
+  - raw/notes/2026-10-31-module-build-panel-animation-and-palette-bar.md
+  - raw/notes/2026-10-30-module-build-design-tab-sections-figma.md
+  - raw/notes/2026-10-30-module-build-image-editing-in-picker.md
+  - raw/notes/2026-10-30-module-build-image-editing-look.md
+  - raw/notes/2026-10-30-module-build-offline-restore-conflict.md
+  - raw/notes/2026-10-30-module-build-layers-select-zoom-focus.md
+  - raw/notes/2026-10-30-module-build-rotate-cursor-thin.md
+  - raw/notes/2026-10-30-module-build-rotate-cursor-glyph.md
+  - raw/notes/2026-10-30-module-build-rotate-cursor.md
+  - raw/notes/2026-10-29-module-build-deleted-file-store-loop.md
+  - raw/notes/2026-10-29-module-build-space-focus.md
+  - raw/notes/2026-10-29-module-build-menu-toggle-space-hand.md
+  - raw/notes/2026-10-29-module-build-focus-ring-tab-toggle.md
+  - raw/notes/2026-10-29-module-build-pixel-snap-2.md
+  - raw/notes/2026-10-29-module-build-mail-resend.md
+  - raw/notes/2026-10-29-module-build-backup-offhost.md
+  - raw/notes/2026-10-29-module-build-dev-db-push-ok.md
+  - raw/notes/2026-10-29-module-build-viewers-no-claude.md
+  - raw/notes/2026-10-29-module-build-pixel-snap.md
+  - raw/notes/2026-10-29-module-build-audit-2.md
+  - raw/notes/2026-10-29-module-build-specs.md
+  - raw/notes/2026-10-29-module-build-canvas-artifacts.md
+  - raw/notes/2026-10-28-module-build-roles-claude-keys.md
+  - raw/notes/2026-10-28-module-build-no-data-move.md
+  - raw/projects/penpot-ai/2026-10-26-audit-remaining-16.md
+  - raw/projects/penpot-ai/2026-10-26-full-regression-menu.md
+  - raw/projects/penpot-ai/2026-10-26-audit17-proxy.md
+  - raw/projects/penpot-ai/2026-10-24-package29-agent-board.md
+  - raw/projects/penpot-ai/2026-10-24-package28-old-module-data.md
+  - raw/projects/penpot-ai/2026-10-24-package28e-tokens.md
+  - raw/projects/penpot-ai/2026-10-24-package28f-page-pictures.md
+  - raw/projects/penpot-ai/2026-10-25-package28c-carriers-export.md
+  - raw/projects/penpot-ai/2026-10-25-package28g-dry-run.md
+  - raw/projects/penpot-ai/2026-10-24-package29-chrome-canvas.md
+  - raw/projects/penpot-ai/2026-10-24-package29-other-panels.md
+  - raw/projects/penpot-ai/2026-10-24-package29-design-panels.md
+  - raw/projects/penpot-ai/2026-10-24-package29-sidebar-dashboard-viewer.md
+  - raw/projects/penpot-ai/2026-10-24-package29-workspace-menus.md
+  - raw/projects/penpot-ai/2026-10-24-package27-29-keys.md
+  - raw/projects/penpot-ai/2026-10-24-audit-fixes-2.md
+  - raw/projects/penpot-ai/2026-10-24-audit-fixes.md
+  - raw/projects/penpot-ai/2026-10-23-package27-pen3d-sitemap-nodes-slides.md
+  - raw/projects/penpot-ai/2026-10-22-package27-animate.md
+  - raw/projects/penpot-ai/2026-10-22-package27-preview-and-board.md
+  - raw/projects/penpot-ai/2026-10-22-package26-rest-agent.md
   - raw/notes/2026-10-18-module-build-mammoth-security-result.md
   - raw/notes/2026-10-18-module-build-mammoth-security-plan.md
   - raw/notes/2026-10-18-module-build-mammoth-security-approach.md
@@ -717,6 +834,949 @@ JSON copy і підтвердження відкидання. 878 тестів +
 Не hard heap quota і не захист усіх форматів; далі PDF/text/HTML та batch limits. Без live/grants/push/deploy.
 Джерела: `raw/notes/2026-10-18-module-build-docx-limits-plan.md`,
 `raw/notes/2026-10-18-module-build-docx-limits-result.md`; [[module-build-executable-architecture]].
+
+## [2026-11-02] Великі фрейми з Figma частинами
+
+Фрейм 1920 × 20361 важив 91 МБ при ліміті 64 МБ на повідомлення; на «збільш мб» — картинки окремими повідомленнями,
+ліміт той самий. `5b8eba1` вийшов у Mac 1.2.8 (2026-11-02, main `1d96345`, реліз сусідньої сесії). На 1.2.8 Claude
+у чаті не спробував перенести (лише двічі `figma_status`, відповів з пам'яті про 91 МБ) — `8cf8e52` (локально): опис
+`figma_import` каже, що розмір не обмежений. `raw/notes/2026-11-02-module-build-figma-big-frames.md`.
+
+## [2026-11-02] Figma-плагін одним вікном
+
+Замість підменю з двома командами — вікно з Copy і Link: копіювання виділеного, з'єднання з Claude стартує само,
+«Link this file» забирає його в іншого вікна. Локально `13e7930`, передано сусідній сесії.
+Перевірено в його Figma (2026-11-02 09:37): нове вікно відкривається з пошуку Figma як «module.build», з'єднання є
+(`helper.log`: figma linked). Старий запис «Copy to module.build» лишається в нещодавніх запусках Figma; старе вікно
+на його скриншоті — від нього або від запуску до оновлення файлів (неперевірено). `raw/notes/2026-11-02-module-build-figma-plugin-window.md`.
+
+## [2026-11-02] Figma валив помічника чату
+
+Відповідь Figma понад 64 МБ без обробника помилки вбивала помічника Mac-застосунку, чат казав «helper isn't answering».
+Локально `ab8026b` (передано сусідній сесії на реліз): з'єднання падає саме, помічник живе, застосунок сам його
+підіймає. `raw/notes/2026-11-02-module-build-figma-helper-crash.md`.
+
+## [2026-11-02] Caddy тримає запити; домік › сторінка
+
+На проді (2026-11-02) Caddy тримає запити до 15 с, поки сервер перезапускається, замість 502. Локально (`401b975`):
+вкладка Home у Mac-застосунку показує «домік › сторінка», домік веде на дашборд; дійде з новим релізом Mac. `raw/notes/2026-11-02-module-build-caddy-hold-home-crumb.md`.
+
+## [2026-11-02] 502 під час деплою
+
+«ApiError: GET /me: 502» у Mac-застосунку — 10 с простою під час деплою 06:21 UTC (старий процес без `da800bc`). Локально
+(`435ac10`, не задеплоєно): читання переживає рестарт, повторюючи запит до ~15 с. `raw/notes/2026-11-02-module-build-502-on-deploy.md`.
+
+## [2026-11-02] Changelog, складні паролі, рестарт без втрат
+
+Локально (2026-11-02, не запушено й не задеплоєно): «About Penpot» → «Що нового в module.build» з усіма релізами
+1.0.0–1.2.6 (`0118f95`); пароль нового акаунта з правилами, сервер теж перевіряє (`284bdd0`); рестарт більше не
+губить правки (`da800bc`, fullstack 15/17, червоні лише давні AC10); не сині поля автозаповнення; іконки Variables і
+Assets; `arch:check` зелений; старі гілки видалено. `raw/notes/2026-11-02-module-build-changelog-passwords-shutdown.md`.
+
+## [2026-11-02] Викочено все: прод `8aeaaa0`, Mac 1.2.5
+
+На прод і в GitHub (2026-11-02, `203dfcb`): усе локальне з 2026-11-02 плюс злиті гілки паралельних сесій (налаштування
+воркспейсу сторінкою, імпорт репозиторію, поширення для людей проекту й коротке посилання). Міграції 0016–0018. Mac 1.2.5
+підписаний і нотаризований. Рестарт показав: старий процес вийшов, не зберігши відкриті документи ([[waiting]]).
+`raw/notes/2026-11-02-module-build-rollout-1-2-5.md`.
+
+## [2026-11-02] Реєстрація з запрошення: ім'я, прізвище, роль
+
+Локально (2026-11-02, `dd7d3ee`, `37f8c4c`, `1ed3740`; не запушено). Посилання з листа (адмінка чи воркспейс) веде на форму:
+ім'я, прізвище, роль (посада, вільним текстом), адреса з запрошення без змін, пароль. Посада — поле `job_role`
+(міграція 0016), видно в адмінці. Повний fullstack: 5 сценаріїв SHUTDOWN червоні, як і в CI на `8be314b`; CI червоний з
+2026-10-14 ([[waiting]]). `raw/notes/2026-11-02-module-build-invite-signup-name-role.md`.
+
+## [2026-11-02] Пошта через Resend на проді
+
+Домен module.build у Resend підтверджено (DNS через GoDaddy, 2026-11-02); `SMTP_*` на сервері, тестовий лист дійшов
+до відправки, сервер перезапущено. Листи запрошень, підтверджень і коментарів тепер ідуть. `raw/notes/2026-11-02-module-build-resend-live.md`.
+
+## [2026-11-02] Кеш приватних картинок і шрифтів
+
+Локально (2026-11-02, `4181d37`; не запушено). Картинки у файлах, прев'ю референсів і шрифти воркспейсу браузер тепер
+тримає в кеші й щоразу перепитує сервер: доступ перевіряється, вдруге байти не йдуть (304). Рішення Богдана —
+оригінали лишаються на сервері. Змінено правило безпеки MB-MEDIA. `raw/notes/2026-11-02-module-build-private-media-cache.md`.
+
+## [2026-11-02] Швидкість: шрифти в редакторі, іконки, референси
+
+Локально (2026-11-02, `b6b132f`, `098306f`; не запушено). Повільність шрифтів у редакторі мала таку причину: Mac-застосунок
+чекав переліку шрифтів комп'ютера, ~3 с при першому відкритті. Тепер список з'являється одразу. Іконки приходять пачками:
+18 запитів замість 256, 1,4 с замість 6,6 с. Референси самі по собі швидкі; їх і картинки файлів щоразу
+качає наново `no-store` — це рішення чекає в [[waiting]]. `raw/notes/2026-11-02-module-build-loading-speed-fonts-icons-refs.md`.
+
+## [2026-11-02] Плагін у застосунку, обкладинка 3D, меню без описів, швидкі шрифти; Resend розпочато
+
+Локально (2026-11-02, `e0100b3`, `3f065f6`, `d17b019`, `e620265`; не запушено): плашка плагіна Figma і в
+застосунку; обкладинка 3D у режимі Blender — кадр Blender; меню нового файлу без описів; плитки Fonts — вибірка літер
+замість повних файлів (60 с → 0,9 с). Resend: DNS порожній, підключення розпочато.
+`raw/notes/2026-11-02-module-build-plugin-3d-card-menu-fonts.md`.
+
+## [2026-11-02] Після перезапуску: лоадер у чаті, 3D без повторного рендеру
+
+Локально (2026-11-02, `66646b9`, `1edd560`; не запушено): поки міст застосунку стартує, чат показує лоадер, а не форму
+підключення. Збережений кадр Blender не показувався, бо мав іншу форму, ніж ділянка між панелями на старті; тепер без
+заданого розміру показується одразу будь-якої форми. Тест попередньої правки цього не ловив (мав заданий розмір).
+`raw/notes/2026-11-02-module-build-restart-ai-loader-3d-frame.md`.
+
+## [2026-11-02] Hand не закриває панелі, меню «+» по кліку, плашки, Sources вкладками
+
+Локально (2026-11-02, `49c3957`, `8dd80a9`, `6abebe9`, `8e69eb8`; не запушено): Hand рухає полотно, не закриваючи
+палітру й шрифти; «···» видно скрізь; Assets — своя іконка. У Mac-застосунку: меню «+» кліком і в стилі сайту, вкладки
+над Home з підкладкою, кожне джерело (Fonts…) — своя вкладка. Внизу бокової панелі — плашки «застосунок» і «плагін Figma».
+`raw/notes/2026-11-02-module-build-hand-plus-menu-sources.md`.
+
+## [2026-11-02] Адмінка: запрошення людей і час роботи чату в ADE
+
+Локально (2026-11-02, `4434012`, `1f874d6`; форк ADE `30574b3d`; не запушено): розділ «Запрошення» — посилання на
+реєстрацію зі своїм робочим простором, статуси, копіювання (на проді нема SMTP). Окремо від активного часу — «хвилини
+агента»: хвилини, в які працював чат ADE; у людей — після нової збірки Mac-застосунку.
+`raw/notes/2026-11-02-module-build-admin-invites-agent-time.md`.
+
+## [2026-11-02] Активний час — строго
+
+На проді (2026-11-02, `8be314b`): хвилина рахується, лише якщо саме в ній була дія мишею чи клавіатурою у файлі (вікно
+у фокусі), без 5-хв запасу. ADE — форк `8c9d165c`, у людей запрацює з новою збіркою Mac-застосунку.
+`raw/notes/2026-11-02-module-build-active-time-strict.md`.
+
+## [2026-11-02] Адмінка на проді: активний час людей і стан системи
+
+На проді (2026-11-02, `aed13ba`): https://admin.module.build, вхід — `matviiv.design@gmail.com`. Активний час кожної
+людини з сигналів присутності (хвилини у файлі чи ADE без простою), по днях і проектах; розділ «Система». Privacy
+Policy згадує активний час. На сервері нема SMTP — адресу підтверджено в базі.
+`raw/notes/2026-11-02-module-build-admin-active-time-system.md`.
+
+## [2026-11-02] Глобальна адмінка на admin.module.build
+
+Локально, не запушено (2026-11-02, `c6fa661`). Окремий домен `admin.<домен>`, закритий від індексації (заголовок,
+`robots.txt`, meta). Лише читання: огляд, люди, воркспейси, витрати Claude; доступ — підтверджена адреса з
+`AI_ADMINS`, лише на адмін-домені, свій вхід. Чужих файлів і чатів не читає. Для продакшну — A-запис у GoDaddy,
+`.env`, Caddy, деплой. `raw/notes/2026-11-02-module-build-global-admin.md`.
+
+## [2026-11-02] Display P3 як профіль кольору файлу
+
+Локально, не запушено (2026-11-02, `073ba06`). Файл — sRGB або Display P3, перемикач у шапці попапа кольору,
+значення не перераховуються (як у Figma). Рушій малює на полотні з позначкою P3, картинки перетворюються при
+завантаженні, PNG / JPEG / WebP несуть ICC-профіль P3, CSS — `color(display-p3 …)`, SVG і `.penpot` — у sRGB.
+Знімає «нема простору P3» з запису нижче. PDF без профілю. `raw/notes/2026-11-02-module-build-display-p3.md`.
+
+## [2026-11-02] Шрифти назвою, відступ панелей, нова панель кольору
+
+Локально, не запушено (2026-11-02). Рядки панелі шрифтів вантажать лише літери назви, весь шрифт — після вибору
+(`803d602`). Попап кольору й панель шрифтів стоять за 8 px від колонки (`8428521`). Панель кольору за макетом:
+Square / Wheel / Sliders, Previous / New, рядки OKLCH / HSL / RGB з копіюванням, «Copy as» (`c6e4a14`). З макета
+нема кутового й ромбового градієнтів і простору P3 (рушій не вміє). `raw/notes/2026-11-02-module-build-font-previews-and-colour-picker.md`.
+
+## [2026-11-02] Роль у полі запрошення, панель шрифтів
+
+Локально, не запушено (2026-11-02): логіка розшарювання та сама, у полі адрес знову вибір ролі (`0f415c4`). Вибір
+шрифта — панель збоку за макетом, шрифти своїм накресленням, іконка джерела (Google, комп'ютер, воркспейс), у браузері
+«Show all fonts on this computer» (`d1f26e7`). `raw/notes/2026-11-02-module-build-share-role-and-font-panel.md`.
+
+## [2026-11-02] Нове вікно «Поділитися», нова плашка оновлення
+
+Локально, не запушено (2026-11-02): вікно «Поділитися» за макетом поверх живого доступу, без «знімка» (Богдан: «нема
+ніякого знімку»); посилання «будь-хто» тепер і на редагування (`09913dc`). Плашка оновлення — тост, пігулка, Release
+notes по версіях, «You’re up to date» після оновлення (`523c236`); What's new з `902b6a4` замінено.
+`raw/notes/2026-11-02-module-build-share-and-update-plaque.md`.
+
+## [2026-11-02] Цифри в полях, кадр Blender з файлом, бібліотека шрифтів
+
+Локально, не запушено (2026-11-02): числа в X/W/H видно повністю (`b463ec0`); готовий кадр Blender зберігається з
+файлом і при відкритті показується одразу, без рендеру (`721338a`); бібліотека шрифтів за макетом — Google і свої
+шрифти, улюблені, набори, теги, інспектор з метриками (`edcc078`, міграція 0011).
+`raw/notes/2026-11-02-module-build-blender-frame-kept.md`.
+
+## [2026-11-02] Вкладки, «+» з меню, браузерна вкладка, AI-кнопка, акаунт з активністю
+
+Локально, не запушено (2026-11-02): вужчі сірі вкладки без обводки, файл з'являється вже завантаженим, «+» з меню типів
+файлів, останніх файлів і браузерної вкладки (`a40f3c9`); AI-кнопка менша й без затримки (`988f246`); акаунт за
+макетом із двома графіками активності — сесії в Design і коміти в ADE (`cafb2f3`, `0264909`, форк `8483848a`).
+`raw/notes/2026-11-02-module-build-tabs-account-activity.md`.
+
+## [2026-11-02] Випуск: push, деплой сайту, застосунок 1.2.3
+
+`main` `095b9fd..cb23857` запушено; сайт задеплоєно після резервної копії, `/ready` ok; застосунок 1.2.3 у `/download/`
+(2026-11-02). Форк ADE не пушився (чужі remotes). `raw/notes/2026-11-02-module-build-release-1-2-3.md`.
+
+## [2026-11-02] What's new на планці оновлення; системні шрифти
+
+Планка оновлення Mac-застосунку отримала «What's new»: опис з `desktop/release-notes.md` іде у фід і відкривається
+діалогом (`902b6a4`); вперше видно з 1.2.4. Піпетка шрифтів у застосунку показує всі шрифти системи (`7870a2c`); на
+іншому комп'ютері без шрифту — запасний. Не запушено (2026-11-02).
+`raw/notes/2026-11-02-module-build-whats-new-and-local-fonts.md`.
+
+## [2026-11-01] Одна вкладка Assets і експорт у HTML
+
+Components стали першим розділом вкладки Assets (як у Penpot): спільні пошук, фільтр, сортування й книжка бібліотек,
+вкладок зліва 5 замість 6 (`c35ef93`). Назву лишено Assets — «бібліотека» вже зайнята Shared/Ref/Icon Library. Експорт у
+HTML — тип у секції Export і пункт в AI-меню фрейму; це код з Inspect як сторінка, не готовий сайт (`4779249`).
+Не запушено (2026-11-01). `raw/notes/2026-11-01-module-build-assets-tab-html-export.md`.
+
+## [2026-11-01] AI-кнопка на вибраному фреймі
+
+Над кутом вибраного фрейму — кнопка ШІ; меню: свої слова, варіанти (макет, стиль, кольори, типографіка, сюрприз),
+тексти, візуал, назви шарів, наступний екран (з мапи сайту або флоу), «Build this with code» на нову Make-сторінку
+(`7df8893`). Кожна дія — завдання агенту з id фрейму. Export HTML не зроблено: експорту в код ще нема; «+» і мікрофон
+у полі — теж. Не запушено (2026-11-01). `raw/notes/2026-11-01-module-build-frame-ai-menu.md`.
+
+## [2026-11-01] Icon Library за новим макетом
+
+Icon Library — окреме вікно з трьох карток, як Ref Library: перемикач бібліотек, набори-теки, свій пошук і крихти,
+квадратні плитки з назвами, інспектор з варіантами стилю, меню наборів і властивостями (`37b6fcc`). Попутно: чипи тек
+в інспекторі Ref Library не показували назв, смітник стояв криво — виправлено. Тегів і кількох наборів на іконку нема в
+моделі — не зроблено. Не запушено (2026-11-01). `raw/notes/2026-11-01-module-build-icon-library-design.md`.
+
+## [2026-11-01] Дошка, мапа сайту й ноди на весь екран, під панелями
+
+Полотна Board, Sitemap і Nodes були обрізані між панелями — тепер на все вікно, панелі поверх, як у дизайн-файлі; центр,
+⇧1/⇧2, лупа, мінімапа й перший вигляд рахують лише видиму частину (`e458d9a`). Попутно: 14 e2e ховали ліву панель
+повторним кліком по вибраній вкладці (з `0212028`) — виправлено. Не запушено (2026-11-01).
+`raw/notes/2026-11-01-module-build-canvas-under-panels.md`.
+
+## [2026-11-01] Меню файлу саме відкривалось; зламані обкладинки 3D
+
+Меню файлу лишалось відкритим у вкладці застосунку після «Go to dashboard» — тепер закривається; описи з нього прибрано
+(`f69dd9d`). Обкладинки: дашборд тримав адресу старої картинки, а 3D-файл знімає нову при кожному відкритті — тепер
+картинка за файлом, завжди поточна (`b755a0c`). Старі картинки не прибираються. Не запушено (2026-11-01).
+`raw/notes/2026-11-01-module-build-menu-and-thumbnails.md`.
+
+## [2026-11-01] ADE окремою вкладкою, чітка іконка, ponytail в ADE, екран завантаження
+
+Застосунок 1.2.3: ADE — своя вкладка; над файлом смуга вкладок до правої панелі, панель до верху; фон неактивних вкладок;
+іконка через Icon Composer (macOS 26 розмивала стару .icns); журнал вкладок `tabs.log` — ловити «+ веде на дашборд»
+(локально не відтворюється). Ponytail за замовчуванням у кожному чаті ADE (форк `f976c091`). Екран завантаження з
+кроками: сайт, файл, порожній файл до даних сервера, старт ADE. `a2e51d3`; не запушено (2026-11-01).
+`raw/notes/2026-11-01-module-build-ade-tab-ponytail-loading.md`.
+
+## [2026-11-01] Картки файлів більші, як у Figma
+
+Картки на дашборді щонайменше 300 px, картинка 16:9, просторіша нижня частина; рядок проекту — рівно один ряд карток.
+`095b9fd`; не запушено (2026-11-01). `raw/notes/2026-11-01-module-build-bigger-file-cards.md`.
+
+## [2026-11-01] Ref Library за дизайном; іконки й шрифти зі старого модуля — локально
+
+Ref Library — окреме вікно з трьох карток за артбордом «Ref Library — 1920»: види й папки зліва, панель із
+назад/вперед, grid, пошуком і сховуваним інспектором, вкладені папки картками. Без «New library» і «Recently used».
+`babe84b`. Зі старого модуля в локальний воркспейс: 18 відкритих наборів іконок і 23 накреслення шрифтів (Agrandir,
+Pragmatica Next VF). Продакшн — після «так» Богдана. Не запушено (2026-11-01).
+`raw/notes/2026-11-01-module-build-ref-library-icons-fonts.md`.
+
+## [2026-11-01] ADE бачить усе, що в Design, і знає, де він
+
+Вкладка ADE передає в ADE токен людини і те, що відкрито в Design; агент читає воркспейси, проекти, файли, Shared
+with me, UI libraries, шрифти, іконки, референси (лише читання) і знає, що він у module.build. Раніше — лише
+прив'язаний проект, а в Богдана прив'язок 0. Міграція 0009. `d822bad`, форк `f38ea9d7`; не запушено (2026-11-01).
+`raw/notes/2026-11-01-module-build-ade-sees-design.md`.
+
+## [2026-11-01] Застосунок 1.2.2: полотно під вкладками, плашка оновлення, крапки в ADE, контекст 1M
+
+Полотно файлу на все вікно під прозорою смугою вкладок; оновлення — плашкою внизу праворуч, закрита лишає Update у
+смузі; невдала перевірка пишеться в лог і повторюється через 5 хв (1.2.0 Богдана не довантажив 1.2.1, причина не
+встановлена). ADE: фон-крапки, контекст Claude Code 1M/128K. `b3584f3`, `6a7c90c`; форк `9ffb14c3`, `8a90e300`.
+Зібрано, не запушено (2026-11-01). `raw/notes/2026-11-01-module-build-desktop-1-2-2.md`.
+
+## [2026-11-01] Деплой `a7a0a02`; застосунок 1.2.1 на сервері оновлень
+
+Запушено `55c0453..a7a0a02` (кеш index.html, без «Libraries & Templates», ADE без рамки, нова іконка, версія 1.2.1),
+сервер оновлено (`/ready` 200). Застосунок 1.2.1 з ADE `e9014620` викладено на `/download/`; 1.2.0 Богдана покаже
+Update при наступній перевірці (запуск або раз на 4 год). `raw/notes/2026-11-01-module-build-deploy-1-2-1.md`.
+
+## [2026-11-01] ADE: Claude по підписці лише через Claude Code
+
+Власний вхід ThinkRail/pi у підписку Claude вимкнено, Anthropic — лише з ключем; новий чат і фонові виклики — через
+Claude Code; скіли й специфікації ThinkRail перевірено в чаті через Claude Code (форк `e9014620`; у застосунку 1.2.1). [[2026-11-01-ade-claude-only-via-claude-code]]. `raw/notes/2026-11-01-ade-claude-only-via-claude-code.md`.
+
+## [2026-11-01] Нова іконка застосунку «Block cut» (сайт і Mac)
+
+Іконка з макета Logo-Cut: favicon, apple-touch-icon, логотип на сторінках, icon.png застосунку і окремий значок рядка
+меню (`403fd1f`, не запушено). Прев'ю посилань лишилось старе. `raw/notes/2026-11-01-module-build-new-app-icon.md`.
+
+## [2026-11-01] ADE: вкладки API / Subscription у виборі моделі; без рамки; смуга вкладок у крапку
+
+У виборі моделі ADE дві вкладки з тим, що ще можна підключити, і входом просто звідти (форк `55100f7b`); Claude Code
+тепер «підписка». Вкладка ADE без рамки-картки, смуга вкладок застосунку з крапковою сіткою сторінки (`5a20e80`). Не
+запушено; потрібні деплой і застосунок 1.2.1. `raw/notes/2026-11-01-module-build-ade-picker-tabs.md`.
+
+## [2026-11-01] Прибрано «Libraries & Templates» з головної
+
+На прохання Богдана рядок шаблонів Penpot під файлами прибрано (сайт і застосунок — одна правка), `d480ff1`, не
+запушено. Сервер `/api/templates` лишився для вікна Libraries у файлі. `raw/notes/2026-11-01-module-build-no-templates-row.md`.
+
+## [2026-11-01] Застосунок показував стару версію сайту: кеш index.html
+
+Caddy віддавав index.html без Cache-Control, тож застосунок 1.2.0 (з кешем від 1.0.0) показав стару вкладку ADE. На
+сервері тепер `/assets/*` — immutable на рік, решта — `no-cache`; шаблон `e8df578` (не запушено). Кеш застосунку
+очищено, ADE відкривається. `raw/notes/2026-11-01-module-build-stale-site-cache.md`.
+
+## [2026-11-01] Деплой `55c0453`; застосунок 1.2.0 з ADE поставлено Богдану
+
+Сервер на `55c0453` (міграції 9/9, `/ready` 200); на `/download/` — 1.2.0, .dmg 222 МБ. На Mac Богдана 1.0.0 → Кошик,
+1.2.0 у /Applications: міст і ADE (24343) працюють із застосунку. `raw/notes/2026-11-01-module-build-deploy-1-2-0.md`.
+
+## [2026-11-01] Плашка підключення v2; ADE всередині застосунку для Mac
+
+`7217aa4`: у заголовку плашки перемикач AI (Claude/Codex); ключі без ключа — «Not connected», «Connect» веде в акаунт
+(новий розділ «Claude API key») або в налаштування воркспейсу (лише адмінам); поле вводу вимкнене, поки нема
+підключення. `55c0453`: застосунок 1.2.0 сам запускає ADE (бінарник форку, 226 МБ, порт 24343), у браузері
+вкладка ADE пропонує завантажити застосунок; форк `e322e031`. `ee60031`: два старі тести Design. Запушено й
+розгорнуто 2026-11-01. `raw/notes/2026-11-01-module-build-connect-card-v2-ade-in-app.md`.
+
+## [2026-11-01] Пуш і деплой: `c9a5a04` на сервері, застосунок для Mac 1.1.0
+
+`c80e922..c9a5a04` запушено; сервер оновлено (міграції 9/9, `/ready` 200). На `/download/` — 1.1.0 з мостом-помічником
+і кнопкою «Update», sha256 збігаються. У Богдана ще 1.0.0: замінити вручну один раз. `raw/notes/2026-11-01-module-build-connect-deploy.md`.
+
+## [2026-11-01] Плашка підключення Claude і Codex; міст у застосунку для Mac
+
+`8292a21`: новий користувач бачить у чаті, як підключитись (ключ воркспейсу, свій ключ, план Claude або Codex на Mac), з кроками й кнопками «Встановити» та «Увійти»; нічого не обирається саме. `c9a5a04`: застосунок для Mac сам запускає міст з іконкою в рядку меню. Запушено й розгорнуто 2026-11-01. `raw/notes/2026-11-01-module-build-connect-card-helper.md`.
+
+## [2026-10-31] Claude по підписці з живого сайту
+
+`f90a2bc`: міст (:9003) приймає https://module.build, а не лише `localhost:5173`. У Chrome/Arc сайт спершу просить дозвіл на
+доступ до локальної мережі; застосунок для Mac пускає без запиту. Не запушено (2026-10-31). `raw/notes/2026-10-31-module-build-claude-on-live-site.md`.
+
+## [2026-10-31] Вікно Share за дизайном з канвасу
+
+`a138726`: чипи email, роль у полі, рядок посилання → «Link settings» без Save, люди з доступом з меню ролі, Resend,
+Remove з Undo. Наші три рівні посилання й пароль від 4 символів лишились. Не запушено (2026-10-31). `raw/notes/2026-10-31-module-build-share-dialog-design.md`.
+
+## [2026-10-31] Констрейни: одна сторона, ховер на рисочках
+
+`e97e851`: клік ставить одну сторону чи центр (як у Figma), Shift+клік — обидві; ховер — квадрат і підказка «Pin …».
+Не запушено (2026-10-31). `raw/notes/2026-10-31-module-build-constraints-one-side.md`.
+
+## [2026-10-31] Плашка Update у застосунку для Mac
+
+`c1afb68` (версія 1.1.0): застосунок сам знаходить і завантажує нову збірку з `/download/latest-mac.yml`, у смузі
+вкладок — «Update», що замінює застосунок і перезапускає його. Тести 9/9 і 19/19, не запушено (2026-10-31).
+`raw/notes/2026-10-31-module-build-desktop-update.md`.
+
+## [2026-10-31] Виправлено 15 знахідок ревю багів
+
+`78de6cb`…`812aa68` (10 комітів): права через Share доходять до відкритих файлів, email-и не видно стороннім,
+офлайн-правки іншої вкладки не стираються, Recent, ADE-токени, констрейни, обрізка, кеш публічного перегляду,
+модель Codex, scene3d; скрипт Blender сам запускається лише в автора. Тести зелені, не запушено (2026-10-31).
+`raw/notes/2026-10-31-module-build-bug-review-fixes.md`.
+
+## [2026-10-31] Пуш і деплой застосунку для Mac
+
+`b908fe7..c80e922` запушено й розгорнуто (2026-10-31, вечір); `.dmg` лежить на https://module.build/download/module.build-arm64.dmg
+(блок `/download` у Caddyfile сервера). Три записи нижче з «не запушено» — вже запушено.
+`raw/notes/2026-10-31-module-build-desktop-deploy.md`.
+
+## [2026-10-31] Вкладки: перетягування, «+», відновлення
+
+`c80e922`: вкладки перетягуються; «+» і ⌘T — новий файл через нову адресу `/new`; відкриті файли повертаються після
+перезапуску. Не запушено (2026-10-31). `raw/notes/2026-10-31-module-build-desktop-tabs-more.md`.
+
+## [2026-10-31] Вкладки в застосунку для Mac
+
+`540af08`: смуга вкладок як у Figma — «Головна» і вкладка на файл; файл з дашборда відкривається у своїй вкладці,
+шлях з файлу до проекту — на «Головну». Не запушено (2026-10-31). `raw/notes/2026-10-31-module-build-desktop-tabs.md`.
+
+## [2026-10-31] Застосунок для Mac
+
+`3214265`: `desktop/` — Electron-вікно на module.build, файли в нових вікнах, `.dmg` 129 МБ (Apple silicon, без
+нотаризації); у меню дашборда на Mac — «Завантажити застосунок для Mac». Не запушено, на сервері роздачі ще нема
+(2026-10-31). `raw/notes/2026-10-31-module-build-desktop-app.md`.
+
+## [2026-10-31] Пуш і деплой `b908fe7`
+
+«коміт пуш і деплой»: `eaac37a..b908fe7` у GitHub (271dd30, 294fd13, 9ba9d7f, 97f1f2f, b908fe7); на сервері бекап,
+оновлення за README «Deploy», міграція 0008 (`applied 9, pending 0`), `/health` ok, `/ready` 200. Тож рядки
+«не запушено» нижче для цих комітів застаріли з 2026-10-31.
+
+## [2026-10-31] Розшарювання файлу як у Figma
+
+`b908fe7`: кнопка Share у шапці файлу (запрошує в один файл, не у воркспейс), доступ запрошені / воркспейс / усі,
+перегляд чи редагування, пароль, заборона копіювати; без входу — лише перегляд; «Поділилися зі мною» в дашборді.
+Не запушено; міграцію 0008 на продакшені не застосовано (2026-10-31). `raw/notes/2026-10-31-module-build-file-sharing.md`.
+
+## [2026-10-31] Обмеження як у Figma; без запрошень з файлу
+
+`9ba9d7f`: поля з іконками, квадрат заввишки з два поля, риски й плюс. `97f1f2f`: у шапці файлу нема кнопки запросити
+людей. Не запушено. `raw/notes/2026-10-31-module-build-constraints-and-no-file-invite.md`.
+
+## [2026-10-31] Перемикання акаунтів; вхід — 21 день, як у Figma
+
+`271dd30` (не запушено): як у Figma — до 5 акаунтів в одному браузері, Switch account / Add account / вийти з одного
+чи з усіх. Вхід: спершу рік від останнього візиту, того ж дня — 21 день, як у Figma (`294fd13`,
+`raw/notes/2026-10-31-module-build-session-21-days.md`; до того — 7 днів). `raw/notes/2026-10-31-module-build-account-switch.md`.
+
+## [2026-10-31] Навантажувальний тест на сервері
+
+На https://module.build (`eaac37a`) віртуальні люди по 5 на файл: спокійний профіль — 300 без затримки (p95 64 мс),
+межа 400, 600 ламається; важкий — 100 / 200 / 300. Впирається в одне ядро Node. Тестові дані видалено.
+[[2026-10-31-module-build-load-test]], `raw/notes/2026-10-31-module-build-load-test.md`.
+
+## [2026-10-31] Робочі простори замість команд
+
+`eaac37a` (не запушено): як у Figma — свій простір першим, такий самий, як інші, лише не видаляється й не
+покидається; «команда» → «робочий простір» в інтерфейсі й листах; без міграції. По дорозі `931f4e9` — тест, який я
+зламав `1b4cae9`. `raw/notes/2026-10-31-module-build-workspaces.md`.
+
+## [2026-10-31] module.build на сервері: https://module.build
+
+Hetzner CPX22 (Falkenstein, Ubuntu 26.04, ≈ $28/міс з бекапами; CX33 недоступний), вхід ключем з 1Password.
+Код `66f51ee`, Postgres, systemd, Caddy з HTTPS, нічний бекап локально; запрошення власника видано. По дорозі
+`1b4cae9`, `4aba6bd`, `695da98`; «роби пуш» → `66f51ee..4aba6bd`, сервер оновлено за README (бекап, pull, збірка,
+міграції, перезапуск; 5181 тепер лише 127.0.0.1). Богдан зареєструвався власником; секрет у 1Password. Без Resend
+і Storage Box. `raw/notes/2026-10-31-module-build-server-live.md`.
+
+## [2026-10-31] Стиснення живого з'єднання
+
+`66f51ee`, не запушено. Повідомлення від 1 КБ ідуть стиснутими (permessage-deflate, без context takeover).
+Найбільший файл відкривається 1,8 МБ замість 13,4 МБ; тест на сокеті, проксі Vite домовляється. У браузері час
+відкриття не міряно. Огляд — [[2026-10-31-module-build-file-size]].
+
+## [2026-10-31] Підготовка до сервера: CI, перший власник, systemd і Caddy
+
+`34cd523` + `fb3ce24`, не запушено. Тести, що запускають процеси, отримали час під свою роботу на 2-ядерному CI; повний
+прогін з базою — ліміт 10 хв. `scripts/first-owner.ts`, unit systemd, Caddyfile, пароль бази на сервері, README
+«Deploy». Наскрізно перевірено в Linux-контейнері; тест вкладень у CI не відтворився. Огляд —
+[[2026-10-31-module-build-before-deploy]].
+
+## [2026-10-31] Де працює код проектів: поки Mac, не сервер
+
+Лише дослідження, коду не змінено. Порівняно пісочниці (Vercel Sandbox ≈ $0.11/год, Fly.io, Cloudflare, E2B/Daytona) і
+сервер Hetzner; заміряно п'ять Next.js-проектів агенції: CPX32 (4 ядра, 8 ГБ, €43.19/міс з бекапами) тягне 3 проекти
+з агентом одночасно, на диск 160 ГБ вміщує ~50 (~100 з чисткою кешу `.next`). Mac (M2 Max, 96 ГБ) у 12 разів більший і
+безкоштовний, тож на «окей» Богдана сервер поки не беремо. Огляд — [[2026-10-31-cloud-sandbox-alternatives]], рішення —
+[[2026-10-31-module-build-code-github-vercel]].
+
+## [2026-10-31] Код проекту на GitHub і Vercel без папки (гібрид, пункти 1–2)
+
+`5767dea` + форк `0ac4cbaa`, 2026-10-31, не запушено. У меню проекту «Почати код…»: ADE створює папку
+`~/module.build-code/<назва>`, Vercel-проект і приватний репозиторій GitHub входами цього Mac, прив'язує й відкриває.
+Автодеплою нема (Vercel не під'єднаний до GitHub, `vercel.json` вимикає деплой на push). Проект пам'ятає репозиторій
+(`projects.code`, міграція 0007); «Відкрити код в ADE» клонує, де копії нема (наживо 1,6 с на наявному репозиторії).
+Справжнє створення наживо не запускалось. Рішення — [[2026-10-31-module-build-code-github-vercel]].
+
+## [2026-10-31] Дизайн ADE за макетом (тема «module.build»)
+
+Форк `ea7589d5`, 2026-10-31, не запушено. Тема «module.build» у Settings → Appearance і один файл стилів лише для
+неї: темне тло, плаваючі картки (радіус 16, проміжки 8 px), шапка 56 px без логотипа, вкладки-«пігулки», втоплене
+поле повідомлення. Компоненти ThinkRail не змінені, тож оновлення з upstream не конфліктують. У ADE Богдана тему
+ввімкнено. Макет — артборд «ThinkRail — session · 1920» на полотні «module.build». Відхилення: ліва панель
+інструментів лишилась (через неї відкривається Projects); шрифт коду JetBrains Mono, не Geist Mono (новий пакет
+ламав би оновлення). Джерело: raw/notes/2026-10-31-module-build-ade-design.md.
+
+## [2026-10-31] Sitemap → специфікації ADE; «дизайн змінився» → задача (етап 5)
+
+`33decda` + форк `ff4cd4b8`, 2026-10-31, не запушено. Інструмент ADE `module_build_specs` пише в `specs/design/`
+спеку на кожен Sitemap і на кожну його сторінку: секції по порядку, сторінки під нею, переходи прототипу з борду
+з такою ж назвою. Свої старі спеки замінює або видаляє, ручні файли не чіпає. На початку кожного ходу чату ADE
+звіряє відбитки бордів; змінений, новий чи видалений борд дає в плані чату задачу «Design changed: Home — update the
+code». Перенесення борду змінами не рахується. Перевірено на справжній сесії ADE і на dev-сервері (102 файли:
+перший огляд 0,36 с, далі 7 мс). Межі: перевірка лише на початку ходу, не у фоні; перехід прив'язаний до борду
+за назвою сторінки; текст задачі англійською.
+
+## [2026-10-31] ADE бачить дизайн і пам'ять (етапи 3–4 єдиної системи)
+
+Етап 3 (`b8001a4`): у module.build вхід MCP `/api/mcp` для ADE — пам'ять (читати, записати, застаріло) і дизайн
+(файли, шари, код, токени, sitemap, картинки, зміни). Ключ на людину й проект, сервер тримає лише хеш. Етап 4
+(`ef7f560` + форк `684b842b`): у меню проекту «Прив'язати до ADE…» — вибір проекту ADE, ключ іде прямо в ADE
+(файл лише для власника), ніхто його не бачить. Нові чати прив'язаного проекту отримують ці інструменти й пам'ять
+у промпті, записують без підтвердження. Перевірено справжньою сесією ADE з фейковою моделлю і в браузері
+(2026-10-31). Не запушено. Межі: лише на цьому комп'ютері, лише нові чати, відв'язати з module.build ще не можна.
+Далі — етап 5: Sitemap → специфікації ADE.
+
+## [2026-10-31] Пам'ять проекту (етап 2 єдиної системи)
+
+Богдан вирішив: пам'ять спільна для команди проекту, агент записує сам і показує рядком «запам'ятав: …», проект ADE
+прив'язується до проекту module.build з однією пам'яттю; робимо також «ADE бачить дизайн» і «Sitemap → специфікації».
+Етап 2 зроблено (`7c04d65`, 2026-10-31, не запушено): вкладка «Пам'ять» у проекті, агенти Design/Make/3D читають
+нотатки з кожним повідомленням і пишуть їх інструментом `memory`, у чаті рядок «Запам'ятав: …» зі «Скасувати».
+Далі — вхід MCP для ADE. Джерело — `raw/notes/2026-10-31-module-build-project-memory-and-ade-link.md`.
+
+## [2026-10-31] Таб ADE без білого спалаху
+
+Клік на ADE давав 5–8 білих кадрів: ThinkRail без фону до своїх стилів і вантажився щоразу. Тепер рамка лишається
+після першого відкриття й показується після завантаження: 0 білих кадрів (`89e362f`, 2026-10-31). Не запушено.
+Джерело — `raw/notes/2026-10-31-module-build-ade-white-flash.md`.
+
+## [2026-10-31] ADE: форк ThinkRail, Claude Code по підписці у виборі моделі
+
+Богдан обрав свій форк ThinkRail (варіант Б). Форк `~/projects/thinkrail`, гілка `module-build`, локально. Хост
+відповідає лише своїм сторінкам (`b703c1aa`); таб ADE показує форк (`ceb6006`). Claude Code — модель pi
+(`080852b8`): думає Claude на підписці, інструменти ThinkRail виконує сам ThinkRail через MCP. Наживо з Haiku 5.5
+працює (2026-10-31): файл, `bash`, продовження сесії. Далі — дизайн, скрипт оновлень. Джерело — `raw/notes/2026-10-31-module-build-ade-thinkrail-fork-claude-code.md`.
+
+## [2026-10-31] Таби Design / ADE на дашборді; ThinkRail досліджено
+
+Зліва від бокової панелі дашборду — вертикальні таби: Design (усе, що є) і ADE, поки вимкнений (`ad07ebb`).
+ADE — повне ThinkRail (JetBrains, Apache-2.0) усередині інструменту. Дослідження: агент там лише pi; Claude по
+підписці в його чаті суперечить умовам Anthropic; тема — лише кольори; форк ускладнює оновлення. Рішення — у
+[[waiting]]. Не запушено. Джерело — `raw/notes/2026-10-31-module-build-ade-tab-thinkrail.md`.
+
+## [2026-10-31] Blender не скидається на Live; кеш кадрів; перегляд анімації; розмір від ai
+
+Режим Live/Blender пам'ятає браузер; міст тримає готові кадри й віддає той самий одразу; після перезапуску мосту рендер
+повторюється сам; `render_png` у Blender бачить кадр Blender. «Відтворити» для анімованого скрипта (EEVEE, WebM по колу).
+Розмір обирає агент, розмір Богдана — його, у Blender новий розмір спершу питає. Причина скидань — мої правки під
+час його роботи (`ba447f1`). Не запушено. Джерело — `raw/notes/2026-10-31-module-build-blender-reload-cache-animation-size.md`.
+
+## [2026-10-31] Агент у Blender: чернетки, звіт сцени, правки шматками, бібліотека; коментарі на предметах
+
+Поки агент працює — швидкі чернетки, після ходу — рендер у якості сторінки. Агент отримує звіт Blender (розміри,
+де в кадрі, що висить чи провалюється) і на прохання вигляди спереду/збоку/згори; міняє скрипт шматками; має `mb` і
+бібліотеку CC0 HDRI й текстур (`b7e9456`). Коментар на кадрі Blender зберігає назву предмета під собою, агент її
+бачить (`e2c7be6`). Виправлено відкриття треду з іншого треду (`651e454`). Не запушено. Джерело — `raw/notes/2026-10-31-module-build-blender-ai-drafts-report-comments.md`.
+
+## [2026-10-31] Назва чату в один рядок; кадр Blender не рендериться вдруге
+
+Кнопка чату з довгою назвою переносилась у два рядки — тепер один рядок з «…». Перемикання Live → Blender більше не
+рендерить скрипт заново: кожен режим тримає свій кадр (`76bffd2`). Не запушено. Джерело —
+`raw/notes/2026-10-31-module-build-chat-title-and-mode-frame.md`.
+
+## [2026-10-31] Відповідь агента більше не зависає; експорт сцени; один розмір
+
+Завислий «Thinking»: хід закінчився за 3 с до перезавантаження сторінки, і збереження кінця не дійшло до сервера.
+Тепер міст тримає кінець ходу 3 хв, вкладка забуває хід лише після підтвердженого збереження, відповідь без власника
+закривається сама, Стоп є завжди, коли агент «працює» (`562e512`). Міст на перезапуск дає ходам закінчитись
+(`9637852`). Сцена: Export/Copy (екран, W × H, 1K/2K/4K), один розмір замість двох, у Blender лише Render/Size/Export
+(`d67a1a1`). Не запушено. Джерело — `raw/notes/2026-10-31-module-build-stuck-reply-and-blender-export.md`.
+
+## [2026-10-31] Blender — повноцінний інструмент: скрипт агента → кадр
+
+Режим Blender тепер — Python-скрипт сторінки, який пише агент (`blender_script`); Blender виконує його в пісочниці
+macOS і повертає кадр або помилку з рядком. Рендер сцени Live — кнопка «Render in Blender» у Live, не окремий режим.
+Справжній хід: банка за 1 хв 52 с (скрипт 123 рядки, 2 рендери по 16 с). `fcebd24`, не запушено. Джерело —
+`raw/notes/2026-10-31-module-build-blender-script-tool.md`.
+
+## [2026-10-31] Codex зупинявся на «60 steps»
+
+Міст рахував кроком кожен виклик інструмента, а Codex викликає їх кодом у циклах (60 викликів за 3 запити). Тепер
+крок — запит моделі, як у Claude (`283b958`). Джерело — `raw/notes/2026-10-31-module-build-codex-step-limit.md`.
+
+## [2026-10-31] Codex — ще один агент у чаті; Blender не падає
+
+У виборі моделей дві групи з логотипами: Claude і Codex (GPT-6.1 Sol, GPT-6 Astra, GPT-6.1 Terra, GPT-6 Luna — «на
+цьому комп'ютері»). Codex іде через міст на ChatGPT-підписці Богдана, лише з інструментами панелі; будує 3D-сцену
+(перевірено справжнім ходом). Blender падав і через міст — тепер без кешу Metal-ядер, 0 падінь з 60 (`e2cec49`). Не
+запушено. Джерело — `raw/notes/2026-10-31-module-build-codex-in-picker.md`.
+
+## [2026-10-31] Параметри рендеру Blender; кадр більше не розмитий
+
+Секція Render у режимі Blender: Draft | Normal | High (16/64/256 семплів), Screen | Size; агент ставить її теж.
+Розмитість була від браузера: кадр обрізався до 2048 px і розтягувався ~1,7× на Retina; тепер у пікселях екрана, ціна —
+Normal 20–26 с замість ~6–7 с. Міст повторює рендер, якщо Blender 5.0.1 упав на Metal-ядрах (`acc85d7`). Не запушено.
+Codex для 3D — ще не почато. Джерело — `raw/notes/2026-10-31-module-build-blender-render-settings-sharp.md`.
+
+## [2026-10-31] Агент знову бачить scene3d; кадр Blender на весь екран
+
+Міст до Claude Code мовчки відкидав інструменти з цифрою в назві (`scene3d`, `layers3d`) з 2026-10-11: агент
+через підписку не міг будувати 3D-сцену. Виправлено з тестом (`37d5716`). Кадр Blender тепер рендериться на все
+вікно й стає на місце живої сцени, а не лежить поверх (`4c81616`). Не запушено. Джерело — `raw/notes/2026-10-31-module-build-blender-fullscreen-and-scene3d-tool.md`.
+
+## [2026-10-31] Перемикач Live | Blender на 3D-сторінці
+
+Над чатом 3D-сторінки — Live | Blender: Blender на Mac рендерить ту саму сцену через міст (незмінний скрипт,
+Cycles), одразу і після кожного ходу агента, що змінив сцену; кадр лягає точно на живий вигляд (`f34f95d`, не
+запушено). Рішення — [[2026-10-31-module-build-blender-mode]]; джерело — `raw/notes/2026-10-31-module-build-blender-mode.md`.
+
+## [2026-10-31] Булева фігура йде за курсором; іконка на кожну операцію
+
+Під час перетягування зсув діставався лише булевій фігурі, а рушій малює її з дітей, тож вона лишалась на старому
+місці. Тепер зсув отримує все піддерево, як у Penpot; нові іконки булевих шарів (`bd27f54`, не запушено). Джерело:
+`raw/notes/2026-10-31-module-build-boolean-drag-and-icons.md`.
+
+## [2026-10-31] Пробіл після переходу між сторінками; без білого кадру на Board
+
+Рядок сторінки (`role="button"`) після кліку тримав фокус і забирав пробіл у полотна; Excalidraw малював перший
+кадр білим. Обидва виправлено, перевірки в e2e `board` (`2bad217`, не запушено). Джерело:
+`raw/notes/2026-10-31-module-build-space-after-pages-and-board-flash.md`.
+
+## [2026-10-31] Булеві операції і Flatten — у меню «⋯»
+
+«Ці штуки взагалі не працюють»: операції працювали на двох шарах, але на одному шарі кнопки були вимкнені, а самі
+кнопки стиснуті до 16 px. Ряд прибрано, операції — пунктами меню «⋯», лише доречні (`96bb6ac`, не запушено).
+Джерело: `raw/notes/2026-10-31-module-build-booleans-in-menu.md`.
+
+## [2026-10-31] «Show in exports» пояснено; галочки сірі замість жовтих
+
+Богдан спитав, що таке Show in exports (фрейм у експорті без власної заливки), і попросив зробити галочки
+Show in exports і Clip content менш помітними: увімкнена галочка тепер сіра зі світлою позначкою (`87b6072`, не
+запушено). Джерело: `raw/notes/2026-10-31-module-build-quiet-checkboxes.md`.
+
+## [2026-10-31] Секція Position, Constraints у ній, Layout одразу після; Show in view mode у «⋯»; Selected colors згортаються
+
+Богдан: блок X / Y / поворот назвати Position, біля повороту — поворот на 90° і два віддзеркалення, Constraints —
+усередину Position, Clip content — у Layout, Layout — одразу після Position. Зроблено як у Figma; Clip content — галочка в Layout.
+Show in view mode («що це за функція?» → пояснено) перенесено в меню «⋯» поруч із Lock. Selected colors: понад три
+кольори — згорнуто з трьома квадратиками й «+N» у заголовку. Знайдено й виправлено: після кліку по галочці ⌘Z не
+скасовував. Коміт `3c79ef5`, не запушено; 24 e2e зелені. Джерело:
+`raw/notes/2026-10-31-module-build-position-section.md`.
+
+## [2026-10-31] Права панель вужча, шари сірим, один край у Design, W/H у Layout, «⋯» замість замочка
+
+Богдан (серія повідомлень зі скриншотами Figma): права панель −5 % (266 px); вибраний шар сірою суцільною смугою з
+усім вмістом; Blending — режим із краплею, потім непрозорість; пресети — стрілочка біля назви фрейма, Fit content —
+у рядку назви; замочок → меню «⋯»; W і H — у Layout; Alignment на всю ширину; Variable modes прибрано «поки»;
+меню File / Edit більше не ховається під панеллю інструментів. Відступи: заголовки й поля на 16 px від обох країв,
+12 px під кожною секцією (було 4–16 — кожен рядок мав свій відступ). Коміт `9cf0347`, не запушено; 18 e2e зелені.
+Джерело: `raw/notes/2026-10-31-module-build-design-panel-edges-layout-size.md`.
+
+## [2026-10-31] Тултіп не обрізається краєм панелі; нижню палітру видалено
+
+Богдан: тултіп обрізається краєм правої панелі → підказка тримається всередині найближчого обрізаючого предка,
+зсув через translate (`8efe38f`). «Нижня палітра не потрібна взагалі, видалити» → `Palettes.tsx`, пункти View,
+⌥P/⌥T, кнопка в пікері, стилі й рядки прибрано (`ee84331`). Обидва не запушено; tsc, eslint, arch:check,
+vitest 159, e2e color-picker / color-more / main-menu зелені. «Цю функцію перенеси ось сюди» прийшло без
+скриншота — питання у [[waiting]]. Джерело: `raw/notes/2026-10-31-module-build-tooltip-clip-and-palette-removed.md`.
+
+## [2026-10-31] Create component приглушена; навіщо нижня палітра
+
+Богдан: «ця кнопка занадто активна, приглуши її» — кнопка під назвою фрейма стала темною (`btn-dark`), `9136f5b`
+(не запушено). «Навіщо вона?» про нижню палітру — це Penpot-івська палітра швидкого застосування кольорів і
+типографік до виділення; перенесена заради паритету, у Figma аналога нема; за замовчуванням схована. Чи лишати —
+питання у [[waiting]]. Джерело: `raw/notes/2026-10-31-module-build-create-component-muted-and-palette-why.md`.
+
+## [2026-10-31] Без анімації появи рядків у Design-вкладці; питання про нижню палітру
+
+Богдан: «забери анімацію появи параметрів» — прибрано `.design .rows > * { animation: dcUp }`, єдину анімацію
+появи в панелі (коміт у `~/module.build-next`, не запушено). І «що це за нижня панель?» — палітра Penpot
+(`Palettes.tsx`): ⌥P кольори / ⌥T типографіки, джерело через меню, мініатюри — останні заливки-картинки.
+Джерело: `raw/notes/2026-10-31-module-build-panel-animation-and-palette-bar.md`.
+
+## [2026-10-30] Design-вкладка: Alignment, Radius, Blending, Effects, закритий Export, Create component
+
+Богдан із десятьма скриншотами Figma: Alignment одразу після Context, Radius і Blending окремими секціями, список
+режимів із розділювачами, ефекти в одній секції з меню «+», Export закритий за замовчуванням, у фрейма кнопка
+Create component. Зроблено `5c51ce0` (не запушено); вісім e2e зелені, vitest 159, tsc, eslint, arch:check.
+Пропущено дрібні іконки (шахівниця, крапля, іконки меню Effects, пресети Export) і Plus lighter — у [[waiting]].
+Джерело: `raw/notes/2026-10-30-module-build-design-tab-sections-figma.md`.
+
+## [2026-10-30] Редагування зображення тільки у пікері: секцію Image з правої панелі прибрано
+
+Богдан зі скриншотом: «редагування зображення не має ось тут в правій панелі відображатись, воно появляється коли
+клікаєш на зображення на правій панелі». Зроблено `63196ae` (не запушено): секції нема, усе у вкладці Image
+пікера — прев’ю, Crop + Image ratio, Rotate and flip, Adjust/Reset, Keep aspect ratio, Select image (поверх
+картинки зберігає корекції). Пікер прокручується у вікні, як старий. `ImageSection.tsx` → `CropDialog.tsx`,
+виняток циклу в архітектурі зник. Перевірено: image-edit 15/15, color-more, fill, vitest 159, tsc, eslint,
+arch:check. Джерело: `raw/notes/2026-10-30-module-build-image-editing-in-picker.md`.
+
+## [2026-10-30] Редагування зображень: вигляд старого пікера в секції Image і в пікері
+
+Богдан: «ти не повністю переніс редагування зображення. потрібно зробити як в penpot». Функції всі були (e2e зелені,
+нове навіть ширше: обрізка, Replace, Image ratio), різниця у вигляді: старий пікер мав прев’ю на всю ширину,
+«Rotate and flip» чотирма кнопками на всю ширину, «Adjust» з назвою й числом над повзунком-піґулкою з білою ручкою;
+новий — мініатюру 64 px і стиснуті рядки. Зроблено `b48b2ec` (не запушено): обидва місця в розкладці старого пікера,
+Reset біля підпису «Adjust», у пікері наприкінці Keep aspect ratio і Select image на всю ширину. Перевірено:
+image-edit 15/15, color-more, fill, юніт-тести app, tsc, eslint, скриншоти на 2×. Прочитано як перенесення вигляду —
+якщо малося на увазі інше, питання у [[waiting]]. Джерело: `raw/notes/2026-10-30-module-build-image-editing-look.md`.
+
+## [2026-10-30] Офлайн-правки проти відновлення версії: варіант 3 зроблено
+
+Богдан обрав третій варіант («самий адекватний … роби»): відновлена версія головна, офлайн-правки, зроблені до
+того, як клієнт дізнався про відновлення, у файл не зливаються, а лягають його власною версією «Offline edits» у
+History; повідомлення без діалогу; застосунок відкриває файл наново з сервера, чернетку відкидає. Зроблено `3c3086f`
+(не запушено): виявлення по вектору стану клієнта (елемент `restore-meta.revision`), синхронний запис версії,
+причина закриття `mb:offline-kept`, спека MB-RESTORE-004; старі спеки більше не називають політику відкритою. Пастка:
+перше перевідкриття перемонтовувало робочу область і повідомлення зникало за 80 мс — файл, відкритий наново, тепер
+одразу `ready`. Перевірено: RESTORE-AC7, браузерний сценарій (крок RESTORE-UNDO-BROWSER1 раніше стверджував
+протилежне — переписано), живий стек, Postgres 66+5, 637 юніт-тестів. Рішення — [[2026-10-30-module-build-offline-edits-vs-restore]]; джерело —
+`raw/notes/2026-10-30-module-build-offline-restore-conflict.md`.
+
+## [2026-10-30] Шари: синє виділення, відтінок вкладених, показ обраного щоразу
+
+Чотири запити Богдана. Зроблено (`df0bed2`, не запушено): обраний рядок у Figma-синьому (`--pick`), вкладені в
+обраний — світліший відтінок, липкий кореневий борд непрозорий; шар, обраний на полотні, показується на кожне
+виділення й щойно з'явиться в дереві (раніше — лише при зміні останнього id). Не зроблено: плавний зум уже є
+(заміряно 6–14 кроків за ~0,2 с на клавішах, кнопках, колесі); «пробіл у чаті вмикає інше» не відтворилось у
+Chromium і WebKit. Джерело — `raw/notes/2026-10-30-module-build-layers-select-zoom-focus.md`.
+
+## [2026-10-30] Курсор обертання перемальовано тонше
+
+«покращь іконку вона жахлива або заміни» → `775c1e8` (не запушено): дуга 1,3 px, маленькі заповнені наконечники,
+тонша біла обводка; варіанти порівняно на рендері 1×/2×/4×. e2e `resize-cursor.mjs` зелений. Джерело —
+`raw/notes/2026-10-30-module-build-rotate-cursor-thin.md`.
+
+## [2026-10-30] Курсор обертання — вигнута двостороння стрілка, як у Figma
+
+«зміни іконку курсора» (прочитано як «інший малюнок, як у Figma») → `d94e824` (не запушено): чверть дуги зі
+стрілками на обох кінцях, що огинає кут виділення, повернута на 90°/180°/270° для інших кутів; 18 px як і раніше.
+e2e `resize-cursor.mjs` зелений. Джерело — `raw/notes/2026-10-30-module-build-rotate-cursor-glyph.md`.
+
+## [2026-10-30] Курсор обертання меншим, як у Figma
+
+«запусти локально» → dev-Postgres не стартував сам після перезапуску Docker; піднято базу, сервер, Vite, міст.
+«іконку ротації елементів та фрейму зробити меншою так як у фігмі» → `9bd5c40` (не запушено): CSS-курсор
+обертання 18 px із дугою ~12 px і лінією 1,5 px замість 22 px; e2e `resize-cursor.mjs` зелений. Джерело —
+`raw/notes/2026-10-30-module-build-rotate-cursor.md`.
+
+## [2026-10-29] Dev-сервер упав під 5 ГБ логу: збереження видаленого файлу повторювалось без кінця
+
+Фоновий `dev:server` зупинено о 22:24 (лог 4,7 млн рядків, 5,3 ГБ): документи чотирьох видалених e2e-файлів
+намагались зберегтись кожні 1,5 с близько шести годин — сира помилка Postgres `23503` не впізнавалась як «файлу
+немає» (моя правка `daa457b`). `157ec61` (не запушено): адаптер називає її «Document file no longer exists»,
+`onStoreDocument` пропускає таке збереження, документ вивантажується; SAVE-PG1 перевіряє назву, новий SAVE-AC10 —
+відсутність повтору. Сервер піднято о 22:25. Джерело — `raw/notes/2026-10-29-module-build-deleted-file-store-loop.md`.
+
+## [2026-10-29] Пробіл натискав кнопку, на якій лишився фокус
+
+«пробіл всеодно не працює і тригерить відкривання різних панелей»: клікнута вкладка лишалась у фокусі після кліку по
+полотну, пробіл натискав її. `7954237` (не запушено): натискання поза сфокусованою кнопкою знімає з неї фокус; e2e
+`tools.mjs` — вкладка, полотно, пробіл → панель лишається, пан іде. Джерело — `raw/notes/2026-10-29-module-build-space-focus.md`.
+
+## [2026-10-29] Кнопка меню клацнута ще раз закриває його; пробіл показує Hand одразу
+
+Богдан: «клік відкрив панель, клік наступний закрив, ще один клік відкрив. не бачу імплементації» — вкладки вже
+перемикались, а ~70 меню й поповерів на спільному `useDismiss` закривались на натискання і відкривались кліком тієї ж
+кнопки. `1512739` (не запушено): натискання на кнопку поза меню закриває його після її кліку; свотч кольору перемикає
+без обходу. Пробіл «як у Figma»: курсор-рука і Hand у рейці одразу (`onGrab`), інструмент назад після відпускання.
+Повернуто віддачу фокусу клікнутої кнопки при першій клавіші — без неї пробіл натискав кнопку рейки замість пану.
+Джерело — `raw/notes/2026-10-29-module-build-menu-toggle-space-hand.md`.
+
+## [2026-10-29] Кільце фокусу лише з клавіатури; повторний клік по вкладці закриває панель
+
+Богдан зі скріншотом рейки: «забери фокус стан зі всіх кнопок якщо не включаєш фокус стан» і «клікає ще раз на ту саму
+іконку і панель повторно перевідкривається». `0212028` (не запушено): клас `kbd` на `<html>` від Tab/стрілок гейтує
+кільце, кільце браузера вимкнено для кнопок; обрана вкладка клацнута ще раз закриває панель; theme-a11y перевіряє
+обидва; 15 e2e-скриптів клікають вкладку лише коли вона не обрана. Прогони theme-a11y, inspect, versions, history-more,
+prototype зелені. Джерело — `raw/notes/2026-10-29-module-build-focus-ring-tab-toggle.md`.
+
+## [2026-10-29] Дроби під час малювання фрейму — бейдж округлює наживо
+
+«ти це фіксанув?» → так, `77088ef`; «всеодно бачу дробні значення коли малюю розмір» → округлення було лише при
+відпусканні, бейдж розміру під час тягнення показував дробові координати курсора. `a581077` (не запушено): `drawing()`
+округлює початок і кут наживо, притягнутий кут лишає значення сусіда; `transform.mjs` малює дошку на зумі 0.987 і читає
+бейдж до відпускання («120 × 82» = дошка 120×82). Джерело — `raw/notes/2026-10-29-module-build-pixel-snap-2.md`.
+
+## [2026-10-29] Пошта сервера через Resend
+
+«що далі?» → пошта для сервера; Богдан «так буде Resend». `ea58a66` (не запушено): `.env.example` з параметрами
+Resend (smtp.resend.com:465, user `resend`, пароль — API-ключ; звірено з їхньою документацією), README «Mail»,
+`scripts/mail-check.ts` для одного пробного листа, запис у decisions. Код SMTP-клієнта не міняли. Домен відправника
+ще не названо — [[waiting]]. Джерело — `raw/notes/2026-10-29-module-build-mail-resend.md`.
+
+## [2026-10-29] Нічна запечатана копія поза сервером (MB-BACKUP-001)
+
+Наступне рішення зі списку — друга копія даних; Богдан «добре давай роби». `acbae0e` (не запушено): `scripts/backup.sh`
+(dump, `data/`, `.env`, інвентар; 30 локально; age-запечатана копія на Storage Box через sftp, 30 там),
+`scripts/restore.sh` (drill у тимчасову базу з перевіркою байтів кожного asset), systemd 03:30, README «Backups»,
+спека переписана під реальну розкладку, BACKUP-AC7, CI ставить `age`. Реальний прогін на dev-базі: 420 МБ за 14 с,
+drill 26 с. Не перевірено вивантаження на справжній Storage Box (сервера нема).
+Джерело — `raw/notes/2026-10-29-module-build-backup-offhost.md`.
+
+## [2026-10-29] Dev-база лишається на `drizzle-kit push` — «все гуд»
+
+Пункт 22.10 про схему dev-бази (push 0001–0005 без окремого погодження) пояснено Богдану тричі, останнє — на прикладі
+1000 користувачів: dev на Mac — пісочниця з тестовими даними, бойовий сервер — тільки міграціями (MB-MIGRATION-001).
+«окей. тоді все гуд» → пункт закрито в [[waiting]]. Джерело — `raw/notes/2026-10-29-module-build-dev-db-push-ok.md`.
+
+## [2026-10-29] Глядачі не витрачають ключ Claude команди
+
+На перелік відкритих рішень Богдан відповів на одне: «звісно що тільки едіторам». Запит у файлі від viewer — 403,
+`/status` для нього `configured: false`; спека без обмеження про глядачів, CLAUDE-AC1 перевіряє. `8f7fb0f`, не запушено.
+Джерело — `raw/notes/2026-10-29-module-build-viewers-no-claude.md`.
+
+## [2026-10-29] Цілі пікселі при зміні розміру за ручки; Scale лишає дроби
+
+Богдан: «При створені фрейму та зміни розміру забирати дрбні числа. при скейлі залишити.» Малювання вже округлювало;
+«Snap to pixel» округлював лише бокс самої фігури, а діти дошки (constraints), діти групи й кілька виділених фігур
+лишались із дробами. Тепер `Editor.resize`/`scale` з `pixels` округлюють змінені шари й усе в них у тому ж кроці undo
+(path і повернуті — ні); поля Design і K (`scaleWithContent`) не чіпаються; дошка навколо виділення — на цілих
+пікселях назовні. `77088ef`, не запушено. Джерело — `raw/notes/2026-10-29-module-build-pixel-snap.md`.
+
+## [2026-10-29] Другий аудит Ponytail — 20 знахідок, усі виправлено
+
+`/ponytail:ponytail-audit` на `25d24eb`: чотири read-only агенти, кожну ключову знахідку перевірено скриптом. 11 Must
+(втрата правки при збої бази, одночасні правки змінних, чужий домен через запрошення → серверний ключ, Inspect
+викидає правки агента, 18,6 с на обхід 10k шарів, 11 збережень на одну правку, застряглий повний файл, варіанти,
+втрати експорту, поле Mixed/кома, Undo на Board) і 9 Should. На «фіксани всі роблеми» — виправлено все, крім трьох
+дрібних: `daa457b`, `6b54882`, `967cdf1`, `1a2707c`. Спеки оновлено, нова `MB-MODEL-RECORDS-001`. Dev-базі додано
+`teams.personal_of` через `drizzle-kit push`. Сторінка — [[module-build-audit-2026-10-29]]; джерело —
+`raw/notes/2026-10-29-module-build-audit-2.md`.
+
+## [2026-10-29] Спека ключів Claude; окремий SDD не потрібен
+
+Богдан спитав, чи розгортати SDD. Відповідь: спеки вже є — `architecture/features/` з критеріями, прив'язаними до
+тестів, і `arch:check`; бракує спек редактора. Ключі Claude були без спеки — на «дописуй» додано
+`MB-CLAUDE-KEYS-001` (`25d24eb`, не запушено). Пропозиції «великі речі — спершу спека» і «дрібні баги — тест» без
+відповіді. Джерело — `raw/notes/2026-10-29-module-build-specs.md`.
+
+## [2026-10-29] Лінії, зсув і блимання полотна; кільця фокусу
+
+Три баги зі скриншотів Богдана, усі відтворено в чистому браузері. Лінії — шви 512-px плиток рендерера, коли кут
+вигляду рівно на пів пікселя пристрою (при 100 % на Retina; так ставало «вмістити все» й зум колесом). Зсув —
+рушій при зміні розміру полотна ставив кут вигляду в 0, 0, перед тим кадр чорний (бічний браузер, вікно; ліва й права
+панелі полотно не міняють). Кільця — кнопка після кліку мишею тримала фокус, Chrome підсвічував її на першій клавіші.
+`76581a5`, `b552f08`; нові перевірки падають без правок. Не запушено. Джерело — `raw/notes/2026-10-29-module-build-canvas-artifacts.md`.
+
+## [2026-10-29] Ключі Claude: свій і командний (аудит #3)
+
+Богдан 28.10: «тільки адмін може запросити людину в команду», свій ключ по API і своя підписка, ключ на рівні
+команди, «два паралельні треки», «ці ключі ніхто не має бачити». Ролі й запрошення вже були такі; додано ключі на
+сервері (AES-256-GCM, відповідь — лише `…AbCd`), запити агента — лише через сервер, серверний ключ закрито за
+замовчуванням. `39575f4`, міграція 0004; тест HTTP/Postgres і e2e падають без правки. CI після push 28.10: мої два тести
+виправлено в `2090be0`, решта не моя. Не запушено. Джерело — `raw/notes/2026-10-28-module-build-roles-claude-keys.md`.
+
+## [2026-10-28] Дані старого модуля не переносимо
+
+У базі старого модуля на цьому Mac (лише читання): акаунт Богдана «Test 1» — 19 файлів, ще два тестові акаунти Claude.
+Богдан: «ні не потрібно переносити ці файли» → 28g-запис, 28h і заморозка відпали, рішення 1–10 пакета 28 зняті. Код
+не мінявся. Джерело — `raw/notes/2026-10-28-module-build-no-data-move.md`.
+
+## [2026-10-26] Аудит — 16 незвірених знахідок
+
+На «ти робив аудит?» з'ясувалось: 16 знахідок аудиту 17.10 ніхто не звіряв. Після «роби» 13 виправлено з тестами, що без
+правки падають (`8ad7456`…`edf22f3`; 9, 11–13, 15, 16, 18, 20, 30, 31, 33, 34, 40); 39 уже закрита, 38 — архітектурного
+треку, 19 чекає рішення. 980 юніт-тестів, 103 коміти попереду `origin/main`, нічого не запушено. Джерело —
+`raw/projects/penpot-ai/2026-10-26-audit-remaining-16.md`.
+
+## [2026-10-26] Повний e2e-прогін; меню вище за вікно
+
+146 сценаріїв за 46 хв: 142 зелені, `crop`/`features`/`open-file` — інструменти без аргументів, `library.mjs` — справжній
+збій. `4200bfe`: меню, вище за вікно, прокручується, підменю відкривається поверх (як у Penpot); перевірка в
+`context-menu.mjs` падала без правки. Богдан питав про Blender — `raw/notes/2026-10-26-blender-3d-modes.md`. Джерело — `raw/projects/penpot-ai/2026-10-26-full-regression-menu.md`.
+
+## [2026-10-26] Аудит 17 — проксі бічного браузера
+
+«дороби до всіх 100%», потім «ті пункти які чекають мого рішення залиш»: перейменування Code → Inspect повернуто, пункти
+з рішеннями не чіпано. `3550b1c`: з'єднання бічного браузера через проксі мосту — перенаправлення до адрес на цьому
+комп'ютері більше не проходять (тест падав без правки). Джерело — `raw/projects/penpot-ai/2026-10-26-audit17-proxy.md`.
+
+## [2026-10-25] Пакет 28g — пробний прогін переносу
+
+`1381f3c`: «роби далі» без відповідей на рішення — зроблено лише пробний прогін `cli.ts --dry-run`: команди читання
+Penpot, імпорт у пам'яті, підрахунок видів, картинок, бібліотек, людей, коментарів, версій; ai-store не питає. На
+живому старому модулі від тестового акаунта — 73 файли без збою. Джерело — `raw/projects/penpot-ai/2026-10-25-package28g-dry-run.md`.
+
+## [2026-10-25] Пакет 28c — дані сторінок у носіях старого модуля
+
+`9758b54`: «роби далі» прочитано як згоду з пропозицією 11; дані дошки, Sitemap, Nodes і 3D експорт пише й на носії
+(приховані прямокутники 1×1, `shared/<ns>`, записи зі штампом `v`/`ts`), решту — нашим JSON; імпорт зливає обидві
+частини. Лишилось 20. Джерело — `raw/projects/penpot-ai/2026-10-25-package28c-carriers-export.md`.
+
+## [2026-10-24] Пакет 28f — картинки дошки й Nodes у `.penpot`
+
+`9a09bad`: картинки дошки (assets) і Nodes (PNG у теці файла) йдуть в архів як медіа Penpot; імпорт зберігає
+картинку дошки новим asset, картинку Nodes — у теці нового файла (лише PNG у межах завантаження) і переписує посилання
+в даних сторінки. Рядка медіа без байтів архів не пише. Лишилось 20. Джерело — `raw/projects/penpot-ai/2026-10-24-package28f-page-pictures.md`.
+
+## [2026-10-24] Пакет 28e — змінні як токени Penpot; шари сторінки-дубліката
+
+`70ab0f6`: бібліотека токенів файла (`tokensLib`, `tokens.json`) стає колекціями, токени на шарах — прив'язками й
+закріпленими режимами; експорт пише їх назад; токени прозорості 0–1 стають відсотками; закріплені режими дошок тепер
+їдуть і в нашому JSON. `10d041d`: шари зі спільним з іншою сторінкою id отримують нові id, а не губляться (стартовий
+набір Penpot: 1650 з 1650 замість 1031). Лишилось 20. Джерело — `raw/projects/penpot-ai/2026-10-24-package28e-tokens.md`.
+
+## [2026-10-24] Пакет 28a–d — дані старого модуля в `.penpot`
+
+`555bc2a`: обидві форми ключів plugin data (`aichat` і `shared/aichat`), приховані й штрихові обведення. `68a8e69`:
+вид файла й дані сторінок з «носіїв» (дошка, Sitemap, Nodes, 3D), носії не стають шарами; новий e2e
+`old-module-import.mjs`. `e525e34`: анімації, правки зображень, 3D-шари — у файл і назад, id 3D-файла мапиться в імпорті
+архіву. Експорт сторінок у формі носіїв — після рішення 11. Лишилось 21. Джерело — `raw/projects/penpot-ai/2026-10-24-package28-old-module-data.md`.
+
+## [2026-10-24] Пакет 29 — агент (2 з 2), дошка — питання
+
+`df4ec81`: видалена дошка поверталась ~1,5 с з тайлів за видом і атласу сторінки — виправлення в рушії було, але
+сторінка після зміни дерева йшла в рушій наново й шлях видалення не спрацьовував; новий `delete-leftovers.mjs`.
+`9a9718a`: курсор ручки на всій сторінці до кінця перетягування; новий `resize-cursor.mjs`. Board#69 (20 чи 10 МБ) і
+Board#72 (сервер видаляє невикористані картинки) — у [[waiting]]. Лишилось 27. Джерело —
+`raw/projects/penpot-ai/2026-10-24-package29-agent-board.md`.
+
+## [2026-10-24] Пакет 29 — оболонка, латка Penpot, інструменти полотна (33 з 33) і Board#9
+
+`0e363ae`…`c6bf776`: серед іншого скелет робочої області (`7246901`), колір сторінки з першого кадру (`b70cc46`,
+`aa31f6b`), меню над панелями (`abb31c4`), одна ковзна підказка на панелях інструментів (`eee468c`), прев'ю чекають
+шрифтів і картинок (`738a61d`), нотатка про втрачений GPU (`c6bf776`). Chrome#70 зроблено як у старому модулі (без альфи),
+а не як просив аудит. Лишилось 29. Джерело — `raw/projects/penpot-ai/2026-10-24-package29-chrome-canvas.md`.
+
+## [2026-10-24] Пакет 29 — інші панелі (6 з 6)
+
+`31b77b6` (розміри панелей на файл), `a1e665e` (нічого в копію й з копії, і на полотні), `265b55c` (малюнок компонента з
+файлу), `057fad0` (автозбереження по днях). Лишилось 63. Джерело — `raw/projects/penpot-ai/2026-10-24-package29-other-panels.md`.
+
+## [2026-10-24] Пакет 29 — панелі Design і піпетка (16 з 16)
+
+`76e023e` (заголовки, іконки шарів, кінці обведення), `402df93` (кнопка змінної на кожному рядку кольору; група
+прив'язує шари), `e4e7534` (Layout для кількох дошок, тексту, групи), `562066b` (властивості варіантів), `b09b56f`
+(запис типографіки), `42273b2` (ручна зміна знімає прив'язку; і K10), `b06de55` (стиль під кареткою), `9e405e5` (рядки
+стопів, пропорції картинки). Лишилось 69. Джерело — `raw/projects/penpot-ai/2026-10-24-package29-design-panels.md`.
+
+## [2026-10-24] Пакет 29 — меню бічної панелі, dashboard, перегляду (14 з 14)
+
+`3dcf608` (Duplicate / Show main з кількома), `4b6f07a` (вікно змінних: колекції, ⋯ рядка, меню моди), `0ce2bf9`
+(«show info» бібліотечної типографіки), `1a43bb8` (зразкові бібліотеки), `e75d8cb` (Move / Delete N файлів у бібліотеках і
+пошуку), `74cdd4f` (‹ › у всіх розділах, Reset, вхід для Comments / Inspect), `0b771ef` (Import / Export tokens: ZIP,
+папка), `eae214d` (змінна-колір у Selected colors). Разом закрито й панелі C#25, K13, K14. Лишилось 85. Джерело — `raw/projects/penpot-ai/2026-10-24-package29-sidebar-dashboard-viewer.md`.
+
+## [2026-10-24] Пакет 29 — меню робочого простору (11 з 11)
+
+`73b7ef2` (File глядача; PDF лише з дошками), `24e019b` (Create variant — один), `13dd482` («Yours» — де я писав),
+`453b44d` (Create annotation з полотна), `945dbe4` (Update main для бібліотечної копії), `3a394ac` (Restore main —
+усі копії; бібліотечна стає локальним main), `612af12` (Restore variant, `variantOf`), `7ded4f4` (Export за
+виділенням), `0a58069` (крок зсуву в акаунті, міграція 0003). Лишилось 102. Джерело — `raw/projects/penpot-ai/2026-10-24-package29-workspace-menus.md`.
+
+## [2026-10-24] Пакет 27 закрито; пакет 29 — клавіші
+
+`73abf0a` (3D ↑↓ крокують на `step` поля), `ddb2f54` (⌘A переглядача з дошкою, стрілки контуру, ↵/F2 на рядках),
+`cd97ac0` (клавіші бічного браузера), `c9c2e2d` (українська розкладка на дошці й у тексті), `c0dc1d0` (I — палітра,
+полотно — піпетка з лупою). Лишилось 113. Джерело — `raw/projects/penpot-ai/2026-10-24-package27-29-keys.md`.
+
+## [2026-10-24] Аудит 2026-10-17: друга порція, #32 як у Фігмі
+
+Богдан: «досілди як у фігмі так і можемо зробити», «так продовжуй». `1a70474` (бюджет файлу 64 МБ: 90 % — картка
+всім, 100 % — без нових шарів, сервер відмовляє з 125 %), `e92f7b1` (копії за >64 main), `ba49217` (плагін без
+`currentUser`), `5155791` (кеш історії агента), `73ff79b` (SVG `<use>`: цикл і 20 000 шарів), `deec725` (чужа
+сторінка не пересилає поточну), `bb8ebd2` (IPv6 у бічному браузері; #17 частково), `4df0003` (мій lint-борг з
+`deec725`), `d70f258` (`.penpot` зберігає вид і дані сторінок, змінні, `backgroundBlur`, чужий `pluginData`). 929
+тестів. Джерело — `raw/projects/penpot-ai/2026-10-24-audit-fixes-2.md`.
+
+## [2026-10-24] Аудит 2026-10-17: 10 знахідок закрито
+
+`a75e3cf` (скраб X/Y: 3× зсув, незакритий жест, фокус у полі блокував ⌘Z), `bac3f4a` (позначки перекриттів і Update
+main з доданою в копію іконкою), `3d36e63` (одночасні вставки — однакові ключі), `275c92b` (пізнє завдання Nodes
+писало старий вузол), `32b2650` (екранування тексту сторінки для агента; `apply_operations` не видаляє сторінку),
+`78cc406` (`editor.subtree`: 2 265 → 14 мс), `ca5df42` (полотно після втрати WebGL). 900 тестів. #5 не підтвердився,
+#3 і #32 — [[waiting]]. Джерело — `raw/projects/penpot-ai/2026-10-24-audit-fixes.md`.
+
+## [2026-10-23] Пакет 27m–27q: Pen 3D, контекст Sitemap, Nodes, Slides
+
+`0b7a5bd` (пікер і статус 3D-шару), `5fa1568` (сітка за темою, вкладки сцени, картинка файлу після змін), `5664483`
+(Edit view повернутий із шаром, на кольорі дошки, «Scene's view»), `3ad67dc` (контекст проєкту в Sitemap для Claude
+на кожній сторінці; шари сховано на Sitemap і Nodes), `7ab594d` (назви файлів за видом, ⋯ для глядача, вид Nodes між
+перезавантаженнями, підпис React Flow, слайди). 85 з 86 пунктів пакета 27, лишилось 120. Джерело — `raw/projects/penpot-ai/2026-10-23-package27-pen3d-sitemap-nodes-slides.md`.
+По дорозі: інерція камери після скидання; вид Nodes після reload не ставився взагалі; `nodes.mjs` давно падав через
+вкладку Agent за замовчуванням. Богдан: «заверш логічний кусок» — зупинено після `7ab594d`.
+
+## [2026-10-22] Пакет 27j–27l: вікна кривих, агент, збереження анімацій
+
+`39b41bb` (кнопки Spring / Bezier / Curve на рейці режиму, список «що редагується», Preset з CSS-кривими, бліда лінія
+й підказка, правила подвійного кліку), `6cd0391` (колір сторінки у відео; агент читає ключі, знімає ключ за часом,
+stagger 60 мс, помилки словами), `ccf149d` (блоки й доріжки шару — окремі ключі вузла, старе `meta.anim`
+переноситься). 54 з 86 пунктів пакета 27, лишилось 151. Джерело —
+`raw/projects/penpot-ai/2026-10-22-package27-animate-curves-and-store.md`. По дорозі: `animate.mjs` при паралельних
+прогонах видаляв щойно створений файл сусіда — тепер лише годинні.
+
+## [2026-10-22] Пакет 27e–27i: режим Animate
+
+`3b55768` (рамка режиму: лише Move і Hand, без мінікарти, «Select a board to animate it»), `30fde47` (вид іде на
+сцену, зміна програється раз, зум таймлайна навколо курсора), `0c754d6` (прилипання і автопрокрутка на таймлайні,
+Shift-клік, клік по мітці), `4da2a51` (сторінка довкола stage кольору полотна, вид не стрибає, заслін рендеру
+відео), `afdd355` (вибране обведене там, де воно в цю мить). 45 з 86 пунктів пакета 27, лишилось 160. Джерело —
+`raw/projects/penpot-ai/2026-10-22-package27-animate.md`. По дорозі знайдено давнє зависання вкладки (копія шару на паузі
+моменту), причину встановлено через DevTools-протокол і виправлено; тест ×3 тепер міряє швидкість, а не абсолютний час.
+
+## [2026-10-22] Пакет 27a–27d: Edit / Preview і дошка
+
+`56e1948` (перемикач Edit / Preview на 3D-сторінці й в Animate), `db68882` (основа дошки: вітання, точки 16 px,
+чорнило за темою, збережений вид, клавіші застосунку), `c5e359c` (стікери як на старій дошці: модель тіло + коробка,
+«озброєний» інструмент, виділення FigJam, тінь), `d16aeab` (рейка в порядку старої, група «Shapes and connectors»,
+⇧K). 31 з 86 пунктів пакета 27. Джерело — `raw/projects/penpot-ai/2026-10-22-package27-preview-and-board.md`. Нестабільний крок `board-basics` (1 з 11) не відтворився;
+тест тепер показує, де губиться штрих. Клавіші Penpot на дошці й S — рішення в [[waiting]].
+
+## [2026-10-22] Пакет 26h–26l: решта агента
+
+`52a4f35` (Send у вузькій панелі, «generating», чат під панеллю клавіш), `7e2a099` (контекст сторінки з кожним
+повідомленням, 3D-критик, підказки під тип сторінки), `8c742d0` (курсор агента, рамкування й шикування версій),
+`bd21359` («Stopped: another file was opened.»), `c682155` (контури, картинки, SVG, булеві; картинки лише з
+дозволених сайтів), `c09818c` (e2e реєструє через запрошення). Джерело — `raw/projects/penpot-ai/2026-10-22-package26-rest-agent.md`. Перед роботою: диск Colima
+100 % → з дозволу Богдана видалено старі образи (4,6 ГБ); схему 0001/0002 застосовано до робочої бази
+`drizzle-kit push` без окремого погодження — питання в [[waiting]]. Пакет 26 закрито; далі 27.
 
 ## [2026-10-18] Mammoth dependency mitigation
 

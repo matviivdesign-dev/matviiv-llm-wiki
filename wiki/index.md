@@ -50,9 +50,17 @@ tags: []
 - [[2026-10-23-pomalu-render-series]] — 6 серій Pomalu, світла пляшка в руках v2, нова етикетка, походження файлів і межі QA
 - [[2026-10-23-pomalu-3d-ai-experiments]] — досліди Blender → AI: пляшка й банка, результати, дефекти, межі QA та артефакти
 - [[2026-10-16-shaders-com-for-module-build]] — як працює shaders.com (MIT-рушій WebGPU + редактор) і що взяти: шейдерний шар, зроблено того ж дня
+
+- [[2026-10-31-module-build-file-size]] — файл 11 МБ — це вміст (19,5 тис. елементів), на диску вже 1,9 МБ; відкриття стиснуто до 1,8 МБ (66f51ee)
+- [[2026-10-31-module-build-before-deploy]] — перед деплоєм module.build: сервер і домен, Resend, Storage Box; у коді — зелений CI, перший власник, HTTPS-проксі
+- [[2026-10-31-cloud-sandbox-alternatives]] — пісочниці дешевші за Vercel Sandbox; Hetzner €43/міс тягне 3 проекти разом; поки Mac (у 12 разів сильніший)
+- [[2026-10-30-agent-chat-vs-claude-design-tokens]] — чому чат module.build робить екран за 1–3 виклики й 35 тис. токенів, а Claude Design — на порядок більше
 - [[2026-10-14-module-build-product-evaluation]] — оцінка продукту module.build: feature completeness, UX, performance, collab, licensing, blockers, roadmap
 - [[2026-10-15-codex-work-review]] — що зробив Codex у module.build-next (26 комітів, lint/CI), що це змінює для продукту, ризики
 - [[2026-10-14-module-build-analysis]] — аналіз module.build: два треки, ≈85–90 % до переїзду, блокери не в коді, ризики й 5 кроків
+- [[2026-10-31-module-build-bug-review]] — ревю 66 комітів: 15 багів (4 безпеки, 1 втрата даних), усі виправлено 2026-10-31
+- [[2026-10-31-module-build-licences]] — продавати можна за всіма ліцензіями; умови: відкрити патч і іконки Penpot, GPL на скрипти Blender, файл ліцензій
+- [[2026-10-31-module-build-load-test]] — тест на сервері: ~300 людей онлайн спокійно, межа ~400; впирається в одне ядро процесу Node
 - [[2026-10-14-module-build-user-capacity]] — ціль 1000: визначити профілі й SLO, провести capacity-тести; готовність не підтверджена
 - [[2026-10-14-module-build-photo-performance]] — 10k фото / 60 FPS: можливість, веб-Figma та чи потрібен такий масштаб module
 - [[2026-10-13-website-builder-for-module-build]] — єдина система Sitemap, Website й агента як Aura: web-модель, GrapesJS, сценарії та пілот
@@ -146,6 +154,11 @@ _Порожньо._
 - [[2026-10-13-executable-architecture]] — рішення про AI-розробку через перевірювані правила та тести
 - [[2026-10-15-module-build-reliability-scope]] — роботу Codex з надійності лишити, далі не розвивати до сервера й користувачів
 - [[2026-10-15-module-build-port-to-100]] — перенос з Penpot до 100 % до переїзду: хвости й звірка з кодом Penpot зараз, етап 6 після
+- [[2026-10-29-module-build-backup-offhost]] — нічна копія на Storage Box, 30 штук, age-ключ лише в Богдана, drill щокварталу
+- [[2026-10-30-module-build-offline-edits-vs-restore]] — офлайн-правки, старші за відновлення версії, у власну версію «Offline edits», не у файл; без діалогу
+- [[2026-10-31-module-build-blender-mode]] — Pen 3D: перемикач Live | Blender над чатом; Blender на Mac рендерить ту саму сцену нашим скриптом
+- [[2026-10-31-module-build-code-github-vercel]] — код проекту: GitHub + Vercel з module.build, ADE клонує сам, автодеплою нема; працює поки на Mac
+- [[2026-11-01-ade-claude-only-via-claude-code]] — ADE: підписка Claude лише через Claude Code, Anthropic — ключем; скіли й специфікації ThinkRail лишаються
 - [[2026-10-15-recapture-fixture-on-intended-change]] — еталон характеризаційного тесту знімається наново лише при свідомій зміні поведінки, з позначкою
 - [[2026-10-15-parity-target-is-old-module]] — еталон переносу 1 в 1 — старий module.build з його латкою; спірне перевіряти пробою живого модуля.
 - [[module-build]] — хаб: дизайн-редактор з Claude-чатом як у Pencil; поточний стан двох застосунків і наступний крок
@@ -153,7 +166,7 @@ _Порожньо._
 - [[module-build-rewrite-plan]] — план переписування у власний застосунок (2026-10-11): етапи 0–7, їхній стан, ризики, ліцензії
 - [[module-build-next]] — новий застосунок `~/module.build-next`: як влаштовано, що працює, числа, як запустити, чого немає
 - [[module-build-parity]] — паритет зі старим модулем: звірки 761 і 2034 пунктів; пакети 1–13 зроблено, 14–28 після повторної звірки
-- [[module-build-remaining-scope]] — що лишилось до 1 в 1 на 2026-10-17: 226 пунктів по пакетах 26–29 з чек-листом, план імпорту 28a–28h
+- [[module-build-remaining-scope]] — чек-лист до 1 в 1: 226 пунктів на 2026-10-17; до 2026-10-23 пакет 26 і 27a–q закрито (лишилось 120)
 - [[module-build-handoff]] — як іншій сесії продовжити перенос: де що, чужі зміни в дереві, тести, коміт без чужого, запис у wiki
 - [[module-build-decisions]] — рішення з причинами, 2026-10-03 → 10-09: вбудовування, провайдери, WebGL, рендер, Animate, 3D, тема
 - [[2026-11-02-module-build-workspace-integrations]] — module.build: GitHub і Vercel підключає робочий простір будь-якої агенції
@@ -163,6 +176,7 @@ _Порожньо._
 - [[module-build-architecture]] — старий застосунок: nginx-інжект, SES-пісочниця, міст Claude Code, розкладка, WebGL-хук, модулі
 - [[module-build-architecture-audit]] — аудит 2026-10-09: 11 головних ризиків, проблеми по шарах, що виправлено
 - [[module-build-next-audit]] — аудит Ponytail `~/module.build-next` 2026-10-17: 40 знахідок (безпека, втрата роботи, швидкість), перевірки, межі
+- [[module-build-audit-2026-10-29]] — другий аудит Ponytail 2026-10-29: 20 знахідок, усі виправлені того ж дня (4 коміти), що лишилось
 - [[module-build-features]] — старий застосунок: повний перелік функцій чату й переробленого інтерфейсу
 - [[module-build-setup]] — Docker/Colima, compose, nginx, launchd, команди; оцінка сервера й вартість утримання (2026-10-07)
 - [[module-build-testing]] — headless-тести на `lib.mjs`, прогін на WebGL, черга тестів, що реально перевірено

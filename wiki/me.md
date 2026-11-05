@@ -52,6 +52,21 @@ sources:
   - raw/notes/2026-10-18-module-build-attachment-limits-result.md
   - raw/notes/2026-10-18-module-build-docx-limits-result.md
   - raw/notes/2026-10-18-otie-app-store-readiness.md
+  - raw/notes/2026-10-31-code-stays-on-mac.md
+  - raw/notes/2026-10-30-module-build-offline-restore-conflict.md
+  - raw/notes/2026-10-28-module-build-roles-claude-keys.md
+  - raw/notes/2026-10-28-module-build-no-data-move.md
+  - raw/projects/penpot-ai/2026-10-24-package29-chrome-canvas.md
+  - raw/projects/penpot-ai/2026-10-24-package29-other-panels.md
+  - raw/projects/penpot-ai/2026-10-24-package29-design-panels.md
+  - raw/projects/penpot-ai/2026-10-24-package29-sidebar-dashboard-viewer.md
+  - raw/projects/penpot-ai/2026-10-24-package29-workspace-menus.md
+  - raw/projects/penpot-ai/2026-10-24-package27-29-keys.md
+  - raw/projects/penpot-ai/2026-10-24-audit-fixes-2.md
+  - raw/projects/penpot-ai/2026-10-24-audit-fixes.md
+  - raw/projects/penpot-ai/2026-10-22-package27-animate.md
+  - raw/projects/penpot-ai/2026-10-22-package27-preview-and-board.md
+  - raw/projects/penpot-ai/2026-10-22-package26-rest-agent.md
   - raw/notes/2026-10-18-module-build-mammoth-security-result.md
   - raw/notes/2026-10-18-module-build-drizzle-security-result.md
   - raw/notes/2026-10-18-module-build-katex-result.md
@@ -162,6 +177,41 @@ tags: []
 питання до wiki — [[questions]]; збережені відповіді — `answers/`.
 
 ## Зараз (2026-11-05)
+
+31.10: у module.build за день — Design-вкладка за Figma, Live | Blender разом із Codex, ADE (свій форк ThinkRail з Claude
+по підписці, спільна пам'ять проекту) і «Почати код» на GitHub + Vercel без автодеплою; усе локально, не запушено —
+[[module-build]]. Сервер для коду поки не беру: мій Mac у 12 разів сильніший і безкоштовний —
+[[2026-10-31-cloud-sandbox-alternatives]].
+
+30.10: офлайн-правки, старші за відновлену версію, ідуть у власну версію, не у файл — мій варіант 3
+([[2026-10-30-module-build-offline-edits-vs-restore]]); далі дрібні правки панелі шарів, курсора обертання й зображень.
+
+29.10, увечері: другий аудит module.build-next — 20 знахідок (втрата правок при збої бази, чужий домен через запрошення,
+18 с на обхід великого файла…) і всі виправлені того ж дня за моїм «фіксани всі роблеми» (`daa457b`…`1a2707c`; запушено
+того ж вечора за «коміт і пуш») — [[module-build-audit-2026-10-29]].
+
+29.10: у module.build зроблено, як я сказав: ключ Claude свій і командний, їх не бачить ніхто; аудит #3 закрито
+(`39575f4`, не запушено). Потім за моїми скриншотами виправлено лінії й зсув на полотні та кільця фокусу на кнопках
+(`76581a5`, `b552f08`). Push цих комітів чекає мого слова — [[waiting]].
+
+28.10: дані старого module.build у новий не переношу — «ні не потрібно переносити ці файли» (на цьому Mac там 19
+моїх пробних файлів, решта — тестові акаунти Claude). Перенос функцій ~96–97 %; решта чекає моїх відповідей — [[waiting]].
+
+26.10: «закрито аудит, крім #3» (запис нижче) було неточно — 16 знахідок ніхто не звіряв, поки я не спитав «ти робив
+аудит?». На «роби» 13 виправлено (`8ad7456`…`edf22f3`, локально, не запушено); чекають мене #3, #19 і питання undo для
+Claude — [[waiting]].
+
+24.10: у [[module-build-next]] закрито аудит 2026-10-17, крім #3 і частини #17 (`a75e3cf`…`d70f258`, локально,
+не запушено); межу розміру файлу зроблено «як у Фігмі» на моє слово. Чекає мого рішення #3 (доступ) — [[waiting]].
+Далі тієї ж ночі — пакет 27 закрито, у пакеті 29 клавіші (`c0dc1d0`), меню робочого простору (`0a58069`) і меню бічної
+панелі, dashboard, перегляду (`eae214d`), панелі Design і піпетка (`9e405e5`), інші панелі (`057fad0`), оболонка й
+полотно (`c6bf776`), агент (`9a9718a`), дані старого модуля 28a–f (`9a09bad`), 28c з рішенням 11 за пропозицією (`9758b54`, 25.10), пробний прогін переносу (`1381f3c`, 25.10), решта аудиту #17 (`3550b1c`, 26.10), повна регресія зелена після правки меню (`4200bfe`, 26.10); до переносу 1 в 1
+лишилось 20 пунктів.
+Чотири відступи від Penpot і два питання про картинки (межа, прибирання) чекають мого слова — [[waiting]].
+
+23.10: перенос [[module-build-next]] продовжено за чек-листом — пакет 26 (агент) закрито `c682155`; у пакеті 27 (модулі)
+закрито 85 з 86 до `7ab594d` (2026-10-23: Edit / Preview, дошка, Animate, Pen 3D, контекст Sitemap, Nodes, Slides), лишилось 120 пунктів
+(пакети 27–29) у [[module-build-remaining-scope]]. Схему робочої бази змінено без окремого погодження — [[waiting]].
 
 05.11: [[2026-11-05-posthog-sentry-separate-from-fluxo]] — увімкнув записи сесій module.build (тексти видно) і Sentry EU; на проді.
 Клієнтський Fluxo писав у той самий PostHog: відключений, його записи видалено; власної аналітики в Fluxo поки нема.

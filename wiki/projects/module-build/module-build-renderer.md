@@ -2,9 +2,10 @@
 type: project
 title: "module.build — WebGL-полотно і власна збірка рендера"
 created: 2026-10-05
-updated: 2026-10-11
+updated: 2026-10-29
 status: active
 sources:
+  - raw/notes/2026-10-29-module-build-canvas-artifacts.md
   - raw/projects/penpot-ai/2026-10-04-load-perf-fonts-wasm-session.md
   - raw/projects/penpot-ai/2026-10-05-renderer-repo-docs.md
   - raw/projects/penpot-ai/2026-10-05-webgl-audit-session.md
@@ -66,6 +67,9 @@ tags: []
 
 - Полотно ділиться на плитки 512 px; намальовані плитки лежать у кеші-атласі; є ще атлас документа в
   низькій роздільності (підкладка, коли плитки нема).
+- Дві пастки рушія (знайдено в `~/module.build-next` 29.10, обійдено в драйвері, `76581a5`): кут вигляду рівно на пів
+  пікселя пристрою лишає між плитками рядок тла (шов); `_resize_viewbox` ставить кут вигляду в 0, 0, тож після зміни
+  розміру вигляд треба передати знову. `raw/notes/2026-10-29-module-build-canvas-artifacts.md`.
 - Під час руху вигляду Penpot малює лише кеш; повний рендер — через 100 мс після останньої зміни
   (пауза в коді Penpot, не в рендері).
 - «Швидкий режим» — без згладжування, тіней і розмиття; повний рендер зупиняється кожні 32 мс, щоб
