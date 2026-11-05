@@ -2,8 +2,9 @@
 type: hub
 title: "Чекає на Богдана"
 created: 2026-10-12
-updated: 2026-11-05
+updated: 2026-11-06
 sources:
+  - raw/notes/2026-11-06-find-blender-six-checks.md
   - raw/notes/2026-11-05-find-blender-verification.md
   - raw/notes/2026-11-05-find-blender.md
   - raw/notes/2026-11-05-runpod-what-is-it.md
@@ -117,7 +118,8 @@ ingest: що вирішено — закреслюється з датою й л
 
 ## module.build — новий застосунок (`~/module.build-next`)
 
-- [ ] 2026-11-05 — **Blender: що далі?** Гілка `feat/find-blender` (`ea52535`) чекає на команду про merge. Окремо: робити картку підключення, напис «Blender не знайдено», перевірку версії й приховання `blender_script` від агента? Див. [[module-build-pen3d]].
+- [ ] 2026-11-05 — **Blender: що далі?** Гілка `feat/find-blender` (`4ab70ac`) чекає на команду про merge. Окремо: робити картку підключення, напис «Blender не знайдено», перевірку версії й приховання `blender_script` від агента? Див. [[module-build-pen3d]].
+- [ ] 2026-11-06 — **Міст у браузері: що казати людині?** У Safari на module.build міст не підключається взагалі, у Chromium спершу питає дозвіл, а сторінка в обох випадках радить `npm run dev:bridge`. Міняти цей напис на «відкрийте застосунок для Mac або дозвольте локальну мережу»? Див. [[module-build-pen3d]].
 - [ ] 2026-11-05 — **створити акаунт RunPod (баланс $10 без auto-pay, до $25 перед пілотом) і API-ключ у 1Password** для етапу 0 плану [[module-build-runpod-plan]].
 - [x] ~~2026-11-05 — **де запускати свій AI для картинок і SVG: RunPod serverless чи постійний Hetzner GEX45?**~~ —
   2026-11-05 Богдан попросив план через RunPod serverless: [[module-build-runpod-plan]].

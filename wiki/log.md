@@ -2551,3 +2551,8 @@ waiting: merge і решта станів без Blender. me/decisions/themes: �
 
 Raw `raw/notes/2026-11-05-find-blender-verification.md`: e2e і `npm test` зелені, чотири знахідки виправлено або виміряно; три падіння Blender спричинили тести Claude. Код `ea52535`, локально; оновлено [[module-build-pen3d]].
 waiting: новий хеш. me/decisions/themes: нових рішень і фактів про Богдана немає.
+
+## [2026-11-06] capture | Шість перевірок пошуку Blender
+
+Raw `raw/notes/2026-11-06-find-blender-six-checks.md`: підписаний застосунок працює, запитів macOS про папки нема, підписи збігаються; Safari не пускає сторінку до моста, Chromium питає дозвіл. Код `4ab70ac`, локально; оновлено [[module-build-pen3d]].
+waiting: новий хеш, нове питання про напис у браузері. me/decisions/themes: нових рішень і фактів про Богдана немає.
