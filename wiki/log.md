@@ -2526,3 +2526,8 @@ Raw `raw/projects/penpot-ai/2026-11-05-flux-serverless-cost-research.md`, answer
 
 Raw `raw/projects/penpot-ai/2026-11-05-image-models-research.md`, answer [[2026-11-05-module-build-image-models]]: ліцензії з Hugging Face, ціни API; лише огляд, код не змінено.
 waiting: питання про некомерційний 4x-UltraSharp у ноді Upscale. me/decisions/themes: нових фактів про Богдана немає.
+
+## [2026-11-05] query | module.build: своя генерація картинок і SVG
+
+Raw `raw/projects/penpot-ai/2026-11-05-self-hosted-image-svg-research.md`, answer [[2026-11-05-module-build-self-hosted-image-svg]]: план Klein 4B + VTracer, SVG-моделі лише після порівняння; нічого не розгорнуто.
+waiting: вибір RunPod чи Hetzner GEX45. me/decisions/themes: рішення ще немає, бажання Богдана записане в raw.

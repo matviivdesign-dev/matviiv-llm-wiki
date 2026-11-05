@@ -19,6 +19,8 @@ tags: []
 
 ## Answers
 
+- [[2026-11-05-module-build-self-hosted-image-svg]] — свій AI для картинок і SVG: Klein 4B, VTracer, OmniSVG, InternSVG; RunPod чи Hetzner
+
 - [[2026-11-05-module-build-image-models]] — які моделі картинок можна додати: ліцензії, свій запуск чи API, ціни; пастка 4x-UltraSharp
 
 - [[2026-11-05-module-build-flux-cost]] — FLUX.2 Klein 4B з оплатою за роботу: RunPod, API BFL і постійний GPU; ліцензія й ризик диска
