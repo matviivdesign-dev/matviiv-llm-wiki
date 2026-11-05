@@ -41,4 +41,5 @@ Figma ([Image loading and performance](https://help.figma.com/hc/en-us/articles/
 4. Межа 4096 px — продуктове рішення: Figma втрачає оригінал, огляд 2026-11-04 радив не копіювати бездумно.
 
 Рішення Bogdan (2026-11-05): пункти 1–3 робити, 4 відкласти. Зроблено того ж дня, не викочено: `7f2360a`, `a30ca97`,
-`ddda778` ([[module-build-log]]). Межа 4096 px — у [[waiting]].
+`ddda778` ([[module-build-log]]). Далі того ж дня: кілька фото разом, Color і колеги одразу, слайди й борди, HEIC
+разом — `7e5b637`…`64e18e9`, гілка feat/photos-stack. Межа 4096 px — у [[waiting]].
