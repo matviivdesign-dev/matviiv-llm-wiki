@@ -2,8 +2,9 @@
 type: hub
 title: "Чекає на Богдана"
 created: 2026-10-12
-updated: 2026-11-03
+updated: 2026-11-05
 sources:
+  - raw/projects/penpot-ai/2026-11-05-module-build-posthog-sentry.md
   - raw/projects/penpot-ai/2026-11-03-module-build-role-pricing.md
   - raw/projects/penpot-ai/2026-11-03-module-build-subscription-economics.md
   - raw/projects/penpot-ai/2026-11-03-module-build-server-economics.md
@@ -92,6 +93,10 @@ sources:
 tags: []
 ---
 # Чекає на Богдана
+
+- [ ] 2026-11-05: [[2026-11-05-posthog-sentry-separate-from-fluxo]] — чи повідомляти користувачів module.build про запис екрана (Privacy обіцяє повідомляти про важливі зміни).
+
+- [ ] 2026-11-05: [[2026-11-05-posthog-sentry-separate-from-fluxo]] — створити org auth token Sentry і покласти в 1Password (сейф module.build, «Sentry Auth Token»), щоб завантажувати сорс-мапи.
 
 - [ ] 2026-11-03: для [[2026-11-03-module-build-subscription-economics]] вибрати напрям пілоту: власний AI користувача чи включений обмежений AI-бюджет.
   Актуальний приклад Богдана — $7 користувач / $20 адмін; це ще не затверджений тариф. Реальні AI/support/CAC треба виміряти.

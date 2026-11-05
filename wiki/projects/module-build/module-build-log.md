@@ -2,8 +2,9 @@
 type: journal
 title: "module.build — журнал"
 created: 2026-10-03
-updated: 2026-11-04
+updated: 2026-11-05
 sources:
+  - raw/projects/penpot-ai/2026-11-05-module-build-posthog-sentry.md
   - raw/projects/penpot-ai/2026-11-04-figma-image-storage-sources.md
   - raw/projects/penpot-ai/2026-11-04-module-build-image-storage-research.md
   - raw/projects/penpot-ai/2026-11-04-module-build-offsite-backup-plan.md
@@ -227,6 +228,12 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-11-05] PostHog із записами сесій і Sentry на проді
+
+[[2026-11-05-posthog-sentry-separate-from-fluxo]]: Default project PostHog тепер лише module.build (Fluxo відключено у Vercel, 500 його записів видалено); записи
+сесій з текстами, без полів вводу/canvas/консолі; Sentry EU `home-z9u` для сторінок і сервера. Прод `3cee810` (2026-11-05),
+перевірено живим записом і помилками APP-2/SERVER-2. Сорс-мапи (`19d97ad`) чекають на токен Sentry.
 
 ## [2026-11-04] Як Figma зберігає зображення
 

@@ -2,8 +2,9 @@
 type: hub
 title: "Me"
 created: 2026-07-26
-updated: 2026-11-04
+updated: 2026-11-05
 sources:
+  - raw/projects/penpot-ai/2026-11-05-module-build-posthog-sentry.md
   - raw/projects/penpot-ai/2026-11-04-figma-image-storage-sources.md
   - raw/projects/penpot-ai/2026-11-04-module-build-image-storage-research.md
   - raw/projects/penpot-ai/2026-11-04-module-build-offsite-backup-plan.md
@@ -149,7 +150,10 @@ tags: []
 Хаб персональної wiki. Оновлюється після кожного ingest. Що чекає на мої рішення — [[waiting]]; контрольні
 питання до wiki — [[questions]]; збережені відповіді — `answers/`.
 
-## Зараз (2026-11-04)
+## Зараз (2026-11-05)
+
+05.11: [[2026-11-05-posthog-sentry-separate-from-fluxo]] — увімкнув записи сесій module.build (тексти видно) і Sentry EU; на проді.
+Клієнтський Fluxo писав у той самий PostHog: відключений, його записи видалено; власної аналітики в Fluxo поки нема.
 
 04.11: [[2026-11-04-module-build-image-storage]] —148,28MB повторних байтів у403,55MB assets (36,74%).
 Запропоновано спільні immutable blobs і серверні прев’ю зі збереженням оригіналів/прав; не впроваджено.

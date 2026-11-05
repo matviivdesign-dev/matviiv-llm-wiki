@@ -2,7 +2,7 @@
 type: hub
 title: "Index"
 created: 2026-07-26
-updated: 2026-11-04
+updated: 2026-11-05
 sources: []
 tags: []
 ---
@@ -19,6 +19,7 @@ tags: []
 
 ## Answers
 
+- [[2026-11-05-posthog-sentry-separate-from-fluxo]] — PostHog лише module.build (записи з текстами), Sentry EU, Fluxo відключено
 - [[2026-11-04-module-build-image-storage]] —148MB повторів, dedup/прев’ю, оригінали та перевірена схема зображень Figma
 
 - [[2026-11-03-module-build-subscription-economics]] — сценарій $7 користувач / $20 адмін, склад команди й пороги окупності

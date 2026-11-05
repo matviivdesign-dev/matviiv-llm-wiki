@@ -2480,3 +2480,8 @@ Read-only hash census і live source:400files/202contents,148,28MB repeat payloa
 
 Офіційні S3/imageHash/high-low/4096px джерела додано до відповіді про module media; backend dedup scope лишається невідомим.
 Оновлено хаб/me/index/журнал/тему; waiting без нових питань. Жодних product/production змін.
+
+## [2026-11-05] capture | module.build: PostHog, записи сесій і Sentry
+
+Джерело `raw/projects/penpot-ai/2026-11-05-module-build-posthog-sentry.md`, рішення [[2026-11-05-posthog-sentry-separate-from-fluxo]]; оновлено журнал, хаб, me, waiting (+2), index.
+Теми не додано: патерн «спільний ключ між проєктами» поки в одному джерелі. Fluxo-частину записано в ddd wiki.
