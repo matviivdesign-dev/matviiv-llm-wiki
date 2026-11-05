@@ -2546,3 +2546,8 @@ waiting: старт із $10 замість $25, ключ у 1Password. me/decis
 
 Raw `raw/notes/2026-11-05-find-blender.md`, розділ у [[module-build-pen3d]]; код у локальній гілці `feat/find-blender`, `91433db`.
 waiting: merge і решта станів без Blender. me/decisions/themes: рішення стосується одного проекту, нових фактів про Богдана немає.
+
+## [2026-11-05] capture | Повна перевірка пошуку Blender
+
+Raw `raw/notes/2026-11-05-find-blender-verification.md`: e2e і `npm test` зелені, чотири знахідки виправлено або виміряно; три падіння Blender спричинили тести Claude. Код `ea52535`, локально; оновлено [[module-build-pen3d]].
+waiting: новий хеш. me/decisions/themes: нових рішень і фактів про Богдана немає.

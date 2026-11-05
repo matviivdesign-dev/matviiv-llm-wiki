@@ -19,6 +19,7 @@ sources:
   - raw/projects/penpot-ai/2026-10-07-pen3d-step1-session.md
   - raw/projects/penpot-ai/2026-10-07-pen3d-view-live-session.md
   - raw/notes/2026-11-05-find-blender.md
+  - raw/notes/2026-11-05-find-blender-verification.md
 tags: []
 ---
 # module.build — Pen 3D
@@ -222,8 +223,9 @@ raspberry.luruke.com і три рівні — генеричний фундам�
 ## Пошук Blender на комп'ютері (2026-11-05)
 
 Богдан: «нехай шкає по всьому комппютеру». Окремого підключення немає: міст сам запускає Blender у фоні на кожен рендер. Раніше він дивився лише в `/Applications/Blender.app`.
-Гілка `feat/find-blender`, `91433db`, локально, не в main: міст шукає через Spotlight у будь-якій папці й під будь-якою назвою, запускає лише застосунок із підписом Blender Foundation.
-Перевірено: 38 тестів моста, `arch:check`, справжні рендери (деталі й прогалини в [джерелі](../../../raw/notes/2026-11-05-find-blender.md)). Наскрізно пошук Blender поза Applications і упакований застосунок не перевірено. Сторінка досі не знає наперед, що Blender немає: [[waiting]].
+Гілка `feat/find-blender`, `ea52535`, локально, не в main: міст шукає через Spotlight у будь-якій папці й під будь-якою назвою, запускає лише застосунок із підписом Blender Foundation.
+Перевірено 2026-11-05: `npm test`, e2e сторінки Blender (56 перевірок), зібраний хелпер, справжній Spotlight із копією в домашній папці й фальшивим застосунком ([звіт](../../../raw/notes/2026-11-05-find-blender-verification.md)). Не перевірено: підписаний застосунок, Safari, запит macOS про Downloads.
+Новий застосунок поза звичним місцем Spotlight побачив через 275 с. Сторінка досі не знає наперед, що Blender немає: [[waiting]].
 
 ## Відкриті питання
 
