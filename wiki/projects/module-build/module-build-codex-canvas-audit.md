@@ -5,6 +5,8 @@ created: 2026-11-05
 updated: 2026-11-05
 status: active
 sources:
+  - raw/notes/2026-11-05-codex-canvas-components-request.md
+  - raw/projects/penpot-ai/2026-11-05-codex-canvas-components-audit.md
   - raw/projects/penpot-ai/2026-11-05-codex-canvas-continuation-verification.md
   - raw/projects/penpot-ai/2026-11-05-codex-canvas-audit-continuation.md
   - raw/notes/2026-11-05-codex-canvas-audit-handoff.md
@@ -12,10 +14,12 @@ sources:
 tags: [module-build, canvas, codex, claude, handoff]
 ---
 
+# Аудит Codex: завдання для Claude
+
 **Автор аудиту: Codex. Адресат виправлень: Claude Code.** Це точка входу для роботи над
 [[2026-11-05-module-build-canvas-audit]] у [[module-build]], за
 [прямим запитом Богдана](../../../raw/notes/2026-11-05-codex-canvas-audit-handoff.md).
-Статус на 05.11, `a04b24b`: **15 відкритих відтворених сценаріїв** (11 старих + 4 нових); Claude цією сесією не запускався, призначення виконавця не підтверджено.
+Статус на 05.11, `a04b24b`: **19 відкритих відтворених сценаріїв** (11 з першого проходу + 8 нових); Claude цією сесією не запускався, призначення виконавця не підтверджено.
 
 ## Почати тут
 
@@ -27,7 +31,26 @@ tags: [module-build, canvas, codex, claude, handoff]
 4. Виправляти у своїй ізольованій product-гілці. Codex продовжує аудит окремо;
    `/tmp/module-build-canvas-audit2-2026-11-05` — його дослідницький checkout, не місце спільних правок.
 
-## Актуальний пакет `a04b24b`
+## Останній прохід: компоненти й вкладена геометрія
+
+[Докази 20–23](../../../raw/projects/penpot-ai/2026-11-05-codex-canvas-components-audit.md),
+[архів чотирьох файлів](../../../raw/projects/penpot-ai/2026-11-05-codex-canvas-components-probes.tar.gz).
+На тому самому `a04b24b`: **95 tests / 6 files PASS**, три нові Chromium-сценарії, 0 pageerrors.
+Це observation probes, які підтверджують дефекти. Початкові 15 сценаріїв у цьому проході не перезапускались.
+
+```sh
+node node_modules/vitest/vitest.mjs run packages/app/src/workspace/canvas-audit-components.test.ts
+node packages/e2e/canvas-audit-components.mjs
+```
+
+**Налаштування checkout:** `@module-build/*` має вказувати на його власні packages. Спільний symlink у release
+змусив APP-AC1 пропустити локальний model; після виправлення тільки dependency links незмінений тест проходить.
+Актуальний `arch:check`: **379 modules / 1602 local edges / 0 exceptions / 45 features**.
+Попередні 1437 edges не означають менший граф реалізації — це було неповне локальне resolution coverage.
+Release тим часом перейшов на `e26cf4e`; canvas/model/application у ньому не відрізнялись від audit snapshot.
+Перед інтеграцією знову перевірити власний HEAD і WIP.
+
+## Другий пакет відтворень: `a04b24b`
 
 [Raw продовження](../../../raw/projects/penpot-ai/2026-11-05-codex-canvas-audit-continuation.md) містить 4 нові findings,
 результати recheck і SHA-256. [Архів 9 файлів для нового snapshot](../../../raw/projects/penpot-ai/2026-11-05-codex-canvas-continuation-probes.tar.gz)
@@ -70,7 +93,7 @@ Browser runner запускає власний loopback Vite, Chromium/SwiftShad
 
 ## Пакети для виправлення
 
-ID стабільні. Стан на `a04b24b`: 01–07, 09, 11–13 та 15–18 відтворено; 08/10 проходять у вихідних простих випадках.
+ID стабільні. Стан на `a04b24b`: 01–07, 09, 11–13, 15–18 та 20–23 відтворено; 08/10 проходять у вихідних простих випадках.
 14/19 не підтверджені й не входять у backlog. Перед fix на новішому HEAD повторити перевірку.
 
 | Пакет | ID | Бажана регресійна перевірка |
@@ -92,9 +115,26 @@ ID стабільні. Стан на `a04b24b`: 01–07, 09, 11–13 та 15–1
 | 2 — derived geometry | **16** | Off-page layout job збережено/обчислено; stored positions і export коректні до page visit |
 | 2 | **17** | Font delay + interleaved edit не додають хибний Undo step; undo/redo повертають і стиль, і коректні bounds |
 | 2 | **18** | Changed restore очищає queued text measurements; свіжі post-restore edits працюють |
+| 0 — вкладена геометрія | **20 / P1** | Move leaf у nested boolean оновлює inner/outer document і native path за одну settled дію; undo/redo/export |
+| 3 — точність вибору | **21 / P2** | Видимий stroke поза geometry bounds вибирається; positive pixel control, width/alignment/zoom |
+| 3 | **22 / P2** | Маскований невидимий child не вибирається; видимий доступний; nested/transformed/path masks |
+| 0 — синхронізація компонентів | **23 / P2** | Незалежні B-rename + A-fill дають однакові nested copies в обох порядках; undo/redo, overrides, cycles |
 
 Пакет 4 — кеш effective visibility/locks/bounds і spatial index після correctness tests.
 Не переписувати весь Renderer для усунення цих дефектів без окремого вимірювання необхідності.
+
+## Конкретні відтворення 15–18 для виконавця
+
+Ці пункти вже в backlog; нижче короткі кроки, щоб не шукати їх в історії чату. Повний код — у raw другого проходу.
+
+- **15:** активна A → bool із дитиною на B → змінити x дитини через Editor → flush. Було непорожнє `pathData`, стало null. Виправлення не має трактувати нерезидентних дітей як порожній boolean.
+- **16:** frame на B, column, діти y100/120 → на активній A поставити rowGap40 → flush. Gap40 збережено, positions100/120, pending0. Потрібна перевірка B до відкриття сторінки.
+- **17:** auto-width text14px → затримати custom font → fontSize60 → move іншого rect → release font → Undo. Зараз 2 user steps стають3, а Undo повертає width31 при fontSize60.
+- **18:** setTextStyle → changed restoreInto → forgetHistory → takeMeasure. Історія порожня, старий key лишається. Очищати queued work і перевіряти нову post-restore дію.
+
+Для 15/20 спільна зона — `Canvas.tsx:987–1000` та `editor.ts:312`; 16 — маршрутизація reflow;
+17/18 — text measurement і semantic undo/restore; 23 — `EditSession.syncComponents:147–173`.
+Зберігати окремі regression cases: виправлення одного шляху не закриває всі сусідні ID автоматично.
 
 ## Коли пункт можна закривати
 

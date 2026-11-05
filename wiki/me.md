@@ -4,6 +4,7 @@ title: "Me"
 created: 2026-07-26
 updated: 2026-11-05
 sources:
+  - raw/projects/penpot-ai/2026-11-05-codex-canvas-components-audit.md
   - raw/projects/penpot-ai/2026-11-05-codex-canvas-audit-continuation.md
   - raw/notes/2026-11-05-codex-canvas-audit-handoff.md
   - raw/projects/penpot-ai/2026-11-05-module-build-canvas-audit.md
@@ -155,10 +156,10 @@ tags: []
 
 ## Зараз (2026-11-05)
 
-Аудит від **Codex** готовий для **Claude Code**: [[module-build-codex-canvas-audit]]. На `a04b24b`:15 відкритих відтворених сценаріїв, з них4 нові; вихідні08/10 проходять.
+Аудит від **Codex** готовий для **Claude Code**: [[module-build-codex-canvas-audit]]. На `a04b24b`: 19 відкритих сценаріїв; останні 4 — nested booleans, strokes, masks і component propagation.
 
-05.11: [[2026-11-05-module-build-canvas-audit]] — продовження: off-page boolean/layout, font Undo, restore queue;
-589 tests і Chromium probes на `a04b24b`. Реалізація і production без змін цієї сесії.
+05.11: [[2026-11-05-module-build-canvas-audit]] — третій прохід: nested geometry, strokes/masks і порядок component sync;
+95 tests і Chromium probes на `a04b24b`. Реалізація і production без змін цієї сесії.
 
 05.11: [[module-build]] пише полотно в записи PostHog (`b3b8816`, на production): Богдан хоче бачити баги на полотні.
 Дизайни користувачів тепер видно в записах без маскування; сторінку приватності оновлено.

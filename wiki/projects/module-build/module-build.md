@@ -5,6 +5,7 @@ created: 2026-10-03
 updated: 2026-11-05
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-11-05-codex-canvas-components-audit.md
   - raw/projects/penpot-ai/2026-11-05-codex-canvas-audit-continuation.md
   - raw/notes/2026-11-05-codex-canvas-audit-handoff.md
   - raw/projects/penpot-ai/2026-11-05-module-build-canvas-audit.md
@@ -295,11 +296,11 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
 
 ## Зараз (2026-11-05)
 
-Аудит від **Codex** готовий для **Claude Code**: [[module-build-codex-canvas-audit]]. На `a04b24b`:15 відкритих відтворених сценаріїв, з них4 нові; вихідні08/10 проходять.
+Аудит від **Codex** готовий для **Claude Code**: [[module-build-codex-canvas-audit]]. На `a04b24b`: 19 відкритих сценаріїв; останні 4 — nested booleans, strokes, masks і component propagation.
 
 05.11: записи сесій PostHog показують полотно (`b3b8816`, production 05.11) — щоб бачити баги; дизайни в записах не масковані. Деталі — [[module-build-log]].
 
-Останній огляд: [[2026-11-05-module-build-canvas-audit]] —15 відкритих сценаріїв на `a04b24b`,589 tests і Chromium; першочергово lifecycle та стирання off-page boolean. Без product/deploy змін.
+Останній огляд: [[2026-11-05-module-build-canvas-audit]] — 19 відкритих сценаріїв на `a04b24b`; третій прохід: 95 tests і Chromium, нові geometry/component дефекти. Без product/deploy змін.
 
 Попередній огляд: [[2026-11-04-module-build-image-storage]] —36,74% повторних байтів, план dedup/previews і перевірена схема Figma (S3/hash/variants/4096px). Production без змін.
 

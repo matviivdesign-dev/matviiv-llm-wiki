@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-11-05
 sources:
+  - raw/projects/penpot-ai/2026-11-05-codex-canvas-components-audit.md
   - raw/projects/penpot-ai/2026-11-05-codex-canvas-audit-continuation.md
   - raw/notes/2026-11-05-codex-canvas-audit-handoff.md
   - raw/projects/penpot-ai/2026-11-05-module-build-canvas-audit.md
@@ -231,6 +232,12 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-11-05] Codex: вкладена геометрія та компоненти
+
+[[2026-11-05-module-build-canvas-audit]]: нові 20–23, разом 19 відкритих сценаріїв; 95 tests, 3 browser reproductions.
+Nested bool stale path, painted stroke miss, masked child pick, order-dependent component sync; архів і критерії в [[module-build-codex-canvas-audit]].
+Локальні workspace links виправили APP-AC1 harness: arch check 379/1602/0/45. Product implementation/production без змін.
 
 ## [2026-11-05] Продовження аудиту Codex на `a04b24b`
 

@@ -2500,3 +2500,9 @@ Codex продовжує аудит `a04b24b`; Claude не запущено. wai
 
 На `a04b24b`:11 старих+4 нових сценарії, вихідні08/10 проходять;589 tests, Chromium, arch check. Raw і9-file archive збережено.
 Оновлено answer/handoff, хаб, me, project log, index і тему; waiting переглянуто, нових рішень немає. Product/production без змін.
+
+## [2026-11-05] ingest | Codex: продовження тестів компонентів канвасу
+
+Capture запиту, raw і4-file archive: нові20–23,19 відкритих сценаріїв;95 tests,3 browser cases, arch check379/1602/0/45.
+Оновлено answer/handoff (детальні15–18), хаб/me/index/project log і тему; waiting без нових питань, decisions без змін.
+Product implementation/production не змінювались; початковий APP-AC1 setup failure і його виправлення задокументовано.

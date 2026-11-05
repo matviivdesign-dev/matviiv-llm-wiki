@@ -4,6 +4,8 @@ title: "module.build аудит канвасу від Codex"
 created: 2026-11-05
 updated: 2026-11-05
 sources:
+  - raw/notes/2026-11-05-codex-canvas-components-request.md
+  - raw/projects/penpot-ai/2026-11-05-codex-canvas-components-audit.md
   - raw/projects/penpot-ai/2026-11-05-codex-canvas-continuation-verification.md
   - raw/projects/penpot-ai/2026-11-05-codex-canvas-audit-continuation.md
   - raw/notes/2026-11-05-codex-canvas-audit-handoff.md
@@ -15,7 +17,7 @@ tags: [module-build, canvas, architecture, audit, performance]
 
 **Автор: Codex. Передача Claude Code:** [[module-build-codex-canvas-audit]] — пакети, переносимі probes і критерії закриття.
 
-**Поточний результат на `a04b24b`: 15 відкритих відтворених сценаріїв** —11 старих і 4 нових.
+**Поточний результат на `a04b24b`: 19 відкритих відтворених сценаріїв** — 11 з першого проходу й 8 нових.
 Два первинні сценарії (08/10) тепер проходять. Деталі продовження нижче; статус перевірено локально 05.11.
 
 Перший прохід: на **`d51d3a2`** відтворено **13 проблемних сценаріїв** у канвасі: п’ять у браузері та вісім у тестах
@@ -26,7 +28,33 @@ tags: [module-build, canvas, architecture, audit, performance]
 
 Питання Богдана дослівно: «досліди глибино архітекстуру та баши канвасу module build найди всі моливі баги і що можн фіксанути та покращити».
 
-## Продовження Codex: `a04b24b`, 05.11
+## Третій прохід Codex: компоненти й вкладена геометрія
+
+[Докази й portable probes](../../raw/projects/penpot-ai/2026-11-05-codex-canvas-components-audit.md), snapshot `a04b24b`, 05.11.
+Нові **20–23** доповнюють попередні 15 відкритих сценаріїв. Сукупно — 21 підтверджений історичний випадок,
+два вихідні сценарії вже проходять, **19 відкритих**. Попередні 15 у цьому проході не перезапускались.
+
+| ID | Відтворено | Причина та напрям виправлення |
+|---|---|---|
+| **20 / P1 / B** | Leaf nested union: x100→200; inner path уже200, outer document/native path досі100. Свіжий native calculateBool повертає200 | Зовнішній boolean рахується до оновлення native inner shape. Обчислювати залежності знизу вгору або повторно планувати до узгодженого стану |
+| **21 / P2 / B** | Pixel на centered stroke40px поза geometry box — червоний, але клік не вибирає path; клік по внутрішній частині stroke працює | Bounding prefilter відкидає точку до exact stroke test. Враховувати painted bounds і alignment |
+| **22 / P2 / B** | Pixel поза50px маскою — background, але Meta-click вибирає200px content child | underPoint враховує clipping frames, але не maskedGroup. Застосувати effective mask coverage до picking |
+| **23 / P2 / H** | Component A вкладено в main B, B має copy. Batch [rename B, recolor A] лишає nested copy червоною; зворотний порядок робить синьою. Redo зберігає помилку | syncComponents позначає B як seen до оновлення A всередині B й більше не синхронізує B. Потрібна dependency-safe propagation із cycle guard |
+
+20 перевірено після двох flush, із native geometry та незалежним fresh calculateBool; це не лише проміжний кадр.
+21/22 мають pixel controls реального Canvas. 23 використовує справжні Editor/EditSession/History без mocks;
+browser component-menu flow і одночасні Yjs peers не перевірені. 08/10 не оголошуються знову зламаними:
+їхні прості clipping/triangle cases пройшли, нові stroke/mask cases розширюють покриття.
+
+Перевірки цього проходу: **95 tests / 6 files PASS**, включно з одним defect probe; Chromium — три відтворення,
+0 pageerrors. Перший запуск APP-AC1 впав через external workspace symlinks; після локальних package links
+незмінений тест і arch check проходять: **379 modules / 1602 edges / 0 exceptions / 45 features**.
+Попередні 1437 edges були результатом іншого resolution coverage, не еволюції коду.
+
+Виправлення продукту не виконувались. Claude отримує точні завдання й acceptance в [[module-build-codex-canvas-audit]].
+Пріоритет: 15/20 — цілісність derived geometry, 23 — компонентні залежності, далі lifecycle/resources і picking.
+
+## Другий прохід Codex: `a04b24b`, 05.11
 
 [Нові докази, повні результати й код](../../raw/projects/penpot-ai/2026-11-05-codex-canvas-audit-continuation.md).
 Новий pinned WASM: `34b5f5e6ba1f`, patch `f1b2fd25254d`. **589 tests /62 files PASS**, включно з 9 probes,
@@ -35,7 +63,7 @@ tags: [module-build, canvas, architecture, audit, performance]
 
 **Повторна перевірка:** 01–07, 09, 11–13 залишаються відтворюваними. Початкові clipping/path сценарії **08/10**
 вже проходять після змін іншої сесії (`d28f657`); всі transforms/strokes/masks цим не сертифіковано.
-Разом: 17 підтверджених сценаріїв за два проходи, 2 з них більше не відтворюються у вихідному випадку, 15 відкритих.
+Після другого проходу: 17 підтверджених сценаріїв за два проходи, 2 з них більше не відтворюються у вихідному випадку, 15 відкритих.
 Номери 14 і 19 — відкинуті гіпотези, не дефекти.
 
 | ID / пріоритет | Доказ і причина | Що має перевірити fix |

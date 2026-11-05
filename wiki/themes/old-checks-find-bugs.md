@@ -4,6 +4,7 @@ title: Перенос старих перевірок знаходить спр�
 created: 2026-10-15
 updated: 2026-11-05
 sources:
+  - raw/projects/penpot-ai/2026-11-05-codex-canvas-components-audit.md
   - raw/projects/penpot-ai/2026-11-05-codex-canvas-audit-continuation.md
   - raw/projects/penpot-ai/2026-11-05-module-build-canvas-audit.md
   - raw/projects/penpot-ai/2026-11-04-figma-image-storage-sources.md
@@ -131,3 +132,8 @@ Figma high-res може бути вже зменшеним імпортом; н�
 але його тест перевіряє лише reflow/bools. Нова перевірка text measure знаходить пропущену чергу.
 Окремо загальна document queue губиться або псує geometry при споживанні Canvas однієї сторінки.
 Потрібні перевірки повноти сімейства робіт і їхніх власників, а не лише наявності окремих reset-викликів.
+
+05.11, третій прохід [[2026-11-05-module-build-canvas-audit]]: незалежні зміни властивостей у різному порядку
+дають різні nested component copies, хоча звичайні sync tests проходять. До перевірок залежностей потрібні
+перестановки незалежних операцій і кілька рівнів вкладення. Graph PASS також залежить від resolution:
+workspace links у сусідній checkout приховали частину локальних edges; незмінений APP-AC1 виявив це.
