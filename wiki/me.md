@@ -4,6 +4,7 @@ title: "Me"
 created: 2026-07-26
 updated: 2026-11-05
 sources:
+  - raw/notes/2026-11-05-module-build-agent-measure-rollout-1-2-18.md
   - raw/notes/2026-11-05-fluxo-posthog-disconnected.md
   - raw/projects/penpot-ai/2026-11-05-module-build-posthog-sentry.md
   - raw/projects/penpot-ai/2026-11-04-figma-image-storage-sources.md
@@ -180,6 +181,10 @@ tags: []
 
 05.11: агент module.build будує екрани з auto layout і вміє малювати HTML/CSS, що стають шарами (прототип етапу 2
 плану якості; не запушено) — [[module-build-agent-quality]].
+
+Мірило: найкраще, коли агент сам обирає мову — [[2026-11-05-agent-measure-languages]].
+
+Прод і Mac-апка 1.2.18: Export як у Figma — [[module-build]].
 
 31.10: у module.build за день — Design-вкладка за Figma, Live | Blender разом із Codex, ADE (свій форк ThinkRail з Claude
 по підписці, спільна пам'ять проекту) і «Почати код» на GitHub + Vercel без автодеплою; усе локально, не запушено —

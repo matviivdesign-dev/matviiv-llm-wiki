@@ -3467,3 +3467,8 @@ Postgres) → `157ec61` — `raw/notes/2026-10-29-module-build-deleted-file-stor
 
 `raw/notes/2026-11-05-module-build-agent-layouts-html.md` → [[module-build-agent-quality]] (етап 2, «Зараз», наступний крок), [[module-build-log]], [[waiting]]
 (пуш/деплой гілки), `me.md` (рядок 05.11). Нового рішення нема — вибір мови за мірилом уже в [[2026-11-03-module-build-agent-quality-measured]]; теми — без змін.
+
+## [2026-11-05] ingest | module.build: мірило агента, прод і Mac 1.2.18
+
+`raw/notes/2026-11-05-module-build-agent-measure-rollout-1-2-18.md` → [[2026-11-05-agent-measure-languages]] (нова), [[module-build-agent-quality]] (етап 1, «Зараз», наступний крок), [[module-build-log]], [[module-build]] («Зараз»), [[waiting]] (рішення за мірилом), `me.md`.
+Рішення нема: мову за замовчуванням обирає Богдан. Тема «цифри й око розходяться» — поки одне джерело, без сторінки.

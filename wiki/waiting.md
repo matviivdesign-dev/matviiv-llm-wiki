@@ -4,6 +4,7 @@ title: "Чекає на Богдана"
 created: 2026-10-12
 updated: 2026-11-05
 sources:
+  - raw/notes/2026-11-05-module-build-agent-measure-rollout-1-2-18.md
   - raw/notes/2026-11-05-fluxo-posthog-disconnected.md
   - raw/projects/penpot-ai/2026-11-05-module-build-posthog-sentry.md
   - raw/projects/penpot-ai/2026-11-03-module-build-role-pricing.md
@@ -235,6 +236,8 @@ ingest: що вирішено — закреслюється з датою й л
   «деплой» (веб і сервер, без міграції) — [raw](../raw/notes/2026-11-05-module-build-photos-vanish.md).
 - 2026-11-05 — **агент малює auto layout за замовчуванням і HTML → шари (`c240e58`, `f61bfe9`, feat/agent-auto-layout)**:
   сказати «пуш» / «деплой»; HTML за замовчуванням — лише після мірила — [raw](../raw/notes/2026-11-05-module-build-agent-layouts-html.md).
+  Мірило є (2026-11-05, `3c112dc`). Рекомендую лишити, як на гілці: агент сам обирає мову. Ти погоджуєшся і кажеш
+  «деплой», чи спершу повторні прогони? — [[2026-11-05-agent-measure-languages]].
 - 2026-11-05 — **агент у чаті відповідає коротко (`e06b4ef`, fix/agent-brief-replies)**: сказати «деплой» (лише веб) —
   [raw](../raw/notes/2026-11-05-module-build-agent-brief-replies.md).
 - 2026-11-04 — **картка файлу при наведенні на таб (`6e20b13`, feat/tab-peek)**: це Mac-апка — випускати 1.2.17?

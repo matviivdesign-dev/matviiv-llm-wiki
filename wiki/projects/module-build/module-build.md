@@ -5,6 +5,7 @@ created: 2026-10-03
 updated: 2026-11-05
 status: active
 sources:
+  - raw/notes/2026-11-05-module-build-agent-measure-rollout-1-2-18.md
   - raw/projects/penpot-ai/2026-11-05-module-build-posthog-sentry.md
   - raw/projects/penpot-ai/2026-11-04-figma-image-storage-sources.md
   - raw/projects/penpot-ai/2026-11-04-module-build-image-storage-research.md
@@ -360,6 +361,13 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
   підготувати продукт до проду і спільного використання» — де й як саме сервер, ще TBD.
 
 ## Зараз (2026-11-05)
+
+05.11 ~17:55: на проді `d24edcb` і Mac-апка 1.2.18:
+- Export як у Figma, AVIF;
+- файли одразу в Downloads;
+- шари позначаються після відпускання рамки.
+
+Мірило агента — [[2026-11-05-agent-measure-languages]]. `feat/agent-auto-layout` чекає рішення ([[module-build-log]]).
 
 Продакшен https://module.build (2026-11-01, ~18:40): `55c0453` запушено й розгорнуто, міграції 9/9, `/ready` ok;
 у ньому воркспейси, перемикання акаунтів, сесія 21 день, розшарювання файлу, `/new`, правки ревю багів
