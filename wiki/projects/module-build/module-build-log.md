@@ -2,8 +2,9 @@
 type: journal
 title: "module.build — журнал"
 created: 2026-10-03
-updated: 2026-11-04
+updated: 2026-11-05
 sources:
+  - raw/projects/penpot-ai/2026-11-05-module-build-replay-canvas.md
   - raw/projects/penpot-ai/2026-11-04-figma-image-storage-sources.md
   - raw/projects/penpot-ai/2026-11-04-module-build-image-storage-research.md
   - raw/projects/penpot-ai/2026-11-04-module-build-offsite-backup-plan.md
@@ -227,6 +228,13 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-11-05] Полотно в записах PostHog
+
+Записи сесій (живі з 05.11, `92cee35`) показували панелі, а замість полотна порожнє поле: WebGL-полотно не записувалось.
+Богдан: «мені потрібно щоб бачити баги» → `b3b8816` `recordCanvas: true` (4 кадри/с, лише коли картинка змінилась),
+сторінка приватності й e2e оновлені; на production 05.11 без перезапуску сервера. Кадр на стенді не чорний; живий
+запис у PostHog не перевірено. Джерело: `raw/projects/penpot-ai/2026-11-05-module-build-replay-canvas.md`.
 
 ## [2026-11-04] Як Figma зберігає зображення
 

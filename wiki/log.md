@@ -2480,3 +2480,8 @@ Read-only hash census і live source:400files/202contents,148,28MB repeat payloa
 
 Офіційні S3/imageHash/high-low/4096px джерела додано до відповіді про module media; backend dedup scope лишається невідомим.
 Оновлено хаб/me/index/журнал/тему; waiting без нових питань. Жодних product/production змін.
+
+## [2026-11-05] capture | module.build: полотно в записах PostHog
+
+Записано рішення Богдана й деплой `b3b8816` (recordCanvas, приватність, e2e) у raw, журнал проекту, хаб і me.
+waiting без нових питань; decisions/themes не зачеплено — рішення одного проекту, патерн в одному джерелі.
