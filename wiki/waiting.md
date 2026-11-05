@@ -4,6 +4,7 @@ title: "Чекає на Богдана"
 created: 2026-10-12
 updated: 2026-11-05
 sources:
+  - raw/notes/2026-11-05-fluxo-posthog-disconnected.md
   - raw/projects/penpot-ai/2026-11-05-module-build-posthog-sentry.md
   - raw/projects/penpot-ai/2026-11-03-module-build-role-pricing.md
   - raw/projects/penpot-ai/2026-11-03-module-build-subscription-economics.md
@@ -96,7 +97,9 @@ tags: []
 
 - [ ] 2026-11-05: [[2026-11-05-posthog-sentry-separate-from-fluxo]] — чи повідомляти користувачів module.build про запис екрана (Privacy обіцяє повідомляти про важливі зміни).
 
-- [ ] 2026-11-05: [[2026-11-05-posthog-sentry-separate-from-fluxo]] — створити org auth token Sentry і покласти в 1Password (сейф module.build, «Sentry Auth Token»), щоб завантажувати сорс-мапи.
+- [x] ~~2026-11-05: [[2026-11-05-posthog-sentry-separate-from-fluxo]] — створити org auth token Sentry і покласти в 1Password (сейф module.build, «Sentry Auth Token»), щоб завантажувати сорс-мапи.~~ Вирішено 2026-11-05: токен збережено, сорс-мапи на проді (`19d97ad`).
+
+- [ ] 2026-11-05: [[2026-11-05-posthog-sentry-separate-from-fluxo]] — чи потрібна Fluxo власна аналітика (окремий PostHog клієнта чи агенції) і чи прибрати PostHog з банера згоди fluxoreal.com.
 
 - [ ] 2026-11-03: для [[2026-11-03-module-build-subscription-economics]] вибрати напрям пілоту: власний AI користувача чи включений обмежений AI-бюджет.
   Актуальний приклад Богдана — $7 користувач / $20 адмін; це ще не затверджений тариф. Реальні AI/support/CAC треба виміряти.

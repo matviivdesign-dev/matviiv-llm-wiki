@@ -2484,4 +2484,5 @@ Read-only hash census і live source:400files/202contents,148,28MB repeat payloa
 ## [2026-11-05] capture | module.build: PostHog, записи сесій і Sentry
 
 Джерело `raw/projects/penpot-ai/2026-11-05-module-build-posthog-sentry.md`, рішення [[2026-11-05-posthog-sentry-separate-from-fluxo]]; оновлено журнал, хаб, me, waiting (+2), index.
-Теми не додано: патерн «спільний ключ між проєктами» поки в одному джерелі. Fluxo-частину записано в ddd wiki.
+Теми не додано: патерн «спільний ключ між проєктами» поки в одному джерелі. Fluxo-частина — `raw/notes/2026-11-05-fluxo-posthog-disconnected.md`
+(за словами Богдана, усе пишемо в matviiv wiki, не в ddd). Сорс-мапи Sentry на проді `19d97ad`.

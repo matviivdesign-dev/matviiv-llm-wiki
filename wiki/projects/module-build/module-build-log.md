@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-11-05
 sources:
+  - raw/notes/2026-11-05-fluxo-posthog-disconnected.md
   - raw/projects/penpot-ai/2026-11-05-module-build-posthog-sentry.md
   - raw/projects/penpot-ai/2026-11-04-figma-image-storage-sources.md
   - raw/projects/penpot-ai/2026-11-04-module-build-image-storage-research.md
@@ -233,7 +234,7 @@ tags: []
 
 [[2026-11-05-posthog-sentry-separate-from-fluxo]]: Default project PostHog тепер лише module.build (Fluxo відключено у Vercel, 500 його записів видалено); записи
 сесій з текстами, без полів вводу/canvas/консолі; Sentry EU `home-z9u` для сторінок і сервера. Прод `3cee810` (2026-11-05),
-перевірено живим записом і помилками APP-2/SERVER-2. Сорс-мапи (`19d97ad`) чекають на токен Sentry.
+перевірено живим записом і помилками APP-2/SERVER-2. Сорс-мапи сторінок на проді з `19d97ad`. Fluxo: `raw/notes/2026-11-05-fluxo-posthog-disconnected.md`.
 
 ## [2026-11-04] Як Figma зберігає зображення
 

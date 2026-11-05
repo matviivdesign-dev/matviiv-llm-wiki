@@ -6,11 +6,12 @@ updated: 2026-11-05
 status: active
 sources:
   - raw/projects/penpot-ai/2026-11-05-module-build-posthog-sentry.md
+  - raw/notes/2026-11-05-fluxo-posthog-disconnected.md
 tags: [module-build, analytics, privacy, fluxo]
 ---
 
 2026-11-05 Богдан вирішив, як module.build збирає аналітику й помилки, і розвів його з клієнтським сайтом Fluxo, що
-писав у той самий проєкт PostHog. Джерело: `raw/projects/penpot-ai/2026-11-05-module-build-posthog-sentry.md`.
+писав у той самий проєкт PostHog. Джерела: `raw/projects/penpot-ai/2026-11-05-module-build-posthog-sentry.md`, Fluxo — `raw/notes/2026-11-05-fluxo-posthog-disconnected.md`.
 Проект: [[module-build]].
 
 ## Що вирішено
@@ -27,6 +28,12 @@ tags: [module-build, analytics, privacy, fluxo]
 - Тексти в записах Богдан обрав сам замість повного маскування: записи без текстів малоінформативні.
 - Запит флагів PostHog відправляє адресу першої сторінки з токенами шерингу, тому записи вмикаються з коду, а не з UI PostHog.
 
+## Що це означає для Fluxo
+
+У Fluxo більше немає аналітики PostHog: ні воронки POC, ні лічильника переглядів для «Популярних товарів», ні опитувань.
+Ключ прибрано з Vercel `fluxoreal` (Production і Preview `poc`), прод передеплоєно; події Fluxo лишились в історії
+Default project. Банер згоди Fluxo досі може згадувати PostHog. Чи потрібна клієнту аналітика — див. [[waiting]].
+
 ## Що очікується
 
 - Записи покажуть, де люди застрягають; помилки стануть видні до скарг.
@@ -34,4 +41,5 @@ tags: [module-build, analytics, privacy, fluxo]
 
 ## Як пішло
 
-TBD — звірити після першого місяця: скільки записів, чи були корисні, які помилки знайшов Sentry.
+2026-11-05: сорс-мапи сторінок завантажуються в Sentry при збірці (прод `19d97ad`), сайт їх не віддає.
+Далі TBD — звірити після першого місяця: скільки записів, чи були корисні, які помилки знайшов Sentry.
