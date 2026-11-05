@@ -233,6 +233,8 @@ ingest: що вирішено — закреслюється з датою й л
   з прода (заблоковано автоматичним захистом сесії) — [raw](../raw/notes/2026-11-05-module-build-photos-vanish.md).
 - 2026-11-05 — **фото лишаються обводкою; учасники команди не бачать фото файлу (`7f8b00a`, fix/photos-reappear)**: сказати
   «деплой» (веб і сервер, без міграції) — [raw](../raw/notes/2026-11-05-module-build-photos-vanish.md).
+- 2026-11-05 — **агент малює auto layout за замовчуванням і HTML → шари (`c240e58`, `f61bfe9`, feat/agent-auto-layout)**:
+  сказати «пуш» / «деплой»; HTML за замовчуванням — лише після мірила — [raw](../raw/notes/2026-11-05-module-build-agent-layouts-html.md).
 - 2026-11-05 — **агент у чаті відповідає коротко (`e06b4ef`, fix/agent-brief-replies)**: сказати «деплой» (лише веб) —
   [raw](../raw/notes/2026-11-05-module-build-agent-brief-replies.md).
 - 2026-11-04 — **картка файлу при наведенні на таб (`6e20b13`, feat/tab-peek)**: це Mac-апка — випускати 1.2.17?

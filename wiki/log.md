@@ -3462,3 +3462,8 @@ Postgres) → `157ec61` — `raw/notes/2026-10-29-module-build-deleted-file-stor
 ## [2026-11-02] ingest | module.build: великі фрейми з Figma частинами
 
 `raw/notes/2026-11-02-module-build-figma-big-frames.md` → [[module-build-log]]. Хаб, `me.md` і [[waiting]] без змін.
+
+## [2026-11-05] ingest | module.build: агент малює auto layout і HTML → шари
+
+`raw/notes/2026-11-05-module-build-agent-layouts-html.md` → [[module-build-agent-quality]] (етап 2, «Зараз», наступний крок), [[module-build-log]], [[waiting]]
+(пуш/деплой гілки), `me.md` (рядок 05.11). Нового рішення нема — вибір мови за мірилом уже в [[2026-11-03-module-build-agent-quality-measured]]; теми — без змін.

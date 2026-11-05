@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-11-05
 sources:
+  - raw/notes/2026-11-05-module-build-agent-layouts-html.md
   - raw/notes/2026-11-05-fluxo-posthog-disconnected.md
   - raw/projects/penpot-ai/2026-11-05-module-build-posthog-sentry.md
   - raw/projects/penpot-ai/2026-11-04-figma-image-storage-sources.md
@@ -384,6 +385,13 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-11-05] Агент: auto layout за замовчуванням і HTML → шари
+
+Етап 2 [[module-build-agent-quality]]: `c240e58` — агент будує з layout (fill/hug, діти в порядку, як написано, тексти
+міряє полотно); `f61bfe9` — операція `html`: браузер верстає HTML/CSS в iframe-пісочниці, з цього шари з layout;
+секція лендингу на полотні 946 px проти 939 px у браузері. Гілка `feat/agent-auto-layout`, не запушено (2026-11-05) —
+`raw/notes/2026-11-05-module-build-agent-layouts-html.md`.
 
 ## [2026-11-05] PostHog із записами сесій і Sentry на проді
 
