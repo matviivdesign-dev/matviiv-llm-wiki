@@ -3472,3 +3472,9 @@ Postgres) → `157ec61` — `raw/notes/2026-10-29-module-build-deleted-file-stor
 
 `raw/notes/2026-11-05-module-build-agent-measure-rollout-1-2-18.md` → [[2026-11-05-agent-measure-languages]] (нова), [[module-build-agent-quality]] (етап 1, «Зараз», наступний крок), [[module-build-log]], [[module-build]] («Зараз»), [[waiting]] (рішення за мірилом), `me.md`.
 Рішення нема: мову за замовчуванням обирає Богдан. Тема «цифри й око розходяться» — поки одне джерело, без сторінки.
+
+## [2026-11-05] ingest | module.build: прод `470d578` — коментарі, експорт, перетягування, агент
+
+`raw/notes/2026-11-05-module-build-comments-export-drag-deploy.md` → [[module-build-log]], [[module-build]] («Зараз»), [[module-build-agent-quality]] (рішення, наступний крок),
+[[waiting]] (закреслено агента, фото, короткі відповіді; нове — Mac 1.2.19). `me.md`: рядок 05.11 і так про module.build,
+нового стану нема. Нових сторінок, рішень поза проектом і тем нема.
