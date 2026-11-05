@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-11-05
 sources:
+  - raw/notes/2026-11-05-module-build-e2e-check-all.md
   - raw/notes/2026-11-05-module-build-home-screen.md
   - raw/notes/2026-11-05-module-build-photos-like-figma.md
   - raw/notes/2026-11-05-module-build-web-update-heic.md
@@ -241,6 +242,17 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-11-05] Усі e2e, що падали, — до причини
+
+Bogdan: «все пперевіряй». Причини:
+- тести брали спільну dev-базу замість бази стенду (`506d45a`);
+- тести не знали про правила від 2026-11-02 (`d51d3a2`): підтверджена адреса для запрошення, «Історія» в меню;
+- у `analytics` був зашитий пароль;
+- не було кешу шрифтів і бінарника Electron.
+
+Тести teams, account-more, i18n, theme-a11y, fonts, analytics, desktop (32) і desktop-accounts тепер зелені. Джерело:
+`raw/notes/2026-11-05-module-build-e2e-check-all.md`.
 
 ## [2026-11-05] Не викочено: головний екран за макетом, HEIC через Color, slides.mjs
 

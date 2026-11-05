@@ -5,6 +5,7 @@ created: 2026-10-03
 updated: 2026-11-05
 status: active
 sources:
+  - raw/notes/2026-11-05-module-build-e2e-check-all.md
   - raw/notes/2026-11-05-module-build-home-screen.md
   - raw/notes/2026-11-05-module-build-rollout-1-2-17.md
   - raw/notes/2026-11-05-module-build-photos-like-figma.md
@@ -290,8 +291,9 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
 
 ## Зараз (2026-11-05)
 
-~03:45: локально `3e7241d` у `fix/after-1.2.17`, не запушено. Головний екран зроблено за макетом Home screen
-(звірено поруч), там же тести HEIC через Color і slides ([[module-build-log]]).
+~04:30: локально `d51d3a2` у `fix/after-1.2.17`, не запушено. Головний екран зроблено за макетом Home screen (звірено
+поруч), додано тести HEIC через Color і виправлено slides. Усі e2e, що падали, тепер зелені, включно з desktop
+([[module-build-log]]).
 ~03:05: на проді `ad2d72f` і Mac-апка 1.2.17 — фото як у Figma (малі копії, одразу, разом, одним файлом,
 міграція 0022), HEIC, плашка оновлення у веб-апці, фрейм у борді кліком, панель шарів без прокрутки, короткі відповіді
 агента, картка файлу при наведенні на таб ([[module-build-log]]). Перенос старих фото на проді чекає — [[waiting]].
