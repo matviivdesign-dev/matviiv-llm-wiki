@@ -2,8 +2,9 @@
 type: hub
 title: "Чекає на Богдана"
 created: 2026-10-12
-updated: 2026-11-03
+updated: 2026-11-05
 sources:
+  - raw/projects/penpot-ai/2026-11-05-image-models-research.md
   - raw/projects/penpot-ai/2026-11-03-module-build-role-pricing.md
   - raw/projects/penpot-ai/2026-11-03-module-build-subscription-economics.md
   - raw/projects/penpot-ai/2026-11-03-module-build-server-economics.md
@@ -111,6 +112,8 @@ ingest: що вирішено — закреслюється з датою й л
 
 ## module.build — новий застосунок (`~/module.build-next`)
 
+- [ ] 2026-11-05 — **замінити 4x-UltraSharp у ноді Upscale перед продажем?** Ліцензія CC-BY-NC-SA-4.0 некомерційна
+  ([[2026-11-05-module-build-image-models]]).
 - [x] ~~2026-11-05 — **пуш і деплой виправлень аудиту Codex** (`fix/canvas-audit`, HEAD `285bede`) разом із favorites
   (0023) і `a04b24b`~~ — викочено 2026-11-05: main `285bede`, міграції 24/0
   ([запис](../raw/notes/2026-11-05-canvas-audit-deploy.md)).

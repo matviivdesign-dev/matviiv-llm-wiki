@@ -2,9 +2,10 @@
 type: project
 title: "module.build — Nodes-файли (ноди, що роблять картинки; у коді — flow)"
 created: 2026-10-07
-updated: 2026-10-08
+updated: 2026-11-05
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-11-05-image-models-research.md
   - raw/projects/penpot-ai/2026-10-07-flow-research.md
   - raw/projects/penpot-ai/2026-10-07-flow-step1-session.md
   - raw/projects/penpot-ai/2026-10-07-nodes-step2-session.md
@@ -57,6 +58,8 @@ Move / Hand, масштаб, нова іконка — `279512f`); ai-store пе
 | Upscale | 2× або 4× | 4x-UltraSharp | image → image | ~7 с |
 
 У ComfyUI є ще FLUX.1 dev fp8, дві LoRA реалізму, LaMa — вузли їх поки не пропонують.
+
+Ліцензії й інші моделі (05.11): [[2026-11-05-module-build-image-models]]. 4x-UltraSharp — CC-BY-NC-SA-4.0, некомерційна; BiRefNet — MIT.
 
 ## Що вміє
 

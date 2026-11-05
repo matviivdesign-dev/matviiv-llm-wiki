@@ -2521,3 +2521,8 @@ Capture `raw/notes/2026-11-05-canvas-audit-deploy.md`: main `285bede`, мігр�
 
 Raw `raw/projects/penpot-ai/2026-11-05-flux-serverless-cost-research.md`, answer [[2026-11-05-module-build-flux-cost]]: Klein 4B на RunPod serverless ≈ $0,001–0,008 за картинку (ціни 05.11, час не виміряно).
 Застарілу ціну GEX44 у [[module-build-setup]] позначено. me/decisions/themes/waiting: рішення немає, нових фактів про Богдана й питань немає.
+
+## [2026-11-05] query | module.build: які моделі картинок можна додати
+
+Raw `raw/projects/penpot-ai/2026-11-05-image-models-research.md`, answer [[2026-11-05-module-build-image-models]]: ліцензії з Hugging Face, ціни API; лише огляд, код не змінено.
+waiting: питання про некомерційний 4x-UltraSharp у ноді Upscale. me/decisions/themes: нових фактів про Богдана немає.

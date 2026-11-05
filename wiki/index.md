@@ -19,6 +19,8 @@ tags: []
 
 ## Answers
 
+- [[2026-11-05-module-build-image-models]] — які моделі картинок можна додати: ліцензії, свій запуск чи API, ціни; пастка 4x-UltraSharp
+
 - [[2026-11-05-module-build-flux-cost]] — FLUX.2 Klein 4B з оплатою за роботу: RunPod, API BFL і постійний GPU; ліцензія й ризик диска
 
 - [[2026-11-05-module-build-canvas-audit]] — аудит Codex:19 відкритих сценаріїв; nested geometry, picking, компоненти й докази
