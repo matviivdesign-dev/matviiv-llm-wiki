@@ -2,7 +2,7 @@
 type: hub
 title: "Log"
 created: 2026-07-26
-updated: 2026-11-04
+updated: 2026-11-06
 sources:
   - raw/projects/penpot-ai/2026-11-02-module-build-server-media-research.md
   - raw/projects/penpot-ai/2026-11-02-module-build-lifecycle-research.md
@@ -3497,3 +3497,7 @@ module.build, нового стану нема. Нових сторінок, р�
 ## [2026-11-06] capture | module.build: що готове й чи все на проді
 
 `raw/notes/2026-11-06-module-build-what-is-not-on-prod.md` → [[waiting]]: питання про «все інше гуд імплементуй» закрито, три пункти про деплой закреслено (код уже в `1a532f0`), три нові. Інших сторінок це не змінює.
+
+## [2026-11-06] capture | module.build: Blender без моста чи застарий, прод `1f8ce7e`, Mac 1.2.20
+
+`raw/notes/2026-11-06-module-build-blender-and-1-2-20.md` → [[module-build-log]], [[module-build]], [[module-build-features]], [[module-build-decisions]], [[me]], [[waiting]] (питання про 1.2.20 закреслено). Кандидат у теми, не створено (поки одне джерело): тест поза прогоном застаріває непомітно. qmd не оновлював: гілка не злита.

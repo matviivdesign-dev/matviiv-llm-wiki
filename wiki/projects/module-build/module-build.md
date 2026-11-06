@@ -5,6 +5,7 @@ created: 2026-10-03
 updated: 2026-11-06
 status: active
 sources:
+  - raw/notes/2026-11-06-module-build-blender-and-1-2-20.md
   - raw/notes/2026-11-06-module-build-features-and-prod-check.md
   - raw/notes/2026-11-06-module-build-comments-visible-deploy.md
   - raw/notes/2026-11-05-module-build-comments-export-drag-deploy.md
@@ -364,6 +365,8 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
   підготувати продукт до проду і спільного використання» — де й як саме сервер, ще TBD.
 
 ## Зараз (2026-11-06)
+
+06.11 ~02:15: на проді `1f8ce7e`, Mac-застосунок 1.2.20. Нове: 3D-сторінка каже, чого бракує для Blender (міст, сам Blender, версія 5+), і тоді агент його не пропонує ([[module-build-log]]).
 
 06.11 ~00:25: на проді `1a532f0` ([[module-build-log]]):
 - бульбашки коментарів видно поза режимом коментування;

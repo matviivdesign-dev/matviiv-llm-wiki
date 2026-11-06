@@ -5,6 +5,7 @@ created: 2026-10-03
 updated: 2026-11-06
 status: active
 sources:
+  - raw/notes/2026-11-06-module-build-blender-and-1-2-20.md
   - raw/projects/penpot-ai/2026-10-03-build-session.md
   - raw/projects/penpot-ai/2026-10-04-audit-stickies-dashboard-session.md
   - raw/projects/penpot-ai/2026-10-04-load-perf-fonts-wasm-session.md
@@ -96,6 +97,13 @@ tags: []
   прототипу — лише у своєму розділі.
 - Чернетка має режими Comment і ✦ AI (лише редактори файлу): AI-коментар іде агенту з шаром і фреймом, агент відповідає в треді й
   не закриває його; кілька йдуть по черзі — [raw](../../../raw/notes/2026-11-06-module-build-features-and-prod-check.md).
+
+## Blender, коли він не може працювати (стан на 2026-11-06, `1f8ce7e`)
+
+- Планка кадру: немає моста (у браузері — завантажити застосунок), немає Blender або він старіший за 5 (посилання на blender.org), «Перевірити ще раз».
+- Агент тоді не отримує `blender_script`. Без запитів до Blender (браузер із ключем, Live) інструмент лишається, про проблему каже його помилка.
+- Просто відкрита 3D-сторінка міст не чіпає, щоб Chromium не просив дозволу. Міст до 1.2.20 мовчить, і все лишається як було.
+- Джерело: [raw](../../../raw/notes/2026-11-06-module-build-blender-and-1-2-20.md).
 
 ## Стеження за людиною (стан на 2026-11-06, `1a532f0`)
 

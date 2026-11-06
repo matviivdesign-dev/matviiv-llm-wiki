@@ -4,6 +4,7 @@ title: "Чекає на Богдана"
 created: 2026-10-12
 updated: 2026-11-06
 sources:
+  - raw/notes/2026-11-06-module-build-blender-and-1-2-20.md
   - raw/notes/2026-11-06-module-build-what-is-not-on-prod.md
   - raw/notes/2026-11-05-module-build-agent-measure-rollout-1-2-18.md
   - raw/notes/2026-11-05-fluxo-posthog-disconnected.md
@@ -242,7 +243,7 @@ ingest: що вирішено — закреслюється з датою й л
   «деплой», чи спершу повторні прогони? — [[2026-11-05-agent-measure-languages]].~~ 2026-11-05: «окей давай так» — агент сам
   обирає мову, викочено без повторних прогонів (прод `470d578`) — [raw](../raw/notes/2026-11-05-module-build-comments-export-drag-deploy.md).
 - ~~2026-11-06 — **«все інше гуд імплементуй»**: що саме мав на увазі?~~ 2026-11-06: питав, чи викотили все інше готове — [raw](../raw/notes/2026-11-06-module-build-what-is-not-on-prod.md).
-- 2026-11-06 — **Mac 1.2.20**: зміни застосунку з `b08fca1` і `2dbd5a4` чекають нової збірки, зараз 1.2.19. Збирати? — [raw](../raw/notes/2026-11-06-module-build-what-is-not-on-prod.md).
+- ~~2026-11-06 — **Mac 1.2.20**: зміни застосунку з `b08fca1` і `2dbd5a4` чекають нової збірки, зараз 1.2.19. Збирати?~~ 2026-11-06: «роби» — 1.2.20 опубліковано разом із Blender — [raw](../raw/notes/2026-11-06-module-build-blender-and-1-2-20.md).
 - 2026-11-06 — **`feat/team-branches` (`eb37399`, 02.11)**: гілки колег в ADE досі не викочено. Ще потрібно? — [raw](../raw/notes/2026-11-06-module-build-what-is-not-on-prod.md).
 - 2026-11-06 — **`scripts/media-blobs.ts --apply`**: чи старі фото вже перенесено, не перевірено: читання на проді заблокував дозвіл Claude Code. Дозволити
   звіт (лише рахує)? — [raw](../raw/notes/2026-11-06-module-build-what-is-not-on-prod.md).

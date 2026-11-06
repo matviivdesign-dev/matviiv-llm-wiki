@@ -4,6 +4,7 @@ title: "Me"
 created: 2026-07-26
 updated: 2026-11-06
 sources:
+  - raw/notes/2026-11-06-module-build-blender-and-1-2-20.md
   - raw/notes/2026-11-06-module-build-features-and-prod-check.md
   - raw/notes/2026-11-05-module-build-agent-measure-rollout-1-2-18.md
   - raw/notes/2026-11-05-fluxo-posthog-disconnected.md
@@ -179,6 +180,8 @@ tags: []
 питання до wiki — [[questions]]; збережені відповіді — `answers/`.
 
 ## Зараз (2026-11-06)
+
+06.11, ніч: Mac-застосунок module.build 1.2.20 і прод `1f8ce7e`: 3D-сторінка каже, чого бракує для Blender — [[module-build]].
 
 06.11, ніч: на проді module.build `1a532f0`: бульбашки коментарів видно поза режимом, нові замітки, стеження за людиною, AI-коментарі — [[module-build]].
 
