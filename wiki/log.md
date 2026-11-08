@@ -3462,3 +3462,8 @@ Postgres) → `157ec61` — `raw/notes/2026-10-29-module-build-deleted-file-stor
 ## [2026-11-02] ingest | module.build: великі фрейми з Figma частинами
 
 `raw/notes/2026-11-02-module-build-figma-big-frames.md` → [[module-build-log]]. Хаб, `me.md` і [[waiting]] без змін.
+
+## [2026-11-09] capture | Krita: що це за редактор
+
+Capture `raw/notes/2026-11-08-krita-research.md`, відповідь [[2026-11-08-krita]]: безкоштовний редактор для малювання (GPL-3), стабільна 5.3.4.1 на 2026-11-08.
+`me.md`, decisions, themes і [[waiting]] без змін: нових фактів про Богдана, рішень і питань немає. Сторінка `me.md` перечитана.
