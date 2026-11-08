@@ -2,9 +2,10 @@
 type: project
 title: "module.build — чи можна продавати"
 created: 2026-10-06
-updated: 2026-11-03
+updated: 2026-11-09
 status: active
 sources:
+  - raw/notes/2026-11-09-module-build-tiers-payments-idea.md
   - raw/projects/penpot-ai/2026-11-03-module-build-role-pricing.md
   - raw/projects/penpot-ai/2026-11-03-module-build-subscription-economics.md
   - raw/projects/penpot-ai/2026-11-03-module-build-server-economics.md
@@ -13,6 +14,17 @@ sources:
 tags: []
 ---
 # module.build — чи можна продавати
+
+## Ідея тарифів і оплат — 2026-11-09
+
+Лише ідея, не рішення: коду оплат немає. Джерело: `raw/notes/2026-11-09-module-build-tiers-payments-idea.md`.
+
+- **Тіри:** Full Edit $9, Dev $7, Collab $5. Новіше за приклад $7/$20. Що дає кожен тір, не визначено.
+- **Ринок зараз:** Україна, ФОП, ціна прив'язана до долара, але платіж у гривні за курсом НБУ.
+- **Варіант способів оплати:** компанії й ФОП за рахунком, українці карткою через plata by mono (1,3%), Європа й США через Paddle.
+- **У коді (6c93d4d):** одне число місць на організацію, тірів Dev і Collab немає, ШІ в ціну місця не входить.
+
+Питання — у [[waiting]].
 
 ## Підписки — 2026-11-03
 

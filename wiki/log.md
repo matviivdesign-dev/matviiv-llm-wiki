@@ -2516,3 +2516,8 @@ Capture `raw/notes/2026-11-05-claude-canvas-audit-fixes.md`: усі 19 сцен�
 
 Capture `raw/notes/2026-11-05-canvas-audit-deploy.md`: main `285bede`, міграція 0023, `/ready` 200. waiting: пункт деплою закреслено,
 додано питання про віддалену гілку `fix/canvas-hover-layers-reveal`. me/decisions/themes: нових фактів про Богдана немає.
+
+## [2026-11-09] capture | Ідея тарифів і оплат module.build
+
+Capture `raw/notes/2026-11-09-module-build-tiers-payments-idea.md`: тіри Full Edit $9, Dev $7, Collab $5 і варіант способів оплати, лише як ідея.
+Оновлено [[module-build-selling]] і waiting. me/decisions/themes: без змін, бо це ідея, а не рішення; нової сторінки немає, тож index без змін.
