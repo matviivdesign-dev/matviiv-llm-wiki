@@ -2526,3 +2526,8 @@ Capture `raw/notes/2026-11-09-module-build-tiers-payments-idea.md`: тіри Ful
 
 Відповідь [[2026-11-09-module-build-1000-paid-users]], джерело `raw/projects/penpot-ai/2026-11-09-module-build-1000-paid-users.md`. Оновлено index, [[module-build-selling]] і хаб.
 waiting без змін: перша аудиторія й пілот там із 2026-11-02. me/decisions/themes не чіпав, бо це оцінка, а не рішення. qmd не оновлював.
+
+## [2026-11-09] query | Варіанти позиціонування module.build
+
+Відповідь [[2026-11-09-module-build-positioning]], джерело `raw/projects/penpot-ai/2026-11-09-module-build-positioning.md`. Оновлено index, [[module-build-selling]] і хаб.
+waiting без змін: перша аудиторія там із 2026-11-02. me/decisions/themes не чіпав, бо варіант не обрано. Борд лендінгу не змінювався, qmd не оновлював.
