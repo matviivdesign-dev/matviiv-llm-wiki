@@ -2521,3 +2521,8 @@ Capture `raw/notes/2026-11-05-canvas-audit-deploy.md`: main `285bede`, мігр�
 
 Capture `raw/notes/2026-11-09-module-build-tiers-payments-idea.md`: тіри Full Edit $9, Dev $7, Collab $5 і варіант способів оплати, лише як ідея.
 Оновлено [[module-build-selling]] і waiting. me/decisions/themes: без змін, бо це ідея, а не рішення; нової сторінки немає, тож index без змін.
+
+## [2026-11-09] query | Чи реально 1000 платних користувачів module.build
+
+Відповідь [[2026-11-09-module-build-1000-paid-users]], джерело `raw/projects/penpot-ai/2026-11-09-module-build-1000-paid-users.md`. Оновлено index, [[module-build-selling]] і хаб.
+waiting без змін: перша аудиторія й пілот там із 2026-11-02. me/decisions/themes не чіпав, бо це оцінка, а не рішення. qmd не оновлював.

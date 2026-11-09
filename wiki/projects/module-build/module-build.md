@@ -2,7 +2,7 @@
 type: project
 title: "module.build"
 created: 2026-10-03
-updated: 2026-11-05
+updated: 2026-11-09
 status: active
 sources:
   - raw/projects/penpot-ai/2026-11-05-codex-canvas-components-audit.md
@@ -305,6 +305,8 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
 Попередній огляд: [[2026-11-04-module-build-image-storage]] —36,74% повторних байтів, план dedup/previews і перевірена схема Figma (S3/hash/variants/4096px). Production без змін.
 
 Ресурси: [[2026-11-03-module-build-server-economics]] — місткість VPS і бюджет ресурсів;10 одночасних запропоновано для пілота, максимум не виміряно.
+
+Останній огляд продажу (09.11): [[2026-11-09-module-build-1000-paid-users]] — 1000 платних місць можливі за 2–3 роки лише через команди; попит не перевірений.
 
 Тарифи: [[2026-11-03-module-build-subscription-economics]] — актуальний сценарій за запитом Богдана: $7 користувач / $20 адмін.
 Усі тарифи й витрати підтримки — гіпотези; жодної оплати не ввімкнено.

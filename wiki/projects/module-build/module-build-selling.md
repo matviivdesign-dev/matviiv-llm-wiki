@@ -5,6 +5,7 @@ created: 2026-10-06
 updated: 2026-11-09
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-11-09-module-build-1000-paid-users.md
   - raw/notes/2026-11-09-module-build-tiers-payments-idea.md
   - raw/projects/penpot-ai/2026-11-03-module-build-role-pricing.md
   - raw/projects/penpot-ai/2026-11-03-module-build-subscription-economics.md
@@ -14,6 +15,11 @@ sources:
 tags: []
 ---
 # module.build — чи можна продавати
+
+## Чи реально 1000 платних — 2026-11-09
+
+[[2026-11-09-module-build-1000-paid-users]]: за 12 місяців майже ні, за 2–3 роки можливо через команди, якщо пілот покаже
+повторну оплату. Це оцінка асистента; на 03.11 було 5 акаунтів, оплат немає.
 
 ## Ідея тарифів і оплат — 2026-11-09
 
