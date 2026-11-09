@@ -2541,3 +2541,8 @@ waiting без змін. me/decisions/themes не чіпав, бо варіан�
 
 Джерело `raw/projects/penpot-ai/2026-11-09-claude-design-competitor.md`, додано розділ у [[2026-11-09-module-build-positioning]]: відрізняє ручне редагування, а не 3D саме по собі.
 waiting без змін. me/decisions/themes не чіпав, бо варіант не обрано. Борд не змінювався, qmd не оновлював.
+
+## [2026-11-09] ingest | Викочено 06–09.11, Mac 1.2.24
+
+Джерело `raw/projects/penpot-ai/2026-11-09-module-build-delivery-11-06-to-11-09.md`, зведення [[module-build-release-2026-11-09]]. Оновлено хаб, журнал проекту, module-build-next, selling, waiting (5 пунктів), me, тему parallel-claude-sessions, index.
+decisions без змін: рішення цього періоду стосуються лише module.build і вже описані на сторінках проекту. Прод `ebec916`.

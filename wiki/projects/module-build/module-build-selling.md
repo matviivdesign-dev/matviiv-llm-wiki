@@ -5,6 +5,7 @@ created: 2026-10-06
 updated: 2026-11-09
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-11-09-module-build-delivery-11-06-to-11-09.md
   - raw/projects/penpot-ai/2026-11-09-module-build-1000-paid-users.md
   - raw/notes/2026-11-09-module-build-tiers-payments-idea.md
   - raw/projects/penpot-ai/2026-11-03-module-build-role-pricing.md
@@ -15,6 +16,11 @@ sources:
 tags: []
 ---
 # module.build — чи можна продавати
+
+## Стан продукту для продажу — 2026-11-09
+
+Enterprise-шар на проді з 07.11 (`12d2021`), перша організація є. Лише OIDC, без SCIM, на Okta й Entra не перевірено.
+Оплат у продукті немає, ціна й умови не затверджені: [[module-build-release-2026-11-09]], [[waiting]].
 
 ## Позиціонування — 2026-11-09
 

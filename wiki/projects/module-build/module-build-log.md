@@ -2,8 +2,9 @@
 type: journal
 title: "module.build — журнал"
 created: 2026-10-03
-updated: 2026-11-05
+updated: 2026-11-09
 sources:
+  - raw/projects/penpot-ai/2026-11-09-module-build-delivery-11-06-to-11-09.md
   - raw/notes/2026-11-05-canvas-audit-deploy.md
   - raw/notes/2026-11-05-claude-canvas-audit-fixes.md
   - raw/projects/penpot-ai/2026-11-05-codex-canvas-components-audit.md
@@ -234,6 +235,12 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-11-09] Викочено 06–09.11, Mac 1.2.24
+
+Прод і `main` на `ebec916`, бекап `2026-11-09-004009`, Mac 1.2.24 опубліковано. Вкладка браузера, панель під кнопкою
+лівої панелі, Recent, без точок; до цього Enterprise і SSO, два аудити, пошук шарів, олівець, Figma, великі борди.
+Зведення: [[module-build-release-2026-11-09]]. Тести точкові, повний прогін не запускався.
 
 ## [2026-11-05] Викочено: аудит Codex, favorites, user-select
 

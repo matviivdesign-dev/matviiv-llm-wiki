@@ -2,8 +2,9 @@
 type: hub
 title: "Me"
 created: 2026-07-26
-updated: 2026-11-05
+updated: 2026-11-09
 sources:
+  - raw/projects/penpot-ai/2026-11-09-module-build-delivery-11-06-to-11-09.md
   - raw/projects/penpot-ai/2026-11-05-codex-canvas-components-audit.md
   - raw/projects/penpot-ai/2026-11-05-codex-canvas-audit-continuation.md
   - raw/notes/2026-11-05-codex-canvas-audit-handoff.md
@@ -154,7 +155,11 @@ tags: []
 Хаб персональної wiki. Оновлюється після кожного ingest. Що чекає на мої рішення — [[waiting]]; контрольні
 питання до wiki — [[questions]]; збережені відповіді — `answers/`.
 
-## Зараз (2026-11-05)
+## Зараз (2026-11-09)
+
+09.11: [[module-build]] на `ebec916`, Mac 1.2.24. За чотири дні на прод пішли Enterprise і SSO, два аудити, вкладка
+браузера. Перша організація й перший вхід через Google є, платних клієнтів і оплат немає. Продуктова робота йде швидше
+за рішення, без яких продавати не можна: ціна, умови, юрист, оплата лишаються в [[waiting]]. [[module-build-release-2026-11-09]].
 
 Аудит від **Codex** готовий для **Claude Code**: [[module-build-codex-canvas-audit]]. На `a04b24b`: 19 відкритих сценаріїв; останні 4 — nested booleans, strokes, masks і component propagation.
 

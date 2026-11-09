@@ -2,9 +2,10 @@
 type: project
 title: "module.build-next — новий застосунок: що є на 2026-10-11"
 created: 2026-10-11
-updated: 2026-10-15
+updated: 2026-11-09
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-11-09-module-build-delivery-11-06-to-11-09.md
   - raw/projects/penpot-ai/2026-10-15-inspect-dashboard-export.md
   - raw/projects/penpot-ai/2026-10-15-pen-effects-layout-fields.md
   - raw/projects/penpot-ai/2026-10-15-tools-flake-library-placement.md
@@ -83,6 +84,8 @@ tags: []
 «перенеси самостійно файли мої і продовжуй», «добре прдовжуй».
 
 ## Коротко
+
+Оновлення 2026-11-09: прод `ebec916`, Mac 1.2.24; нове за 06–09.11 — [[module-build-release-2026-11-09]].
 
 Оновлення 2026-10-14: ціль 1000 одночасних користувачів зафіксована як capacity-дослідження, не як уже перевірений ліміт. Розрізнити сесії, активних редакторів у багатьох файлах і hot-document; узгодити SLO та навантажувати цільову конфігурацію. Поточні 8 synthetic clients не є доказом на 1000. [[2026-10-14-module-build-user-capacity]].
 

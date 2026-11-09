@@ -5,6 +5,7 @@ created: 2026-10-03
 updated: 2026-11-09
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-11-09-module-build-delivery-11-06-to-11-09.md
   - raw/projects/penpot-ai/2026-11-05-codex-canvas-components-audit.md
   - raw/projects/penpot-ai/2026-11-05-codex-canvas-audit-continuation.md
   - raw/notes/2026-11-05-codex-canvas-audit-handoff.md
@@ -294,7 +295,12 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
   [[module-build-setup]]). Рішення про сервер не прийнято — TBD. 2026-10-09 Богдан: «Можеш все фіксанути. І
   підготувати продукт до проду і спільного використання» — де й як саме сервер, ще TBD.
 
-## Зараз (2026-11-05)
+## Зараз (2026-11-09)
+
+Прод і `main` на `ebec916`, Mac 1.2.24 (2026-11-09): вкладка браузера як у файлі, Capture, картинки в Ref Library.
+На проді вже Enterprise і SSO; оплат немає, вузли на проді не працюють. Огляд: [[module-build-release-2026-11-09]].
+
+Нижче записи до 2026-11-05.
 
 Аудит від **Codex** готовий для **Claude Code**: [[module-build-codex-canvas-audit]]. На `a04b24b`: 19 відкритих сценаріїв; останні 4 — nested booleans, strokes, masks і component propagation.
 
@@ -454,7 +460,12 @@ retry; 356 тестів + 2 PostgreSQL-тести й ізольований brow
 Прогрес у відсотках на 2026-10-13 — [[2026-10-13-progress-percent]]. Скільки лишилось до «перенесено 1 в 1» і до
 переїзду — [[2026-10-17-module-build-remaining-estimate]] (2026-10-17: ~90 % пунктів, ~17–26 год роботи без етапу 6).
 
-## Наступний крок (записано 2026-10-13, ніч, після рамки групи й зміни пароля)
+## Наступний крок (2026-11-09)
+
+Спробувати в Mac 1.2.24 перетягування картинки в Ref Library; вирішити про Search actions, сервер із відеокартою для
+вузлів і те, що блокує продаж. Усе це в [[waiting]].
+
+Нижче записи від 2026-10-13 і пізніше, не поточний план.
 
 Архітектура, 17.10: deployment/legacy migration/off-host restore, monitoring, ширша security matrix та workload
 після узгодження targets. Черга — `module.build-next/docs/architecture/release-readiness.md`; рішення — [[waiting]].
@@ -515,6 +526,8 @@ Offline conflict policy й NFR — [[waiting]];
 ізольовані архітектурні тести за 2026-10-13 описано вище.
 
 ## Сторінки проєкту
+
+- [[module-build-release-2026-11-09]] — викочено 06–09.11: Enterprise, SSO, аудити, вкладка браузера, Mac 1.2.24; що не перевірено
 
 - [[2026-11-02-module-build-measured-optimization]] — ресурси, React, черги, 100-session workload і межі результату
 

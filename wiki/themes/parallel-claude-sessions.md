@@ -2,8 +2,9 @@
 type: theme
 title: Кілька агентів (сесії Claude і Codex) паралельно над одним проектом
 created: 2026-10-13
-updated: 2026-11-05
+updated: 2026-11-09
 sources:
+  - raw/projects/penpot-ai/2026-11-09-module-build-delivery-11-06-to-11-09.md
   - raw/projects/penpot-ai/2026-11-05-module-build-canvas-audit.md
   - raw/projects/penpot-ai/2026-10-17-module-build-next-audit.md
   - raw/projects/penpot-ai/2026-10-09-penpot-2.18.3-upgrade.md
@@ -55,6 +56,10 @@ tags: [module-build, workflow]
   `release-ci`, а lint став зеленим лише разом із чужими незакоміченими файлами. Причину shutdown-flake, яку
   архітектурний запис того ж дня називає «не доведеною», знайшов аудит (знахідка 38)
   (`raw/projects/penpot-ai/2026-10-17-module-build-next-audit.md`).
+
+- 2026-11-09 — поки одна сесія готувала Mac-реліз, інша дописала в `release-notes.md` версії 1.2.21–1.2.23 і викотила це
+  на прод; збірок із такими номерами не було, тому номер довелось звіряти із сервером (вийшла 1.2.24). Ще одна сесія
+  в той самий час комітила в ту саму гілку wiki (`raw/projects/penpot-ai/2026-11-09-module-build-delivery-11-06-to-11-09.md`).
 
 ## Що з цього випливає
 
