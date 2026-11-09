@@ -2531,3 +2531,8 @@ waiting без змін: перша аудиторія й пілот там із
 
 Відповідь [[2026-11-09-module-build-positioning]], джерело `raw/projects/penpot-ai/2026-11-09-module-build-positioning.md`. Оновлено index, [[module-build-selling]] і хаб.
 waiting без змін: перша аудиторія там із 2026-11-02. me/decisions/themes не чіпав, бо варіант не обрано. Борд лендінгу не змінювався, qmd не оновлював.
+
+## [2026-11-09] capture | 3D і ноди в дизайн-файлі як основа позиціонування
+
+Capture `raw/notes/2026-11-09-module-build-positioning-3d-nodes.md`: Богдан виправив оцінку «один файл неправда», код це підтвердив (`ebec916`). Оновлено [[2026-11-09-module-build-positioning]], index, [[module-build-selling]] і хаб.
+waiting без змін. me/decisions/themes не чіпав, бо варіант не обрано. Борд не змінювався, qmd не оновлював.
