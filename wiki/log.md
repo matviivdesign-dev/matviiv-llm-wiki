@@ -2536,3 +2536,8 @@ waiting без змін: перша аудиторія там із 2026-11-02. m
 
 Capture `raw/notes/2026-11-09-module-build-positioning-3d-nodes.md`: Богдан виправив оцінку «один файл неправда», код це підтвердив (`ebec916`). Оновлено [[2026-11-09-module-build-positioning]], index, [[module-build-selling]] і хаб.
 waiting без змін. me/decisions/themes не чіпав, бо варіант не обрано. Борд не змінювався, qmd не оновлював.
+
+## [2026-11-09] query | Claude Design як конкурент module.build
+
+Джерело `raw/projects/penpot-ai/2026-11-09-claude-design-competitor.md`, додано розділ у [[2026-11-09-module-build-positioning]]: відрізняє ручне редагування, а не 3D саме по собі.
+waiting без змін. me/decisions/themes не чіпав, бо варіант не обрано. Борд не змінювався, qmd не оновлював.

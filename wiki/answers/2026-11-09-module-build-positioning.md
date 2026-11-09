@@ -4,6 +4,7 @@ title: "module.build: варіанти позиціонування"
 created: 2026-11-09
 updated: 2026-11-09
 sources:
+  - raw/projects/penpot-ai/2026-11-09-claude-design-competitor.md
   - raw/notes/2026-11-09-module-build-positioning-3d-nodes.md
   - raw/projects/penpot-ai/2026-11-09-module-build-positioning.md
   - raw/projects/penpot-ai/2026-11-09-module-build-1000-paid-users.md
@@ -36,7 +37,7 @@ tags: [module-build, product, positioning, landing]
 |---|---|---|---|
 | 0. Усе візуальне в одному файлі (рекомендація з 09.11) | Студії, візуально складні сайти | «Design. 3D. AI images. Same file.» | Генерація потребує ComfyUI і відеокарти; Figma може наздогнати |
 | 1. Студії (рекомендація до уточнення) | Студії, сайти клієнтам | «Pitch it. Design it. Ship it.» | Загальні слова; увесь шлях має працювати без ручного порятунку |
-| 2. Без кредитів | Ті, хто вже платить за Claude | «Runs on your Claude. No credits.» | pen.dev каже те саме; Figma здешевлює докупку |
+| 2. Без кредитів | Ті, хто вже платить за Claude | «Runs on your Claude. No credits.» | pen.dev каже те саме; Figma здешевлює докупку; Claude Design теж у підписці |
 | 3. Без передачі розробнику | Незалежні дизайнери | «Stop handing off.» | Найтісніша ніша; потрібні репозиторій і Claude Code |
 | 4. Україна | Студії та ФОП в Україні | аргумент: рахунок, акт, гривня, українська | Тактика для перших клієнтів, не бренд |
 
@@ -46,3 +47,12 @@ tags: [module-build, product, positioning, landing]
 
 Перед публікацією варіанта 0 (2026-11-09): перевірити, чи працює генерація нодів на production (`COMFY_URL`) і хто платить за відеокарту;
 дати пікеру сцен показувати 3D-сторінки поточного файлу, бо зараз він бачить лише окремі 3D-файли (`ScenePicker.tsx:53`).
+
+## Claude Design (додано 2026-11-09)
+
+Богдан: «так але ж є клод дизайн». Перший розбір його не порівнював. [Джерела](../../raw/projects/penpot-ai/2026-11-09-claude-design-competitor.md); сам продукт не запускався.
+
+- З 2026-10-08 Design вийшов із бети на всіх планах, включно з Free, і живе в чаті Claude. Генерацією дизайну за запитом module.build не виграє.
+- Anthropic пише про прототипи з 3D і шейдерами, тож 3D саме по собі не відрізняє. Відрізняє ручне редагування: шари, сцена з об'єктами, граф нодів.
+- Заголовок варіанта 0 лишається, абзац під ним: «UI, 3D scenes and node-built images are pages of one file, and all of it stays editable by hand: real layers, a scene you can move, nodes you can rewire.»
+- Ризик платформи: агент module.build працює на Claude Code, постачальник тепер ще й конкурент.
