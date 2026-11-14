@@ -2546,3 +2546,8 @@ waiting без змін. me/decisions/themes не чіпав, бо варіан�
 
 Джерело `raw/projects/penpot-ai/2026-11-09-module-build-delivery-11-06-to-11-09.md`, зведення [[module-build-release-2026-11-09]]. Оновлено хаб, журнал проекту, module-build-next, selling, waiting (5 пунктів), me, тему parallel-claude-sessions, index.
 decisions без змін: рішення цього періоду стосуються лише module.build і вже описані на сторінках проекту. Прод `ebec916`.
+
+## [2026-11-14] ingest | Новий ADE, хоткеї, MCP з термінала
+
+Джерело `raw/projects/penpot-ai/2026-11-14-module-build-ade-pipeline-hotkeys-mcp.md`, зведення [[module-build-ade-mcp-2026-11-14]]. Оновлено хаб, журнал проєкту, waiting (4 пункти), me, index.
+decisions без змін: рішення стосуються лише module.build. themes без змін: нового патерну з двох джерел не побачив. Прод `617277a4`.

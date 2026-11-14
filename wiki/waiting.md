@@ -2,8 +2,9 @@
 type: hub
 title: "Чекає на Богдана"
 created: 2026-10-12
-updated: 2026-11-09
+updated: 2026-11-14
 sources:
+  - raw/projects/penpot-ai/2026-11-14-module-build-ade-pipeline-hotkeys-mcp.md
   - raw/projects/penpot-ai/2026-11-09-module-build-delivery-11-06-to-11-09.md
   - raw/notes/2026-11-09-module-build-tiers-payments-idea.md
   - raw/projects/penpot-ai/2026-11-03-module-build-role-pricing.md
@@ -116,6 +117,14 @@ ingest: що вирішено — закреслюється з датою й л
 
 ## module.build — новий застосунок (`~/module.build-next`)
 
+- [ ] 2026-11-14 — **Mac-реліз із новим ADE й MCP-адресою:** робити? Зібраний dmg із ними ще не перевірено, оновлення
+  піде всім, у кого стоїть застосунок; MCP-гілка `feat/mcp-connect` ще не в `main`. [[module-build-ade-mcp-2026-11-14]].
+- [ ] 2026-11-14 — **Shift + G:** зараз ховає сітки макета разом із напрямними (як Command + апостроф). Так і треба,
+  чи лише сітки, чи піксельну сітку? І чи міняти Shift + G на дошці, де він досі розгруповує?
+- [ ] 2026-11-14 — **новий ADE далі:** Claude радить зупинити функції заради паритету з ThinkRail і Orca та тиждень
+  працювати в ньому на Mentorex; рішення за Богданом. Тестовий профіль лежить у тимчасовій папці — перенести?
+- [ ] 2026-11-14 — **MCP:** чи потрібен вибір файлу з термінала й робота без чату «Claude Code on this computer»;
+  спробувати з VS Code, Codex або Cursor.
 - [ ] 2026-11-09 — **Search actions:** робити першу версію (кнопка `…` під панеллю інструментів, ⌘/, близько 45 дій)?
   Ескіз: `raw/assets/2026-11-09-module-build-search-actions.png`, [[module-build-release-2026-11-09]].
 - [ ] 2026-11-09 — **спробувати в Mac 1.2.24 руками:** перетягнути картинку з Pinterest у Ref Library і зробити Capture

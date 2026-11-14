@@ -2,7 +2,7 @@
 type: hub
 title: "Index"
 created: 2026-07-26
-updated: 2026-11-05
+updated: 2026-11-14
 sources: []
 tags: []
 ---
@@ -153,6 +153,7 @@ _Порожньо._
 - [[module-build-renderer]] — WebGL-полотно і власна збірка render-wasm: хук, виміри, регресії, як перезібрати
 - [[module-build-editor-panels]] — макети панелей і дашборду з Claude Design (2026-10-09…10), злито в `main` 2026-10-10
 - [[module-build-figma-import]] — перенос з Figma: Penpot Exporter, ⌘C/⌘V з буфера, плагін «Copy to module.build», «module.build link»
+- [[module-build-ade-mcp-2026-11-14]] — 13–14.11: новий ADE в `main` без Mac-релізу, хоткеї на проді, MCP з термінала, як MCP у Figma
 - [[module-build-release-2026-11-09]] — викочено 06–09.11: Enterprise, SSO, аудити, вкладка браузера, Mac 1.2.24; що не перевірено
 - [[module-build-selling]] — чи можна продавати: так (MPL-2.0) за чотирьох умов — назва, відкриті патчі, Claude за правилами, ліцензії
 - [[module-build-animate]] — режим Animate: анімації з меню, ключові кадри як в After Effects, таймлайн, експорт відео

@@ -2,8 +2,9 @@
 type: hub
 title: "Me"
 created: 2026-07-26
-updated: 2026-11-09
+updated: 2026-11-14
 sources:
+  - raw/projects/penpot-ai/2026-11-14-module-build-ade-pipeline-hotkeys-mcp.md
   - raw/projects/penpot-ai/2026-11-09-module-build-delivery-11-06-to-11-09.md
   - raw/projects/penpot-ai/2026-11-05-codex-canvas-components-audit.md
   - raw/projects/penpot-ai/2026-11-05-codex-canvas-audit-continuation.md
@@ -155,7 +156,13 @@ tags: []
 Хаб персональної wiki. Оновлюється після кожного ingest. Що чекає на мої рішення — [[waiting]]; контрольні
 питання до wiki — [[questions]]; збережені відповіді — `answers/`.
 
-## Зараз (2026-11-09)
+## Зараз (2026-11-14)
+
+14.11: у [[module-build]] Богдан замінює ADE власним (порт PurpleFlow), злив його в `main` і просить MCP, щоб агент із
+термінала чи VS Code працював у відкритому файлі; хоткеї як у Figma вже на проді. Mac-релізу з цим ще немає.
+Огляд: [[module-build-ade-mcp-2026-11-14]].
+
+Нижче записи до 2026-11-09.
 
 09.11: [[module-build]] на `ebec916`, Mac 1.2.24. За чотири дні на прод пішли Enterprise і SSO, два аудити, вкладка
 браузера. Перша організація й перший вхід через Google є, платних клієнтів і оплат немає. Продуктова робота йде швидше
