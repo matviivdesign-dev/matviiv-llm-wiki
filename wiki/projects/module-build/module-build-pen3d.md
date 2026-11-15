@@ -6,6 +6,7 @@ updated: 2026-11-15
 status: active
 sources:
   - raw/projects/penpot-ai/2026-11-15-module-build-3d-styles-session.md
+  - raw/projects/penpot-ai/2026-11-15-module-build-3d-spline-ink-session.md
   - raw/projects/penpot-ai/2026-11-15-module-build-3d-light-max-soft-session.md
   - raw/projects/penpot-ai/2026-11-15-module-build-3d-palette-flicker-session.md
   - raw/projects/penpot-ai/2026-11-15-module-build-3d-artist-deploy-session.md
@@ -104,6 +105,10 @@ Live-сцени: гілка `feat/3d-states`, коміт `b0e66d87` (2026-11-15)
   надувний глянець, скло й метал, ізометрична діорама, неон, монохромна скульптура, папір), сталий для сторінки,
   з палітрою того ж тону. Чотири однакові запити дали чотири різні сцени; ізометричні діорами — найближче до Spline.
   Затемнення в місцях дотику (GTAO) спробував і відкинув — брудні ореоли.
+- **Контур і сцена зі Spline** (`fc907bf3`, `3d633c08`, та сама гілка, 2026-11-15, локально; джерело `raw/projects/penpot-ai/2026-11-15-module-build-3d-spline-ink-session.md`):
+  на «примітивно і по-дитячому» повторив сцену Spline «Interactive Workspace» руками в модулі — бракувало контуру.
+  Додав шар «Контур», тіні у відтінку фону і стиль «illustrated ink»; агент робить у ньому стіл, підвіконня, кіоск.
+  Слабке: дрібно в кадрі, тіні слабші за Spline.
 - Список відмінностей від Spline, узятий у роботу, закрито (2026-11-15). Чернетка у Spline —
   файл «Balloon Experience» в обліковому записі Богдана.
 

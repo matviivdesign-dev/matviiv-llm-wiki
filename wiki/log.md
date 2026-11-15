@@ -2631,3 +2631,8 @@ decisions і themes без змін. me, хаб проєкту й index не о�
 
 Джерело `raw/projects/penpot-ai/2026-11-15-module-build-3d-styles-session.md` і дві картинки в `raw/assets/`. Оновлено [[module-build-pen3d]], журнал проєкту, waiting (уточнено).
 decisions і themes без змін. me, хаб проєкту й index не оновлював. qmd не оновлював.
+
+## [2026-11-15] capture | 3D: сцена зі Spline, контур
+
+Джерело `raw/projects/penpot-ai/2026-11-15-module-build-3d-spline-ink-session.md` і п'ять картинок у `raw/assets/`. Оновлено [[module-build-pen3d]], журнал проєкту, waiting (уточнено).
+decisions і themes без змін. me, хаб проєкту й index не оновлював. qmd не оновлював.
