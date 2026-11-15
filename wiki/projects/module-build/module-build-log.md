@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-11-15
 sources:
+  - raw/projects/penpot-ai/2026-11-15-module-build-3d-live-tools-session.md
   - raw/projects/penpot-ai/2026-11-15-module-build-3d-next-session.md
   - raw/projects/penpot-ai/2026-11-14-module-build-ade-pipeline-hotkeys-mcp.md
   - raw/projects/penpot-ai/2026-11-09-module-build-delivery-11-06-to-11-09.md
@@ -237,6 +238,12 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-11-15] 3D: нові інструменти Live-сцени
+
+Коміт `960b1fa6` на `feat/3d-next` (локально): текст, фігури з SVG, картинки, моделі .glb, вибір кількох об'єктів,
+вирівнювання, група, масив, реакції, готові матеріали й світло, таймлайн із ключами. Тест `pen3d-tools.mjs` 25/25.
+Деталі: [[module-build-pen3d]], джерело `raw/projects/penpot-ai/2026-11-15-module-build-3d-live-tools-session.md`.
 
 ## [2026-11-15] 3D: п'ять кроків на гілці `feat/3d-next`
 

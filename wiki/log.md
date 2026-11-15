@@ -2561,3 +2561,8 @@ decisions без змін: Богдан рішень не приймав. themes
 
 Джерело `raw/projects/penpot-ai/2026-11-15-module-build-3d-next-session.md`. Оновлено [[module-build-pen3d]], хаб, журнал проєкту, gotchas, waiting (3 пункти), index.
 decisions і themes без змін: рішень Богдан не приймав, нового патерну з двох джерел не побачив. me без змін: гілка не злита, стан проєкту той самий. qmd не оновлював.
+
+## [2026-11-15] ingest | 3D у module.build: нові інструменти Live-сцени
+
+Джерело `raw/projects/penpot-ai/2026-11-15-module-build-3d-live-tools-session.md`. Оновлено [[module-build-pen3d]], журнал проєкту, waiting (1 закрито, 1 додано), index.
+decisions і themes без змін: рішень Богдан не приймав, нового патерну не побачив. me і хаб без змін: гілка не злита. qmd не оновлював.

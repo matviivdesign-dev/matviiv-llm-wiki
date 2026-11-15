@@ -4,6 +4,7 @@ title: "Чекає на Богдана"
 created: 2026-10-12
 updated: 2026-11-15
 sources:
+  - raw/projects/penpot-ai/2026-11-15-module-build-3d-live-tools-session.md
   - raw/projects/penpot-ai/2026-11-15-module-build-3d-next-session.md
   - raw/notes/2026-11-15-vps-self-hosting-and-module-build-safety.md
   - raw/projects/penpot-ai/2026-11-14-module-build-ade-pipeline-hotkeys-mcp.md
@@ -121,7 +122,8 @@ ingest: що вирішено — закреслюється з датою й л
 
 - 2026-11-15 — Гілка `feat/3d-next` ([[module-build-pen3d]]): зливати в `main` і викочувати? Потрібні викат сервера (приймання .glb) і Mac-реліз (міст).
 - 2026-11-15 — Прев'ю анімації Blender падає на проді з 08.11. Виправлення `8285c3c0` послаблює пісочницю на одну службу: випустити окремо й раніше за решту гілки?
-- 2026-11-15 — Чи потрібні .glb у Live-сцені й відео через Cycles (зараз лише EEVEE)?
+- 2026-11-15 — ~~Чи потрібні .glb у Live-сцені~~ — зроблено 2026-11-15 (`960b1fa6`, [[module-build-pen3d]]). Відео через Cycles (зараз лише EEVEE) — досі питання.
+- 2026-11-15 — Live-сцена 3D: що з незробленого потрібне — булеві операції, інші шрифти для тексту, нові типи в рендері Blender?
 
 - [ ] 2026-11-15 — **огляд сервера:** розблокувати 1Password, щоб Claude зайшов на сервер лише на читання і звірив
   копії, автооновлення й диск: 15.11 SSH-ключ двічі не підписався. [[2026-11-15-own-vps-and-module-build-safety]].
