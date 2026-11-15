@@ -2,8 +2,9 @@
 type: hub
 title: "Me"
 created: 2026-07-26
-updated: 2026-11-14
+updated: 2026-11-15
 sources:
+  - raw/notes/2026-11-15-vps-self-hosting-and-module-build-safety.md
   - raw/projects/penpot-ai/2026-11-14-module-build-ade-pipeline-hotkeys-mcp.md
   - raw/projects/penpot-ai/2026-11-09-module-build-delivery-11-06-to-11-09.md
   - raw/projects/penpot-ai/2026-11-05-codex-canvas-components-audit.md
@@ -156,7 +157,11 @@ tags: []
 Хаб персональної wiki. Оновлюється після кожного ingest. Що чекає на мої рішення — [[waiting]]; контрольні
 питання до wiki — [[questions]]; збережені відповіді — `answers/`.
 
-## Зараз (2026-11-14)
+## Зараз (2026-11-15)
+
+15.11: Богдан розбирається, чи замінити Vercel і Supabase власним VPS, і попросив оглянути безпеку сервера
+[[module-build]]. Рішень немає; головна діра — копії лежать на тому ж диску.
+Огляд: [[2026-11-15-own-vps-and-module-build-safety]].
 
 14.11: у [[module-build]] Богдан замінює ADE власним (порт PurpleFlow), злив його в `main` і просить MCP, щоб агент із
 термінала чи VS Code працював у відкритому файлі; хоткеї як у Figma вже на проді. Mac-релізу з цим ще немає.

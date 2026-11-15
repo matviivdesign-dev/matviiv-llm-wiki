@@ -2,8 +2,9 @@
 type: hub
 title: "Чекає на Богдана"
 created: 2026-10-12
-updated: 2026-11-14
+updated: 2026-11-15
 sources:
+  - raw/notes/2026-11-15-vps-self-hosting-and-module-build-safety.md
   - raw/projects/penpot-ai/2026-11-14-module-build-ade-pipeline-hotkeys-mcp.md
   - raw/projects/penpot-ai/2026-11-09-module-build-delivery-11-06-to-11-09.md
   - raw/notes/2026-11-09-module-build-tiers-payments-idea.md
@@ -116,6 +117,15 @@ ingest: що вирішено — закреслюється з датою й л
 - 2026-10-23 — Вибір кадрів із досліду [[2026-10-23-pomalu-3d-ai-experiments]]: які зберігати як напрям після окремого QA проєкції тексту. Поточні AI-серії не записані як прийняті майстри; команда зберегти експерименти не є прийманням.
 
 ## module.build — новий застосунок (`~/module.build-next`)
+
+- [ ] 2026-11-15 — **огляд сервера:** розблокувати 1Password, щоб Claude зайшов на сервер лише на читання і звірив
+  копії, автооновлення й диск: 15.11 SSH-ключ двічі не підписався. [[2026-11-15-own-vps-and-module-build-safety]].
+- [ ] 2026-11-15 — **зовнішні копії:** вмикати Storage Box і другу копію в іншої компанії (Backblaze B2 або
+  Cloudflare R2)? Продовжує питання від 2026-11-03 про рахунок Hetzner і план від 04.11.
+- [ ] 2026-11-15 — **доступи:** чи є двофакторний вхід у Hetzner, GoDaddy й GitHub і чи лежить копія
+  `BETTER_AUTH_SECRET` у 1Password?
+- [ ] 2026-11-15 — **окремий VPS із Coolify** для власних проєктів і тестових адрес замість Vercel: робити? Богдан
+  лише розпитував; сервер купує він, решту налаштовує Claude.
 
 - [ ] 2026-11-14 — **Mac-реліз із новим ADE й MCP-адресою:** робити? Зібраний dmg із ними ще не перевірено, оновлення
   піде всім, у кого стоїть застосунок; MCP-гілка `feat/mcp-connect` ще не в `main`. [[module-build-ade-mcp-2026-11-14]].

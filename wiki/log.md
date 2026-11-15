@@ -2551,3 +2551,8 @@ decisions без змін: рішення цього періоду стосую
 
 Джерело `raw/projects/penpot-ai/2026-11-14-module-build-ade-pipeline-hotkeys-mcp.md`, зведення [[module-build-ade-mcp-2026-11-14]]. Оновлено хаб, журнал проєкту, waiting (4 пункти), me, index.
 decisions без змін: рішення стосуються лише module.build. themes без змін: нового патерну з двох джерел не побачив. Прод `617277a4`.
+
+## [2026-11-15] capture | Свій VPS і безпека сервера module.build
+
+Джерело `raw/notes/2026-11-15-vps-self-hosting-and-module-build-safety.md`, відповідь [[2026-11-15-own-vps-and-module-build-safety]]. Оновлено хаб, waiting (4 пункти), me, index.
+decisions без змін: Богдан рішень не приймав. themes без змін: нового патерну з двох джерел не побачив. Сервер не оглянуто: SSH-ключ не підписався.

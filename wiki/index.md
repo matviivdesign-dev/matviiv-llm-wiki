@@ -2,7 +2,7 @@
 type: hub
 title: "Index"
 created: 2026-07-26
-updated: 2026-11-14
+updated: 2026-11-15
 sources: []
 tags: []
 ---
@@ -18,6 +18,8 @@ tags: []
 - [[questions]] — 10 контрольних питань до wiki і результати перевірок на Lint
 
 ## Answers
+
+- [[2026-11-15-own-vps-and-module-build-safety]] — свій VPS замість Vercel і Supabase: ціна, ризики; вісім слабких місць сервера module.build і кроки
 
 - [[2026-11-05-module-build-canvas-audit]] — аудит Codex:19 відкритих сценаріїв; nested geometry, picking, компоненти й докази
 

@@ -2,9 +2,10 @@
 type: project
 title: "module.build"
 created: 2026-10-03
-updated: 2026-11-14
+updated: 2026-11-15
 status: active
 sources:
+  - raw/notes/2026-11-15-vps-self-hosting-and-module-build-safety.md
   - raw/projects/penpot-ai/2026-11-14-module-build-ade-pipeline-hotkeys-mcp.md
   - raw/projects/penpot-ai/2026-11-09-module-build-delivery-11-06-to-11-09.md
   - raw/projects/penpot-ai/2026-11-05-codex-canvas-components-audit.md
@@ -318,6 +319,8 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
 Попередній огляд: [[2026-11-04-module-build-image-storage]] —36,74% повторних байтів, план dedup/previews і перевірена схема Figma (S3/hash/variants/4096px). Production без змін.
 
 Ресурси: [[2026-11-03-module-build-server-economics]] — місткість VPS і бюджет ресурсів;10 одночасних запропоновано для пілота, максимум не виміряно.
+
+Безпека сервера (15.11): [[2026-11-15-own-vps-and-module-build-safety]] — вісім слабких місць, перше — копії на тому ж диску; сам сервер не оглянуто.
 
 Останній огляд продажу (09.11): [[2026-11-09-module-build-1000-paid-users]] — 1000 платних місць можливі за 2–3 роки лише через команди; попит не перевірений.
 Позиціонування (09.11): [[2026-11-09-module-build-positioning]] — п'ять варіантів, головний: дизайн, 3D і ноди в одному файлі; не обрано.
