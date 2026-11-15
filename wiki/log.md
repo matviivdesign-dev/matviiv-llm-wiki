@@ -2596,3 +2596,8 @@ decisions і themes без змін. me, хаб проєкту й index не о�
 
 Джерело `raw/projects/penpot-ai/2026-11-15-module-build-3d-effects-cameras-pen-session.md`. Оновлено [[module-build-pen3d]], журнал проєкту, waiting (уточнено питання).
 decisions і themes без змін. me, хаб проєкту й index не оновлював. qmd не оновлював.
+
+## [2026-11-15] capture | 3D: feat/3d-states злито в main і викочено
+
+Джерело `raw/projects/penpot-ai/2026-11-15-module-build-3d-states-deploy-session.md`. Оновлено [[module-build-pen3d]], журнал проєкту, waiting (закреслено питання про злиття).
+decisions і themes без змін. me, хаб проєкту й index не оновлював. qmd не оновлював.

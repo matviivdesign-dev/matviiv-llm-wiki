@@ -5,6 +5,7 @@ created: 2026-10-07
 updated: 2026-11-15
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-11-15-module-build-3d-states-deploy-session.md
   - raw/projects/penpot-ai/2026-11-15-module-build-3d-effects-cameras-pen-session.md
   - raw/projects/penpot-ai/2026-11-15-module-build-3d-material-layers-session.md
   - raw/projects/penpot-ai/2026-11-15-module-build-3d-states-events-session.md
@@ -71,6 +72,9 @@ Live-сцени: гілка `feat/3d-states`, коміт `b0e66d87` (2026-11-15)
   й розмиття грубі.
 - **Перо** (`807c02c3`, 2026-11-15, там само): клацання по підлозі — кути контуру, Enter робить плоску фігуру з
   товщиною. Перевірено 2026-11-15: `pen3d-pen.mjs` 10/10. Нема: кривих, прилипання до сітки, гарячої клавіші.
+- **Злито й викочено 2026-11-15** за словом Богдана «commit, push і deploy»: `main` і сервер на `fd774858`
+  (стани, події, шари, ефекти, камери, перо). На проді руками не пробувано; Mac-застосунок не перевипускався
+  (джерело `raw/projects/penpot-ai/2026-11-15-module-build-3d-states-deploy-session.md`).
 - Список відмінностей від Spline, узятий у роботу, закрито (2026-11-15). Чернетка у Spline —
   файл «Balloon Experience» в обліковому записі Богдана.
 
