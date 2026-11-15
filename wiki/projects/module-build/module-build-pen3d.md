@@ -5,6 +5,7 @@ created: 2026-10-07
 updated: 2026-11-15
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-11-15-module-build-3d-merged-to-main.md
   - raw/projects/penpot-ai/2026-11-15-module-build-3d-solids-blender-session.md
   - raw/projects/penpot-ai/2026-11-15-module-build-3d-live-tools-session.md
   - raw/projects/penpot-ai/2026-11-15-module-build-3d-next-session.md
@@ -47,7 +48,7 @@ tags: []
 **Blender-режим** (з 31.10): агент пише скрипт, міст на комп'ютері запускає Blender у пісочниці, Cycles дає кадр;
 є бібліотека помічників, звіт про об'єкти, прев'ю анімації. З 14.11 сцена йде в застосунок Make.
 
-Гілка `feat/3d-next` у `~/module.build-next-3d` (2026-11-15, локально, не злито й не викочено):
+Гілка `feat/3d-next` у `~/module.build-next-3d`: злито в `main` 2026-11-15 (`10972d5e`), на сервер не викочено, Mac-релізу не було (`raw/projects/penpot-ai/2026-11-15-module-build-3d-merged-to-main.md`):
 
 | Коміт | Що |
 |---|---|

@@ -2571,3 +2571,8 @@ decisions і themes без змін: рішень Богдан не прийма
 
 Джерело `raw/projects/penpot-ai/2026-11-15-module-build-3d-solids-blender-session.md`. Оновлено [[module-build-pen3d]], журнал проєкту, waiting (1 закрито, 1 додано).
 decisions і themes без змін: рішень Богдан не приймав, нового патерну не побачив. me, хаб та index без змін: гілка не злита. qmd не оновлював.
+
+## [2026-11-15] capture | 3D у module.build: гілку злито в main
+
+Джерело `raw/projects/penpot-ai/2026-11-15-module-build-3d-merged-to-main.md`. Оновлено [[module-build-pen3d]], журнал проєкту, waiting (2 закрито, 1 уточнено).
+decisions, themes, me, хаб та index без змін: на проді нічого не змінилось. qmd не оновлював.
