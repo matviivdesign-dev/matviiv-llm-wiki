@@ -5,6 +5,7 @@ created: 2026-10-07
 updated: 2026-11-15
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-11-15-module-build-3d-material-layers-session.md
   - raw/projects/penpot-ai/2026-11-15-module-build-3d-states-events-session.md
   - raw/projects/penpot-ai/2026-11-15-module-build-3d-deploy-mac-1.2.34.md
   - raw/projects/penpot-ai/2026-11-15-module-build-3d-merged-to-main.md
@@ -57,7 +58,12 @@ Live-сцени: гілка `feat/3d-states`, коміт `b0e66d87` (2026-11-15)
 - Перевірено 2026-11-15 на стенді: `pen3d-states.mjs` 16/16, `pen3d-tools.mjs` зелений.
 - Не перевірено: на справжньому сайті й у Present. Нема: перейменування стану, подій прокрутки й перетягування,
   станів у рендері Blender; колір стану не діє на групи й моделі.
-- Далі зі списку відмінностей від Spline: шари матеріалу, ефекти, кілька камер, перо. Чернетка у Spline —
+- **Шари матеріалу** (друге перенесене, коміт `af2c2511`, 2026-11-15, та сама гілка, локально; джерело `raw/projects/penpot-ai/2026-11-15-module-build-3d-material-layers-session.md`):
+  до 8 шарів поверх кольору матеріалу — колір, градієнт, шум, обідок (френель), веселка; у кожного непрозорість,
+  змішування, світіння. Шари вставлено в шейдер перед освітленням, тож відблиски й скло працюють. Розділ «Шари
+  матеріалу» у Design. Перевірено на стенді 2026-11-15: `pen3d-material-layers.mjs` 6/6 і кадр оком. Нема: Matcap,
+  Displace, Toon, Outline, перетягування порядку шарів, шарів у рендері Blender.
+- Далі зі списку відмінностей від Spline: ефекти, кілька камер, перо. Чернетка у Spline —
   файл «Balloon Experience» в обліковому записі Богдана.
 
 ## Blender-режим і п'ять кроків (2026-11-15)

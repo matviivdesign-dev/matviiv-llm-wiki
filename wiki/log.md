@@ -2586,3 +2586,8 @@ decisions і themes без змін. me, хаб та index не оновлюва
 
 Джерело `raw/projects/penpot-ai/2026-11-15-module-build-3d-states-events-session.md`. Оновлено [[module-build-pen3d]], журнал проєкту, waiting (2 нових), index.
 decisions і themes без змін. me і хаб проєкту не оновлював (хаб веде інша сесія). qmd не оновлював.
+
+## [2026-11-15] capture | 3D: шари матеріалу за зразком Spline
+
+Джерело `raw/projects/penpot-ai/2026-11-15-module-build-3d-material-layers-session.md`. Оновлено [[module-build-pen3d]], журнал проєкту, waiting (уточнено питання).
+decisions і themes без змін. me, хаб проєкту й index не оновлював. qmd не оновлював.
