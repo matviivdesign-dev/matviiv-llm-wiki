@@ -2591,3 +2591,8 @@ decisions і themes без змін. me і хаб проєкту не оновл
 
 Джерело `raw/projects/penpot-ai/2026-11-15-module-build-3d-material-layers-session.md`. Оновлено [[module-build-pen3d]], журнал проєкту, waiting (уточнено питання).
 decisions і themes без змін. me, хаб проєкту й index не оновлював. qmd не оновлював.
+
+## [2026-11-15] capture | 3D: ефекти, камери й перо за зразком Spline
+
+Джерело `raw/projects/penpot-ai/2026-11-15-module-build-3d-effects-cameras-pen-session.md`. Оновлено [[module-build-pen3d]], журнал проєкту, waiting (уточнено питання).
+decisions і themes без змін. me, хаб проєкту й index не оновлював. qmd не оновлював.

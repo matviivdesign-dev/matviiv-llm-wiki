@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-11-15
 sources:
+  - raw/projects/penpot-ai/2026-11-15-module-build-3d-effects-cameras-pen-session.md
   - raw/projects/penpot-ai/2026-11-15-module-build-3d-material-layers-session.md
   - raw/projects/penpot-ai/2026-11-15-module-build-3d-states-events-session.md
   - raw/projects/penpot-ai/2026-11-15-module-build-3d-deploy-mac-1.2.34.md
@@ -243,6 +244,11 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## 2026-11-15 — 3D: ефекти, камери, перо (за Spline)
+
+Коміти `05d565a1` і `807c02c3` у гілці `feat/3d-states`, локально. Тести `pen3d-effects-cameras.mjs` 20/20 і
+`pen3d-pen.mjs` 10/10 на стенді. Деталі — [[module-build-pen3d]].
 
 ## 2026-11-15 — 3D: шари матеріалу (за Spline)
 
