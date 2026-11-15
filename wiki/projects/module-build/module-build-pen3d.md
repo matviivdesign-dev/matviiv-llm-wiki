@@ -7,6 +7,7 @@ status: active
 sources:
   - raw/projects/penpot-ai/2026-11-15-module-build-3d-styles-session.md
   - raw/projects/penpot-ai/2026-11-15-module-build-3d-spline-ink-session.md
+  - raw/projects/penpot-ai/2026-11-15-module-build-3d-frame-light-outline-session.md
   - raw/projects/penpot-ai/2026-11-15-module-build-3d-light-max-soft-session.md
   - raw/projects/penpot-ai/2026-11-15-module-build-3d-palette-flicker-session.md
   - raw/projects/penpot-ai/2026-11-15-module-build-3d-artist-deploy-session.md
@@ -109,6 +110,10 @@ Live-сцени: гілка `feat/3d-states`, коміт `b0e66d87` (2026-11-15)
   на «примітивно і по-дитячому» повторив сцену Spline «Interactive Workspace» руками в модулі — бракувало контуру.
   Додав шар «Контур», тіні у відтінку фону і стиль «illustrated ink»; агент робить у ньому стіл, підвіконня, кіоск.
   Слабке: дрібно в кадрі, тіні слабші за Spline.
+- **Кадр, світло збоку, агент знає про контур** (`dd7d5e41`, `dfad7cd6`, та сама гілка, 2026-11-15, локально; джерело
+  `raw/projects/penpot-ai/2026-11-15-module-build-3d-frame-light-outline-session.md`): рамка заповнює ~77 % кадру
+  (було 55–59 %), ключове світло з боку, тож тіні видно; агент тепер сам ставить контур. Слабке: на столі агент
+  знову відсунув камеру (~60 %). Богдан хоче «1в1» зі Spline — точні значення дасть лише Remix, підписка пізніше.
 - Список відмінностей від Spline, узятий у роботу, закрито (2026-11-15). Чернетка у Spline —
   файл «Balloon Experience» в обліковому записі Богдана.
 

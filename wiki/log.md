@@ -2636,3 +2636,8 @@ decisions і themes без змін. me, хаб проєкту й index не о�
 
 Джерело `raw/projects/penpot-ai/2026-11-15-module-build-3d-spline-ink-session.md` і п'ять картинок у `raw/assets/`. Оновлено [[module-build-pen3d]], журнал проєкту, waiting (уточнено).
 decisions і themes без змін. me, хаб проєкту й index не оновлював. qmd не оновлював.
+
+## [2026-11-15] capture | 3D: кадр, світло збоку, контур в агента
+
+Джерело `raw/projects/penpot-ai/2026-11-15-module-build-3d-frame-light-outline-session.md` і картинка `raw/assets/2026-11-15-3d-ink-agent-3.png`. Оновлено [[module-build-pen3d]], журнал проєкту, waiting (уточнено).
+decisions і themes без змін. me, хаб проєкту й index не оновлював. qmd не оновлював.
