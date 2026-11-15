@@ -2,11 +2,12 @@
 type: journal
 title: "module.build — журнал"
 created: 2026-10-03
-updated: 2026-11-15
+updated: 2026-11-16
 sources:
   - raw/projects/penpot-ai/2026-11-15-module-build-3d-styles-session.md
   - raw/projects/penpot-ai/2026-11-15-module-build-3d-spline-ink-session.md
   - raw/projects/penpot-ai/2026-11-15-module-build-3d-frame-light-outline-session.md
+  - raw/projects/penpot-ai/2026-11-16-module-build-3d-frame-what-agent-sees.md
   - raw/projects/penpot-ai/2026-11-15-module-build-3d-light-max-soft-session.md
   - raw/projects/penpot-ai/2026-11-15-module-build-3d-palette-flicker-session.md
   - raw/projects/penpot-ai/2026-11-15-module-build-3d-artist-deploy-session.md
@@ -253,6 +254,10 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## 2026-11-16 — 3D: рамка під картинку, яку бачить агент
+
+Коміт `45a268a3` у гілці `feat/3d-spline-look`, локально. Деталі — [[module-build-pen3d]].
 
 ## 2026-11-15 — 3D: кадр, світло збоку, контур в агента
 

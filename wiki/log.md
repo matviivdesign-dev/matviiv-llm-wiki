@@ -2641,3 +2641,8 @@ decisions і themes без змін. me, хаб проєкту й index не о�
 
 Джерело `raw/projects/penpot-ai/2026-11-15-module-build-3d-frame-light-outline-session.md` і картинка `raw/assets/2026-11-15-3d-ink-agent-3.png`. Оновлено [[module-build-pen3d]], журнал проєкту, waiting (уточнено).
 decisions і themes без змін. me, хаб проєкту й index не оновлював. qmd не оновлював.
+
+## [2026-11-16] capture | 3D: рамка під картинку агента
+
+Джерело `raw/projects/penpot-ai/2026-11-16-module-build-3d-frame-what-agent-sees.md` і картинка `raw/assets/2026-11-16-3d-frame-sized.png`. Оновлено [[module-build-pen3d]], журнал проєкту, waiting (уточнено).
+decisions і themes без змін. me, хаб проєкту й index не оновлював. qmd не оновлював.

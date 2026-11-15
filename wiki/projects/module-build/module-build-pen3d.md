@@ -2,12 +2,13 @@
 type: project
 title: "module.build — Pen 3D"
 created: 2026-10-07
-updated: 2026-11-15
+updated: 2026-11-16
 status: active
 sources:
   - raw/projects/penpot-ai/2026-11-15-module-build-3d-styles-session.md
   - raw/projects/penpot-ai/2026-11-15-module-build-3d-spline-ink-session.md
   - raw/projects/penpot-ai/2026-11-15-module-build-3d-frame-light-outline-session.md
+  - raw/projects/penpot-ai/2026-11-16-module-build-3d-frame-what-agent-sees.md
   - raw/projects/penpot-ai/2026-11-15-module-build-3d-light-max-soft-session.md
   - raw/projects/penpot-ai/2026-11-15-module-build-3d-palette-flicker-session.md
   - raw/projects/penpot-ai/2026-11-15-module-build-3d-artist-deploy-session.md
@@ -114,6 +115,10 @@ Live-сцени: гілка `feat/3d-states`, коміт `b0e66d87` (2026-11-15)
   `raw/projects/penpot-ai/2026-11-15-module-build-3d-frame-light-outline-session.md`): рамка заповнює ~77 % кадру
   (було 55–59 %), ключове світло з боку, тож тіні видно; агент тепер сам ставить контур. Слабке: на столі агент
   знову відсунув камеру (~60 %). Богдан хоче «1в1» зі Spline — точні значення дасть лише Remix, підписка пізніше.
+- **Рамка під картинку агента** (`45a268a3`, та сама гілка, 2026-11-16, локально; джерело
+  `raw/projects/penpot-ai/2026-11-16-module-build-3d-frame-what-agent-sees.md`): агент відсував камеру, бо без
+  розміру сцени бачить вузьку смужку між панелями, а рамка рахувала 3:2. Тепер рамка й замір — під його картинку, і
+  рамка просить розмір; агенти поставили 1600 × 1000, стіл 87 % ширини, підвіконня 74 %, обидва з контуром.
 - Список відмінностей від Spline, узятий у роботу, закрито (2026-11-15). Чернетка у Spline —
   файл «Balloon Experience» в обліковому записі Богдана.
 
