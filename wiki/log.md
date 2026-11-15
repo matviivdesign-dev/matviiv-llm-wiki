@@ -2576,3 +2576,8 @@ decisions і themes без змін: рішень Богдан не прийма
 
 Джерело `raw/projects/penpot-ai/2026-11-15-module-build-3d-merged-to-main.md`. Оновлено [[module-build-pen3d]], журнал проєкту, waiting (2 закрито, 1 уточнено).
 decisions, themes, me, хаб та index без змін: на проді нічого не змінилось. qmd не оновлював.
+
+## [2026-11-15] capture | 3D у module.build на проді, Mac 1.2.34
+
+Джерело `raw/projects/penpot-ai/2026-11-15-module-build-3d-deploy-mac-1.2.34.md`. Оновлено [[module-build-pen3d]], журнал проєкту, waiting (2 закрито).
+decisions і themes без змін. me, хаб та index не оновлював: хаб проєкту веде інша сесія, варто звірити «Зараз». qmd не оновлював.

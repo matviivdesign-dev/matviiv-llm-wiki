@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-11-15
 sources:
+  - raw/projects/penpot-ai/2026-11-15-module-build-3d-deploy-mac-1.2.34.md
   - raw/projects/penpot-ai/2026-11-15-module-build-3d-merged-to-main.md
   - raw/projects/penpot-ai/2026-11-15-module-build-3d-solids-blender-session.md
   - raw/projects/penpot-ai/2026-11-15-module-build-3d-live-tools-session.md
@@ -240,6 +241,12 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-11-15] 3D на проді, Mac 1.2.34
+
+Сервер оновлено до `784d03f` (бекап перед тим), Mac 1.2.34 зібрано, нотаризовано й опубліковано (`main`
+`c686b544`, `prev-1.2.33` збережено). Підписаний застосунок і нові інструменти на проді руками не пробувались.
+Джерело `raw/projects/penpot-ai/2026-11-15-module-build-3d-deploy-mac-1.2.34.md`.
 
 ## [2026-11-15] 3D: гілку злито в main
 

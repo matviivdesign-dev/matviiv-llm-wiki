@@ -5,6 +5,7 @@ created: 2026-10-07
 updated: 2026-11-15
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-11-15-module-build-3d-deploy-mac-1.2.34.md
   - raw/projects/penpot-ai/2026-11-15-module-build-3d-merged-to-main.md
   - raw/projects/penpot-ai/2026-11-15-module-build-3d-solids-blender-session.md
   - raw/projects/penpot-ai/2026-11-15-module-build-3d-live-tools-session.md
@@ -48,7 +49,7 @@ tags: []
 **Blender-режим** (з 31.10): агент пише скрипт, міст на комп'ютері запускає Blender у пісочниці, Cycles дає кадр;
 є бібліотека помічників, звіт про об'єкти, прев'ю анімації. З 14.11 сцена йде в застосунок Make.
 
-Гілка `feat/3d-next` у `~/module.build-next-3d`: злито в `main` 2026-11-15 (`10972d5e`), на сервер не викочено, Mac-релізу не було (`raw/projects/penpot-ai/2026-11-15-module-build-3d-merged-to-main.md`):
+Гілка `feat/3d-next` у `~/module.build-next-3d`: злито в `main` 2026-11-15 (`10972d5e`), того ж дня викочено на сервер і випущено в Mac 1.2.34 (`raw/projects/penpot-ai/2026-11-15-module-build-3d-deploy-mac-1.2.34.md`):
 
 | Коміт | Що |
 |---|---|
@@ -62,7 +63,7 @@ tags: []
 | `3fe7aaeb` | булеві тіла, розгрупування, тіло обертання, SVG з обведень, 4 шрифти; нові типи в рендері Blender |
 
 **Знахідка.** З аудиту 08.11 пісочниця забороняла службу `launchservicesd`, і Blender падав на кожному прев'ю
-анімації та на ракурсах для агента. На проді це досі так (2026-11-15), доки гілку не злито й не вийшов Mac-реліз.
+анімації та на ракурсах для агента. Виправлено в Mac 1.2.34 (2026-11-15).
 
 **Live-сцена (`960b1fa6`, 2026-11-15).** Текст, фігура з SVG, картинка, модель .glb; вибір кількох об'єктів із
 вирівнюванням, групою й «на підлогу»; готові матеріали й освітлення; масив копій; реакції на наведення і клік;
