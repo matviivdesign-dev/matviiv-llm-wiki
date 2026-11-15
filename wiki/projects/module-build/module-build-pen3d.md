@@ -5,6 +5,7 @@ created: 2026-10-07
 updated: 2026-11-15
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-11-15-module-build-3d-palette-flicker-session.md
   - raw/projects/penpot-ai/2026-11-15-module-build-3d-artist-deploy-session.md
   - raw/projects/penpot-ai/2026-11-15-module-build-3d-real-things-session.md
   - raw/projects/penpot-ai/2026-11-15-module-build-3d-artist-chat-session.md
@@ -89,6 +90,11 @@ Live-сцени: гілка `feat/3d-states`, коміт `b0e66d87` (2026-11-15)
 - **Злито й викочено 2026-11-15** за словом Богдана «викочуй»: `main` і сервер на `8e26de40` (3D-чат як
   3D-художник, труба, деформації, нова настанова). На проді руками не пробувано; вигляд до рівня Spline ще
   дотискати (джерело `raw/projects/penpot-ai/2026-11-15-module-build-3d-artist-deploy-session.md`).
+- **Свої кольори, оздоблення, без мерехтіння** (`e63957c6`, гілка `feat/3d-spline-look`, 2026-11-15, локально;
+  джерело `raw/projects/penpot-ai/2026-11-15-module-build-3d-palette-flicker-session.md`): кожна нова сцена отримує одну з 14 палітр; настанова вимагає чотири різні оздоблення й шари на
+  великих формах; дії агента `frame` (камера сама вписує сцену) і `light`; мерехтіння скляної кулі в сцені
+  Богдана — відблиск у десятки тисяч разів яскравіший за білий, обмежено до 24×. Чотири прогони: чотири різні
+  фони, шари на 6–19 предметах (до того — 0).
 - Список відмінностей від Spline, узятий у роботу, закрито (2026-11-15). Чернетка у Spline —
   файл «Balloon Experience» в обліковому записі Богдана.
 

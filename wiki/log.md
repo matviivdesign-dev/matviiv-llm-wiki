@@ -2616,3 +2616,8 @@ decisions і themes без змін. me, хаб проєкту й index не о�
 
 Джерело `raw/projects/penpot-ai/2026-11-15-module-build-3d-artist-deploy-session.md`. Оновлено [[module-build-pen3d]], журнал проєкту, waiting (1 закреслено, 1 нове).
 decisions і themes без змін. me, хаб проєкту й index не оновлював. qmd не оновлював.
+
+## [2026-11-15] capture | 3D: палітра на сцену, оздоблення, мерехтіння скла
+
+Джерело `raw/projects/penpot-ai/2026-11-15-module-build-3d-palette-flicker-session.md` і п'ять картинок у `raw/assets/`. Оновлено [[module-build-pen3d]], журнал проєкту, waiting (1 закреслено, 1 нове).
+decisions і themes без змін. me, хаб проєкту й index не оновлював. qmd не оновлював.
