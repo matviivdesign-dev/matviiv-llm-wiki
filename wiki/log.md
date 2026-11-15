@@ -2621,3 +2621,8 @@ decisions і themes без змін. me, хаб проєкту й index не о�
 
 Джерело `raw/projects/penpot-ai/2026-11-15-module-build-3d-palette-flicker-session.md` і п'ять картинок у `raw/assets/`. Оновлено [[module-build-pen3d]], журнал проєкту, waiting (1 закреслено, 1 нове).
 decisions і themes без змін. me, хаб проєкту й index не оновлював. qmd не оновлював.
+
+## [2026-11-15] capture | 3D: світло під сцену, Max, м'які форми
+
+Джерело `raw/projects/penpot-ai/2026-11-15-module-build-3d-light-max-soft-session.md` і дві картинки в `raw/assets/`. Оновлено [[module-build-pen3d]], журнал проєкту, waiting (уточнено).
+decisions і themes без змін. me, хаб проєкту й index не оновлював. qmd не оновлював.

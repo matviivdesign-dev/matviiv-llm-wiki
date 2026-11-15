@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-11-15
 sources:
+  - raw/projects/penpot-ai/2026-11-15-module-build-3d-light-max-soft-session.md
   - raw/projects/penpot-ai/2026-11-15-module-build-3d-palette-flicker-session.md
   - raw/projects/penpot-ai/2026-11-15-module-build-3d-artist-deploy-session.md
   - raw/projects/penpot-ai/2026-11-15-module-build-3d-real-things-session.md
@@ -249,6 +250,10 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## 2026-11-15 — 3D: світло під сцену, Max, м'які форми
+
+Коміти `07a0bea6`, `a6cd2ba9` у гілці `feat/3d-spline-look`, локально. Деталі — [[module-build-pen3d]].
 
 ## 2026-11-15 — 3D: палітра на сцену, оздоблення, мерехтіння скла
 

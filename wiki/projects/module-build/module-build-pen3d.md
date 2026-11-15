@@ -5,6 +5,7 @@ created: 2026-10-07
 updated: 2026-11-15
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-11-15-module-build-3d-light-max-soft-session.md
   - raw/projects/penpot-ai/2026-11-15-module-build-3d-palette-flicker-session.md
   - raw/projects/penpot-ai/2026-11-15-module-build-3d-artist-deploy-session.md
   - raw/projects/penpot-ai/2026-11-15-module-build-3d-real-things-session.md
@@ -95,6 +96,9 @@ Live-сцени: гілка `feat/3d-states`, коміт `b0e66d87` (2026-11-15)
   великих формах; дії агента `frame` (камера сама вписує сцену) і `light`; мерехтіння скляної кулі в сцені
   Богдана — відблиск у десятки тисяч разів яскравіший за білий, обмежено до 24×. Чотири прогони: чотири різні
   фони, шари на 6–19 предметах (до того — 0).
+- **Світло під сцену, Max, м'які форми** (`07a0bea6`, `a6cd2ba9`, та сама гілка, 2026-11-15, локально; джерело
+  `raw/projects/penpot-ai/2026-11-15-module-build-3d-light-max-soft-session.md`): світло й ефекти тепер свої в кожній сцені; Max кращий за формою, але 23–26 хв; м'який край витиснутого
+  контуру (10 сегментів замість 3). Крісло, хмаринка, навушники — близько до Spline; кросівок досі слабкий.
 - Список відмінностей від Spline, узятий у роботу, закрито (2026-11-15). Чернетка у Spline —
   файл «Balloon Experience» в обліковому записі Богдана.
 
