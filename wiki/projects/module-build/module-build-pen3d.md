@@ -5,6 +5,7 @@ created: 2026-10-07
 updated: 2026-11-15
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-11-15-module-build-3d-real-things-session.md
   - raw/projects/penpot-ai/2026-11-15-module-build-3d-artist-chat-session.md
   - raw/projects/penpot-ai/2026-11-15-module-build-3d-states-deploy-session.md
   - raw/projects/penpot-ai/2026-11-15-module-build-3d-effects-cameras-pen-session.md
@@ -79,6 +80,11 @@ Live-сцени: гілка `feat/3d-states`, коміт `b0e66d87` (2026-11-15)
 - **3D-чат думає як 3D-художник** (`27bf1123`, 2026-11-15, гілка `feat/3d-artist-chat`, локально; джерело
   `raw/projects/penpot-ai/2026-11-15-module-build-3d-artist-chat-session.md`): на 3D-сторінці з кожним повідомленням іде настанова 3D-художника, обраний для дизайну режим там не
   діє, у полі чату нерухома позначка «3D». Тести агента 118/118 (2026-11-15); справжньої розмови з моделлю не було.
+- **Агент будує речі, а не примітиви** (`8e26de40`, 2026-11-15, та сама гілка, локально; джерело `raw/projects/penpot-ai/2026-11-15-module-build-3d-real-things-session.md`):
+  труба через точки, згин/звуження/скручування, гладкі дуги; настанова й опис інструмента вимагають справжній предмет
+  із 10–40 деталей на рівні вітрини Spline. Два справжні прогони 2026-11-15: кав'ярня (42 об'єкти) і лампа (48)
+  замість 10 куль на подіумі — картинки в `raw/assets/2026-11-15-3d-agent-*.png`. До рівня Spline ще бракує
+  композиції й м'якості; прогонів лише два.
 - Список відмінностей від Spline, узятий у роботу, закрито (2026-11-15). Чернетка у Spline —
   файл «Balloon Experience» в обліковому записі Богдана.
 

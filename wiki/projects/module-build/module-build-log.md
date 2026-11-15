@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-11-15
 sources:
+  - raw/projects/penpot-ai/2026-11-15-module-build-3d-real-things-session.md
   - raw/projects/penpot-ai/2026-11-15-module-build-3d-artist-chat-session.md
   - raw/projects/penpot-ai/2026-11-15-module-build-3d-states-deploy-session.md
   - raw/projects/penpot-ai/2026-11-15-module-build-3d-effects-cameras-pen-session.md
@@ -246,6 +247,11 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## 2026-11-15 — 3D: агент будує речі, труба й деформації
+
+Коміт `8e26de40` у гілці `feat/3d-artist-chat`, локально. Два справжні прогони агента дали предметні сцени
+(42 і 48 об'єктів). Деталі — [[module-build-pen3d]].
 
 ## 2026-11-15 — 3D-чат: агент як 3D-художник
 
