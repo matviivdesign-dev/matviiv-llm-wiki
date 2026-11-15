@@ -2556,3 +2556,8 @@ decisions без змін: рішення стосуються лише module.b
 
 Джерело `raw/notes/2026-11-15-vps-self-hosting-and-module-build-safety.md`, відповідь [[2026-11-15-own-vps-and-module-build-safety]]. Оновлено хаб, waiting (4 пункти), me, index.
 decisions без змін: Богдан рішень не приймав. themes без змін: нового патерну з двох джерел не побачив. Сервер не оглянуто: SSH-ключ не підписався.
+
+## [2026-11-15] ingest | 3D у module.build: стан і п'ять кроків
+
+Джерело `raw/projects/penpot-ai/2026-11-15-module-build-3d-next-session.md`. Оновлено [[module-build-pen3d]], хаб, журнал проєкту, gotchas, waiting (3 пункти), index.
+decisions і themes без змін: рішень Богдан не приймав, нового патерну з двох джерел не побачив. me без змін: гілка не злита, стан проєкту той самий. qmd не оновлював.

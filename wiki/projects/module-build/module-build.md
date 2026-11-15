@@ -5,6 +5,7 @@ created: 2026-10-03
 updated: 2026-11-15
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-11-15-module-build-3d-next-session.md
   - raw/notes/2026-11-15-vps-self-hosting-and-module-build-safety.md
   - raw/projects/penpot-ai/2026-11-14-module-build-ade-pipeline-hotkeys-mcp.md
   - raw/projects/penpot-ai/2026-11-09-module-build-delivery-11-06-to-11-09.md
@@ -297,7 +298,12 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
   [[module-build-setup]]). Рішення про сервер не прийнято — TBD. 2026-10-09 Богдан: «Можеш все фіксанути. І
   підготувати продукт до проду і спільного використання» — де й як саме сервер, ще TBD.
 
-## Зараз (2026-11-14)
+## Зараз (2026-11-15)
+
+3D: шість комітів на локальній гілці `feat/3d-next` (`23f139fe`, 2026-11-15), не злито. На проді прев'ю анімації
+Blender падає з 08.11; виправлення `8285c3c0` у цій гілці. Деталі: [[module-build-pen3d]].
+
+Нижче записи до 2026-11-14.
 
 Прод і `main` на `617277a4` (2026-11-14): хоткеї як у Figma, плашка хоткеїв по центру, виправлене поле обведення.
 Новий ADE (порт PurpleFlow замість ThinkRail) злито в `main`, але Mac-релізу немає — у встановленому застосунку старий.

@@ -2,9 +2,10 @@
 type: project
 title: "module.build — Pen 3D"
 created: 2026-10-07
-updated: 2026-10-15
+updated: 2026-11-15
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-11-15-module-build-3d-next-session.md
   - raw/projects/penpot-ai/2026-10-07-pen3d-ai-session.md
   - raw/projects/penpot-ai/2026-10-07-pen3d-future-features.md
   - raw/projects/penpot-ai/2026-10-07-pen3d-layers-merge.md
@@ -35,6 +36,31 @@ tags: []
 `raw/projects/penpot-ai/2026-10-07-pen3d-view-live-session.md`.
 Дослідження аналогів і бібліотек — [[module-build-3d-research]]; рішення — [[module-build-decisions]];
 пастки — [[module-build-gotchas]]; тести — [[module-build-testing]].
+
+## Blender-режим і п'ять кроків (2026-11-15)
+
+Джерело: `raw/projects/penpot-ai/2026-11-15-module-build-3d-next-session.md`. До цього запису wiki не мала нічого про 3D після 2026-10-15.
+
+На `main` (`b7a867e6`, 2026-11-15) 3D — це вже два шляхи: Live-сцена в браузері (без змін від 15.10) і
+**Blender-режим** (з 31.10): агент пише скрипт, міст на комп'ютері запускає Blender у пісочниці, Cycles дає кадр;
+є бібліотека помічників, звіт про об'єкти, прев'ю анімації. З 14.11 сцена йде в застосунок Make.
+
+Гілка `feat/3d-next` у `~/module.build-next-3d` (2026-11-15, локально, не злито й не викочено):
+
+| Коміт | Що |
+|---|---|
+| `40d43e58` | міст сам завантажує бібліотеку HDRI й текстур |
+| `31195b1c` | 3D-шар у дизайні показує кадр Blender; перемикач Live / Blender |
+| `12e43477` | власні моделі .glb у скрипті Blender (`mb.model`) |
+| `8285c3c0` | виправлення: прев'ю анімації й ракурси більше не валять Blender |
+| `e48596a6` | Save video: анімація файлом MP4 |
+| `23f139fe` | сцена на сайті: обертання перетягуванням, прокрутка, клік по об'єкту |
+
+**Знахідка.** З аудиту 08.11 пісочниця забороняла службу `launchservicesd`, і Blender падав на кожному прев'ю
+анімації та на ракурсах для агента. На проді це досі так (2026-11-15), доки гілку не злито й не вийшов Mac-реліз.
+
+Не перевірено: прокрутка на справжній сторінці, завантаження .glb на прод. Не зроблено: .glb у Live-сцену, відео
+через Cycles. Що чекає на рішення — у [[waiting]].
 
 ## У новому застосунку (2026-10-15)
 

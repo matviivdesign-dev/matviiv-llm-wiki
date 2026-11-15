@@ -2,8 +2,9 @@
 type: journal
 title: "module.build — журнал"
 created: 2026-10-03
-updated: 2026-11-14
+updated: 2026-11-15
 sources:
+  - raw/projects/penpot-ai/2026-11-15-module-build-3d-next-session.md
   - raw/projects/penpot-ai/2026-11-14-module-build-ade-pipeline-hotkeys-mcp.md
   - raw/projects/penpot-ai/2026-11-09-module-build-delivery-11-06-to-11-09.md
   - raw/notes/2026-11-05-canvas-audit-deploy.md
@@ -236,6 +237,13 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-11-15] 3D: п'ять кроків на гілці `feat/3d-next`
+
+Шість локальних комітів у `~/module.build-next-3d` від `b7a867e6`, останній `23f139fe`: бібліотека Blender сама,
+кадр Blender у 3D-шарі, моделі .glb, Save video, інтерактивна сцена на сайті. Знайдено й виправлено: з 08.11 Blender
+падав на кожному прев'ю анімації через заборону `launchservicesd` у пісочниці. Не злито, не викочено.
+Деталі: [[module-build-pen3d]], джерело `raw/projects/penpot-ai/2026-11-15-module-build-3d-next-session.md`.
 
 ## [2026-11-14] Новий ADE в `main`, хоткеї на проді, MCP з термінала
 

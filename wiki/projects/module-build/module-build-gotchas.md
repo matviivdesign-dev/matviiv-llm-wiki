@@ -5,6 +5,7 @@ created: 2026-10-03
 updated: 2026-10-11
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-11-15-module-build-3d-next-session.md
   - raw/projects/penpot-ai/2026-10-03-build-session.md
   - raw/projects/penpot-ai/2026-10-04-audit-stickies-dashboard-session.md
   - raw/projects/penpot-ai/2026-10-04-load-perf-fonts-wasm-session.md
@@ -857,3 +858,11 @@ tags: []
 минуло; на SVG Option посеред руху рухав і оригінал, і копію. Виправлено в нашій збірці Penpot (`move-duplicate`,
 `duplicate-takes-over` у `transforms.cljs`), тест `alt-duplicate.mjs`: до 0/4 на ривку, після 40/40. Коміти `78c613a` +
 `31458c4`.
+
+## Пісочниця Blender і графіка (2026-11-15)
+
+Застосунок macOS, якому пісочниця заборонила `com.apple.coreservices.launchservicesd`, падає в `NSApplication init`,
+щойно створює графічний контекст. Cycles працює, EEVEE й Workbench — ні. Шукати причину так: системний журнал
+(`/usr/bin/log show`, «Sandbox restriction»), далі маленький застосунок, що ловить свій SIGABRT, під тим самим
+профілем — без вікон про збій. Тестовий міст із сесії Claude Code запускати поза її пісочницею. Виправлено в
+`8285c3c0` (локально). Джерело: `raw/projects/penpot-ai/2026-11-15-module-build-3d-next-session.md`.
