@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-11-15
 sources:
+  - raw/projects/penpot-ai/2026-11-15-module-build-3d-solids-blender-session.md
   - raw/projects/penpot-ai/2026-11-15-module-build-3d-live-tools-session.md
   - raw/projects/penpot-ai/2026-11-15-module-build-3d-next-session.md
   - raw/projects/penpot-ai/2026-11-14-module-build-ade-pipeline-hotkeys-mcp.md
@@ -238,6 +239,12 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## [2026-11-15] 3D: булеві тіла, шрифти, нові типи в Blender
+
+Коміт `3fe7aaeb` на `feat/3d-next` (локально): булеві тіла, розгрупування, тіло обертання, SVG з обведень, чотири
+шрифти; Blender рендерить нові типи Live-сцени. Справжній Blender: `pen3d-blender-live.mjs` 6/6.
+Деталі: [[module-build-pen3d]], джерело `raw/projects/penpot-ai/2026-11-15-module-build-3d-solids-blender-session.md`.
 
 ## [2026-11-15] 3D: нові інструменти Live-сцени
 
