@@ -5,6 +5,7 @@ created: 2026-10-07
 updated: 2026-11-15
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-11-15-module-build-3d-artist-deploy-session.md
   - raw/projects/penpot-ai/2026-11-15-module-build-3d-real-things-session.md
   - raw/projects/penpot-ai/2026-11-15-module-build-3d-artist-chat-session.md
   - raw/projects/penpot-ai/2026-11-15-module-build-3d-states-deploy-session.md
@@ -85,6 +86,9 @@ Live-сцени: гілка `feat/3d-states`, коміт `b0e66d87` (2026-11-15)
   із 10–40 деталей на рівні вітрини Spline. Два справжні прогони 2026-11-15: кав'ярня (42 об'єкти) і лампа (48)
   замість 10 куль на подіумі — картинки в `raw/assets/2026-11-15-3d-agent-*.png`. До рівня Spline ще бракує
   композиції й м'якості; прогонів лише два.
+- **Злито й викочено 2026-11-15** за словом Богдана «викочуй»: `main` і сервер на `8e26de40` (3D-чат як
+  3D-художник, труба, деформації, нова настанова). На проді руками не пробувано; вигляд до рівня Spline ще
+  дотискати (джерело `raw/projects/penpot-ai/2026-11-15-module-build-3d-artist-deploy-session.md`).
 - Список відмінностей від Spline, узятий у роботу, закрито (2026-11-15). Чернетка у Spline —
   файл «Balloon Experience» в обліковому записі Богдана.
 

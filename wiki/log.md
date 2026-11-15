@@ -2611,3 +2611,8 @@ decisions і themes без змін. me, хаб проєкту й index не о�
 
 Джерело `raw/projects/penpot-ai/2026-11-15-module-build-3d-real-things-session.md` і три картинки в `raw/assets/`. Оновлено [[module-build-pen3d]], журнал проєкту, waiting (уточнено).
 decisions і themes без змін. me, хаб проєкту й index не оновлював. qmd не оновлював.
+
+## [2026-11-15] capture | 3D-агент: feat/3d-artist-chat злито в main і викочено
+
+Джерело `raw/projects/penpot-ai/2026-11-15-module-build-3d-artist-deploy-session.md`. Оновлено [[module-build-pen3d]], журнал проєкту, waiting (1 закреслено, 1 нове).
+decisions і themes без змін. me, хаб проєкту й index не оновлював. qmd не оновлював.
