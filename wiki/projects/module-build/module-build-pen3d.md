@@ -5,6 +5,7 @@ created: 2026-10-07
 updated: 2026-11-15
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-11-15-module-build-3d-artist-chat-session.md
   - raw/projects/penpot-ai/2026-11-15-module-build-3d-states-deploy-session.md
   - raw/projects/penpot-ai/2026-11-15-module-build-3d-effects-cameras-pen-session.md
   - raw/projects/penpot-ai/2026-11-15-module-build-3d-material-layers-session.md
@@ -75,6 +76,9 @@ Live-сцени: гілка `feat/3d-states`, коміт `b0e66d87` (2026-11-15)
 - **Злито й викочено 2026-11-15** за словом Богдана «commit, push і deploy»: `main` і сервер на `fd774858`
   (стани, події, шари, ефекти, камери, перо). На проді руками не пробувано; Mac-застосунок не перевипускався
   (джерело `raw/projects/penpot-ai/2026-11-15-module-build-3d-states-deploy-session.md`).
+- **3D-чат думає як 3D-художник** (`27bf1123`, 2026-11-15, гілка `feat/3d-artist-chat`, локально; джерело
+  `raw/projects/penpot-ai/2026-11-15-module-build-3d-artist-chat-session.md`): на 3D-сторінці з кожним повідомленням іде настанова 3D-художника, обраний для дизайну режим там не
+  діє, у полі чату нерухома позначка «3D». Тести агента 118/118 (2026-11-15); справжньої розмови з моделлю не було.
 - Список відмінностей від Spline, узятий у роботу, закрито (2026-11-15). Чернетка у Spline —
   файл «Balloon Experience» в обліковому записі Богдана.
 
