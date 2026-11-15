@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-11-15
 sources:
+  - raw/projects/penpot-ai/2026-11-15-module-build-3d-states-events-session.md
   - raw/projects/penpot-ai/2026-11-15-module-build-3d-deploy-mac-1.2.34.md
   - raw/projects/penpot-ai/2026-11-15-module-build-3d-merged-to-main.md
   - raw/projects/penpot-ai/2026-11-15-module-build-3d-solids-blender-session.md
@@ -241,6 +242,12 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## 2026-11-15 — 3D: стани й події об'єктів (за Spline)
+
+Гілка `feat/3d-states` у `~/module.build-next-3d`, коміт `b0e66d87`, локально. Стани (названі вигляди об'єкта) і
+події (старт, курсор, клік, утримання, клавіша → перехід цілі до стану). Тест `pen3d-states.mjs` 16/16 на стенді.
+Не запушено, не викочено; на сайті й у Present не дивився. Деталі — [[module-build-pen3d]].
 
 ## [2026-11-15] 3D на проді, Mac 1.2.34
 

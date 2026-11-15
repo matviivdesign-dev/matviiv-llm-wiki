@@ -2581,3 +2581,8 @@ decisions, themes, me, хаб та index без змін: на проді ніч
 
 Джерело `raw/projects/penpot-ai/2026-11-15-module-build-3d-deploy-mac-1.2.34.md`. Оновлено [[module-build-pen3d]], журнал проєкту, waiting (2 закрито).
 decisions і themes без змін. me, хаб та index не оновлював: хаб проєкту веде інша сесія, варто звірити «Зараз». qmd не оновлював.
+
+## [2026-11-15] capture | 3D: стани й події об'єктів за зразком Spline
+
+Джерело `raw/projects/penpot-ai/2026-11-15-module-build-3d-states-events-session.md`. Оновлено [[module-build-pen3d]], журнал проєкту, waiting (2 нових), index.
+decisions і themes без змін. me і хаб проєкту не оновлював (хаб веде інша сесія). qmd не оновлював.

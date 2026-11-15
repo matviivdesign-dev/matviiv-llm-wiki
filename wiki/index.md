@@ -161,7 +161,7 @@ _Порожньо._
 - [[module-build-animate]] — режим Animate: анімації з меню, ключові кадри як в After Effects, таймлайн, експорт відео
 - [[module-build-sitemap]] — Sitemap-сторінки з логікою Relume: дерево сторінок, секції, глобальні блоки, генерація Claude
 - [[module-build-flow]] — Nodes-файли: ноди для картинок як у Weavy, React Flow + ComfyUI (FLUX.2), дослідження open source
-- [[module-build-pen3d]] — Pen 3D: 3D-редактор окремим типом файлу, 3D-шари, Blender-режим, гілка feat/3d-next (15.11): текст, SVG, таймлайн; збій пісочниці
+- [[module-build-pen3d]] — Pen 3D: 3D-редактор окремим типом файлу, 3D-шари, Blender-режим, Live-інструменти на проді (15.11), стани й події локально
 - [[module-build-make]] — Make-файли: робочий React-застосунок, який будує агент, як у Figma Make; превʼю в пісочниці
 - [[module-build-3d-research]] — дослідження 2026-10-07: open-source редактори 3D, бібліотеки, генерація моделей
 - [[module-build-linkedin]] — пости для LinkedIn: бортовий журнал розробника, 7 записів 2026-10-03 → 09

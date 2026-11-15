@@ -5,6 +5,7 @@ created: 2026-10-07
 updated: 2026-11-15
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-11-15-module-build-3d-states-events-session.md
   - raw/projects/penpot-ai/2026-11-15-module-build-3d-deploy-mac-1.2.34.md
   - raw/projects/penpot-ai/2026-11-15-module-build-3d-merged-to-main.md
   - raw/projects/penpot-ai/2026-11-15-module-build-3d-solids-blender-session.md
@@ -40,6 +41,24 @@ tags: []
 `raw/projects/penpot-ai/2026-10-07-pen3d-view-live-session.md`.
 Дослідження аналогів і бібліотек — [[module-build-3d-research]]; рішення — [[module-build-decisions]];
 пастки — [[module-build-gotchas]]; тести — [[module-build-testing]].
+
+## Стани й події, за зразком Spline (2026-11-15)
+
+Джерело: `raw/projects/penpot-ai/2026-11-15-module-build-3d-states-events-session.md`.
+
+Богдан дав подивитись Spline у своєму Chrome і переносити функції. Перше перенесене — **стани й події** об'єктів
+Live-сцени: гілка `feat/3d-states`, коміт `b0e66d87` (2026-11-15), локально, не запушено й не викочено.
+
+- Стан — названий вигляд об'єкта (місце, поворот, розмір, колір, прозорість). Подія (старт сцени, курсор над
+  об'єктом, клік, утримання, клавіша) веде ціль — цей об'єкт чи інший — через стани з тривалістю, плавністю,
+  затримкою; старт може йти по колу або туди й назад.
+- У вкладці Design розділи «Стани» й «Події»; поки стан вибрано, перетягування, місце, колір і прозорість задають
+  стан, а не об'єкт. Агент пише те саме даними (`states`, `events`).
+- Перевірено 2026-11-15 на стенді: `pen3d-states.mjs` 16/16, `pen3d-tools.mjs` зелений.
+- Не перевірено: на справжньому сайті й у Present. Нема: перейменування стану, подій прокрутки й перетягування,
+  станів у рендері Blender; колір стану не діє на групи й моделі.
+- Далі зі списку відмінностей від Spline: шари матеріалу, ефекти, кілька камер, перо. Чернетка у Spline —
+  файл «Balloon Experience» в обліковому записі Богдана.
 
 ## Blender-режим і п'ять кроків (2026-11-15)
 
