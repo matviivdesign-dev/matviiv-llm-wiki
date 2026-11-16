@@ -19,6 +19,7 @@ tags: []
 
 ## Answers
 
+- [[2026-11-16-module-build-launch-readiness]] — готовність до запуску: альфа й пілот за рахунком — так; відкритий запуск — ні (CI, копії, оплати, MPL, попит)
 - [[2026-11-15-own-vps-and-module-build-safety]] — свій VPS замість Vercel і Supabase: ціна, ризики; вісім слабких місць сервера module.build і кроки
 
 - [[2026-11-05-module-build-canvas-audit]] — аудит Codex:19 відкритих сценаріїв; nested geometry, picking, компоненти й докази

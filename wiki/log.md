@@ -2693,3 +2693,7 @@ decisions, themes без змін. me, хаб і index не оновлював: 
 ## [2026-11-16] capture | module.build: картки лендингу злиті й викочені
 
 Джерело `raw/projects/penpot-ai/2026-11-16-module-build-landing-cards-deploy.md`. Оновлено [[module-build-log]], [[waiting]] (кінець циклу Design і Make). decisions, themes, me, хаб і index без змін: крок у тому самому проєкті. qmd не оновлював.
+
+## [2026-11-16] query | module.build: готовність до запуску
+
+Джерело перевірок `raw/notes/2026-11-16-module-build-launch-readiness-checks.md`, відповідь [[2026-11-16-module-build-launch-readiness]]. Оновлено [[waiting]] (CI, ліцензія рушія, Privacy), рядок у хабі [[module-build]], index. me.md без змін: module.build там уже головний проєкт, нового про Богдана нема. Теми без нової сторінки: «функції замість пілоту» поки в одному огляді.
