@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-11-16
 sources:
+  - raw/projects/penpot-ai/2026-11-16-module-build-3d-spline-toon-session.md
   - raw/projects/penpot-ai/2026-11-15-module-build-3d-styles-session.md
   - raw/projects/penpot-ai/2026-11-15-module-build-3d-spline-ink-session.md
   - raw/projects/penpot-ai/2026-11-15-module-build-3d-frame-light-outline-session.md
@@ -317,6 +318,12 @@ events on», міграцій нових нема. На проді руками 
 Гілка `feat/3d-states` у `~/module.build-next-3d`, коміт `b0e66d87`, локально. Стани (названі вигляди об'єкта) і
 події (старт, курсор, клік, утримання, клавіша → перехід цілі до стану). Тест `pen3d-states.mjs` 16/16 на стенді.
 Не запушено, не викочено; на сайті й у Present не дивився. Деталі — [[module-build-pen3d]].
+
+## [2026-11-16] 3D: toon і контури зі Spline
+
+Remix «Interactive Workspace» у Spline Богдана, зчитано всі матеріали. Додано шар `toon` (градієнт від світла),
+контур із кольором предмета й кілька контурів (`533cb23f`, локально, не запушено). Порівняння поруч:
+`raw/assets/2026-11-16-3d-spline-toon-pair.png`. Деталі — [[module-build-pen3d]].
 
 ## [2026-11-15] 3D на проді, Mac 1.2.34
 

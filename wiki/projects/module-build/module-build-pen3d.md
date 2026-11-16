@@ -11,6 +11,7 @@ sources:
   - raw/projects/penpot-ai/2026-11-16-module-build-3d-frame-what-agent-sees.md
   - raw/projects/penpot-ai/2026-11-16-module-build-3d-spline-look-deploy.md
   - raw/projects/penpot-ai/2026-11-16-module-build-3d-prod-room-study.md
+  - raw/projects/penpot-ai/2026-11-16-module-build-3d-spline-toon-session.md
   - raw/projects/penpot-ai/2026-11-15-module-build-3d-light-max-soft-session.md
   - raw/projects/penpot-ai/2026-11-15-module-build-3d-palette-flicker-session.md
   - raw/projects/penpot-ai/2026-11-15-module-build-3d-artist-deploy-session.md
@@ -127,6 +128,13 @@ Live-сцени: гілка `feat/3d-states`, коміт `b0e66d87` (2026-11-15)
 - **Розбір кімнати з проду** (2026-11-16, джерело `raw/projects/penpot-ai/2026-11-16-module-build-3d-prod-room-study.md`):
   новий агент зробив ізометричну кімнату з 96 об'єктів, але основне світло за стіною (тіней у речей нема), речі в
   справжньому масштабі (порожньо й дрібно), вікно не прорізане, нема затемнення в кутах. Що робити першим — [[waiting]].
+- **Toon зі Spline** (`533cb23f`, та сама гілка, 2026-11-16, локально; джерело
+  `raw/projects/penpot-ai/2026-11-16-module-build-3d-spline-toon-session.md`): Богдан купив Spline, я зробив Remix
+  «Interactive Workspace» і зчитав матеріали. Вигляд Spline — шар Toon (колір за градієнтом від кількості світла) і два
+  контури: тонкий чорний і чорний в Overlay, що дає темний відтінок кольору предмета. Перенесено: шар `toon` зі
+  стопами, контур із blend бере колір предмета, кілька контурів, настанова агенту. Порівняння поруч —
+  `raw/assets/2026-11-16-3d-spline-toon-pair.png`: стиль збігся, різниця у формах (мої — примітиви), зерні й лініях
+  на внутрішніх ребрах. Не запушено.
 - Список відмінностей від Spline, узятий у роботу, закрито (2026-11-15). Чернетка у Spline —
   файл «Balloon Experience» в обліковому записі Богдана.
 

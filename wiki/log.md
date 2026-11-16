@@ -2656,3 +2656,8 @@ decisions і themes без змін. me, хаб проєкту й index не о�
 
 Джерело `raw/projects/penpot-ai/2026-11-16-module-build-3d-prod-room-study.md` і картинка `raw/assets/2026-11-16-3d-prod-room-study.png`. Оновлено [[module-build-pen3d]], waiting (нове питання).
 decisions і themes без змін. me, хаб проєкту й index не оновлював. qmd не оновлював.
+
+## [2026-11-16] capture | 3D: toon і контури зі Spline
+
+Джерело `raw/projects/penpot-ai/2026-11-16-module-build-3d-spline-toon-session.md` і картинка `raw/assets/2026-11-16-3d-spline-toon-pair.png`. Оновлено [[module-build-pen3d]], [[module-build-log]].
+decisions, themes, waiting без змін (нових питань нема; питання про кімнату з проду ще відкрите). me, хаб і index не оновлював: дрібний крок у тому самому проєкті. qmd не оновлював.
