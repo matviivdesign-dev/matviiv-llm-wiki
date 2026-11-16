@@ -5,6 +5,7 @@ created: 2026-10-07
 updated: 2026-11-16
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-11-16-module-build-3d-spline-three-scenes.md
   - raw/projects/penpot-ai/2026-11-15-module-build-3d-styles-session.md
   - raw/projects/penpot-ai/2026-11-15-module-build-3d-spline-ink-session.md
   - raw/projects/penpot-ai/2026-11-15-module-build-3d-frame-light-outline-session.md
@@ -135,6 +136,11 @@ Live-сцени: гілка `feat/3d-states`, коміт `b0e66d87` (2026-11-15)
   стопами, контур із blend бере колір предмета, кілька контурів, настанова агенту. Порівняння поруч —
   `raw/assets/2026-11-16-3d-spline-toon-pair.png`: стиль збігся, різниця у формах (мої — примітиви), зерні й лініях
   на внутрішніх ребрах. Не запушено.
+- **Ще три сцени Spline** (2026-11-16, `b8b7adf4`, `e3e8cfde`, `d5f35ad5`, локально; джерело
+  `raw/projects/penpot-ai/2026-11-16-module-build-3d-spline-three-scenes.md`): Frosted Glass, Gift, Delivery Box.
+  Додано радіальний градієнт зі стопами (шар Depth у Spline), віньєтку як у Spline, згладжені розмиття й bloom, DoF
+  на камері без перспективи, рецепти агенту. Пари поруч — `raw/assets/2026-11-16-3d-spline-{frost,gift,delivery}-pair.png`.
+  Віньєтка 0.6–1 у старих сценах тепер темніша. Не запушено.
 - Список відмінностей від Spline, узятий у роботу, закрито (2026-11-15). Чернетка у Spline —
   файл «Balloon Experience» в обліковому записі Богдана.
 

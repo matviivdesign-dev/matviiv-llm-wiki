@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-11-16
 sources:
+  - raw/projects/penpot-ai/2026-11-16-module-build-3d-spline-three-scenes.md
   - raw/projects/penpot-ai/2026-11-16-module-build-3d-spline-toon-session.md
   - raw/projects/penpot-ai/2026-11-15-module-build-3d-styles-session.md
   - raw/projects/penpot-ai/2026-11-15-module-build-3d-spline-ink-session.md
@@ -318,6 +319,12 @@ events on», міграцій нових нема. На проді руками 
 Гілка `feat/3d-states` у `~/module.build-next-3d`, коміт `b0e66d87`, локально. Стани (названі вигляди об'єкта) і
 події (старт, курсор, клік, утримання, клавіша → перехід цілі до стану). Тест `pen3d-states.mjs` 16/16 на стенді.
 Не запушено, не викочено; на сайті й у Present не дивився. Деталі — [[module-build-pen3d]].
+
+## [2026-11-16] 3D: ще три сцени Spline
+
+Frosted Glass, Gift і Delivery Box зібрано копіями й порівняно зі Spline. Додано радіальний градієнт, віньєтку як у
+Spline, згладжені розмиття й bloom, DoF без перспективи, рецепти агенту (`b8b7adf4`, `e3e8cfde`, `d5f35ad5`,
+локально, не запушено). Деталі — [[module-build-pen3d]].
 
 ## [2026-11-16] 3D: toon і контури зі Spline
 
