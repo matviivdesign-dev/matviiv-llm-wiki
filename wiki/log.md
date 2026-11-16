@@ -2646,3 +2646,8 @@ decisions і themes без змін. me, хаб проєкту й index не о�
 
 Джерело `raw/projects/penpot-ai/2026-11-16-module-build-3d-frame-what-agent-sees.md` і картинка `raw/assets/2026-11-16-3d-frame-sized.png`. Оновлено [[module-build-pen3d]], журнал проєкту, waiting (уточнено).
 decisions і themes без змін. me, хаб проєкту й index не оновлював. qmd не оновлював.
+
+## [2026-11-16] capture | 3D: feat/3d-spline-look у main і на проді
+
+Джерело `raw/projects/penpot-ai/2026-11-16-module-build-3d-spline-look-deploy.md`. Оновлено [[module-build-pen3d]], журнал проєкту, waiting (закреслено).
+decisions і themes без змін. me, хаб проєкту й index не оновлював. qmd не оновлював.
