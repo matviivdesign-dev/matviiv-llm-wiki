@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-11-16
 sources:
+  - raw/projects/penpot-ai/2026-11-16-module-build-next-steps-deploy.md
   - raw/projects/penpot-ai/2026-11-16-module-build-english-default-light-theme.md
   - raw/projects/penpot-ai/2026-11-16-module-build-3d-spline-scenes-deploy.md
   - raw/projects/penpot-ai/2026-11-16-module-build-3d-spline-three-scenes.md
@@ -259,6 +260,11 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## 2026-11-16 — Злито й викочено: 3D-кроки, квітка, англійська, світла тема
+
+`main` `b1ba098f` (2026-11-16): обидві гілки, тести 1375/1375, сервер на `b1ba098`, без Mac-релізу. На проді руками
+не перевіряв. Джерело `raw/projects/penpot-ai/2026-11-16-module-build-next-steps-deploy.md`.
 
 ## 2026-11-16 — Англійська за замовчуванням, світла тема скрізь
 

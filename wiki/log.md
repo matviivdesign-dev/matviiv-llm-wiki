@@ -2685,3 +2685,7 @@ decisions, themes без змін. me, хаб і index не оновлював: 
 ## [2026-11-16] capture | module.build: англійська за замовчуванням, світла тема скрізь
 
 Джерело `raw/projects/penpot-ai/2026-11-16-module-build-english-default-light-theme.md`. Оновлено [[module-build-log]], [[waiting]] (злиття гілки й мініатюри). decisions, themes, me, хаб і index без змін: дрібна правка в тому самому проєкті. qmd не оновлював.
+
+## [2026-11-16] capture | module.build: 3D-кроки й англійська злиті й викочені
+
+Джерело `raw/projects/penpot-ai/2026-11-16-module-build-next-steps-deploy.md`. Оновлено [[module-build-log]], [[waiting]] (дві гілки закреслено, питання про мініатюри окремо). Решта без змін: крок у тому самому проєкті. qmd не оновлював.
