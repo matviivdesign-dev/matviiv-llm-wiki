@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-11-16
 sources:
+  - raw/projects/penpot-ai/2026-11-16-module-build-english-default-light-theme.md
   - raw/projects/penpot-ai/2026-11-16-module-build-3d-spline-scenes-deploy.md
   - raw/projects/penpot-ai/2026-11-16-module-build-3d-spline-three-scenes.md
   - raw/projects/penpot-ai/2026-11-16-module-build-3d-spline-toon-session.md
@@ -258,6 +259,13 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## 2026-11-16 — Англійська за замовчуванням, світла тема скрізь
+
+Мова більше не береться з браузера: англійська, доки не вибрано українську. У світлій темі прибрано темні сірі,
+що лишались (список файлів, плашка бібліотеки, зірочка картки, крок агента, шахівниця у Flow), кольори типів
+файлів темніші. Мініатюри файлів ще знімаються з фоном теми — окремий крок. Гілка `fix/english-default-light-theme`,
+`7cb5f00c`, локально (2026-11-16). Джерело `raw/projects/penpot-ai/2026-11-16-module-build-english-default-light-theme.md`.
 
 ## 2026-11-16 — 3D: квітка мигала на стиках
 

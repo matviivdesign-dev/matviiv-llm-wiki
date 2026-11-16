@@ -2681,3 +2681,7 @@ decisions, themes без змін. me, хаб і index не оновлював: 
 
 Джерело `raw/projects/penpot-ai/2026-11-16-module-build-3d-flower-flicker.md`. Оновлено [[module-build-pen3d]], [[module-build-log]], [[waiting]] (питання про злиття гілки доповнено).
 decisions, themes без змін. me, хаб і index не оновлював: крок у тому самому проєкті. qmd не оновлював.
+
+## [2026-11-16] capture | module.build: англійська за замовчуванням, світла тема скрізь
+
+Джерело `raw/projects/penpot-ai/2026-11-16-module-build-english-default-light-theme.md`. Оновлено [[module-build-log]], [[waiting]] (злиття гілки й мініатюри). decisions, themes, me, хаб і index без змін: дрібна правка в тому самому проєкті. qmd не оновлював.
