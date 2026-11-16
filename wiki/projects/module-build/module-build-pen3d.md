@@ -5,6 +5,7 @@ created: 2026-10-07
 updated: 2026-11-16
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-11-16-module-build-3d-flower-flicker.md
   - raw/projects/penpot-ai/2026-11-16-module-build-3d-next-steps.md
   - raw/projects/penpot-ai/2026-11-16-module-build-3d-spline-scenes-deploy.md
   - raw/projects/penpot-ai/2026-11-16-module-build-3d-spline-three-scenes.md
@@ -154,6 +155,11 @@ Live-сцени: гілка `feat/3d-states`, коміт `b0e66d87` (2026-11-15)
   коробку, вікно прорізав (`raw/assets/2026-11-16-3d-agent-round2.png`); темніші кути не взяв. ZIP запущено в
   окремому React-сайті (`raw/assets/2026-11-16-3d-site-export.png`). Тести 916/916, e2e 33 + 20 + 8 + 8/8.
   Генерація моделей не почата — чекає вибору сервісу ([[waiting]]).
+- **Квітка з проду мигала на стиках** (2026-11-16, `d3de7adc` у тій самій гілці, локально; джерело `raw/projects/penpot-ai/2026-11-16-module-build-3d-flower-flicker.md`).
+  Агент з'єднав 12 дуг у внутрішніх перетинах кіл — контур перетинав сам себе, біля кожного стику подвійна петля, і
+  дві поверхні билися за місце; фаска назовні ще й заходила сама на себе в гострих кутах. Тепер контур розплутується
+  (як SVG заливає) і гострі внутрішні кути заокруглюються під фаску. Наслідок: у квітки мілкі фестони, глибокі
+  пелюстки були тією самою петлею (`raw/assets/2026-11-16-3d-flower-flicker.png`).
 - Список відмінностей від Spline, узятий у роботу, закрито (2026-11-15). Чернетка у Spline —
   файл «Balloon Experience» в обліковому записі Богдана.
 

@@ -2676,3 +2676,8 @@ decisions, themes, waiting без змін. me, хаб і index не оновл�
 
 Джерело `raw/projects/penpot-ai/2026-11-16-module-build-3d-next-steps.md`. Оновлено [[module-build-pen3d]], [[module-build-log]], [[waiting]] (кімнату закреслено, два нові питання: злиття гілки й сервіс генерації моделей).
 decisions, themes без змін. me, хаб і index не оновлював: крок у тому самому проєкті. qmd не оновлював.
+
+## [2026-11-16] capture | 3D: квітка мигала на стиках
+
+Джерело `raw/projects/penpot-ai/2026-11-16-module-build-3d-flower-flicker.md`. Оновлено [[module-build-pen3d]], [[module-build-log]], [[waiting]] (питання про злиття гілки доповнено).
+decisions, themes без змін. me, хаб і index не оновлював: крок у тому самому проєкті. qmd не оновлював.
