@@ -10,6 +10,7 @@ sources:
   - raw/projects/penpot-ai/2026-11-15-module-build-3d-frame-light-outline-session.md
   - raw/projects/penpot-ai/2026-11-16-module-build-3d-frame-what-agent-sees.md
   - raw/projects/penpot-ai/2026-11-16-module-build-3d-spline-look-deploy.md
+  - raw/projects/penpot-ai/2026-11-16-module-build-3d-prod-room-study.md
   - raw/projects/penpot-ai/2026-11-15-module-build-3d-light-max-soft-session.md
   - raw/projects/penpot-ai/2026-11-15-module-build-3d-palette-flicker-session.md
   - raw/projects/penpot-ai/2026-11-15-module-build-3d-artist-deploy-session.md
@@ -123,6 +124,9 @@ Live-сцени: гілка `feat/3d-states`, коміт `b0e66d87` (2026-11-15)
 - **Уся гілка `feat/3d-spline-look` у `main` і на проді** з 2026-11-16 (`45a268a3`, міграції 30/0; джерело
   `raw/projects/penpot-ai/2026-11-16-module-build-3d-spline-look-deploy.md`). До того прод був на `8e26de4`: сцени,
   які Богдан назвав «дуже примітивні», малював старий агент. Нових сцен на проді ще ніхто не генерував.
+- **Розбір кімнати з проду** (2026-11-16, джерело `raw/projects/penpot-ai/2026-11-16-module-build-3d-prod-room-study.md`):
+  новий агент зробив ізометричну кімнату з 96 об'єктів, але основне світло за стіною (тіней у речей нема), речі в
+  справжньому масштабі (порожньо й дрібно), вікно не прорізане, нема затемнення в кутах. Що робити першим — [[waiting]].
 - Список відмінностей від Spline, узятий у роботу, закрито (2026-11-15). Чернетка у Spline —
   файл «Balloon Experience» в обліковому записі Богдана.
 
