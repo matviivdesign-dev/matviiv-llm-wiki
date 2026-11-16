@@ -5,6 +5,7 @@ created: 2026-10-07
 updated: 2026-11-16
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-11-16-module-build-3d-next-steps.md
   - raw/projects/penpot-ai/2026-11-16-module-build-3d-spline-scenes-deploy.md
   - raw/projects/penpot-ai/2026-11-16-module-build-3d-spline-three-scenes.md
   - raw/projects/penpot-ai/2026-11-15-module-build-3d-styles-session.md
@@ -143,6 +144,16 @@ Live-сцени: гілка `feat/3d-states`, коміт `b0e66d87` (2026-11-15)
   на камері без перспективи, рецепти агенту. Пари поруч — `raw/assets/2026-11-16-3d-spline-{frost,gift,delivery}-pair.png`.
   Віньєтка 0.6–1 у старих сценах тепер темніша. У `main` і на проді з 2026-11-16 (`d0c09e62`, джерело
   `raw/projects/penpot-ai/2026-11-16-module-build-3d-spline-scenes-deploy.md`); руками на проді не пробував.
+- **Замір агента, кімната, картинки, сцена для сайту** (2026-11-16, «роби все»; гілка `feat/3d-next-steps`,
+  `b77ed0dc`, локально, не запушено; джерело `raw/projects/penpot-ai/2026-11-16-module-build-3d-next-steps.md`). Справжній агент на 4 сценах із
+  кодом проду: подарунок і коробка доставки на рівні Spline-сцен, кімната значно краща за ту з проду
+  (`raw/assets/2026-11-16-3d-agent-round1.png`). Додано: рецепт кімнати (відкритий кут, товсті меблі в іграшковому
+  масштабі, прорізане вікно, ключ з відкритого боку, темніші кути); режим `picture` — агент малює SVG, і він стає
+  картинкою на поверхні, прозоре вирізається; кнопка Export «Для сайту (ZIP)» — компонент, скрипт, сцена з картинками
+  і README для будь-якого React/Next.js сайту. Друге коло: агент сам намалював етикетку банки кави й накладну на
+  коробку, вікно прорізав (`raw/assets/2026-11-16-3d-agent-round2.png`); темніші кути не взяв. ZIP запущено в
+  окремому React-сайті (`raw/assets/2026-11-16-3d-site-export.png`). Тести 916/916, e2e 33 + 20 + 8 + 8/8.
+  Генерація моделей не почата — чекає вибору сервісу ([[waiting]]).
 - Список відмінностей від Spline, узятий у роботу, закрито (2026-11-15). Чернетка у Spline —
   файл «Balloon Experience» в обліковому записі Богдана.
 
