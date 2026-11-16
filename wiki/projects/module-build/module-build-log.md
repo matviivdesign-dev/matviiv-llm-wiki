@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-11-16
 sources:
+  - raw/projects/penpot-ai/2026-11-16-module-build-3d-spline-scenes-deploy.md
   - raw/projects/penpot-ai/2026-11-16-module-build-3d-spline-three-scenes.md
   - raw/projects/penpot-ai/2026-11-16-module-build-3d-spline-toon-session.md
   - raw/projects/penpot-ai/2026-11-15-module-build-3d-styles-session.md
@@ -319,6 +320,11 @@ events on», міграцій нових нема. На проді руками 
 Гілка `feat/3d-states` у `~/module.build-next-3d`, коміт `b0e66d87`, локально. Стани (названі вигляди об'єкта) і
 події (старт, курсор, клік, утримання, клавіша → перехід цілі до стану). Тест `pen3d-states.mjs` 16/16 на стенді.
 Не запушено, не викочено; на сайті й у Present не дивився. Деталі — [[module-build-pen3d]].
+
+## [2026-11-16] 3D: сцени Spline на проді
+
+На «коміт пуш і викочуй»: влито свіжий `main`, запушено `5d7b8156..d0c09e62`, сервер на `d0c09e6`, міграції 30/0,
+служба active, сайт 200. Mac не перевипускав. Деталі — [[module-build-pen3d]].
 
 ## [2026-11-16] 3D: ще три сцени Spline
 

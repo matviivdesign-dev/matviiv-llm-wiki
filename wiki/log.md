@@ -2666,3 +2666,8 @@ decisions, themes, waiting без змін (нових питань нема; п
 
 Джерело `raw/projects/penpot-ai/2026-11-16-module-build-3d-spline-three-scenes.md` і три пари в `raw/assets/2026-11-16-3d-spline-*-pair.png`. Оновлено [[module-build-pen3d]], [[module-build-log]].
 decisions, themes, waiting без змін (нових питань нема). me, хаб і index не оновлював: дрібний крок у тому самому проєкті. qmd не оновлював.
+
+## [2026-11-16] capture | 3D: сцени Spline на проді
+
+Джерело `raw/projects/penpot-ai/2026-11-16-module-build-3d-spline-scenes-deploy.md`. Оновлено [[module-build-pen3d]], [[module-build-log]].
+decisions, themes, waiting без змін. me, хаб і index не оновлював: дрібний крок у тому самому проєкті. qmd не оновлював.
