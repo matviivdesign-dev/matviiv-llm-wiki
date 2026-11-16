@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-11-16
 sources:
+  - raw/projects/penpot-ai/2026-11-16-module-build-login-header-deploy.md
   - raw/projects/penpot-ai/2026-11-16-module-build-landing-cards-deploy.md
   - raw/projects/penpot-ai/2026-11-16-module-build-next-steps-deploy.md
   - raw/projects/penpot-ai/2026-11-16-module-build-english-default-light-theme.md
@@ -261,6 +262,14 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## 2026-11-16 — Новий вхід і реєстрація, шапка лендингу для залогіненого
+
+`main` `c2a7893b` (2026-11-16), fast-forward сім комітів з `feat/landing-swarm`: вхід і реєстрація за полотном
+(картка-фрейм на полотні в крапку, GitHub і Google зі своїми логотипами, Request access / Join the waitlist), шапка
+лендингу для залогіненого з меню акаунта й мови, справжні релізи в листах розсилки, «Request access» замість «Sign
+up», аватарки з Google, меню акаунта на дашборді без пунктів Penpot. Сервер на `c2a7893`, на проді вхід із логотипами GitHub і Google перевірено знімком. Тема смуги вкладок Mac чекає релізу;
+еталони візуального тесту входу не оновлено. Джерело `raw/projects/penpot-ai/2026-11-16-module-build-login-header-deploy.md`.
 
 ## 2026-11-16 — Картки лендингу злиті й викочені
 
