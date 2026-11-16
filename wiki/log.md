@@ -2689,3 +2689,7 @@ decisions, themes без змін. me, хаб і index не оновлював: 
 ## [2026-11-16] capture | module.build: 3D-кроки й англійська злиті й викочені
 
 Джерело `raw/projects/penpot-ai/2026-11-16-module-build-next-steps-deploy.md`. Оновлено [[module-build-log]], [[waiting]] (дві гілки закреслено, питання про мініатюри окремо). Решта без змін: крок у тому самому проєкті. qmd не оновлював.
+
+## [2026-11-16] capture | module.build: картки лендингу злиті й викочені
+
+Джерело `raw/projects/penpot-ai/2026-11-16-module-build-landing-cards-deploy.md`. Оновлено [[module-build-log]], [[waiting]] (кінець циклу Design і Make). decisions, themes, me, хаб і index без змін: крок у тому самому проєкті. qmd не оновлював.

@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-11-16
 sources:
+  - raw/projects/penpot-ai/2026-11-16-module-build-landing-cards-deploy.md
   - raw/projects/penpot-ai/2026-11-16-module-build-next-steps-deploy.md
   - raw/projects/penpot-ai/2026-11-16-module-build-english-default-light-theme.md
   - raw/projects/penpot-ai/2026-11-16-module-build-3d-spline-scenes-deploy.md
@@ -260,6 +261,12 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## 2026-11-16 — Картки лендингу злиті й викочені
+
+`main` `47a33056` (2026-11-16), fast-forward з `feat/landing-swarm`: ролик ADE (чат, потім файли й термінал, знято в
+розмірі картки), картка Image з виїздом нод у кінці, відступ чипів. Сервер на `47a3305`, прод віддає нові файли.
+Джерело `raw/projects/penpot-ai/2026-11-16-module-build-landing-cards-deploy.md`.
 
 ## 2026-11-16 — Злито й викочено: 3D-кроки, квітка, англійська, світла тема
 
