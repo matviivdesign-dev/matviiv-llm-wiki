@@ -2729,3 +2729,7 @@ decisions, themes, me, хаб і index без змін: виконання йо�
 ## [2026-11-17] query | Двигуни полотна: Paper, Pen.dev, Figma, module.build
 
 Нова відповідь [[2026-11-17-design-tool-engines]]: вебджерела + перевірка `/Applications/Pen.app` (Skia у `pencil.wasm`). Оновлено index. decisions, themes, me, waiting без змін: довідка, нових рішень і питань нема.
+
+## [2026-11-17] query | Чи може module.build перейти на WebGPU
+
+Доповнено [[2026-11-17-design-tool-engines]]: Skia Graphite у wasm не підтримується (skia-discuss, червень 2026), Penpot WebGPU не планує. Рішення не ухвалено, waiting без змін.
