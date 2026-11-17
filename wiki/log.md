@@ -2778,3 +2778,8 @@ themes, me без змін: робоча сесія без нових рішен
 Джерело `raw/projects/penpot-ai/2026-11-17-module-build-sticker-dots-comments-swap.md`. Оновлено [[module-build-log]] (запис 18.11), хаб («Наступний крок»), [[module-build-gotchas]]
 (іконка, тестова копія, липка шапка), [[waiting]] (чат дашборду), [[me]]. decisions і themes без змін: рішень про спосіб
 роботи не було.
+
+## [2026-11-18] capture | module.build: Mac 1.2.36, маскот на лендингу
+
+Джерело `raw/projects/penpot-ai/2026-11-18-module-build-mac-1-2-36-mo-landing.md`. Оновлено [[module-build-log]], хаб («Зараз», «Наступний крок»), [[waiting]] (реліз закреслено,
+маскот — нове питання), [[me]]. decisions і themes без змін.
