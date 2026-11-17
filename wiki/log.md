@@ -2725,3 +2725,7 @@ decisions, themes, me, хаб і index без змін: виконання йо�
 
 Джерело `raw/projects/penpot-ai/2026-11-17-module-build-ade-create-mac-1-2-35.md`. Оновлено [[module-build-log]], [[waiting]] (вибір шляху для «рук»), index; нова відповідь
 [[2026-11-17-module-build-computer-use]]. decisions, themes, me, хаб без змін: рішення про «руки» ще не ухвалено.
+
+## [2026-11-17] query | Двигуни полотна: Paper, Pen.dev, Figma, module.build
+
+Нова відповідь [[2026-11-17-design-tool-engines]]: вебджерела + перевірка `/Applications/Pen.app` (Skia у `pencil.wasm`). Оновлено index. decisions, themes, me, waiting без змін: довідка, нових рішень і питань нема.

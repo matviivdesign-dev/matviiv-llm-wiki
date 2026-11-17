@@ -19,6 +19,7 @@ tags: []
 
 ## Answers
 
+- [[2026-11-17-design-tool-engines]] — чим малюють Paper (HTML/CSS), Pen.dev (Skia), Figma (свій C++) і module.build (Penpot Skia); де ми поступаємось
 - [[2026-11-17-module-build-computer-use]] — «руки» для агента як в Orca: файли з Mac, Peekaboo або свій помічник; готовий computer use Claude Code не підходить
 - [[2026-11-16-module-build-launch-readiness]] — готовність до запуску: альфа й пілот за рахунком — так; відкритий запуск — ні (CI, копії, оплати, MPL, попит)
 - [[2026-11-15-own-vps-and-module-build-safety]] — свій VPS замість Vercel і Supabase: ціна, ризики; вісім слабких місць сервера module.build і кроки
