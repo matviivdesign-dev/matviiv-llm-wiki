@@ -2716,3 +2716,7 @@ decisions, themes, me, хаб і index без змін: це виконання 
 
 Джерело `raw/projects/penpot-ai/2026-11-17-module-build-perf-iphone-codeframe-deploy.md`. Оновлено [[module-build-log]], [[waiting]] (hero й LCP; пуш трьох локальних комітів).
 decisions, themes, me, хаб і index без змін: виконання його прохань і звіт про швидкодію, нових рішень про спосіб роботи нема.
+
+## [2026-11-17] capture | module.build: інструмент Website, «⋯», лендинг, падінг, меню стилів — викочено
+
+Джерело `raw/projects/penpot-ai/2026-11-17-module-build-website-tool-rail-landing-padding-deploy.md`. Оновлено [[module-build-log]], [[waiting]] (пуш і деплой закрито). decisions, themes, me, хаб і index без змін: виконання його прохань, нових рішень про спосіб роботи нема.

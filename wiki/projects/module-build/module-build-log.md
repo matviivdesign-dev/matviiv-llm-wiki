@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-11-17
 sources:
+  - raw/projects/penpot-ai/2026-11-17-module-build-website-tool-rail-landing-padding-deploy.md
   - raw/projects/penpot-ai/2026-11-17-module-build-perf-iphone-codeframe-deploy.md
   - raw/projects/penpot-ai/2026-11-17-module-build-notes-browser-video-share-deploy.md
   - raw/projects/penpot-ai/2026-11-17-module-build-landing-adaptive-login-header.md
@@ -265,6 +266,14 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## 2026-11-17 — Інструмент Website, «⋯» у стовпчику, лендинг, падінг і меню стилів
+
+`main` `4e9c7ff0` (2026-11-17), викочено: без Plugins; браузер — панель справа; повзунок прокрутки не застигає;
+інструмент Website (рамка, у ній поле адреси, Enter — живий сайт); інструменти ховаються в «⋯» на низькому вікні,
+мінімапа не лягає на картки; лендинг — ADE/MCP без стрибка, точкове підкреслення, слайди без підписів, Privacy/Terms/
+Contact у футері; падінг показує «14, 10» замість «Змішаний» (прохання Sasha); колірні стилі відкриваються збоку від
+панелі. Форма waitlist уже збирала адреси (Requests в адмінці). Джерело `raw/projects/penpot-ai/2026-11-17-module-build-website-tool-rail-landing-padding-deploy.md`.
 
 ## 2026-11-17 — Швидкодія лендингу, дашборд на iPhone, рамка код-фрейму, збірка без OOM
 
