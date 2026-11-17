@@ -2711,3 +2711,8 @@ decisions, themes, me, хаб, waiting і index без змін: це викон
 
 Джерело `raw/projects/penpot-ai/2026-11-17-module-build-notes-browser-video-share-deploy.md`. Оновлено [[module-build-log]], [[waiting]] (правка мосту браузера — до Mac-релізу).
 decisions, themes, me, хаб і index без змін: це виконання його прохань, нових рішень про спосіб роботи нема.
+
+## [2026-11-17] capture | module.build: швидкодія лендингу, дашборд на iPhone, рамка код-фрейму, збірка без OOM — викочено
+
+Джерело `raw/projects/penpot-ai/2026-11-17-module-build-perf-iphone-codeframe-deploy.md`. Оновлено [[module-build-log]], [[waiting]] (hero й LCP; пуш трьох локальних комітів).
+decisions, themes, me, хаб і index без змін: виконання його прохань і звіт про швидкодію, нових рішень про спосіб роботи нема.

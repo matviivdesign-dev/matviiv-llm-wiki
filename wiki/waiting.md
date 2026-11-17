@@ -4,6 +4,7 @@ title: "Чекає на Богдана"
 created: 2026-10-12
 updated: 2026-11-17
 sources:
+  - raw/projects/penpot-ai/2026-11-17-module-build-perf-iphone-codeframe-deploy.md
   - raw/projects/penpot-ai/2026-11-17-module-build-notes-browser-video-share-deploy.md
   - raw/projects/penpot-ai/2026-11-15-module-build-3d-deploy-mac-1.2.34.md
   - raw/projects/penpot-ai/2026-11-15-module-build-3d-merged-to-main.md
@@ -123,6 +124,9 @@ ingest: що вирішено — закреслюється з датою й л
 - 2026-10-23 — Вибір кадрів із досліду [[2026-10-23-pomalu-3d-ai-experiments]]: які зберігати як напрям після окремого QA проєкції тексту. Поточні AI-серії не записані як прийняті майстри; команда зберегти експерименти не є прийманням.
 
 ## module.build — новий застосунок (`~/module.build-next`)
+
+- [ ] 2026-11-17 — **Лендинг, десктопний LCP ~1,9 с:** «агенти» ховають заголовок hero, доки його не обведуть. Показувати заголовок одразу (LCP ~0,6–0,8 с), а агенти й далі обводять? Далі в черзі: свій Geist замість Google Fonts, CSS застосунку окремо від лендингу, український словник лише для української. [[module-build-log]].
+- [ ] 2026-11-17 — **Пуш і деплой** `4732eb09` (без Plugins), `a6309997` (браузер — панель справа), `00dec841` (повзунок прокрутки) — локально в `feat/landing-swarm`. [[module-build-log]].
 
 - [ ] 2026-11-16 — **CI не запускається** з ~15.11: GitHub пише про невдалу оплату або ліміт витрат. Полагодити оплату в Billing & plans? [[2026-11-16-module-build-launch-readiness]].
 - [ ] 2026-11-16 — **Ліцензія рушія:** рендер — Penpot 2.18.3 з патчем (MPL-2.0), репозиторій приватний. Опублікувати патч і додати NOTICE та рядок у Legal? [[2026-11-16-module-build-launch-readiness]].
