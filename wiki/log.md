@@ -2758,3 +2758,7 @@ module.build там лише лінк на хаб, нового для «Зар�
 ## [2026-11-17] query | З ким судилась Figma
 
 Нова відповідь [[2026-11-17-figma-lawsuits]]; у [[waiting]] — питання про назву «Make». decisions, themes, me без змін.
+
+## [2026-11-17] query | Які назви Figma захищає
+
+Доповнено [[2026-11-17-figma-lawsuits]]: список знаків Figma і порівняння з назвами module.build-next (`eeb6dced`).
