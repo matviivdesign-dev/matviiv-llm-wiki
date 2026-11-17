@@ -2701,3 +2701,8 @@ decisions, themes без змін. me, хаб і index не оновлював: 
 ## [2026-11-16] capture | module.build: новий вхід і шапка лендингу злиті й викочені
 
 Джерело `raw/projects/penpot-ai/2026-11-16-module-build-login-header-deploy.md`. Оновлено [[module-build-log]], [[waiting]] (Privacy і черга, Mac-реліз для теми вкладок). decisions, themes, me, хаб і index без змін: це викатка вже описаної роботи, нових рішень чи патернів нема.
+
+## [2026-11-17] capture | module.build: адаптивний лендинг і шапка над входом викочені
+
+Джерело `raw/projects/penpot-ai/2026-11-17-module-build-landing-adaptive-login-header.md`. Оновлено [[module-build-log]].
+decisions, themes, me, хаб, waiting і index без змін: це виконання його прохань, нових рішень чи питань нема.
