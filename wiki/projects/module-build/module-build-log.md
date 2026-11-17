@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-11-18
 sources:
+  - raw/projects/penpot-ai/2026-11-17-module-build-sticker-dots-comments-swap.md
   - raw/projects/penpot-ai/2026-11-18-module-build-dashboard-chat-sidebar-dark-icon-deploy.md
   - raw/projects/penpot-ai/2026-11-17-module-build-mac-tabs-mo-home-gaps-deploy.md
   - raw/projects/penpot-ai/2026-11-17-module-build-ade-create-mac-1-2-35.md
@@ -278,6 +279,12 @@ tags: []
 угорі, акаунт і дзвіночок унизу, Plugin і App у рейлі режимів), меню акаунта знизу вгору з червоним Logout, картка
 підключення по 4 px, файли плавно зникають під заголовком. Mac-частини чекають релізу: темна іконка (з артборду
 «Box copy» — чи той, питання в [[waiting]]) і смуга вкладок при широкому браузері. Джерело `raw/projects/penpot-ai/2026-11-18-module-build-dashboard-chat-sidebar-dark-icon-deploy.md`.
+
+У тому ж деплої редактор: стікер відкривається з блідою підказкою й кареткою перед нею (без виділеного тексту), другий
+клік ставить каретку туди, куди клікнув; точки полотна тихіші; Comments з «Video comment» — картка під інструментами,
+глобус браузера вгорі справа. Затримка набору була лише в тестовій копії в режимі розробки (до 144 мс проти 33 мс на
+збірці). Не зроблено: «рев'ю» в чаті дашборду, збереження розмови, крапка «онлайн» і підпис «2 projects» з макета.
+У Dock у нього стара «M»: встановлено Mac 1.2.35, зібраний до іконки Мо. Джерело `raw/projects/penpot-ai/2026-11-17-module-build-sticker-dots-comments-swap.md`.
 
 ## 2026-11-17 — Вкладки Mac з «⋯», Mo — іконка, Home і ADE по 4 px, без блимань, картка Connect
 

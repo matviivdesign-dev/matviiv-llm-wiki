@@ -2,9 +2,11 @@
 type: project
 title: "module.build — пастки"
 created: 2026-10-03
-updated: 2026-10-11
+updated: 2026-11-18
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-11-17-module-build-sticker-dots-comments-swap.md
+  - raw/projects/penpot-ai/2026-11-18-module-build-dashboard-chat-sidebar-dark-icon-deploy.md
   - raw/projects/penpot-ai/2026-11-15-module-build-3d-next-session.md
   - raw/projects/penpot-ai/2026-10-03-build-session.md
   - raw/projects/penpot-ai/2026-10-04-audit-stickies-dashboard-session.md
@@ -866,3 +868,16 @@ tags: []
 (`/usr/bin/log show`, «Sandbox restriction»), далі маленький застосунок, що ловить свій SIGABRT, під тим самим
 профілем — без вікон про збій. Тестовий міст із сесії Claude Code запускати поза її пісочницею. Виправлено в
 `8285c3c0` (локально). Джерело: `raw/projects/penpot-ai/2026-11-15-module-build-3d-next-session.md`.
+
+## Іконка, тестова копія, липка шапка (2026-11-18)
+
+- **«Не бачу нової іконки»** — спершу версія встановленого застосунку: іконка з коду не дійде до Dock без Mac-релізу
+  (1.2.35 зібрано до Мо). Фавікон сайту Arc довго тримає з кешу.
+- **Темна іконка Mac:** у `desktop/icon.icon/icon.json` шар отримує `image-name-specializations` зі значенням для
+  `"appearance": "dark"`; `actool` тоді кладе в `Assets.car` два зображення (Aqua і DarkAqua) — так і перевіряти.
+- **«Лагає» в тестовій копії:** у режимі розробки React у рази повільніший (до 144 мс на букву проти 33 мс на збірці).
+  Скарги на швидкість міряти на продакшн-збірці.
+- **Липка шапка з прогалиною:** `position: sticky; top: 0` у контейнері з `padding-top` прилипає під відступом, і рядки
+  видно над нею; `top` = мінус відступ. Маску-градієнт контейнера під липкою шапкою прибирати.
+
+Джерела: `raw/projects/penpot-ai/2026-11-17-module-build-sticker-dots-comments-swap.md`, `raw/projects/penpot-ai/2026-11-18-module-build-dashboard-chat-sidebar-dark-icon-deploy.md`.

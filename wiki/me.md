@@ -2,7 +2,7 @@
 type: hub
 title: "Me"
 created: 2026-07-26
-updated: 2026-11-15
+updated: 2026-11-18
 sources:
   - raw/notes/2026-11-15-vps-self-hosting-and-module-build-safety.md
   - raw/projects/penpot-ai/2026-11-14-module-build-ade-pipeline-hotkeys-mcp.md
@@ -157,7 +157,10 @@ tags: []
 Хаб персональної wiki. Оновлюється після кожного ingest. Що чекає на мої рішення — [[waiting]]; контрольні
 питання до wiki — [[questions]]; збережені відповіді — `answers/`.
 
-## Зараз (2026-11-15)
+## Зараз (2026-11-18)
+
+17–18.11: у [[module-build]] на проді AI-чат справа на дашборді, що керує воркспейсом, і бокова панель за його макетом
+(`395e145e`). Mac-реліз з іконкою Мо не випущено — у Dock стара «M». [[module-build-log]].
 
 15.11: Богдан розбирається, чи замінити Vercel і Supabase власним VPS, і попросив оглянути безпеку сервера
 [[module-build]]. Рішень немає; головна діра — копії лежать на тому ж диску.
