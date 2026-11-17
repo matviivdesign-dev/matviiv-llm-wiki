@@ -2741,3 +2741,8 @@ decisions, themes, me, хаб і index без змін: виконання йо�
 ## [2026-11-17] query | Інші редактори такого класу і їхні двигуни
 
 Доповнено [[2026-11-17-design-tool-engines]]: Motiff, Sketch, Lunacy, Grida, OpenPencil, Penpot, Framer, Onlook, Subframe.
+
+## [2026-11-17] ingest | module.build: вкладки Mac, Mo, Home по 4 px, без блимань, Connect за дизайном
+
+Джерело `raw/projects/penpot-ai/2026-11-17-module-build-mac-tabs-mo-home-gaps-deploy.md`. Оновлено [[module-build-log]], хаб «Зараз», [[waiting]] (+2). `me.md` перечитано: про
+module.build там лише лінк на хаб, нового для «Зараз» нема.

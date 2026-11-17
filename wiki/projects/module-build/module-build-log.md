@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-11-17
 sources:
+  - raw/projects/penpot-ai/2026-11-17-module-build-mac-tabs-mo-home-gaps-deploy.md
   - raw/projects/penpot-ai/2026-11-17-module-build-ade-create-mac-1-2-35.md
   - raw/projects/penpot-ai/2026-11-17-module-build-website-tool-rail-landing-padding-deploy.md
   - raw/projects/penpot-ai/2026-11-17-module-build-perf-iphone-codeframe-deploy.md
@@ -267,6 +268,14 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## 2026-11-17 — Вкладки Mac з «⋯», Mo — іконка, Home і ADE по 4 px, без блимань, картка Connect
+
+`main` `eeb6dced` (2026-11-17), сайт викочено; Mac-частини чекають релізу: іконки типу файлу на вкладках і «⋯» для
+тих, що не влазять, Mo як іконка застосунку, ADE по 4 px. На сайті: меню завширшки з колонкою, Modules… прибрано,
+борд лише з Design і крапками 20 px, привид рамки для Code/Website, олівець, стікери й From GitHub більше не
+блимають, панелі їдуть разом з браузером, Home — 4 px, пошук і Recent над воркспейсом, сітка 8 px, картка Connect за
+дизайном. Масштаб з пером не відтворено — питання в [[waiting]]. Джерело `raw/projects/penpot-ai/2026-11-17-module-build-mac-tabs-mo-home-gaps-deploy.md`.
 
 ## 2026-11-17 — «Створити» в ADE починається з проєкту; Mac 1.2.35
 
