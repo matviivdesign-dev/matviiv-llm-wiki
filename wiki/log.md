@@ -2720,3 +2720,8 @@ decisions, themes, me, хаб і index без змін: виконання йо�
 ## [2026-11-17] capture | module.build: інструмент Website, «⋯», лендинг, падінг, меню стилів — викочено
 
 Джерело `raw/projects/penpot-ai/2026-11-17-module-build-website-tool-rail-landing-padding-deploy.md`. Оновлено [[module-build-log]], [[waiting]] (пуш і деплой закрито). decisions, themes, me, хаб і index без змін: виконання його прохань, нових рішень про спосіб роботи нема.
+
+## [2026-11-17] capture | module.build: «Створити» в ADE з проєкту, Mac 1.2.35, дослідження «рук» для агента
+
+Джерело `raw/projects/penpot-ai/2026-11-17-module-build-ade-create-mac-1-2-35.md`. Оновлено [[module-build-log]], [[waiting]] (вибір шляху для «рук»), index; нова відповідь
+[[2026-11-17-module-build-computer-use]]. decisions, themes, me, хаб без змін: рішення про «руки» ще не ухвалено.

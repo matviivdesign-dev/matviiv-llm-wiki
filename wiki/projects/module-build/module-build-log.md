@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-11-17
 sources:
+  - raw/projects/penpot-ai/2026-11-17-module-build-ade-create-mac-1-2-35.md
   - raw/projects/penpot-ai/2026-11-17-module-build-website-tool-rail-landing-padding-deploy.md
   - raw/projects/penpot-ai/2026-11-17-module-build-perf-iphone-codeframe-deploy.md
   - raw/projects/penpot-ai/2026-11-17-module-build-notes-browser-video-share-deploy.md
@@ -266,6 +267,13 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## 2026-11-17 — «Створити» в ADE починається з проєкту; Mac 1.2.35
+
+`main` `b106d20f` і `c20f32ca` (2026-11-17), Mac 1.2.35 опубліковано, сайт задеплоєно: у «Створити» над «План» і
+«Чат» — «Проєкт з GitHub» (репозиторії воркспейсу в меню) або «Підключити GitHub» (Integrations у вкладці Home), і
+«Відкрити папку». У релізі ще тема смуги вкладок. Нотаризація раз впала з 500 у Apple, повтор пройшов. Окремо —
+дослідження «рук» для агента: [[2026-11-17-module-build-computer-use]]. Джерело `raw/projects/penpot-ai/2026-11-17-module-build-ade-create-mac-1-2-35.md`.
 
 ## 2026-11-17 — Інструмент Website, «⋯» у стовпчику, лендинг, падінг і меню стилів
 
