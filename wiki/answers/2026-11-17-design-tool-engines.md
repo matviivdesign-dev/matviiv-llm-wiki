@@ -37,7 +37,7 @@ tags: [module-build, canvas, competitors]
 | | Sketch | нативний, лише Mac; за блогом 2021 малював через Core Graphics і відходить від цього; деталі не підтверджено |
 | Skia | Lunacy (Icons8) | нативний Windows/Mac/Linux, SkiaSharp |
 | | Grida | open source, Rust + Skia у wasm на WebGL2, плюс DOM-рендер; рання стадія |
-| | OpenPencil | open source, Skia через CanvasKit |
+| | OpenPencil | два різні проекти з цією назвою, обидва MIT, з лютого 2026, на Skia: `open-pencil/open-pencil` (TypeScript, Vue 3, CanvasKit, Taffy для flex/grid, Tauri; відкриває й пише `.fig` і `.pen`, AI-чат, MCP, Yjs; v0.16.0 від 2026-10-14, рання стадія) і `ZSeven-W/openpencil` (Rust-ядро з GPU-Skia, без браузерного рушія, `.op` у JSON, команди агентів, експорт коду в React/Vue/Flutter/SwiftUI) |
 | | Penpot | новий рендер Rust + Skia на WebGL (бета з 2026-06), він же наш |
 | Браузер (HTML/CSS) | Framer | за їхнім блогом свій DOM-канвас, бо рушії для ігор погано поєднуються з React |
 | | Onlook | редагує живий React-застосунок у iframe, Apache 2.0 |
@@ -106,3 +106,4 @@ CanvasKit — її готова веб-збірка від Google.
 - [Sketch: how we made the Mac app faster](https://www.sketch.com/blog/2021/12/23/tech-talk-how-we-made-the-mac-app-faster-with-improved-rendering/), [Icons8: what is inside a Sketch file](https://icons8.com/blog/articles/what-is-inside-of-a-sketch-file/amp)
 - [Grida на GitHub](https://github.com/gridaco/grida), [Framer: the canvas](https://www.framer.com/_blog-2/the-canvas-design-phase), [Why Onlook](https://www.onlook.com/why-onlook)
 - [Figma і Motiff: мирова угода](https://www.silicon.co.uk/press-release/figma-and-motiff-reach-global-settlement-in-intellectual-property-protection-lawsuits), [Motiff: A shift](https://api.motiff.com/blog/a-shift), [Motiff: графік закриття](https://motiff.com/help/others/462390803479041)
+- [open-pencil/open-pencil](https://github.com/open-pencil/open-pencil), [ZSeven-W/openpencil](https://github.com/ZSeven-W/openpencil), [OpenPencil: порівняння](https://openpencil-docs.pages.dev/guide/comparison)
