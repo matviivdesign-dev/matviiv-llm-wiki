@@ -2746,3 +2746,7 @@ decisions, themes, me, хаб і index без змін: виконання йо�
 
 Джерело `raw/projects/penpot-ai/2026-11-17-module-build-mac-tabs-mo-home-gaps-deploy.md`. Оновлено [[module-build-log]], хаб «Зараз», [[waiting]] (+2). `me.md` перечитано: про
 module.build там лише лінк на хаб, нового для «Зараз» нема.
+
+## [2026-11-17] query | Чому закрилась Motiff
+
+Доповнено [[2026-11-17-design-tool-engines]]: позови Figma й мирова 2025-07-23, а не двигун. Виправлено мій висновок у розмові «двигун не врятував продукт».

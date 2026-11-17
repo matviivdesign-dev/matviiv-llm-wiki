@@ -33,7 +33,7 @@ tags: [module-build, canvas, competitors]
 
 | Підхід | Хто | Що відомо |
 |---|---|---|
-| Свій двигун на відеокарті | Motiff | почав зі Skia, через гальма пішов на свій WebGL, далі WebGPU: за їхніми словами +20 % у середньому, до 4× на вбудованих Intel; UI-редактор закрито |
+| Свій двигун на відеокарті | Motiff | почав зі Skia, через гальма пішов на свій WebGL, далі WebGPU: за їхніми словами +20 % у середньому, до 4× на вбудованих Intel. Редактор закрито не через двигун: Figma судилась (США, вересень 2024: порушення договору й авторського права; Сінгапур: авторське право й торгова марка), за мировою з 2025-07-23 Motiff не продає редактор поза материковим Китаєм і платить судові витрати Figma; 2025-07-31 оголосила «фокус на ШІ», редактор вимкнено 2025-08-22, весь сервіс — 2026-06-23 |
 | | Sketch | нативний, лише Mac; за блогом 2021 малював через Core Graphics і відходить від цього; деталі не підтверджено |
 | Skia | Lunacy (Icons8) | нативний Windows/Mac/Linux, SkiaSharp |
 | | Grida | open source, Rust + Skia у wasm на WebGL2, плюс DOM-рендер; рання стадія |
@@ -105,3 +105,4 @@ CanvasKit — її готова веб-збірка від Google.
 - [Motiff performance](https://www.motiff.com/performance), [Motiff blog: WebGPU](https://api.motiff.com/blog/webgpu), [Performance magic behind Motiff](https://www.motiff.com/blog/performance-magic-behind-motiff)
 - [Sketch: how we made the Mac app faster](https://www.sketch.com/blog/2021/12/23/tech-talk-how-we-made-the-mac-app-faster-with-improved-rendering/), [Icons8: what is inside a Sketch file](https://icons8.com/blog/articles/what-is-inside-of-a-sketch-file/amp)
 - [Grida на GitHub](https://github.com/gridaco/grida), [Framer: the canvas](https://www.framer.com/_blog-2/the-canvas-design-phase), [Why Onlook](https://www.onlook.com/why-onlook)
+- [Figma і Motiff: мирова угода](https://www.silicon.co.uk/press-release/figma-and-motiff-reach-global-settlement-in-intellectual-property-protection-lawsuits), [Motiff: A shift](https://api.motiff.com/blog/a-shift), [Motiff: графік закриття](https://motiff.com/help/others/462390803479041)
