@@ -2706,3 +2706,8 @@ decisions, themes без змін. me, хаб і index не оновлював: 
 
 Джерело `raw/projects/penpot-ai/2026-11-17-module-build-landing-adaptive-login-header.md`. Оновлено [[module-build-log]].
 decisions, themes, me, хаб, waiting і index без змін: це виконання його прохань, нових рішень чи питань нема.
+
+## [2026-11-17] capture | module.build: вставка сайту, замітки, браузер у лівій панелі, відео за посиланням — викочено
+
+Джерело `raw/projects/penpot-ai/2026-11-17-module-build-notes-browser-video-share-deploy.md`. Оновлено [[module-build-log]], [[waiting]] (правка мосту браузера — до Mac-релізу).
+decisions, themes, me, хаб і index без змін: це виконання його прохань, нових рішень про спосіб роботи нема.
