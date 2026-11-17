@@ -2733,3 +2733,7 @@ decisions, themes, me, хаб і index без змін: виконання йо�
 ## [2026-11-17] query | Чи може module.build перейти на WebGPU
 
 Доповнено [[2026-11-17-design-tool-engines]]: Skia Graphite у wasm не підтримується (skia-discuss, червень 2026), Penpot WebGPU не планує. Рішення не ухвалено, waiting без змін.
+
+## [2026-11-17] query | Що дасть WebGPU
+
+Доповнено [[2026-11-17-design-tool-engines]]: користь, цифри Figma і Chrome Graphite, ціна переходу.
