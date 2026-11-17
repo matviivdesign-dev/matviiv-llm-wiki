@@ -2762,3 +2762,7 @@ module.build там лише лінк на хаб, нового для «Зар�
 ## [2026-11-17] query | Які назви Figma захищає
 
 Доповнено [[2026-11-17-figma-lawsuits]]: список знаків Figma і порівняння з назвами module.build-next (`eeb6dced`).
+
+## [2026-11-17] capture | module.build: Make → Build
+
+На його «перейменуй make на build»: видимі назви в застосунку, меню Mac, словах агента й e2e — `1c9825e7` (`feat/rename-make-to-build`, локально). Ідентифікатори лишились `make`. Закреслено питання в [[waiting]].
