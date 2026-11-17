@@ -29,6 +29,20 @@ tags: [module-build, canvas, competitors]
 | Figma | власний на C++ у WebAssembly | WebGPU (раніше WebGL) | блог Figma; Skia там не згадано (сторінка прочиталась не повністю) |
 | module.build | `render-wasm` Penpot 2.18.3 (Rust + Skia) + наш патч | WebGL | [[module-build-next]]; шейдерні шари — `shaders` на WebGPU, 3D — three.js |
 
+Інші редактори того ж класу (питання «які ще є графічні редактори такого класу?», 2026-11-17):
+
+| Підхід | Хто | Що відомо |
+|---|---|---|
+| Свій двигун на відеокарті | Motiff | почав зі Skia, через гальма пішов на свій WebGL, далі WebGPU: за їхніми словами +20 % у середньому, до 4× на вбудованих Intel; UI-редактор закрито |
+| | Sketch | нативний, лише Mac; за блогом 2021 малював через Core Graphics і відходить від цього; деталі не підтверджено |
+| Skia | Lunacy (Icons8) | нативний Windows/Mac/Linux, SkiaSharp |
+| | Grida | open source, Rust + Skia у wasm на WebGL2, плюс DOM-рендер; рання стадія |
+| | OpenPencil | open source, Skia через CanvasKit |
+| | Penpot | новий рендер Rust + Skia на WebGL (бета з 2026-06), він же наш |
+| Браузер (HTML/CSS) | Framer | за їхнім блогом свій DOM-канвас, бо рушії для ігор погано поєднуються з React |
+| | Onlook | редагує живий React-застосунок у iframe, Apache 2.0 |
+| | Subframe | віддає React і Tailwind; чим малює — не перевірено |
+
 Skia — безкоштовна 2D-бібліотека Google: малює фігури, текст, картинки, тіні. На ній Chrome, Android, Flutter.
 CanvasKit — її готова веб-збірка від Google.
 
@@ -87,3 +101,7 @@ CanvasKit — її готова веб-збірка від Google.
 - [Pencil docs — core concepts](https://docs.pencil.dev/core-concepts)
 - [Figma rendering: Powered by WebGPU](https://www.figma.com/blog/figma-rendering-powered-by-webgpu/)
 - [Skia Graphics Engine (Wikipedia)](https://en.wikipedia.org/wiki/Skia_Graphics_Engine)
+
+- [Motiff performance](https://www.motiff.com/performance), [Motiff blog: WebGPU](https://api.motiff.com/blog/webgpu), [Performance magic behind Motiff](https://www.motiff.com/blog/performance-magic-behind-motiff)
+- [Sketch: how we made the Mac app faster](https://www.sketch.com/blog/2021/12/23/tech-talk-how-we-made-the-mac-app-faster-with-improved-rendering/), [Icons8: what is inside a Sketch file](https://icons8.com/blog/articles/what-is-inside-of-a-sketch-file/amp)
+- [Grida на GitHub](https://github.com/gridaco/grida), [Framer: the canvas](https://www.framer.com/_blog-2/the-canvas-design-phase), [Why Onlook](https://www.onlook.com/why-onlook)

@@ -2737,3 +2737,7 @@ decisions, themes, me, хаб і index без змін: виконання йо�
 ## [2026-11-17] query | Що дасть WebGPU
 
 Доповнено [[2026-11-17-design-tool-engines]]: користь, цифри Figma і Chrome Graphite, ціна переходу.
+
+## [2026-11-17] query | Інші редактори такого класу і їхні двигуни
+
+Доповнено [[2026-11-17-design-tool-engines]]: Motiff, Sketch, Lunacy, Grida, OpenPencil, Penpot, Framer, Onlook, Subframe.
