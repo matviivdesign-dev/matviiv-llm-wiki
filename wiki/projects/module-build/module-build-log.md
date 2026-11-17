@@ -2,8 +2,9 @@
 type: journal
 title: "module.build — журнал"
 created: 2026-10-03
-updated: 2026-11-17
+updated: 2026-11-18
 sources:
+  - raw/projects/penpot-ai/2026-11-18-module-build-dashboard-chat-sidebar-dark-icon-deploy.md
   - raw/projects/penpot-ai/2026-11-17-module-build-mac-tabs-mo-home-gaps-deploy.md
   - raw/projects/penpot-ai/2026-11-17-module-build-ade-create-mac-1-2-35.md
   - raw/projects/penpot-ai/2026-11-17-module-build-website-tool-rail-landing-padding-deploy.md
@@ -268,6 +269,15 @@ tags: []
 Частина [[module-build]]. Append-only журнал роботи по сесіях, найновіше зверху. Хаб тримає лише поточний стан і
 наступний крок; сюди 2026-10-12 перенесено всі розділи «Статус» з хаба (2026-10-03 → 2026-10-12) і попередні
 записи «Наступний крок» як є. Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## 2026-11-18 — AI-чат на дашборді, бокова панель за артбордом, темна іконка
+
+`main` `395e145e` (2026-11-18), сайт викочено: справа на дашборді AI-чат, що керує воркспейсом (проєкти, файли,
+кошик, учасники; небезпечне — після «Allow»), з вибором моделі й карткою «не підключено», як у агента файлу, і знає,
+де людина на дашборді (перевірено лише на фейковому Claude); бокова панель за артбордом «Sidebar · home» (воркспейс
+угорі, акаунт і дзвіночок унизу, Plugin і App у рейлі режимів), меню акаунта знизу вгору з червоним Logout, картка
+підключення по 4 px, файли плавно зникають під заголовком. Mac-частини чекають релізу: темна іконка (з артборду
+«Box copy» — чи той, питання в [[waiting]]) і смуга вкладок при широкому браузері. Джерело `raw/projects/penpot-ai/2026-11-18-module-build-dashboard-chat-sidebar-dark-icon-deploy.md`.
 
 ## 2026-11-17 — Вкладки Mac з «⋯», Mo — іконка, Home і ADE по 4 px, без блимань, картка Connect
 
