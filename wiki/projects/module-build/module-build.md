@@ -2,9 +2,16 @@
 type: project
 title: "module.build"
 created: 2026-10-03
-updated: 2026-11-18
+updated: 2026-11-19
 status: active
 sources:
+  - raw/notes/2026-11-18-module-build-posthog-fresh-project.md
+  - raw/notes/2026-11-18-module-build-analytics-actions.md
+  - raw/notes/2026-11-18-module-build-analytics-gaps-closed.md
+  - raw/notes/2026-11-18-module-build-cookie-consent.md
+  - raw/notes/2026-11-18-module-build-consent-stats.md
+  - raw/notes/2026-11-18-module-build-waitlist-letter.md
+  - raw/notes/2026-11-18-module-build-email-analytics.md
   - raw/projects/penpot-ai/2026-11-15-module-build-3d-next-session.md
   - raw/notes/2026-11-15-vps-self-hosting-and-module-build-safety.md
   - raw/projects/penpot-ai/2026-11-14-module-build-ade-pipeline-hotkeys-mcp.md
@@ -298,7 +305,11 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
   [[module-build-setup]]). Рішення про сервер не прийнято — TBD. 2026-10-09 Богдан: «Можеш все фіксанути. І
   підготувати продукт до проду і спільного використання» — де й як саме сервер, ще TBD.
 
-## Зараз (2026-11-18)
+## Зараз (2026-11-19)
+
+18–19.11 на проді (`main` `e8606d74`): аналітика з нуля в новому PostHog, лише після згоди в cookie-банері; згоди — у
+своїй базі й адмінці. «Ранній доступ» замість черги: номер від 50 і лист від Богдана з подарунком — його стікерами Мо в
+Telegram (module_build_ua / module_build_en). Деталі — [[module-build-log]], питання — [[waiting]].
 
 На проді `main` `395e145e` (2026-11-18): AI-чат справа на дашборді (керує воркспейсом, вибір моделі, картка «не
 підключено»; справжній Claude у ньому ще не пробували), бокова панель за артбордом «Sidebar · home», меню акаунта знизу

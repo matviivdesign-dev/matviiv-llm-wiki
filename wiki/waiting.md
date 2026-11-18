@@ -2,7 +2,7 @@
 type: hub
 title: "Чекає на Богдана"
 created: 2026-10-12
-updated: 2026-11-17
+updated: 2026-11-19
 sources:
   - raw/projects/penpot-ai/2026-11-17-module-build-website-tool-rail-landing-padding-deploy.md
   - raw/projects/penpot-ai/2026-11-17-module-build-perf-iphone-codeframe-deploy.md
@@ -126,6 +126,13 @@ ingest: що вирішено — закреслюється з датою й л
 
 ## module.build — новий застосунок (`~/module.build-next`)
 
+- [ ] 2026-11-19 — **Вебхук Resend:** створити в Resend → Webhooks на `https://app.module.build/api/webhooks/resend`
+  (delivered, delivery_delayed, bounced, complained, failed, suppressed) і дати Signing secret — тоді сервер рахує «не
+  дійшло» і «спам». [[module-build-log]]
+- [ ] 2026-11-19 — **Зайвий набір стікерів** `~/projects/module-build-mo-stickers`, намальований мною замість твого, —
+  видалити?
+- [ ] 2026-11-18 — **Лист раннього доступу:** відповідь іде на no-reply@module.build — дати адресу для відповідей? Двоє
+  перших (номери 50 і 51) листа не отримали — написати їм?
 - [ ] 2026-11-18 — **Темна іконка Mac:** зібрана з артборду «Box copy» (чорна подушечка, жовті лінії) у плитці й рамці
   світлої (`395e145e`); твоє посилання «темна іконка» (`#artboard-fc1f04d59165`) не відкрилось — той це артборд?
   Вийшла в Mac 1.2.36 (2026-11-18).
@@ -317,7 +324,8 @@ ingest: що вирішено — закреслюється з датою й л
   (`raw/notes/2026-10-15-side-browser-port.md`).
 - 2026-10-15 — кінець пакета 13 ([[module-build-parity]], `raw/projects/penpot-ai/2026-10-15-package13-teams-share-account.md`):
   листи (запрошення, коментарі, зміна пошти, запит доступу) ходять лише через поштовий сервер (SMTP); без нього вони
-  лягають у вихідну теку сервера. Яку пошту брати для деплою (свій SMTP, Resend, Postmark…) і з якої адреси слати?
+  лягають у вихідну теку сервера. ~~Яку пошту брати для деплою (свій SMTP, Resend, Postmark…) і з якої адреси слати?~~
+  На 2026-11-18 — Resend (SMTP), адреса no-reply@module.build, його листи від «Bogdan from module.build» ([[module-build-log]]).
 
 - 2026-10-13 — [[2026-10-13-website-builder-for-module-build]]: запропоновано пілот Website-режиму на GrapesJS
   зі зв'язком із Sitemap. Богдан додав бажання агентної роботи як Aura; запропоновано спільну web-модель
