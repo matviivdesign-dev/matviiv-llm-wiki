@@ -2787,3 +2787,7 @@ themes, me без змін: робоча сесія без нових рішен
 ## [2026-11-18] capture | module.build: новий проєкт PostHog з нуля
 
 Джерело `raw/notes/2026-11-18-module-build-posthog-fresh-project.md`: org «module.build new» (356877), ключ на сервері замінено й викочено, лендинг і застосунок розділені доменами; старий проєкт з Fluxo видаляється 2026-11-20. decisions, themes, me, waiting без змін.
+
+## [2026-11-18] capture | module.build: дошки PostHog, ключові дії, тексти в записах лендингу
+
+Джерело `raw/notes/2026-11-18-module-build-analytics-actions.md`: три дошки, іменовані кліки й 10 подій, тексти в записах лише на сторінках лендингу, Богдана виключено; main `cedef3dd` викочено. decisions, themes, me, waiting без змін.
