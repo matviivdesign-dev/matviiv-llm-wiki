@@ -2795,3 +2795,7 @@ themes, me без змін: робоча сесія без нових рішен
 ## [2026-11-18] capture | module.build: доробки аналітики
 
 Джерело `raw/notes/2026-11-18-module-build-analytics-gaps-closed.md`: серверний лічильник завантажень, усі чати агента, файли агента окремо, e2e аналітики зелений, щотижневі листи; main `161ab3aa`. decisions, themes, me, waiting без змін.
+
+## [2026-11-18] capture | module.build: cookie-банер і журнал згод
+
+Джерело `raw/notes/2026-11-18-module-build-cookie-consent.md`: банер, PostHog лише після згоди, журнал згод у базі й адмінці, політика оновлена; main `2c1b2166`. Рішення лише по module.build, тож decisions і themes без змін; me і waiting без змін.
