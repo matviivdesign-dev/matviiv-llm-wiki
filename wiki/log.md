@@ -2783,3 +2783,7 @@ themes, me без змін: робоча сесія без нових рішен
 
 Джерело `raw/projects/penpot-ai/2026-11-18-module-build-mac-1-2-36-mo-landing.md`. Оновлено [[module-build-log]], хаб («Зараз», «Наступний крок»), [[waiting]] (реліз закреслено,
 маскот — нове питання), [[me]]. decisions і themes без змін.
+
+## [2026-11-18] capture | module.build: новий проєкт PostHog з нуля
+
+Джерело `raw/notes/2026-11-18-module-build-posthog-fresh-project.md`: org «module.build new» (356877), ключ на сервері замінено й викочено, лендинг і застосунок розділені доменами; старий проєкт з Fluxo видаляється 2026-11-20. decisions, themes, me, waiting без змін.
