@@ -2791,3 +2791,7 @@ themes, me без змін: робоча сесія без нових рішен
 ## [2026-11-18] capture | module.build: дошки PostHog, ключові дії, тексти в записах лендингу
 
 Джерело `raw/notes/2026-11-18-module-build-analytics-actions.md`: три дошки, іменовані кліки й 10 подій, тексти в записах лише на сторінках лендингу, Богдана виключено; main `cedef3dd` викочено. decisions, themes, me, waiting без змін.
+
+## [2026-11-18] capture | module.build: доробки аналітики
+
+Джерело `raw/notes/2026-11-18-module-build-analytics-gaps-closed.md`: серверний лічильник завантажень, усі чати агента, файли агента окремо, e2e аналітики зелений, щотижневі листи; main `161ab3aa`. decisions, themes, me, waiting без змін.
