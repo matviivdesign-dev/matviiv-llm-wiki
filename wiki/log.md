@@ -2807,3 +2807,7 @@ themes, me без змін: робоча сесія без нових рішен
 ## [2026-11-18] capture | module.build: лист тим, хто став у чергу
 
 Джерело `raw/notes/2026-11-18-module-build-waitlist-letter.md`: номери з 50, особистий лист від Богдана мовою форми; main `691e6cc8`. decisions, themes, me, waiting без змін.
+
+## [2026-11-18] capture | module.build: аналітика листів
+
+Джерело `raw/notes/2026-11-18-module-build-email-analytics.md`: типи листів, мітки utm, лічильник натискань, вебхук Resend чекає на секрет; main `93ef54c9`. decisions, themes, me, waiting без змін.
