@@ -2811,3 +2811,7 @@ themes, me без змін: робоча сесія без нових рішен
 ## [2026-11-18] capture | module.build: аналітика листів
 
 Джерело `raw/notes/2026-11-18-module-build-email-analytics.md`: типи листів, мітки utm, лічильник натискань, вебхук Resend чекає на секрет; main `93ef54c9`. decisions, themes, me, waiting без змін.
+
+## [2026-11-19] capture | module.build: стікери-подарунок у листі
+
+Джерело `raw/notes/2026-11-18-module-build-waitlist-letter.md` (дописано): його стікерпак, набори module_build_ua і module_build_en, картка в листі (main `e8606d74`). decisions, themes, me, waiting без змін.
