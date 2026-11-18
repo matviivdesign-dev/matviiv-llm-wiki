@@ -2803,3 +2803,7 @@ themes, me без змін: робоча сесія без нових рішен
 ## [2026-11-18] capture | module.build: статистика згод в адмінці
 
 Джерело `raw/notes/2026-11-18-module-build-consent-stats.md`: плитки, графік по днях, розбивка за сайтом і сторінкою, лічильник показів банера; main `a5c95ae6`. decisions, themes, me, waiting без змін.
+
+## [2026-11-18] capture | module.build: лист тим, хто став у чергу
+
+Джерело `raw/notes/2026-11-18-module-build-waitlist-letter.md`: номери з 50, особистий лист від Богдана мовою форми; main `691e6cc8`. decisions, themes, me, waiting без змін.
