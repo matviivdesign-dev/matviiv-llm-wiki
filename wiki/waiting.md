@@ -4,6 +4,7 @@ title: "Чекає на Богдана"
 created: 2026-10-12
 updated: 2026-11-20
 sources:
+  - raw/projects/penpot-ai/2026-11-20-module-build-sasha-feedback-effects-drag.md
   - raw/notes/2026-11-20-module-build-promotion-mcp-new-models.md
   - raw/projects/penpot-ai/2026-11-20-module-build-styles-stamps-changelog.md
   - raw/projects/penpot-ai/2026-11-17-module-build-website-tool-rail-landing-padding-deploy.md
@@ -135,6 +136,10 @@ ingest: що вирішено — закреслюється з датою й л
   main). Де це — Mac 1.2.38 чи браузер; яка кнопка; що видно після натискання? [[module-build-log]]
 - [ ] 2026-11-20 — **Меню стилів кольору:** зроблено за дошкою «Colour styles · cards»; посилання `#artboard-e4810d969725`
   не зіставилось з файлом — чи не «Colour styles menu» ти мав на увазі?
+- [ ] 2026-11-20 — **Одиниці line height у стилі тексту** (Саша): у Design — Units (% за замовчуванням), у редакторі стилю
+  — множник 1.2. Зробити однаково? Чекає «так».
+- [ ] 2026-11-20 — **Зміна розміру фрейма з ефектами** досі повільна (~20 с на тест, перетягування вже 1,2 с). Братися?
+- [ ] 2026-11-20 — **Підкреслення** (стиль, товщина, відступ) — гілка `feat/underline-settings`, не почато; продовжувати?
 - [ ] 2026-11-20 — **Наступна збірка Mac** має бути 1.2.41: changelog уже має денні записи 1.2.39 і 1.2.40.
 
 - [ ] 2026-11-19 — **Вебхук Resend:** створити в Resend → Webhooks на `https://app.module.build/api/webhooks/resend`

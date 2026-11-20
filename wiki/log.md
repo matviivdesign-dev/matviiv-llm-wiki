@@ -2842,3 +2842,7 @@ decisions без змін: усе в межах одного проєкту. the
 `raw/notes/2026-11-20-paper-playground-entry.md` («запамятай це»): маршрути `/playground/*` з публічного коду Paper →
 розділ у [[2026-11-20-design-tools-promotion]]. Рішення нема — decisions, waiting, me, хаб і index без змін; qmd не
 оновлював.
+
+## [2026-11-20] ingest | module.build: відгуки Саші, Styles, перетягування з ефектами
+`raw/projects/penpot-ai/2026-11-20-module-build-sasha-feedback-effects-drag.md` → [[module-build-log]], хаб «Зараз», [[waiting]] (+3: line height, resize з ефектами, підкреслення), [[me]].
+Нових сторінок нема — index без змін; рішення лише в межах проекту — decisions без змін; нового наскрізного патерну нема.
