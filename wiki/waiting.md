@@ -2,8 +2,9 @@
 type: hub
 title: "Чекає на Богдана"
 created: 2026-10-12
-updated: 2026-11-19
+updated: 2026-11-20
 sources:
+  - raw/projects/penpot-ai/2026-11-20-module-build-styles-stamps-changelog.md
   - raw/projects/penpot-ai/2026-11-17-module-build-website-tool-rail-landing-padding-deploy.md
   - raw/projects/penpot-ai/2026-11-17-module-build-perf-iphone-codeframe-deploy.md
   - raw/projects/penpot-ai/2026-11-17-module-build-notes-browser-video-share-deploy.md
@@ -125,6 +126,12 @@ ingest: що вирішено — закреслюється з датою й л
 - 2026-10-23 — Вибір кадрів із досліду [[2026-10-23-pomalu-3d-ai-experiments]]: які зберігати як напрям після окремого QA проєкції тексту. Поточні AI-серії не записані як прийняті майстри; команда зберегти експерименти не є прийманням.
 
 ## module.build — новий застосунок (`~/module.build-next`)
+
+- [ ] 2026-11-20 — **New file на дешборді не відкриває файл:** у мене не відтворюється (браузер і Mac-апка на свіжому
+  main). Де це — Mac 1.2.38 чи браузер; яка кнопка; що видно після натискання? [[module-build-log]]
+- [ ] 2026-11-20 — **Меню стилів кольору:** зроблено за дошкою «Colour styles · cards»; посилання `#artboard-e4810d969725`
+  не зіставилось з файлом — чи не «Colour styles menu» ти мав на увазі?
+- [ ] 2026-11-20 — **Наступна збірка Mac** має бути 1.2.41: changelog уже має денні записи 1.2.39 і 1.2.40.
 
 - [ ] 2026-11-19 — **Вебхук Resend:** створити в Resend → Webhooks на `https://app.module.build/api/webhooks/resend`
   (delivered, delivery_delayed, bounced, complained, failed, suppressed) і дати Signing secret — тоді сервер рахує «не

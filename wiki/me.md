@@ -2,8 +2,9 @@
 type: hub
 title: "Me"
 created: 2026-07-26
-updated: 2026-11-19
+updated: 2026-11-20
 sources:
+  - raw/projects/penpot-ai/2026-11-20-module-build-styles-stamps-changelog.md
   - raw/notes/2026-11-15-vps-self-hosting-and-module-build-safety.md
   - raw/projects/penpot-ai/2026-11-14-module-build-ade-pipeline-hotkeys-mcp.md
   - raw/projects/penpot-ai/2026-11-09-module-build-delivery-11-06-to-11-09.md
@@ -157,7 +158,10 @@ tags: []
 Хаб персональної wiki. Оновлюється після кожного ingest. Що чекає на мої рішення — [[waiting]]; контрольні
 питання до wiki — [[questions]]; збережені відповіді — `answers/`.
 
-## Зараз (2026-11-19)
+## Зараз (2026-11-20)
+
+20.11: у [[module-build]] доводить редактор за відгуками Саші й своїми дошками на канвасі Design (стилі як у Figma,
+штампи з його стікерами Мо); changelog наздогнано. [[module-build-log]].
 
 18–19.11: [[module-build]] готується приймати перших людей: «Ранній доступ» з номером і листом від Богдана, у листі
 подарунок — його стікери Мо в Telegram; аналітика лише за згодою в cookie-банері. [[module-build-log]].

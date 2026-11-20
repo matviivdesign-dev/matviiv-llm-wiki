@@ -2,9 +2,10 @@
 type: project
 title: "module.build"
 created: 2026-10-03
-updated: 2026-11-19
+updated: 2026-11-20
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-11-20-module-build-styles-stamps-changelog.md
   - raw/notes/2026-11-18-module-build-posthog-fresh-project.md
   - raw/notes/2026-11-18-module-build-analytics-actions.md
   - raw/notes/2026-11-18-module-build-analytics-gaps-closed.md
@@ -305,7 +306,12 @@ Penpot переробляється під вигляд Pencil/Figma (заокр
   [[module-build-setup]]). Рішення про сервер не прийнято — TBD. 2026-10-09 Богдан: «Можеш все фіксанути. І
   підготувати продукт до проду і спільного використання» — де й як саме сервер, ще TBD.
 
-## Зараз (2026-11-19)
+## Зараз (2026-11-20)
+
+20.11 на проді (`main` `1621a75f`): стилі з назвою одразу, плашки й список стилів за його дошками, сума в полях, X/Y від
+дошки, штампи з його стікерами, changelog до 1.2.40. Деталі — [[module-build-log]], питання — [[waiting]].
+
+## Раніше (2026-11-19)
 
 18–19.11 на проді (`main` `e8606d74`): аналітика з нуля в новому PostHog, лише після згоди в cookie-банері; згоди — у
 своїй базі й адмінці. «Ранній доступ» замість черги: номер від 50 і лист від Богдана з подарунком — його стікерами Мо в
