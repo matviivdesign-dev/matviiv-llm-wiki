@@ -19,6 +19,7 @@ tags: []
 
 ## Answers
 
+- [[2026-11-20-design-tools-promotion]] — як просувались pen.dev, Paper, Onlook, Framer, Figma та ін.: канали, ціни, десять дешевих ходів
 - [[2026-11-17-figma-lawsuits]] — позови Figma: Motiff за код, Lovable за «Dev Mode», колективний позов про ШІ, два патентні
 - [[2026-11-17-design-tool-engines]] — чим малюють Paper (HTML/CSS), Pen.dev (Skia), Figma (свій C++) і module.build (Penpot Skia); де ми поступаємось
 - [[2026-11-17-module-build-computer-use]] — «руки» для агента як в Orca: файли з Mac, Peekaboo або свій помічник; готовий computer use Claude Code не підходить
@@ -139,6 +140,7 @@ _Порожньо._
 - [[2026-10-15-module-build-reliability-scope]] — роботу Codex з надійності лишити, далі не розвивати до сервера й користувачів
 - [[2026-10-15-module-build-port-to-100]] — перенос з Penpot до 100 % до переїзду: хвости й звірка з кодом Penpot зараз, етап 6 після
 - [[2026-10-15-recapture-fixture-on-intended-change]] — еталон характеризаційного тесту знімається наново лише при свідомій зміні поведінки, з позначкою
+- [[2026-11-20-module-build-mcp-marketplaces-model-day-posts]] — просування: MCP у маркетплейсах Claude Code і Cursor, пост у день нової моделі
 - [[2026-10-15-parity-target-is-old-module]] — еталон переносу 1 в 1 — старий module.build з його латкою; спірне перевіряти пробою живого модуля.
 - [[module-build]] — хаб: дизайн-редактор з Claude-чатом як у Pencil; поточний стан двох застосунків і наступний крок
 - [[module-build-log]] — журнал сесій 2026-10-03 → зараз, найновіше зверху (колишні розділи «Статус» хаба)

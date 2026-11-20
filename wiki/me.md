@@ -4,6 +4,7 @@ title: "Me"
 created: 2026-07-26
 updated: 2026-11-20
 sources:
+  - raw/notes/2026-11-20-module-build-promotion-mcp-new-models.md
   - raw/projects/penpot-ai/2026-11-20-module-build-styles-stamps-changelog.md
   - raw/notes/2026-11-15-vps-self-hosting-and-module-build-safety.md
   - raw/projects/penpot-ai/2026-11-14-module-build-ade-pipeline-hotkeys-mcp.md
@@ -159,6 +160,10 @@ tags: []
 питання до wiki — [[questions]]; збережені відповіді — `answers/`.
 
 ## Зараз (2026-11-20)
+
+20.11: дослідив, як просувались pen.dev, Paper і аналоги, і вирішив про перший хід просування [[module-build]]: MCP у
+маркетплейсах агентів і пост у день нової моделі. [[2026-11-20-design-tools-promotion]],
+[[2026-11-20-module-build-mcp-marketplaces-model-day-posts]].
 
 20.11: у [[module-build]] доводить редактор за відгуками Саші й своїми дошками на канвасі Design (стилі як у Figma,
 штампи з його стікерами Мо); changelog наздогнано. [[module-build-log]].

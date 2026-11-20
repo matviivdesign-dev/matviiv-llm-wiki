@@ -2826,3 +2826,14 @@ decisions без змін: усе в межах одного проєкту. the
 ## [2026-11-20] ingest | module.build: стилі з назвою, штампи, changelog
 `raw/projects/penpot-ai/2026-11-20-module-build-styles-stamps-changelog.md` зведено в [[module-build-log]]; оновлено хаб [[module-build]] і [[me]] («Зараз»), [[waiting]] (New file,
 меню стилів, версія наступної збірки Mac). decisions і themes без змін: усе в межах одного проєкту. index без змін.
+
+## [2026-11-20] query | Як просувались pen.dev, Paper та аналоги
+Вебдослідження чотирма дослідниками: звіт і нотатки в `raw/research/` (нова папка, qmd context додано). Огляд —
+[[2026-11-20-design-tools-promotion]], лінк у хабі [[module-build]] і в index.
+
+## [2026-11-20] capture | module.build: MCP у маркетплейсах і пост у день нової моделі
+`raw/notes/2026-11-20-module-build-promotion-mcp-new-models.md` («давай це зафіксуцємо») → рішення
+[[2026-11-20-module-build-mcp-marketplaces-model-day-posts]]; оновлено хаб [[module-build]] («Наступний крок»), [[me]]
+(«Зараз»), [[waiting]] (де пости, хто стежить за моделями, MCP після `feat/mcp-connect` у `main`), index. themes без змін:
+«сісти на чужу хвилю» — патерн про конкурентів, не про Богдана. qmd: `update` досі падає на ddd-wiki, колекцію перестворено
+(шість контекстів), embed запущено.

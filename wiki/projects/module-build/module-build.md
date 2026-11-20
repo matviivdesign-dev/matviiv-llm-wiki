@@ -5,6 +5,7 @@ created: 2026-10-03
 updated: 2026-11-20
 status: active
 sources:
+  - raw/notes/2026-11-20-module-build-promotion-mcp-new-models.md
   - raw/projects/penpot-ai/2026-11-20-module-build-styles-stamps-changelog.md
   - raw/notes/2026-11-18-module-build-posthog-fresh-project.md
   - raw/notes/2026-11-18-module-build-analytics-actions.md
@@ -500,9 +501,12 @@ retry; 356 тестів + 2 PostgreSQL-тести й ізольований brow
 Прогрес у відсотках на 2026-10-13 — [[2026-10-13-progress-percent]]. Скільки лишилось до «перенесено 1 в 1» і до
 переїзду — [[2026-10-17-module-build-remaining-estimate]] (2026-10-17: ~90 % пунктів, ~17–26 год роботи без етапу 6).
 
-## Наступний крок (2026-11-18)
+## Наступний крок (2026-11-20)
 
-Подивитися маскота на лендингу й вирішити про пуш `36b26baa`; перевірити чат дашборду на справжньому Claude; вирішити
+20.11, просування: MCP у маркетплейсах Claude Code і Cursor і пост у день нової моделі —
+[[2026-11-20-module-build-mcp-marketplaces-model-day-posts]]; огляд конкурентів — [[2026-11-20-design-tools-promotion]].
+
+18.11: подивитися маскота на лендингу й вирішити про пуш `36b26baa`; перевірити чат дашборду на справжньому Claude; вирішити
 про «рев'ю» в ньому. Питання — у [[waiting]].
 
 Нижче запис від 2026-11-14.
@@ -577,6 +581,7 @@ Offline conflict policy й NFR — [[waiting]];
 
 ## Сторінки проєкту
 
+- [[2026-11-20-design-tools-promotion]] — як просувались pen.dev, Paper та аналоги; десять дешевих ходів (останній огляд)
 - [[module-build-ade-mcp-2026-11-14]] — 13–14.11: новий ADE злито в `main`, хоткеї на проді, MCP з термінала локально; виміри вартості
 - [[module-build-release-2026-11-09]] — викочено 06–09.11: Enterprise, SSO, аудити, вкладка браузера, Mac 1.2.24; що не перевірено
 
