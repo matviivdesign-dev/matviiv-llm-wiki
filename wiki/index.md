@@ -2,7 +2,7 @@
 type: hub
 title: "Index"
 created: 2026-07-26
-updated: 2026-11-15
+updated: 2026-11-22
 sources: []
 tags: []
 ---
@@ -71,6 +71,10 @@ tags: []
 _Порожньо._
 
 ## Projects
+
+### 3D-друк
+
+- [[3d-print]] — два Bambu A1 з AMS lite: панель стану на :8383, кришки PETG, заміна зламаного хаба трубок (2026-11-22)
 
 ### Вахта (wahta.life)
 

@@ -2852,3 +2852,8 @@ decisions без змін: усе в межах одного проєкту. the
 [[module-build-selling]] (новий розділ), [[waiting]] (+1: ціни і строк повернення), [[me]] («Зараз»), index (рядок selling).
 decisions без змін: вибір Paddle не проголошено, Богдан лише заповнював форму, і це стосується лише module.build. themes
 без змін. qmd не оновлював.
+
+## [2026-11-22] capture | 3D-друк: принтери, панель, кришки, хаб AMS lite
+`raw/projects/3d-print/2026-11-22-printers-panel-lids-ams-hub.md` («збережи у wiki і створи проект 3d print») → новий хаб [[3d-print]]; оновлено [[waiting]] (+5, розділ
+3D-друк), [[me]] («Зараз»), index (розділ Projects). decisions без змін: «спробувати обидва хаби» стосується лише цього
+проекту. themes без змін: патерн одного джерела. Нова папка `raw/projects/3d-print` — qmd context додано.

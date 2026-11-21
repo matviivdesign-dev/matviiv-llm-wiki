@@ -2,8 +2,9 @@
 type: hub
 title: "Me"
 created: 2026-07-26
-updated: 2026-11-21
+updated: 2026-11-22
 sources:
+  - raw/projects/3d-print/2026-11-22-printers-panel-lids-ams-hub.md
   - raw/notes/2026-11-21-module-build-paddle-signup-site-check.md
   - raw/notes/2026-11-20-module-build-promotion-mcp-new-models.md
   - raw/projects/penpot-ai/2026-11-20-module-build-styles-stamps-changelog.md
@@ -160,7 +161,11 @@ tags: []
 Хаб персональної wiki. Оновлюється після кожного ingest. Що чекає на мої рішення — [[waiting]]; контрольні
 питання до wiki — [[questions]]; збережені відповіді — `answers/`.
 
-## Зараз (2026-11-21)
+## Зараз (2026-11-22)
+
+21–22.11: новий особистий проект [[3d-print]]. Два Bambu A1, один на балконі. Асистент зібрав панель стану
+(`~/projects/printer-hub`), друкував з Bambu Studio деталі ланцюжка й 4 кришки PETG. Зламався хаб трубок AMS lite:
+Богдан вирішив спробувати дві друковані заміни з MakerWorld, конектори в кошику Prom. Камера одного принтера несправна.
 
 21.11: перший крок до оплат у [[module-build]]. Богдан заповнював форму реєстрації продавця, судячи з полів — Paddle,
 як ФОП. Сайт перевірку Paddle поки не пройде: немає цін, правил повернення й оплати в умовах. Ціни й строк повернення
