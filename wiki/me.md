@@ -2,8 +2,9 @@
 type: hub
 title: "Me"
 created: 2026-07-26
-updated: 2026-11-20
+updated: 2026-11-21
 sources:
+  - raw/notes/2026-11-21-module-build-paddle-signup-site-check.md
   - raw/notes/2026-11-20-module-build-promotion-mcp-new-models.md
   - raw/projects/penpot-ai/2026-11-20-module-build-styles-stamps-changelog.md
   - raw/notes/2026-11-15-vps-self-hosting-and-module-build-safety.md
@@ -159,7 +160,11 @@ tags: []
 Хаб персональної wiki. Оновлюється після кожного ingest. Що чекає на мої рішення — [[waiting]]; контрольні
 питання до wiki — [[questions]]; збережені відповіді — `answers/`.
 
-## Зараз (2026-11-20)
+## Зараз (2026-11-21)
+
+21.11: перший крок до оплат у [[module-build]]. Богдан заповнював форму реєстрації продавця, судячи з полів — Paddle,
+як ФОП. Сайт перевірку Paddle поки не пройде: немає цін, правил повернення й оплати в умовах. Ціни й строк повернення
+чекають на нього. [[module-build-selling]].
 
 20.11: дослідив, як просувались pen.dev, Paper і аналоги, і вирішив про перший хід просування [[module-build]]: MCP у
 маркетплейсах агентів і пост у день нової моделі. [[2026-11-20-design-tools-promotion]],

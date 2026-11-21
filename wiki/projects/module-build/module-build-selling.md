@@ -2,9 +2,10 @@
 type: project
 title: "module.build — чи можна продавати"
 created: 2026-10-06
-updated: 2026-11-09
+updated: 2026-11-21
 status: active
 sources:
+  - raw/notes/2026-11-21-module-build-paddle-signup-site-check.md
   - raw/projects/penpot-ai/2026-11-09-module-build-delivery-11-06-to-11-09.md
   - raw/projects/penpot-ai/2026-11-09-module-build-1000-paid-users.md
   - raw/notes/2026-11-09-module-build-tiers-payments-idea.md
@@ -16,6 +17,31 @@ sources:
 tags: []
 ---
 # module.build — чи можна продавати
+
+## Paddle: реєстрація й вимоги до сайту — 2026-11-21
+
+Джерело: `raw/notes/2026-11-21-module-build-paddle-signup-site-check.md`.
+
+Богдан заповнював форму реєстрації продавця. Що це Paddle, видно з полів форми; сам він назву не підтверджував.
+Чи завершена реєстрація, невідомо. Порада асистента:
+- тип **Individual**, бо це ФОП (Private означає компанію);
+- дохід **Not yet live**;
+- сайт `module.build`, без посилання на App Store;
+- адреса як у виписці ФОП, латиницею.
+
+**Сайт перевірку Paddle поки не пройде** (стан коду `main` c761735f на 2026-11-21):
+- немає цін;
+- немає правил повернення грошей (Refund Policy);
+- у Terms нічого про оплату й Paddle, і там написано «Accounts are made by invitation».
+
+Privacy, Terms, контакт і HTTPS є. Ризики:
+- сайт поки лише збирає список очікування;
+- app.module.build Paddle схвалює окремо від module.build.
+
+У Terms також треба написати, що клієнт купує доступ, а не права на продукт, щоб дохід не вважали роялті.
+
+Щоб асистент підготував сторінку цін, Refund Policy і розділ про оплату в Terms, Богдан має вирішити ціни і строк
+повернення: [[waiting]].
 
 ## Стан продукту для продажу — 2026-11-09
 

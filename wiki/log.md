@@ -2846,3 +2846,9 @@ decisions без змін: усе в межах одного проєкту. the
 ## [2026-11-20] ingest | module.build: відгуки Саші, Styles, перетягування з ефектами
 `raw/projects/penpot-ai/2026-11-20-module-build-sasha-feedback-effects-drag.md` → [[module-build-log]], хаб «Зараз», [[waiting]] (+3: line height, resize з ефектами, підкреслення), [[me]].
 Нових сторінок нема — index без змін; рішення лише в межах проекту — decisions без змін; нового наскрізного патерну нема.
+
+## [2026-11-21] capture | module.build: реєстрація в Paddle і вимоги до сайту
+`raw/notes/2026-11-21-module-build-paddle-signup-site-check.md` («зафіксуй це у wiki»). Оновлено:
+[[module-build-selling]] (новий розділ), [[waiting]] (+1: ціни і строк повернення), [[me]] («Зараз»), index (рядок selling).
+decisions без змін: вибір Paddle не проголошено, Богдан лише заповнював форму, і це стосується лише module.build. themes
+без змін. qmd не оновлював.

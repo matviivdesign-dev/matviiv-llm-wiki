@@ -2,8 +2,9 @@
 type: hub
 title: "Чекає на Богдана"
 created: 2026-10-12
-updated: 2026-11-20
+updated: 2026-11-21
 sources:
+  - raw/notes/2026-11-21-module-build-paddle-signup-site-check.md
   - raw/projects/penpot-ai/2026-11-20-module-build-sasha-feedback-effects-drag.md
   - raw/notes/2026-11-20-module-build-promotion-mcp-new-models.md
   - raw/projects/penpot-ai/2026-11-20-module-build-styles-stamps-changelog.md
@@ -107,6 +108,13 @@ sources:
 tags: []
 ---
 # Чекає на Богдана
+
+- [ ] 2026-11-21: щоб Paddle схвалив module.build ([[module-build-selling]]), треба вирішити дві речі:
+  - ціни (ідея з 09.11 не затверджена);
+  - строк повернення грошей (14 чи 30 днів).
+
+  Тоді асистент готує сторінку цін, Refund Policy і розділ про оплату в Terms. Зараз у Terms написано «Accounts are
+  made by invitation». Чи завершена реєстрація в Paddle, невідомо.
 
 - [ ] 2026-11-09: ідея тарифів [[module-build-selling]] (Full Edit $9, Dev $7, Collab $5), при поверненні до неї: що дає кожен тір, чи це ціна за людину на місяць, чи перегляд безкоштовний, що з файлами при несплаті.
   Зовнішні підтвердження: Paddle (прийом ФОП, другий спосіб оплати поруч), mono (списання без участі клієнта, ПРРО), бухгалтер чи юрист (договір, КВЕД, ПРРО).

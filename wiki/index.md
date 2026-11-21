@@ -163,7 +163,7 @@ _Порожньо._
 - [[module-build-figma-import]] — перенос з Figma: Penpot Exporter, ⌘C/⌘V з буфера, плагін «Copy to module.build», «module.build link»
 - [[module-build-ade-mcp-2026-11-14]] — 13–14.11: новий ADE в `main` без Mac-релізу, хоткеї на проді, MCP з термінала, як MCP у Figma
 - [[module-build-release-2026-11-09]] — викочено 06–09.11: Enterprise, SSO, аудити, вкладка браузера, Mac 1.2.24; що не перевірено
-- [[module-build-selling]] — чи можна продавати: так (MPL-2.0) за чотирьох умов — назва, відкриті патчі, Claude за правилами, ліцензії
+- [[module-build-selling]] — продаж: умови MPL, ідея тарифів і оплат; 21.11 реєстрація в Paddle, сайту бракує цін і Refund Policy
 - [[module-build-animate]] — режим Animate: анімації з меню, ключові кадри як в After Effects, таймлайн, експорт відео
 - [[module-build-sitemap]] — Sitemap-сторінки з логікою Relume: дерево сторінок, секції, глобальні блоки, генерація Claude
 - [[module-build-flow]] — Nodes-файли: ноди для картинок як у Weavy, React Flow + ComfyUI (FLUX.2), дослідження open source
