@@ -2,10 +2,12 @@
 type: project
 title: "module.build"
 created: 2026-10-03
-updated: 2026-11-20
+updated: 2026-11-22
 status: active
 sources:
+  - raw/notes/2026-11-21-module-build-paddle-signup-site-check.md
   - raw/notes/2026-11-20-module-build-promotion-mcp-new-models.md
+  - raw/projects/penpot-ai/2026-11-20-module-build-sasha-feedback-effects-drag.md
   - raw/projects/penpot-ai/2026-11-20-module-build-styles-stamps-changelog.md
   - raw/notes/2026-11-18-module-build-posthog-fresh-project.md
   - raw/notes/2026-11-18-module-build-analytics-actions.md
@@ -14,596 +16,88 @@ sources:
   - raw/notes/2026-11-18-module-build-consent-stats.md
   - raw/notes/2026-11-18-module-build-waitlist-letter.md
   - raw/notes/2026-11-18-module-build-email-analytics.md
-  - raw/projects/penpot-ai/2026-11-15-module-build-3d-next-session.md
-  - raw/notes/2026-11-15-vps-self-hosting-and-module-build-safety.md
-  - raw/projects/penpot-ai/2026-11-14-module-build-ade-pipeline-hotkeys-mcp.md
-  - raw/projects/penpot-ai/2026-11-09-module-build-delivery-11-06-to-11-09.md
-  - raw/projects/penpot-ai/2026-11-05-codex-canvas-components-audit.md
-  - raw/projects/penpot-ai/2026-11-05-codex-canvas-audit-continuation.md
-  - raw/notes/2026-11-05-codex-canvas-audit-handoff.md
-  - raw/projects/penpot-ai/2026-11-05-module-build-canvas-audit.md
-  - raw/projects/penpot-ai/2026-11-05-module-build-replay-canvas.md
-  - raw/projects/penpot-ai/2026-11-04-figma-image-storage-sources.md
-  - raw/projects/penpot-ai/2026-11-04-module-build-image-storage-research.md
-  - raw/projects/penpot-ai/2026-11-04-module-build-offsite-backup-plan.md
-  - raw/projects/penpot-ai/2026-11-03-module-build-capacity-followup.md
-  - raw/projects/penpot-ai/2026-11-03-module-build-role-pricing.md
-  - raw/projects/penpot-ai/2026-11-03-module-build-subscription-economics.md
-  - raw/projects/penpot-ai/2026-11-03-module-build-server-economics.md
-  - raw/projects/penpot-ai/2026-11-02-module-build-commercial-assessment.md
-  - raw/projects/penpot-ai/2026-11-02-module-build-production-deploy.md
-  - raw/projects/penpot-ai/2026-11-02-module-build-deploy-rehearsal.md
-  - raw/projects/penpot-ai/2026-11-02-module-build-single-server-resources.md
-  - raw/projects/penpot-ai/2026-11-02-module-build-measured-optimization.md
-  - raw/projects/penpot-ai/2026-11-02-module-build-complete-audit-fixes.md
-  - raw/projects/penpot-ai/2026-11-02-module-build-server-media-research.md
-  - raw/projects/penpot-ai/2026-11-02-module-build-lifecycle-research.md
-  - raw/projects/penpot-ai/2026-11-02-module-build-architecture-research.md
-  - raw/projects/penpot-ai/2026-11-02-module-build-performance.md
-  - raw/projects/penpot-ai/2026-11-02-module-build-audit-fixes.md
-  - raw/projects/penpot-ai/2026-11-02-module-build-bug-audit.md
-  - raw/notes/2026-10-18-module-build-chat-save-result.md
-  - raw/notes/2026-10-18-module-build-request-budgets-result.md
-  - raw/notes/2026-10-18-module-build-image-limits-result.md
-  - raw/notes/2026-10-18-module-build-attachment-limits-result.md
-  - raw/notes/2026-10-18-module-build-docx-limits-result.md
-  - raw/notes/2026-10-18-module-build-mammoth-security-result.md
-  - raw/notes/2026-10-18-module-build-drizzle-security-result.md
-  - raw/notes/2026-10-18-module-build-katex-result.md
-  - raw/notes/2026-10-18-module-build-security-refresh-result.md
-  - raw/notes/2026-10-18-module-build-readiness-pool-result.md
-  - raw/notes/2026-10-18-module-build-http-pool-result.md
-  - raw/notes/2026-10-17-module-build-auth-deadline-result.md
-  - raw/notes/2026-10-17-module-build-auth-shutdown-result.md
-  - raw/notes/2026-10-17-module-build-pool-shutdown-result.md
-  - raw/notes/2026-10-17-module-build-multidoc-shutdown-result.md
-  - raw/notes/2026-10-17-module-build-debounce-shutdown-result.md
-  - raw/notes/2026-10-17-module-build-ws-shutdown-result.md
-  - raw/notes/2026-10-17-module-build-shutdown-faults-result.md
-  - raw/notes/2026-10-17-module-build-inflight-shutdown-result.md
-  - raw/notes/2026-10-17-module-build-backup-preflight-result.md
-  - raw/notes/2026-10-17-module-build-owner-review-result.md
-  - raw/notes/2026-10-17-module-build-adoption-rehearsal-result.md
-  - raw/notes/2026-10-17-module-build-adoption-preparation-result.md
-  - raw/notes/2026-10-17-module-build-shader-media-implementation.md
-  - raw/notes/2026-10-17-module-build-schema-provenance-result.md
-  - raw/notes/2026-10-17-module-build-local-media-copy-result.md
-  - raw/notes/2026-10-17-module-build-media-inventory-implementation.md
-  - raw/notes/2026-10-17-module-build-private-media-implementation.md
-  - raw/notes/2026-10-17-module-build-private-media-plan.md
-  - raw/notes/2026-10-17-module-build-preview-refresh-implementation.md
-  - raw/notes/2026-10-17-module-build-protected-preview-implementation.md
-  - raw/notes/2026-10-17-module-build-invite-registration-implementation.md
-  - raw/notes/2026-10-17-module-build-invite-only-figma-sharing.md
-  - raw/notes/2026-10-17-module-build-release-gates-commit.md
-  - raw/notes/2026-10-17-module-build-http-close-verification.md
-  - raw/notes/2026-10-17-module-build-recovery-runtime-gates.md
-  - raw/projects/penpot-ai/2026-10-17-remaining-scope-audit.md
-  - raw/notes/2026-10-17-module-build-architecture-continuation.md
-  - raw/notes/2026-10-17-module-build-release-security-shutdown.md
-  - raw/projects/penpot-ai/2026-10-17-module-build-next-audit.md
-  - raw/projects/penpot-ai/2026-10-15-package26-agent.md
-  - raw/projects/penpot-ai/2026-10-15-package25-dashboard-teams-account.md
-  - raw/projects/penpot-ai/2026-10-15-package24-history-comments-header.md
-  - raw/projects/penpot-ai/2026-10-15-package23-prototype-inspect-viewer.md
-  - raw/projects/penpot-ai/2026-10-15-package22-color-variables-svg.md
-  - raw/projects/penpot-ai/2026-10-15-package21-components-libraries.md
-  - raw/projects/penpot-ai/2026-10-15-package20-text.md
-  - raw/projects/penpot-ai/2026-10-15-package19-layouts.md
-  - raw/projects/penpot-ai/2026-10-15-package18-design-tab.md
-  - raw/projects/penpot-ai/2026-10-15-packages14-17-side-browser.md
-  - raw/notes/2026-10-15-side-browser-port.md
-  - raw/projects/penpot-ai/2026-10-15-reaudit-module-features.md
-  - raw/projects/penpot-ai/2026-10-15-package13-teams-share-account.md
-  - raw/projects/penpot-ai/2026-10-15-package12-svg-dashboard-account.md
-  - raw/projects/penpot-ai/2026-10-15-package12-nodes-menus-search-assets.md
-  - raw/notes/2026-10-15-port-everything-100.md
-  - raw/projects/penpot-ai/2026-10-15-slides-zoom-lens-board-parity.md
-  - raw/projects/penpot-ai/2026-10-15-pen3d-parity.md
-  - raw/notes/2026-10-15-codex-work-review.md
-  - raw/projects/penpot-ai/2026-10-15-duplicate-file.md
-  - raw/projects/penpot-ai/2026-10-15-sitemap-notes-spaces-server-fix.md
-  - raw/projects/penpot-ai/2026-10-14-intervening-save-implementation.md
-  - raw/projects/penpot-ai/2026-10-14-lost-receipt-implementation.md
-  - raw/projects/penpot-ai/2026-10-14-recovery-crash-implementation.md
-  - raw/projects/penpot-ai/2026-10-14-post-checkpoint-save-implementation.md
-  - raw/projects/penpot-ai/2026-10-14-pg-retry-cycles-implementation.md
-  - raw/projects/penpot-ai/2026-10-14-live-retry-cycles-implementation.md
-  - raw/projects/penpot-ai/2026-10-14-default-lifecycle-implementation.md
-  - raw/projects/penpot-ai/2026-10-14-rapid-retry-implementation.md
-  - raw/notes/2026-10-14-module-build-user-capacity.md
-  - raw/notes/2026-10-14-module-build-1000-concurrent-users.md
-  - raw/projects/penpot-ai/2026-10-14-checkpoint-retry-implementation.md
-  - raw/projects/penpot-ai/2026-10-14-checkpoint-reuse-implementation.md
-  - raw/projects/penpot-ai/2026-10-14-materialization-investigation.md
-  - raw/projects/penpot-ai/2026-10-14-checkpoint-preparation-experiment.md
-  - raw/projects/penpot-ai/2026-10-14-reconnect-profiling-implementation.md
-  - raw/notes/2026-10-14-module-build-photo-performance.md
-  - raw/projects/penpot-ai/2026-10-13-document-churn-implementation.md
-  - raw/projects/penpot-ai/2026-10-13-lifecycle-retention-implementation.md
-  - raw/projects/penpot-ai/2026-10-13-workload-measurements-implementation.md
-  - raw/projects/penpot-ai/2026-10-13-restore-ordering-implementation.md
-  - raw/projects/penpot-ai/2026-10-13-merge-checkpoints-implementation.md
-  - raw/projects/penpot-ai/2026-10-13-restore-undo-implementation.md
-  - raw/projects/penpot-ai/2026-10-13-local-drafts-implementation.md
-  - raw/notes/2026-10-13-module-build-local-drafts.md
-  - raw/projects/penpot-ai/2026-10-13-active-access-reproduction.md
-  - raw/notes/2026-10-13-module-build-active-access.md
-  - raw/projects/penpot-ai/2026-10-13-access-boundary-implementation.md
-  - raw/notes/2026-10-13-module-build-access-boundary.md
-  - raw/projects/penpot-ai/2026-10-13-safe-batches-implementation.md
-  - raw/notes/2026-10-13-module-build-safe-batches.md
-  - raw/projects/penpot-ai/2026-10-13-application-edits-implementation.md
-  - raw/notes/2026-10-13-module-build-application-edits.md
-  - raw/projects/penpot-ai/2026-10-13-schema-separation-implementation.md
-  - raw/notes/2026-10-13-module-build-schema-separation.md
-  - raw/projects/penpot-ai/2026-10-13-durable-save-implementation.md
-  - raw/projects/penpot-ai/2026-10-13-module-tests-animate-nodes-parity.md
-  - raw/notes/2026-10-13-module-build-durable-save.md
-  - raw/projects/penpot-ai/2026-10-13-executable-architecture-pilot.md
-  - raw/notes/2026-10-13-module-build-executable-architecture.md
-  - raw/projects/penpot-ai/2026-10-03-build-session.md
-  - raw/projects/penpot-ai/2026-10-04-audit-stickies-dashboard-session.md
-  - raw/projects/penpot-ai/2026-10-04-figma-import-research.md
-  - raw/projects/penpot-ai/2026-10-04-load-perf-fonts-wasm-session.md
-  - raw/projects/penpot-ai/2026-10-04-ui-polish-session-2.md
-  - raw/projects/penpot-ai/2026-10-04-ui-polish-session.md
-  - raw/projects/penpot-ai/2026-10-05-renderer-repo-docs.md
-  - raw/projects/penpot-ai/2026-10-05-webgl-audit-session.md
-  - raw/projects/penpot-ai/2026-10-05-webgl-default-own-renderer-session.md
-  - raw/projects/penpot-ai/2026-10-06-selling-research.md
-  - raw/projects/penpot-ai/2026-10-07-animate-keyframes-variables-tests-engine-session.md
-  - raw/projects/penpot-ai/2026-10-07-board-view-memory-session.md
-  - raw/projects/penpot-ai/2026-10-07-board-zoom-session.md
-  - raw/projects/penpot-ai/2026-10-07-flow-research.md
-  - raw/projects/penpot-ai/2026-10-07-flow-step1-session.md
-  - raw/projects/penpot-ai/2026-10-07-icons-undo-z-session.md
-  - raw/projects/penpot-ai/2026-10-07-library-badge-board-export-session.md
-  - raw/projects/penpot-ai/2026-10-07-library-badge-redraw-session.md
-  - raw/projects/penpot-ai/2026-10-07-library-chip-home-menu-session.md
-  - raw/projects/penpot-ai/2026-10-07-nodes-step2-session.md
-  - raw/projects/penpot-ai/2026-10-07-pen3d-ai-session.md
-  - raw/projects/penpot-ai/2026-10-07-pen3d-layers-merge.md
-  - raw/projects/penpot-ai/2026-10-07-pen3d-layers-session.md
-  - raw/projects/penpot-ai/2026-10-07-pen3d-new-file-menus-session.md
-  - raw/projects/penpot-ai/2026-10-07-pen3d-no-slides-session.md
-  - raw/projects/penpot-ai/2026-10-07-pen3d-picker-size-session.md
-  - raw/projects/penpot-ai/2026-10-07-pen3d-polish-and-colours-session.md
-  - raw/projects/penpot-ai/2026-10-07-pen3d-previews-edit-session.md
-  - raw/projects/penpot-ai/2026-10-07-pen3d-research-plan-session.md
-  - raw/projects/penpot-ai/2026-10-07-pen3d-step1-session.md
-  - raw/projects/penpot-ai/2026-10-07-pen3d-view-live-session.md
-  - raw/projects/penpot-ai/2026-10-07-people-figma-session.md
-  - raw/projects/penpot-ai/2026-10-07-people-pill-session.md
-  - raw/projects/penpot-ai/2026-10-07-relume-sitemap-research.md
-  - raw/projects/penpot-ai/2026-10-07-sitemap-merge.md
-  - raw/projects/penpot-ai/2026-10-07-sitemap-session.md
-  - raw/projects/penpot-ai/2026-10-08-text-load-rename-audit-session.md
-  - raw/projects/penpot-ai/2026-10-09-architecture-audit.md
-  - raw/projects/penpot-ai/2026-10-09-architecture-fixes-session.md
-  - raw/projects/penpot-ai/2026-10-09-dashboard-design-session.md
-  - raw/projects/penpot-ai/2026-10-09-delete-artifacts.md
-  - raw/projects/penpot-ai/2026-10-09-editor-panels-session.md
-  - raw/projects/penpot-ai/2026-10-09-engine-fixes-report.md
-  - raw/projects/penpot-ai/2026-10-09-home-sidebar-session.md
-  - raw/projects/penpot-ai/2026-10-09-left-panel-session.md
-  - raw/projects/penpot-ai/2026-10-09-menu-plugins-dividers-session.md
-  - raw/projects/penpot-ai/2026-10-09-penpot-2.18.3-upgrade.md
-  - raw/projects/penpot-ai/2026-10-09-plugins-card-dividers-shipped.md
-  - raw/projects/penpot-ai/2026-10-09-right-panel-session.md
-  - raw/projects/penpot-ai/2026-10-10-editor-panels-merge-session.md
+  - raw/projects/penpot-ai/2026-11-18-module-build-dashboard-chat-sidebar-dark-icon-deploy.md
+  - raw/projects/penpot-ai/2026-11-18-module-build-mac-1-2-36-mo-landing.md
+  - raw/projects/penpot-ai/2026-11-16-module-build-next-steps-deploy.md
   - raw/projects/penpot-ai/2026-10-11-rewrite-research-and-plan.md
-  - raw/projects/penpot-ai/2026-10-13-sitemap-port.md
-  - raw/projects/penpot-ai/2026-10-13-nodes-port.md
-  - raw/projects/penpot-ai/2026-10-13-pen3d-port.md
-  - raw/projects/penpot-ai/2026-10-13-animate-port.md
-  - raw/projects/penpot-ai/2026-10-13-slides-figma-port.md
-  - raw/projects/penpot-ai/2026-10-13-libraries-port.md
-  - raw/projects/penpot-ai/2026-10-13-module-tests-port.md
-  - raw/projects/penpot-ai/2026-10-13-components-slice-1.md
-  - raw/projects/penpot-ai/2026-10-13-components-slice-2.md
-  - raw/projects/penpot-ai/2026-10-13-components-slice-3-variants.md
-  - raw/projects/penpot-ai/2026-10-13-components-slice-4-libraries.md
-  - raw/projects/penpot-ai/2026-10-13-drag-out-of-board-bug.md
-  - raw/projects/penpot-ai/2026-10-13-variables-port.md
-  - raw/projects/penpot-ai/2026-10-13-styles-assets-port.md
-  - raw/projects/penpot-ai/2026-10-13-prototypes-viewer-port.md
-  - raw/projects/penpot-ai/2026-10-13-export-image-editing-port.md
-  - raw/projects/penpot-ai/2026-10-13-import-comments-versions-search-port.md
-  - raw/projects/penpot-ai/2026-10-13-theme-a11y-languages-port.md
-  - raw/projects/penpot-ai/2026-10-13-fallback-fonts-team-fonts-port.md
-  - raw/projects/penpot-ai/2026-10-13-rulers-guides-grids-port.md
-  - raw/projects/penpot-ai/2026-10-13-group-frame-password-port.md
+  - raw/projects/penpot-ai/2026-10-03-build-session.md
 tags: []
 ---
 # module.build
 
-Реалізовано 2026-10-13: MB-LIFECYCLE-002 (`9c8df30`) — автоматична перевірка файлів на одному сервері:
-edit/save/unload/reload, інший активний файл і object census; [[module-build-executable-architecture]].
-Чиста копія: 443 тести + 34 PG, browser/type/arch/docs; 15 document cycles без накопичення tracked objects.
-Виправлено lifetime тимчасових копій у стенді; production code не змінювався, push/deploy не було.
-
-Реалізовано 2026-10-13: MB-LIFECYCLE-001 (`d6ef1c2`) — прибрано heartbeat, що утримував знищений
-сервер; [[module-build-executable-architecture]]. Чиста копія: 440 тестів + 34 PG, browser/type/arch/docs,
-15 lifecycle cycles і 9 workload samples. Без push/deploy, не production performance/SLO.
-
-Реалізовано 2026-10-13: MB-RESTORE-002 (`b1a366c`), захист Undo після offline/restore;
-[[module-build-executable-architecture]]. Чиста копія: 415 тестів + 26 PG, browser/type/arch/docs. Без push/deploy.
-
-Реалізовано 2026-10-13: [[module-build-active-access]] (`970ccd5`) — active WS guards і локальні чернетки;
-чиста копія: 403 тести + 23 access + 2 persistence PG, browser/type/arch/docs. Без push/deploy, не повна offline parity.
-
-Реалізовано 2026-10-13: [[module-build-access-boundary]] (`d8290d4`) — HTTP/new WS session/file access;
-393 основні + 15 access + 2 persistence PG, browser і type/arch/docs пройдені. Active WS revocation — далі.
-
-Архітектурний зріз реалізовано 2026-10-13: [[module-build-safe-batches]] (`9efd444`) — невалідні model
-пакети без запису, надійне undo після observer errors; 391 тест + 2 PG, browser. Спільний UI/AI pipeline збережено.
-
-> З 2026-10-08 проєкт називається **module.build** (раніше penpot-ai). Богдан: «також перейменуй весь додаток на
-> module.build - це нова назва», «Назву всюди зміни». Репозиторій — приватний `matviivdesign-dev/module.build`,
-> тека — `~/module.build` (`~/penpot` веде туди ж). Логотип Penpot лишився (вибір Богдана). Що навмисно зі старою
-> назвою — [[module-build-setup]], розділ «Перейменування на module.build».
-
-Локальний Penpot на Mac з вбудованим AI-чатом у стилі Pencil: Богдан пише задачу в панелі
-«Design anything…», і Claude малює прямо у відкритому файлі Penpot. Паралельно інтерфейс
-Penpot переробляється під вигляд Pencil/Figma (заокруглені картки поверх полотна, вкладки-іконки,
-лінійки як у Figma, Slides, браузер у боковій панелі).
-
-Джерела: `raw/projects/penpot-ai/2026-10-03-build-session.md` (розгортання й чат, 2026-10-03),
-`raw/projects/penpot-ai/2026-10-04-ui-polish-session.md` (репозиторій і доведення UI, 2026-10-03 → 04),
-`raw/projects/penpot-ai/2026-10-04-ui-polish-session-2.md` (шапки як у Figma, масштаб, розділювачі, дрібні баги; репо wiki),
-`raw/projects/penpot-ai/2026-10-04-audit-stickies-dashboard-session.md` (аудит багів, стікери як у FigJam, дашборд як у Figma, 2026-10-03 → 04),
-`raw/projects/penpot-ai/2026-10-04-figma-import-research.md` (імпорт із Figma),
-`raw/projects/penpot-ai/2026-10-04-load-perf-fonts-wasm-session.md` (завантаження без спалахів, шрифти, плавний зум, швидкодія, WebGL; 2026-10-04 день → вечір),
-`raw/projects/penpot-ai/2026-10-05-webgl-default-own-renderer-session.md` (WebGL основним, полотно на все вікно, власна збірка рендера Penpot; 2026-10-04 вечір → 05 ніч),
-`raw/projects/penpot-ai/2026-10-05-renderer-repo-docs.md` (знімок документації рендера й повідомлень комітів з репо),
-`raw/projects/penpot-ai/2026-10-05-webgl-audit-session.md` (глибокий аудит WebGL-полотна й рендера, 2026-10-05 день),
-`raw/projects/penpot-ai/2026-10-06-selling-research.md` (чи можна продавати, 2026-10-06),
-`raw/projects/penpot-ai/2026-10-07-animate-keyframes-variables-tests-engine-session.md` (режим Animate з ключовими кадрами, злиття Variables, стабільні тести, `engine.js` на модулі, кеш браузера; 2026-10-05 вечір → 07 ніч),
-`raw/projects/penpot-ai/2026-10-07-pen3d-research-plan-session.md` (open-source 3D-редактори як Spline, план Pen 3D; 2026-10-07),
-`raw/projects/penpot-ai/2026-10-07-pen3d-step1-session.md` (Pen 3D, крок 1: тип файлу й порожнє 3D-вікно; 2026-10-07),
-`raw/projects/penpot-ai/2026-10-07-pen3d-new-file-menus-session.md` (меню нового файлу на All Projects, «+» біля Projects),
-`raw/projects/penpot-ai/2026-10-07-pen3d-ai-session.md` (Claude знає про 3D-файл і будує сцену),
-`raw/projects/penpot-ai/2026-10-07-pen3d-no-slides-session.md` (без Slides у 3D; повний прогін тестів),
-`raw/projects/penpot-ai/2026-10-07-pen3d-previews-edit-session.md` (прев'ю на картках, ручне редагування, вада Ctrl+Z Penpot),
-`raw/projects/penpot-ai/2026-10-07-pen3d-polish-and-colours-session.md` (сцена на все вікно, Objects/Scenes; колір полотна #19191c, кнопка чату, поле кольору з #rrggbbaa, блимання полотна),
-`raw/projects/penpot-ai/2026-10-07-pen3d-layers-session.md` і `raw/projects/penpot-ai/2026-10-07-pen3d-layers-merge.md` (3D-сцени як шари в дизайн-файлах, вікно налаштувань сцени; злиття),
-`raw/projects/penpot-ai/2026-10-07-pen3d-picker-size-session.md` (картка вибору 3D-сцен, знімок шару як сцена, розмір сцени),
-`raw/projects/penpot-ai/2026-10-07-pen3d-view-live-session.md` (3D-шар живий у режимі перегляду),
-`raw/projects/penpot-ai/2026-10-07-board-zoom-session.md` (масштаб на дошці як на дизайн-сторінці; щільніша сітка точок),
-`raw/projects/penpot-ai/2026-10-07-board-view-memory-session.md` (дошка пам'ятає свій вид),
-`raw/projects/penpot-ai/2026-10-07-flow-research.md` (open source для нодового редактора картинок: бібліотеки, бекенди, Weave),
-`raw/projects/penpot-ai/2026-10-07-flow-step1-session.md` (Flow-файли, ітерація 1: Prompt → Image на ComfyUI),
-`raw/projects/penpot-ai/2026-10-07-nodes-step2-session.md` (Nodes, ітерація 2: File, Edit, Remove background, Upscale, запуск ланцюжка),
-`raw/projects/penpot-ai/2026-10-07-relume-sitemap-research.md` (як працює sitemap у Relume: модель даних, генерація, ручне редагування, розкладка),
-`raw/projects/penpot-ai/2026-10-07-sitemap-session.md` і `raw/projects/penpot-ai/2026-10-07-sitemap-merge.md` (Sitemap-сторінки з логікою Relume; доробки після злиття),
-`raw/projects/penpot-ai/2026-10-07-people-pill-session.md` (люди у файлі на окремій плашці),
-`raw/projects/penpot-ai/2026-10-07-people-figma-session.md` (люди як у Figma, кнопка правої панелі в її шапці),
-`raw/projects/penpot-ai/2026-10-07-icons-undo-z-session.md` (іконка кнопок панелей, без undo/redo на дошці, Z на sitemap),
-`raw/projects/penpot-ai/2026-10-07-library-badge-board-export-session.md` (значок бібліотеки під кнопкою панелі, експорт дошки кнопкою),
-`raw/projects/penpot-ai/2026-10-07-library-badge-redraw-session.md` (значок бібліотеки перемальовано, з підказкою),
-`raw/projects/penpot-ai/2026-10-07-library-chip-home-menu-session.md` (значок бібліотеки як плашка «Library»; меню кнопки дашборду),
-`raw/projects/penpot-ai/2026-10-08-text-load-rename-audit-session.md` (текст при завантаженні, перейменування на module.build, глибокий аудит і 63 виправлення),
-`raw/projects/penpot-ai/2026-10-09-architecture-audit.md` (аудит архітектури всієї апки, сім звітів дослівно),
-`raw/projects/penpot-ai/2026-10-09-architecture-fixes-session.md` (виправлення за аудитом, підготовка до проду, викладання; New File 7),
-`raw/projects/penpot-ai/2026-10-09-delete-artifacts.md` (артефакти після видалення: причина в кешах рендерера, виправлено),
-`raw/projects/penpot-ai/2026-10-09-engine-fixes-report.md` (рушій за аудитом: `src/core/`, guard, таблиця Penpot і канарка, цифри до/після),
-`raw/projects/penpot-ai/2026-10-09-penpot-2.18.3-upgrade.md` (Penpot 2.18.1 → 2.18.3; пропозиції паралельної сесії щодо ядра — що вже є),
-`raw/projects/penpot-ai/2026-10-09-menu-plugins-dividers-session.md` (меню без «Power up your plan», картка плагінів, розділювачі сторінок),
-`raw/projects/penpot-ai/2026-10-09-plugins-card-dividers-shipped.md` (картка плагінів і розділювачі на живому),
-`raw/projects/penpot-ai/2026-10-09-editor-panels-session.md` (дизайн «Editor Panels» з Claude Design у гілці, запуск локально),
-`raw/projects/penpot-ai/2026-10-09-left-panel-session.md` (макет «Left panel»: меню, клавіші, згортання в кут, Layers),
-`raw/projects/penpot-ai/2026-10-09-right-panel-session.md` (макет «Right panel»: згортання вправо в кут, шапка й плашки, вкладка Design),
-`raw/projects/penpot-ai/2026-10-09-home-sidebar-session.md` (макет «Home sidebar»: бічна панель дашборду),
-`raw/projects/penpot-ai/2026-10-09-dashboard-design-session.md` (макет «Dashboard»: сторінка дашборду),
-`raw/projects/penpot-ai/2026-10-10-editor-panels-merge-session.md` (повний прогін тестів і злиття дизайну панелей у `main`),
-`raw/projects/penpot-ai/2026-10-11-rewrite-research-and-plan.md` (чи переписувати все: що коштує Penpot, що дає rewrite, рішення й поетапний план; 2026-10-11).
-
-## Навіщо
-
-- Хочеться чату як у Pencil, де можна підключити **свого** Claude — через підписку Claude Code
-  або API-ключ («опціонально через api і не через api»).
-- Розглядає Penpot на власному сервері для команди ~10 дизайнерів (відповідь про ціну —
-  [[module-build-setup]]). Рішення про сервер не прийнято — TBD. 2026-10-09 Богдан: «Можеш все фіксанути. І
-  підготувати продукт до проду і спільного використання» — де й як саме сервер, ще TBD.
-
-## Зараз (2026-11-20)
-
-20.11 вдень на проді (`main` `7ab4d24c`): відгуки Саші (стилі ефектів і сіток, ] і [, заміна виділеного тексту, меню),
-блок Styles у Design, нові рядки ефектів, перетягування фрейма з ефектами без лагу (рушій, `b9f70e4f`).
-
-Уночі (`main` `1621a75f`): стилі з назвою одразу, плашки й список стилів за його дошками, сума в полях, X/Y від
-дошки, штампи з його стікерами, changelog до 1.2.40. Деталі — [[module-build-log]], питання — [[waiting]].
-
-## Раніше (2026-11-19)
-
-18–19.11 на проді (`main` `e8606d74`): аналітика з нуля в новому PostHog, лише після згоди в cookie-банері; згоди — у
-своїй базі й адмінці. «Ранній доступ» замість черги: номер від 50 і лист від Богдана з подарунком — його стікерами Мо в
-Telegram (module_build_ua / module_build_en). Деталі — [[module-build-log]], питання — [[waiting]].
-
-На проді `main` `395e145e` (2026-11-18): AI-чат справа на дашборді (керує воркспейсом, вибір моделі, картка «не
-підключено»; справжній Claude у ньому ще не пробували), бокова панель за артбордом «Sidebar · home», меню акаунта знизу
-вгору. Mac 1.2.36 (2026-11-18, `bae74954`) опубліковано: іконка Мо світла й темна, вкладки з «⋯», ADE по 4 px.
-Маскот у центрі лендингу — локально `36b26baa`. Деталі — [[module-build-log]].
-
-Огляд готовності до запуску (16.11): [[2026-11-16-module-build-launch-readiness]] — альфа й пілот за рахунком так, відкритий запуск ні; CI не запускається через оплату GitHub.
-
-3D: шість комітів на локальній гілці `feat/3d-next` (`23f139fe`, 2026-11-15), не злито. На проді прев'ю анімації
-Blender падає з 08.11; виправлення `8285c3c0` у цій гілці. Деталі: [[module-build-pen3d]].
-
-Нижче записи до 2026-11-14.
-
-Прод і `main` на `617277a4` (2026-11-14): хоткеї як у Figma, плашка хоткеїв по центру, виправлене поле обведення.
-Новий ADE (порт PurpleFlow замість ThinkRail) злито в `main`, але Mac-релізу немає — у встановленому застосунку старий.
-Постійна MCP-адреса для термінала й редактора коду — локально, `fda51f3a`. Огляд: [[module-build-ade-mcp-2026-11-14]].
-
-Нижче записи до 2026-11-09.
-
-Прод і `main` на `ebec916`, Mac 1.2.24 (2026-11-09): вкладка браузера як у файлі, Capture, картинки в Ref Library.
-На проді вже Enterprise і SSO; оплат немає, вузли на проді не працюють. Огляд: [[module-build-release-2026-11-09]].
-
-Нижче записи до 2026-11-05.
-
-Аудит від **Codex** готовий для **Claude Code**: [[module-build-codex-canvas-audit]]. На `a04b24b`: 19 відкритих сценаріїв; останні 4 — nested booleans, strokes, masks і component propagation.
-
-05.11: записи сесій PostHog показують полотно (`b3b8816`, production 05.11) — щоб бачити баги; дизайни в записах не масковані. Деталі — [[module-build-log]].
-
-Останній огляд: [[2026-11-05-module-build-canvas-audit]] — 19 відкритих сценаріїв на `a04b24b`; третій прохід: 95 tests і Chromium, нові geometry/component дефекти. Без product/deploy змін.
-
-Попередній огляд: [[2026-11-04-module-build-image-storage]] —36,74% повторних байтів, план dedup/previews і перевірена схема Figma (S3/hash/variants/4096px). Production без змін.
-
-Ресурси: [[2026-11-03-module-build-server-economics]] — місткість VPS і бюджет ресурсів;10 одночасних запропоновано для пілота, максимум не виміряно.
-
-Безпека сервера (15.11): [[2026-11-15-own-vps-and-module-build-safety]] — вісім слабких місць, перше — копії на тому ж диску; сам сервер не оглянуто.
-
-Останній огляд продажу (09.11): [[2026-11-09-module-build-1000-paid-users]] — 1000 платних місць можливі за 2–3 роки лише через команди; попит не перевірений.
-Позиціонування (09.11): [[2026-11-09-module-build-positioning]] — п'ять варіантів, головний: дизайн, 3D і ноди в одному файлі; не обрано.
-
-Тарифи: [[2026-11-03-module-build-subscription-economics]] — актуальний сценарій за запитом Богдана: $7 користувач / $20 адмін.
-Усі тарифи й витрати підтримки — гіпотези; жодної оплати не ввімкнено.
-
-04.11: запропоновано offsite Storage Box, перевірений restore,2 локальні копії й daily media accounting; не налаштовано.
-
-Ресурси сервера: [[2026-11-03-module-build-server-economics]] — live2vCPU/4GB/80GB, production`06b5cec`;
-CPU/RAM мають запас, але30повних локальних копій прискорюють заповнення диска. Це умовна економічна модель, не user-capacity гарантія.
-
-Попередня комерційна оцінка: [[2026-11-02-module-build-commercial-assessment]] — платний пілот запропоновано; попит/ціна не підтверджені, запуск не погоджений.
-
-Історичний стан02.11, **`bd8ecc5`** — огляд: [[2026-11-02-module-build-production-deploy]].
-`main`, та сама `fix/audit-access-and-data` і production збігаються. Runtime зі збірки `033f993`;
-фінальний коміт лише документує delivery. Live migration22/0, ready OK, public browser/assets/access smoke PASS.
-Backup перевірено; усі227 медіафайлів збережені byte-for-byte.14 старих медіа-прив’язок не підтверджені:
-8 current і6 history-only поки недоступні через файловий доступ. Деплой дозволено повторно після пояснення.
-1129 tests,95 access-PG,5 persistence-PG,6 browser,8 production smoke,3 full-stack PASS до деплою.
-Один сервер, без production SLO; [[2026-11-02-module-build-single-server-resources]], [[module-build-log]].
-
-Попередні датовані snapshots:
-
-18.10, `42919ac`: видимі помилки збереження чату, Retry, JSON copy і послідовні PATCH.
-878 тестів + 5 owned-PG + clean build/5 production/3 browser/2 visual PASS.
-Далі create/load/delete errors; offline chat recovery ще немає. Без live/grants/push/deploy;
-докази/межі — [[module-build-executable-architecture]], рішення — [[waiting]].
-
-17.10, `4bdc515`: shutdown відхиляє edit із незавершеною перевіркою доступу; late allow не оживляє handler.
-797 основних + 13 full-stack тестів PASS, runtime незмінний. Deadline gate закрито пізніше `caf1004`;
-докази/межі — [[module-build-executable-architecture]], owners — [[waiting]].
-
-17.10, `d940800`: queued save при зайнятих 10 DB connections перевірено на release/deadline,
-795 основних + 5 PostgreSQL тестів PASS. Direct-input тест, не full-stack; runtime незмінний.
-Authorization-pending/release gate закрито пізніше `4bdc515` — [[module-build-executable-architecture]]; owners — [[waiting]].
-
-17.10, `40b5b8a`: два документи зберігаються навіть під час блокування третього при shutdown;
-обидва commits пережили його timeout і restart. 794 основні + 12 full-stack тести PASS, runtime незмінний.
-Pool gate закрито пізніше `d940800`; межі — [[module-build-executable-architecture]], owners — [[waiting]].
-
-17.10, `502701f`: перевірено shutdown після WS acceptance до SQL attempt і forced debounce flush.
-794 основні + 10 full-stack тести PASS; runtime незмінний. Multi-document drain закрито пізніше `40b5b8a`;
-докази/межі — [[module-build-executable-architecture]], owners відкладено — [[waiting]].
-
-17.10, `c3c5a8c`: pending WS edit витримує shutdown/restart після commit; при deadline лишається
-попередній записаний стан без хибного saved. 793 основні + 9 full-stack тести PASS, runtime незмінний.
-Докази/межі — [[module-build-executable-architecture]]; owners відкладені — [[waiting]].
-
-17.10, `1b168a2`: shutdown при SQL rejection/blocked save завершується кодом 1 без хибного saved;
-попередні committed data/recovery versions витримали restart. 793 основні + 7 full-stack тести PASS.
-Runtime незмінний; межі доказу — [[module-build-executable-architecture]], owners відкладені — [[waiting]].
-
-17.10, `eb36b2c`: actual main.ts дочекався admitted restore/PG commit під SIGTERM, exit 0,
-чистий браузер прочитав результат. 793 тести + 5 full-stack cases PASS; runtime незмінний.
-[[module-build-executable-architecture]]; owner review відкладено — [[waiting]].
-
-17.10, `c96115f`: backup preflight відхиляє неповні копії й hard links до target writes.
-793 основні тести + owned PG drill із 6 negative cases PASS; [[module-build-executable-architecture]].
-42 owner decisions відкладено за командою перейти далі, без нових дозволів; [[waiting]].
-
-17.10: готовий приватний список 42 ресурсів із картинками й candidate team/file labels (6 файлів / 2 команди).
-11 збігів із локальними архівами не доводять ownership; 0 approvals/grants. Потрібні рішення власника:
-[[waiting]], докази й шлях до списку — [[module-build-executable-architecture]].
-
-17.10, на `f42848b`: після дозволу виконано adoption + 0001/0002 на новому restore реальної копії.
-26 старих таблиць / 202 колонки збережено; stamp rollback і повторний запуск пройшли, нові grants відсутні.
-Оригінал/retained capture незмінні, тимчасові DB прибрано. Далі owners review і rollout gates:
-[[waiting]], [[module-build-executable-architecture]].
-
-17.10, `f8662a6`: виправлено пропуск shader current/recent pictures без розширення guest preview.
-775 основних + 71 PostgreSQL тест пройшли; scan копії підтвердив 42 assets для review, 4 580 без відомих
-зв'язків, 31 файл без DB row. Baseline збігається; journal adoption на копії виконано пізніше (вище), owners ще не погоджені.
-Докази й межі: [[module-build-executable-architecture]], [[waiting]].
-
-17.10, `191d749`: погоджено й реалізовано локальний зріз private media — серверні ownership/access checks для картинок
-і custom fonts, selected-page preview scope, захист export, provenance при upload/import/move.
-Перед production потрібні legacy ownership bindings, migration 0002 і cache cutover; без push/deploy.
-771 основний тест, 58 access PG, 8 migration PG, backup/persistence, 4 full-stack і pinned UI пройшли.
-Контракт і межі перевірок — [[module-build-executable-architecture]].
-
-17.10, `2210186` локально: виправлено preview-навігацію після видалення слайда/зміни доступних сторінок і очищення
-thumbnail URL; 4 full-stack, 770 основних і pinned UI пройшли. Докази — [[module-build-executable-architecture]].
-
-17.10, `8eb3fd4` локально: після invite-only (`d986c18`) реалізовано server-protected preview вибраних сторінок,
-без source WS/history. 770 основних, 52 access PG, 3 persistence PG, 4 full-stack і pinned UI пройшли;
-межі та початкові timing failures — [[module-build-executable-architecture]]. Без push/deploy.
-
-Архітектурний трек, 17.10 (`f898290`, локально): full-stack/readiness, міграції, backup drill і runtime security додано до release/shutdown;
-764 тести, 56 PG перевірок і 3 full-stack scenarios пройшли. [[module-build-executable-architecture]] містить докази
-та межі; push/deploy і повна production-готовність не підтверджені. Продуктовий стан нижче — зріз 15.10.
-
-Аудит Ponytail усього репо (2026-10-17, `c520fb5` + робоче дерево) — [[module-build-next-audit]]: 40 знахідок,
-перед виходом в інтернет закрити 1, 22, 2, 3. Зріз ~02:50 збережено в аудиті; пізніше архітектурний трек
-закрив SVG execution (#1), посилив production start (#2), частково обмежив binary bodies (#22). Це не всі 40 findings.
-
-Продуктовий трек: перенос до 100 % ([[2026-10-15-module-build-port-to-100]]) — усі 13 пакетів [[module-build-parity]]
-зроблено (пакет 13 закрито `d726f1f`, 2026-10-15: команди й ролі, запрошення, посилання на перегляд, листи акаунта,
-зміна пошти, видалення акаунта, запит доступу). Повторна звірка зі старим модулем (2026-10-15, `d726f1f`) знайшла
-ще ~500 розбіжностей і 8 вад — нові пакети 14–28 у [[module-build-parity]]; 14–25, 26a–26g і бічний браузер
-зроблено (`d8e03fa`…`bc367d5`, 2026-10-15); далі — решта 26 (курсори агента, картинки/SVG/контури для агента,
-підказки під тип файла, плаваючий чат), потім 27–28. Звірка з живим старим модулем: ціль —
-він, не стоковий Penpot ([[2026-10-15-parity-target-is-old-module]]). На 15.10 архітектурний трек (Codex) був на паузі;
-17.10 відновлено, див. вище; локальні зміни лежать у дереві.
-
-Архітектурний результат на 14.10 — `c3bfbf3`: lost receipt/SIGKILL і нові peer edits до stale draft reconnect.
-Чиста копія: 547 основних тестів + 46 PG, type/arch/docs. Retry приймає новий peer revision без повернення
-видалених фігур/snapshot replay/нових recovery-пар. Returning draft без нових offline writes; не conflict policy.
-Runtime/кеш незмінні; [[module-build-executable-architecture]]. Не DB/host/disk crash чи всі crash windows.
-Локальний app працює (2026-10-14); NFR/RPO/RTO та conflict policy досі потребують рішення.
-
-2026-10-13: перший зріз [[module-build-executable-architecture]] реалізовано (`41dcce7`) після запису плану в wiki:
-dependency checks, контекст AI, generated docs і WS-пілот restore/reconnect; 342 тести та локальні checks пройдені.
-2026-10-13: [[module-build-durable-save]] реалізовано (`2d1b991`): DB acknowledgement, чесний saved-status,
-retry; 356 тестів + 2 PostgreSQL-тести й ізольований browser check пройдені. Production HA і весь roadmap не закриті.
-2026-10-13: [[module-build-schema-separation]] реалізовано (`0372472`): model без canvas, 14 → 2 винятки;
-чиста копія — 361 тест + 2 PG і type/arch/docs checks.
-2026-10-13: [[module-build-application-edits]] (`a7d23c4`): shared apply у renderer-independent application;
-чиста копія — 375 тестів + 2 PG, type/arch/docs; browser UI/AI/renderer/undo/save теж пройшов.
-
-Два застосунки:
-
-- **Старий, на Penpot** — `~/module.build`, живий на :9001, `main` `31458c4` (2026-10-11), не запушений. З 2026-10-11 не
-  змінюється; чекає рішення, з якого моменту отримує лише виправлення.
-- **Новий, свій** — `~/module.build-next`, локальний `main` до `bc367d5` (2026-10-15). Remote `origin` на GitHub є
-  (`matviivdesign-dev/module.build-next`; раніше тут стояло «без remote» — змінилось до 2026-10-15), `main` випереджає
-  `origin/main` на 76 комітів (2026-10-15, не запушено). Етапи [[module-build-rewrite-plan]] на 2026-10-13: 0 і 1 зроблено (2026-10-11); 2 майже все
-  (лінійки, напрямні, сітки й повернута рамка групи — 2026-10-13, ніч; етап 2 закрито); 3 основне є (документи як вкладення й бюджети ключа
-  команди — 2026-10-15, `f945b09`, `9a7ccda`); 4 триває з 2026-10-12 — дошка на Excalidraw готова, Sitemap як у Relume, Nodes з ComfyUI, Pen 3D (сцени й 3D-шари),
-  Animate, Slides, вставка з Figma з плагіном і Figma link, Fonts, Icon Library і Ref Library є з 2026-10-13 — пункт 7
-  етапу 4 закрито, 8 частково (unit-тести моделей перенесено, e2e кожного модуля є); 5 почато 2026-10-13 ранком —
-  пункти 1–8 закрито (лишилося питання 5 про plugin API)
-  (компоненти: головний, копії, перевизначення, вкладка Components, swap, Update main, варіанти, бібліотеки між файлами;
-  Variables з режимами; стилі кольорів і типографіки з вкладкою Assets; прототипи з viewer;
-  експорт і редагування зображень; імпорт .penpot, коментарі повністю, історія версій, пошук; світла тема, доступність,
-  мови uk / en; запасні шрифти й шрифти команд Penpot); етапи 6–7 не почато.
-  Стан детально — [[module-build-next]].
-
-Що робилось по сесіях — [[module-build-log]] (журнал, найновіше зверху). Усе, що чекає на Богдана, — [[waiting]].
-Огляд проекту одним текстом — [[2026-10-12-module-build-overview]].
-Аналіз стану з наступними кроками — [[2026-10-14-module-build-analysis]] (2026-10-14): два треки, блокери не в коді,
-ризики, що запропоновано далі.
-Оцінка продукту (feature completeness, UX, performance, collab, licensing, GTM) — [[2026-10-14-module-build-product-evaluation]] (2026-10-14).
-Остання концепція — [[2026-10-13-website-builder-for-module-build]]: Sitemap, Website й агент як Aura в одній системі (пропозиція, 2026-10-13).
-Дослідження полотна — [[2026-10-14-module-build-photo-performance]]: 10k фото, веб-Figma й доцільність; спершу дослідити, реалізацію не почато.
-Останнє дослідження — [[2026-10-14-module-build-user-capacity]]: ціль 1000 одночасних користувачів потребує визначення профілів і SLO та навантажувального тесту; поточні перевірки до 8 клієнтів її не підтверджують.
-Прогрес у відсотках на 2026-10-13 — [[2026-10-13-progress-percent]]. Скільки лишилось до «перенесено 1 в 1» і до
-переїзду — [[2026-10-17-module-build-remaining-estimate]] (2026-10-17: ~90 % пунктів, ~17–26 год роботи без етапу 6).
-
-## Наступний крок (2026-11-20)
-
-20.11, просування: MCP у маркетплейсах Claude Code і Cursor і пост у день нової моделі —
-[[2026-11-20-module-build-mcp-marketplaces-model-day-posts]]; огляд конкурентів — [[2026-11-20-design-tools-promotion]].
-
-18.11: подивитися маскота на лендингу й вирішити про пуш `36b26baa`; перевірити чат дашборду на справжньому Claude; вирішити
-про «рев'ю» в ньому. Питання — у [[waiting]].
-
-Нижче запис від 2026-11-14.
-
-Рішення Богдана про Mac-реліз із новим ADE й MCP-адресою (dmg ще не перевірено); далі — тиждень роботи в новому ADE
-на Mentorex. Питання — у [[waiting]].
-
-Нижче запис від 2026-11-09.
-
-Спробувати в Mac 1.2.24 перетягування картинки в Ref Library; вирішити про Search actions, сервер із відеокартою для
-вузлів і те, що блокує продаж. Усе це в [[waiting]].
-
-Нижче записи від 2026-10-13 і пізніше, не поточний план.
-
-Архітектура, 17.10: deployment/legacy migration/off-host restore, monitoring, ширша security matrix та workload
-після узгодження targets. Черга — `module.build-next/docs/architecture/release-readiness.md`; рішення — [[waiting]].
-17.10 invite-only (`d986c18`) і server-protected preview (`8eb3fd4`) реалізовані локально.
-Private media policy погоджено й реалізовано локально; інвентаризаційний інструмент готовий (`744e5da`).
-Scan, schema comparison, shader extraction fix (`f8662a6`) і погоджену adoption rehearsal на копії виконано 17.10.
-Owner review відкладено 17.10 за командою перейти далі, без grants. Backup preflight закрито `c96115f`;
-In-flight HTTP shutdown gate закрито `eb36b2c`, storage failure/timeout — `1b168a2`.
-WS edit, вже в SQL, закрито `c3c5a8c`; pre-store/forced debounce flush — `502701f`.
-Три документи/один blocked writer — `40b5b8a`; direct-input pool saturation — `d940800`.
-Authorization-pending/release — `4bdc515`; deadline — `caf1004`.
-18.10 HTTP pool release/deadline закрито `6fdf434`, readiness/recovery — `5b2fb57`.
-Security gates повторно пройдено `d6e528c`; KaTeX `08b534f`, esbuild `126d392`, Mammoth-chain `552c434`:
-audit 0 known findings на 18.10. DOCX limits/worker додано `40b1242`, PDF/text/HTML і batch admission — `69873c6`;
-image limits/cancellation — `1adf25e`; серверні JSON/text budgets — `55a4f22`.
-Chat save errors/retry закрито `42919ac`; далі create/load/delete errors, без live probes.
-Це не load/SLO claim.
-Rollout ownership/cache й embedded SVG/plugin content лишаються окремими задачами;
-докази й обмеження — [[module-build-executable-architecture]].
-
-2026-10-15 (після `bc367d5`): решта пакета 26 — курсори агента й рамкування варіантів; картинки, контури, булеві,
-SVG і веб-картинки для агента; підказки під тип файла й 3D-критик; контекст із кожним повідомленням; плаваючий чат.
-Далі 27–28 [[module-build-parity]]. 2026-10-17: увесь залишок перевірено по коду й зафіксовано —
-[[module-build-remaining-scope]] (226 пунктів, пакети 26–29, план імпорту), як продовжити іншій сесії —
-[[module-build-handoff]]. Чи вести далі в режимі «бери наступне» — у [[waiting]];
-питання — у [[waiting]]. Бічний браузер у живому застосунку — після перезапуску мосту (`npm run dev:bridge`).
-
-Архітектурний трек на 2026-10-13: checks, restore/durable save, schema, shared application apply, safe batches
-та HTTP/new WS admission, active WS guards, чернетки, restore Undo, recovery copies і backup/restore ordering реалізовано локально.
-Workload baseline `d17d12a`; retention виправлено `d6ef1c2`, one-server churn перевірено `9c8df30`.
-Оновлення 2026-10-14: reconnect profiling `2af579f` завершено; batching і binary merge/normalization
-кандидати відхилено. `4a01a27` + `9eb9635` додали 17 recovery tests. `fffd7e3` додав diagnostic reuse,
-26 тестів і cold/retry/changing заміри. WS retry/unload завершено `1e6c25e`: 508 тестів на чистій копії,
-36 сценаріїв; hits лише для незмінного документа, який тримає peer. Production cache вимкнений.
-Workspace rapid Retry виправлено `dc6cadd`: 517 тестів + 34 PG і browser на чистій копії.
-Default-runtime `84257b9`: 529 тестів і 120 retry case пройшли; старий retaining path не відтворено.
-Repeated live-server failure/retry завершено `b05c590`: 543 тести, 36 циклів без накопичення tracked objects.
-Owned PostgreSQL зріз завершено `7d242d0`: 12 циклів, 543 основні тести + 36 PG; не reconnect speedup.
-Post-checkpoint save failure завершено `af22c76`: 544 основні тести + 38 PG, save-only Retry без повторного merge.
-Process crash до document commit перевірено `f5e08f1`: 4 cases, 545 основних тестів + 42 PG.
-Post-commit/lost-receipt зріз завершено `53a2984`: 546 основних тестів + 44 PG; no-op snapshot без нових пар.
-Intervening peer edits/deletion до stale retry перевірено `c3bfbf3`: 547 основних тестів + 46 PG.
-Offline conflict policy й NFR — [[waiting]];
-[[module-build-executable-architecture]]. Продуктовий трек збережено нижче;
-паралельні зміни Sitemap не належать до архітектурного коміту.
-
-Продуктовий трек: етап 5 зроблено, крім питання 5 (plugin API); етап 2 закрито (лінійки, напрямні, сітки `bcddb3a`,
-`f97be79`; рамка групи `b0e5476`), з дрібного етапу 1 — зміна пароля (`af7071f`); дошка в `slides-speed` чекає слова
-Богдана (переімпорт замінює дані). Пункт 8 етапу 4: Animate і Nodes дотягнуто (`6777b8d`, `9898aea`), Sitemap —
-2026-10-15 (`cf83cfc`, `a249924`: Z-лупа, нотатки, кілька мап; контекст файлів — після рішення про документи), Pen 3D —
-2026-10-15 (`39d2d13`, `576502b`: живе 3D у Present, скло, решта старих поведінок), Slides і дошка — 2026-10-15
-(`b1539bc`, `3f1052d`: Z-лупа `c6e5db6`, зсув стрілками став кроком undo, файл відкривається на останній сторінці);
-далі — перенос до 100 % до переїзду ([[2026-10-15-module-build-port-to-100]]): звірка 2026-10-15 — 291 з 761 пункту Penpot є повністю, 121 частково; пакети й прогрес — [[module-build-parity]]; мінімапа — `138d313`. Duplicate file з макета — `067a7f9` (2026-10-15). Архітектурний трек веде Codex (уточнено
-2026-10-15); огляд його роботи й ризиків — [[2026-10-15-codex-work-review]]. `58934d4` (2026-10-15): сервер більше не падає, коли з'єднання закрилось під час запиту на
-збереження (знайшов e2e Sitemap; код архітектурної сесії). Етап 6 потребує сервера й рішень Богдана (хвости модулів чи етап 6, plugin API, запрошення, лінійки за
-замовчуванням — у [[waiting]]). Обидві сесії працюють в одному `~/module.build-next`:
-кожна комітить лише свої файли. Продуктові зміни у live-застосунку цією сесією не перевірялися;
-ізольовані архітектурні тести за 2026-10-13 описано вище.
+Свій дизайн-застосунок з вбудованим AI-агентом: Богдан пише задачу в чаті, і Claude малює прямо у відкритому файлі.
+Почався 2026-10-03 як локальний Penpot з чатом у стилі Pencil (`raw/projects/penpot-ai/2026-10-03-build-session.md`);
+з 2026-10-08 називається **module.build** (раніше penpot-ai; що навмисно лишилось зі старою назвою — [[module-build-setup]]).
+2026-10-11 вирішено переписати все: старий застосунок на Penpot — `~/module.build`, новий свій — `~/module.build-next`
+([[module-build-rewrite-plan]], `raw/projects/penpot-ai/2026-10-11-rewrite-research-and-plan.md`). Історія сесій і всі
+давніші стани хаба — [[module-build-log]]; питання до Богдана — лише в [[waiting]]. Батьківська сторінка — [[me]].
+
+## Мета
+
+- Чат як у Pencil, де можна підключити **свого** Claude — через підписку Claude Code або API-ключ («опціонально через
+  api і не через api»).
+- Спершу — для команди ~10 дизайнерів на власному сервері ([[module-build-setup]]); 2026-10-09: «Можеш все фіксанути.
+  І підготувати продукт до проду і спільного використання». Сервер — Hetzner (рішення 2026-10-09,
+  [[module-build-decisions]]), прод на ньому з 2026-11-02 ([[2026-11-02-module-build-production-deploy]]).
+  Продаж — [[module-build-selling]].
+
+## Зараз (2026-11-21)
+
+- **Прод** (`main` `7ab4d24c`, 2026-11-20): відгуки Саші — стилі ефектів і сіток, ] і [, заміна виділеного тексту,
+  меню; блок Styles у Design; перетягування фрейма з ефектами без лагу (рушій, `b9f70e4f`). Уночі перед тим
+  (`1621a75f`): стилі з назвою одразу, штампи під коментарями, changelog до 1.2.40.
+- **Аналітика й листи** (18–19.11, `main` `e8606d74`): PostHog з нуля, лише після згоди в cookie-банері; згоди — у
+  своїй базі й адмінці. «Ранній доступ» замість черги: номер від 50 і лист від Богдана з подарунком — стікерами Мо в
+  Telegram.
+- **Дашборд і Mac** (2026-11-18): AI-чат справа на дашборді (`395e145e`; справжній Claude у ньому ще не пробували),
+  бокова панель за артбордом; Mac 1.2.36 (`bae74954`) з іконкою Мо. Маскот у центрі лендингу — локально `36b26baa`.
+- **3D** (2026-11-16): 3D-гілки злито в `main` і викочено; останнє — сцени зі Spline (сервер на `d0c09e6`). Деталі —
+  [[module-build-pen3d]].
+- **Продаж** (2026-11-21): Богдан заповнював форму продавця (судячи з полів — Paddle), чи завершена — невідомо; сайт
+  перевірку ще не пройде: немає цін, Refund Policy й оплати в Terms (`main` `c761735f`) — [[module-build-selling]].
+- **Готовність** (огляд 2026-11-16): альфа й пілот за рахунком — так, відкритий запуск — ні; CI не запускається через
+  оплату GitHub — [[2026-11-16-module-build-launch-readiness]].
+- **Відкрите** (2026-11-20): повільна зміна розміру з ефектами, підкреслення на гілці, одиниці line height, New file на
+  дашборді «не відкриває» — у [[waiting]].
+
+## Наступний крок (2026-11-21)
+
+- Продаж (2026-11-21): Богдан вирішує ціни й строк повернення — тоді сторінка цін, Refund Policy і розділ про оплату в
+  Terms ([[module-build-selling]], [[waiting]]).
+- Просування (2026-11-20): MCP у маркетплейсах Claude Code і Cursor і пост у день нової моделі —
+  [[2026-11-20-module-build-mcp-marketplaces-model-day-posts]]; огляд конкурентів — [[2026-11-20-design-tools-promotion]].
+- З 2026-11-18: подивитися маскота на лендингу й вирішити про пуш `36b26baa`; перевірити чат дашборду на справжньому
+  Claude; вирішити про «рев'ю» в ньому. Питання — у [[waiting]].
+
+## Огляди
+
+Останній огляд — [[2026-11-20-design-tools-promotion]] (2026-11-20: як просувались pen.dev, Paper та аналоги; десять
+дешевих ходів); стан продукту — [[2026-11-16-module-build-launch-readiness]]. Давніші огляди — під їхніми датами в
+[[module-build-log]] і в [[index]].
 
 ## Сторінки проєкту
 
-- [[2026-11-20-design-tools-promotion]] — як просувались pen.dev, Paper та аналоги; десять дешевих ходів (останній огляд)
+- [[module-build-log]] — журнал сесій, найновіше зверху; сюди винесено історію хаба (2026-10-12 і 2026-11-22)
 - [[module-build-ade-mcp-2026-11-14]] — 13–14.11: новий ADE злито в `main`, хоткеї на проді, MCP з термінала локально; виміри вартості
 - [[module-build-release-2026-11-09]] — викочено 06–09.11: Enterprise, SSO, аудити, вкладка браузера, Mac 1.2.24; що не перевірено
-
+- [[module-build-codex-canvas-audit]] — аудит полотна від Codex для Claude Code (2026-11-05): сценарії, критерії, архів
+- [[module-build-pen3d]] — Pen 3D: сцени, 3D-шари, Blender, Spline-подібні стани й матеріали
+- [[module-build-parity]] — перенос до 100 %: пакети й прогрес звірки зі старим модулем
 - [[2026-11-02-module-build-measured-optimization]] — ресурси, React, черги, 100-session workload і межі результату
-
 - [[2026-11-02-module-build-complete-audit-fixes]] — реалізовані виправлення, перевірки й міграція старих медіа
-
 - [[2026-11-02-module-build-architecture-research]] — відтворені архітектурні слабкості та п'ять етапів покращення
-
 - [[2026-11-02-module-build-performance]] — виміряні оптимізації дерева, експорту й стартового JS; серверні та GPU обмеження
-
 - [[2026-11-02-module-build-bug-audit]] — аудит 2026-11-02: сім відтворених багів, докази, репродукції й порядок виправлення
-
 - [[module-build-remaining-scope]] — що лишилось до 1 в 1 (2026-10-17): 226 пунктів по пакетах 26–29, план імпорту 28a–28h
 - [[module-build-handoff]] — як іншій сесії продовжити перенос: де що, чужі зміни в дереві, тести, коміт без чужого, запис у wiki
 - [[module-build-next-audit]] — аудит усього `~/module.build-next` (2026-10-17): 40 знахідок за рівнями, перевірки, що не читали
 - [[module-build-executable-architecture]] — план, критерії готовності й результати перевірюваної архітектури нового застосунку
 - [[module-build-durable-save]] — наступний зріз: підтверджений запис, помилки БД, retry без повторного restore
 - [[module-build-schema-separation]] — модель без залежності від рендерера: контракт, перевірки й стан
+- [[module-build-application-edits]] — спільний apply правок у renderer-independent application
+- [[module-build-safe-batches]] — невалідні пакети без запису, надійне undo після помилок observers
+- [[module-build-access-boundary]] — доступ на HTTP і нових WS-сесіях
+- [[module-build-active-access]] — active WS guards і локальні чернетки
 - [[module-build-setup]] — Docker/Colima, compose, nginx, launchd, команди; ціна сервера для команди
 - [[module-build-architecture]] — як чат вбудований, пісочниця, провайдери, міст, браузер, розкладка
 - [[module-build-features]] — усі функції чату й переробленого UI
@@ -612,13 +106,15 @@ Offline conflict policy й NFR — [[waiting]];
 - [[module-build-testing]] — тести й що реально перевірено
 - [[module-build-open-issues]] — що лишилось і ідеї
 - [[module-build-figma-import]] — перенесення макетів і дизайн-систем з Figma (дослідження 2026-10-04)
-- [[module-build-selling]] — чи можна продавати: MPL-2.0 дозволяє, але своя назва, відкриті патчі Penpot, Claude за правилами Anthropic (дослідження 2026-10-06)
+- [[module-build-selling]] — чи можна продавати: MPL-2.0 дозволяє, але своя назва, відкриті патчі Penpot, Claude за правилами Anthropic (дослідження 2026-10-06); стан для продажу (2026-11-09), Paddle і вимоги до сайту (2026-11-21)
 - [[module-build-animate]] — режим Animate: анімації з меню й ключові кадри як в After Effects, таймлайн, вхід усередину блоків, сцена зі скролом, експорт відео, що вміє Claude, обмеження
 - [[module-build-renderer]] — WebGL-полотно: як ми стоїмо між Penpot і рендером, що змінює наша збірка, виміри, як перезібрати
 - [[module-build-make]] — Make-файли: робочий застосунок, який будує агент, як у Figma Make (2026-10-15, `e1c1983`)
 - [[module-build-sitemap]] — Sitemap-сторінки: мапа сайту з логікою Relume (сторінки деревом, секції, глобальні Navbar / Footer, генерація Claude), чого з Relume немає
+- [[module-build-flow]] — Nodes-файли: ноди, що роблять картинки (у коді — flow)
+- [[module-build-3d-research]] — дослідження open-source 3D-редакторів як Spline (2026-10-07)
 - [[module-build-architecture-audit]] — аудит архітектури 2026-10-09: як влаштовано, що добре, 11 головних ризиків, проблеми по шарах, план, що вже виправлено
 - [[module-build-editor-panels]] — макети панелей і дашборду з Claude Design (2026-10-09…10, злито в `main` 2026-10-10): етапи з комітами, що зроблено, що свідомо інакше, тести, як подивитись
-- [[module-build-log]] — журнал сесій (усі колишні розділи «Статус» хаба)
 - [[module-build-rewrite-plan]] — план переписування: етапи 0–7 і їхній стан
 - [[module-build-next]] — новий застосунок: що є, як влаштовано, як запустити, чого немає
+- [[module-build-linkedin]] — пости для LinkedIn
