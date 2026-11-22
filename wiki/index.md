@@ -19,6 +19,7 @@ tags: []
 
 ## Answers
 
+- [[2026-11-22-polypane-ideas-for-module-browser]] — що з Polypane взяти в браузер module.build: режими, кілька розмірів, дизайн поверх сайту
 - [[2026-11-20-design-tools-promotion]] — як просувались pen.dev, Paper, Onlook, Framer, Figma та ін.: канали, ціни, десять дешевих ходів
 - [[2026-11-17-figma-lawsuits]] — позови Figma: Motiff за код, Lovable за «Dev Mode», колективний позов про ШІ, два патентні
 - [[2026-11-17-design-tool-engines]] — чим малюють Paper (HTML/CSS), Pen.dev (Skia), Figma (свій C++) і module.build (Penpot Skia); де ми поступаємось

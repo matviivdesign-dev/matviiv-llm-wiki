@@ -2870,3 +2870,7 @@ decisions без змін: вибір Paddle не проголошено, Бог
 `raw/notes/2026-11-22-wiki-personal-ddd-separate.md`: wiki персональна (його, не агентська), ddd wiki — окремий проект.
 qmd: база `--index matviiv` (копія спільної без 295 документів ddd-wiki, 622 файли), `.mcp.json` на неї; CLAUDE.md —
 команди з `--index matviiv`, пастка з `git pull` ddd-wiki більше не заважає. [[waiting]]: питання про ddd-wiki закреслено.
+
+## [2026-11-22] query | Що з Polypane вбудувати в браузер module.build
+[[2026-11-22-polypane-ideas-for-module-browser]]: шість ідей від дешевої до дорогої за кодом `origin/main` `fea71999`;
+перші — режими перегляду через наявний налагоджувач і кілька розмірів однієї адреси на полотні.
