@@ -2,7 +2,7 @@
   "mcpServers": {
     "qmd": {
       "command": "qmd",
-      "args": ["mcp"]
+      "args": ["--index", "matviiv", "mcp"]
     }
   }
 }
