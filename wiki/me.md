@@ -2,8 +2,10 @@
 type: hub
 title: "Me"
 created: 2026-07-26
-updated: 2026-11-22
+updated: 2026-11-23
 sources:
+  - raw/projects/penpot-ai/2026-11-23-module-build-load-test.md
+  - raw/projects/penpot-ai/2026-11-23-pressbuilder-module-build-video.md
   - raw/projects/3d-print/2026-11-22-printers-panel-lids-ams-hub.md
   - raw/notes/2026-11-21-module-build-paddle-signup-site-check.md
   - raw/notes/2026-11-20-module-build-promotion-mcp-new-models.md
@@ -17,10 +19,15 @@ tags: []
 питання до wiki — [[questions]]; збережені відповіді — `answers/`. Особистих джерел (щоденник, нотатки, статті) у
 `raw/` немає, тому сфер життя й людей тут нема (2026-11-22).
 
-## Зараз (2026-11-22)
+## Зараз (2026-11-23)
 
 Останні сім днів. Раніше: [[2026-11]] (1–14.11), [[2026-10]].
 
+- **23.11** — перевірив, скільки людей витримає сервер [[module-build]]: боти з курсорами на test.module.build — 100
+  людей на 62 % одного ядра, межа 200–300. Висновок: до перших 100 людей одного сервера досить; ризик — копії лише на
+  ньому й немає сповіщень. [[2026-11-23-module-build-load-test]].
+- **23.11** — ролики про module.build у PressBuilder: AI сам знімає апку, монтаж як у фільмі, коментарі на кадрах.
+  Ролик ще не дивився. [[module-build-video]].
 - **21–22.11** — новий проект [[3d-print]]: два Bambu A1, один на балконі. Панель стану (`~/projects/printer-hub`);
   з Bambu Studio надруковано деталі ланцюжка й 4 кришки PETG. Зламався хаб трубок AMS lite — Богдан вирішив спробувати
   дві друковані заміни з MakerWorld, конектори в кошику Prom. Камера одного принтера несправна.

@@ -2,8 +2,10 @@
 type: journal
 title: "module.build — журнал"
 created: 2026-10-03
-updated: 2026-11-22
+updated: 2026-11-23
 sources:
+  - raw/projects/penpot-ai/2026-11-23-module-build-load-test.md
+  - raw/projects/penpot-ai/2026-11-23-pressbuilder-module-build-video.md
   - raw/projects/penpot-ai/2026-11-20-module-build-sasha-feedback-effects-drag.md
   - raw/notes/2026-11-18-module-build-posthog-fresh-project.md
   - raw/notes/2026-11-18-module-build-analytics-actions.md
@@ -336,6 +338,17 @@ tags: []
 2026-11-19) перенесено сюди — факти, яких журнал не мав, дописано під їхніми датами з позначкою «з хаба», старі
 наступні кроки — у розділ «Попередні записи «Наступний крок»», список ранніх джерел — у розділ наприкінці.
 Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## 2026-11-23 — Відео в PressBuilder, модель у loadsketch, навантажувальний тест
+
+Джерела — `raw/projects/penpot-ai/2026-11-23-pressbuilder-module-build-video.md` і `…-2026-11-23-module-build-load-test.md`:
+- Відео: PressBuilder (`~/projects/PressBuilder`, `feat/ai-shoot`, локально) знімає апку сам, ролик змонтовано як у
+  фільмі (`b7b8602`), коментарі на кадрах (`09abc10`) — [[module-build-video]]. Ролик Богдан ще не дивився.
+- Модель module.build у loadsketch (`~/projects/loadsketch`, `module-build-model` `0fbb887`): при 50 запитах/с усе
+  спокійно, межа 10 752 запити/с нереальна (модель не знає про одне ядро Node і курсори).
+- Тест на test.module.build (боти з курсорами, 10/с, по 5 у файлі): 100 людей — 62 % ядра, p99 60 мс; 300 —
+  перевантаження, людей викидає. Живий сайт не зачепило. Висновок: до перших 100 людей сервера досить —
+  [[2026-11-23-module-build-load-test]]. У тестовій базі лишились 10 ботів і «Load test».
 
 ## 2026-11-20 — Відгуки Саші, стилі ефектів і сіток, блок Styles, перетягування з ефектами без лагу
 

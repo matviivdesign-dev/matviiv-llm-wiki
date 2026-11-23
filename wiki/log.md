@@ -2874,3 +2874,10 @@ qmd: база `--index matviiv` (копія спільної без 295 доку
 ## [2026-11-22] query | Що з Polypane вбудувати в браузер module.build
 [[2026-11-22-polypane-ideas-for-module-browser]]: шість ідей від дешевої до дорогої за кодом `origin/main` `fea71999`;
 перші — режими перегляду через наявний налагоджувач і кілька розмірів однієї адреси на полотні.
+
+## [2026-11-23] ingest | module.build: відео в PressBuilder, loadsketch, тест навантаження
+«зафіксуй все у wiki»: `raw/projects/penpot-ai/2026-11-23-pressbuilder-module-build-video.md` і `…-load-test.md` (записи
+сесії) → [[2026-11-23-module-build-load-test]], [[module-build-video]]; оновлено [[module-build]] («Зараз», огляд),
+[[module-build-log]], [[2026-10-14-module-build-user-capacity]] (рядок «не виміряна» — з датою виміру), [[waiting]] (+4,
+доповнено «зовнішні копії»), [[me]], index. decisions без змін: Богдан нічого не вирішував, лише питав. themes без змін:
+«модель/оцінка без виміру хибить» поки видно в одному джерелі.

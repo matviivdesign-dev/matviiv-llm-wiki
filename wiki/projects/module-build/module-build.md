@@ -2,9 +2,11 @@
 type: project
 title: "module.build"
 created: 2026-10-03
-updated: 2026-11-22
+updated: 2026-11-23
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-11-23-module-build-load-test.md
+  - raw/projects/penpot-ai/2026-11-23-pressbuilder-module-build-video.md
   - raw/notes/2026-11-21-module-build-paddle-signup-site-check.md
   - raw/notes/2026-11-20-module-build-promotion-mcp-new-models.md
   - raw/projects/penpot-ai/2026-11-20-module-build-sasha-feedback-effects-drag.md
@@ -41,8 +43,13 @@ tags: []
   [[module-build-decisions]]), прод на ньому з 2026-11-02 ([[2026-11-02-module-build-production-deploy]]).
   Продаж — [[module-build-selling]].
 
-## Зараз (2026-11-21)
+## Зараз (2026-11-23)
 
+- **Місткість** (2026-11-23, тест на test.module.build, `main` `8dbc376f`): один Node тримає 100 людей, що водять
+  курсором, на 62 % ядра; межа — 200–300. До перших 100 людей сервера досить; ризик — один сервер без копій поза ним і
+  без сповіщень — [[2026-11-23-module-build-load-test]].
+- **Відео** (2026-11-23): ролик у PressBuilder, який знімає AI, змонтовано як у фільмі; коментарі на кадрах —
+  [[module-build-video]]. Богдан ще не дивився.
 - **Прод** (`main` `7ab4d24c`, 2026-11-20): відгуки Саші — стилі ефектів і сіток, ] і [, заміна виділеного тексту,
   меню; блок Styles у Design; перетягування фрейма з ефектами без лагу (рушій, `b9f70e4f`). Уночі перед тим
   (`1621a75f`): стилі з назвою одразу, штампи під коментарями, changelog до 1.2.40.
@@ -71,13 +78,14 @@ tags: []
 
 ## Огляди
 
-Останній огляд — [[2026-11-20-design-tools-promotion]] (2026-11-20: як просувались pen.dev, Paper та аналоги; десять
-дешевих ходів); стан продукту — [[2026-11-16-module-build-launch-readiness]]. Давніші огляди — під їхніми датами в
+Останній огляд — [[2026-11-23-module-build-load-test]] (2026-11-23: скільки людей тримає один сервер — 100 активних
+на 62 % ядра); перед ним [[2026-11-20-design-tools-promotion]] (просування pen.dev, Paper та аналогів); стан продукту — [[2026-11-16-module-build-launch-readiness]]. Давніші огляди — під їхніми датами в
 [[module-build-log]] і в [[index]].
 
 ## Сторінки проєкту
 
 - [[module-build-log]] — журнал сесій, найновіше зверху; сюди винесено історію хаба (2026-10-12 і 2026-11-22)
+- [[module-build-video]] — ролики про module.build у PressBuilder: AI знімає апку, монтаж як у фільмі, коментарі на кадрах
 - [[module-build-ade-mcp-2026-11-14]] — 13–14.11: новий ADE злито в `main`, хоткеї на проді, MCP з термінала локально; виміри вартості
 - [[module-build-release-2026-11-09]] — викочено 06–09.11: Enterprise, SSO, аудити, вкладка браузера, Mac 1.2.24; що не перевірено
 - [[module-build-codex-canvas-audit]] — аудит полотна від Codex для Claude Code (2026-11-05): сценарії, критерії, архів
