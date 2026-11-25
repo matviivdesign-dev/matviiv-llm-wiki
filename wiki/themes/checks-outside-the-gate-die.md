@@ -4,6 +4,7 @@ title: Перевірка поза гейтом помирає
 created: 2026-11-25
 updated: 2026-11-25
 sources:
+  - raw/projects/penpot-ai/2026-11-25-module-build-audit-fixes-session.md
   - raw/projects/penpot-ai/2026-11-25-module-build-system-audit.md
   - raw/notes/2026-11-16-module-build-launch-readiness-checks.md
 tags: [module-build, ci, process]
@@ -28,8 +29,13 @@ tags: [module-build, ci, process]
   перевіряють текст `ci.yml`, який не виконується; `ci.yml` — єдиний дім сканера секретів і шести наборів тестів;
   відновлення з копії жодного разу не проганялось автоматично; `pipeline/` з 53 тестовими файлами збирається в реліз
   без тестів ([[2026-11-25-module-build-system-audit]], пункти 19–20).
+- 2026-11-25, увечері — full-stack-тест гейту читав шрифт зі `spikes/`, якого ніколи не було в git: перевірка жила на
+  одному Маку й померла б від першого чистого checkout; під час виправлень аудиту шрифт узято з системи
+  (`raw/projects/penpot-ai/2026-11-25-module-build-audit-fixes-session.md`).
 
 ## Що з цього випливає
 
 З джерел видно одне правило: перевірка або в `mac.yml`/`ship.sh`, або її треба вважати відсутньою. Питання до Богдана
-(у [[waiting]]): що з мертвих перевірок повернути в гейт, а що видалити.
+(у [[waiting]]): що з мертвих перевірок повернути в гейт, а що видалити. Відповідь 2026-11-25 (увечері, виправлення
+аудиту, він сказав «фіксанути всі»): усе повернуто в `mac.yml` — `arch:check`, Postgres-набори, скани, `test:production`;
+`ci.yml` лишився лише вручну; `spikes/` видалено.

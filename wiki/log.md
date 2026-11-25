@@ -2895,3 +2895,10 @@ qmd: база `--index matviiv` (копія спільної без 295 доку
 [[module-build-decisions]] (+4: реєстрація за запрошенням, Stack, ADE по акаунтах, підкреслення), [[module-build-linkedin]]
 (цифри постів), [[waiting]] (+7, закрито 2), [[me]], index. Нова тема [[his-board-is-the-spec]] (три джерела).
 decisions/ без змін: усі рішення дня — в межах module.build.
+
+## [2026-11-25] ingest | Виправлено всі 20 знахідок аудиту module.build-next
+«можеш тоді фіксанути всі ці пробелми модуля»: `raw/projects/penpot-ai/2026-11-25-module-build-audit-fixes-session.md`
+(запис сесії: 20 комітів у `fix/audit-2026-11-25`, перевірки, що не зроблено, рішення мої) → [[module-build-log]]
+(новий запис), [[module-build]] («Зараз», «Наступний крок»), [[2026-11-25-module-build-system-audit]] (стан угорі),
+[[waiting]] (закрито «що виправляти», +1 викатка й п'ять моїх рішень), [[checks-outside-the-gate-die]] (+1 приклад,
+відповідь), [[me]], index. decisions/ без змін: рішення в межах module.build і мої, не його.

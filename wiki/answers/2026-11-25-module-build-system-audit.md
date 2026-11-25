@@ -5,6 +5,7 @@ created: 2026-11-25
 updated: 2026-11-25
 sources:
   - raw/projects/penpot-ai/2026-11-25-module-build-system-audit.md
+  - raw/projects/penpot-ai/2026-11-25-module-build-audit-fixes-session.md
 tags: [module-build, audit, architecture, performance, security]
 ---
 # module.build-next: глобальний аудит системи й архітектури
@@ -14,6 +15,10 @@ tags: [module-build, audit, architecture, performance, security]
 перевірив по коду сам — у джерелі `raw/projects/penpot-ai/2026-11-25-module-build-system-audit.md`. Попередні
 аудити ([[module-build-next-audit]] 2026-10-17, [[2026-11-02-module-build-bug-audit]], [[2026-11-05-module-build-canvas-audit]],
 безпека 18–22.11, платформа 22.11, Mac 23.11) тут не повторюються; їхні закриті пункти агентам дали як «уже відомо».
+
+**Стан 2026-11-25, увечері:** усі 20 знахідок виправлено 20 комітами в гілці `fix/audit-2026-11-25` (від `bad344fe`,
+локально, не викочено) — що саме, виміри і що лишилось, у [[module-build-log]] і
+`raw/projects/penpot-ai/2026-11-25-module-build-audit-fixes-session.md`; рішення до Богдана — [[waiting]].
 
 **Що це за репозиторій.** Дизайн-редактор зі своїм Claude-агентом: React-застосунок у браузері й у Mac-застосунку
 (Electron), один Node-сервер (Hono + Hocuspocus, Yjs-документи, Postgres) на одному Hetzner, модель документа в
@@ -340,4 +345,5 @@ Mac-застосунку. 113 767 рядків TS у `packages/` + `desktop/`, �
 **Не перевірено:** `pipeline/core` етапи й рендерер ADE (~35 000 рядків); тіла 295 e2e-сценаріїв; хвости SSO/OAuth/admin
 на сервері; сховища 3D/animate/sitemap/flow у моделі; тіла `Dashboard.tsx`, `Comments.tsx`, `Properties.tsx` після
 L1560, `i18n/`; стан проду (без SSH: розмір `dist/assets`, кількість копій на Storage Box); виміри моделі — з Node, не з
-браузера; пункт 6 і 7 виміряні агентом, мною лише прочитані. Що робити з 20 пунктами — [[waiting]].
+браузера; пункт 6 і 7 виміряні агентом, мною лише прочитані. Що робити з 20 пунктами — [[waiting]] (вирішено того ж
+дня: виправити все; стан — угорі сторінки).
