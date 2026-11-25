@@ -2,9 +2,10 @@
 type: project
 title: "module.build"
 created: 2026-10-03
-updated: 2026-11-23
+updated: 2026-11-25
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-11-25-module-build-system-audit.md
   - raw/projects/penpot-ai/2026-11-23-module-build-load-test.md
   - raw/projects/penpot-ai/2026-11-23-pressbuilder-module-build-video.md
   - raw/notes/2026-11-21-module-build-paddle-signup-site-check.md
@@ -43,8 +44,13 @@ tags: []
   [[module-build-decisions]]), прод на ньому з 2026-11-02 ([[2026-11-02-module-build-production-deploy]]).
   Продаж — [[module-build-selling]].
 
-## Зараз (2026-11-23)
+## Зараз (2026-11-25)
 
+- **Аудит системи й архітектури** (2026-11-25, `origin/main` `e251b45f`): 20 знахідок, нічого не виправлено. Перші
+  п'ять — по кілька рядків кожна: шаблони минають чергу імпорту (сервер може впасти), деплой без відкату при невдалій
+  міграції, ADE діє від чужого акаунта і без дозволів, кнопки ADE на дашборді в мертвий порт. Далі — великі файли
+  (сервер накопичує обгортки документа, планувальник O(N) на вузол, повний пересил сторінки в рушій) і доставка.
+  `arch:check` червоний (134 цикли в `packages/app`), lint і typecheck зелені — [[2026-11-25-module-build-system-audit]].
 - **Місткість** (2026-11-23, тест на test.module.build, `main` `8dbc376f`): один Node тримає 100 людей, що водять
   курсором, на 62 % ядра; межа — 200–300. До перших 100 людей сервера досить; ризик — один сервер без копій поза ним і
   без сповіщень — [[2026-11-23-module-build-load-test]].
@@ -78,8 +84,9 @@ tags: []
 
 ## Огляди
 
-Останній огляд — [[2026-11-23-module-build-load-test]] (2026-11-23: скільки людей тримає один сервер — 100 активних
-на 62 % ядра); перед ним [[2026-11-20-design-tools-promotion]] (просування pen.dev, Paper та аналогів); стан продукту — [[2026-11-16-module-build-launch-readiness]]. Давніші огляди — під їхніми датами в
+Останній огляд — [[2026-11-25-module-build-system-audit]] (2026-11-25: аудит системи й архітектури, 20 знахідок, що
+виправляти першим); перед ним [[2026-11-23-module-build-load-test]] (скільки людей тримає один сервер — 100 активних
+на 62 % ядра), далі [[2026-11-20-design-tools-promotion]] (просування pen.dev, Paper та аналогів); стан продукту — [[2026-11-16-module-build-launch-readiness]]. Давніші огляди — під їхніми датами в
 [[module-build-log]] і в [[index]].
 
 ## Сторінки проєкту

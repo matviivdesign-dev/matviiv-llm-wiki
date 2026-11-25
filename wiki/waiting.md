@@ -2,8 +2,9 @@
 type: hub
 title: "Чекає на Богдана"
 created: 2026-10-12
-updated: 2026-11-23
+updated: 2026-11-25
 sources:
+  - raw/projects/penpot-ai/2026-11-25-module-build-system-audit.md
   - raw/projects/penpot-ai/2026-11-23-module-build-load-test.md
   - raw/projects/penpot-ai/2026-11-23-pressbuilder-module-build-video.md
   - raw/projects/3d-print/2026-11-22-printers-panel-lids-ams-hub.md
@@ -150,6 +151,10 @@ ingest: що вирішено — закреслюється з датою й л
 
 ## module.build — новий застосунок (`~/module.build-next`)
 
+- [ ] 2026-11-25 — **Аудит 2026-11-25: що виправляти** ([[2026-11-25-module-build-system-audit]]). Пропозиція: спершу
+  1–5 (шаблони, деплой без відкату, ADE від чужого акаунта, ADE без дозволів, кнопки ADE), потім 6–10 (великі файли),
+  потім 19 (доставка). Окремі рішення: 12 — Update має чекати агентів ADE чи вбивати їх, як зараз задумано; 20 —
+  `architecture/` і `spikes/` видаляти чи повертати в гейт; `ci.yml` — вимкнути й перенести набори в `mac.yml`?
 - [ ] 2026-11-23 — **Мигання на сторінці landing** у файлі `6bc653dc…` на проді: «мигання яке я знімав» — запис до мене не
   дійшов, лише посилання. Надіслати відео ще раз або описати: що мигає, коли (прокрутка, зум, елемент)? Щоб глянув сам —
   підключити Arc з відкритим файлом.

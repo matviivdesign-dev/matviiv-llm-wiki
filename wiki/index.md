@@ -19,6 +19,7 @@ tags: []
 
 ## Answers
 
+- [[2026-11-25-module-build-system-audit]] — аудит системи й архітектури `e251b45f`: 20 знахідок; перші — шаблони без черги, деплой без відкату, ADE від чужого
 - [[2026-11-23-module-build-load-test]] — тест навантаження: один сервер тримає 100 людей з курсорами на 62 % ядра, межа 200–300; ризик — один сервер
 - [[2026-11-22-polypane-ideas-for-module-browser]] — що з Polypane взяти в браузер module.build: режими, кілька розмірів, дизайн поверх сайту
 - [[2026-11-20-design-tools-promotion]] — як просувались pen.dev, Paper, Onlook, Framer, Figma та ін.: канали, ціни, десять дешевих ходів
@@ -204,6 +205,7 @@ _Порожньо._
 - [[parallel-claude-sessions]] — кілька агентів (Claude, Codex) паралельно над module.build в одних каталогах: спільні checkout, правила, плутанина
 - [[as-penpot-in-comment-not-in-code]] — «як у Penpot» у коментарі бувало наближенням; звірка з кодом Penpot знаходить розбіжності
 - [[old-checks-find-bugs]] — перенос старих перевірок модулів щоразу знаходить справжні баги нового застосунку (Sitemap, Pen 3D, дошка)
+- [[checks-outside-the-gate-die]] — перевірка, якої нема в гейті, за дні перестає відповідати коду: hosted CI, arch:check, каталог, pipeline, копії
 
 ## Decisions
 
