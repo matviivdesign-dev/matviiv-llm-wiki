@@ -4,6 +4,7 @@ title: "module.build-next: другий прогін багів — 7 аудит
 created: 2026-11-25
 updated: 2026-11-26
 sources:
+  - raw/projects/penpot-ai/2026-11-26-module-build-audit-rollout.md
   - raw/projects/penpot-ai/2026-11-25-module-build-audit-pass-2-session.md
   - raw/projects/penpot-ai/2026-11-25-module-build-audit-pass-2/server.md
   - raw/projects/penpot-ai/2026-11-25-module-build-audit-pass-2/delivery.md
@@ -44,9 +45,9 @@ node_modules, кожен — коміт на знахідку й тести св
   зелений о 00:22, 17/17: гейт на `091eed40` зелений другою спробою. Причина першої не доведена (під час самого
   `browser` load знову 42). Дрібниця на наступний раз: `checks-passed.sh` треба повний SHA
   (`gh run list --commit` не шукає за префіксом, на короткий каже «no mac.yml run»).
-- Прод і Mac 1.2.49 не викочено (00:05, 2026-11-26): SSH через 1Password-агент не проходить з 22:10, спроби раз на
-  5 хв до ≈01:18. Обидва прогони підуть однією викаткою: `ship.sh` з `091eed40`, потім `release-mac.sh` 1.2.49
-  (нотатки релізу доповнено, версію не піднімали — 1.2.49 ще не опубліковано).
+- Викочено 2026-11-26: SSH відкрився о 01:23 (1Password підписав з 20-ї спроби), `ship.sh` 01:24–01:26 — live
+  `091eed40`, smoke зелений; `release-mac.sh` 01:26–01:34 — Mac 1.2.49 опубліковано, маніфест на
+  `module.build/download/` каже 1.2.49. Хід — у «Викатка» і `raw/projects/penpot-ai/2026-11-26-module-build-audit-rollout.md`.
 
 ## Доставка (`2ea53480`)
 
@@ -218,8 +219,15 @@ node_modules, кожен — коміт на знахідку й тести св
   (release: `.status-line` 15 с «Drafts·saving…» на першому ж із трьох файлів; timeout: після рестарту
   `document.get(id).x` не з'явився за 15 с), решта 15 зелені. Спроба 2 (00:16–00:22, лише `browser`, load 17 на
   старті): зелена, 17/17 — гейт на `091eed40` зелений; `checks-passed.sh` у `ship.sh` бачить саме цей run.
-- `ship.sh` (прод) і `release-mac.sh` (Mac 1.2.49) — не запущені: стоп на SSH, той самий, що й у
-  [[2026-11-25-module-build-audit-fixes]]. Рукою: підтвердити запит 1Password на ключ «Hetzner» (або розблокувати
-  1Password), потім з `~/module.build-next-ship` — `sh scripts/ship.sh` (перший запуск нового `deploy.sh` на сервері:
-  `npm ci` там піде, бо lockfile змінився; лог `/root/deploy-091eed40.log`, після — `https://app.module.build/ready` і
-  smoke), далі `bash scripts/release-mac.sh`. Що сталось під час викатки — TBD, дописати після неї.
+- 01:23 — SSH відкрився (вартовий, 20-та спроба; 1Password підписав ключ). Відкрито запасний master `mb2`, бо обидва
+  скрипти закривають `mb.sock` у своєму trap.
+- 01:24–01:26 — `sh scripts/ship.sh` з `~/module.build-next-ship`, exit 0: гейт побачено, збірка 18,8 с (source maps у
+  Sentry), rsync, на сервері перший запуск нового `deploy.sh`: копія лише БД (74 МБ, тека `data` порожня), `npm ci`
+  (lockfile змінився), міграції `applied 40, pending 0`, рестарт 01:25:52, `ready=200`, smoke «all checks passed»,
+  live `091eed40`. Лог — `/root/deploy-091eed40.log`.
+- 01:26–01:34 — `bash scripts/release-mac.sh`, exit 0: pipeline 226 + 99, збірка, підпис Developer ID, нотаризація,
+  п'ять файлів з контрольними сумами, «published Mac 1.2.49; 1.2.48 kept in prev-1.2.48/». Посеред публікації master
+  `mb2` обірвався (broken pipe) — решта з'єднань пішла без мультиплексування, 1Password підписував без запиту.
+  Ззовні: `module.build/download/latest-mac.yml` → 1.2.49, dmg 139,1 МБ і zip 134,2 МБ віддаються з 200.
+- Відкат: на сервері `deploy.sh rollback`; Mac — `download/prev-1.2.48/`. Деталі —
+  `raw/projects/penpot-ai/2026-11-26-module-build-audit-rollout.md`.

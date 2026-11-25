@@ -4,6 +4,7 @@ title: "Me"
 created: 2026-07-26
 updated: 2026-11-26
 sources:
+  - raw/projects/penpot-ai/2026-11-26-module-build-audit-rollout.md
   - raw/projects/penpot-ai/2026-11-25-module-build-audit-pass-2-session.md
   - raw/projects/penpot-ai/2026-11-25-module-build-audit-fixes-session.md
   - raw/projects/penpot-ai/2026-11-25-module-build-day-session.md
@@ -33,7 +34,7 @@ tags: []
   1.2.49 чекають, бо SSH через 1Password не проходить (22:40) — [[waiting]], [[2026-11-25-module-build-audit-fixes]].
   Поки стояло, попросив «2 прогін багів» (23:05): сім аудитів поверх виправленого — 55 знахідок, 46 закрито 42 комітами
   за 50 хвилин (я + три агенти у своїх worktree), `main` = `091eed40` (23:57), гейт зелений (00:22, другою спробою);
-  викатка спільна, досі на SSH (00:25, 26.11) — [[2026-11-25-module-build-audit-pass-2]].
+  викочено разом з першим прогоном 26.11: прод о 01:26, Mac 1.2.49 о 01:34 — [[2026-11-25-module-build-audit-pass-2]].
 - **25.11** — довгий день над [[module-build]] за своїми дошками на канвасі Design: на проді новий лист-запрошення
   (ім'я, українська, коротке посилання) і плашка Mac-апки; локально — плашки бічної панелі, реєстрація за запрошенням
   без підтвердження пошти, стилі тексту, сітка під час перетягування, Stack замість Auto layout, проекти ADE окремо для

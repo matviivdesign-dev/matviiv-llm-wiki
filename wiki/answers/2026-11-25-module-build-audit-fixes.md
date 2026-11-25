@@ -4,6 +4,7 @@ title: "module.build-next: виправлення 20 знахідок аудит
 created: 2026-11-25
 updated: 2026-11-26
 sources:
+  - raw/projects/penpot-ai/2026-11-26-module-build-audit-rollout.md
   - raw/projects/penpot-ai/2026-11-25-module-build-audit-fixes-session.md
   - raw/projects/penpot-ai/2026-11-25-module-build-system-audit.md
 tags: [module-build, audit, architecture, performance, delivery]
@@ -33,6 +34,8 @@ tags: [module-build, audit, architecture, performance, delivery]
   `~/module.build-next-ship` (уже на `c58dea32`). Див. «Викатка».
 - 2026-11-25, 23:57: поки викатка стояла, зроблено другий прогін — [[2026-11-25-module-build-audit-pass-2]]: 42 коміти
   поверх `c58dea32`, `main` = `091eed40`. Викатка тепер спільна і йде з `091eed40`; `~/module.build-next-ship` на ньому.
+- 2026-11-26: викочено — прод о 01:26 (live `091eed40`, smoke зелений), Mac 1.2.49 опубліковано о 01:34; хід викатки —
+  у [[2026-11-25-module-build-audit-pass-2]] («Викатка») і `raw/projects/penpot-ai/2026-11-26-module-build-audit-rollout.md`.
 
 ## Сервер і доставка
 
@@ -197,3 +200,6 @@ tags: [module-build, audit, architecture, performance, delivery]
 відмовив у підписі. Що саме сталось під час викатки — TBD, дописати після неї (бракує самої викатки).
 2026-11-25, 23:57: у `main` поверх `c58dea32` ліг другий прогін (`091eed40`); викатка піде з нього — хід і результат
 дописувати в [[2026-11-25-module-build-audit-pass-2]], тут лише лінк.
+2026-11-26: зроблено — прод 01:24–01:26 (`ship.sh`, перший запуск нового `deploy.sh`: копія лише БД, міграції 40/0,
+`ready=200`, smoke зелений, live `091eed40`), Mac 1.2.49 01:26–01:34 (`release-mac.sh`, нотаризовано, 1.2.48 у
+`prev-1.2.48/`). Хід — у [[2026-11-25-module-build-audit-pass-2]].
