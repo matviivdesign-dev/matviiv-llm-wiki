@@ -2888,3 +2888,10 @@ qmd: база `--index matviiv` (копія спільної без 295 доку
 «Архітектура», вердикт, lean, що не перевірено). Оновлено [[module-build]] («Зараз», «Огляди»), [[module-build-log]],
 [[waiting]] (+1: що виправляти і три окремі рішення), [[me]], index. Нова тема [[checks-outside-the-gate-die]] (три
 джерела). decisions без змін: Богдан нічого не вирішував, лише замовив аудит; нічого в коді не змінено.
+
+## [2026-11-25] ingest | module.build: день — лист-запрошення, плашки, стилі тексту, сітка, фільм, pen.dev і Paper
+«зфіксуй все що зробили сьогодні у wiki»: `raw/projects/penpot-ai/2026-11-25-module-build-day-session.md` (запис сесії
+10:11–18:47) → [[2026-11-25-pen-dev-paper-collaboration-engine]]; оновлено [[module-build]], [[module-build-log]],
+[[module-build-decisions]] (+4: реєстрація за запрошенням, Stack, ADE по акаунтах, підкреслення), [[module-build-linkedin]]
+(цифри постів), [[waiting]] (+7, закрито 2), [[me]], index. Нова тема [[his-board-is-the-spec]] (три джерела).
+decisions/ без змін: усі рішення дня — в межах module.build.
