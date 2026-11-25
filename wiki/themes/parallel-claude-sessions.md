@@ -2,8 +2,10 @@
 type: theme
 title: Кілька агентів (сесії Claude і Codex) паралельно над одним проектом
 created: 2026-10-13
-updated: 2026-11-09
+updated: 2026-11-26
 sources:
+  - raw/projects/penpot-ai/2026-11-25-module-build-audit-pass-2-session.md
+  - raw/projects/penpot-ai/2026-11-25-module-build-audit-fixes-session.md
   - raw/projects/penpot-ai/2026-11-09-module-build-delivery-11-06-to-11-09.md
   - raw/projects/penpot-ai/2026-11-05-module-build-canvas-audit.md
   - raw/projects/penpot-ai/2026-10-17-module-build-next-audit.md
@@ -60,6 +62,12 @@ tags: [module-build, workflow]
 - 2026-11-09 — поки одна сесія готувала Mac-реліз, інша дописала в `release-notes.md` версії 1.2.21–1.2.23 і викотила це
   на прод; збірок із такими номерами не було, тому номер довелось звіряти із сервером (вийшла 1.2.24). Ще одна сесія
   в той самий час комітила в ту саму гілку wiki (`raw/projects/penpot-ai/2026-11-09-module-build-delivery-11-06-to-11-09.md`).
+- 2026-11-25 — зворотний приклад: обидва прогони аудиту йшли не в `~/module.build-next`, а у власних worktree від
+  `origin/main` у scratchpad сесії; у другому прогоні три агенти-виправлячі мали по worktree з клонованими
+  node_modules (`cp -c`, ~2 хв) і неперетинними файлами, по коміту на знахідку, а гілки лягли fast-forward без жодного
+  конфлікту — 42 коміти за 50 хвилин. Чужі checkout не чіпались, і жодна з проблем вище не повторилась
+  (`raw/projects/penpot-ai/2026-11-25-module-build-audit-fixes-session.md`,
+  `raw/projects/penpot-ai/2026-11-25-module-build-audit-pass-2-session.md`).
 
 ## Що з цього випливає
 
@@ -67,6 +75,8 @@ tags: [module-build, workflow]
 незавершені зміни й змінюють одна одній правила посеред роботи. Спільний живий сервер робить це гострішим: помилка
 однієї сесії зупиняє роботу всіх і самого Богдана, а виявити її може інша сесія (2026-10-15).
 Чи давати кожній сесії свій checkout (окремий worktree для коду й wiki) — у джерелах рішення немає; питання в [[waiting]].
+Практика 2026-11-25 (приклад вище) відповідає сама: окремий worktree на агента знімає всі перелічені проблеми коду,
+лишаються тільки спільні wiki і живий сервер.
 
 05.11, [[2026-11-05-module-build-canvas-audit]]: основний checkout відставав на76 комітів, релізний мав чужий
 незакомічений hover/clipping patch. Аудит ізолював committed `d51d3a2`; дефекти цього snapshot

@@ -2,7 +2,7 @@
 type: answer
 title: "module.build-next: виправлення 20 знахідок аудиту (2026-11-25)"
 created: 2026-11-25
-updated: 2026-11-25
+updated: 2026-11-26
 sources:
   - raw/projects/penpot-ai/2026-11-25-module-build-audit-fixes-session.md
   - raw/projects/penpot-ai/2026-11-25-module-build-system-audit.md
@@ -31,6 +31,8 @@ tags: [module-build, audit, architecture, performance, delivery]
   підписі ключа «Hetzner» («communication with agent failed», ключ у списку агента є). Потрібно підтвердження запиту
   1Password / Touch ID від Богдана; далі — `sh scripts/ship.sh` і `bash scripts/release-mac.sh` з
   `~/module.build-next-ship` (уже на `c58dea32`). Див. «Викатка».
+- 2026-11-25, 23:57: поки викатка стояла, зроблено другий прогін — [[2026-11-25-module-build-audit-pass-2]]: 42 коміти
+  поверх `c58dea32`, `main` = `091eed40`. Викатка тепер спільна і йде з `091eed40`; `~/module.build-next-ship` на ньому.
 
 ## Сервер і доставка
 
@@ -193,3 +195,5 @@ tags: [module-build, audit, architecture, performance, delivery]
 `~/module.build-next-ship` переведено на `c58dea32` (чисте дерево). Не зроблено: `ship.sh` (прод) і `release-mac.sh`
 (Mac 1.2.49) — обидва починаються з SSH на `root@2.31.101.221` через 1Password-агент, який о 22:10–22:40 чотири рази
 відмовив у підписі. Що саме сталось під час викатки — TBD, дописати після неї (бракує самої викатки).
+2026-11-25, 23:57: у `main` поверх `c58dea32` ліг другий прогін (`091eed40`); викатка піде з нього — хід і результат
+дописувати в [[2026-11-25-module-build-audit-pass-2]], тут лише лінк.
