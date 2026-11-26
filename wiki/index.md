@@ -2,7 +2,7 @@
 type: hub
 title: "Index"
 created: 2026-07-26
-updated: 2026-11-25
+updated: 2026-11-26
 sources: []
 tags: []
 ---
@@ -19,6 +19,7 @@ tags: []
 
 ## Answers
 
+- [[2026-11-26-module-build-protection-and-eight-points]] — захист зроблено й викочено; Storage Box був з 22.11; з 8 покращень 4½, решта — його рішення
 - [[2026-11-26-module-build-api-keys-security]] — ключі користувачів шифруються й не повертаються; ризик у копіях з `.env` на тому ж диску; план до KMS
 - [[2026-11-25-pen-dev-paper-collaboration-engine]] — pen.dev: люди лише бачать знімок, разом редагують агенти; Paper: схоже, разом; малює браузер
 - [[2026-11-25-module-build-system-audit]] — аудит системи й архітектури `e251b45f`: 20 знахідок; усі виправлено того ж вечора в гілці `fix/audit-2026-11-25`

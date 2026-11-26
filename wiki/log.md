@@ -2930,3 +2930,10 @@ decisions/ без змін: усі рішення дня — в межах modul
 `2026-11-26-module-build-api-keys-security-check.md` → нова [[2026-11-26-module-build-api-keys-security]]; [[waiting]]
 (+1: куди копії, KMS чи ротація, 2FA коли), [[module-build]] («Огляди»), index. Висновок: самі ключі захищені, витік
 найімовірніший через копії з `.env` на тому ж диску.
+
+## [2026-11-26] ingest | Захист ключів і копій, вісім покращень
+`raw/projects/penpot-ai/2026-11-26-module-build-protection-session.md` + два звіти агентів → нова
+[[2026-11-26-module-build-protection-and-eight-points]]; уточнення в [[2026-11-26-module-build-api-keys-security]]
+(Storage Box був з 22.11, огляд помилявся); [[module-build]] («Зараз», «Наступний крок», «Огляди»), [[module-build-log]],
+[[me]], [[waiting]] (офсайт закрито, +2 записи), [[parallel-claude-sessions]] (+1 приклад), index. У `decisions/` нічого:
+порядок «спершу захист» — усередині одного проєкту.
