@@ -5,6 +5,7 @@ created: 2026-10-03
 updated: 2026-11-26
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-11-26-module-build-api-keys-security-check.md
   - raw/projects/penpot-ai/2026-11-26-module-build-audit-rollout.md
   - raw/projects/penpot-ai/2026-11-25-module-build-audit-pass-2-session.md
   - raw/projects/penpot-ai/2026-11-25-module-build-audit-fixes-session.md
@@ -107,7 +108,8 @@ tags: []
 
 ## Огляди
 
-Останній огляд — [[2026-11-25-module-build-audit-pass-2]] (другий прогін: 7 аудитів, 55 знахідок, 46 виправлено);
+Останній огляд — [[2026-11-26-module-build-api-keys-security]] (захист ключів користувачів: що є, ризик у копіях,
+план до KMS); перед ним [[2026-11-25-module-build-audit-pass-2]] (другий прогін: 7 аудитів, 55 знахідок, 46 виправлено),
 перед ним [[2026-11-25-module-build-audit-fixes]] (виправлення всіх 20 знахідок аудиту, по пунктах), ще раніше
 [[2026-11-25-module-build-system-audit]]; того ж дня порівняння з pen.dev і Paper —
 [[2026-11-25-pen-dev-paper-collaboration-engine]] (2026-11-25: аудит системи й архітектури, 20 знахідок, що
