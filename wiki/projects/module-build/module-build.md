@@ -5,6 +5,7 @@ created: 2026-10-03
 updated: 2026-11-26
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-11-26-module-build-drag-effects-session.md
   - raw/projects/penpot-ai/2026-11-26-module-build-audit-rollout.md
   - raw/projects/penpot-ai/2026-11-25-module-build-audit-pass-2-session.md
   - raw/projects/penpot-ai/2026-11-25-module-build-audit-fixes-session.md
@@ -50,6 +51,9 @@ tags: []
 
 ## Зараз (2026-11-26)
 
+- **Перетягування** (2026-11-26, `feat/desktop-app-plaque`): вектор більше не блимає зубцями на натисканні, тіні й
+  розмиття сусідів не зникають у жодному з 14 знайдених випадків (кадр 10–11 мс); гілку злито з `main` (`7535f95d`) і
+  викладено на test.module.build (20:05) разом з іншими 15 комітами гілки. Прод — `091eed40` — [[module-build-log]].
 - **День 2026-11-25** (`raw/projects/penpot-ai/2026-11-25-module-build-day-session.md`): на проді лист-запрошення за
   його дошкою (`e251b45f`: коротке посилання, ім'я, українська) і плашка Mac-апки (`bad344fe`, поки в кутку). Локально
   10 комітів чекають «так»: плашки бічної панелі за дошкою «Sidebar · notices», реєстрація за запрошенням без
@@ -96,7 +100,8 @@ tags: []
 - Після викатки аудиту (2026-11-26, 01:34; [[2026-11-25-module-build-audit-pass-2]]): рукою перевірити Cmd+Q у Mac
   1.2.49 з незбереженим файлом і робочим агентом (Stay → Leave; сценарій у [[waiting]]) і глянути Sentry за перші
   години проду на `091eed40` (42 коміти другого прогону поверх 21 першого).
-- Викатка (2026-11-25): «так» на 10 комітів `feat/desktop-app-plaque` і Mac-реліз з рядками журналу вкладок; окремо —
+- Викатка (2026-11-26): Богдан пробує перетягування на test.module.build (`7535f95d`); якщо гаразд — `main`,
+  `ship.sh`, тестова апка з того ж коміту і Mac-реліз з рядками журналу вкладок ([[waiting]]). Окремо —
   `feat/stack-name`, `feat/ade-per-account` (спершу сервер), `feat/polygon-star` ([[waiting]]).
 - Продаж (2026-11-21): Богдан вирішує ціни й строк повернення — тоді сторінка цін, Refund Policy і розділ про оплату в
   Terms ([[module-build-selling]], [[waiting]]).
