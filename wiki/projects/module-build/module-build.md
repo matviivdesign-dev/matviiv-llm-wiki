@@ -50,6 +50,12 @@ sources:
   - raw/projects/penpot-ai/2026-11-02-module-build-performance.md
   - raw/projects/penpot-ai/2026-11-02-module-build-audit-fixes.md
   - raw/projects/penpot-ai/2026-11-02-module-build-bug-audit.md
+  - raw/notes/2026-11-05-module-build-rollout-canvas.md
+  - raw/notes/2026-11-05-module-build-canvas-feel.md
+  - raw/notes/2026-11-05-module-build-rollout-home-screen.md
+  - raw/notes/2026-11-05-module-build-e2e-check-all.md
+  - raw/notes/2026-11-05-module-build-home-screen.md
+  - raw/notes/2026-11-05-module-build-rollout-1-2-17.md
   - raw/notes/2026-11-05-module-build-photos-like-figma.md
   - raw/notes/2026-11-05-module-build-web-update-heic.md
   - raw/notes/2026-11-05-module-build-photos-vanish.md

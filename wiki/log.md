@@ -3522,6 +3522,44 @@ Capture `raw/notes/2026-11-05-claude-canvas-audit-fixes.md`: усі 19 сцен�
 Capture `raw/notes/2026-11-05-canvas-audit-deploy.md`: main `285bede`, міграція 0023, `/ready` 200. waiting: пункт деплою закреслено,
 додано питання про віддалену гілку `fix/canvas-hover-layers-reveal`. me/decisions/themes: нових фактів про Богдана немає.
 
+## [2026-11-05] capture | module.build: кілька фото разом, Color і колеги одразу, слайди й борди, HEIC разом
+`7e5b637`, `3f7fafb`, `84b6d3d`, `804c881`; гілка feat/photos-stack з HEIC і плашкою оновлення — одна на деплой, не
+викочено. Пункт HEIC у waiting закреслено як зведений. me.md не змінював: робота над продуктом. Сире:
+`raw/notes/2026-11-05-module-build-photos-stack.md`.
+
+## [2026-11-05] capture | module.build: викочено `ad2d72f` і Mac-апка 1.2.17
+Усе, що чекало: фото, HEIC, плашка оновлення, фрейм у борді, шари, короткий агент, картка табу. Пункти деплою у waiting
+закреслено; новий — перенос старих фото на проді (заблоковано захистом сесії). me.md не змінював: робота над продуктом.
+Сире: `raw/notes/2026-11-05-module-build-rollout-1-2-17.md`.
+
+## [2026-11-05] capture | module.build: головний екран за макетом
+Локально `fix/after-1.2.17` (`3e7241d`): Home screen за артбордом, HEIC через Color і slides.mjs. Не запушено. me.md не
+змінював: робота над продуктом. Сире: `raw/notes/2026-11-05-module-build-home-screen.md`.
+
+## [2026-11-05] capture | module.build: усі e2e, що падали, перевірено
+Причини: тести брали спільну dev-базу, не знали про правила від 2026-11-02, у analytics був зашитий пароль, не було кешу
+шрифтів і Electron. Тепер зелені. me.md не змінював. Сире: `raw/notes/2026-11-05-module-build-e2e-check-all.md`.
+
+## [2026-11-05] capture | module.build: викочено `d51d3a2`, головний екран
+Пуш і деплой веб-апки й сервера без міграцій; пункт у waiting закреслено. me.md не змінював. Сире: `raw/notes/2026-11-05-module-build-rollout-home-screen.md`.
+
+## [2026-11-05] capture | module.build: канвас — наведення, зум, артефакти, рушій
+Локально `fix/canvas-hover-layers-reveal` (`c36288a`, 10 комітів): наведення, перетягування бордів, зум без ривка, шар по
+центру панелі, рушій без розмитих плиток під час зуму, ⌥⌘H у Preview. Не запушено. me.md не змінював: робота над
+продуктом. Сире: `raw/notes/2026-11-05-module-build-canvas-feel.md`.
+
+## [2026-11-05] capture | module.build: викочено `c36288a`, канвас і новий рушій
+Пуш і деплой веб-апки й сервера без міграцій, рушій `34b5f5e6ba1f`; пункт у waiting закреслено. me.md не змінював.
+Сире: `raw/notes/2026-11-05-module-build-rollout-canvas.md`.
+
+## [2026-11-05] capture | module.build: інтерфейсний текст не виділяється
+Локально `fix/ui-no-text-select` (`a04b24b`): ⌘A і подвійний клік більше не виділяють написи панелей. Не запушено.
+me.md не змінював. Сире: `raw/notes/2026-11-05-module-build-no-text-select.md`.
+
+## [2026-11-05] capture | module.build: «Обране» і список файлів як на дизайні
+Локально `feat/favorites` (`e26cf4e`): зірки на файлах і проектах, секція FAVORITES над PROJECTS, список як на дизайні.
+Не запушено, деплою потрібна міграція 0023. me.md не змінював. Сире: `raw/notes/2026-11-05-module-build-favorites.md`.
+
 ## [2026-11-09] capture | Ідея тарифів і оплат module.build
 
 Capture `raw/notes/2026-11-09-module-build-tiers-payments-idea.md`: тіри Full Edit $9, Dev $7, Collab $5 і варіант способів оплати, лише як ідея.

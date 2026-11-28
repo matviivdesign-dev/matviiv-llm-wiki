@@ -27,6 +27,8 @@ sources:
   - raw/projects/penpot-ai/2026-11-02-module-build-bug-audit.md
   - raw/projects/penpot-ai/2026-10-17-shader-layers-drag-fixes.md
   - raw/projects/penpot-ai/2026-10-23-package27-pen3d-sitemap-nodes-slides.md
+  - raw/notes/2026-11-05-module-build-e2e-check-all.md
+  - raw/notes/2026-11-05-module-build-canvas-feel.md
   - raw/projects/penpot-ai/2026-10-15-grid-picker-palettes.md
   - raw/projects/penpot-ai/2026-10-13-module-tests-animate-nodes-parity.md
   - raw/projects/penpot-ai/2026-10-15-sitemap-notes-spaces-server-fix.md
@@ -68,6 +70,14 @@ e2e, менші за старі, і пункт 8 етапу 4 [[module-build-rew
 - 2026-10-17 — Не стара перевірка, а перший дотик Богдана: шейдерні шари мали 65/65 зелених e2e, а перетягування шару й
   скраб повзунка одразу показали баги (рух лишався на старому місці; повзунок ховав рух). Свої тести перевіряли стани у
   спокої, не посеред жесту (`c520fb5`; `raw/projects/penpot-ai/2026-10-17-shader-layers-drag-fixes.md`).
+
+## Те саме з власними e2e (2026-11-05)
+
+Тести, які після зміни не проганяли, відстають від продукту. У двох сесіях за день повний прогін знайшов таке:
+- **Застарілі тести.** Панель звузили 2026-10-31. Подвійний клік відкриває редактор шляху. У меню додався пункт.
+- **Справжній баг.** ⌥⌘H у Preview з 2026-11-02 відкривав «Історію» під схованим інтерфейсом.
+
+Джерела: `raw/notes/2026-11-05-module-build-e2e-check-all.md`, `raw/notes/2026-11-05-module-build-canvas-feel.md`.
 
 ## Що з цього випливає
 
