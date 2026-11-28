@@ -873,6 +873,23 @@ Export «Для сайту (ZIP)». Гілка `feat/3d-next-steps`, `b77ed0dc`,
 
 Коміт `45a268a3` у гілці `feat/3d-spline-look`, локально. Деталі — [[module-build-pen3d]].
 
+## [2026-11-16] 3D: сцени Spline на проді
+
+На «коміт пуш і викочуй»: влито свіжий `main`, запушено `5d7b8156..d0c09e62`, сервер на `d0c09e6`, міграції 30/0,
+служба active, сайт 200. Mac не перевипускав. Деталі — [[module-build-pen3d]].
+
+## [2026-11-16] 3D: ще три сцени Spline
+
+Frosted Glass, Gift і Delivery Box зібрано копіями й порівняно зі Spline. Додано радіальний градієнт, віньєтку як у
+Spline, згладжені розмиття й bloom, DoF без перспективи, рецепти агенту (`b8b7adf4`, `e3e8cfde`, `d5f35ad5`,
+локально, не запушено). Деталі — [[module-build-pen3d]].
+
+## [2026-11-16] 3D: toon і контури зі Spline
+
+Remix «Interactive Workspace» у Spline Богдана, зчитано всі матеріали. Додано шар `toon` (градієнт від світла),
+контур із кольором предмета й кілька контурів (`533cb23f`, локально, не запушено). Порівняння поруч:
+`raw/assets/2026-11-16-3d-spline-toon-pair.png`. Деталі — [[module-build-pen3d]].
+
 ## 2026-11-15 — Безпека власного сервера (з хаба)
 
 [[2026-11-15-own-vps-and-module-build-safety]]: вісім слабких місць, перше — копії на тому ж диску; сам сервер не
@@ -932,23 +949,6 @@ events on», міграцій нових нема. На проді руками 
 події (старт, курсор, клік, утримання, клавіша → перехід цілі до стану). Тест `pen3d-states.mjs` 16/16 на стенді.
 Не запушено, не викочено; на сайті й у Present не дивився. Деталі — [[module-build-pen3d]].
 
-## [2026-11-16] 3D: сцени Spline на проді
-
-На «коміт пуш і викочуй»: влито свіжий `main`, запушено `5d7b8156..d0c09e62`, сервер на `d0c09e6`, міграції 30/0,
-служба active, сайт 200. Mac не перевипускав. Деталі — [[module-build-pen3d]].
-
-## [2026-11-16] 3D: ще три сцени Spline
-
-Frosted Glass, Gift і Delivery Box зібрано копіями й порівняно зі Spline. Додано радіальний градієнт, віньєтку як у
-Spline, згладжені розмиття й bloom, DoF без перспективи, рецепти агенту (`b8b7adf4`, `e3e8cfde`, `d5f35ad5`,
-локально, не запушено). Деталі — [[module-build-pen3d]].
-
-## [2026-11-16] 3D: toon і контури зі Spline
-
-Remix «Interactive Workspace» у Spline Богдана, зчитано всі матеріали. Додано шар `toon` (градієнт від світла),
-контур із кольором предмета й кілька контурів (`533cb23f`, локально, не запушено). Порівняння поруч:
-`raw/assets/2026-11-16-3d-spline-toon-pair.png`. Деталі — [[module-build-pen3d]].
-
 ## [2026-11-15] 3D на проді, Mac 1.2.34
 
 Сервер оновлено до `784d03f` (бекап перед тим), Mac 1.2.34 зібрано, нотаризовано й опубліковано (`main`
@@ -988,6 +988,79 @@ PurpleFlow замість ThinkRail) злито як `025c953e`; Mac-реліз�
 Вартість планів рахувалась завищено (виправлено `263f0279`). Зведення: [[module-build-ade-mcp-2026-11-14]].
 Тести точкові; загальний лінтер і типи на `main` червоні ще до цих змін.
 
+## Попередні записи «Наступний крок» (до 2026-11-14)
+
+Записи 2026-10-13 → 2026-11-14 перенесено з хаба 2026-11-22; хеші й числа тестів — у записах тих днів вище.
+
+2026-11-14: рішення Богдана про Mac-реліз із новим ADE й MCP-адресою (dmg ще не перевірено); далі — тиждень роботи
+в новому ADE на Mentorex. Питання — у [[waiting]].
+
+2026-11-09: спробувати в Mac 1.2.24 перетягування картинки в Ref Library; вирішити про Search actions, сервер із
+відеокартою для вузлів і те, що блокує продаж. Усе це в [[waiting]].
+
+2026-10-17/18, архітектура: deployment/legacy migration/off-host restore, monitoring, ширша security matrix та
+workload після узгодження targets. Черга — `module.build-next/docs/architecture/release-readiness.md`; рішення —
+[[waiting]]. Закрито локально: invite-only `d986c18`, protected preview `8eb3fd4`, private media, інвентаризація
+`744e5da`, shader fix `f8662a6`, adoption rehearsal на копії, backup preflight `c96115f`, shutdown gates `eb36b2c`,
+`1b168a2`, `c3c5a8c`, `502701f`, `40b5b8a`, `d940800`, `4bdc515`, `caf1004`; 18.10 — HTTP pool `6fdf434`,
+readiness/recovery `5b2fb57`, security `d6e528c` (KaTeX `08b534f`, esbuild `126d392`, Mammoth-chain `552c434`:
+audit 0 known findings), ліміти `40b1242`, `69873c6`, `1adf25e`, `55a4f22`, chat save `42919ac`. Далі
+create/load/delete errors, без live probes. Owner review відкладено 17.10 за командою перейти далі, без grants.
+Це не load/SLO claim. Rollout ownership/cache й embedded SVG/plugin content лишаються окремими задачами;
+докази й обмеження — [[module-build-executable-architecture]].
+
+2026-10-15 (після `bc367d5`), продукт: решта пакета 26 — курсори агента й рамкування варіантів; картинки, контури,
+булеві, SVG і веб-картинки для агента; підказки під тип файла й 3D-критик; контекст із кожним повідомленням; плаваючий
+чат. Далі 27–28 [[module-build-parity]]. 2026-10-17: залишок — [[module-build-remaining-scope]], передача —
+[[module-build-handoff]]. Чи вести далі в режимі «бери наступне» — у [[waiting]]. Бічний браузер у живому
+застосунку — після перезапуску мосту (`npm run dev:bridge`).
+
+2026-10-13/14, архітектура: checks, restore/durable save, schema, shared application apply, safe batches, HTTP/new WS
+admission, active WS guards, чернетки, restore Undo, recovery copies і backup/restore ordering реалізовано локально.
+Workload baseline `d17d12a`, retention `d6ef1c2`, churn `9c8df30`. 14.10: reconnect profiling `2af579f` (batching і
+binary merge/normalization відхилено), 17 recovery tests `4a01a27` + `9eb9635`, diagnostic reuse `fffd7e3`, WS
+retry/unload `1e6c25e` (hits лише для незмінного документа, який тримає peer; production cache вимкнений), rapid
+Retry `dc6cadd`, default runtime `84257b9`, live-server retry `b05c590`, owned PG `7d242d0` (не reconnect speedup),
+post-checkpoint save `af22c76`, crash до commit `f5e08f1`, lost receipt `53a2984`, stale retry `c3bfbf3`. Offline
+conflict policy й NFR — [[waiting]]; паралельні зміни Sitemap не належать до архітектурного коміту.
+
+2026-10-13 → 15, продукт: етап 5 зроблено, крім питання 5 (plugin API); етап 2 закрито (лінійки, напрямні, сітки
+`bcddb3a`, `f97be79`; рамка групи `b0e5476`), з етапу 1 — зміна пароля (`af7071f`); дошка в `slides-speed` чекає
+слова Богдана (переімпорт замінює дані). Пункт 8 етапу 4: Animate і Nodes (`6777b8d`, `9898aea`); 2026-10-15 —
+Sitemap (`cf83cfc`, `a249924`; контекст файлів — після рішення про документи), Pen 3D (`39d2d13`, `576502b`),
+Slides і дошка (`b1539bc`, `3f1052d`, Z-лупа `c6e5db6`). Далі — перенос до 100 % до переїзду
+([[2026-10-15-module-build-port-to-100]]): звірка 2026-10-15 — 291 з 761 пункту Penpot є повністю, 121 частково;
+мінімапа `138d313`, Duplicate file `067a7f9`. `58934d4`: сервер не падає, коли з'єднання закрилось під час запиту на
+збереження (знайшов e2e Sitemap; код архітектурної сесії). Етап 6 потребує сервера й рішень Богдана (хвости модулів
+чи етап 6, plugin API, запрошення, лінійки за замовчуванням — у [[waiting]]). Обидві сесії працюють в одному
+`~/module.build-next`, кожна комітить лише свої файли; продуктові зміни у live-застосунку цією сесією не перевірялися.
+
+2026-10-10: на живому — виправлення за аудитом, Penpot 2.18.3, вимикачі модулів, виправлення слідів після видалення
+(`main` `018dd36`), без push. Чекає Богдана: push `main` і wiki; сервер Hetzner і домен; ключ API для команди;
+чи ховати посилання «Source code» (веде на заглушку, бо публічний репозиторій відкладено: «Не роби поки публічного
+репозиторі»); перевірка в Arc після перезавантаження вкладки — New File 7 і сліди після видалення; що з модулів далі
+(дошки, Animate, Sitemap, Nodes; «Modules…» на дашборді; спільні налаштування для команди). Деталі —
+[[module-build-open-issues]].
+
+2026-10-09: виправлення за [[module-build-architecture-audit]] і підготовка до проду й спільного використання
+(«Можеш все фіксанути. І підготувати продукт до проду і спільного використання»). Рішення Богдана (2026-10-09):
+Hetzner; Claude — ключ API на сервері і свій Claude Code; своя марка й відкриті патчі; живий Penpot можна
+перезапускати будь-коли з попередженням — [[module-build-decisions]]. Коміт `d933b44` у `~/module.build` — без push.
+
+2026-10-07, ніч: `main` і wiki запушено. Наступне з редагування зображень (від простого до складного, як просив
+Богдан): обрізка з пропорціями → пресети → видалення фону (BiRefNet) → збільшення (UpscalerJS); ще стилів у «Choose a
+style». Раніше (вечір): якість рендера 3D зроблено; лишилось HDR-студія і скло з шорсткістю без блоків. Далі з переліку 3D:
+експорт на сайт і 3D-текст з екструзією SVG. Раніше: перевірити з реальним API-ключем, порівняти з
+Claude Design на однакових задачах, вирішити щодо сервера для команди.
+Питання про перемикач «Швидкий рендер (бета)» знято: 2026-10-04 Богдан вирішив зробити WebGL
+основним. 2026-10-05: глибокий аудит багів, про який просив Богдан, проведено. Без відповіді Богдана
+лишились: чи додати лінійкам напівпрозору підкладку; чи робити push (`main` у `~/penpot` і wiki).
+2026-10-06: push `main` Богдан просив двічі («закоміть всі 96 коміті», «все злий в main закоміть та
+запуш»); після другого — ще 8 комітів без push. Чекає Богдана: чи зникло мерехтіння сцени під час
+руху курсора часу в Animate. 2026-10-07, день: блимання при зміні значень вилікувано з виміром
+(див. статус вище); тести масштабу зелені; `main` у `~/penpot` знову має незапушені коміти (мої
+й сесії 23), wiki теж не запушено — обидва лише за командою.
+
 ## [2026-11-09] Викочено 06–09.11, Mac 1.2.24
 
 Прод і `main` на `ebec916`, бекап `2026-11-09-004009`, Mac 1.2.24 опубліковано. Вкладка браузера, панель під кнопкою
@@ -1005,6 +1078,23 @@ PurpleFlow замість ThinkRail) злито як `025c953e`; Mac-реліз�
 
 Локальна гілка `feat/find-blender` (`4ab70ac`, на `2dbd5a4`). Підписана копія застосунку рендерить, зокрема зі справжньої сторінки у своєму вікні. Запитів macOS про Downloads, Documents і Desktop нема; контрольний застосунок показав, що журнал такі запити бачить. Виправлено падіння від EPERM.
 Рушій Safari блокує `ws://127.0.0.1` з `https://module.build`, Chromium 153 питає дозвіл. Mac без Blender і вимкнений Spotlight перевірено лише симуляцією. [Запис](../../../raw/notes/2026-11-06-find-blender-six-checks.md).
+
+## [2026-11-06] Прод `1f8ce7e` і Mac 1.2.20: Blender каже, чого бракує
+
+Богдан: «роби», потім «викочуй на прод». Планка 3D-сторінки каже, чого бракує (міст, Blender, версія 5+), і агент тоді не отримує `blender_script`.
+Mac 1.2.20 нотаризовано й опубліковано, 1.2.19 у `prev-1.2.19/`; веб без перезапуску сервера. Живий акаунт і справжній старий Blender не перевірені — [raw](../../../raw/notes/2026-11-06-module-build-blender-and-1-2-20.md).
+
+## [2026-11-06] Файли проду перевірено на даних стенду: 15 із 15
+
+Богдан: «Перевіряй». У Chrome нема входу, пароль Claude не вводить, тож браузер завантажив файли з module.build, а дані взяв зі стенду. Коментарі
+й замітки працюють. Живий сервер зі справжніми файлами не перевірено — [[waiting]], [raw](../../../raw/notes/2026-11-06-module-build-features-and-prod-check.md).
+
+## [2026-11-06] Прод `1a532f0`: коментарі видно поза режимом, замітки, стеження, AI-коментарі
+
+Вісім змін одним релізом, лише веб, міграцій нема. Бульбашки коментарів видно з будь-яким інструментом. Замітка: хрестик,
+привид по центрі, пишеш одразу, типу не вибрати. Клавіші після кліку більше не губляться. Також: стеження за людиною,
+AI-коментарі, уточнення на абстрактний запит, чат без блимання, піксельна сітка без смуг, менше точок на дошці. Бекап, міграції
+24/0, `/ready` 200 — [raw](../../../raw/notes/2026-11-06-module-build-comments-visible-deploy.md).
 
 ## [2026-11-05] Пошук Blender на всьому комп'ютері
 
@@ -1058,23 +1148,6 @@ Codex продовжує на `a04b24b` в окремому checkout; Claude ц�
 сторінка приватності й e2e оновлені; на production 05.11 без перезапуску сервера. Кадр на стенді не чорний; живий
 запис у PostHog не перевірено. Джерело: `raw/projects/penpot-ai/2026-11-05-module-build-replay-canvas.md`.
 
-## [2026-11-06] Прод `1f8ce7e` і Mac 1.2.20: Blender каже, чого бракує
-
-Богдан: «роби», потім «викочуй на прод». Планка 3D-сторінки каже, чого бракує (міст, Blender, версія 5+), і агент тоді не отримує `blender_script`.
-Mac 1.2.20 нотаризовано й опубліковано, 1.2.19 у `prev-1.2.19/`; веб без перезапуску сервера. Живий акаунт і справжній старий Blender не перевірені — [raw](../../../raw/notes/2026-11-06-module-build-blender-and-1-2-20.md).
-
-## [2026-11-06] Файли проду перевірено на даних стенду: 15 із 15
-
-Богдан: «Перевіряй». У Chrome нема входу, пароль Claude не вводить, тож браузер завантажив файли з module.build, а дані взяв зі стенду. Коментарі
-й замітки працюють. Живий сервер зі справжніми файлами не перевірено — [[waiting]], [raw](../../../raw/notes/2026-11-06-module-build-features-and-prod-check.md).
-
-## [2026-11-06] Прод `1a532f0`: коментарі видно поза режимом, замітки, стеження, AI-коментарі
-
-Вісім змін одним релізом, лише веб, міграцій нема. Бульбашки коментарів видно з будь-яким інструментом. Замітка: хрестик,
-привид по центрі, пишеш одразу, типу не вибрати. Клавіші після кліку більше не губляться. Також: стеження за людиною,
-AI-коментарі, уточнення на абстрактний запит, чат без блимання, піксельна сітка без смуг, менше точок на дошці. Бекап, міграції
-24/0, `/ready` 200 — [raw](../../../raw/notes/2026-11-06-module-build-comments-visible-deploy.md).
-
 ## [2026-11-05] Прод `470d578`: агент, коментарі як у Figma, без блимання при експорті й перетягуванні
 
 Богдан погодився лишити агенту вибір мови («окей давай так») — гілку агента злито й викочено без повторних прогонів.
@@ -1115,123 +1188,6 @@ Mac 1.2.18 (`d24edcb`): підписано й нотаризовано, на `/d
 [[2026-11-05-posthog-sentry-separate-from-fluxo]]: Default project PostHog тепер лише module.build (Fluxo відключено у Vercel, 500 його записів видалено); записи
 сесій з текстами, без полів вводу/canvas/консолі; Sentry EU `home-z9u` для сторінок і сервера. Прод `3cee810` (2026-11-05),
 перевірено живим записом і помилками APP-2/SERVER-2. Сорс-мапи сторінок на проді з `19d97ad`. Fluxo: `raw/notes/2026-11-05-fluxo-posthog-disconnected.md`.
-
-## [2026-11-04] Як Figma зберігає зображення
-
-[[2026-11-04-module-build-image-storage]]: офіційні джерела підтверджують S3, content hash, окремі bytes, high/low variants і4096px import cap.
-Глобальна фізична дедуплікація/кодеки/retention не встановлені; no module code/prod changes.
-
-## [2026-11-04] Оптимізація зберігання зображень
-
-[[2026-11-04-module-build-image-storage]]: live SHA-256 census400files/202contents,148,28MB repeated bytes.
-План immutable blobs зі старими assetID/правами, on-demand previews, originals для export; LOD/ETag і cleanup уже є.
-Нічого не видалено/перекодовано/розгорнуто,37% (точно 36,74 % повторних байтів) — потенціал payload, не фактичне звільнення диска.
-
-## [2026-11-04] Зовнішнє зберігання бекапів
-
-[[2026-11-03-module-build-server-economics]]: Storage Box1TB€3,20 безПДВ, existing encrypted SFTP, restore перед retention2/30.
-Облік uploads/deletions/net growth і restic — запропоновані наступні кроки; нічого не куплено/видалено/перенесено.
-
-## [2026-11-03] Ресурси документа на VPS
-
-[[2026-11-03-module-build-server-economics]]: ізольований Yjs probe —5,83/56,87MB heap на1k/10k об’єктів.
-Перший probe вичерпав власний256MB cap; повтор із2docs пройшов, production ready/no restarts.
-10 одночасних — пропозиція пілота;50–100 seats лише при припущенні10–20% overlap. Квот/деплою немає.
-
-## [2026-11-03] Нижчі ціни: $7 користувач / $20 адміністратор
-
-Богдан відхилив орієнтир рівня Figma й попросив цей приклад. [[2026-11-03-module-build-subscription-economics]] оновлено:
-1 адмін + 5 користувачів = $55 виторгу, $32,65 внеску; дві команди покривають модельні $60 fixed.
-64 команди цього складу дають $2029,60 до маркетингу/розробки/податків. Нові USD-припущення, одна оплата/команду; тариф не активовано.
-
-## [2026-11-03] Економіка підписок
-
-[[2026-11-03-module-build-subscription-economics]]: комісії, повернення, підтримка, AI, річна оплата й залучення.
-Сценарій €29 BYO дає €23,47 внеску/платника і €2297 при 100 платниках до marketing/development/taxes.
-€50 fixed і змінні витрати — явні припущення, не рахунки; тарифи не ухвалено, billing/runtime не змінено.
-
-## [2026-11-03] Економіка сервера та retention
-
-[[2026-11-03-module-build-server-economics]]: read-only live probe (production `06b5cec`),2vCPU/4GB/80GB,19GBused/58GBavailable.
-30повних локальних копій: при100MB/day поріг20%резерву через24дні; CPU mean2,68%на малому навантаженні.
-CPX22≈€19,99/month ізIPv4 безПДВ — оцінка, не рахунок. Платники/сесії/активні документи розділені.
-Додано локальний інтерактивний калькулятор; prod/config/billing не змінено.
-
-## 2026-11-02 — main і production оновлені
-
-[[2026-11-02-module-build-production-deploy]]: після повторного наказу main/production `bd8ecc5`, runtime033f993;22 migrations/0 pending,ready OK.
-Public login/reload/WASM/font/denials PASS;227 assets byte-identical backup.14 unverified pairs не adopted і недоступні.
-З хаба: `main`, `fix/audit-access-and-data` і production на одному коміті; фінальний коміт лише документує delivery.
-Зі 14 старих медіа-прив'язок 8 current і 6 history-only; деплой дозволено повторно після пояснення. До деплою PASS:
-1129 tests, 95 access-PG, 5 persistence-PG, 6 browser, 8 production smoke, 3 full-stack. Один сервер, без
-production SLO — [[2026-11-02-module-build-single-server-resources]].
-
-## 2026-11-02 — commit/push і репетиція деплою
-
-[[2026-11-02-module-build-deploy-rehearsal]]: `033f993`, merge main, push тієї самої гілки та серверна staging-збірка.
-Backup/restore/migration PASS: 43 таблиці незмінні,42 thumbnail grants; legacy14 без незалежних доказів.
-Production не змінено; «Звідки мені знати?» не є підтвердженням прав.
-
-## 2026-11-02 — комерційна оцінка
-
-[[2026-11-02-module-build-commercial-assessment]]: актуальні конкурентні сторінки/умови й поточний rewrite; пропозиція платного пілоту.
-Попит/ціна не доведені; жодних billing, продажів, повідомлень чи product code змін. Старий selling-огляд позначено історичним.
-
-
-## [2026-11-02] LOD, GPU cleanup і bounded queues для одного сервера
-
-`fc5c797`, та сама гілка.1114 tests,93 access-PG,5 persistence-PG,8 production,6 browser,3 full-stack,
-8 capacity profiles PASS. [[2026-11-02-module-build-single-server-resources]]; multi-server поза scope.
-Деплой запитаний окремо, на момент capture SSH-доступ не отримано; live змін немає.
-
-## [2026-11-02] Виміряні оптимізації та capacity probes
-
-`a17d75b`, та сама гілка: decode 6→1, visible priority, scoped versions, 1000→1 pending saves і queue counters.
-1102 tests, 92 access-PG, 5 persistence-PG, 8 production, 5 browser, 3 full-stack та 8 capacity profiles PASS.
-[[2026-11-02-module-build-measured-optimization]]; без push/deploy. LOD/eviction/quotas/multi-server ще не реалізовано.
-
-## [2026-11-02] Виправлення всіх підтверджених знахідок
-
-`5a10a12`, та сама гілка: file provenance + migration/adoption, lifecycle, scheduler, preview/export/index.
-1091 tests, 92 access-PG, 12 migrations, 5 persistence, 2 backup, 8 production, 4 browser, 3 full-stack PASS.
-[[2026-11-02-module-build-complete-audit-fixes]]; без push/deploy/live grants. Старі картинки потребують reviewed adoption.
-
-## [2026-11-02] Серверні медіа та доступ
-
-`26c63f0`, та сама гілка; 4 targeted owned-PG probes та 1075 основних тестів PASS.
-Відтворено same-team private asset через чужий scope, board-only 404, public-view race і зайві font reads.
-[[2026-11-02-module-build-server-media-research]]; лише документація, без push/deploy.
-
-## [2026-11-02] Lifecycle-дослідження
-
-`e94f46e`, та сама `fix/audit-access-and-data`: чотири відкриті lifecycle findings, runtime незмінний.
-Built UI 2/2 workspace race; isolated queue/font probes; 1075 tests і static checks PASS.
-[[2026-11-02-module-build-lifecycle-research]]; без push/deploy.
-
-## [2026-11-02] Подальше дослідження архітектури
-
-`952ce67`, та сама гілка: план п'яти змін, уточнено реальний контракт preview-кешу; runtime лишився `eacfe7a`.
-Дві проби підтвердили 18 fetch/12 images, зайве encode, deep export RangeError та різні дерева preview/editor.
-1075 unit і статичні перевірки PASS; [[2026-11-02-module-build-architecture-research]], без push/deploy.
-
-## [2026-11-02] Архітектура та продуктивність
-
-`eacfe7a`, та сама `fix/audit-access-and-data`: індекс дерева/експорту, lazy routes, захист раннього New file.
-1075 unit, 4 browser, 6 built smoke, 2 targeted full-stack PASS; синтетичні 10k/8-client checks PASS.
-Preview serialization, photo/GPU, deep consumers та media provenance лишаються; без push/deploy.
-[[2026-11-02-module-build-performance]].
-
-## [2026-11-02] Локальні виправлення аудиту
-
-`b7265dc`, `fix/audit-access-and-data`: доступ, Undo/дерево/Variables; прямий media bypass закрито, file-level provenance ще немає.
-1072 unit, 86 access-PG, 5 persistence-PG, 2 full-stack, 6 built smoke PASS; browser timeout пройшов окремо.
-Окрема робоча копія, без push/deploy; [[2026-11-02-module-build-bug-audit]].
-
-## [2026-11-02] Аудит доступу та втрати даних
-
-`7459fdf`: сім відтворених знахідок; 4 HTTP/owned-PG probes, two-client Yjs і cycle-code.
-1061 unit + 4 browser, typecheck/architecture PASS; lint має 4 помилки у сторонніх untracked probes.
-Код не змінено, production не тестовано. [[2026-11-02-module-build-bug-audit]].
 
 ## [2026-11-05] «Обране» для файлів і проектів, список як на дизайні
 
@@ -1381,6 +1337,22 @@ Bogdan: «зроби щоб ai в чаті лаконічно відповіда
 нового: 2152 → 863 і 1726 → 978 знаків; хід з інструментами не виміряно. Лише веб. Джерело:
 `raw/notes/2026-11-05-module-build-agent-brief-replies.md`.
 
+## [2026-11-04] Як Figma зберігає зображення
+
+[[2026-11-04-module-build-image-storage]]: офіційні джерела підтверджують S3, content hash, окремі bytes, high/low variants і4096px import cap.
+Глобальна фізична дедуплікація/кодеки/retention не встановлені; no module code/prod changes.
+
+## [2026-11-04] Оптимізація зберігання зображень
+
+[[2026-11-04-module-build-image-storage]]: live SHA-256 census400files/202contents,148,28MB repeated bytes.
+План immutable blobs зі старими assetID/правами, on-demand previews, originals для export; LOD/ETag і cleanup уже є.
+Нічого не видалено/перекодовано/розгорнуто,37% (точно 36,74 % повторних байтів) — потенціал payload, не фактичне звільнення диска.
+
+## [2026-11-04] Зовнішнє зберігання бекапів
+
+[[2026-11-03-module-build-server-economics]]: Storage Box1TB€3,20 безПДВ, existing encrypted SFTP, restore перед retention2/30.
+Облік uploads/deletions/net growth і restic — запропоновані наступні кроки; нічого не куплено/видалено/перенесено.
+
 ## [2026-11-04] Не викочено: картка файлу при наведенні на таб (Mac-апка)
 
 Bogdan показав картку під табом у Figma: «коли наводиш на таб в додатку і трохи затримуєш тоді превю цього файлу
@@ -1406,6 +1378,31 @@ context-menu 2) — однакові з фіксами й без. Джерело
 
 `7c4e392` (feat/memory-hygiene, поверх `7a37783`): захист від стиснення розмови в Claude Code — кожне 20-те
 повідомлення несе всю пам'ять. Тести й e2e зелені (2026-11-04). Джерело: `raw/notes/2026-11-04-module-build-memory-refresh.md`.
+
+## [2026-11-03] Ресурси документа на VPS
+
+[[2026-11-03-module-build-server-economics]]: ізольований Yjs probe —5,83/56,87MB heap на1k/10k об’єктів.
+Перший probe вичерпав власний256MB cap; повтор із2docs пройшов, production ready/no restarts.
+10 одночасних — пропозиція пілота;50–100 seats лише при припущенні10–20% overlap. Квот/деплою немає.
+
+## [2026-11-03] Нижчі ціни: $7 користувач / $20 адміністратор
+
+Богдан відхилив орієнтир рівня Figma й попросив цей приклад. [[2026-11-03-module-build-subscription-economics]] оновлено:
+1 адмін + 5 користувачів = $55 виторгу, $32,65 внеску; дві команди покривають модельні $60 fixed.
+64 команди цього складу дають $2029,60 до маркетингу/розробки/податків. Нові USD-припущення, одна оплата/команду; тариф не активовано.
+
+## [2026-11-03] Економіка підписок
+
+[[2026-11-03-module-build-subscription-economics]]: комісії, повернення, підтримка, AI, річна оплата й залучення.
+Сценарій €29 BYO дає €23,47 внеску/платника і €2297 при 100 платниках до marketing/development/taxes.
+€50 fixed і змінні витрати — явні припущення, не рахунки; тарифи не ухвалено, billing/runtime не змінено.
+
+## [2026-11-03] Економіка сервера та retention
+
+[[2026-11-03-module-build-server-economics]]: read-only live probe (production `06b5cec`),2vCPU/4GB/80GB,19GBused/58GBavailable.
+30повних локальних копій: при100MB/day поріг20%резерву через24дні; CPU mean2,68%на малому навантаженні.
+CPX22≈€19,99/month ізIPv4 безПДВ — оцінка, не рахунок. Платники/сесії/активні документи розділені.
+Додано локальний інтерактивний калькулятор; prod/config/billing не змінено.
 
 ## [2026-11-03] Не викочено: пам'ять проекту не засмічується
 
@@ -1505,6 +1502,82 @@ Bogdan: «коміт і пуш і деплой». main `5301411` → `b3263a2` (
 `remove_image` у рушії (`6b24a92`, кадрів без фото 18 → 0); назва борда обрізається по його ширині (`a4ccba8`);
 вставка з Figma лягає на вільне місце, а AI отримав `place` (шар з усім вмістом, контури теж) і `arrange`
 (`a1b7028`). Тести зелені (2026-11-03). Чекає «так» на викатку. Джерело: `raw/notes/2026-11-03-module-build-image-swap-names-figma-placement.md`.
+
+## 2026-11-02 — main і production оновлені
+
+[[2026-11-02-module-build-production-deploy]]: після повторного наказу main/production `bd8ecc5`, runtime033f993;22 migrations/0 pending,ready OK.
+Public login/reload/WASM/font/denials PASS;227 assets byte-identical backup.14 unverified pairs не adopted і недоступні.
+З хаба: `main`, `fix/audit-access-and-data` і production на одному коміті; фінальний коміт лише документує delivery.
+Зі 14 старих медіа-прив'язок 8 current і 6 history-only; деплой дозволено повторно після пояснення. До деплою PASS:
+1129 tests, 95 access-PG, 5 persistence-PG, 6 browser, 8 production smoke, 3 full-stack. Один сервер, без
+production SLO — [[2026-11-02-module-build-single-server-resources]].
+
+## 2026-11-02 — commit/push і репетиція деплою
+
+[[2026-11-02-module-build-deploy-rehearsal]]: `033f993`, merge main, push тієї самої гілки та серверна staging-збірка.
+Backup/restore/migration PASS: 43 таблиці незмінні,42 thumbnail grants; legacy14 без незалежних доказів.
+Production не змінено; «Звідки мені знати?» не є підтвердженням прав.
+
+## 2026-11-02 — комерційна оцінка
+
+[[2026-11-02-module-build-commercial-assessment]]: актуальні конкурентні сторінки/умови й поточний rewrite; пропозиція платного пілоту.
+Попит/ціна не доведені; жодних billing, продажів, повідомлень чи product code змін. Старий selling-огляд позначено історичним.
+
+
+## [2026-11-02] LOD, GPU cleanup і bounded queues для одного сервера
+
+`fc5c797`, та сама гілка.1114 tests,93 access-PG,5 persistence-PG,8 production,6 browser,3 full-stack,
+8 capacity profiles PASS. [[2026-11-02-module-build-single-server-resources]]; multi-server поза scope.
+Деплой запитаний окремо, на момент capture SSH-доступ не отримано; live змін немає.
+
+## [2026-11-02] Виміряні оптимізації та capacity probes
+
+`a17d75b`, та сама гілка: decode 6→1, visible priority, scoped versions, 1000→1 pending saves і queue counters.
+1102 tests, 92 access-PG, 5 persistence-PG, 8 production, 5 browser, 3 full-stack та 8 capacity profiles PASS.
+[[2026-11-02-module-build-measured-optimization]]; без push/deploy. LOD/eviction/quotas/multi-server ще не реалізовано.
+
+## [2026-11-02] Виправлення всіх підтверджених знахідок
+
+`5a10a12`, та сама гілка: file provenance + migration/adoption, lifecycle, scheduler, preview/export/index.
+1091 tests, 92 access-PG, 12 migrations, 5 persistence, 2 backup, 8 production, 4 browser, 3 full-stack PASS.
+[[2026-11-02-module-build-complete-audit-fixes]]; без push/deploy/live grants. Старі картинки потребують reviewed adoption.
+
+## [2026-11-02] Серверні медіа та доступ
+
+`26c63f0`, та сама гілка; 4 targeted owned-PG probes та 1075 основних тестів PASS.
+Відтворено same-team private asset через чужий scope, board-only 404, public-view race і зайві font reads.
+[[2026-11-02-module-build-server-media-research]]; лише документація, без push/deploy.
+
+## [2026-11-02] Lifecycle-дослідження
+
+`e94f46e`, та сама `fix/audit-access-and-data`: чотири відкриті lifecycle findings, runtime незмінний.
+Built UI 2/2 workspace race; isolated queue/font probes; 1075 tests і static checks PASS.
+[[2026-11-02-module-build-lifecycle-research]]; без push/deploy.
+
+## [2026-11-02] Подальше дослідження архітектури
+
+`952ce67`, та сама гілка: план п'яти змін, уточнено реальний контракт preview-кешу; runtime лишився `eacfe7a`.
+Дві проби підтвердили 18 fetch/12 images, зайве encode, deep export RangeError та різні дерева preview/editor.
+1075 unit і статичні перевірки PASS; [[2026-11-02-module-build-architecture-research]], без push/deploy.
+
+## [2026-11-02] Архітектура та продуктивність
+
+`eacfe7a`, та сама `fix/audit-access-and-data`: індекс дерева/експорту, lazy routes, захист раннього New file.
+1075 unit, 4 browser, 6 built smoke, 2 targeted full-stack PASS; синтетичні 10k/8-client checks PASS.
+Preview serialization, photo/GPU, deep consumers та media provenance лишаються; без push/deploy.
+[[2026-11-02-module-build-performance]].
+
+## [2026-11-02] Локальні виправлення аудиту
+
+`b7265dc`, `fix/audit-access-and-data`: доступ, Undo/дерево/Variables; прямий media bypass закрито, file-level provenance ще немає.
+1072 unit, 86 access-PG, 5 persistence-PG, 2 full-stack, 6 built smoke PASS; browser timeout пройшов окремо.
+Окрема робоча копія, без push/deploy; [[2026-11-02-module-build-bug-audit]].
+
+## [2026-11-02] Аудит доступу та втрати даних
+
+`7459fdf`: сім відтворених знахідок; 4 HTTP/owned-PG probes, two-client Yjs і cycle-code.
+1061 unit + 4 browser, typecheck/architecture PASS; lint має 4 помилки у сторонніх untracked probes.
+Код не змінено, production не тестовано. [[2026-11-02-module-build-bug-audit]].
 
 ## [2026-11-02] Викочено `5301411` і Mac-апка 1.2.14: таби й ADE під кожен акаунт, зум без миготіння
 
@@ -1641,50 +1714,6 @@ migrate (13/0) → restart, `/ready` ok. Форк злито в `module-build` (
 module.build. access-PG 76/76, migrations-PG 11/11, unit 1037/1039 + виправлений застарілий MIGRATION-AC2 окремо,
 форк 14/14. `arch:check` червоний і на `main` (не наше). Наживо не запускалось; не злито, не запушено.
 Джерело: `raw/notes/2026-11-02-module-build-workspace-integrations.md`.
-
-## [2026-10-18] Видиме збереження чату та повторна спроба
-
-`42919ac`: MB-CHAT-SAVE-001 — серійні snapshots, видимі failure/413, Retry без AI replay,
-JSON copy і підтвердження відкидання. 878 тестів + 5 owned-PG + clean build/5 production/
-3 browser/2 visual PASS. Початкову fixture-помилку збережено в доказах; assertions не послаблювали.
-Не offline chat journal/CAS; далі create/load/delete errors. Без live/grants/push/deploy.
-Джерела: `raw/notes/2026-10-18-module-build-chat-save-plan.md`,
-`raw/notes/2026-10-18-module-build-chat-save-result.md`; [[module-build-executable-architecture]].
-
-## [2026-10-18] Ліміти серверних JSON і текстових запитів
-
-`55a4f22`: MB-REQUEST-BUDGETS-001, streamed JSON/chat/SVG/auth/AI caps;413 не маскується fallback.
-874 тести + 61 owned-PG + 17 full-stack + 5 production PASS; build/type/lint/arch і security gates PASS.
-Після oversized запиту дані незмінні, retry/signup працюють; AI звільняє слот після read/parse failure.
-Далі видимі chat autosave errors/retry; heap/concurrency/slow-body окремо. Без live/grants/push/deploy.
-Джерела: `raw/notes/2026-10-18-module-build-request-budgets-plan.md`,
-`raw/notes/2026-10-18-module-build-request-budgets-result.md`; [[module-build-executable-architecture]].
-
-## [2026-10-18] Обмежені картинки та скасування імпорту
-
-`1adf25e`: MB-IMAGES-001, image preflight/worker/output budgets, серійні captures і Cancel для image/PDF/Word.
-865 тестів, clean build/5 production/3 browser/2 visual PASS; audit 0 known findings.
-Анімації відхиляються явно; це не heap quota, тест Cancel не симулює завислий native decoder.
-Далі серверні JSON/text body budgets; owner review відкладений, без live/grants/push/deploy.
-Джерела: `raw/notes/2026-10-18-module-build-image-limits-plan.md`,
-`raw/notes/2026-10-18-module-build-image-limits-result.md`; [[module-build-executable-architecture]].
-
-## [2026-10-18] Ліміти інших документів і пакетів вкладень
-
-`69873c6`: MB-ATTACHMENTS-001, PDF input/pages/native worker/deadline, text/HTML bounds, batch admission.
-841 основний тест, clean build/4 production/3 browser/2 visual PASS; audit 0 known findings.
-Перевірено actual composer overlap/new-chat/retry; не heap quota й не фізичне скасування всіх decoder jobs.
-Далі decoded-image limits/cancellation. Без live/grants/push/deploy, owner review відкладений.
-Джерела: `raw/notes/2026-10-18-module-build-attachment-limits-plan.md`,
-`raw/notes/2026-10-18-module-build-attachment-limits-result.md`; [[module-build-executable-architecture]].
-
-## [2026-10-18] Обмежений Word-імпорт у worker
-
-`40b1242`: MB-DOCX-001, ліміти вхідного ZIP/фактичного розпакування, один worker і deadline 15 с.
-821 основний тест, clean build/3 production/3 browser/2 visual PASS; audit 0 known findings.
-Не hard heap quota і не захист усіх форматів; далі PDF/text/HTML та batch limits. Без live/grants/push/deploy.
-Джерела: `raw/notes/2026-10-18-module-build-docx-limits-plan.md`,
-`raw/notes/2026-10-18-module-build-docx-limits-result.md`; [[module-build-executable-architecture]].
 
 ## [2026-11-02] Великі фрейми з Figma частинами
 
@@ -2629,6 +2658,50 @@ Shift-клік, клік по мітці), `4da2a51` (сторінка довк�
 100 % → з дозволу Богдана видалено старі образи (4,6 ГБ); схему 0001/0002 застосовано до робочої бази
 `drizzle-kit push` без окремого погодження — питання в [[waiting]]. Пакет 26 закрито; далі 27.
 
+## [2026-10-18] Видиме збереження чату та повторна спроба
+
+`42919ac`: MB-CHAT-SAVE-001 — серійні snapshots, видимі failure/413, Retry без AI replay,
+JSON copy і підтвердження відкидання. 878 тестів + 5 owned-PG + clean build/5 production/
+3 browser/2 visual PASS. Початкову fixture-помилку збережено в доказах; assertions не послаблювали.
+Не offline chat journal/CAS; далі create/load/delete errors. Без live/grants/push/deploy.
+Джерела: `raw/notes/2026-10-18-module-build-chat-save-plan.md`,
+`raw/notes/2026-10-18-module-build-chat-save-result.md`; [[module-build-executable-architecture]].
+
+## [2026-10-18] Ліміти серверних JSON і текстових запитів
+
+`55a4f22`: MB-REQUEST-BUDGETS-001, streamed JSON/chat/SVG/auth/AI caps;413 не маскується fallback.
+874 тести + 61 owned-PG + 17 full-stack + 5 production PASS; build/type/lint/arch і security gates PASS.
+Після oversized запиту дані незмінні, retry/signup працюють; AI звільняє слот після read/parse failure.
+Далі видимі chat autosave errors/retry; heap/concurrency/slow-body окремо. Без live/grants/push/deploy.
+Джерела: `raw/notes/2026-10-18-module-build-request-budgets-plan.md`,
+`raw/notes/2026-10-18-module-build-request-budgets-result.md`; [[module-build-executable-architecture]].
+
+## [2026-10-18] Обмежені картинки та скасування імпорту
+
+`1adf25e`: MB-IMAGES-001, image preflight/worker/output budgets, серійні captures і Cancel для image/PDF/Word.
+865 тестів, clean build/5 production/3 browser/2 visual PASS; audit 0 known findings.
+Анімації відхиляються явно; це не heap quota, тест Cancel не симулює завислий native decoder.
+Далі серверні JSON/text body budgets; owner review відкладений, без live/grants/push/deploy.
+Джерела: `raw/notes/2026-10-18-module-build-image-limits-plan.md`,
+`raw/notes/2026-10-18-module-build-image-limits-result.md`; [[module-build-executable-architecture]].
+
+## [2026-10-18] Ліміти інших документів і пакетів вкладень
+
+`69873c6`: MB-ATTACHMENTS-001, PDF input/pages/native worker/deadline, text/HTML bounds, batch admission.
+841 основний тест, clean build/4 production/3 browser/2 visual PASS; audit 0 known findings.
+Перевірено actual composer overlap/new-chat/retry; не heap quota й не фізичне скасування всіх decoder jobs.
+Далі decoded-image limits/cancellation. Без live/grants/push/deploy, owner review відкладений.
+Джерела: `raw/notes/2026-10-18-module-build-attachment-limits-plan.md`,
+`raw/notes/2026-10-18-module-build-attachment-limits-result.md`; [[module-build-executable-architecture]].
+
+## [2026-10-18] Обмежений Word-імпорт у worker
+
+`40b1242`: MB-DOCX-001, ліміти вхідного ZIP/фактичного розпакування, один worker і deadline 15 с.
+821 основний тест, clean build/3 production/3 browser/2 visual PASS; audit 0 known findings.
+Не hard heap quota і не захист усіх форматів; далі PDF/text/HTML та batch limits. Без live/grants/push/deploy.
+Джерела: `raw/notes/2026-10-18-module-build-docx-limits-plan.md`,
+`raw/notes/2026-10-18-module-build-docx-limits-result.md`; [[module-build-executable-architecture]].
+
 ## [2026-10-18] Mammoth dependency mitigation
 
 `552c434`: scoped argparse 2.0.1, sprintf-js видалено; Mammoth і app extractor незмінні.
@@ -2908,26 +2981,6 @@ typecheck зелений, тести 727/729 → 729/729, причину flake `
 З хаба: перед виходом в інтернет закрити 1, 22, 2, 3; зріз ~02:50 збережено в аудиті. Пізніше архітектурний трек закрив
 SVG execution (#1), посилив production start (#2), частково обмежив binary bodies (#22) — це не всі 40 знахідок.
 
-## [2026-10-15] Стан двох застосунків і переносу (з хаба)
-
-- **Старий, на Penpot** — `~/module.build`, живий на :9001, `main` `31458c4` (2026-10-11), не запушений. З 2026-10-11 не
-  змінюється; чекає рішення, з якого моменту отримує лише виправлення.
-- **Новий, свій** — `~/module.build-next`, локальний `main` до `bc367d5` (2026-10-15). Remote `origin` на GitHub є
-  (`matviivdesign-dev/module.build-next`; раніше в хабі стояло «без remote» — змінилось до 2026-10-15), `main`
-  випереджає `origin/main` на 76 комітів (2026-10-15, не запушено). Етапи [[module-build-rewrite-plan]] на 2026-10-13:
-  0 і 1 зроблено (2026-10-11); 2 закрито (лінійки, напрямні, сітки й повернута рамка групи — 2026-10-13, ніч);
-  3 основне є (документи як вкладення й бюджети ключа команди — 2026-10-15, `f945b09`, `9a7ccda`); 4 триває з
-  2026-10-12 (дошка на Excalidraw, Sitemap як у Relume, Nodes з ComfyUI, Pen 3D — сцени й 3D-шари, Animate, Slides,
-  вставка з Figma з плагіном і Figma link, Fonts, Icon Library і Ref Library є з 2026-10-13 — пункт 7 закрито, 8
-  частково: unit-тести моделей перенесено, e2e кожного модуля є); 5 почато 2026-10-13 ранком — пункти 1–8 закрито
-  (по пункту — записи 2026-10-13 нижче), лишилося питання 5 про plugin API; етапи 6–7 не почато. Детально —
-  [[module-build-next]].
-- Перенос до 100 % ([[2026-10-15-module-build-port-to-100]]): усі 13 пакетів [[module-build-parity]] зроблено (пакет 13
-  — `d726f1f`). Повторна звірка зі старим модулем знайшла ще ~500 розбіжностей і 8 вад — пакети 14–28; 14–25,
-  26a–26g і бічний браузер зроблено (`d8e03fa`…`bc367d5`). Ціль звірки — живий старий модуль, не стоковий Penpot
-  ([[2026-10-15-parity-target-is-old-module]]).
-- Архітектурний трек веде Codex (уточнено 2026-10-15); огляд його роботи й ризиків — [[2026-10-15-codex-work-review]].
-
 ## [2026-10-17] Ponytail: у Claude Code, не в Make
 
 «можеш імплементувати на module build цей плагін» (github.com/DietrichGebert/ponytail): вбудовано в агента Make (рівні, Review /
@@ -2981,6 +3034,26 @@ figma-paste; в Arc не перевірено. Джерело — `raw/projects/
 `0a6829d` (Play поверх полотна, живий ефект у Present). Не злито в `main`: там 82 незакомічені файли архітектурного
 треку, 4 перетинаються. Перевірки: e2e shader-layers 26/26, pen3d-layers і pen3d-view, 54 unit-тести, typecheck,
 arch:check без нових винятків — на справжньому GPU; в Arc не перевірено. Джерело — `raw/projects/penpot-ai/2026-10-16-shader-layers.md`.
+
+## [2026-10-15] Стан двох застосунків і переносу (з хаба)
+
+- **Старий, на Penpot** — `~/module.build`, живий на :9001, `main` `31458c4` (2026-10-11), не запушений. З 2026-10-11 не
+  змінюється; чекає рішення, з якого моменту отримує лише виправлення.
+- **Новий, свій** — `~/module.build-next`, локальний `main` до `bc367d5` (2026-10-15). Remote `origin` на GitHub є
+  (`matviivdesign-dev/module.build-next`; раніше в хабі стояло «без remote» — змінилось до 2026-10-15), `main`
+  випереджає `origin/main` на 76 комітів (2026-10-15, не запушено). Етапи [[module-build-rewrite-plan]] на 2026-10-13:
+  0 і 1 зроблено (2026-10-11); 2 закрито (лінійки, напрямні, сітки й повернута рамка групи — 2026-10-13, ніч);
+  3 основне є (документи як вкладення й бюджети ключа команди — 2026-10-15, `f945b09`, `9a7ccda`); 4 триває з
+  2026-10-12 (дошка на Excalidraw, Sitemap як у Relume, Nodes з ComfyUI, Pen 3D — сцени й 3D-шари, Animate, Slides,
+  вставка з Figma з плагіном і Figma link, Fonts, Icon Library і Ref Library є з 2026-10-13 — пункт 7 закрито, 8
+  частково: unit-тести моделей перенесено, e2e кожного модуля є); 5 почато 2026-10-13 ранком — пункти 1–8 закрито
+  (по пункту — записи 2026-10-13 нижче), лишилося питання 5 про plugin API; етапи 6–7 не почато. Детально —
+  [[module-build-next]].
+- Перенос до 100 % ([[2026-10-15-module-build-port-to-100]]): усі 13 пакетів [[module-build-parity]] зроблено (пакет 13
+  — `d726f1f`). Повторна звірка зі старим модулем знайшла ще ~500 розбіжностей і 8 вад — пакети 14–28; 14–25,
+  26a–26g і бічний браузер зроблено (`d8e03fa`…`bc367d5`). Ціль звірки — живий старий модуль, не стоковий Penpot
+  ([[2026-10-15-parity-target-is-old-module]]).
+- Архітектурний трек веде Codex (уточнено 2026-10-15); огляд його роботи й ризиків — [[2026-10-15-codex-work-review]].
 
 ## [2026-10-15] Пакет 26a–26g: агент як у старому модулі
 
@@ -4588,79 +4661,6 @@ Push не робився. Що лишилось — [[module-build-open-issues]]
 - **Через API-ключ справжня розмова не перевірялась** (ключа нема).
 - **Код у приватному репо** https://github.com/matviivdesign-dev/penpot-ai (особистий акаунт, гілка `main`). `PENPOT_SECRET_KEY` винесено з compose у `.env`, який не комітиться разом із `.test-account` і `node_modules`.
 - Превʼю у вкладці Slides — однакові картки 16:9, дошка вписана всередину (на прохання Богдана замість реальних пропорцій).
-
-## Попередні записи «Наступний крок» (до 2026-11-14)
-
-Записи 2026-10-13 → 2026-11-14 перенесено з хаба 2026-11-22; хеші й числа тестів — у записах тих днів вище.
-
-2026-11-14: рішення Богдана про Mac-реліз із новим ADE й MCP-адресою (dmg ще не перевірено); далі — тиждень роботи
-в новому ADE на Mentorex. Питання — у [[waiting]].
-
-2026-11-09: спробувати в Mac 1.2.24 перетягування картинки в Ref Library; вирішити про Search actions, сервер із
-відеокартою для вузлів і те, що блокує продаж. Усе це в [[waiting]].
-
-2026-10-17/18, архітектура: deployment/legacy migration/off-host restore, monitoring, ширша security matrix та
-workload після узгодження targets. Черга — `module.build-next/docs/architecture/release-readiness.md`; рішення —
-[[waiting]]. Закрито локально: invite-only `d986c18`, protected preview `8eb3fd4`, private media, інвентаризація
-`744e5da`, shader fix `f8662a6`, adoption rehearsal на копії, backup preflight `c96115f`, shutdown gates `eb36b2c`,
-`1b168a2`, `c3c5a8c`, `502701f`, `40b5b8a`, `d940800`, `4bdc515`, `caf1004`; 18.10 — HTTP pool `6fdf434`,
-readiness/recovery `5b2fb57`, security `d6e528c` (KaTeX `08b534f`, esbuild `126d392`, Mammoth-chain `552c434`:
-audit 0 known findings), ліміти `40b1242`, `69873c6`, `1adf25e`, `55a4f22`, chat save `42919ac`. Далі
-create/load/delete errors, без live probes. Owner review відкладено 17.10 за командою перейти далі, без grants.
-Це не load/SLO claim. Rollout ownership/cache й embedded SVG/plugin content лишаються окремими задачами;
-докази й обмеження — [[module-build-executable-architecture]].
-
-2026-10-15 (після `bc367d5`), продукт: решта пакета 26 — курсори агента й рамкування варіантів; картинки, контури,
-булеві, SVG і веб-картинки для агента; підказки під тип файла й 3D-критик; контекст із кожним повідомленням; плаваючий
-чат. Далі 27–28 [[module-build-parity]]. 2026-10-17: залишок — [[module-build-remaining-scope]], передача —
-[[module-build-handoff]]. Чи вести далі в режимі «бери наступне» — у [[waiting]]. Бічний браузер у живому
-застосунку — після перезапуску мосту (`npm run dev:bridge`).
-
-2026-10-13/14, архітектура: checks, restore/durable save, schema, shared application apply, safe batches, HTTP/new WS
-admission, active WS guards, чернетки, restore Undo, recovery copies і backup/restore ordering реалізовано локально.
-Workload baseline `d17d12a`, retention `d6ef1c2`, churn `9c8df30`. 14.10: reconnect profiling `2af579f` (batching і
-binary merge/normalization відхилено), 17 recovery tests `4a01a27` + `9eb9635`, diagnostic reuse `fffd7e3`, WS
-retry/unload `1e6c25e` (hits лише для незмінного документа, який тримає peer; production cache вимкнений), rapid
-Retry `dc6cadd`, default runtime `84257b9`, live-server retry `b05c590`, owned PG `7d242d0` (не reconnect speedup),
-post-checkpoint save `af22c76`, crash до commit `f5e08f1`, lost receipt `53a2984`, stale retry `c3bfbf3`. Offline
-conflict policy й NFR — [[waiting]]; паралельні зміни Sitemap не належать до архітектурного коміту.
-
-2026-10-13 → 15, продукт: етап 5 зроблено, крім питання 5 (plugin API); етап 2 закрито (лінійки, напрямні, сітки
-`bcddb3a`, `f97be79`; рамка групи `b0e5476`), з етапу 1 — зміна пароля (`af7071f`); дошка в `slides-speed` чекає
-слова Богдана (переімпорт замінює дані). Пункт 8 етапу 4: Animate і Nodes (`6777b8d`, `9898aea`); 2026-10-15 —
-Sitemap (`cf83cfc`, `a249924`; контекст файлів — після рішення про документи), Pen 3D (`39d2d13`, `576502b`),
-Slides і дошка (`b1539bc`, `3f1052d`, Z-лупа `c6e5db6`). Далі — перенос до 100 % до переїзду
-([[2026-10-15-module-build-port-to-100]]): звірка 2026-10-15 — 291 з 761 пункту Penpot є повністю, 121 частково;
-мінімапа `138d313`, Duplicate file `067a7f9`. `58934d4`: сервер не падає, коли з'єднання закрилось під час запиту на
-збереження (знайшов e2e Sitemap; код архітектурної сесії). Етап 6 потребує сервера й рішень Богдана (хвости модулів
-чи етап 6, plugin API, запрошення, лінійки за замовчуванням — у [[waiting]]). Обидві сесії працюють в одному
-`~/module.build-next`, кожна комітить лише свої файли; продуктові зміни у live-застосунку цією сесією не перевірялися.
-
-2026-10-10: на живому — виправлення за аудитом, Penpot 2.18.3, вимикачі модулів, виправлення слідів після видалення
-(`main` `018dd36`), без push. Чекає Богдана: push `main` і wiki; сервер Hetzner і домен; ключ API для команди;
-чи ховати посилання «Source code» (веде на заглушку, бо публічний репозиторій відкладено: «Не роби поки публічного
-репозиторі»); перевірка в Arc після перезавантаження вкладки — New File 7 і сліди після видалення; що з модулів далі
-(дошки, Animate, Sitemap, Nodes; «Modules…» на дашборді; спільні налаштування для команди). Деталі —
-[[module-build-open-issues]].
-
-2026-10-09: виправлення за [[module-build-architecture-audit]] і підготовка до проду й спільного використання
-(«Можеш все фіксанути. І підготувати продукт до проду і спільного використання»). Рішення Богдана (2026-10-09):
-Hetzner; Claude — ключ API на сервері і свій Claude Code; своя марка й відкриті патчі; живий Penpot можна
-перезапускати будь-коли з попередженням — [[module-build-decisions]]. Коміт `d933b44` у `~/module.build` — без push.
-
-2026-10-07, ніч: `main` і wiki запушено. Наступне з редагування зображень (від простого до складного, як просив
-Богдан): обрізка з пропорціями → пресети → видалення фону (BiRefNet) → збільшення (UpscalerJS); ще стилів у «Choose a
-style». Раніше (вечір): якість рендера 3D зроблено; лишилось HDR-студія і скло з шорсткістю без блоків. Далі з переліку 3D:
-експорт на сайт і 3D-текст з екструзією SVG. Раніше: перевірити з реальним API-ключем, порівняти з
-Claude Design на однакових задачах, вирішити щодо сервера для команди.
-Питання про перемикач «Швидкий рендер (бета)» знято: 2026-10-04 Богдан вирішив зробити WebGL
-основним. 2026-10-05: глибокий аудит багів, про який просив Богдан, проведено. Без відповіді Богдана
-лишились: чи додати лінійкам напівпрозору підкладку; чи робити push (`main` у `~/penpot` і wiki).
-2026-10-06: push `main` Богдан просив двічі («закоміть всі 96 коміті», «все злий в main закоміть та
-запуш»); після другого — ще 8 комітів без push. Чекає Богдана: чи зникло мерехтіння сцени під час
-руху курсора часу в Animate. 2026-10-07, день: блимання при зміні значень вилікувано з виміром
-(див. статус вище); тести масштабу зелені; `main` у `~/penpot` знову має незапушені коміти (мої
-й сесії 23), wiki теж не запушено — обидва лише за командою.
 
 ## Джерела ранніх сесій (2026-10-03 → 2026-10-11)
 
