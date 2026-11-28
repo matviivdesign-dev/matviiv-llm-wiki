@@ -129,6 +129,12 @@ sources:
   - raw/articles/2026-10-16-shaders-com.md
   - raw/notes/2026-10-15-huyml-reverse-engineering.md
   - raw/notes/2026-10-15-lenval-reverse-engineering.md
+  - raw/projects/otie/2026-10-19-old-copy-jump-to-live-crash.md
+  - raw/projects/otie/2026-10-18-evening-chat-switch-hunt-round3.md
+  - raw/projects/otie/2026-10-18-hunts-update-chip-plaque-session.md
+  - raw/projects/otie/2026-10-18-settings-notifications-session.md
+  - raw/projects/otie/2026-10-15-languages-performance-session.md
+  - raw/projects/otie/2026-10-15-promo-video-session.md
   - raw/notes/2026-10-15-codex-work-review.md
   - raw/projects/penpot-ai/2026-10-15-sitemap-notes-spaces-server-fix.md
   - raw/projects/penpot-ai/2026-10-14-intervening-save-implementation.md
@@ -188,6 +194,8 @@ sources:
   - raw/projects/penpot-ai/2026-10-13-executable-architecture-pilot.md
   - raw/projects/penpot-ai/2026-10-13-rulers-guides-grids-port.md
   - raw/notes/2026-10-13-module-build-executable-architecture.md
+  - raw/projects/otie/2026-10-16-release-audit-search-session.md
+  - raw/projects/otie/2026-10-16-production-audit.md
 tags: []
 ---
 # Me

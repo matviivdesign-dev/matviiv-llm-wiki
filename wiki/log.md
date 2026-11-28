@@ -1938,6 +1938,19 @@ waiting); окреме рішення й тема не потрібні.
 
 Три raw-нотатки (`raw/notes/2026-10-15-{huyml,lenval}-reverse-engineering.md`, `2026-10-15-rea-install.md`) → відповіді [[2026-10-15-huyml-reverse-engineering]] і [[2026-10-15-lenval-reverse-engineering]], рішення [[2026-10-15-rea-install]], тема [[premium-site-teardowns]]. Позначено неточність про Slater у [[sondaven]], лінк із [[2026-10-15-webflow-framer-builder]]. `me.md`: додано тему. [[waiting]] не змінено — нових питань нема. qmd не оновлено: робота у worktree, переіндексувати після злиття гілки `ingest/site-reverse-engineering`. Окремим комітом — лінк на демо-сторінку з чотирма відтвореними прийомами в обох відповідях.
 
+## [2026-10-15] ingest | otie — промо-ролик на 30 с з англійською озвучкою
+
+Сирий запис `raw/projects/otie/2026-10-15-promo-video-session.md`. Нові сторінки: хаб [[otie]] і [[otie-promo-video]].
+Оновлено me (активні проекти, Зараз), waiting (+3 питання), index. Окремого рішення нема: стосується одного проекту.
+Теми нема: одне джерело. qmd не оновлено: гілка в окремому worktree, а колекція індексує основну копію.
+Після merge — `qmd update` і `qmd context add` для `raw/projects/otie` і `wiki/projects/otie`.
+
+## [2026-10-15] ingest | otie — мови в уроках, пари, швидкодія, орб на Core Animation
+
+Сирий запис `raw/projects/otie/2026-10-15-languages-performance-session.md`. Нові сторінки [[otie-log]], [[otie-languages]],
+[[otie-performance]], відповідь [[2026-10-15-otie-also-recognize]]; оновлено хаб [[otie]], me, waiting (+5), index.
+Рішення не винесено (усе стосується одного проекту), теми нема (одне джерело). qmd не оновлено: гілка в worktree.
+
 ## [2026-10-16] query | shaders.com у рамках module.build
 
 Розбір shaders.com (llms.txt, документація, MIT-репозиторій `shaders`, бандл редактора) — `raw/articles/2026-10-16-shaders-com.md`;
@@ -1957,6 +1970,28 @@ waiting); окреме рішення й тема не потрібні.
 
 `raw/projects/penpot-ai/2026-10-16-shader-layers-paste-code-motion.md`: `ab1c64b`. Оновлено журнал, хаб, module-build-next, waiting (закреслено лишки шейдерів). Нового рішення чи теми нема.
 
+
+## [2026-10-16] ingest | otie — конкуренти, аудит релізу, блокери, автозбереження, пошук по бібліотеці
+
+Сирі записи `raw/projects/otie/2026-10-15-competitors-research.md` і `raw/projects/otie/2026-10-16-release-audit-search-session.md`.
+Нові сторінки [[otie-release]], [[otie-search]], відповіді [[2026-10-15-otie-competitors]], [[2026-10-16-vecturakit-grdb]];
+оновлено хаб [[otie]], [[otie-log]], [[otie-languages]], тему [[parallel-claude-sessions]] (worktree для агентів, незлита гілка),
+me, waiting (+9 питань релізу, 1 закреслено), index. Окремих рішень у decisions/ нема: автозбереження, ліцензія й GRDB
+стосуються лише Otie (записані на сторінках проекту). qmd не оновлено: гілка в worktree; після merge — `qmd update` і
+`qmd context add` для `raw/projects/otie`, `wiki/projects/otie`.
+
+## [2026-10-16] ingest | otie — аудит на баги й безпеку перед продакшеном
+
+Сирий запис `raw/projects/otie/2026-10-16-production-audit.md`. Оновлено [[otie-release]] (аудит, беклог, виправлено
+хибне твердження про тернарні `Text`), [[otie-log]], хаб [[otie]], me, waiting (+3: ключ Gemini, стара копія, дозвіл Orca),
+index. Рішень у decisions/ нема (лише Otie); теми нема — «свіжий код з High-багами при зелених тестах» поки в одному проекті.
+
+## [2026-10-16] ingest | otie — полювання на баги, пісочниця, App Store
+
+Сирий запис `raw/projects/otie/2026-10-16-evening-bughunt-sandbox-appstore.md`. Нова сторінка [[otie-app-store]], рішення [[2026-10-16-otie-app-store-sandbox]], тема
+[[green-tests-miss-what-a-hunt-finds]] (вже два джерела Otie). Оновлено хаб [[otie]], [[otie-log]], [[otie-release]],
+[[otie-search]], me, waiting (+2 блоки: App Store і 14 питань агентів; 2 закреслено, 1 частково), index. qmd не
+оновлено: гілка в worktree; після merge — `qmd update`.
 
 ## [2026-10-17] ingest | module.build — шейдерні шари: баги першого користування
 
@@ -2144,6 +2179,12 @@ waiting (до питання злиття `fix/space-pan` додано `c2ee4a2`
 `raw/projects/penpot-ai/2026-10-17-ponytail-wiki.md`: Ponytail поставлено ще й у `~/matviiv-llm-wiki` (local). Оновлено рішення
 [[2026-10-17-ponytail-in-claude-code-not-make]]. me.md — без змін.
 
+## [2026-10-17] ingest | otie — раунди 2–3 полювання на баги, підготовка до App Store
+
+Сирий запис `raw/projects/otie/2026-10-17-hunts-2-3-appstore-prep.md`. Оновлено хаб [[otie]], [[otie-log]], [[otie-release]], [[otie-app-store]], [[otie-search]],
+тему [[green-tests-miss-what-a-hunt-finds]] (третій приклад; прибрано зайві зворотні скісні риски в шляхах), me, waiting (+1 блок,
+9 пунктів; push — вирішено «поки ні»). Нових сторінок і рішень нема. qmd не оновлено: гілка в worktree.
+
 ## [2026-10-18] ingest | module.build — HTTP pool shutdown
 
 `6fdf434`: 10 blocked readers + admitted PATCH, release/deadline/fresh reload PASS; 797 основних + 16 full-stack тестів, build/type/lint/arch/docs PASS. Джерела: `raw/notes/2026-10-18-module-build-http-pool-plan.md`, `raw/notes/2026-10-18-module-build-http-pool-result.md`.
@@ -2216,6 +2257,25 @@ Frontmatter/sources/new links/raw immutability/append-only log/whitespace пер
 `42919ac`: MB-CHAT-SAVE-001; 878 тестів + 5 owned-PG + clean build/5 production/3 browser/2 visual PASS. Джерела: `raw/notes/2026-10-18-module-build-chat-save-plan.md`, `raw/notes/2026-10-18-module-build-chat-save-result.md`.
 Оновлено architecture/hub/project log/me/waiting/index, Otie збережено; без live/grants/push/deploy. Далі create/load/delete errors; нових owner questions чи міжпроєктної decision/theme немає.
 Frontmatter/sources/links/raw immutability/append-only log/whitespace перевірено; qmd refresh пропущено через сторонні pull hooks, індекс може відставати.
+
+## [2026-10-18] ingest | otie — Налаштування, рядок меню, «Подяки», сповіщення, пам'ять
+
+Сирий запис `raw/projects/otie/2026-10-18-settings-notifications-session.md`. Нові сторінки [[otie-notifications]] і тема [[claude-design-mockups-to-code]]
+(3 джерела). Оновлено хаб [[otie]], [[otie-log]], me, waiting (+1 блок, 9 пунктів; 1 закреслено), index. Рішення не
+заводив — стосується одного проекту. qmd не оновлено: гілка в worktree.
+
+## [2026-10-18] ingest | otie — баги, звук після закриття вікна, тост у куті, чип оновлень, плашка, P1 аудиту
+
+Сирий запис `raw/projects/otie/2026-10-18-hunts-update-chip-plaque-session.md`. Оновлено хаб [[otie]] («Зараз»,
+«Наступний крок»), [[otie-log]], [[otie-release]] (аудит 2026-10-18, Sparkle), [[otie-notifications]] (кут 14 pt),
+теми [[green-tests-miss-what-a-hunt-finds]] і [[claude-design-mockups-to-code]], me, waiting (+1 блок, 11 пунктів;
+3 закреслено), index (2 рядки). Рішення не заводив — Sparkle стосується одного проекту. qmd не оновлено: гілка в worktree.
+
+## [2026-10-18] ingest | otie — чат при перемиканні на хмару, третій раунд багів, P2 аудиту
+
+Сирий запис `raw/projects/otie/2026-10-18-evening-chat-switch-hunt-round3.md`. Нова відповідь [[2026-10-18-otie-chat-local-to-cloud]]. Оновлено хаб [[otie]], [[otie-log]],
+[[otie-release]], тему [[green-tests-miss-what-a-hunt-finds]], me, waiting (+1 блок, 8 пунктів; 1 закреслено, 1 частково),
+index. Рішення не заводив — стосується одного проекту. qmd не оновлено: гілка в worktree.
 
 ## [2026-10-22] ingest | pomalu — правила продуктових візуалізацій
 
@@ -2311,6 +2371,12 @@ qmd refresh пропущено: колекція дивиться на осно�
 ## [2026-10-23] ingest | module.build — тема, handoff і наступний крок після 27q
 
 Дописано до попереднього запису: [[old-checks-find-bugs]] (вид Nodes після reload, інерція камери, непомітно червоний `nodes.mjs`), handoff (893 тести, `nodes.mjs` можна ганяти, `fixtures/documents.mjs`), «Наступний крок» хабу, сміття картинок у сховищі — до Board#72. qmd refresh пропущено з тієї ж причини.
+
+## [2026-10-23] ingest | otie — стара копія після перезавантаження, «До живого», падіння посеред зустрічі
+
+Сирий запис `raw/projects/otie/2026-10-19-old-copy-jump-to-live-crash.md` (Capture подій 2026-10-19). Оновлено хаб [[otie]], [[otie-log]], [[otie-release]], тему
+[[green-tests-miss-what-a-hunt-finds]], me, waiting (+1 блок, 2 пункти; 3 доповнено). Нових сторінок нема — index без
+змін. Рішення не заводив — один проект. qmd не оновлено: гілка в worktree.
 
 ## [2026-10-24] ingest | module.build — виправлення знахідок аудиту
 

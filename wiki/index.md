@@ -88,6 +88,10 @@ tags: []
 - [[2026-10-14-module-build-user-capacity]] — ціль 1000: визначити профілі й SLO, провести capacity-тести; готовність не підтверджена
 - [[2026-10-14-module-build-photo-performance]] — 10k фото / 60 FPS: можливість, веб-Figma та чи потрібен такий масштаб module
 - [[2026-10-13-website-builder-for-module-build]] — єдина система Sitemap, Website й агента як Aura: web-модель, GrapesJS, сценарії та пілот
+- [[2026-10-18-otie-chat-local-to-cloud]] — Otie: що йде в хмару, коли чат з Mac перемикають на хмару: 12 останніх повідомлень; згода — сам клік
+- [[2026-10-15-otie-competitors]] — що нового в конкурентів Otie: живого перекладу в нотатках ніхто не випустив, загроза — Subtitles
+- [[2026-10-16-vecturakit-grdb]] — VecturaKit і GRDB для Otie: GRDB брати, VecturaKit — лише ідею (macOS 15, без української)
+- [[2026-10-15-otie-also-recognize]] — чи «Також розпізнавати» в Otie нормальна фіча: так як у Azure/AWS/Google, 5 ризиків, покращення
 - [[2026-10-15-webflow-framer-builder]] — що з open source для збирання як Webflow / Framer: правки поверх Make з логікою Onlook, не GrapesJS
 - [[2026-10-15-huyml-reverse-engineering]] — як зроблений huyml.co: Framer, 3D-стрічка карток на three.js, CMS з прихованого DOM, source maps
 - [[2026-10-15-lenval-reverse-engineering]] — як зроблений lenvalproperties.com: Webflow, відео на WebCodecs, ескіз на геометрії, курсор-рідина
@@ -172,6 +176,18 @@ _Порожньо._
 - [[matviiv-video-gotchas]] — технічні пастки: S3 checksum, Vercel symlink, Next 16, Cap-протокол, нотаризація
 - [[matviiv-video-open-issues]] — що лишилось: перший вхід у Supabase, Resend/SMTP, Google-вхід, DNS, CORS, HEVC
 - [[matviiv-video-log]] — журнал: колишні розділи «Статус» з хаба, найновіше зверху
+
+### otie
+
+- [[otie]] — macOS-застосунок для живого перекладу системного звуку (Swift, MLX, 100 мов, EN→UK), власний код
+- [[otie-promo-video]] — промо-ролик на 30 с з англійською озвучкою: сцени, Kokoro + GSAP + Playwright/ffmpeg, пастки
+- [[otie-log]] — журнал сесій Otie, найновіше зверху
+- [[otie-languages]] — мови розпізнавання й пари перекладу: «Також розпізнавати», вибір мови фрази, заміри на уроках
+- [[otie-performance]] — швидкодія: вкладки без перебудови (95 → 49 мс), орб на Core Animation (40–50 % → 0.1 % CPU)
+- [[otie-release]] — реліз 1.0: аудити 15, 16 і 18 жовтня, оновлення через Sparkle, що закрито, що в беклозі, що чекає рішень
+- [[otie-search]] — індекс сесій на GRDB, пошук за змістом (Qwen3-Embedding), чат по всій бібліотеці з посиланнями на миті
+- [[otie-app-store]] — Otie в Mac App Store: аудит, пісочниця в обох збірках, згода на хмару, що лишилось
+- [[otie-notifications]] — сповіщення Otie: картка в куті вікна або системні macOS, 11 тем, вимикачі в Налаштуваннях
 
 ### module.build
 
@@ -265,6 +281,9 @@ _Порожньо._
 Рішення лежать у групах проектів вище (module.build, matviiv.design, Вахта, europa-1939).
 - [[premium-site-teardowns]] — регулярні розбори чужих преміум-сайтів: конструктор лише оболонка, той самий стек, код читається
 - [[2026-10-15-rea-install]] — REA (rea.tools) як MCP для реверсу в Claude Code і Codex; версія 6.5.0, бекапи .rea.backup
+- [[green-tests-miss-what-a-hunt-finds]] — у Otie зелені тести сім разів за три дні пропустили те, що знайшли агенти, аудит чи перевірка наживо
+- [[claude-design-mockups-to-code]] — макет із Claude Design → код: логіка з макета, вигляд з продукту, місце показу уточнюється вдруге
+- [[2026-10-16-otie-app-store-sandbox]] — Otie: Mac App Store, пісочниця в обох збірках, ШІ на Mac, хмара лише зі згодою
 
 ## Journal
 
