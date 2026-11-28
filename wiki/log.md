@@ -4160,3 +4160,6 @@ waiting ~240 відкритих, 2,05 млн знаків. [[waiting]] (+1), [[p
 
 ## [2026-11-28] ingest | module.build 1.2.54 і сайт LIVE
 Прод `50d56581` + Mac 1.2.54 (raw/notes/2026-11-28-module-build-1-2-54-release.md): хаб «Зараз» і журнал module.build оновлено.
+
+## [2026-11-28] capture | DDD пропонує партнерство по module.build
+`raw/notes/2026-11-28-ddd-partnership-offer.md` → [[2026-11-28-module-build-ddd-partnership]] (формати, 80/20, що бракує модулю; прод: 9 акаунтів, 42 у черзі, 0 платних). [[waiting]] +1. Рішення ще нема, тож без decisions/.
