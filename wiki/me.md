@@ -18,6 +18,9 @@ sources:
   - raw/notes/2026-11-20-module-build-promotion-mcp-new-models.md
   - raw/projects/penpot-ai/2026-11-20-module-build-styles-stamps-changelog.md
   - raw/notes/2026-11-15-vps-self-hosting-and-module-build-safety.md
+  - raw/notes/2026-11-06-module-build-blender-and-1-2-20.md
+  - raw/notes/2026-11-06-module-build-features-and-prod-check.md
+  - raw/notes/2026-11-05-module-build-agent-measure-rollout-1-2-18.md
   - raw/notes/2026-11-05-fluxo-posthog-disconnected.md
   - raw/projects/penpot-ai/2026-11-05-module-build-posthog-sentry.md
   - raw/projects/penpot-ai/2026-11-04-figma-image-storage-sources.md

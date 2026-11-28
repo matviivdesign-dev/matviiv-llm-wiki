@@ -28,6 +28,9 @@ sources:
   - raw/projects/penpot-ai/2026-11-14-module-build-ade-pipeline-hotkeys-mcp.md
   - raw/projects/penpot-ai/2026-11-09-module-build-delivery-11-06-to-11-09.md
   - raw/notes/2026-11-09-module-build-tiers-payments-idea.md
+  - raw/notes/2026-11-06-module-build-blender-and-1-2-20.md
+  - raw/notes/2026-11-06-module-build-what-is-not-on-prod.md
+  - raw/notes/2026-11-05-module-build-agent-measure-rollout-1-2-18.md
   - raw/notes/2026-11-05-fluxo-posthog-disconnected.md
   - raw/projects/penpot-ai/2026-11-05-module-build-posthog-sentry.md
   - raw/projects/penpot-ai/2026-11-03-module-build-role-pricing.md
@@ -482,6 +485,27 @@ ingest: що вирішено — закреслюється з датою й л
   [raw](../raw/notes/2026-11-05-module-build-canvas-feel.md).
 - ~~2026-11-04 — **картка файлу при наведенні на таб (`6e20b13`, feat/tab-peek)**: це Mac-апка — випускати 1.2.17?
   Разом з веб-фіксами вище чи окремо — [raw](../raw/notes/2026-11-04-module-build-tab-peek.md).~~ — викочено 2026-11-05 (`ad2d72f`, Mac-апка 1.2.17) — [raw](../raw/notes/2026-11-05-module-build-rollout-1-2-17.md).
+- ~~2026-11-05 — **фото як у Figma (`7f2360a`, `a30ca97`, `ddda778`, feat/photo-previews поверх fix/photos-reappear)**:
+  сказати «деплой». Це веб і сервер: міграція 0022 і `npm ci` (новий sharp).~~ На проді: коміти в `1a532f0`, міграції 24/0 (перевірено 2026-11-06). Відкрито лише окремий дозвіл на
+  `scripts/media-blobs.ts --apply`, щоб старі фото на проді лягли одним файлом — [raw](../raw/notes/2026-11-05-module-build-photos-like-figma.md).
+- ~~2026-11-05 — **агент малює auto layout за замовчуванням і HTML → шари (`c240e58`, `f61bfe9`, feat/agent-auto-layout)**:
+  сказати «пуш» / «деплой»; HTML за замовчуванням — лише після мірила — [raw](../raw/notes/2026-11-05-module-build-agent-layouts-html.md).
+  Мірило є (2026-11-05, `3c112dc`). Рекомендую лишити, як на гілці: агент сам обирає мову. Ти погоджуєшся і кажеш
+  «деплой», чи спершу повторні прогони? — [[2026-11-05-agent-measure-languages]].~~ 2026-11-05: «окей давай так» — агент сам
+  обирає мову, викочено без повторних прогонів (прод `470d578`) — [raw](../raw/notes/2026-11-05-module-build-comments-export-drag-deploy.md).
+- ~~2026-11-06 — **«все інше гуд імплементуй»**: що саме мав на увазі?~~ 2026-11-06: питав, чи викотили все інше готове — [raw](../raw/notes/2026-11-06-module-build-what-is-not-on-prod.md).
+- ~~2026-11-06 — **Mac 1.2.20**: зміни застосунку з `b08fca1` і `2dbd5a4` чекають нової збірки, зараз 1.2.19. Збирати?~~ 2026-11-06: «роби» — 1.2.20 опубліковано разом із Blender — [raw](../raw/notes/2026-11-06-module-build-blender-and-1-2-20.md).
+- 2026-11-06 — **`feat/team-branches` (`eb37399`, 02.11)**: гілки колег в ADE досі не викочено. Ще потрібно? — [raw](../raw/notes/2026-11-06-module-build-what-is-not-on-prod.md).
+- 2026-11-06 — **`scripts/media-blobs.ts --apply`**: чи старі фото вже перенесено, не перевірено: читання на проді заблокував дозвіл Claude Code. Дозволити
+  звіт (лише рахує)? — [raw](../raw/notes/2026-11-06-module-build-what-is-not-on-prod.md).
+- 2026-11-06 — **перевірка `1a532f0` на живому акаунті**: файли проду перевірено лише на даних стенду. Увійти в module.build у Chrome і скинути файл із
+  коментарем, або самому відкрити такий файл — [raw](../raw/notes/2026-11-06-module-build-features-and-prod-check.md).
+- 2026-11-06 — **стеження в 3D і Make**: «3D і makу pf,hb'vj» Claude прочитав як «забираємо» й лишив там лише перехід на сторінку. Так? —
+  [raw](../raw/notes/2026-11-06-module-build-features-and-prod-check.md).
+- 2026-11-06 — **піксельна сітка**: скріншот #119 до Claude не дійшов. Це ті самі смуги, що зникли? — [raw](../raw/notes/2026-11-06-module-build-features-and-prod-check.md).
+- 2026-11-06 — **менше точок на карті сайту й у flow**: на дошці зменшено, там лишив 20 px. Міняти? — [raw](../raw/notes/2026-11-06-module-build-comments-visible-deploy.md).
+- ~~2026-11-05 — **Mac-застосунок 1.2.19 для експорту папкою в Downloads**: у вебі на проді, але 1.2.18 не має `saveFolder`,
+  тож у застосунку діє запасний варіант. Збирати нову версію? — [raw](../raw/notes/2026-11-05-module-build-comments-export-drag-deploy.md).~~ 2026-11-05: інша сесія випустила 1.2.19 (`/download/latest-mac.yml`), веб на проді `7ff38ff`.
 - ~~2026-11-03 — **агент бачить усі сторінки (`090c4e3`)**: сказати «деплой»; лише цей фікс — `git push origin 090c4e3:main`
   (стоїть одразу після прод `06b5cec`) — [raw](../raw/notes/2026-11-03-module-build-agent-eyes-offpage.md).~~ — викочено 2026-11-04 (`e4b8588`, Mac-апка 1.2.16) — [raw](../raw/notes/2026-11-04-module-build-rollout-1-2-16.md).
 - 2026-11-03 — **режим шаблонів-прикладів для агента**: копія чи інстанс прикладу; приклади на рівні файлу чи проекту —

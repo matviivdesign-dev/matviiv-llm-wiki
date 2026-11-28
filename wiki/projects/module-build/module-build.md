@@ -30,6 +30,11 @@ sources:
   - raw/projects/penpot-ai/2026-11-18-module-build-dashboard-chat-sidebar-dark-icon-deploy.md
   - raw/projects/penpot-ai/2026-11-18-module-build-mac-1-2-36-mo-landing.md
   - raw/projects/penpot-ai/2026-11-16-module-build-next-steps-deploy.md
+  - raw/notes/2026-11-06-module-build-blender-and-1-2-20.md
+  - raw/notes/2026-11-06-module-build-features-and-prod-check.md
+  - raw/notes/2026-11-06-module-build-comments-visible-deploy.md
+  - raw/notes/2026-11-05-module-build-comments-export-drag-deploy.md
+  - raw/notes/2026-11-05-module-build-agent-measure-rollout-1-2-18.md
   - raw/projects/penpot-ai/2026-11-05-module-build-posthog-sentry.md
   - raw/projects/penpot-ai/2026-11-04-figma-image-storage-sources.md
   - raw/projects/penpot-ai/2026-11-04-module-build-image-storage-research.md

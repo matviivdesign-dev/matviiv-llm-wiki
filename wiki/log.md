@@ -2,7 +2,7 @@
 type: hub
 title: "Log"
 created: 2026-07-26
-updated: 2026-11-04
+updated: 2026-11-06
 sources:
   - raw/projects/penpot-ai/2026-11-02-module-build-server-media-research.md
   - raw/projects/penpot-ai/2026-11-02-module-build-lifecycle-research.md
@@ -3559,6 +3559,45 @@ me.md не змінював. Сире: `raw/notes/2026-11-05-module-build-no-tex
 ## [2026-11-05] capture | module.build: «Обране» і список файлів як на дизайні
 Локально `feat/favorites` (`e26cf4e`): зірки на файлах і проектах, секція FAVORITES над PROJECTS, список як на дизайні.
 Не запушено, деплою потрібна міграція 0023. me.md не змінював. Сире: `raw/notes/2026-11-05-module-build-favorites.md`.
+
+## [2026-11-05] ingest | module.build: агент малює auto layout і HTML → шари
+
+`raw/notes/2026-11-05-module-build-agent-layouts-html.md` → [[module-build-agent-quality]] (етап 2, «Зараз», наступний крок), [[module-build-log]], [[waiting]]
+(пуш/деплой гілки), `me.md` (рядок 05.11). Нового рішення нема — вибір мови за мірилом уже в [[2026-11-03-module-build-agent-quality-measured]]; теми — без змін.
+
+## [2026-11-05] ingest | module.build: мірило агента, прод і Mac 1.2.18
+
+`raw/notes/2026-11-05-module-build-agent-measure-rollout-1-2-18.md` → [[2026-11-05-agent-measure-languages]] (нова), [[module-build-agent-quality]] (етап 1, «Зараз», наступний крок), [[module-build-log]], [[module-build]] («Зараз»), [[waiting]] (рішення за мірилом), `me.md`.
+Рішення нема: мову за замовчуванням обирає Богдан. Тема «цифри й око розходяться» — поки одне джерело, без сторінки.
+
+## [2026-11-05] ingest | module.build: прод `470d578` — коментарі, експорт, перетягування, агент
+
+`raw/notes/2026-11-05-module-build-comments-export-drag-deploy.md` → [[module-build-log]], [[module-build]] («Зараз»), [[module-build-agent-quality]] (рішення, наступний крок),
+[[waiting]] (закреслено агента, фото, короткі відповіді; нове — Mac 1.2.19). `me.md`: рядок 05.11 і так про module.build,
+нового стану нема. Нових сторінок, рішень поза проектом і тем нема.
+
+## [2026-11-05] capture | module.build: 1.2.19 і прод 7ff38ff
+
+Богдан: «все на проді». Інша сесія викотила веб `7ff38ff` (поверх `470d578`) і Mac 1.2.19 — пункт у [[waiting]] закреслено.
+
+## [2026-11-06] capture | module.build: прод `1a532f0`
+
+`raw/notes/2026-11-06-module-build-comments-visible-deploy.md` → [[module-build-log]], [[module-build]] («Зараз»), [[waiting]] (два нові питання). `me.md`: рядок 05.11 і так про
+module.build, нового стану нема. Нових сторінок, рішень поза проектом і тем нема. qmd не оновлював: гілка ще не злита.
+
+## [2026-11-06] capture | module.build: подробиці `1a532f0` і перевірка файлів проду
+
+`raw/notes/2026-11-06-module-build-features-and-prod-check.md` → [[module-build-features]] (замітки: застаріле позначено; коментарі, стеження), [[module-build-agent-quality]], [[module-build-decisions]],
+[[module-build-testing]], [[module-build-log]], [[module-build]], [[me]], [[waiting]] (три нові питання). Кандидат у теми, не створено (поки одне джерело): «тест, що
+падає інколи, показує справжню ваду». qmd не оновлював: гілка не злита. Останній lint — 2026-10-12: пора.
+
+## [2026-11-06] capture | module.build: що готове й чи все на проді
+
+`raw/notes/2026-11-06-module-build-what-is-not-on-prod.md` → [[waiting]]: питання про «все інше гуд імплементуй» закрито, три пункти про деплой закреслено (код уже в `1a532f0`), три нові. Інших сторінок це не змінює.
+
+## [2026-11-06] capture | module.build: Blender без моста чи застарий, прод `1f8ce7e`, Mac 1.2.20
+
+`raw/notes/2026-11-06-module-build-blender-and-1-2-20.md` → [[module-build-log]], [[module-build]], [[module-build-features]], [[module-build-decisions]], [[me]], [[waiting]] (питання про 1.2.20 закреслено). Кандидат у теми, не створено (поки одне джерело): тест поза прогоном застаріває непомітно. qmd не оновлював: гілка не злита.
 
 ## [2026-11-09] capture | Ідея тарифів і оплат module.build
 
