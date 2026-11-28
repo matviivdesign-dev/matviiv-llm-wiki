@@ -2,8 +2,9 @@
 type: analysis
 title: "Son Daven — технічний аналіз"
 created: 2026-09-30
-updated: 2026-09-30
-sources: []
+updated: 2026-10-15
+sources:
+  - raw/notes/2026-10-15-lenval-reverse-engineering.md
 tags: []
 ---
 # Son Daven — технічний аналіз
@@ -40,6 +41,9 @@ tags: []
 
 ### 3D та WebGL (головна фішка сайту)
 - **Slater.app** — платформа для створення 3D-сцен у Webflow (аналог Spline, але спеціалізований для нерухомості/архітектури)
+  - *2026-10-15: мабуть, неточно.* На lenvalproperties.com через Slater вантажиться звичайний авторський JS (67 КБ,
+    функції `init…`), тож Slater — хостинг власного коду, а 3D тут — код автора. Висновок з одного сайту:
+    [[2026-10-15-lenval-reverse-engineering]].
   - `assets.slater.app/slater/18883.js` — основний скрипт
   - `assets.slater.app/slater/18883/55210.js` — bundle з 3D-сценами
 - **Custom WebGL canvas** — власний WebGL-рендерер для композитингу відео/зображень з grid-based pixelation ефектом

@@ -28,6 +28,9 @@ sources:
   - raw/projects/europa-1939/2026-10-25-project-overview.md
   - raw/projects/europa-1939/2026-10-25-gameplay-review.md
   - raw/projects/europa-1939/2026-10-25-finland-game-analysis.md
+  - raw/notes/2026-10-15-huyml-reverse-engineering.md
+  - raw/notes/2026-10-15-lenval-reverse-engineering.md
+  - raw/notes/2026-10-15-rea-install.md
   - raw/notes/2026-10-14-module-build-1000-concurrent-users.md
   - raw/projects/matviiv-video/2026-09-29-build-session.md
   - raw/projects/matviiv-video/2026-09-29-ui-session.md
@@ -1931,6 +1934,10 @@ waiting); окреме рішення й тема не потрібні.
 перевірка чату у своєму браузері; закреслено GitHub-репозиторій і документи / бюджети. Рішення на кілька проєктів і
 нової теми нема (одне джерело).
 
+## [2026-10-15] capture | Реверс huyml.co і lenvalproperties.com, REA
+
+Три raw-нотатки (`raw/notes/2026-10-15-{huyml,lenval}-reverse-engineering.md`, `2026-10-15-rea-install.md`) → відповіді [[2026-10-15-huyml-reverse-engineering]] і [[2026-10-15-lenval-reverse-engineering]], рішення [[2026-10-15-rea-install]], тема [[premium-site-teardowns]]. Позначено неточність про Slater у [[sondaven]], лінк із [[2026-10-15-webflow-framer-builder]]. `me.md`: додано тему. [[waiting]] не змінено — нових питань нема. qmd не оновлено: робота у worktree, переіндексувати після злиття гілки `ingest/site-reverse-engineering`. Окремим комітом — лінк на демо-сторінку з чотирма відтвореними прийомами в обох відповідях.
+
 ## [2026-10-16] query | shaders.com у рамках module.build
 
 Розбір shaders.com (llms.txt, документація, MIT-репозиторій `shaders`, бандл редактора) — `raw/articles/2026-10-16-shaders-com.md`;
@@ -2247,6 +2254,28 @@ Capture уточнення збережено; AGENTS.md, [[pomalu]], [[pomalu-l
 
 За прямою вимогою Богдана збережено дефект і правило проєкції всіх написів на циліндр; оновлено AGENTS.md, хаб, журнал та індекс. `me.md` перечитано: активний pomalu вже відображений, зміна технічна; нових питань для waiting немає. Правило стосується лише pomalu, окреме міжпроєктне рішення чи тема не потрібні.
 
+## [2026-10-22] ingest | module.build — пакет 26h–26l: решта агента
+
+`52a4f35`…`c682155`: пакет 26 закрито (21 з 21), лишилось 205. Джерело: `raw/projects/penpot-ai/2026-10-22-package26-rest-agent.md`.
+Оновлено remaining-scope/parity/project log/hub/me/waiting/index; нового рішення на кілька проєктів чи теми нема. Нове питання — схема робочої бази.
+qmd refresh пропущено: колекція дивиться на основний checkout (там чужа гілка), правки в worktree гілки ingest/module-build-executable-architecture.
+
+## [2026-10-22] ingest | module.build — пакет 27a–27d: Edit / Preview і дошка
+
+`56e1948`…`d16aeab`: 31 з 86 пунктів пакета 27, лишилось 174. Джерело: `raw/projects/penpot-ai/2026-10-22-package27-preview-and-board.md`.
+Оновлено remaining-scope/project log/hub/me/waiting (прогрес у питаннях про клавіші дошки й S)/index; нового рішення на кілька проєктів чи теми нема.
+Хаб module-build — 487 рядків (понад ~150): винесення історії не робив у цій сесії. qmd refresh пропущено: колекція дивиться на основний checkout з чужою гілкою.
+
+## [2026-10-22] ingest | module.build — пакет 27e–27i: режим Animate
+
+`3b55768`…`afdd355`: 45 з 86 пунктів пакета 27, лишилось 160. Джерело: `raw/projects/penpot-ai/2026-10-22-package27-animate.md`. Оновлено remaining-scope/project log/hub/me/index;
+нового рішення на кілька проєктів, теми чи питання до Богдана нема. Хаб module-build довший за ~150 рядків (винесення не робив). qmd refresh пропущено: колекція дивиться на основний checkout з чужою гілкою.
+
+## [2026-10-22] ingest | module.build — пакет 27j–27l: вікна кривих, агент, збереження анімацій
+
+`39b41bb`…`ccf149d`: 54 з 86 пунктів пакета 27, лишилось 151. Джерело: `raw/projects/penpot-ai/2026-10-22-package27-animate-curves-and-store.md`. Оновлено remaining-scope/project log/hub/me/index;
+нового рішення на кілька проєктів, теми чи питання до Богдана нема (#105 уже чекає рішення про імпорт). qmd refresh пропущено: колекція дивиться на основний checkout з чужою гілкою.
+
 ## [2026-10-23] ingest | pomalu — експерименти Blender → AI
 
 [Capture](../raw/notes/2026-10-23-pomalu-3d-ai-experiments.md) і знімок метаданих/прев’ю збережено; [[2026-10-23-pomalu-3d-ai-experiments]] пов’язано з [[pomalu]], [[pomalu-log]], [[me]], [[waiting]] та [[index]].
@@ -2257,6 +2286,128 @@ Capture уточнення збережено; AGENTS.md, [[pomalu]], [[pomalu-l
 [Capture](../raw/notes/2026-10-23-pomalu-handheld-new-label.md) і знімок metadata/SHA-256 шести серій збережено; [[2026-10-23-pomalu-render-series]] пов’язано з хабом, журналом, правилами, me, waiting та index. Handheld v2 — остання видана редакція; не затверджений майстер.
 Робочі PNG/ZIP лишаються локально, у git — документація, метадані та референси. Окреме міжпроєктне рішення чи тема не створюються: уточнення стосується одного проєкту.
 Перевірено локальні посилання, 102 SHA-256, незмінність попередніх raw і записів журналів; Whitespace змінених wiki-сторінок чистий; staged-перевірка показала 5 кінцевих порожніх рядків у дослівних raw-копіях export.py — джерела не нормалізовано. `qmd update` успішний; `qmd embed -c matviiv-wiki` оновив 296 chunks / 9 документів.
+
+## [2026-10-23] ingest | module.build — пакет 27m–27q: Pen 3D, контекст Sitemap, Nodes, Slides
+
+`0b7a5bd`…`7ab594d`: 85 з 86 пунктів пакета 27, лишилось 120. Джерело: `raw/projects/penpot-ai/2026-10-23-package27-pen3d-sitemap-nodes-slides.md`. Оновлено remaining-scope/project log/hub/me/index;
+нового рішення на кілька проєктів, теми чи питання до Богдана нема (Pen3D#86, #102, Animate#105 уже чекають). qmd refresh пропущено: колекція дивиться на основний checkout з чужою гілкою.
+
+## [2026-10-23] ingest | module.build — тема, handoff і наступний крок після 27q
+
+Дописано до попереднього запису: [[old-checks-find-bugs]] (вид Nodes після reload, інерція камери, непомітно червоний `nodes.mjs`), handoff (893 тести, `nodes.mjs` можна ганяти, `fixtures/documents.mjs`), «Наступний крок» хабу, сміття картинок у сховищі — до Board#72. qmd refresh пропущено з тієї ж причини.
+
+## [2026-10-24] ingest | module.build — виправлення знахідок аудиту
+
+Джерело `raw/projects/penpot-ai/2026-10-24-audit-fixes.md`; оновлено [[module-build-next-audit]], хаб, журнал проєкту, [[waiting]] (#3, #32, продовження), [[me]]. Рішення на кілька проєктів нема. Теми нема: два баги, знайдені новими тестами, з одного джерела, а [[old-checks-find-bugs]] — про старі перевірки. qmd refresh пропущено: колекція дивиться на основний checkout з чужою гілкою.
+
+## [2026-10-24] ingest | module.build — друга порція аудиту
+
+Джерело `raw/projects/penpot-ai/2026-10-24-audit-fixes-2.md` (рішення Богдана по #32 і «так продовжуй» — дослівно); оновлено [[module-build-next-audit]], хаб,
+журнал проєкту, [[waiting]] (#32 і «продовжувати?» закреслено), [[me]]. Рішення на кілька проєктів нема (бюджет
+файлу — лише module.build). Теми нема: нового патерну у двох джерелах не проступило. qmd не оновлено:
+колекція дивиться на основний checkout з іншою гілкою.
+
+## [2026-10-24] ingest | module.build — пакет 27 закрито, пакет 29 клавіші
+
+Джерело `raw/projects/penpot-ai/2026-10-24-package27-29-keys.md`; оновлено [[module-build-remaining-scope]] (8 позначок, лишилось 113), хаб, журнал проєкту, [[me]].
+Рішень на кілька проєктів нема; тем нема; [[waiting]] без змін. qmd не оновлено (колекція на іншому checkout).
+
+## [2026-10-24] ingest | module.build — пакет 29, меню робочого простору
+
+Джерело `raw/projects/penpot-ai/2026-10-24-package29-workspace-menus.md`; оновлено [[module-build-remaining-scope]] (11 позначок, лишилось 102), хаб, журнал проєкту, [[me]], [[waiting]] (нове питання — відновлення бібліотечного компонента; до схеми робочої бази дописано стовпці 0003).
+Рішень на кілька проєктів нема (обидва відступи — у межах проєкту); тем нема. qmd не оновлено (колекція на іншому checkout).
+
+## [2026-10-24] ingest | module.build — пакет 29, меню бічної панелі, dashboard, перегляду
+
+Джерело `raw/projects/penpot-ai/2026-10-24-package29-sidebar-dashboard-viewer.md`; оновлено [[module-build-remaining-scope]] (17 позначок, лишилось 85), хаб, журнал проєкту, [[me]], [[waiting]] (нове питання — імпорт токенів додає, а не замінює).
+Рішень на кілька проєктів нема; тем нема. Дві поправки до аудиту (5#2, 3#17) — у джерелі. qmd не оновлено (колекція на іншому checkout).
+
+## [2026-10-24] ingest | module.build — пакет 29, панелі Design і піпетка
+
+Джерело `raw/projects/penpot-ai/2026-10-24-package29-design-panels.md`; оновлено [[module-build-remaining-scope]] (16 позначок, лишилось 69), хаб, журнал проєкту, [[me]], [[waiting]] (нове питання — змінна на групі).
+Рішень на кілька проєктів нема; тем нема. У джерелі — поправка до аудиту (F#16, F#22 частково вже були з `de634bd`) і до мого звіту («14 з 14» було хибно). qmd не оновлено (колекція на іншому checkout).
+
+## [2026-10-24] ingest | module.build — пакет 29, інші панелі
+
+Джерело `raw/projects/penpot-ai/2026-10-24-package29-other-panels.md`; оновлено [[module-build-remaining-scope]] (6 позначок, лишилось 63), хаб, журнал проєкту, [[me]].
+[[waiting]] без змін: нових відступів від Penpot нема, лише обмеження (у джерелі). Рішень на кілька проєктів і тем нема. qmd не оновлено (колекція на іншому checkout).
+
+## [2026-10-24] ingest | module.build — пакет 29, оболонка й полотно
+
+Джерело `raw/projects/penpot-ai/2026-10-24-package29-chrome-canvas.md`; оновлено [[module-build-remaining-scope]] (34 позначки, лишилось 29), хаб, журнал проєкту, [[me]].
+[[waiting]] без змін: відступи від старого модуля (Chrome#6 без порталу, Chrome#70 без альфи) — за джерелом, рішень не потребують. Рішень на кілька проєктів і тем нема. qmd не оновлено (колекція на іншому checkout).
+
+## [2026-10-24] ingest | module.build — пакет 29, агент і питання про картинки
+
+Джерело `raw/projects/penpot-ai/2026-10-24-package29-agent-board.md`; оновлено [[module-build-remaining-scope]] (2 позначки, лишилось 27), хаб, журнал проєкту, [[me]].
+[[waiting]]: два нові питання (Board#69 межа 20/10 МБ, Board#72 прибирання невикористаних картинок). Рішень на кілька проєктів і тем нема. qmd не оновлено (колекція на іншому checkout).
+
+## [2026-10-24] ingest | module.build — пакет 28a–d, дані старого модуля
+
+Джерело `raw/projects/penpot-ai/2026-10-24-package28-old-module-data.md`; оновлено [[module-build-remaining-scope]] (6 пунктів і кроки 28a, 28b, 28d; лишилось 21), хаб, журнал проєкту, [[me]].
+[[waiting]]: у рішенні 11 позначено, що дані шарів уже пишуться в запропонованій формі. Рішень на кілька проєктів і тем нема. qmd не оновлено (колекція на іншому checkout).
+
+## [2026-10-24] ingest | module.build — пакет 28e і втрата шарів сторінки-дубліката
+
+Джерело `raw/projects/penpot-ai/2026-10-24-package28e-tokens.md`; оновлено [[module-build-remaining-scope]] (Patch#14 і крок 28e; лишилось 20), хаб, журнал проєкту, [[me]].
+Нових питань до мене нема ([[waiting]] без змін). Рішень на кілька проєктів і тем нема. qmd не оновлено (колекція на іншому checkout).
+
+## [2026-10-24] ingest | module.build — пакет 28f, картинки дошки й Nodes у .penpot
+
+Джерело `raw/projects/penpot-ai/2026-10-24-package28f-page-pictures.md`; оновлено [[module-build-remaining-scope]] (крок 28f; лишилось 20), хаб, журнал проєкту, [[me]].
+Нових питань до мене нема ([[waiting]] без змін). Рішень на кілька проєктів і тем нема. qmd не оновлено (колекція на іншому checkout).
+
+## [2026-10-25] ingest | europa-1939: новий проект, рецензія геймплею, партія за Фінляндію
+
+Три джерела в новій папці `raw/projects/europa-1939/`: огляд проекту, рецензія з відповіддю Claude, розбір партії за Фінляндію. Нові сторінки: хаб [[europa-1939]], [[europa-1939-log]],
+[[2026-10-25-europa-1939-gameplay-review]], [[2026-10-25-europa-1939-finland-game]]. Оновлено me.md («Зараз», проекти, теми), waiting (три питання), index, тему [[outside-product-as-yardstick]]. Окремого рішення нема: порядок робіт ще не вирішено.
+qmd після злиття: `qmd context add qmd://matviiv-wiki/raw/projects/europa-1939 "джерела по грі europa-1939"` і `qmd context add qmd://matviiv-wiki/wiki/projects/europa-1939 "хаб і журнал europa-1939"`, потім embed.
+
+## [2026-10-25] query | europa-1939: баланс гри
+
+`raw/projects/europa-1939/2026-10-25-balance-check.md`: три партії з Arc і правила коду. Нова відповідь [[2026-10-25-europa-1939-balance]]; оновлено хаб, журнал, index, waiting (питання про виправлення балансу). me.md перечитано — без змін: це той самий проект і день.
+
+## [2026-10-25] query | europa-1939: партія за СРСР
+
+`raw/projects/europa-1939/2026-10-25-ussr-game-analysis.md`: збереження з Arc і правила коду. Нова відповідь [[2026-10-25-europa-1939-ussr-game]]; оновлено хаб, журнал, index, waiting (закреслено питання про баланс, нове — про утому й стелю армій ШІ). me.md перечитано — без змін: той самий проект і день.
+
+## [2026-10-25] query | europa-1939: 10 партій плейтесту
+
+`raw/projects/europa-1939/2026-10-25-playtest-10-games.md`: статистика логів і звіти 10 агентів. Нова відповідь [[2026-10-25-europa-1939-playtest]]; оновлено хаб, журнал, index, waiting (закреслено питання про утому й стелю армій, нове — що виправляти з плейтесту). me.md перечитано — без змін: той самий проект і день.
+
+## [2026-10-25] ingest | module.build — пакет 28c, дані сторінок у носіях старого модуля
+
+Джерело `raw/projects/penpot-ai/2026-10-25-package28c-carriers-export.md`; оновлено [[module-build-remaining-scope]] (крок 28c; лишилось 20), хаб, журнал проєкту, [[me]], [[waiting]] (рішення 11 — за пропозицією, чекає підтвердження).
+Рішень на кілька проєктів і тем нема. qmd не оновлено (колекція на іншому checkout).
+
+## [2026-10-25] ingest | module.build — пакет 28g, пробний прогін переносу
+
+Джерело `raw/projects/penpot-ai/2026-10-25-package28g-dry-run.md`; оновлено [[module-build-remaining-scope]] (28g: `--dry-run` ✅, запис чекає рішень), хаб, журнал проєкту, [[me]], [[waiting]] (прогін від акаунта Богдана дасть числа для рішень 4, 6, 7).
+Рішень на кілька проєктів і тем нема. qmd не оновлено (колекція на іншому checkout).
+
+## [2026-10-26] ingest | module.build — аудит 17, проксі бічного браузера
+
+Джерело `raw/projects/penpot-ai/2026-10-26-audit17-proxy.md`; оновлено [[module-build-next-audit]] (17 закрито, відкрита лише 3), хаб, журнал проєкту, [[me]]. Нових питань нема: Богдан сказав пункти з рішеннями лишити.
+Рішень на кілька проєктів і тем нема. qmd не оновлено (колекція на іншому checkout).
+
+## [2026-10-26] ingest | module.build — повний e2e-прогін, меню; capture — Blender у Pen 3D
+
+Джерела `raw/projects/penpot-ai/2026-10-26-full-regression-menu.md` і `raw/notes/2026-10-26-blender-3d-modes.md`; оновлено хаб, журнал проєкту, [[module-build-pen3d]] (розділ Blender), [[me]], [[waiting]] (нове: два режими 3D з Blender).
+Рішень на кілька проєктів нема; тема «ШІ керує зовнішнім інструментом» поки одне джерело. qmd не оновлено.
+
+## [2026-10-26] ingest | module.build — 16 незвірених знахідок аудиту
+
+Джерело `raw/projects/penpot-ai/2026-10-26-audit-remaining-16.md`; оновлено [[module-build-next-audit]] (13 виправлено, відкриті 3, 19, 38), хаб, журнал проєкту, [[me]] (виправлено неточне «закрито, крім #3»), [[waiting]] (нове: #19, undo для Claude).
+Рішень на кілька проєктів нема; тема «звіт "закрито" рахує лише взяте» — одне джерело, сторінки в themes/ не роблю. qmd не оновлено (колекція на іншому checkout).
+
+## [2026-10-28] capture | module.build — дані старого модуля не переносимо
+
+Джерело `raw/notes/2026-10-28-module-build-no-data-move.md`; оновлено [[waiting]] (пакет 28 і питання (6) від 15.10 вирішені), [[module-build-remaining-scope]] (28g-запис, 28h, заморозка відпали), хаб, журнал проєкту, [[me]].
+Рішення стосується лише module.build, сторінки в decisions/ не роблю; тем нема. qmd не оновлено (колекція на іншому checkout).
+
+## [2026-10-28] capture | module.build-next запушено
+
+Джерело `raw/notes/2026-10-28-module-build-push.md`; оновлено [[waiting]] (питання про push від 15.10 закрито), хаб. Гілку wiki теж запушено на прохання Богдана, без PR.
 
 ## [2026-10-29] capture | matviiv.design — аудит, виправлення, SPEC.md
 
@@ -2307,6 +2458,98 @@ nocturnaldream.com і daoism.systems, техніка scene-flow, сайт, ре�
 перемикач, погойдування), два нові (рядок на 13 слів, напрям ходи у шторм). Рішень і тем не додано: усе в межах одного
 проекту, патерн «автозаміна зачепила сам контейнер» має одне джерело.
 
+
+## [2026-10-29] ingest | europa-1939: локальна модель, вартість ходу, гілка simplify-model-calls
+
+`raw/projects/europa-1939/2026-10-29-model-economy-session.md` (Capture сесії 2026-10-29). Нові сторінки: [[europa-1939-model-economy]], рішення [[2026-10-29-europa-model-on-triggers]].
+Оновлено хаб [[europa-1939]] («Зараз», «Наступний крок», сторінки), [[europa-1939-log]], me («Зараз», проекти), waiting (три питання),
+index (проект, Decisions), тему [[outside-product-as-yardstick]] (AI Dungeon як мірило ціни). Нова тема не створена: патерн
+«правила ведуть будні, модель — події» поки з одного джерела. Гілка wiki `ingest/europa-1939-model-economy-2026-10-29`
+відгалужена від незлитої `ingest/europa-1939` в окремому worktree (`~/matviiv-llm-wiki-europa`), бо основний checkout стоїть на
+чужій гілці pomalu; qmd не оновлювався (колекція дивиться на основний checkout) — після злиття `qmd update` і `qmd embed`.
+Lint-примітка: у index «Decisions» було порожньо, хоча в `wiki/decisions/` п'ять сторінок 2026-10-13…15; додано лише нову.
+
+## [2026-10-29] capture | module.build — ролі й ключі Claude
+
+Джерело `raw/notes/2026-10-28-module-build-roles-claude-keys.md`; оновлено [[waiting]] (аудит #3 закрито, нове питання про push), [[module-build-next-audit]], хаб, журнал проєкту, [[me]].
+Рішення стосується лише module.build — без сторінки в decisions/, тем нема. qmd не оновлено (колекція на іншому checkout).
+
+## [2026-10-29] capture | module.build — артефакти полотна і фокус
+
+Джерело `raw/notes/2026-10-29-module-build-canvas-artifacts.md`; оновлено [[waiting]] (питання про push — тепер 4 коміти), хаб, журнал проєкту,
+[[module-build-renderer]], [[me]] («Зараз»).
+Рішень і тем нема. qmd не оновлено (колекція на іншому checkout).
+
+## [2026-10-29] capture | module.build — SDD і спека ключів Claude
+
+Джерело `raw/notes/2026-10-29-module-build-specs.md`; оновлено [[waiting]] (push — тепер 5 комітів), хаб, журнал проєкту. [[me]] не змінював: «Зараз»
+уже про module.build, це уточнення. Сторінки в decisions/ нема: Богдан відповів лише на «дописати спеку ключів»,
+не на спосіб роботи загалом. qmd не оновлено (колекція на іншому checkout).
+
+## [2026-10-29] capture | module.build — другий аудит і виправлення всіх знахідок
+
+Джерело `raw/notes/2026-10-29-module-build-audit-2.md`; нова сторінка [[module-build-audit-2026-10-29]]; оновлено хаб
+(«Зараз»), журнал проєкту, [[module-build-next-audit]] (лінк далі), [[waiting]] (push — тепер 9 комітів, міграція 0005 і
+підтвердження адрес), [[me]], [[index]]. Рішень у decisions/ нема (Богдан сказав виправити все — це виконання, не вибір).
+qmd не оновлено (колекція на іншому checkout).
+
+## [2026-10-29] capture | module.build — push після другого аудиту
+
+Джерело `raw/notes/2026-10-29-module-build-push-2.md`; у [[waiting]] закреслено пункт про push (лишилось: міграція 0005 і
+підтвердження адрес до деплою), оновлено хаб і [[me]].
+
+## [2026-10-29] capture | module.build — цілі пікселі при зміні розміру
+
+Джерело `raw/notes/2026-10-29-module-build-pixel-snap.md`; оновлено хаб («Зараз») і журнал проєкту. Рішень і тем нема;
+у [[waiting]] нічого нового (push — коли скаже).
+
+## [2026-10-29] query+capture | module.build — які рішення лишились; глядачі й ключ Claude
+
+Богдан спитав, які рішення ще за ним — відповідь зібрана з [[waiting]] (22 рішення в трьох групах, без «подивись у
+браузері»); не збережено в answers/, бо це перелік однієї сторінки. Одне вирішено одразу: глядачі не витрачають ключ
+команди — `raw/notes/2026-10-29-module-build-viewers-no-claude.md`, `8f7fb0f`; у [[waiting]] пункт додано як вирішений,
+застарілий пункт про відсутність запрошень (13.10) закреслено; оновлено хаб і журнал проєкту.
+
+## [2026-10-29] capture | module.build — dev-база на push: «все гуд»
+
+Пункт «схема робочої бази» (22.10) пояснено й закрито: dev на `drizzle-kit push`, продакшн міграціями —
+`raw/notes/2026-10-29-module-build-dev-db-push-ok.md`; [[waiting]], хаб і журнал проєкту оновлено.
+
+## [2026-10-29] capture | module.build — нічна запечатана копія поза сервером
+
+Рішення про off-host backup (17.10) закрито: «добре давай роби» → `acbae0e` (`scripts/backup.sh`, `restore.sh`,
+systemd, спека, README) — `raw/notes/2026-10-29-module-build-backup-offhost.md`; [[waiting]], хаб і журнал оновлено.
+
+## [2026-10-29] capture | module.build — пошта сервера через Resend
+
+Рішення 15.10 про пошту для деплою закрито: «так буде Resend» → `ea58a66` (`.env.example`, README «Mail»,
+`scripts/mail-check.ts`) — `raw/notes/2026-10-29-module-build-mail-resend.md`; домен відправника — нове в [[waiting]].
+
+## [2026-10-29] capture | module.build — дроби під час малювання: бейдж округлює наживо
+
+Богдан: «всеодно бачу дробні значення коли малюю розмір» → `a581077` (`drawing()` округлює під час тягнення; e2e з
+бейджем на дробовому зумі) — `raw/notes/2026-10-29-module-build-pixel-snap-2.md`; хаб і журнал оновлено.
+
+## [2026-10-29] capture | module.build — кільце фокусу лише з клавіатури; вкладка клацнута ще раз закриває панель
+
+Богдан зі скріншотом рейки → `0212028` (клас `kbd`, кільце браузера вимкнено для кнопок; toggle обраної вкладки;
+theme-a11y і 15 e2e-скриптів) — `raw/notes/2026-10-29-module-build-focus-ring-tab-toggle.md`; хаб і журнал оновлено.
+
+## [2026-10-29] capture | module.build — кнопка меню клацнута ще раз закриває його; пробіл показує Hand
+
+Богдан: «не бачу імплементації» (меню й поповери, не вкладки) і пробіл «як у Figma» → `1512739` (`useDismiss`
+закриває після кліку кнопки; `onGrab` для курсора й рейки; повернуто віддачу фокусу) —
+`raw/notes/2026-10-29-module-build-menu-toggle-space-hand.md`; хаб і журнал оновлено.
+
+## [2026-10-29] capture | module.build — пробіл натискав сфокусовану вкладку
+
+«пробіл всеодно не працює і тригерить відкривання панелей» → `7954237` (натискання поза кнопкою знімає фокус; e2e
+tools) — `raw/notes/2026-10-29-module-build-space-focus.md`; хаб і журнал оновлено.
+
+## [2026-10-29] capture | module.build — dev-сервер упав під 5 ГБ логу
+
+Збереження документа видаленого файлу повторювалось кожні 1,5 с (моя правка `daa457b` не впізнавала сиру помилку
+Postgres) → `157ec61` — `raw/notes/2026-10-29-module-build-deleted-file-store-loop.md`; хаб і журнал оновлено.
 
 ## [2026-10-30] capture | Вахта — світанок, фізика моря, дощ і сніг у повітрі, перепустка
 
@@ -2409,544 +2652,6 @@ https://github.com/matviivdesign-dev/dream. Джерело — [raw](../raw/proj
 
 На «ось тут артефакти появляються»: A/B тіні → шум → AO; винен GTAO вдалині, тепер гасне за глибиною. Джерело —
 [raw](../raw/projects/paper-dream/2026-10-30-dream-realistic-artifacts.md). [[paper-dream]]: «Зараз».
-
-## [2026-11-02] query | module.build аудит доступу та втрати даних
-
-[[2026-11-02-module-build-bug-audit]]: сім відтворених багів на `7459fdf`, immutable evidence і повторно перевірені probes.
-Оновлено module-build hub/log, index і me. Waiting перечитано: нових питань чи рішень користувача немає; виправлення ще не починали.
-
-## [2026-11-02] ingest | module.build локальні виправлення аудиту
-
-`b7265dc`: [[2026-11-02-module-build-bug-audit]] доповнено результатами, UI/access policy та відкритою межею медіа.
-Оновлено hub/log/me/index; waiting перечитано, нових питань до користувача немає. Нових міжпроєктних рішень чи тем цей fix не вводить.
-
-## [2026-11-02] ingest | module.build архітектура та продуктивність
-
-[[2026-11-02-module-build-performance]]: eacfe7a на тій самій гілці; raw before/after, JS-бюджет, 10k/8 diagnostic і тести.
-Оновлено project hub/log, me, index і old-checks-find-bugs; waiting перечитано, нових питань/рішень між проєктами немає.
-Production/SLO не підтверджено. qmd update зупинився на dirty ddd-wiki; matviiv-wiki переіндексовано окремо зі збереженням 16 контекстів.
-
-## [2026-11-02] ingest | module.build наступні зміни архітектури
-
-[[2026-11-02-module-build-architecture-research]]: дві проби, source/AST graph і план 952ce67; runtime не змінено.
-Оновлено hub/log, попередній огляд, me, theme та index; waiting перечитано, нових питань і прийнятих міжпроєктних рішень немає.
-qmd update заблокований dirty ddd-wiki; для matviiv-wiki використано окреме переіндексування зі збереженням 16 контекстів.
-
-## [2026-11-02] ingest | module.build lifecycle research
-
-[[2026-11-02-module-build-lifecycle-research]]: raw probes, чотири відкриті findings і план; product `e94f46e`, runtime незмінний.
-Оновлено хаб/log/me/index/theme; нових питань і міжпроєктних рішень немає, waiting без змін.
-qmd update заблокований dirty ddd-wiki; matviiv-wiki індексується окремо зі збереженням contexts.
-
-## [2026-11-02] ingest | module.build server media research
-
-[[2026-11-02-module-build-server-media-research]]: raw probes, 4 owned-PG findings, план `26c63f0`; runtime незмінний.
-Оновлено hub/log/me/index/theme; waiting без нових питань, міжпроєктного рішення немає.
-qmd update зупинився на dirty ddd-wiki; matviiv-wiki переіндексовується окремо зі збереженням 16 contexts.
-
-## [2026-11-02] ingest | module.build закриття підтверджених дефектів
-
-[[2026-11-02-module-build-complete-audit-fixes]]: raw/commit `5a10a12`, regression evidence та reviewed adoption без live grants.
-Оновлено hub/log/me/index/theme й історичні огляди; waiting перечитано, нових питань/міжпроєктних рішень немає.
-qmd update зупинився на dirty ddd-wiki; matviiv-wiki переіндексовується окремо зі збереженням 16 контекстів.
-
-## [2026-11-02] ingest | module.build виміряні оптимізації
-
-[[2026-11-02-module-build-measured-optimization]]: raw benchmark records і commit `a17d75b`; 1102 tests та 8 capacity profiles PASS.
-Оновлено hub/log/me/index/theme і попередній огляд; waiting перечитано, нових питань або міжпроєктних рішень немає.
-qmd update блокує dirty ddd-wiki; matviiv-wiki переіндексовується окремо зі збереженням 16 контекстів.
-
-## [2026-11-02] ingest | module.build ресурси одного сервера
-
-[[2026-11-02-module-build-single-server-resources]]: raw і `fc5c797`, LOD/GPU/exports/admission,1114 tests і8 capacity profiles PASS.
-Оновлено hub/log/me/index/theme/waiting; multi-server поза scope, деплой запитаний і чекає SSH-доступу.
-Міжпроєктного рішення немає; qmd оновлюється зі збереженням16 контекстів.
-
-## [2026-11-02] ingest | module.build підготовка деплою
-
-[[2026-11-02-module-build-deploy-rehearsal]]: `033f993` push, merge main, staging build і перевірена backup/migration rehearsal.
-Live cutover не виконано: 14 legacy pairs без незалежних доказів; user не атестував їх. Оновлено hub/log/me/theme/index/waiting.
-Міжпроєктного рішення немає; qmd оновлюється зі збереженням 16 contexts.
-
-## [2026-11-02] ingest | module.build main push і production deploy
-
-[[2026-11-02-module-build-production-deploy]]: повторний наказ виконано, main/production bd8ecc5; live22/0,ready/public smoke PASS.
-227 assets цілі,14 unverified pairs не adopted. Оновлено hub/log/me/theme/index/waiting; права не атестовано.
-Міжпроєктного рішення немає; qmd оновлюється зі збереженням16 contexts.
-
-## [2026-11-02] query | module.build комерційний потенціал
-
-[[2026-11-02-module-build-commercial-assessment]]: raw із первинними джерелами, платний пілот як гіпотеза; старий selling-огляд позначено історичним.
-Оновлено hub/log/me/theme/index/waiting. Рішення про продаж/тариф не прийнято; billing і runtime незмінні.
-qmd query виконано; індекс оновлюється зі збереженням16 contexts.
-
-## [2026-11-03] query | module.build: економіка сервера
-
-[[2026-11-03-module-build-server-economics]] — read-only probe production`06b5cec`, агрегати SQL/sysstat, публічні ціни й модель retention.
-Оновлено project hub/log/selling, me/waiting/index/theme; нового cross-project рішення немає. Production не змінено; output локальний.
-
-## [2026-11-03] query | module.build: економіка підписок
-
-[[2026-11-03-module-build-subscription-economics]] — явні припущення, розрахунок Decimal, поточні платіжні тарифи й sensitivity.
-Оновлено hub/log/selling/me/waiting/index/theme; нового рішення немає. Тарифи, billing і сервер не змінено.
-
-## [2026-11-03] query | module.build: $7 користувач / $20 адмін
-
-Оновлено [[2026-11-03-module-build-subscription-economics]] за уточненням Богдана; EUR-гіпотези позначено історичними.
-Окремі USD-припущення, комісія за команду, Decimal-перевірки. Hub/log/selling/me/waiting/index/theme узгоджено; billing/server не змінено.
-
-## [2026-11-04] query | module.build: люди та ресурси
-
-VPS probe1k/10k Yjs:5,83/56,87MB retained heap/document; межа людей невідома,10 simultaneous — пропозиція пілота.
-Оновлено відповідь, хаб, me, журнал, index і тему; waiting перечитано, нових питань/рішень немає.
-Production config/data не змінено; probe власного heap cap не вплинув на ready/restarts.
-
-## [2026-11-04] query | module.build: зовнішні бекапи
-
-Перевірено production backup.sh і офіційні Storage Box/restic джерела; запропоновано offsite, restore, retention2/30 й media accounting.
-Оновлено відповідь/хаб/me/index/тему/журнал; waiting без нових питань, рішення про покупку відсутнє. Production не змінено.
-
-## [2026-11-04] query | module.build: оптимізація зберігання зображень
-
-Read-only hash census і live source:400files/202contents,148,28MB repeat payload; окрема відповідь про dedup/previews/cleanup.
-Оновлено me, хаб, журнал, index і тему; waiting без нового рішення. Жодних product/prod змін; технічний план не впроваджено.
-
-## [2026-11-04] query | Figma: зберігання зображень
-
-Офіційні S3/imageHash/high-low/4096px джерела додано до відповіді про module media; backend dedup scope лишається невідомим.
-Оновлено хаб/me/index/журнал/тему; waiting без нових питань. Жодних product/production змін.
-
-## [2026-11-05] capture | module.build: PostHog, записи сесій і Sentry
-
-Джерело `raw/projects/penpot-ai/2026-11-05-module-build-posthog-sentry.md`, рішення [[2026-11-05-posthog-sentry-separate-from-fluxo]]; оновлено журнал, хаб, me, waiting (+2), index.
-Теми не додано: патерн «спільний ключ між проєктами» поки в одному джерелі. Fluxo-частина — `raw/notes/2026-11-05-fluxo-posthog-disconnected.md`
-(за словами Богдана, усе пишемо в matviiv wiki, не в ddd). Сорс-мапи Sentry на проді `19d97ad`.
-
-## [2026-11-01] capture | matviiv.design — головна за Figma 7735, 3D-шахи, Products, промо Otie
-
-Та сама сесія, що й аудит, з вечора 2026-10-29 до ночі 2026-11-01, запит «зафіксуй все у wiki що ми зробили».
-Записано [raw](../raw/projects/matviiv-design/2026-11-01-home-rebuild-chess-products.md): запити Богдана дослівно, коміти гілок `feat/layout-7735-807` (`ec17231..899d875`) і `feat/chess-3d` (`fe5bf6b..c6ade6c`), шлях стилю шахів, перевірки, відкрите. Нічого не запушено.
-
-## [2026-11-01] ingest | matviiv.design — нова головна, рішення про 3D-модель
-
-[[matviiv-design-log]]: запис 2026-11-01. [[matviiv-design]]: «Зараз» і «Наступний крок» на 2026-11-01. Чесно позначено, що Lighthouse 100 з аудиту міряно на старій головній, а `SPEC.md` її й описує.
-Рішення [[2026-11-01-open-source-3d-asset-over-hand-built]]: Богдан сам попросив відкриту дошку замість зібраної Claude. Рішення стосується способу роботи, бо збігається з правилом «зрілі бібліотеки для складного UI».
-Тема [[parallel-claude-sessions]]: приклад 2026-11-01, окремі worktree для сайту й wiki. [[me]]: «Зараз», рядок проекту, теми, питання. [[waiting]]: сім нових питань по matviiv.design, рух у двох старих (знімок `ec17231`, worktree).
-Кандидат у теми, не створено: «новий напрям на окремій гілці», бо 3D-шахи пішли на окрему гілку на прохання Богдана. Другий можливий приклад — гілка realistic у paper-dream, але чи її просив Богдан, тут не перевірено. Розглянути на lint.
-Пошук: запис зроблено в worktree `~/matviiv-llm-wiki-matviiv-design` на гілці `ingest/matviiv-design-home-2026-11-01`, бо основний checkout wiki на гілці іншої сесії. Колекція qmd дивиться на основний checkout, тож `qmd update` і `embed` не запускались. Переіндексувати після злиття.
-
-## [2026-10-25] ingest | europa-1939: новий проект, рецензія геймплею, партія за Фінляндію
-
-Три джерела в новій папці `raw/projects/europa-1939/`: огляд проекту, рецензія з відповіддю Claude, розбір партії за Фінляндію. Нові сторінки: хаб [[europa-1939]], [[europa-1939-log]],
-[[2026-10-25-europa-1939-gameplay-review]], [[2026-10-25-europa-1939-finland-game]]. Оновлено me.md («Зараз», проекти, теми), waiting (три питання), index, тему [[outside-product-as-yardstick]]. Окремого рішення нема: порядок робіт ще не вирішено.
-qmd після злиття: `qmd context add qmd://matviiv-wiki/raw/projects/europa-1939 "джерела по грі europa-1939"` і `qmd context add qmd://matviiv-wiki/wiki/projects/europa-1939 "хаб і журнал europa-1939"`, потім embed.
-
-## [2026-10-25] query | europa-1939: баланс гри
-
-`raw/projects/europa-1939/2026-10-25-balance-check.md`: три партії з Arc і правила коду. Нова відповідь [[2026-10-25-europa-1939-balance]]; оновлено хаб, журнал, index, waiting (питання про виправлення балансу). me.md перечитано — без змін: це той самий проект і день.
-
-## [2026-10-25] query | europa-1939: партія за СРСР
-
-`raw/projects/europa-1939/2026-10-25-ussr-game-analysis.md`: збереження з Arc і правила коду. Нова відповідь [[2026-10-25-europa-1939-ussr-game]]; оновлено хаб, журнал, index, waiting (закреслено питання про баланс, нове — про утому й стелю армій ШІ). me.md перечитано — без змін: той самий проект і день.
-
-## [2026-10-25] query | europa-1939: 10 партій плейтесту
-
-`raw/projects/europa-1939/2026-10-25-playtest-10-games.md`: статистика логів і звіти 10 агентів. Нова відповідь [[2026-10-25-europa-1939-playtest]]; оновлено хаб, журнал, index, waiting (закреслено питання про утому й стелю армій, нове — що виправляти з плейтесту). me.md перечитано — без змін: той самий проект і день.
-
-## [2026-10-29] ingest | europa-1939: локальна модель, вартість ходу, гілка simplify-model-calls
-
-`raw/projects/europa-1939/2026-10-29-model-economy-session.md` (Capture сесії 2026-10-29). Нові сторінки: [[europa-1939-model-economy]], рішення [[2026-10-29-europa-model-on-triggers]].
-Оновлено хаб [[europa-1939]] («Зараз», «Наступний крок», сторінки), [[europa-1939-log]], me («Зараз», проекти), waiting (три питання),
-index (проект, Decisions), тему [[outside-product-as-yardstick]] (AI Dungeon як мірило ціни). Нова тема не створена: патерн
-«правила ведуть будні, модель — події» поки з одного джерела. Гілка wiki `ingest/europa-1939-model-economy-2026-10-29`
-відгалужена від незлитої `ingest/europa-1939` в окремому worktree (`~/matviiv-llm-wiki-europa`), бо основний checkout стоїть на
-чужій гілці pomalu; qmd не оновлювався (колекція дивиться на основний checkout) — після злиття `qmd update` і `qmd embed`.
-Lint-примітка: у index «Decisions» було порожньо, хоча в `wiki/decisions/` п'ять сторінок 2026-10-13…15; додано лише нову.
-
-## [2026-11-02] capture | module.build: GitHub і Vercel робочого простору
-
-Розмова про девелопера в ADE → рішення й код інтеграцій ([raw](../raw/notes/2026-11-02-module-build-workspace-integrations.md)). Нове: [[2026-11-02-module-build-workspace-integrations]];
-оновлено [[module-build]] («Зараз»), [[module-build-log]], [[waiting]] (три пункти), [[me]] («Зараз»). Тем не додано:
-патерн з одного джерела. qmd не оновлено — правки в окремому worktree.
-
-## [2026-11-02] capture | module.build: інтеграції простору на проді
-
-Ключі GitHub App — 1Password, `main` запушено й задеплоєно, міграція 0012 ([raw](../raw/notes/2026-11-02-module-build-integrations-deploy.md)). Оновлено [[module-build-log]],
-[[module-build]] («Зараз»), [[waiting]] (злиття закреслено, додано Vercel, живе підключення, реліз Mac-апки).
-
-## [2026-11-02] capture | module.build: Privacy/Terms і підпис Mac-апки
-
-Сторінки й підпис зроблено в гілках, не викочено ([raw](../raw/notes/2026-11-02-module-build-legal-pages-and-mac-signing.md)). Оновлено [[module-build-log]], [[waiting]].
-
-## [2026-11-02] capture | module.build: ADE як спільна кімната
-
-Рішення [[2026-11-02-module-build-ade-shared-room]] і етап 1 у гілці ([raw](../raw/notes/2026-11-02-module-build-ade-shared-room.md)). Оновлено [[module-build-log]], [[waiting]], index.
-
-## [2026-11-02] capture | module.build: ADE Team/Local projects і worktree на людину
-
-Етап 2 рішення [[2026-11-02-module-build-ade-shared-room]] ([raw](../raw/notes/2026-11-02-module-build-ade-team-projects.md)). Оновлено [[module-build-log]], [[waiting]] (етап 2 закреслено), рішення («Стан»). me.md — без змін: це хід проекту, не нове про Богдана.
-
-## [2026-11-02] capture | module.build: ADE відкриває PR через GitHub агенції
-
-Етап 3 рішення [[2026-11-02-module-build-ade-shared-room]] ([raw](../raw/notes/2026-11-02-module-build-ade-pull-requests.md)). Оновлено [[module-build-log]], [[waiting]] (етапи 2–3 закреслено, додано дозвіл застосунку і branch protection), рішення («Стан»). me.md — без змін: хід проекту.
-
-## [2026-11-02] capture | module.build: GitHub App може відкривати PR
-
-Богдан дав застосунку «Pull requests: Read and write» — «зробив»; API `/apps/module-build` показує `pull_requests: write`. Оновлено [[waiting]].
-
-## [2026-11-02] capture | module.build: викочено 1.2.4 і спільну кімнату ADE
-
-Push `523c236..d9817af`, деплой сервера, Mac-апка 1.2.4 на сервері ([raw](../raw/notes/2026-11-02-module-build-rollout-1-2-4.md)). Оновлено [[module-build]] («Зараз»), [[module-build-log]], [[waiting]] (викочування закреслено, додано адмінку), рішення [[2026-11-02-module-build-ade-shared-room]]. me.md — без змін: хід проекту.
-
-## [2026-11-02] capture | module.build: Vercel Integration створено
-
-Slug `module-build`, Unlisted, ключі на сервері ([raw](../raw/notes/2026-11-02-module-build-vercel-integration.md)). Оновлено [[module-build]] («Зараз»), [[module-build-log]], [[waiting]] (пункт Vercel закреслено). me.md — без змін: хід проекту.
-
-## [2026-11-02] capture | module.build: викочено 6a08581 і Mac-апку 1.2.7
-
-Запит доступу, гості за посиланням, робота сусідньої сесії; міграція 0019, 1.2.7 на сервері ([raw](../raw/notes/2026-11-02-module-build-rollout-1-2-7.md)). Оновлено [[module-build]] («Зараз»), [[module-build-log]], [[waiting]] (два нові питання). me.md — без змін: хід проекту.
-
-## [2026-11-02] capture | module.build: викочено 1d96345 і Mac-апку 1.2.8
-GitHub Connect знаходить застосунок, уже встановлений на організації; панель Projects в ADE; коміти сусідньої сесії.
-Після релізу, не викочено: ⌘\ для доків ADE, поле AI без стрибка. Джерело: `raw/notes/2026-11-02-module-build-rollout-1-2-8.md`.
-
-## [2026-11-02] capture | module.build: викочено 9e6cdb8 і Mac-апку 1.2.9
-Імпорт репозиторіїв агенції прямо в ADE; панель Projects переробено за розмірами дизайну (1.2.8 цього не робила).
-me.md — без змін: хід проекту. Джерело: `raw/notes/2026-11-02-module-build-rollout-1-2-9.md`.
-
-## [2026-11-02] capture | module.build: викочено bf75dfe і Mac-апку 1.2.10
-New project / From GitHub в ADE з питанням про дизайн-проект, Sources в AI-чаті; зниклий чат розслідувано, фікс і ⌘\
-для панелей — у гілці, не викочено. me.md — без змін: хід проекту. Джерело: `raw/notes/2026-11-02-module-build-rollout-1-2-10.md`.
-
-## [2026-11-02] capture | module.build: ривки на Z-зумі й затримка видалення
-Причина — локальна копія перемальовувала весь файл на кожен запис; виправлено в `d31ef63`, не викочено. Чорний кадр
-не відтворився. me.md — без змін: хід проекту. Джерело: `raw/notes/2026-11-02-module-build-zoom-and-delete-lag.md`.
-
-## [2026-11-02] capture | module.build: викочено d31ef63
-Z-зум, перемальовка великого файлу, збереження чату, ⌘\ — на проді. me.md — без змін: хід проекту.
-
-## [2026-11-02] capture | module.build: 1.2.11 (старий Claude Code) і гілки колег в ADE
-Причина «не можуть підключити Claude» — старі версії Claude Code; фікс у 1.2.11. Гілки колег — сервер і форк готові,
-не викочено. me.md — без змін: хід проекту. Джерело: `raw/notes/2026-11-02-module-build-claude-versions-and-team-branches.md`.
-
-## [2026-11-02] capture | module.build: чому інколи «save failed»
-Переглядач і пізні відповіді сервера; заміри запису на проді (9–40 мс). Фікси в гілці, не викочено. me.md — без змін:
-хід проекту. Джерело: `raw/notes/2026-11-02-module-build-save-failed.md`.
-
-## [2026-11-02] capture | module.build: Storage, прибирання картинок, викатка 566331a
-Чому росте Storage (картинки ніколи не видалялись); нове прев'ю видаляє старе, щоденне прибирання 30+ днів; викочено
-разом із фіксами «save failed». me.md — без змін: хід проекту. Джерело: `raw/notes/2026-11-02-module-build-storage-and-rollout.md`.
-
-## [2026-11-02] capture | module.build: викатка 027988e і Mac-апка 1.2.13
-Scale (K), Auto layout як у Figma, відступи на великих сторінках, History у меню, бейдж людей; гілки колег не викочено
-(ADE та сама, що в 1.2.11). me.md — без змін: хід проекту. Джерело: `raw/notes/2026-11-02-module-build-rollout-1-2-13.md`.
-
-## [2026-11-02] capture | module.build: таби й ADE під акаунт, зум без миготіння, 1.2.14
-Кожен акаунт у Mac-апці має свої таби й свої Team-проекти в ADE; дві причини миготіння зуму виправлено; викочено
-`5301411` і 1.2.14. me.md — без змін: хід проекту. Джерело: `raw/notes/2026-11-02-module-build-accounts-1-2-14.md`.
-
-## [2026-11-03] capture | module.build: картинки без миготіння, назви бордів, Figma на вільне місце, AI place/arrange
-Три коміти поверх `5301411`, не викочені. me.md — без змін: хід проекту. Джерело: `raw/notes/2026-11-03-module-build-image-swap-names-figma-placement.md`.
-
-## [2026-11-03] capture | module.build: клік по верхньому шару, чат без сміття імпорту, помічники AI
-Чотири коміти до `b3263a2`, не викочені. me.md — без змін: хід проекту. Джерело: `raw/notes/2026-11-03-module-build-click-top-chat-trim-team.md`.
-
-## [2026-11-03] capture | module.build: викочено b3263a2
-Вісім змін дня на проді, рушій fdfa577f98e8. me.md — без змін: хід проекту.
-
-## [2026-11-03] capture | module.build: Mac-апка 1.2.15, огляд файлу-гайдбука
-`93a64f8` на проді, апка 1.2.15 опублікована. me.md — без змін: хід проекту. Джерело: `raw/notes/2026-11-03-module-build-1215-agent-busy-file-review.md`.
-
-## [2026-11-03] capture | module.build: сторінки без просвічування, чат зберігає текст
-Два коміти до `f2d6879`, не викочені. me.md — без змін: хід проекту. Джерело: `raw/notes/2026-11-03-module-build-page-switch-chat-keep.md`.
-
-## [2026-11-03] capture | module.build: стрілка сторінок біля Layers, імена помічників
-Два коміти до `df9f5c5`, не викочені. me.md — без змін: хід проекту. Джерело: `raw/notes/2026-11-03-module-build-tab-pages-agent-names.md`.
-
-## [2026-11-03] capture | module.build: помічники «Thinking», чат понад 64 МБ
-Картинки кроків роздували чат; помічники не закривались після перезапуску; `d6a7e0e`, не викочено.
-
-## [2026-11-03] capture | module.build: піксельність і зникання фото при зумі
-Бюджет копій фото рахував квадрат на крок більший; фото за екраном вивантажувались; `d456c82`, не викочено.
-
-## [2026-11-03] capture | module.build: меню чатів
-Новий чат у списку, три крапки з видаленням, без очищення історії; `06b5cec`, не викочено.
-
-## [2026-11-03] capture | module.build: викочено `06b5cec`
-Сім комітів дня (сторінки, чат, стрілка, помічники, фото при зумі, меню чатів) запушено й задеплоєно.
-
-## [2026-11-03] capture | module.build: нотатки 1.2.16 чекають збірки
-`0c07031` локально; пуш разом із наступною збіркою Mac-апки.
-
-## [2026-11-03] capture | module.build: режими «Design:» в AI-чаті
-`6cfee1a`, не запушено; нотатки 1.2.16 тепер `7950975`.
-
-## [2026-11-03] capture | module.build: режими «Design:» як способи думати
-`198fd25`, не запушено; нотатки 1.2.16 тепер `0d49a3c`.
-
-## [2026-11-03] capture | module.build: агент бачить усі сторінки
-Знімок і рецензія агента працюють з будь-якою сторінкою (другий рушій, `090c4e3`, не запушено); ідея режиму шаблонів-прикладів — у [[waiting]].
-Сире: `raw/notes/2026-11-03-module-build-agent-eyes-offpage.md`.
-
-## [2026-11-03] capture | module.build: план якості генерації агента
-Прийнято план ([[module-build-agent-quality]]) і рішення ([[2026-11-03-module-build-agent-quality-measured]]): мірило до/після, інша мова малювання, приклади, перевірки, відбір, блоки, навчання, фото.
-me.md не змінював: це робочий план продукту, а не новий стан Богдана. Сире: `raw/notes/2026-11-03-module-build-agent-quality-plan.md`.
-
-## [2026-11-03] capture | module.build: «Забули пароль?»
-Зроблено й перевірено e2e, не викочено (`decd294`); пам'ять проекту поставлено на паузу. me.md не змінював: робоча функція продукту.
-Сире: `raw/notes/2026-11-03-module-build-forgot-password.md`.
-
-## [2026-11-03] capture | module.build: картка підключення на два таби; поширений файл у дзвіночку
-`3d005db` і `35a32c4`, e2e зелені, не викочено. me.md не змінював: робочі функції продукту.
-Сире: `raw/notes/2026-11-03-module-build-connect-tabs-share-bell.md`.
-
-## [2026-11-03] capture | module.build: пам'ять проекту не засмічується
-`7a37783`, e2e і юніт-тести зелені, не викочено. me.md не змінював: робоча функція продукту.
-Сире: `raw/notes/2026-11-03-module-build-memory-lean.md`.
-
-## [2026-11-04] capture | module.build: уся пам'ять заново раз на 20 повідомлень
-`7c4e392`, тести й e2e зелені, не викочено. me.md не змінював: робоча функція продукту.
-Сире: `raw/notes/2026-11-04-module-build-memory-refresh.md`.
-
-## [2026-11-04] capture | module.build: викочено `e4b8588` і Mac-апка 1.2.16; фрейм у борді й панель шарів
-Шість змін на проді, 1.2.16 опублікована; `e65b041`, `1edf86a` не викочено. Суперечність: прокрутку шарів просив 2026-11-02,
-тепер прибрати. me.md не змінював: робота над продуктом.
-Сире: `raw/notes/2026-11-04-module-build-rollout-1-2-16.md`.
-
-## [2026-11-04] capture | module.build: картка файлу при наведенні на таб
-`6e20b13` на feat/tab-peek, не викочено; дійде лише з Mac-апкою 1.2.17 — питання в waiting. me.md не змінював:
-робота над продуктом. Сире: `raw/notes/2026-11-04-module-build-tab-peek.md`.
-
-## [2026-11-05] query | module.build: зв'язок папки проекту з гітом в ADE
-З коду `e4b8588` і форку `ed2101bf`. Збережено: [[2026-11-05-module-build-ade-git]].
-
-## [2026-11-05] capture | module.build: агент у чаті відповідає коротко
-`e06b4ef`, не викочено. me.md не змінював: робота над продуктом.
-Сире: `raw/notes/2026-11-05-module-build-agent-brief-replies.md`.
-
-## [2026-11-05] capture | module.build: плашка оновлення у веб-апці; фото HEIC
-`9799043`, `c77741a`, не викочено; HEIC через libheif у браузері замість сервера. me.md не змінював: робота над продуктом.
-Сире: `raw/notes/2026-11-05-module-build-web-update-heic.md`.
-
-## [2026-11-05] capture | module.build: фото лише обводкою, поки не перезавантажиш
-`7f8b00a`, не викочено: учасники команди не бачили фото файлу з 2026-11-02; невдалий запит фото не повторювався.
-Питання про шар 720×1280 у waiting закрите. me.md не змінював: робота над продуктом.
-Сире: `raw/notes/2026-11-05-module-build-photos-vanish.md`.
-
-## [2026-11-05] query | Як Figma працює з фото і що взяти в module.build
-Відповідь: [[2026-11-05-figma-photos-vs-module-build]] (довідка Figma + огляд 2026-11-04 + код `e4b8588`). Два питання в waiting.
-
-## [2026-11-05] capture | module.build: фото як у Figma — малі копії, нове фото одразу, однакові фото одним файлом
-`7f2360a`, `a30ca97`, `ddda778`, не викочено. Межа 4096 px — нове питання в waiting, пункт «що робити» закреслено.
-me.md не змінював: робота над продуктом. Сире: `raw/notes/2026-11-05-module-build-photos-like-figma.md`.
-
-## [2026-10-22] ingest | module.build — пакет 26h–26l: решта агента
-
-`52a4f35`…`c682155`: пакет 26 закрито (21 з 21), лишилось 205. Джерело: `raw/projects/penpot-ai/2026-10-22-package26-rest-agent.md`.
-Оновлено remaining-scope/parity/project log/hub/me/waiting/index; нового рішення на кілька проєктів чи теми нема. Нове питання — схема робочої бази.
-qmd refresh пропущено: колекція дивиться на основний checkout (там чужа гілка), правки в worktree гілки ingest/module-build-executable-architecture.
-
-## [2026-10-22] ingest | module.build — пакет 27a–27d: Edit / Preview і дошка
-
-`56e1948`…`d16aeab`: 31 з 86 пунктів пакета 27, лишилось 174. Джерело: `raw/projects/penpot-ai/2026-10-22-package27-preview-and-board.md`.
-Оновлено remaining-scope/project log/hub/me/waiting (прогрес у питаннях про клавіші дошки й S)/index; нового рішення на кілька проєктів чи теми нема.
-Хаб module-build — 487 рядків (понад ~150): винесення історії не робив у цій сесії. qmd refresh пропущено: колекція дивиться на основний checkout з чужою гілкою.
-
-## [2026-10-22] ingest | module.build — пакет 27e–27i: режим Animate
-
-`3b55768`…`afdd355`: 45 з 86 пунктів пакета 27, лишилось 160. Джерело: `raw/projects/penpot-ai/2026-10-22-package27-animate.md`. Оновлено remaining-scope/project log/hub/me/index;
-нового рішення на кілька проєктів, теми чи питання до Богдана нема. Хаб module-build довший за ~150 рядків (винесення не робив). qmd refresh пропущено: колекція дивиться на основний checkout з чужою гілкою.
-
-## [2026-10-22] ingest | module.build — пакет 27j–27l: вікна кривих, агент, збереження анімацій
-
-`39b41bb`…`ccf149d`: 54 з 86 пунктів пакета 27, лишилось 151. Джерело: `raw/projects/penpot-ai/2026-10-22-package27-animate-curves-and-store.md`. Оновлено remaining-scope/project log/hub/me/index;
-нового рішення на кілька проєктів, теми чи питання до Богдана нема (#105 уже чекає рішення про імпорт). qmd refresh пропущено: колекція дивиться на основний checkout з чужою гілкою.
-
-## [2026-10-23] ingest | module.build — пакет 27m–27q: Pen 3D, контекст Sitemap, Nodes, Slides
-
-`0b7a5bd`…`7ab594d`: 85 з 86 пунктів пакета 27, лишилось 120. Джерело: `raw/projects/penpot-ai/2026-10-23-package27-pen3d-sitemap-nodes-slides.md`. Оновлено remaining-scope/project log/hub/me/index;
-нового рішення на кілька проєктів, теми чи питання до Богдана нема (Pen3D#86, #102, Animate#105 уже чекають). qmd refresh пропущено: колекція дивиться на основний checkout з чужою гілкою.
-
-## [2026-10-23] ingest | module.build — тема, handoff і наступний крок після 27q
-
-Дописано до попереднього запису: [[old-checks-find-bugs]] (вид Nodes після reload, інерція камери, непомітно червоний `nodes.mjs`), handoff (893 тести, `nodes.mjs` можна ганяти, `fixtures/documents.mjs`), «Наступний крок» хабу, сміття картинок у сховищі — до Board#72. qmd refresh пропущено з тієї ж причини.
-
-## [2026-10-24] ingest | module.build — виправлення знахідок аудиту
-
-Джерело `raw/projects/penpot-ai/2026-10-24-audit-fixes.md`; оновлено [[module-build-next-audit]], хаб, журнал проєкту, [[waiting]] (#3, #32, продовження), [[me]]. Рішення на кілька проєктів нема. Теми нема: два баги, знайдені новими тестами, з одного джерела, а [[old-checks-find-bugs]] — про старі перевірки. qmd refresh пропущено: колекція дивиться на основний checkout з чужою гілкою.
-
-## [2026-10-24] ingest | module.build — друга порція аудиту
-
-Джерело `raw/projects/penpot-ai/2026-10-24-audit-fixes-2.md` (рішення Богдана по #32 і «так продовжуй» — дослівно); оновлено [[module-build-next-audit]], хаб,
-журнал проєкту, [[waiting]] (#32 і «продовжувати?» закреслено), [[me]]. Рішення на кілька проєктів нема (бюджет
-файлу — лише module.build). Теми нема: нового патерну у двох джерелах не проступило. qmd не оновлено:
-колекція дивиться на основний checkout з іншою гілкою.
-
-## [2026-10-24] ingest | module.build — пакет 27 закрито, пакет 29 клавіші
-
-Джерело `raw/projects/penpot-ai/2026-10-24-package27-29-keys.md`; оновлено [[module-build-remaining-scope]] (8 позначок, лишилось 113), хаб, журнал проєкту, [[me]].
-Рішень на кілька проєктів нема; тем нема; [[waiting]] без змін. qmd не оновлено (колекція на іншому checkout).
-
-## [2026-10-24] ingest | module.build — пакет 29, меню робочого простору
-
-Джерело `raw/projects/penpot-ai/2026-10-24-package29-workspace-menus.md`; оновлено [[module-build-remaining-scope]] (11 позначок, лишилось 102), хаб, журнал проєкту, [[me]], [[waiting]] (нове питання — відновлення бібліотечного компонента; до схеми робочої бази дописано стовпці 0003).
-Рішень на кілька проєктів нема (обидва відступи — у межах проєкту); тем нема. qmd не оновлено (колекція на іншому checkout).
-
-## [2026-10-24] ingest | module.build — пакет 29, меню бічної панелі, dashboard, перегляду
-
-Джерело `raw/projects/penpot-ai/2026-10-24-package29-sidebar-dashboard-viewer.md`; оновлено [[module-build-remaining-scope]] (17 позначок, лишилось 85), хаб, журнал проєкту, [[me]], [[waiting]] (нове питання — імпорт токенів додає, а не замінює).
-Рішень на кілька проєктів нема; тем нема. Дві поправки до аудиту (5#2, 3#17) — у джерелі. qmd не оновлено (колекція на іншому checkout).
-
-## [2026-10-24] ingest | module.build — пакет 29, панелі Design і піпетка
-
-Джерело `raw/projects/penpot-ai/2026-10-24-package29-design-panels.md`; оновлено [[module-build-remaining-scope]] (16 позначок, лишилось 69), хаб, журнал проєкту, [[me]], [[waiting]] (нове питання — змінна на групі).
-Рішень на кілька проєктів нема; тем нема. У джерелі — поправка до аудиту (F#16, F#22 частково вже були з `de634bd`) і до мого звіту («14 з 14» було хибно). qmd не оновлено (колекція на іншому checkout).
-
-## [2026-10-24] ingest | module.build — пакет 29, інші панелі
-
-Джерело `raw/projects/penpot-ai/2026-10-24-package29-other-panels.md`; оновлено [[module-build-remaining-scope]] (6 позначок, лишилось 63), хаб, журнал проєкту, [[me]].
-[[waiting]] без змін: нових відступів від Penpot нема, лише обмеження (у джерелі). Рішень на кілька проєктів і тем нема. qmd не оновлено (колекція на іншому checkout).
-
-## [2026-10-24] ingest | module.build — пакет 29, оболонка й полотно
-
-Джерело `raw/projects/penpot-ai/2026-10-24-package29-chrome-canvas.md`; оновлено [[module-build-remaining-scope]] (34 позначки, лишилось 29), хаб, журнал проєкту, [[me]].
-[[waiting]] без змін: відступи від старого модуля (Chrome#6 без порталу, Chrome#70 без альфи) — за джерелом, рішень не потребують. Рішень на кілька проєктів і тем нема. qmd не оновлено (колекція на іншому checkout).
-
-## [2026-10-24] ingest | module.build — пакет 29, агент і питання про картинки
-
-Джерело `raw/projects/penpot-ai/2026-10-24-package29-agent-board.md`; оновлено [[module-build-remaining-scope]] (2 позначки, лишилось 27), хаб, журнал проєкту, [[me]].
-[[waiting]]: два нові питання (Board#69 межа 20/10 МБ, Board#72 прибирання невикористаних картинок). Рішень на кілька проєктів і тем нема. qmd не оновлено (колекція на іншому checkout).
-
-## [2026-10-24] ingest | module.build — пакет 28a–d, дані старого модуля
-
-Джерело `raw/projects/penpot-ai/2026-10-24-package28-old-module-data.md`; оновлено [[module-build-remaining-scope]] (6 пунктів і кроки 28a, 28b, 28d; лишилось 21), хаб, журнал проєкту, [[me]].
-[[waiting]]: у рішенні 11 позначено, що дані шарів уже пишуться в запропонованій формі. Рішень на кілька проєктів і тем нема. qmd не оновлено (колекція на іншому checkout).
-
-## [2026-10-24] ingest | module.build — пакет 28e і втрата шарів сторінки-дубліката
-
-Джерело `raw/projects/penpot-ai/2026-10-24-package28e-tokens.md`; оновлено [[module-build-remaining-scope]] (Patch#14 і крок 28e; лишилось 20), хаб, журнал проєкту, [[me]].
-Нових питань до мене нема ([[waiting]] без змін). Рішень на кілька проєктів і тем нема. qmd не оновлено (колекція на іншому checkout).
-
-## [2026-10-24] ingest | module.build — пакет 28f, картинки дошки й Nodes у .penpot
-
-Джерело `raw/projects/penpot-ai/2026-10-24-package28f-page-pictures.md`; оновлено [[module-build-remaining-scope]] (крок 28f; лишилось 20), хаб, журнал проєкту, [[me]].
-Нових питань до мене нема ([[waiting]] без змін). Рішень на кілька проєктів і тем нема. qmd не оновлено (колекція на іншому checkout).
-
-## [2026-10-25] ingest | module.build — пакет 28c, дані сторінок у носіях старого модуля
-
-Джерело `raw/projects/penpot-ai/2026-10-25-package28c-carriers-export.md`; оновлено [[module-build-remaining-scope]] (крок 28c; лишилось 20), хаб, журнал проєкту, [[me]], [[waiting]] (рішення 11 — за пропозицією, чекає підтвердження).
-Рішень на кілька проєктів і тем нема. qmd не оновлено (колекція на іншому checkout).
-
-## [2026-10-25] ingest | module.build — пакет 28g, пробний прогін переносу
-
-Джерело `raw/projects/penpot-ai/2026-10-25-package28g-dry-run.md`; оновлено [[module-build-remaining-scope]] (28g: `--dry-run` ✅, запис чекає рішень), хаб, журнал проєкту, [[me]], [[waiting]] (прогін від акаунта Богдана дасть числа для рішень 4, 6, 7).
-Рішень на кілька проєктів і тем нема. qmd не оновлено (колекція на іншому checkout).
-
-## [2026-10-26] ingest | module.build — аудит 17, проксі бічного браузера
-
-Джерело `raw/projects/penpot-ai/2026-10-26-audit17-proxy.md`; оновлено [[module-build-next-audit]] (17 закрито, відкрита лише 3), хаб, журнал проєкту, [[me]]. Нових питань нема: Богдан сказав пункти з рішеннями лишити.
-Рішень на кілька проєктів і тем нема. qmd не оновлено (колекція на іншому checkout).
-
-## [2026-10-26] ingest | module.build — повний e2e-прогін, меню; capture — Blender у Pen 3D
-
-Джерела `raw/projects/penpot-ai/2026-10-26-full-regression-menu.md` і `raw/notes/2026-10-26-blender-3d-modes.md`; оновлено хаб, журнал проєкту, [[module-build-pen3d]] (розділ Blender), [[me]], [[waiting]] (нове: два режими 3D з Blender).
-Рішень на кілька проєктів нема; тема «ШІ керує зовнішнім інструментом» поки одне джерело. qmd не оновлено.
-
-## [2026-10-26] ingest | module.build — 16 незвірених знахідок аудиту
-
-Джерело `raw/projects/penpot-ai/2026-10-26-audit-remaining-16.md`; оновлено [[module-build-next-audit]] (13 виправлено, відкриті 3, 19, 38), хаб, журнал проєкту, [[me]] (виправлено неточне «закрито, крім #3»), [[waiting]] (нове: #19, undo для Claude).
-Рішень на кілька проєктів нема; тема «звіт "закрито" рахує лише взяте» — одне джерело, сторінки в themes/ не роблю. qmd не оновлено (колекція на іншому checkout).
-
-## [2026-10-28] capture | module.build — дані старого модуля не переносимо
-
-Джерело `raw/notes/2026-10-28-module-build-no-data-move.md`; оновлено [[waiting]] (пакет 28 і питання (6) від 15.10 вирішені), [[module-build-remaining-scope]] (28g-запис, 28h, заморозка відпали), хаб, журнал проєкту, [[me]].
-Рішення стосується лише module.build, сторінки в decisions/ не роблю; тем нема. qmd не оновлено (колекція на іншому checkout).
-
-## [2026-10-28] capture | module.build-next запушено
-
-Джерело `raw/notes/2026-10-28-module-build-push.md`; оновлено [[waiting]] (питання про push від 15.10 закрито), хаб. Гілку wiki теж запушено на прохання Богдана, без PR.
-
-## [2026-10-29] capture | module.build — ролі й ключі Claude
-
-Джерело `raw/notes/2026-10-28-module-build-roles-claude-keys.md`; оновлено [[waiting]] (аудит #3 закрито, нове питання про push), [[module-build-next-audit]], хаб, журнал проєкту, [[me]].
-Рішення стосується лише module.build — без сторінки в decisions/, тем нема. qmd не оновлено (колекція на іншому checkout).
-
-## [2026-10-29] capture | module.build — артефакти полотна і фокус
-
-Джерело `raw/notes/2026-10-29-module-build-canvas-artifacts.md`; оновлено [[waiting]] (питання про push — тепер 4 коміти), хаб, журнал проєкту,
-[[module-build-renderer]], [[me]] («Зараз»).
-Рішень і тем нема. qmd не оновлено (колекція на іншому checkout).
-
-## [2026-10-29] capture | module.build — SDD і спека ключів Claude
-
-Джерело `raw/notes/2026-10-29-module-build-specs.md`; оновлено [[waiting]] (push — тепер 5 комітів), хаб, журнал проєкту. [[me]] не змінював: «Зараз»
-уже про module.build, це уточнення. Сторінки в decisions/ нема: Богдан відповів лише на «дописати спеку ключів»,
-не на спосіб роботи загалом. qmd не оновлено (колекція на іншому checkout).
-
-## [2026-10-29] capture | module.build — другий аудит і виправлення всіх знахідок
-
-Джерело `raw/notes/2026-10-29-module-build-audit-2.md`; нова сторінка [[module-build-audit-2026-10-29]]; оновлено хаб
-(«Зараз»), журнал проєкту, [[module-build-next-audit]] (лінк далі), [[waiting]] (push — тепер 9 комітів, міграція 0005 і
-підтвердження адрес), [[me]], [[index]]. Рішень у decisions/ нема (Богдан сказав виправити все — це виконання, не вибір).
-qmd не оновлено (колекція на іншому checkout).
-
-## [2026-10-29] capture | module.build — push після другого аудиту
-
-Джерело `raw/notes/2026-10-29-module-build-push-2.md`; у [[waiting]] закреслено пункт про push (лишилось: міграція 0005 і
-підтвердження адрес до деплою), оновлено хаб і [[me]].
-
-## [2026-10-29] capture | module.build — цілі пікселі при зміні розміру
-
-Джерело `raw/notes/2026-10-29-module-build-pixel-snap.md`; оновлено хаб («Зараз») і журнал проєкту. Рішень і тем нема;
-у [[waiting]] нічого нового (push — коли скаже).
-
-## [2026-10-29] query+capture | module.build — які рішення лишились; глядачі й ключ Claude
-
-Богдан спитав, які рішення ще за ним — відповідь зібрана з [[waiting]] (22 рішення в трьох групах, без «подивись у
-браузері»); не збережено в answers/, бо це перелік однієї сторінки. Одне вирішено одразу: глядачі не витрачають ключ
-команди — `raw/notes/2026-10-29-module-build-viewers-no-claude.md`, `8f7fb0f`; у [[waiting]] пункт додано як вирішений,
-застарілий пункт про відсутність запрошень (13.10) закреслено; оновлено хаб і журнал проєкту.
-
-## [2026-10-29] capture | module.build — dev-база на push: «все гуд»
-
-Пункт «схема робочої бази» (22.10) пояснено й закрито: dev на `drizzle-kit push`, продакшн міграціями —
-`raw/notes/2026-10-29-module-build-dev-db-push-ok.md`; [[waiting]], хаб і журнал проєкту оновлено.
-
-## [2026-10-29] capture | module.build — нічна запечатана копія поза сервером
-
-Рішення про off-host backup (17.10) закрито: «добре давай роби» → `acbae0e` (`scripts/backup.sh`, `restore.sh`,
-systemd, спека, README) — `raw/notes/2026-10-29-module-build-backup-offhost.md`; [[waiting]], хаб і журнал оновлено.
-
-## [2026-10-29] capture | module.build — пошта сервера через Resend
-
-Рішення 15.10 про пошту для деплою закрито: «так буде Resend» → `ea58a66` (`.env.example`, README «Mail»,
-`scripts/mail-check.ts`) — `raw/notes/2026-10-29-module-build-mail-resend.md`; домен відправника — нове в [[waiting]].
-
-## [2026-10-29] capture | module.build — дроби під час малювання: бейдж округлює наживо
-
-Богдан: «всеодно бачу дробні значення коли малюю розмір» → `a581077` (`drawing()` округлює під час тягнення; e2e з
-бейджем на дробовому зумі) — `raw/notes/2026-10-29-module-build-pixel-snap-2.md`; хаб і журнал оновлено.
-
-## [2026-10-29] capture | module.build — кільце фокусу лише з клавіатури; вкладка клацнута ще раз закриває панель
-
-Богдан зі скріншотом рейки → `0212028` (клас `kbd`, кільце браузера вимкнено для кнопок; toggle обраної вкладки;
-theme-a11y і 15 e2e-скриптів) — `raw/notes/2026-10-29-module-build-focus-ring-tab-toggle.md`; хаб і журнал оновлено.
-
-## [2026-10-29] capture | module.build — кнопка меню клацнута ще раз закриває його; пробіл показує Hand
-
-Богдан: «не бачу імплементації» (меню й поповери, не вкладки) і пробіл «як у Figma» → `1512739` (`useDismiss`
-закриває після кліку кнопки; `onGrab` для курсора й рейки; повернуто віддачу фокусу) —
-`raw/notes/2026-10-29-module-build-menu-toggle-space-hand.md`; хаб і журнал оновлено.
-
-## [2026-10-29] capture | module.build — пробіл натискав сфокусовану вкладку
-
-«пробіл всеодно не працює і тригерить відкривання панелей» → `7954237` (натискання поза кнопкою знімає фокус; e2e
-tools) — `raw/notes/2026-10-29-module-build-space-focus.md`; хаб і журнал оновлено.
-
-## [2026-10-29] capture | module.build — dev-сервер упав під 5 ГБ логу
-
-Збереження документа видаленого файлу повторювалось кожні 1,5 с (моя правка `daa457b` не впізнавала сиру помилку
-Postgres) → `157ec61` — `raw/notes/2026-10-29-module-build-deleted-file-store-loop.md`; хаб і журнал оновлено.
 
 ## [2026-10-30] capture | module.build — курсор обертання меншим, як у Figma
 
@@ -3277,6 +2982,19 @@ Postgres) → `157ec61` — `raw/notes/2026-10-29-module-build-deleted-file-stor
 
 `raw/notes/2026-10-31-module-build-claude-on-live-site.md` → [[module-build-log]]. Нових питань нема; хаб і `me.md` без змін (виправлення мосту).
 
+## [2026-11-01] capture | matviiv.design — головна за Figma 7735, 3D-шахи, Products, промо Otie
+
+Та сама сесія, що й аудит, з вечора 2026-10-29 до ночі 2026-11-01, запит «зафіксуй все у wiki що ми зробили».
+Записано [raw](../raw/projects/matviiv-design/2026-11-01-home-rebuild-chess-products.md): запити Богдана дослівно, коміти гілок `feat/layout-7735-807` (`ec17231..899d875`) і `feat/chess-3d` (`fe5bf6b..c6ade6c`), шлях стилю шахів, перевірки, відкрите. Нічого не запушено.
+
+## [2026-11-01] ingest | matviiv.design — нова головна, рішення про 3D-модель
+
+[[matviiv-design-log]]: запис 2026-11-01. [[matviiv-design]]: «Зараз» і «Наступний крок» на 2026-11-01. Чесно позначено, що Lighthouse 100 з аудиту міряно на старій головній, а `SPEC.md` її й описує.
+Рішення [[2026-11-01-open-source-3d-asset-over-hand-built]]: Богдан сам попросив відкриту дошку замість зібраної Claude. Рішення стосується способу роботи, бо збігається з правилом «зрілі бібліотеки для складного UI».
+Тема [[parallel-claude-sessions]]: приклад 2026-11-01, окремі worktree для сайту й wiki. [[me]]: «Зараз», рядок проекту, теми, питання. [[waiting]]: сім нових питань по matviiv.design, рух у двох старих (знімок `ec17231`, worktree).
+Кандидат у теми, не створено: «новий напрям на окремій гілці», бо 3D-шахи пішли на окрему гілку на прохання Богдана. Другий можливий приклад — гілка realistic у paper-dream, але чи її просив Богдан, тут не перевірено. Розглянути на lint.
+Пошук: запис зроблено в worktree `~/matviiv-llm-wiki-matviiv-design` на гілці `ingest/matviiv-design-home-2026-11-01`, бо основний checkout wiki на гілці іншої сесії. Колекція qmd дивиться на основний checkout, тож `qmd update` і `embed` не запускались. Переіндексувати після злиття.
+
 ## [2026-11-01] ingest | module.build: плашка підключення Claude і Codex, міст у застосунку
 
 `raw/notes/2026-11-01-module-build-connect-card-helper.md` → [[module-build-log]]; у [[waiting]] — питання про лого й ключ у форку ADE. Хаб і `me.md` без змін (функція продукту).
@@ -3358,6 +3076,158 @@ Postgres) → `157ec61` — `raw/notes/2026-10-29-module-build-deleted-file-stor
 ## [2026-11-01] ingest | module.build: одна вкладка Assets і експорт у HTML
 
 `raw/notes/2026-11-01-module-build-assets-tab-html-export.md` → [[module-build-log]]. Нових питань нема; хаб і `me.md` без змін.
+
+## [2026-11-02] query | module.build аудит доступу та втрати даних
+
+[[2026-11-02-module-build-bug-audit]]: сім відтворених багів на `7459fdf`, immutable evidence і повторно перевірені probes.
+Оновлено module-build hub/log, index і me. Waiting перечитано: нових питань чи рішень користувача немає; виправлення ще не починали.
+
+## [2026-11-02] ingest | module.build локальні виправлення аудиту
+
+`b7265dc`: [[2026-11-02-module-build-bug-audit]] доповнено результатами, UI/access policy та відкритою межею медіа.
+Оновлено hub/log/me/index; waiting перечитано, нових питань до користувача немає. Нових міжпроєктних рішень чи тем цей fix не вводить.
+
+## [2026-11-02] ingest | module.build архітектура та продуктивність
+
+[[2026-11-02-module-build-performance]]: eacfe7a на тій самій гілці; raw before/after, JS-бюджет, 10k/8 diagnostic і тести.
+Оновлено project hub/log, me, index і old-checks-find-bugs; waiting перечитано, нових питань/рішень між проєктами немає.
+Production/SLO не підтверджено. qmd update зупинився на dirty ddd-wiki; matviiv-wiki переіндексовано окремо зі збереженням 16 контекстів.
+
+## [2026-11-02] ingest | module.build наступні зміни архітектури
+
+[[2026-11-02-module-build-architecture-research]]: дві проби, source/AST graph і план 952ce67; runtime не змінено.
+Оновлено hub/log, попередній огляд, me, theme та index; waiting перечитано, нових питань і прийнятих міжпроєктних рішень немає.
+qmd update заблокований dirty ddd-wiki; для matviiv-wiki використано окреме переіндексування зі збереженням 16 контекстів.
+
+## [2026-11-02] ingest | module.build lifecycle research
+
+[[2026-11-02-module-build-lifecycle-research]]: raw probes, чотири відкриті findings і план; product `e94f46e`, runtime незмінний.
+Оновлено хаб/log/me/index/theme; нових питань і міжпроєктних рішень немає, waiting без змін.
+qmd update заблокований dirty ddd-wiki; matviiv-wiki індексується окремо зі збереженням contexts.
+
+## [2026-11-02] ingest | module.build server media research
+
+[[2026-11-02-module-build-server-media-research]]: raw probes, 4 owned-PG findings, план `26c63f0`; runtime незмінний.
+Оновлено hub/log/me/index/theme; waiting без нових питань, міжпроєктного рішення немає.
+qmd update зупинився на dirty ddd-wiki; matviiv-wiki переіндексовується окремо зі збереженням 16 contexts.
+
+## [2026-11-02] ingest | module.build закриття підтверджених дефектів
+
+[[2026-11-02-module-build-complete-audit-fixes]]: raw/commit `5a10a12`, regression evidence та reviewed adoption без live grants.
+Оновлено hub/log/me/index/theme й історичні огляди; waiting перечитано, нових питань/міжпроєктних рішень немає.
+qmd update зупинився на dirty ddd-wiki; matviiv-wiki переіндексовується окремо зі збереженням 16 контекстів.
+
+## [2026-11-02] ingest | module.build виміряні оптимізації
+
+[[2026-11-02-module-build-measured-optimization]]: raw benchmark records і commit `a17d75b`; 1102 tests та 8 capacity profiles PASS.
+Оновлено hub/log/me/index/theme і попередній огляд; waiting перечитано, нових питань або міжпроєктних рішень немає.
+qmd update блокує dirty ddd-wiki; matviiv-wiki переіндексовується окремо зі збереженням 16 контекстів.
+
+## [2026-11-02] ingest | module.build ресурси одного сервера
+
+[[2026-11-02-module-build-single-server-resources]]: raw і `fc5c797`, LOD/GPU/exports/admission,1114 tests і8 capacity profiles PASS.
+Оновлено hub/log/me/index/theme/waiting; multi-server поза scope, деплой запитаний і чекає SSH-доступу.
+Міжпроєктного рішення немає; qmd оновлюється зі збереженням16 контекстів.
+
+## [2026-11-02] ingest | module.build підготовка деплою
+
+[[2026-11-02-module-build-deploy-rehearsal]]: `033f993` push, merge main, staging build і перевірена backup/migration rehearsal.
+Live cutover не виконано: 14 legacy pairs без незалежних доказів; user не атестував їх. Оновлено hub/log/me/theme/index/waiting.
+Міжпроєктного рішення немає; qmd оновлюється зі збереженням 16 contexts.
+
+## [2026-11-02] ingest | module.build main push і production deploy
+
+[[2026-11-02-module-build-production-deploy]]: повторний наказ виконано, main/production bd8ecc5; live22/0,ready/public smoke PASS.
+227 assets цілі,14 unverified pairs не adopted. Оновлено hub/log/me/theme/index/waiting; права не атестовано.
+Міжпроєктного рішення немає; qmd оновлюється зі збереженням16 contexts.
+
+## [2026-11-02] query | module.build комерційний потенціал
+
+[[2026-11-02-module-build-commercial-assessment]]: raw із первинними джерелами, платний пілот як гіпотеза; старий selling-огляд позначено історичним.
+Оновлено hub/log/me/theme/index/waiting. Рішення про продаж/тариф не прийнято; billing і runtime незмінні.
+qmd query виконано; індекс оновлюється зі збереженням16 contexts.
+
+## [2026-11-02] capture | module.build: GitHub і Vercel робочого простору
+
+Розмова про девелопера в ADE → рішення й код інтеграцій ([raw](../raw/notes/2026-11-02-module-build-workspace-integrations.md)). Нове: [[2026-11-02-module-build-workspace-integrations]];
+оновлено [[module-build]] («Зараз»), [[module-build-log]], [[waiting]] (три пункти), [[me]] («Зараз»). Тем не додано:
+патерн з одного джерела. qmd не оновлено — правки в окремому worktree.
+
+## [2026-11-02] capture | module.build: інтеграції простору на проді
+
+Ключі GitHub App — 1Password, `main` запушено й задеплоєно, міграція 0012 ([raw](../raw/notes/2026-11-02-module-build-integrations-deploy.md)). Оновлено [[module-build-log]],
+[[module-build]] («Зараз»), [[waiting]] (злиття закреслено, додано Vercel, живе підключення, реліз Mac-апки).
+
+## [2026-11-02] capture | module.build: Privacy/Terms і підпис Mac-апки
+
+Сторінки й підпис зроблено в гілках, не викочено ([raw](../raw/notes/2026-11-02-module-build-legal-pages-and-mac-signing.md)). Оновлено [[module-build-log]], [[waiting]].
+
+## [2026-11-02] capture | module.build: ADE як спільна кімната
+
+Рішення [[2026-11-02-module-build-ade-shared-room]] і етап 1 у гілці ([raw](../raw/notes/2026-11-02-module-build-ade-shared-room.md)). Оновлено [[module-build-log]], [[waiting]], index.
+
+## [2026-11-02] capture | module.build: ADE Team/Local projects і worktree на людину
+
+Етап 2 рішення [[2026-11-02-module-build-ade-shared-room]] ([raw](../raw/notes/2026-11-02-module-build-ade-team-projects.md)). Оновлено [[module-build-log]], [[waiting]] (етап 2 закреслено), рішення («Стан»). me.md — без змін: це хід проекту, не нове про Богдана.
+
+## [2026-11-02] capture | module.build: ADE відкриває PR через GitHub агенції
+
+Етап 3 рішення [[2026-11-02-module-build-ade-shared-room]] ([raw](../raw/notes/2026-11-02-module-build-ade-pull-requests.md)). Оновлено [[module-build-log]], [[waiting]] (етапи 2–3 закреслено, додано дозвіл застосунку і branch protection), рішення («Стан»). me.md — без змін: хід проекту.
+
+## [2026-11-02] capture | module.build: GitHub App може відкривати PR
+
+Богдан дав застосунку «Pull requests: Read and write» — «зробив»; API `/apps/module-build` показує `pull_requests: write`. Оновлено [[waiting]].
+
+## [2026-11-02] capture | module.build: викочено 1.2.4 і спільну кімнату ADE
+
+Push `523c236..d9817af`, деплой сервера, Mac-апка 1.2.4 на сервері ([raw](../raw/notes/2026-11-02-module-build-rollout-1-2-4.md)). Оновлено [[module-build]] («Зараз»), [[module-build-log]], [[waiting]] (викочування закреслено, додано адмінку), рішення [[2026-11-02-module-build-ade-shared-room]]. me.md — без змін: хід проекту.
+
+## [2026-11-02] capture | module.build: Vercel Integration створено
+
+Slug `module-build`, Unlisted, ключі на сервері ([raw](../raw/notes/2026-11-02-module-build-vercel-integration.md)). Оновлено [[module-build]] («Зараз»), [[module-build-log]], [[waiting]] (пункт Vercel закреслено). me.md — без змін: хід проекту.
+
+## [2026-11-02] capture | module.build: викочено 6a08581 і Mac-апку 1.2.7
+
+Запит доступу, гості за посиланням, робота сусідньої сесії; міграція 0019, 1.2.7 на сервері ([raw](../raw/notes/2026-11-02-module-build-rollout-1-2-7.md)). Оновлено [[module-build]] («Зараз»), [[module-build-log]], [[waiting]] (два нові питання). me.md — без змін: хід проекту.
+
+## [2026-11-02] capture | module.build: викочено 1d96345 і Mac-апку 1.2.8
+GitHub Connect знаходить застосунок, уже встановлений на організації; панель Projects в ADE; коміти сусідньої сесії.
+Після релізу, не викочено: ⌘\ для доків ADE, поле AI без стрибка. Джерело: `raw/notes/2026-11-02-module-build-rollout-1-2-8.md`.
+
+## [2026-11-02] capture | module.build: викочено 9e6cdb8 і Mac-апку 1.2.9
+Імпорт репозиторіїв агенції прямо в ADE; панель Projects переробено за розмірами дизайну (1.2.8 цього не робила).
+me.md — без змін: хід проекту. Джерело: `raw/notes/2026-11-02-module-build-rollout-1-2-9.md`.
+
+## [2026-11-02] capture | module.build: викочено bf75dfe і Mac-апку 1.2.10
+New project / From GitHub в ADE з питанням про дизайн-проект, Sources в AI-чаті; зниклий чат розслідувано, фікс і ⌘\
+для панелей — у гілці, не викочено. me.md — без змін: хід проекту. Джерело: `raw/notes/2026-11-02-module-build-rollout-1-2-10.md`.
+
+## [2026-11-02] capture | module.build: ривки на Z-зумі й затримка видалення
+Причина — локальна копія перемальовувала весь файл на кожен запис; виправлено в `d31ef63`, не викочено. Чорний кадр
+не відтворився. me.md — без змін: хід проекту. Джерело: `raw/notes/2026-11-02-module-build-zoom-and-delete-lag.md`.
+
+## [2026-11-02] capture | module.build: викочено d31ef63
+Z-зум, перемальовка великого файлу, збереження чату, ⌘\ — на проді. me.md — без змін: хід проекту.
+
+## [2026-11-02] capture | module.build: 1.2.11 (старий Claude Code) і гілки колег в ADE
+Причина «не можуть підключити Claude» — старі версії Claude Code; фікс у 1.2.11. Гілки колег — сервер і форк готові,
+не викочено. me.md — без змін: хід проекту. Джерело: `raw/notes/2026-11-02-module-build-claude-versions-and-team-branches.md`.
+
+## [2026-11-02] capture | module.build: чому інколи «save failed»
+Переглядач і пізні відповіді сервера; заміри запису на проді (9–40 мс). Фікси в гілці, не викочено. me.md — без змін:
+хід проекту. Джерело: `raw/notes/2026-11-02-module-build-save-failed.md`.
+
+## [2026-11-02] capture | module.build: Storage, прибирання картинок, викатка 566331a
+Чому росте Storage (картинки ніколи не видалялись); нове прев'ю видаляє старе, щоденне прибирання 30+ днів; викочено
+разом із фіксами «save failed». me.md — без змін: хід проекту. Джерело: `raw/notes/2026-11-02-module-build-storage-and-rollout.md`.
+
+## [2026-11-02] capture | module.build: викатка 027988e і Mac-апка 1.2.13
+Scale (K), Auto layout як у Figma, відступи на великих сторінках, History у меню, бейдж людей; гілки колег не викочено
+(ADE та сама, що в 1.2.11). me.md — без змін: хід проекту. Джерело: `raw/notes/2026-11-02-module-build-rollout-1-2-13.md`.
+
+## [2026-11-02] capture | module.build: таби й ADE під акаунт, зум без миготіння, 1.2.14
+Кожен акаунт у Mac-апці має свої таби й свої Team-проекти в ADE; дві причини миготіння зуму виправлено; викочено
+`5301411` і 1.2.14. me.md — без змін: хід проекту. Джерело: `raw/notes/2026-11-02-module-build-accounts-1-2-14.md`.
 
 ## [2026-11-02] ingest | module.build: What's new і системні шрифти
 
@@ -3462,6 +3332,144 @@ Postgres) → `157ec61` — `raw/notes/2026-10-29-module-build-deleted-file-stor
 ## [2026-11-02] ingest | module.build: великі фрейми з Figma частинами
 
 `raw/notes/2026-11-02-module-build-figma-big-frames.md` → [[module-build-log]]. Хаб, `me.md` і [[waiting]] без змін.
+
+## [2026-11-03] query | module.build: економіка сервера
+
+[[2026-11-03-module-build-server-economics]] — read-only probe production`06b5cec`, агрегати SQL/sysstat, публічні ціни й модель retention.
+Оновлено project hub/log/selling, me/waiting/index/theme; нового cross-project рішення немає. Production не змінено; output локальний.
+
+## [2026-11-03] query | module.build: економіка підписок
+
+[[2026-11-03-module-build-subscription-economics]] — явні припущення, розрахунок Decimal, поточні платіжні тарифи й sensitivity.
+Оновлено hub/log/selling/me/waiting/index/theme; нового рішення немає. Тарифи, billing і сервер не змінено.
+
+## [2026-11-03] query | module.build: $7 користувач / $20 адмін
+
+Оновлено [[2026-11-03-module-build-subscription-economics]] за уточненням Богдана; EUR-гіпотези позначено історичними.
+Окремі USD-припущення, комісія за команду, Decimal-перевірки. Hub/log/selling/me/waiting/index/theme узгоджено; billing/server не змінено.
+
+## [2026-11-03] capture | module.build: картинки без миготіння, назви бордів, Figma на вільне місце, AI place/arrange
+Три коміти поверх `5301411`, не викочені. me.md — без змін: хід проекту. Джерело: `raw/notes/2026-11-03-module-build-image-swap-names-figma-placement.md`.
+
+## [2026-11-03] capture | module.build: клік по верхньому шару, чат без сміття імпорту, помічники AI
+Чотири коміти до `b3263a2`, не викочені. me.md — без змін: хід проекту. Джерело: `raw/notes/2026-11-03-module-build-click-top-chat-trim-team.md`.
+
+## [2026-11-03] capture | module.build: викочено b3263a2
+Вісім змін дня на проді, рушій fdfa577f98e8. me.md — без змін: хід проекту.
+
+## [2026-11-03] capture | module.build: Mac-апка 1.2.15, огляд файлу-гайдбука
+`93a64f8` на проді, апка 1.2.15 опублікована. me.md — без змін: хід проекту. Джерело: `raw/notes/2026-11-03-module-build-1215-agent-busy-file-review.md`.
+
+## [2026-11-03] capture | module.build: сторінки без просвічування, чат зберігає текст
+Два коміти до `f2d6879`, не викочені. me.md — без змін: хід проекту. Джерело: `raw/notes/2026-11-03-module-build-page-switch-chat-keep.md`.
+
+## [2026-11-03] capture | module.build: стрілка сторінок біля Layers, імена помічників
+Два коміти до `df9f5c5`, не викочені. me.md — без змін: хід проекту. Джерело: `raw/notes/2026-11-03-module-build-tab-pages-agent-names.md`.
+
+## [2026-11-03] capture | module.build: помічники «Thinking», чат понад 64 МБ
+Картинки кроків роздували чат; помічники не закривались після перезапуску; `d6a7e0e`, не викочено.
+
+## [2026-11-03] capture | module.build: піксельність і зникання фото при зумі
+Бюджет копій фото рахував квадрат на крок більший; фото за екраном вивантажувались; `d456c82`, не викочено.
+
+## [2026-11-03] capture | module.build: меню чатів
+Новий чат у списку, три крапки з видаленням, без очищення історії; `06b5cec`, не викочено.
+
+## [2026-11-03] capture | module.build: викочено `06b5cec`
+Сім комітів дня (сторінки, чат, стрілка, помічники, фото при зумі, меню чатів) запушено й задеплоєно.
+
+## [2026-11-03] capture | module.build: нотатки 1.2.16 чекають збірки
+`0c07031` локально; пуш разом із наступною збіркою Mac-апки.
+
+## [2026-11-03] capture | module.build: режими «Design:» в AI-чаті
+`6cfee1a`, не запушено; нотатки 1.2.16 тепер `7950975`.
+
+## [2026-11-03] capture | module.build: режими «Design:» як способи думати
+`198fd25`, не запушено; нотатки 1.2.16 тепер `0d49a3c`.
+
+## [2026-11-03] capture | module.build: агент бачить усі сторінки
+Знімок і рецензія агента працюють з будь-якою сторінкою (другий рушій, `090c4e3`, не запушено); ідея режиму шаблонів-прикладів — у [[waiting]].
+Сире: `raw/notes/2026-11-03-module-build-agent-eyes-offpage.md`.
+
+## [2026-11-03] capture | module.build: план якості генерації агента
+Прийнято план ([[module-build-agent-quality]]) і рішення ([[2026-11-03-module-build-agent-quality-measured]]): мірило до/після, інша мова малювання, приклади, перевірки, відбір, блоки, навчання, фото.
+me.md не змінював: це робочий план продукту, а не новий стан Богдана. Сире: `raw/notes/2026-11-03-module-build-agent-quality-plan.md`.
+
+## [2026-11-03] capture | module.build: «Забули пароль?»
+Зроблено й перевірено e2e, не викочено (`decd294`); пам'ять проекту поставлено на паузу. me.md не змінював: робоча функція продукту.
+Сире: `raw/notes/2026-11-03-module-build-forgot-password.md`.
+
+## [2026-11-03] capture | module.build: картка підключення на два таби; поширений файл у дзвіночку
+`3d005db` і `35a32c4`, e2e зелені, не викочено. me.md не змінював: робочі функції продукту.
+Сире: `raw/notes/2026-11-03-module-build-connect-tabs-share-bell.md`.
+
+## [2026-11-03] capture | module.build: пам'ять проекту не засмічується
+`7a37783`, e2e і юніт-тести зелені, не викочено. me.md не змінював: робоча функція продукту.
+Сире: `raw/notes/2026-11-03-module-build-memory-lean.md`.
+
+## [2026-11-04] query | module.build: люди та ресурси
+
+VPS probe1k/10k Yjs:5,83/56,87MB retained heap/document; межа людей невідома,10 simultaneous — пропозиція пілота.
+Оновлено відповідь, хаб, me, журнал, index і тему; waiting перечитано, нових питань/рішень немає.
+Production config/data не змінено; probe власного heap cap не вплинув на ready/restarts.
+
+## [2026-11-04] query | module.build: зовнішні бекапи
+
+Перевірено production backup.sh і офіційні Storage Box/restic джерела; запропоновано offsite, restore, retention2/30 й media accounting.
+Оновлено відповідь/хаб/me/index/тему/журнал; waiting без нових питань, рішення про покупку відсутнє. Production не змінено.
+
+## [2026-11-04] query | module.build: оптимізація зберігання зображень
+
+Read-only hash census і live source:400files/202contents,148,28MB repeat payload; окрема відповідь про dedup/previews/cleanup.
+Оновлено me, хаб, журнал, index і тему; waiting без нового рішення. Жодних product/prod змін; технічний план не впроваджено.
+
+## [2026-11-04] query | Figma: зберігання зображень
+
+Офіційні S3/imageHash/high-low/4096px джерела додано до відповіді про module media; backend dedup scope лишається невідомим.
+Оновлено хаб/me/index/журнал/тему; waiting без нових питань. Жодних product/production змін.
+
+## [2026-11-04] capture | module.build: уся пам'ять заново раз на 20 повідомлень
+`7c4e392`, тести й e2e зелені, не викочено. me.md не змінював: робоча функція продукту.
+Сире: `raw/notes/2026-11-04-module-build-memory-refresh.md`.
+
+## [2026-11-04] capture | module.build: викочено `e4b8588` і Mac-апка 1.2.16; фрейм у борді й панель шарів
+Шість змін на проді, 1.2.16 опублікована; `e65b041`, `1edf86a` не викочено. Суперечність: прокрутку шарів просив 2026-11-02,
+тепер прибрати. me.md не змінював: робота над продуктом.
+Сире: `raw/notes/2026-11-04-module-build-rollout-1-2-16.md`.
+
+## [2026-11-04] capture | module.build: картка файлу при наведенні на таб
+`6e20b13` на feat/tab-peek, не викочено; дійде лише з Mac-апкою 1.2.17 — питання в waiting. me.md не змінював:
+робота над продуктом. Сире: `raw/notes/2026-11-04-module-build-tab-peek.md`.
+
+## [2026-11-05] capture | module.build: PostHog, записи сесій і Sentry
+
+Джерело `raw/projects/penpot-ai/2026-11-05-module-build-posthog-sentry.md`, рішення [[2026-11-05-posthog-sentry-separate-from-fluxo]]; оновлено журнал, хаб, me, waiting (+2), index.
+Теми не додано: патерн «спільний ключ між проєктами» поки в одному джерелі. Fluxo-частина — `raw/notes/2026-11-05-fluxo-posthog-disconnected.md`
+(за словами Богдана, усе пишемо в matviiv wiki, не в ddd). Сорс-мапи Sentry на проді `19d97ad`.
+
+## [2026-11-05] query | module.build: зв'язок папки проекту з гітом в ADE
+З коду `e4b8588` і форку `ed2101bf`. Збережено: [[2026-11-05-module-build-ade-git]].
+
+## [2026-11-05] capture | module.build: агент у чаті відповідає коротко
+`e06b4ef`, не викочено. me.md не змінював: робота над продуктом.
+Сире: `raw/notes/2026-11-05-module-build-agent-brief-replies.md`.
+
+## [2026-11-05] capture | module.build: плашка оновлення у веб-апці; фото HEIC
+`9799043`, `c77741a`, не викочено; HEIC через libheif у браузері замість сервера. me.md не змінював: робота над продуктом.
+Сире: `raw/notes/2026-11-05-module-build-web-update-heic.md`.
+
+## [2026-11-05] capture | module.build: фото лише обводкою, поки не перезавантажиш
+`7f8b00a`, не викочено: учасники команди не бачили фото файлу з 2026-11-02; невдалий запит фото не повторювався.
+Питання про шар 720×1280 у waiting закрите. me.md не змінював: робота над продуктом.
+Сире: `raw/notes/2026-11-05-module-build-photos-vanish.md`.
+
+## [2026-11-05] query | Як Figma працює з фото і що взяти в module.build
+Відповідь: [[2026-11-05-figma-photos-vs-module-build]] (довідка Figma + огляд 2026-11-04 + код `e4b8588`). Два питання в waiting.
+
+## [2026-11-05] capture | module.build: фото як у Figma — малі копії, нове фото одразу, однакові фото одним файлом
+`7f2360a`, `a30ca97`, `ddda778`, не викочено. Межа 4096 px — нове питання в waiting, пункт «що робити» закреслено.
+me.md не змінював: робота над продуктом. Сире: `raw/notes/2026-11-05-module-build-photos-like-figma.md`.
+
 ## [2026-11-05] capture | module.build: полотно в записах PostHog
 
 Записано рішення Богдана й деплой `b3b8816` (recordCanvas, приватність, e2e) у raw, журнал проекту, хаб і me.
@@ -3928,3 +3936,4 @@ Capture `raw/notes/2026-11-28-module-build-night.md` («зафіксуй все 
 ## [2026-11-28] query | На якому етапі wiki посиплеться; порівняння з claude.ai
 Заміри репо (HEAD `51bf77b`) → нова [[2026-11-28-wiki-breaking-point]]: 306 файлів у незлитих гілках поза робочою лінією,
 waiting ~240 відкритих, 2,05 млн знаків. [[waiting]] (+1), [[parallel-claude-sessions]] (+1 приклад), index. Lint прострочений.
+

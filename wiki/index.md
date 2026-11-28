@@ -84,6 +84,8 @@ tags: []
 - [[2026-10-14-module-build-photo-performance]] — 10k фото / 60 FPS: можливість, веб-Figma та чи потрібен такий масштаб module
 - [[2026-10-13-website-builder-for-module-build]] — єдина система Sitemap, Website й агента як Aura: web-модель, GrapesJS, сценарії та пілот
 - [[2026-10-15-webflow-framer-builder]] — що з open source для збирання як Webflow / Framer: правки поверх Make з логікою Onlook, не GrapesJS
+- [[2026-10-15-huyml-reverse-engineering]] — як зроблений huyml.co: Framer, 3D-стрічка карток на three.js, CMS з прихованого DOM, source maps
+- [[2026-10-15-lenval-reverse-engineering]] — як зроблений lenvalproperties.com: Webflow, відео на WebCodecs, ескіз на геометрії, курсор-рідина
 - [[2026-10-12-module-build-overview]] — загальний огляд module.build: два етапи, стан етапів плану, продаж, сервер, що чекає
 - [[2026-10-13-progress-percent]] — скільки зроблено з плану переписування на 2026-10-13: ≈ 65–70 % до переїзду, ≈ 55 % з етапом 7
 - [[2026-10-17-module-build-remaining-estimate]] — скільки лишилось до «перенесено 1 в 1» на 2026-10-17: ~90 % пунктів, ~17–26 год роботи, етап 6 окремо
@@ -254,6 +256,8 @@ _Порожньо._
 ## Decisions
 
 Рішення лежать у групах проектів вище (module.build, matviiv.design, Вахта, europa-1939).
+- [[premium-site-teardowns]] — регулярні розбори чужих преміум-сайтів: конструктор лише оболонка, той самий стек, код читається
+- [[2026-10-15-rea-install]] — REA (rea.tools) як MCP для реверсу в Claude Code і Codex; версія 6.5.0, бекапи .rea.backup
 
 ## Journal
 

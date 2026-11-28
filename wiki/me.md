@@ -123,6 +123,8 @@ sources:
   - raw/projects/penpot-ai/2026-10-16-shader-layers-improvements.md
   - raw/projects/penpot-ai/2026-10-16-shader-layers.md
   - raw/articles/2026-10-16-shaders-com.md
+  - raw/notes/2026-10-15-huyml-reverse-engineering.md
+  - raw/notes/2026-10-15-lenval-reverse-engineering.md
   - raw/notes/2026-10-15-codex-work-review.md
   - raw/projects/penpot-ai/2026-10-15-sitemap-notes-spaces-server-fix.md
   - raw/projects/penpot-ai/2026-10-14-intervening-save-implementation.md
