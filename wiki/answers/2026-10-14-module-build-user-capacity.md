@@ -14,6 +14,8 @@ tags: [module-build, architecture, capacity]
 Оцінка [[module-build]] за [[2026-10-14-module-build-user-capacity]]: новий checkout `1e6c25e`,
 read-only стан на 2026-10-14, історичні workload reports. Питання дослівно:
 «архітектурно на який обєм користувачів розрахований module build».
+2026-10-31: перший тест на справжньому сервері — [[2026-10-31-module-build-load-test]] (CPX22: ~300 людей спокійно, межа ~400;
+впирається в одне ядро процесу Node).
 Пов'язані: [[module-build-executable-architecture]], [[module-build-rewrite-plan]],
 [[2026-10-14-module-build-photo-performance]]. Нових навантажувальних тестів не проводили.
 

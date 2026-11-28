@@ -8,6 +8,8 @@ sources:
   - raw/projects/penpot-ai/2026-11-17-module-build-sticker-dots-comments-swap.md
   - raw/projects/penpot-ai/2026-11-18-module-build-dashboard-chat-sidebar-dark-icon-deploy.md
   - raw/projects/penpot-ai/2026-11-15-module-build-3d-next-session.md
+  - raw/projects/penpot-ai/2026-10-16-shader-layers.md
+  - raw/projects/penpot-ai/2026-10-16-shader-layers-improvements.md
   - raw/projects/penpot-ai/2026-10-03-build-session.md
   - raw/projects/penpot-ai/2026-10-04-audit-stickies-dashboard-session.md
   - raw/projects/penpot-ai/2026-10-04-load-perf-fonts-wasm-session.md
@@ -861,6 +863,28 @@ tags: []
 `duplicate-takes-over` у `transforms.cljs`), тест `alt-duplicate.mjs`: до 0/4 на ривку, після 40/40. Коміти `78c613a` +
 `31458c4`.
 
+## Шейдерні шари й WebGPU (2026-10-16, новий застосунок)
+
+- **WebGPU-canvas читається лише в тому завданні, де намальований кадр.** Після `await` з очікуванням GPU копія
+  (`drawImage`, `getImageData`) порожня. Знімок: `renderFrame({ waitForGpu: false })` і копія одразу.
+- **Рушій shaders сам розтягує canvas на 100 % батьківського блоку й малює лише видимий.** Для знімка — прозорий блок
+  потрібного розміру в межах вікна, під усім; розмір обмежений вікном.
+- **SwiftShader-WebGPU губить пристрій на шейдерах бібліотеки.** Headless-тести шейдерних шарів — лише з
+  `--enable-unsafe-webgpu --use-angle=metal --enable-gpu` (справжній GPU). Без `--enable-unsafe-webgpu` headless
+  Chromium не дає адаптера, а на `data:`-сторінці `navigator.gpu` нема (не безпечний контекст).
+- **⌘Z повертає старий `meta` разом зі старим хешем картинки, а саму картинку (записану поза undo) — ні.** Хеш
+  рахувати лише поруч зі своїм asset (`meta.shader.picture`). У 3D-шарів була та сама вада — відтворено й виправлено
+  2026-10-16 (`17f1ab6`, `meta.scene3d.picture`).
+- **Фільтри з обчислювальним проходом (Blur) малюють чорний перший кадр.** Знімок — не раніше 3-го кадру; «намальовано»
+  не означає «готово». Картинка (ImageTexture) і форма-SDF вантажаться асинхронно — перед знімком чекати (900 мс).
+- **Поле відстаней для форм бібліотеки:** 512² Uint16, (d + 1) × 32767,5, d — у частках ширини, всередині від'ємне, відступ 5 %.
+  Сервер приймає лише картинки — поле зберігаємо PNG-ом (старший байт у R, молодший у G) і читаємо з
+  `colorSpaceConversion: "none"`, `premultiplyAlpha: "none"`. Текстовий шар знімати у власних межах рушія, не в рамці
+  (гліфи виходять за неї).
+- **Сервер не видаляє завантажені ресурси** (лише фото профілю й шрифти команди) — кожна перемальована картинка лишається;
+  ліміт `/api/assets` — 20 МБ (5 МБ — лише для фото профілю).
+- **Worktree-фронтенд проти живого сервера:** сервер довіряє лише Origin :5173, тож Vite на іншому порту підміняє
+  Origin у проксі (локальний конфіг, не в git) — `raw/projects/penpot-ai/2026-10-16-shader-layers.md`.
 ## Пісочниця Blender і графіка (2026-11-15)
 
 Застосунок macOS, якому пісочниця заборонила `com.apple.coreservices.launchservicesd`, падає в `NSApplication init`,

@@ -38,6 +38,7 @@ tags: []
 
 - [[2026-11-05-module-build-canvas-audit]] — аудит Codex:19 відкритих сценаріїв; nested geometry, picking, компоненти й докази
 
+- [[2026-11-05-posthog-sentry-separate-from-fluxo]] — PostHog лише module.build (записи з текстами), Sentry EU, Fluxo відключено
 - [[2026-11-04-module-build-image-storage]] —148MB повторів, dedup/прев’ю, оригінали та перевірена схема зображень Figma
 
 - [[2026-11-03-module-build-subscription-economics]] — сценарій $7 користувач / $20 адмін, склад команди й пороги окупності
@@ -57,13 +58,28 @@ tags: []
 
 Збережені відповіді: огляди, порівняння, синтез. Нова відповідь — нова сторінка з датою.
 
+- [[2026-11-05-figma-photos-vs-module-build]] — як Figma працює з фото (мала й велика копії, хеш, 4096 px) і що взяти в module.build
+- [[2026-11-05-module-build-ade-git]] — як проект module.build зв'язується з GitHub і папкою в ADE: Start code, імпорт, токен на годину, PR
 - [[2026-10-29-matviiv-design-audit]] — аудит сайту 2026-10-29: 12 знахідок, що виправлено, Lighthouse mobile 70 → 100, що лишилось Богдану
+- [[2026-10-25-europa-1939-playtest]] — 10 партій агентами: ШІ не бере регіонів гравця, мир безкоштовний, гроші зайві, рейки дарують країни
+- [[2026-10-25-europa-1939-ussr-game]] — партія за СРСР 1936–1952: 10 країн без опору, пасивна Німеччина, утома від часу, армії ШІ без стелі
+- [[2026-10-25-europa-1939-balance]] — баланс europa-1939 на трьох партіях: ШІ не витрачає грошей, дрібні країни стоять, війни не закінчуються
+- [[2026-10-25-europa-1939-gameplay-review]] — рецензія геймплею europa-1939, звірена з кодом: що є, чого бракує, порядок із 7 кроків
+- [[2026-10-25-europa-1939-finland-game]] — партія за Фінляндію 1936–1944: мир лише 1944-го, заморожена війна, знахідки про гру
 - [[2026-10-23-pomalu-render-series]] — 6 серій Pomalu, світла пляшка в руках v2, нова етикетка, походження файлів і межі QA
 - [[2026-10-23-pomalu-3d-ai-experiments]] — досліди Blender → AI: пляшка й банка, результати, дефекти, межі QA та артефакти
+- [[2026-10-16-shaders-com-for-module-build]] — як працює shaders.com (MIT-рушій WebGPU + редактор) і що взяти: шейдерний шар, зроблено того ж дня
 
+- [[2026-10-31-module-build-file-size]] — файл 11 МБ — це вміст (19,5 тис. елементів), на диску вже 1,9 МБ; відкриття стиснуто до 1,8 МБ (66f51ee)
+- [[2026-10-31-module-build-before-deploy]] — перед деплоєм module.build: сервер і домен, Resend, Storage Box; у коді — зелений CI, перший власник, HTTPS-проксі
+- [[2026-10-31-cloud-sandbox-alternatives]] — пісочниці дешевші за Vercel Sandbox; Hetzner €43/міс тягне 3 проекти разом; поки Mac (у 12 разів сильніший)
+- [[2026-10-30-agent-chat-vs-claude-design-tokens]] — чому чат module.build робить екран за 1–3 виклики й 35 тис. токенів, а Claude Design — на порядок більше
 - [[2026-10-14-module-build-product-evaluation]] — оцінка продукту module.build: feature completeness, UX, performance, collab, licensing, blockers, roadmap
 - [[2026-10-15-codex-work-review]] — що зробив Codex у module.build-next (26 комітів, lint/CI), що це змінює для продукту, ризики
 - [[2026-10-14-module-build-analysis]] — аналіз module.build: два треки, ≈85–90 % до переїзду, блокери не в коді, ризики й 5 кроків
+- [[2026-10-31-module-build-bug-review]] — ревю 66 комітів: 15 багів (4 безпеки, 1 втрата даних), усі виправлено 2026-10-31
+- [[2026-10-31-module-build-licences]] — продавати можна за всіма ліцензіями; умови: відкрити патч і іконки Penpot, GPL на скрипти Blender, файл ліцензій
+- [[2026-10-31-module-build-load-test]] — тест на сервері: ~300 людей онлайн спокійно, межа ~400; впирається в одне ядро процесу Node
 - [[2026-10-14-module-build-user-capacity]] — ціль 1000: визначити профілі й SLO, провести capacity-тести; готовність не підтверджена
 - [[2026-10-14-module-build-photo-performance]] — 10k фото / 60 FPS: можливість, веб-Figma та чи потрібен такий масштаб module
 - [[2026-10-13-website-builder-for-module-build]] — єдина система Sitemap, Website й агента як Aura: web-модель, GrapesJS, сценарії та пілот
@@ -108,6 +124,13 @@ _Порожньо._
 - [[otie]] — транскрипція й переклад дзвінків на Mac; готовність до App Store та наступний крок
 - [[otie-log]] — журнал аудиту й змін стану Otie
 
+### europa-1939
+
+- [[europa-1939]] — прототип історичної стратегії «Європа, 1936»: накази словами, Claude — штаб, суддя, дипломати; числа рахує код
+- [[europa-1939-log]] — журнал сесій europa-1939
+- [[europa-1939-model-economy]] — хто що робить у ході, ціна ходу на Claude до/після (тихий 2.0 → 0.2 ¢), локальний режим на llama-server
+- [[2026-10-29-europa-model-on-triggers]] — europa-1939: модель лише на тригери й сцену, Haiku скрізь, крім судді; очікування ≈ $1.4 за 100 ходів
+
 ### costter
 
 - [[costter]] — фінансовий SaaS (ex-costkeeper): календар-трекер грошей, Monobank, кредити, аналітика; прод живий, цикл редизайну
@@ -121,9 +144,10 @@ _Порожньо._
 
 ### matviiv.design
 
-- [[matviiv-design]] — особистий сайт-портфоліо (Next.js 16, en/uk, акцент-шейдер); після аудиту 2026-10-29 статичний і швидкий, контент — плейсхолдери
-- [[matviiv-design-log]] — журнал сесій: стартовий стан 2026-09-12, аудит і виправлення 2026-10-29
+- [[matviiv-design]] — особистий сайт-портфоліо (Next.js 16, en/uk); з 2026-11-01 нова головна за Figma з 3D-шахами й Products у локальних гілках
+- [[matviiv-design-log]] — журнал сесій: старт 2026-09-12, аудит 2026-10-29, головна за Figma, 3D-шахи й Products 2026-11-01
 - [[2026-10-29-site-static-lazy-sentry-woff2]] — рішення: статичний рендер через setRequestLocale, Sentry лише з error boundary, лише woff2
+- [[2026-11-01-open-source-3d-asset-over-hand-built]] — рішення: 3D-шахи на відкритій моделі Khronos (CC BY 4.0), а не на власноруч зібраних фігурах
 - [[seo-content-pipeline]] — конвеєр SEO-статей: скіл seo-content, агенти researcher / writer / editor, рішення по мові й кластерах
 - [[ai-responsive-design]] — стаття №1 «AI і адаптивність»: ключ, прогалини видачі, структура, питання інтерв'ю
 
@@ -154,6 +178,11 @@ _Порожньо._
 - [[2026-10-13-executable-architecture]] — рішення про AI-розробку через перевірювані правила та тести
 - [[2026-10-15-module-build-reliability-scope]] — роботу Codex з надійності лишити, далі не розвивати до сервера й користувачів
 - [[2026-10-15-module-build-port-to-100]] — перенос з Penpot до 100 % до переїзду: хвости й звірка з кодом Penpot зараз, етап 6 після
+- [[2026-10-29-module-build-backup-offhost]] — нічна копія на Storage Box, 30 штук, age-ключ лише в Богдана, drill щокварталу
+- [[2026-10-30-module-build-offline-edits-vs-restore]] — офлайн-правки, старші за відновлення версії, у власну версію «Offline edits», не у файл; без діалогу
+- [[2026-10-31-module-build-blender-mode]] — Pen 3D: перемикач Live | Blender над чатом; Blender на Mac рендерить ту саму сцену нашим скриптом
+- [[2026-10-31-module-build-code-github-vercel]] — код проекту: GitHub + Vercel з module.build, ADE клонує сам, автодеплою нема; працює поки на Mac
+- [[2026-11-01-ade-claude-only-via-claude-code]] — ADE: підписка Claude лише через Claude Code, Anthropic — ключем; скіли й специфікації ThinkRail лишаються
 - [[2026-10-15-recapture-fixture-on-intended-change]] — еталон характеризаційного тесту знімається наново лише при свідомій зміні поведінки, з позначкою
 - [[2026-11-28-mcp-calls-answer-under-60s]] — інструмент MCP module.build відповідає агентові до 60 с: Claude Code обриває виклик рівно на 60
 - [[2026-11-20-module-build-mcp-marketplaces-model-day-posts]] — просування: MCP у маркетплейсах Claude Code і Cursor, пост у день нової моделі
@@ -164,13 +193,17 @@ _Порожньо._
 - [[module-build-rewrite-plan]] — план переписування у власний застосунок (2026-10-11): етапи 0–7, їхній стан, ризики, ліцензії
 - [[module-build-next]] — новий застосунок `~/module.build-next`: як влаштовано, що працює, числа, як запустити, чого немає
 - [[module-build-parity]] — паритет зі старим модулем: звірки 761 і 2034 пунктів; пакети 1–13 зроблено, 14–28 після повторної звірки
-- [[module-build-remaining-scope]] — що лишилось до 1 в 1 на 2026-10-17: 226 пунктів по пакетах 26–29 з чек-листом, план імпорту 28a–28h
+- [[module-build-remaining-scope]] — чек-лист до 1 в 1: 226 пунктів на 2026-10-17; до 2026-10-23 пакет 26 і 27a–q закрито (лишилось 120)
 - [[module-build-handoff]] — як іншій сесії продовжити перенос: де що, чужі зміни в дереві, тести, коміт без чужого, запис у wiki
 - [[module-build-decisions]] — рішення з причинами, 2026-10-03 → 10-09: вбудовування, провайдери, WebGL, рендер, Animate, 3D, тема
+- [[2026-11-02-module-build-workspace-integrations]] — module.build: GitHub і Vercel підключає робочий простір будь-якої агенції
+- [[2026-11-02-module-build-ade-shared-room]] — module.build: ADE як спільна кімната; worktree завжди, main лише через PR.
+- [[2026-11-03-module-build-agent-quality-measured]] — module.build: якість агента міряємо до/після; малює auto layout або HTML, не координатами.
 - [[module-build-open-issues]] — старий застосунок: ризики, знайдене аудитами й не виправлене, обмеження, ідеї
 - [[module-build-architecture]] — старий застосунок: nginx-інжект, SES-пісочниця, міст Claude Code, розкладка, WebGL-хук, модулі
 - [[module-build-architecture-audit]] — аудит 2026-10-09: 11 головних ризиків, проблеми по шарах, що виправлено
 - [[module-build-next-audit]] — аудит Ponytail `~/module.build-next` 2026-10-17: 40 знахідок (безпека, втрата роботи, швидкість), перевірки, межі
+- [[module-build-audit-2026-10-29]] — другий аудит Ponytail 2026-10-29: 20 знахідок, усі виправлені того ж дня (4 коміти), що лишилось
 - [[module-build-features]] — старий застосунок: повний перелік функцій чату й переробленого інтерфейсу
 - [[module-build-setup]] — Docker/Colima, compose, nginx, launchd, команди; оцінка сервера й вартість утримання (2026-10-07)
 - [[module-build-testing]] — headless-тести на `lib.mjs`, прогін на WebGL, черга тестів, що реально перевірено
@@ -186,6 +219,7 @@ _Порожньо._
 - [[module-build-flow]] — Nodes-файли: ноди для картинок як у Weavy, React Flow + ComfyUI (FLUX.2), дослідження open source
 - [[module-build-pen3d]] — Pen 3D: 3D-редактор окремим типом файлу, 3D-шари, Blender-режим, Live-інструменти на проді (15.11), стани й події локально
 - [[module-build-make]] — Make-файли: робочий React-застосунок, який будує агент, як у Figma Make; превʼю в пісочниці
+- [[module-build-agent-quality]] — план якості генерації агента: чесні інструменти, мірило, auto layout і HTML → шари, приклади, відбір
 - [[module-build-3d-research]] — дослідження 2026-10-07: open-source редактори 3D, бібліотеки, генерація моделей
 - [[module-build-linkedin]] — пости для LinkedIn: бортовий журнал розробника, 7 записів 2026-10-03 → 09
 
@@ -210,6 +244,7 @@ _Порожньо._
 
 ## Themes
 
+- [[outside-product-as-yardstick]] — чужий продукт як мірило: розбір → «що треба module.build» → рішення частіше зависає у waiting
 - [[parallel-claude-sessions]] — кілька агентів (Claude, Codex) паралельно над module.build в одних каталогах: спільні checkout, правила, плутанина
 - [[as-penpot-in-comment-not-in-code]] — «як у Penpot» у коментарі бувало наближенням; звірка з кодом Penpot знаходить розбіжності
 - [[old-checks-find-bugs]] — перенос старих перевірок модулів щоразу знаходить справжні баги нового застосунку (Sitemap, Pen 3D, дошка)
@@ -218,7 +253,7 @@ _Порожньо._
 
 ## Decisions
 
-Рішення лежать у групах проектів вище (module.build, matviiv.design, Вахта).
+Рішення лежать у групах проектів вище (module.build, matviiv.design, Вахта, europa-1939).
 
 ## Journal
 

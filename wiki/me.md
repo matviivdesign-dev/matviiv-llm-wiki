@@ -17,6 +17,171 @@ sources:
   - raw/notes/2026-11-20-module-build-promotion-mcp-new-models.md
   - raw/projects/penpot-ai/2026-11-20-module-build-styles-stamps-changelog.md
   - raw/notes/2026-11-15-vps-self-hosting-and-module-build-safety.md
+  - raw/notes/2026-11-05-fluxo-posthog-disconnected.md
+  - raw/projects/penpot-ai/2026-11-05-module-build-posthog-sentry.md
+  - raw/projects/penpot-ai/2026-11-04-figma-image-storage-sources.md
+  - raw/projects/penpot-ai/2026-11-04-module-build-image-storage-research.md
+  - raw/projects/penpot-ai/2026-11-04-module-build-offsite-backup-plan.md
+  - raw/projects/penpot-ai/2026-11-03-module-build-capacity-followup.md
+  - raw/projects/penpot-ai/2026-11-03-module-build-role-pricing.md
+  - raw/projects/penpot-ai/2026-11-03-module-build-subscription-economics.md
+  - raw/projects/penpot-ai/2026-11-03-module-build-server-economics.md
+  - raw/projects/penpot-ai/2026-11-02-module-build-commercial-assessment.md
+  - raw/projects/penpot-ai/2026-11-02-module-build-production-deploy.md
+  - raw/projects/penpot-ai/2026-11-02-module-build-deploy-rehearsal.md
+  - raw/projects/penpot-ai/2026-11-02-module-build-single-server-resources.md
+  - raw/projects/penpot-ai/2026-11-02-module-build-measured-optimization.md
+  - raw/projects/penpot-ai/2026-11-02-module-build-complete-audit-fixes.md
+  - raw/projects/penpot-ai/2026-11-02-module-build-server-media-research.md
+  - raw/projects/penpot-ai/2026-11-02-module-build-lifecycle-research.md
+  - raw/projects/penpot-ai/2026-11-02-module-build-architecture-research.md
+  - raw/projects/penpot-ai/2026-11-02-module-build-performance.md
+  - raw/projects/penpot-ai/2026-11-02-module-build-audit-fixes.md
+  - raw/projects/penpot-ai/2026-11-02-module-build-bug-audit.md
+  - raw/notes/2026-11-02-module-build-workspace-integrations.md
+  - raw/projects/vakhta/2026-10-29-wahta-life-scenario.md
+  - raw/projects/vakhta/2026-10-29-wahta-life-build-session.md
+  - raw/projects/vakhta/2026-10-30-night-prologue-ledger-lighthouse.md
+  - raw/projects/vakhta/2026-10-30-dawn-sea-weather.md
+  - raw/projects/vakhta/2026-10-30-tower-sea-sound.md
+  - raw/projects/vakhta/2026-10-30-cover-day-cycle-wordmark.md
+  - raw/projects/vakhta/2026-10-29-3d-draft-session.md
+  - raw/projects/paper-dream/2026-10-29-nocturnaldream-teardown-and-paper-dream.md
+  - raw/projects/matviiv-design/2026-11-01-home-rebuild-chess-products.md
+  - raw/projects/matviiv-design/2026-10-29-site-audit-and-fixes.md
+  - raw/notes/2026-10-23-pomalu-handheld-new-label.md
+  - raw/notes/2026-10-23-pomalu-3d-ai-experiments.md
+  - raw/projects/pomalu/2026-10-22-mixed-composition-rule.md
+  - raw/projects/pomalu/2026-10-22-dynamic-composition-rule.md
+  - raw/projects/pomalu/2026-10-22-shape-only-reference-clarification.md
+  - raw/projects/pomalu/2026-10-22-composition-geometry-clarification.md
+  - raw/projects/pomalu/2026-10-22-distinct-angles-rule.md
+  - raw/projects/pomalu/2026-10-22-cap-geometry-rule.md
+  - raw/projects/pomalu/2026-10-22-dark-bottle-reference-selection.md
+  - raw/projects/pomalu/2026-10-22-visual-rules.md
+  - raw/notes/2026-10-18-module-build-chat-save-result.md
+  - raw/notes/2026-10-18-module-build-request-budgets-result.md
+  - raw/notes/2026-10-18-module-build-image-limits-result.md
+  - raw/notes/2026-10-18-module-build-attachment-limits-result.md
+  - raw/notes/2026-10-18-module-build-docx-limits-result.md
+  - raw/notes/2026-10-18-otie-app-store-readiness.md
+  - raw/notes/2026-10-31-code-stays-on-mac.md
+  - raw/notes/2026-10-30-module-build-offline-restore-conflict.md
+  - raw/notes/2026-10-28-module-build-roles-claude-keys.md
+  - raw/notes/2026-10-28-module-build-no-data-move.md
+  - raw/projects/penpot-ai/2026-10-24-package29-chrome-canvas.md
+  - raw/projects/penpot-ai/2026-10-24-package29-other-panels.md
+  - raw/projects/penpot-ai/2026-10-24-package29-design-panels.md
+  - raw/projects/penpot-ai/2026-10-24-package29-sidebar-dashboard-viewer.md
+  - raw/projects/penpot-ai/2026-10-24-package29-workspace-menus.md
+  - raw/projects/penpot-ai/2026-10-24-package27-29-keys.md
+  - raw/projects/penpot-ai/2026-10-24-audit-fixes-2.md
+  - raw/projects/penpot-ai/2026-10-24-audit-fixes.md
+  - raw/projects/penpot-ai/2026-10-22-package27-animate.md
+  - raw/projects/penpot-ai/2026-10-22-package27-preview-and-board.md
+  - raw/projects/penpot-ai/2026-10-22-package26-rest-agent.md
+  - raw/notes/2026-10-18-module-build-mammoth-security-result.md
+  - raw/notes/2026-10-18-module-build-drizzle-security-result.md
+  - raw/notes/2026-10-18-module-build-katex-result.md
+  - raw/notes/2026-10-18-module-build-security-refresh-result.md
+  - raw/notes/2026-10-18-module-build-readiness-pool-result.md
+  - raw/notes/2026-10-18-module-build-http-pool-result.md
+  - raw/notes/2026-10-17-module-build-auth-deadline-result.md
+  - raw/notes/2026-10-17-module-build-auth-shutdown-result.md
+  - raw/notes/2026-10-17-module-build-pool-shutdown-result.md
+  - raw/notes/2026-10-17-module-build-multidoc-shutdown-result.md
+  - raw/notes/2026-10-17-module-build-debounce-shutdown-result.md
+  - raw/notes/2026-10-17-module-build-ws-shutdown-result.md
+  - raw/notes/2026-10-17-module-build-shutdown-faults-result.md
+  - raw/notes/2026-10-17-module-build-inflight-shutdown-result.md
+  - raw/notes/2026-10-17-module-build-backup-preflight-result.md
+  - raw/notes/2026-10-17-module-build-owner-review-result.md
+  - raw/notes/2026-10-17-module-build-adoption-rehearsal-result.md
+  - raw/notes/2026-10-17-module-build-adoption-preparation-result.md
+  - raw/notes/2026-10-17-module-build-shader-media-implementation.md
+  - raw/notes/2026-10-17-module-build-schema-provenance-result.md
+  - raw/notes/2026-10-17-module-build-local-media-copy-result.md
+  - raw/notes/2026-10-17-module-build-media-inventory-implementation.md
+  - raw/notes/2026-10-17-module-build-private-media-implementation.md
+  - raw/notes/2026-10-17-module-build-private-media-plan.md
+  - raw/notes/2026-10-17-module-build-preview-refresh-implementation.md
+  - raw/notes/2026-10-17-module-build-protected-preview-implementation.md
+  - raw/notes/2026-10-17-module-build-invite-registration-implementation.md
+  - raw/notes/2026-10-17-module-build-invite-only-figma-sharing.md
+  - raw/notes/2026-10-17-module-build-release-gates-commit.md
+  - raw/notes/2026-10-17-module-build-http-close-verification.md
+  - raw/notes/2026-10-17-module-build-recovery-runtime-gates.md
+  - raw/projects/penpot-ai/2026-10-17-remaining-scope-audit.md
+  - raw/notes/2026-10-17-module-build-architecture-continuation.md
+  - raw/notes/2026-10-17-module-build-release-security-shutdown.md
+  - raw/projects/penpot-ai/2026-10-17-module-build-next-audit.md
+  - raw/projects/europa-1939/2026-10-29-model-economy-session.md
+  - raw/projects/europa-1939/2026-10-25-project-overview.md
+  - raw/projects/europa-1939/2026-10-25-gameplay-review.md
+  - raw/projects/europa-1939/2026-10-25-finland-game-analysis.md
+  - raw/projects/penpot-ai/2026-10-16-shader-layers-paste-code-motion.md
+  - raw/projects/penpot-ai/2026-10-16-shader-layers-improvements.md
+  - raw/projects/penpot-ai/2026-10-16-shader-layers.md
+  - raw/articles/2026-10-16-shaders-com.md
+  - raw/notes/2026-10-15-codex-work-review.md
+  - raw/projects/penpot-ai/2026-10-15-sitemap-notes-spaces-server-fix.md
+  - raw/projects/penpot-ai/2026-10-14-intervening-save-implementation.md
+  - raw/notes/2026-10-14-module-build-intervening-save.md
+  - raw/notes/2026-10-14-module-build-1000-concurrent-users.md
+  - raw/projects/penpot-ai/2026-10-14-lost-receipt-implementation.md
+  - raw/notes/2026-10-14-module-build-lost-receipt.md
+  - raw/projects/penpot-ai/2026-10-14-recovery-crash-implementation.md
+  - raw/notes/2026-10-14-module-build-recovery-crash.md
+  - raw/projects/penpot-ai/2026-10-14-post-checkpoint-save-implementation.md
+  - raw/notes/2026-10-14-module-build-post-checkpoint-save.md
+  - raw/projects/penpot-ai/2026-10-14-pg-retry-cycles-implementation.md
+  - raw/notes/2026-10-14-module-build-pg-retry-cycles.md
+  - raw/projects/penpot-ai/2026-10-14-live-retry-cycles-implementation.md
+  - raw/notes/2026-10-14-module-build-live-retry-cycles.md
+  - raw/projects/penpot-ai/2026-10-14-default-lifecycle-implementation.md
+  - raw/notes/2026-10-14-module-build-default-lifecycle.md
+  - raw/projects/penpot-ai/2026-10-14-rapid-retry-implementation.md
+  - raw/notes/2026-10-14-module-build-rapid-retry.md
+  - raw/projects/penpot-ai/2026-10-14-checkpoint-retry-implementation.md
+  - raw/notes/2026-10-14-module-build-ws-retry.md
+  - raw/projects/penpot-ai/2026-10-14-checkpoint-reuse-implementation.md
+  - raw/notes/2026-10-14-module-build-checkpoint-reuse.md
+  - raw/projects/penpot-ai/2026-10-14-materialization-investigation.md
+  - raw/notes/2026-10-14-module-build-checkpoint-materialization.md
+  - raw/projects/penpot-ai/2026-10-14-checkpoint-preparation-experiment.md
+  - raw/notes/2026-10-14-module-build-checkpoint-preparation.md
+  - raw/projects/penpot-ai/2026-10-14-reconnect-profiling-implementation.md
+  - raw/notes/2026-10-14-module-build-reconnect-profiling.md
+  - raw/projects/penpot-ai/2026-10-13-document-churn-implementation.md
+  - raw/notes/2026-10-13-module-build-document-churn.md
+  - raw/projects/penpot-ai/2026-10-13-lifecycle-retention-implementation.md
+  - raw/notes/2026-10-13-module-build-lifecycle-retention.md
+  - raw/projects/penpot-ai/2026-10-13-workload-measurements-implementation.md
+  - raw/notes/2026-10-13-module-build-workload-measurements.md
+  - raw/projects/penpot-ai/2026-10-13-restore-ordering-implementation.md
+  - raw/notes/2026-10-13-module-build-restore-ordering.md
+  - raw/projects/penpot-ai/2026-10-13-merge-checkpoints-implementation.md
+  - raw/notes/2026-10-13-module-build-merge-checkpoints.md
+  - raw/projects/penpot-ai/2026-10-13-restore-undo-implementation.md
+  - raw/notes/2026-10-13-module-build-restore-undo.md
+  - raw/projects/penpot-ai/2026-10-13-local-drafts-implementation.md
+  - raw/notes/2026-10-13-module-build-local-drafts.md
+  - raw/projects/penpot-ai/2026-10-13-active-access-reproduction.md
+  - raw/notes/2026-10-13-module-build-active-access.md
+  - raw/projects/penpot-ai/2026-10-13-access-boundary-implementation.md
+  - raw/notes/2026-10-13-module-build-access-boundary.md
+  - raw/projects/penpot-ai/2026-10-13-safe-batches-implementation.md
+  - raw/notes/2026-10-13-module-build-safe-batches.md
+  - raw/projects/penpot-ai/2026-10-13-application-edits-implementation.md
+  - raw/notes/2026-10-13-module-build-application-edits.md
+  - raw/projects/penpot-ai/2026-10-13-schema-separation-implementation.md
+  - raw/notes/2026-10-13-module-build-schema-separation.md
+  - raw/projects/penpot-ai/2026-10-13-durable-save-implementation.md
+  - raw/notes/2026-10-13-module-build-durable-save.md
+  - raw/projects/penpot-ai/2026-10-13-group-frame-password-port.md
+  - raw/projects/penpot-ai/2026-10-13-executable-architecture-pilot.md
+  - raw/projects/penpot-ai/2026-10-13-rulers-guides-grids-port.md
+  - raw/notes/2026-10-13-module-build-executable-architecture.md
 tags: []
 ---
 # Me
@@ -97,18 +262,23 @@ tags: []
   Богдана зі звуком, калібрування й етап 7. Рушій — з [[paper-dream]] (експеримент того ж дня, на паузі).
 - [[matviiv-video]] — відеохостинг замість Vimeo + програма запису [[matviiv-recorder]]; прод на Vercel з 2026-09-29,
   дизайн v5 з 2026-10-01; лишились DNS/CORS, прод-гілка Vercel (стан на 2026-10-01, з тих пір без ingest).
-- [[matviiv-design]] — особистий сайт; після аудиту 2026-10-29 код статичний і швидкий, описаний у `SPEC.md`, контент —
-  плейсхолдери, правки не закомічені; конвеєр SEO-статей ([[seo-content-pipeline]]) без руху з 2026-09-12.
+- [[matviiv-design]] — особистий сайт; аудит 2026-10-29, з 2026-11-01 нова головна за Figma з 3D-шахами й Products у
+  гілках `feat/layout-7735-807` і `feat/chess-3d`, не запушено; контент — плейсхолдери; конвеєр SEO-статей
+  ([[seo-content-pipeline]]) без руху з 2026-09-12.
 - [[costter]] — особистий фінансовий застосунок (ex-costkeeper); прод живий, цикл редизайну (стан на 2026-07-27, з тих
   пір без ingest).
+- [[europa-1939]] — прототип історичної стратегії на Next.js і Claude або локальній моделі (`~/projects/europa-1939`,
+  з 2026-10-24); 126 тестів, уся гра в гілці `simplify-model-calls`, `main` порожній (стан на 2026-10-29).
 
 ## Теми
 
-- [[parallel-claude-sessions]] — кілька сесій Claude одночасно над module.build в одних каталогах (2026-10-09 → 13).
+- [[parallel-claude-sessions]] — кілька сесій Claude одночасно над module.build в одних каталогах (2026-10-09 → 13);
+  2026-11-01 те саме на matviiv.design, обійдено окремими worktree.
 - [[as-penpot-in-comment-not-in-code]] — «як у Penpot» з пам'яті виявляється наближенням; звіряти з кодом (2026-10-15).
 - [[old-checks-find-bugs]] — перенос старих перевірок модулів знаходить справжні баги нового застосунку (2026-10-15).
 - [[checks-outside-the-gate-die]] — перевірка поза гейтом за дні перестає відповідати коду (2026-11-25).
 - [[his-board-is-the-spec]] — дошка на канвасі Design замість опису словами; дошка й сказане розходяться (2026-11-16 → 25).
+- [[outside-product-as-yardstick]] â ÑÑÐ¶Ð¸Ð¹ Ð¿ÑÐ¾Ð´ÑÐºÑ ÑÐº Ð¼ÑÑÐ¸Ð»Ð¾; 2026-10-24 Ð· ÑÐ°ÐºÐ¾Ð³Ð¾ ÑÐ¾Ð·Ð±Ð¾ÑÑ (Pax Historia) Ð²Ð¸ÑÑÑ Ð¿ÑÐ¾ÐµÐºÑ [[europa-1939]].
 
 Кандидати без сторінок: робота ночами; рішення «переписати все», ухвалене після десяти днів надбудови над чужим кодом;
 продукт іде швидше за рішення, без яких продавати не можна ([[2026-11]]); те, чого не видно, не працює —

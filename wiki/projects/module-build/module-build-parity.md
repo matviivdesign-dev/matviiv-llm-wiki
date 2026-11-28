@@ -2,9 +2,10 @@
 type: project
 title: module.build-next — паритет з Penpot: звірка й пакети переносу
 created: 2026-10-15
-updated: 2026-10-17
+updated: 2026-10-22
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-10-22-package26-rest-agent.md
   - raw/projects/penpot-ai/2026-10-17-remaining-scope-audit.md
   - raw/projects/penpot-ai/2026-10-15-package26-agent.md
   - raw/projects/penpot-ai/2026-10-15-package25-dashboard-teams-account.md
@@ -168,7 +169,10 @@ page» пропонується на сторінках Sitemap, Nodes, 3D і Ma
     повідомленні (PDF, Word, текст), ліміти командного ключа, бік мосту (ліміти процесів, власник розмови, forget,
     перевірка Claude Code). Лишилось: курсори агента й рамкування варіантів; картинки, контури, булеві, SVG і
     веб-картинки для агента; підказки під тип файла й 3D-критик; контекст із кожним повідомленням; плаваючий чат.
-    Запис — `raw/projects/penpot-ai/2026-10-15-package26-agent.md`.
+    Запис — `raw/projects/penpot-ai/2026-10-15-package26-agent.md`. Решта ✅ `52a4f35`…`c682155` (26h–26l,
+    2026-10-22): курсор агента, рамкування й шикування версій, контекст сторінки з кожним повідомленням, 3D-критик і
+    підказки під тип сторінки, зупинка при відкритті іншого файла, контури / картинки / SVG / булеві й картинки лише з
+    дозволених сайтів. Плаваючий чат звірка 2026-10-17 визнала неактуальним (Chat#58, N/A). Запис — `raw/projects/penpot-ai/2026-10-22-package26-rest-agent.md`.
 27. Модулі: решта Animate, Board, Sitemap, Nodes, Pen 3D, Slides.
 28. Імпорт даних старого модуля (бібліотеки, анімації, дошки, sitemap, Nodes) і повний round-trip `.penpot`.
 

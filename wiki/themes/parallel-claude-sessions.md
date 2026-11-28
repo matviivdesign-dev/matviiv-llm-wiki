@@ -8,6 +8,8 @@ sources:
   - raw/projects/penpot-ai/2026-11-25-module-build-audit-fixes-session.md
   - raw/projects/penpot-ai/2026-11-09-module-build-delivery-11-06-to-11-09.md
   - raw/projects/penpot-ai/2026-11-05-module-build-canvas-audit.md
+  - raw/projects/penpot-ai/2026-10-17-shader-layers-merge.md
+  - raw/projects/matviiv-design/2026-11-01-home-rebuild-chess-products.md
   - raw/projects/penpot-ai/2026-10-17-module-build-next-audit.md
   - raw/projects/penpot-ai/2026-10-09-penpot-2.18.3-upgrade.md
   - raw/projects/penpot-ai/2026-10-09-architecture-fixes-session.md
@@ -35,6 +37,10 @@ tags: [module-build, workflow]
 
 ## Приклади з джерел
 
+- 2026-10-17 — злиття шейдерних шарів у `main` під незакоміченою роботою Codex (82 рядки `git status`, 4 файли
+  перетинались): чекати їхнього коміту не стали — резервна копія, пробне накладання, stash → fast-forward → pop, конфлікт
+  лише в згенерованому файлі; їхні правки звірено до рядка (`raw/projects/penpot-ai/2026-10-17-shader-layers-merge.md`).
+
 - 2026-10-09 — Богдан: «Подивись який аудит паралельна сесія робила? Вона пропонувала покращення до того що є»
   (`raw/projects/penpot-ai/2026-10-09-penpot-2.18.3-upgrade.md`).
 - 2026-10-09 — виправлення за аудитом закомічено «плюс коміти інших сесій до `45179b6`»; того ж дня бекенд Penpot
@@ -58,6 +64,10 @@ tags: [module-build, workflow]
   `release-ci`, а lint став зеленим лише разом із чужими незакоміченими файлами. Причину shutdown-flake, яку
   архітектурний запис того ж дня називає «не доведеною», знайшов аудит (знахідка 38)
   (`raw/projects/penpot-ai/2026-10-17-module-build-next-audit.md`).
+- 2026-11-01 — те саме на [[matviiv-design]]. Спільний checkout сайту стояв на чужій гілці `feat/hero-3d-logo` з 62
+  незакоміченими змінами інших сесій. Тому головну за Figma будували у двох власних worktree з окремими dev-серверами
+  :3010 і :3011, а спільний checkout не чіпали. Wiki теж була на гілці іншої сесії, тож цей запис зроблено в окремому
+  worktree wiki (`raw/projects/matviiv-design/2026-11-01-home-rebuild-chess-products.md`).
 
 - 2026-11-09 — поки одна сесія готувала Mac-реліз, інша дописала в `release-notes.md` версії 1.2.21–1.2.23 і викотила це
   на прод; збірок із такими номерами не було, тому номер довелось звіряти із сервером (вийшла 1.2.24). Ще одна сесія
@@ -80,6 +90,8 @@ tags: [module-build, workflow]
 незавершені зміни й змінюють одна одній правила посеред роботи. Спільний живий сервер робить це гострішим: помилка
 однієї сесії зупиняє роботу всіх і самого Богдана, а виявити її може інша сесія (2026-10-15).
 Чи давати кожній сесії свій checkout (окремий worktree для коду й wiki) — у джерелах рішення немає; питання в [[waiting]].
+2026-11-01 Claude так і зробив для коду й wiki, сам, без рішення Богдана. Ціна: dev-сервер на кожен worktree,
+а пошук qmd дивиться лише на основний checkout wiki, тож запис з worktree не потрапить у пошук до злиття.
 Практика 2026-11-25 (приклад вище) відповідає сама: окремий worktree на агента знімає всі перелічені проблеми коду,
 лишаються тільки спільні wiki і живий сервер.
 

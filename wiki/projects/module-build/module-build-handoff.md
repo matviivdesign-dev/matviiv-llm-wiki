@@ -6,6 +6,7 @@ updated: 2026-11-05
 status: active
 sources:
   - raw/notes/2026-11-05-codex-canvas-audit-handoff.md
+  - raw/projects/penpot-ai/2026-10-23-package27-pen3d-sitemap-nodes-slides.md
   - raw/projects/penpot-ai/2026-10-15-package26-agent.md
   - raw/projects/penpot-ai/2026-10-15-package25-dashboard-teams-account.md
   - raw/projects/penpot-ai/2026-10-15-reaudit-module-features.md
@@ -74,6 +75,9 @@ tags: [module-build, handoff, how-to]
 - Вкладка Agent — типова ліва вкладка; тест, що починає з Layers, після входу ставить
   `localStorage.setItem("mb.leftTab", JSON.stringify("layers"))`.
 - Падіння, що «то є, то нема», — шукати причину (відтворити під навантаженням), не перезапускати й не ховати повтори.
+- На 2026-10-23 (`7ab594d`): 893 юніт-тести. `nodes.mjs` без `FLOW_RUN=1` ComfyUI не чіпає і зелений — його можна
+  ганяти; він ~10 днів падав непомітно саме тому, що його обходили. PDF і Word для тестів робить
+  `packages/e2e/fixtures/documents.mjs` (`agent-documents.mjs`, `sitemap-context.mjs`).
 
 Прогін кількох сценаріїв (зберегти як `run-e2e.sh`):
 

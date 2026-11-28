@@ -30,6 +30,12 @@ sources:
   - raw/projects/penpot-ai/2026-11-15-module-build-3d-solids-blender-session.md
   - raw/projects/penpot-ai/2026-11-15-module-build-3d-live-tools-session.md
   - raw/projects/penpot-ai/2026-11-15-module-build-3d-next-session.md
+  - raw/notes/2026-10-31-module-build-blender-reload-cache-animation-size.md
+  - raw/notes/2026-10-31-module-build-blender-ai-drafts-report-comments.md
+  - raw/notes/2026-10-31-module-build-stuck-reply-and-blender-export.md
+  - raw/notes/2026-10-31-module-build-blender-script-tool.md
+  - raw/notes/2026-10-31-module-build-blender-mode.md
+  - raw/notes/2026-10-26-blender-3d-modes.md
   - raw/projects/penpot-ai/2026-10-07-pen3d-ai-session.md
   - raw/projects/penpot-ai/2026-10-07-pen3d-future-features.md
   - raw/projects/penpot-ai/2026-10-07-pen3d-layers-merge.md
@@ -365,6 +371,37 @@ Design. Богдан: «як у фігмі є фігма файл фігма с�
 Зразок, на який рівнятися, і порядок робіт — [[2026-10-13-raspberry-3d-for-module-build]] (2026-10-13): розбір малини
 raspberry.luruke.com і три рівні — генеричний фундамент (імпорт GLB/KTX2, текстури й sheen, HDRI, пост, софтбокси), наближення
 без запікання (SSS, ворс, пресети), повний еквівалент лише через Blender.
+
+## Blender (2026-10-26)
+
+Богдан спитав, чи можна Blender замість Pen 3D, і запропонував два режими: «чат ai отримує промт підключається до
+блендера і рендерить і виводить у первю». Замість — ні (настільна програма, GPL); поруч — так: імпорт GLB і рендер
+через міст на Mac. Фоновий рендер Cycles 1024×1024 на його Mac — 11 с (Blender 5.0.1). Пропозиція й безпека (сцена в
+нашому форматі, не довільний Python) — `raw/notes/2026-10-26-blender-3d-modes.md`.
+
+2026-10-31: зроблено перший шматок — перемикач Live | Blender над чатом; Blender рендерить ту саму сцену після
+кожного ходу агента, кадр поверх полотна, 3–6 с (`f34f95d`). Рішення — [[2026-10-31-module-build-blender-mode]]; ще нема
+історії кадрів, «На полотно», туману й руху в рендері.
+
+2026-10-31 (`fcebd24`): Blender у двох ролях. У Live — кнопка «Render in Blender» (рендер тієї ж сцени). Режим
+Blender — агент пише Python-скрипт (`blender_script`), Blender виконує його в пісочниці macOS і повертає кадр:
+моделювання, криві, модифікатори, вузлові матеріали, яких нема в примітивах Live. Безпеку «не довільний Python»
+(2026-10-26) замінила пісочниця. Джерело — `raw/notes/2026-10-31-module-build-blender-script-tool.md`.
+
+2026-10-31 (`d67a1a1`): Export у Design — як на екрані, розмір сцени (W × H), 1K/2K/4K; Copy кладе PNG у буфер.
+Перемикач Screen | Size з Render прибрано: на екрані кадр у формі Size, точний розмір — в Export. У режимі Blender у
+Design лише Render, Size, Export. Джерело — `raw/notes/2026-10-31-module-build-stuck-reply-and-blender-export.md`.
+
+2026-10-31 (`b7e9456`, `e2c7be6`): агент у Blender працює чернетками (до 1024 px) і бачить звіт сцени від Blender —
+розміри, місце в кадрі, що висить у повітрі чи провалюється; міняє скрипт шматками (`edits`); має `import mb` і
+бібліотеку CC0 Poly Haven (7 HDRI, 13 текстур, 59 МБ). Коментар, поставлений на кадр, зберігає назву предмета під собою,
+агент читає його з цією назвою. Ще нема: коментарів на Live-вигляді, перетягування бульбашки на кадрі. Джерело —
+`raw/notes/2026-10-31-module-build-blender-ai-drafts-report-comments.md`.
+
+2026-10-31 (`ba447f1`): сторінка пам'ятає режим Blender після перезавантаження, міст віддає вже готовий кадр одразу й
+повторює рендер після свого перезапуску, `render_png` у Blender бачить кадр Blender. Анімований скрипт — «Відтворити»
+(EEVEE-відео по колу). Розмір обирає агент, якщо в запиті його нема; розмір дизайнера агент не чіпає, у Blender новий
+розмір спершу питає. Джерело — `raw/notes/2026-10-31-module-build-blender-reload-cache-animation-size.md`.
 
 ## Кроки плану
 
