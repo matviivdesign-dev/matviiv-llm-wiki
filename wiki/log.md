@@ -4163,3 +4163,6 @@ waiting ~240 відкритих, 2,05 млн знаків. [[waiting]] (+1), [[p
 
 ## [2026-11-28] capture | DDD пропонує партнерство по module.build
 `raw/notes/2026-11-28-ddd-partnership-offer.md` → [[2026-11-28-module-build-ddd-partnership]] (формати, 80/20, що бракує модулю; прод: 9 акаунтів, 42 у черзі, 0 платних). [[waiting]] +1. Рішення ще нема, тож без decisions/.
+
+## [2026-11-28] query | Компоненти module.build проти Figma
+[[2026-11-28-module-build-components-vs-figma]]: що є в нас (з коду main 071fdd55) і чого бракує; головне — властивості Boolean/Text/Instance swap і «Change to».
