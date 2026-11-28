@@ -35,6 +35,9 @@ tags: []
 - [[2026-11-17-module-build-computer-use]] — «руки» для агента як в Orca: файли з Mac, Peekaboo або свій помічник; готовий computer use Claude Code не підходить
 - [[2026-11-16-module-build-launch-readiness]] — готовність до запуску: альфа й пілот за рахунком — так; відкритий запуск — ні (CI, копії, оплати, MPL, попит)
 - [[2026-11-15-own-vps-and-module-build-safety]] — свій VPS замість Vercel і Supabase: ціна, ризики; вісім слабких місць сервера module.build і кроки
+- [[2026-11-05-module-build-self-hosted-image-svg]] — свій AI для картинок і SVG: Klein 4B, VTracer, OmniSVG, InternSVG; RunPod чи Hetzner
+- [[2026-11-05-module-build-image-models]] — які моделі картинок можна додати: ліцензії, свій запуск чи API, ціни; пастка 4x-UltraSharp
+- [[2026-11-05-module-build-flux-cost]] — FLUX.2 Klein 4B з оплатою за роботу: RunPod, API BFL і постійний GPU; ліцензія й ризик диска
 
 - [[2026-11-05-module-build-canvas-audit]] — аудит Codex:19 відкритих сценаріїв; nested geometry, picking, компоненти й докази
 
@@ -223,6 +226,7 @@ _Порожньо._
 - [[module-build-sitemap]] — Sitemap-сторінки з логікою Relume: дерево сторінок, секції, глобальні блоки, генерація Claude
 - [[module-build-flow]] — Nodes-файли: ноди для картинок як у Weavy, React Flow + ComfyUI (FLUX.2), дослідження open source
 - [[module-build-pen3d]] — Pen 3D: 3D-редактор окремим типом файлу, 3D-шари, Blender-режим, Live-інструменти на проді (15.11), стани й події локально
+- [[module-build-runpod-plan]] — план картинок через RunPod serverless: етапи 0–5, пастки в коді, стеля витрат; ще не почато
 - [[module-build-make]] — Make-файли: робочий React-застосунок, який будує агент, як у Figma Make; превʼю в пісочниці
 - [[module-build-agent-quality]] — план якості генерації агента: чесні інструменти, мірило, auto layout і HTML → шари, приклади, відбір
 - [[module-build-3d-research]] — дослідження 2026-10-07: open-source редактори 3D, бібліотеки, генерація моделей

@@ -3580,6 +3580,41 @@ me.md не змінював. Сире: `raw/notes/2026-11-05-module-build-no-tex
 
 Богдан: «все на проді». Інша сесія викотила веб `7ff38ff` (поверх `470d578`) і Mac 1.2.19 — пункт у [[waiting]] закреслено.
 
+## [2026-11-05] query | module.build: вартість FLUX з оплатою за роботу
+
+Raw `raw/projects/penpot-ai/2026-11-05-flux-serverless-cost-research.md`, answer [[2026-11-05-module-build-flux-cost]]: Klein 4B на RunPod serverless ≈ $0,001–0,008 за картинку (ціни 05.11, час не виміряно).
+Застарілу ціну GEX44 у [[module-build-setup]] позначено. me/decisions/themes/waiting: рішення немає, нових фактів про Богдана й питань немає.
+
+## [2026-11-05] query | module.build: які моделі картинок можна додати
+
+Raw `raw/projects/penpot-ai/2026-11-05-image-models-research.md`, answer [[2026-11-05-module-build-image-models]]: ліцензії з Hugging Face, ціни API; лише огляд, код не змінено.
+waiting: питання про некомерційний 4x-UltraSharp у ноді Upscale. me/decisions/themes: нових фактів про Богдана немає.
+
+## [2026-11-05] query | module.build: своя генерація картинок і SVG
+
+Raw `raw/projects/penpot-ai/2026-11-05-self-hosted-image-svg-research.md`, answer [[2026-11-05-module-build-self-hosted-image-svg]]: план Klein 4B + VTracer, SVG-моделі лише після порівняння; нічого не розгорнуто.
+waiting: вибір RunPod чи Hetzner GEX45. me/decisions/themes: рішення ще немає, бажання Богдана записане в raw.
+
+## [2026-11-05] query | module.build: план RunPod serverless
+
+Raw `raw/projects/penpot-ai/2026-11-05-runpod-serverless-plan-research.md`, сторінка [[module-build-runpod-plan]]: етапи 0–5, пастки звірені з кодом і `handler.py`; нічого не реалізовано.
+waiting: вибір RunPod закрито, нове — акаунт і ключ. me/decisions/themes: рішення стосується одного проекту, нових фактів про Богдана немає.
+
+## [2026-11-05] capture | RunPod: що це за платформа і перший крок
+
+Raw `raw/notes/2026-11-05-runpod-what-is-it.md`, два нові розділи в [[module-build-runpod-plan]]. Опис Pods — із пам'яті, позначено.
+waiting: старт із $10 замість $25, ключ у 1Password. me/decisions/themes: рішень і нових фактів про Богдана немає.
+
+## [2026-11-05] capture | module.build шукає Blender по всьому комп'ютеру
+
+Raw `raw/notes/2026-11-05-find-blender.md`, розділ у [[module-build-pen3d]]; код у локальній гілці `feat/find-blender`, `91433db`.
+waiting: merge і решта станів без Blender. me/decisions/themes: рішення стосується одного проекту, нових фактів про Богдана немає.
+
+## [2026-11-05] capture | Повна перевірка пошуку Blender
+
+Raw `raw/notes/2026-11-05-find-blender-verification.md`: e2e і `npm test` зелені, чотири знахідки виправлено або виміряно; три падіння Blender спричинили тести Claude. Код `ea52535`, локально; оновлено [[module-build-pen3d]].
+waiting: новий хеш. me/decisions/themes: нових рішень і фактів про Богдана немає.
+
 ## [2026-11-06] capture | module.build: прод `1a532f0`
 
 `raw/notes/2026-11-06-module-build-comments-visible-deploy.md` → [[module-build-log]], [[module-build]] («Зараз»), [[waiting]] (два нові питання). `me.md`: рядок 05.11 і так про
@@ -3598,6 +3633,16 @@ module.build, нового стану нема. Нових сторінок, р�
 ## [2026-11-06] capture | module.build: Blender без моста чи застарий, прод `1f8ce7e`, Mac 1.2.20
 
 `raw/notes/2026-11-06-module-build-blender-and-1-2-20.md` → [[module-build-log]], [[module-build]], [[module-build-features]], [[module-build-decisions]], [[me]], [[waiting]] (питання про 1.2.20 закреслено). Кандидат у теми, не створено (поки одне джерело): тест поза прогоном застаріває непомітно. qmd не оновлював: гілка не злита.
+
+## [2026-11-06] capture | Шість перевірок пошуку Blender
+
+Raw `raw/notes/2026-11-06-find-blender-six-checks.md`: підписаний застосунок працює, запитів macOS про папки нема, підписи збігаються; Safari не пускає сторінку до моста, Chromium питає дозвіл. Код `4ab70ac`, локально; оновлено [[module-build-pen3d]].
+waiting: новий хеш, нове питання про напис у браузері. me/decisions/themes: нових рішень і фактів про Богдана немає.
+
+## [2026-11-06] ingest | Пошук Blender і міст у браузерах: хаб, журнал, me
+
+Те, що лежало лише в [[module-build-pen3d]], додано в [[module-build]], [[module-build-log]], [[me]], у [[waiting]] поради Claude. У журнал проекту дописано й RunPod, якого там не було. Нових сторінок нема, тому `index.md` без змін.
+decisions: Богдан ще не вирішив. themes: новий патерн не додано, обидва джерела про одну роботу.
 
 ## [2026-11-09] capture | Ідея тарифів і оплат module.build
 

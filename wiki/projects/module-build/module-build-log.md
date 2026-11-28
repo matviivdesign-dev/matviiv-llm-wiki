@@ -59,6 +59,10 @@ sources:
   - raw/projects/penpot-ai/2026-11-15-module-build-3d-next-session.md
   - raw/projects/penpot-ai/2026-11-14-module-build-ade-pipeline-hotkeys-mcp.md
   - raw/projects/penpot-ai/2026-11-09-module-build-delivery-11-06-to-11-09.md
+  - raw/notes/2026-11-06-find-blender-six-checks.md
+  - raw/notes/2026-11-05-find-blender-verification.md
+  - raw/notes/2026-11-05-find-blender.md
+  - raw/notes/2026-11-05-runpod-what-is-it.md
   - raw/notes/2026-11-05-canvas-audit-deploy.md
   - raw/notes/2026-11-05-claude-canvas-audit-fixes.md
   - raw/projects/penpot-ai/2026-11-05-codex-canvas-components-audit.md
@@ -996,6 +1000,19 @@ PurpleFlow замість ThinkRail) злито як `025c953e`; Mac-реліз�
 [[2026-11-09-module-build-1000-paid-users]]: 1000 платних місць можливі за 2–3 роки лише через команди; попит не
 перевірений. [[2026-11-09-module-build-positioning]]: п'ять варіантів, головний — дизайн, 3D і ноди в одному файлі;
 не обрано.
+
+## [2026-11-06] Пошук Blender: шість перевірок
+
+Локальна гілка `feat/find-blender` (`4ab70ac`, на `2dbd5a4`). Підписана копія застосунку рендерить, зокрема зі справжньої сторінки у своєму вікні. Запитів macOS про Downloads, Documents і Desktop нема; контрольний застосунок показав, що журнал такі запити бачить. Виправлено падіння від EPERM.
+Рушій Safari блокує `ws://127.0.0.1` з `https://module.build`, Chromium 153 питає дозвіл. Mac без Blender і вимкнений Spotlight перевірено лише симуляцією. [Запис](../../../raw/notes/2026-11-06-find-blender-six-checks.md).
+
+## [2026-11-05] Пошук Blender на всьому комп'ютері
+
+За «нехай шкає по всьому комппютеру»: міст знаходить Blender через Spotlight і запускає лише застосунок із підписом Blender Foundation. `npm test`, e2e (56 перевірок), справжній Spotlight. Три падіння Blender спричинили тести Claude. [Запис](../../../raw/notes/2026-11-05-find-blender.md), [перевірка](../../../raw/notes/2026-11-05-find-blender-verification.md).
+
+## [2026-11-05] RunPod: план і перший крок
+
+План картинок через RunPod serverless: [[module-build-runpod-plan]]. Нічого не розгорнуто, акаунта ще нема ([[waiting]]). [Запис](../../../raw/notes/2026-11-05-runpod-what-is-it.md).
 
 ## [2026-11-05] Викочено: аудит Codex, favorites, user-select
 

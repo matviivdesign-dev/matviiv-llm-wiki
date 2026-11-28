@@ -36,6 +36,7 @@ sources:
   - raw/notes/2026-10-31-module-build-blender-script-tool.md
   - raw/notes/2026-10-31-module-build-blender-mode.md
   - raw/notes/2026-10-26-blender-3d-modes.md
+  - raw/notes/2026-11-06-find-blender-six-checks.md
   - raw/projects/penpot-ai/2026-10-07-pen3d-ai-session.md
   - raw/projects/penpot-ai/2026-10-07-pen3d-future-features.md
   - raw/projects/penpot-ai/2026-10-07-pen3d-layers-merge.md
@@ -49,6 +50,8 @@ sources:
   - raw/projects/penpot-ai/2026-10-07-pen3d-research-plan-session.md
   - raw/projects/penpot-ai/2026-10-07-pen3d-step1-session.md
   - raw/projects/penpot-ai/2026-10-07-pen3d-view-live-session.md
+  - raw/notes/2026-11-05-find-blender.md
+  - raw/notes/2026-11-05-find-blender-verification.md
 tags: []
 ---
 # module.build — Pen 3D
@@ -418,6 +421,14 @@ Design лише Render, Size, Export. Джерело — `raw/notes/2026-10-31-m
 Порядок, який Claude запропонував на «як ти бачиш розвиток дальше 3д інструментарію?»: ручне
 редагування → експорт → стани й події → 3D-текст, імпорт GLB, генерація моделей → анімація → 3D у дизайні;
 для ШІ — кілька ракурсів, пресети матеріалів і світла, варіанти, критик для 3D.
+
+## Пошук Blender на комп'ютері (2026-11-05)
+
+Богдан: «нехай шкає по всьому комппютеру». Окремого підключення немає: міст сам запускає Blender у фоні на кожен рендер. Раніше він дивився лише в `/Applications/Blender.app`.
+Гілка `feat/find-blender`, `4ab70ac`, локально, не в main: міст шукає через Spotlight у будь-якій папці й під будь-якою назвою, запускає лише застосунок із підписом Blender Foundation.
+Перевірено 2026-11-06: підписаний застосунок рендерить і зі своєї справжньої сторінки; запитів macOS про Downloads, Documents і Desktop нема; офіційні й нічні збірки мають той самий підпис ([звіт](../../../raw/notes/2026-11-06-find-blender-six-checks.md), [попередній](../../../raw/notes/2026-11-05-find-blender-verification.md)).
+**Браузери (2026-11-06):** рушій Safari не пускає `https://module.build` до моста, тому там міст не працює взагалі. Chromium спершу питає дозвіл Local Network Access. Застосунок для Mac цього обмеження не має. Сам Safari, Arc і справжнє вікно дозволу не перевірено.
+Лише симуляцією: Mac без Blender, вимкнений Spotlight. Spotlight бачить новий застосунок від 21 до 275 с. Сторінка досі не знає наперед, що Blender немає: [[waiting]].
 
 ## Відкриті питання
 
