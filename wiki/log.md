@@ -2128,6 +2128,22 @@ Frontmatter/new links/sources/raw immutability/append-only log/whitespace пер
 Оновлено architecture/hub/project log/me/waiting/index; runtime/real data/grants незмінні, owned container/volume прибрано. Без push/deploy, нової міжпроєктної decision/theme немає; owners відкладені, далі authenticated HTTP за зайнятим DB pool.
 Frontmatter/new links/sources/raw immutability/append-only log/whitespace перевірено; qmd refresh пропущено через сторонні git-pull hooks, індекс може відставати.
 
+## [2026-10-17] ingest | module.build — пробіл після кліку по кнопці
+
+`raw/projects/penpot-ai/2026-10-17-space-pan-after-click.md`: `36f1021` у `fix/space-pan`. Оновлено журнал, waiting (питання злиття). Тема [[old-checks-find-bugs]] уже має приклад
+першого дотику за сьогодні — окремо не доповнював. me.md — без змін.
+
+## [2026-10-17] ingest | module.build — Ponytail у Claude Code, не в Make
+
+`raw/projects/penpot-ai/2026-10-17-ponytail.md`: нове рішення [[2026-10-17-ponytail-in-claude-code-not-make]], журнал,
+waiting (до питання злиття `fix/space-pan` додано `c2ee4a2`). me.md — без змін (інструмент роботи, не зміна стану). qmd не
+оновлено: колекція індексує основний checkout wiki, а ця гілка в окремому worktree.
+
+## [2026-10-17] capture | Ponytail і в сесіях з wiki
+
+`raw/projects/penpot-ai/2026-10-17-ponytail-wiki.md`: Ponytail поставлено ще й у `~/matviiv-llm-wiki` (local). Оновлено рішення
+[[2026-10-17-ponytail-in-claude-code-not-make]]. me.md — без змін.
+
 ## [2026-10-18] ingest | module.build — HTTP pool shutdown
 
 `6fdf434`: 10 blocked readers + admitted PATCH, release/deadline/fresh reload PASS; 797 основних + 16 full-stack тестів, build/type/lint/arch/docs PASS. Джерела: `raw/notes/2026-10-18-module-build-http-pool-plan.md`, `raw/notes/2026-10-18-module-build-http-pool-result.md`.

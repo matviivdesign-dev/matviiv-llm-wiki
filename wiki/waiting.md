@@ -123,6 +123,7 @@ sources:
   - raw/projects/europa-1939/2026-10-29-model-economy-session.md
   - raw/projects/europa-1939/2026-10-25-gameplay-review.md
   - raw/projects/europa-1939/2026-10-25-finland-game-analysis.md
+  - raw/projects/penpot-ai/2026-10-17-space-pan-after-click.md
   - raw/projects/penpot-ai/2026-10-17-shader-layers-merge.md
   - raw/projects/penpot-ai/2026-10-17-shader-layers-drag-fixes.md
   - raw/projects/penpot-ai/2026-10-16-shader-layers-paste-code-motion.md
@@ -498,6 +499,9 @@ ingest: що вирішено — закреслюється з датою й л
   «Роби далі» (`ab1c64b`). Подивитись у своєму Arc усе разом (http://127.0.0.1:5175, поки працює Vite із worktree).
   2026-10-17: подивився — «все дуже забаговано»; знайдені баги виправлено (`c520fb5`). Подивитись ще раз: що лишилось
   забагованим, крім перетягування й повзунка?
+- 2026-10-17 — виправлення пробілу (`36f1021`, гілка `fix/space-pan`): зливати в `main` так само, як шейдери (робота
+  архітектурного треку поверх)? `raw/projects/penpot-ai/2026-10-17-space-pan-after-click.md`. Там же з 2026-10-17
+  `c2ee4a2` — e2e модулів зі Shaders (`raw/projects/penpot-ai/2026-10-17-ponytail.md`).
 - 2026-10-16 — сервер не видаляє завантажені картинки (ресурси): кожне перемальовування 3D- чи шейдерного шару лишає
   старий файл. Пом'якшено на клієнті (WebP, пам'ять картинок), але прибирання «сиріт» — серверна задача: віддати
   архітектурному треку? Джерело — `raw/projects/penpot-ai/2026-10-16-shader-layers-improvements.md`.

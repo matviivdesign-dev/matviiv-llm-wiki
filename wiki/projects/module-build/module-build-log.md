@@ -301,6 +301,8 @@ sources:
   - raw/notes/2026-10-17-module-build-http-close-verification.md
   - raw/notes/2026-10-17-module-build-recovery-runtime-gates.md
   - raw/projects/penpot-ai/2026-10-17-module-build-next-audit.md
+  - raw/projects/penpot-ai/2026-10-17-ponytail.md
+  - raw/projects/penpot-ai/2026-10-17-space-pan-after-click.md
   - raw/projects/penpot-ai/2026-10-17-shader-layers-merge.md
   - raw/projects/penpot-ai/2026-10-17-shader-layers-drag-fixes.md
   - raw/projects/penpot-ai/2026-10-16-shader-layers-paste-code-motion.md
@@ -2710,6 +2712,21 @@ SVG execution (#1), посилив production start (#2), частково об�
   26a–26g і бічний браузер зроблено (`d8e03fa`…`bc367d5`). Ціль звірки — живий старий модуль, не стоковий Penpot
   ([[2026-10-15-parity-target-is-old-module]]).
 - Архітектурний трек веде Codex (уточнено 2026-10-15); огляд його роботи й ризиків — [[2026-10-15-codex-work-review]].
+
+## [2026-10-17] Ponytail: у Claude Code, не в Make
+
+«можеш імплементувати на module build цей плагін» (github.com/DietrichGebert/ponytail): вбудовано в агента Make (рівні, Review /
+Audit, смуга з вартістю; e2e 11/11), але на «наскільки це доречно і безпечно» оцінка — правила суперечать Make, і Богдан
+сказав «постав у клод код … забери з make». Make прибрано (патч поза репо); Ponytail 5.3.1 стоїть у Claude Code в
+`~/module.build-next`, область local. Попутно `c2ee4a2` у `fix/space-pan`: e2e модулів чекав список без Shaders.
+Рішення — [[2026-10-17-ponytail-in-claude-code-not-make]]. Джерело — `raw/projects/penpot-ai/2026-10-17-ponytail.md`.
+
+## [2026-10-17] Пробіл не панорамував після кліку по кнопці
+
+«чому робіл [пробіл] не працює для перетягування» + скріншот із рамкою фокусу на Hand: клікнута кнопка лишала фокус, Chrome
+показував її `:focus-visible` після будь-якої клавіші, і полотно віддавало їй пробіл — відпущений пробіл натискав кнопку (✦ Shader
+ставив ще шар). `36f1021` у гілці `fix/space-pan`, у `main` не злито. e2e 70/70 двічі, клавіатурні e2e зелені.
+Джерело — `raw/projects/penpot-ai/2026-10-17-space-pan-after-click.md`.
 
 ## [2026-10-17] Шейдерні шари злито в main
 

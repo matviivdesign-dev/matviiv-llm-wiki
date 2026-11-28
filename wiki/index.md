@@ -188,6 +188,7 @@ _Порожньо._
 - [[2026-10-15-recapture-fixture-on-intended-change]] — еталон характеризаційного тесту знімається наново лише при свідомій зміні поведінки, з позначкою
 - [[2026-11-28-mcp-calls-answer-under-60s]] — інструмент MCP module.build відповідає агентові до 60 с: Claude Code обриває виклик рівно на 60
 - [[2026-11-20-module-build-mcp-marketplaces-model-day-posts]] — просування: MCP у маркетплейсах Claude Code і Cursor, пост у день нової моделі
+- [[2026-10-17-ponytail-in-claude-code-not-make]] — Ponytail стоїть у Claude Code для коду module.build; з агента Make прибрано: правила суперечать Make
 - [[2026-10-15-parity-target-is-old-module]] — еталон переносу 1 в 1 — старий module.build з його латкою; спірне перевіряти пробою живого модуля.
 - [[module-build]] — хаб: дизайн-редактор з Claude-чатом як у Pencil; поточний стан двох застосунків і наступний крок
 - [[module-build-log]] — журнал сесій 2026-10-03 → зараз, найновіше зверху (колишні розділи «Статус» хаба)
