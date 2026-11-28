@@ -2937,3 +2937,9 @@ decisions/ без змін: усі рішення дня — в межах modul
 (Storage Box був з 22.11, огляд помилявся); [[module-build]] («Зараз», «Наступний крок», «Огляди»), [[module-build-log]],
 [[me]], [[waiting]] (офсайт закрито, +2 записи), [[parallel-claude-sessions]] (+1 приклад), index. У `decisions/` нічого:
 порядок «спершу захист» — усередині одного проєкту.
+
+## [2026-11-28] capture+ingest | module.build: ніч аудиту канвасу, ADE і сайту
+Capture `raw/notes/2026-11-28-module-build-night.md` («зафіксуй все у wiki») → нові [[2026-11-28-module-build-night]] і
+[[2026-11-28-mcp-calls-answer-under-60s]]; [[module-build]] («Зараз», «Наступний крок»; старі пункти 16–25.11 зведено до лінків
+на журнал), [[module-build-log]], [[me]], [[waiting]] (+3, iPhone .dmg закреслено), index. У `themes/` нічого: «приховане не
+працює» поки з одного джерела — кандидатом у [[me]].
