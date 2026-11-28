@@ -3948,6 +3948,12 @@ decisions/ без змін: усі рішення дня — в межах modul
 [[me]], [[waiting]] (офсайт закрито, +2 записи), [[parallel-claude-sessions]] (+1 приклад), index. У `decisions/` нічого:
 порядок «спершу захист» — усередині одного проєкту.
 
+## [2026-11-26] ingest | module.build: перетягування без блимання й зниклих тіней, test.module.build
+`raw/projects/penpot-ai/2026-11-26-module-build-drag-effects-session.md` → [[module-build-log]] (запис 26.11),
+[[module-build]] («Зараз», «Наступний крок»), [[module-build-decisions]] (+ «Під час перетягування нічого не зникає»,
+2026-11-20 і повтор 26.11), [[waiting]] (викатку 10 комітів закрито → «спробувати на test.module.build»), [[me]].
+themes/ без нової сторінки: «перепитав вирішене» — одне джерело. Index без нових сторінок.
+
 ## [2026-11-28] capture+ingest | module.build: ніч аудиту канвасу, ADE і сайту
 Capture `raw/notes/2026-11-28-module-build-night.md` («зафіксуй все у wiki») → нові [[2026-11-28-module-build-night]] і
 [[2026-11-28-mcp-calls-answer-under-60s]]; [[module-build]] («Зараз», «Наступний крок»; старі пункти 16–25.11 зведено до лінків

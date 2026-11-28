@@ -2,9 +2,11 @@
 type: project
 title: "module.build — рішення"
 created: 2026-10-03
-updated: 2026-11-25
+updated: 2026-11-26
 status: active
 sources:
+  - raw/projects/penpot-ai/2026-11-26-module-build-drag-effects-session.md
+  - raw/projects/penpot-ai/2026-11-20-module-build-sasha-feedback-effects-drag.md
   - raw/projects/penpot-ai/2026-11-25-module-build-day-session.md
   - raw/projects/penpot-ai/2026-10-03-build-session.md
   - raw/projects/penpot-ai/2026-10-04-audit-stickies-dashboard-session.md
@@ -1019,3 +1021,10 @@ Figma лишається лише там, де мова про саму Figma (�
 «роби підкреслення — щоб в нас було», зі знімками Figma: підсторінка «Underline» з прев'ю, стиль Solid / Dotted / Wavy,
 товщина. Раніше (2026-11-20) це стояло в [[waiting]] як «продовжувати?».
 
+## Під час перетягування нічого не зникає (2026-11-20, підтверджено 2026-11-26)
+
+Тінь і розмиття — ні шару, який тягнуть, ні сусідів — не зникають заради швидкості (2026-11-20: `db1f31f2`, швидкість —
+картинкою, `b9f70e4f`). 2026-11-26 я знову запропонував лишити зникання тіней сусідів — «ми це ж вирішували вже».
+Тепер сусіди теж малюються картинкою (кадр 10–11 мс), а повна якість вмикається лише там, де картинка не годиться
+(те, що тримає шар, з ефектами; «скло» на екрані). Межа — понад 32 млн пікселів картинок. Джерело —
+`raw/projects/penpot-ai/2026-11-26-module-build-drag-effects-session.md`.

@@ -8,6 +8,7 @@ sources:
   - raw/notes/2026-11-28-module-build-night.md
   - raw/projects/penpot-ai/2026-11-26-module-build-protection-session.md
   - raw/projects/penpot-ai/2026-11-26-module-build-api-keys-security-check.md
+  - raw/projects/penpot-ai/2026-11-26-module-build-drag-effects-session.md
   - raw/projects/penpot-ai/2026-11-26-module-build-audit-rollout.md
   - raw/projects/penpot-ai/2026-11-25-module-build-audit-pass-2-session.md
   - raw/projects/penpot-ai/2026-11-25-module-build-audit-fixes-session.md
@@ -308,6 +309,9 @@ tags: []
   «востаннє використано» на ключі, листи при зміні ключа. Ранковий огляд помилявся: Storage Box працював з 22.11.
   З восьми покращень зроблено перф-пін у гейті, інструкцію «сервер з нуля», uptime-монітор Sentry; решта чекає його
   рішень — [[2026-11-26-module-build-protection-and-eight-points]] (там і викатка).
+- **Перетягування** (2026-11-26, `feat/desktop-app-plaque`): вектор більше не блимає зубцями на натисканні, тіні й
+  розмиття сусідів не зникають у жодному з 14 знайдених випадків (кадр 10–11 мс); гілку злито з `main` (`7535f95d`) і
+  викладено на test.module.build (20:05) разом з іншими 15 комітами гілки. Прод — `091eed40` — [[module-build-log]].
 - **25–26.11:** аудит системи (20 знахідок) і другий прогін (46 з 55) виправлено й викочено 2026-11-26 (прод `091eed40`,
   Mac 1.2.49) — [[2026-11-25-module-build-audit-fixes]], [[2026-11-25-module-build-audit-pass-2]]; день 25.11 — [[module-build-log]].
 - **Продаж** (2026-11-21): Богдан заповнював форму продавця (судячи з полів — Paddle), чи завершена — невідомо; сайт
@@ -327,7 +331,8 @@ tags: []
 - Після викатки аудиту (2026-11-26, 01:34; [[2026-11-25-module-build-audit-pass-2]]): рукою перевірити Cmd+Q у Mac
   1.2.49 з незбереженим файлом і робочим агентом (Stay → Leave; сценарій у [[waiting]]) і глянути Sentry за перші
   години проду на `091eed40` (42 коміти другого прогону поверх 21 першого).
-- Викатка (2026-11-25): «так» на 10 комітів `feat/desktop-app-plaque` і Mac-реліз з рядками журналу вкладок; окремо —
+- Викатка (2026-11-26): Богдан пробує перетягування на test.module.build (`7535f95d`); якщо гаразд — `main`,
+  `ship.sh`, тестова апка з того ж коміту і Mac-реліз з рядками журналу вкладок ([[waiting]]). Окремо —
   `feat/stack-name`, `feat/ade-per-account` (спершу сервер), `feat/polygon-star` ([[waiting]]).
 - Продаж (2026-11-21): Богдан вирішує ціни й строк повернення — тоді сторінка цін, Refund Policy і розділ про оплату в
   Terms ([[module-build-selling]], [[waiting]]).

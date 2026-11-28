@@ -5,6 +5,7 @@ created: 2026-07-26
 updated: 2026-11-28
 sources:
   - raw/notes/2026-11-28-module-build-night.md
+  - raw/projects/penpot-ai/2026-11-26-module-build-drag-effects-session.md
   - raw/projects/penpot-ai/2026-11-26-module-build-audit-rollout.md
   - raw/projects/penpot-ai/2026-11-25-module-build-audit-pass-2-session.md
   - raw/projects/penpot-ai/2026-11-25-module-build-audit-fixes-session.md
