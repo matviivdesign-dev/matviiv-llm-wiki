@@ -38,6 +38,7 @@ tags: []
 
 - [[2026-11-05-module-build-canvas-audit]] — аудит Codex:19 відкритих сценаріїв; nested geometry, picking, компоненти й докази
 
+- [[2026-11-08-krita]] — Krita: безкоштовний редактор для малювання (GPL-3), версії, позиція команди щодо ШІ, плагін для ComfyUI
 - [[2026-11-05-posthog-sentry-separate-from-fluxo]] — PostHog лише module.build (записи з текстами), Sentry EU, Fluxo відключено
 - [[2026-11-04-module-build-image-storage]] —148MB повторів, dedup/прев’ю, оригінали та перевірена схема зображень Figma
 

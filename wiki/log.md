@@ -3552,6 +3552,11 @@ waiting без змін. me/decisions/themes не чіпав, бо варіан�
 Джерело `raw/projects/penpot-ai/2026-11-09-module-build-delivery-11-06-to-11-09.md`, зведення [[module-build-release-2026-11-09]]. Оновлено хаб, журнал проекту, module-build-next, selling, waiting (5 пунктів), me, тему parallel-claude-sessions, index.
 decisions без змін: рішення цього періоду стосуються лише module.build і вже описані на сторінках проекту. Прод `ebec916`.
 
+## [2026-11-09] capture | Krita: що це за редактор
+
+Capture `raw/notes/2026-11-08-krita-research.md`, відповідь [[2026-11-08-krita]]: безкоштовний редактор для малювання (GPL-3), стабільна 5.3.4.1 на 2026-11-08.
+`me.md`, decisions, themes і [[waiting]] без змін: нових фактів про Богдана, рішень і питань немає. Сторінка `me.md` перечитана.
+
 ## [2026-11-14] ingest | Новий ADE, хоткеї, MCP з термінала
 
 Джерело `raw/projects/penpot-ai/2026-11-14-module-build-ade-pipeline-hotkeys-mcp.md`, зведення [[module-build-ade-mcp-2026-11-14]]. Оновлено хаб, журнал проєкту, waiting (4 пункти), me, index.
