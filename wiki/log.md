@@ -2943,3 +2943,7 @@ Capture `raw/notes/2026-11-28-module-build-night.md` («зафіксуй все 
 [[2026-11-28-mcp-calls-answer-under-60s]]; [[module-build]] («Зараз», «Наступний крок»; старі пункти 16–25.11 зведено до лінків
 на журнал), [[module-build-log]], [[me]], [[waiting]] (+3, iPhone .dmg закреслено), index. У `themes/` нічого: «приховане не
 працює» поки з одного джерела — кандидатом у [[me]].
+
+## [2026-11-28] query | На якому етапі wiki посиплеться; порівняння з claude.ai
+Заміри репо (HEAD `51bf77b`) → нова [[2026-11-28-wiki-breaking-point]]: 306 файлів у незлитих гілках поза робочою лінією,
+waiting ~240 відкритих, 2,05 млн знаків. [[waiting]] (+1), [[parallel-claude-sessions]] (+1 приклад), index. Lint прострочений.

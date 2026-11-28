@@ -2,7 +2,7 @@
 type: theme
 title: Кілька агентів (сесії Claude і Codex) паралельно над одним проектом
 created: 2026-10-13
-updated: 2026-11-26
+updated: 2026-11-28
 sources:
   - raw/projects/penpot-ai/2026-11-25-module-build-audit-pass-2-session.md
   - raw/projects/penpot-ai/2026-11-25-module-build-audit-fixes-session.md
@@ -86,3 +86,6 @@ tags: [module-build, workflow]
 05.11, [[2026-11-05-module-build-canvas-audit]]: основний checkout відставав на76 комітів, релізний мав чужий
 незакомічений hover/clipping patch. Аудит ізолював committed `d51d3a2`; дефекти цього snapshot
 відокремлено від WIP, який одночасно намагається їх виправити.
+
+28.11, [[2026-11-28-wiki-breaking-point]]: те саме в самій wiki. 29 незлитих гілок і 7 worktree; робоча лінія не
+забрала злиття в `main` від 05.11, тож 306 файлів (10 рішень) лишились поза поточною папкою й поза пошуком.
