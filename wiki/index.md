@@ -19,6 +19,7 @@ tags: []
 
 ## Answers
 
+- [[2026-11-28-wiki-contradictions]] — після злиття 29 гілок: ~80 суперечностей; безпека й прод першими, 46 вирішених у waiting
 - [[2026-11-28-wiki-breaking-point]] — де wiki сиплеться: 306 файлів поза робочою гілкою, waiting ~240 пунктів, 2 млн знаків; vs claude.ai
 - [[2026-11-28-module-build-night]] — ніч 28.11: 35 знахідок канвасу, баги зі скрінів, ADE SIGKILL і design_look, сайт у main `3117f754`
 - [[2026-11-26-module-build-protection-and-eight-points]] — захист зроблено й викочено; Storage Box був з 22.11; з 8 покращень 4½, решта — його рішення
