@@ -2,9 +2,11 @@
 type: project
 title: "module.build — пастки"
 created: 2026-10-03
-updated: 2026-11-18
+updated: 2026-11-30
 status: active
 sources:
+  - raw/notes/2026-11-29-module-build-day.md
+  - raw/notes/2026-11-27-module-build-day.md
   - raw/projects/penpot-ai/2026-11-17-module-build-sticker-dots-comments-swap.md
   - raw/projects/penpot-ai/2026-11-18-module-build-dashboard-chat-sidebar-dark-icon-deploy.md
   - raw/projects/penpot-ai/2026-11-15-module-build-3d-next-session.md
@@ -905,3 +907,20 @@ tags: []
   видно над нею; `top` = мінус відступ. Маску-градієнт контейнера під липкою шапкою прибирати.
 
 Джерела: `raw/projects/penpot-ai/2026-11-17-module-build-sticker-dots-comments-swap.md`, `raw/projects/penpot-ai/2026-11-18-module-build-dashboard-chat-sidebar-dark-icon-deploy.md`.
+
+## 2026-11-27 → 29
+
+- **Термінал ADE у Mac-апці:** node-pty, завантажений з `app.asar.unpacked`, сам дописує `.unpacked` до шляху свого
+  helper → `posix_spawnp` ENOENT. Вантажити його шляхом `app.asar` (`ea785215`).
+- **Лаг великого файлу ховає dev-збірка.** Зум «до сліз» на копіях з Community не відтворювався: у dev-збірці й з
+  відкритою вкладкою чату його не видно. Міряти production-збірку (vite build + preview) з відкритою вкладкою Layers
+  і вибором.
+- **`play()` на завершеній CSS-анімації запускає її знову.** При читанні анімацій сторінки завершену анімацію треба
+  відновлювати через `finish()`, інакше поява з прозорого читається як прихований блок.
+- **Копія для викочування зі старим файлом рушія:** `restore:render-wasm` відмовляється перезаписати інший локальний
+  рушій. Два файли `vendor/render-wasm` треба відсунути вбік.
+- **Час з логів сервера і з розмови — UTC.** «22:19» з логу — це 00:19 за Києвом.
+- **Баг «знову бачу чужі проєкти»** був у даних, не в логіці. Теки зі старої версії лишились без власника. Спершу
+  дивитись його справжні файли даних ([[claims-without-checking-live-state]]).
+
+Джерела: `raw/notes/2026-11-27-module-build-day.md`, `raw/notes/2026-11-29-module-build-day.md`.

@@ -2,9 +2,11 @@
 type: project
 title: "module.build — рішення"
 created: 2026-10-03
-updated: 2026-11-26
+updated: 2026-11-30
 status: active
 sources:
+  - raw/notes/2026-11-29-module-build-day.md
+  - raw/notes/2026-11-27-module-build-day.md
   - raw/projects/penpot-ai/2026-11-26-module-build-drag-effects-session.md
   - raw/projects/penpot-ai/2026-11-20-module-build-sasha-feedback-effects-drag.md
   - raw/projects/penpot-ai/2026-11-25-module-build-day-session.md
@@ -1046,3 +1048,22 @@ Figma лишається лише там, де мова про саму Figma (�
   стеження, а не список.
 - **Реліз без окремого слова «деплой».** «Викочуй» Claude застосував і до семи гілок, що чекали на деплой, про що сказав заздалегідь
   — [raw](../../../raw/notes/2026-11-06-module-build-features-and-prod-check.md).
+
+## ADE, Community, імпорт сторінки (2026-11-27 → 29)
+
+- **Delete project не стирає з диска** (2026-11-27, Mac 1.2.50): з ADE зникають задачі, чати, worktree й
+  налаштування. Тека й гілки лишаються, підтвердження каже це словами Orca. Чи потрібна модель Orca «лише забути» —
+  у [[waiting]].
+- **ADE спільний для всього воркспейсу** (2026-11-27, Mac 1.2.51). Його слова: «щоб IDE було спільне для всього
+  workspace… бачили аватари людей». Проєкт належить воркспейсу, push і PR — через GitHub цього воркспейсу.
+- **Hana — на окремій гілці** (2026-11-27, «hana - роби на окремій гілці»): `feat/hana`, не в `main`.
+- **Import — «Правильний, як html.to.design»** (2026-11-28): шари з будови сторінки, а не з її знімка ([[2026-11-29-module-build-day]]).
+- **Community** (2026-11-29, його вибір, усе рекомендоване):
+  - видно всім, хто ввійшов, а не публічно;
+  - опубліковане — знімок, і автор перевидає, щоб оновити;
+  - публікується одразу; є Report, адмін ховає, автор знімає;
+  - картки — наші картки файлів, Use копіює в мій проєкт.
+- **Чужі дизайн-системи — лише з відкритою ліцензією і з підписом** (2026-11-29, «так роби»). 10 наборів із хабу
+  Penpot (CC BY 4.0, MIT, Apache), на картці «автор · ліцензія». Ніколи не беремо: Untitled UI, Tailwind Plus,
+  Polaris, Atlassian, іконки Salesforce, Remix Icon, unDraw.
+- Джерела: `raw/notes/2026-11-27-module-build-day.md`, `raw/notes/2026-11-29-module-build-day.md`.

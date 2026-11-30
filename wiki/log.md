@@ -4166,3 +4166,8 @@ waiting ~240 відкритих, 2,05 млн знаків. [[waiting]] (+1), [[p
 
 ## [2026-11-28] query | Компоненти module.build проти Figma
 [[2026-11-28-module-build-components-vs-figma]]: що є в нас (з коду main 071fdd55) і чого бракує; головне — властивості Boolean/Text/Instance swap і «Change to».
+
+## [2026-11-30] capture | module.build 27.11 і 28.11 (вечір) — 30.11
+На «зафіксуй будь ласка все у wiki»: `raw/notes/2026-11-27-module-build-day.md` і `raw/notes/2026-11-29-module-build-day.md` з розмови й `git log` →
+[[2026-11-27-module-build-day]], [[2026-11-29-module-build-day]]; хаб і журнал [[module-build]], Animate, рушій, рішення, пастки; тема
+[[claims-without-checking-live-state]] (нова), [[outside-product-as-yardstick]] (+3); [[me]]; [[waiting]] +6, закреслено 2.

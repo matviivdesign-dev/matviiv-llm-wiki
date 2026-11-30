@@ -21,6 +21,8 @@ tags: []
 
 - [[2026-11-28-wiki-contradictions]] — після злиття 29 гілок: ~80 суперечностей; безпека й прод першими, 46 вирішених у waiting
 - [[2026-11-28-wiki-breaking-point]] — де wiki сиплеться: 306 файлів поза робочою гілкою, waiting ~240 пунктів, 2 млн знаків; vs claude.ai
+- [[2026-11-29-module-build-day]] — 28.11 вечір — 30.11: Community, Import як html.to.design, швидкість, Animate; прод `bf65191f`, Mac 1.2.56
+- [[2026-11-27-module-build-day]] — 27.11: Mac 1.2.50–1.2.52 (ADE воркспейсу, агент правит дизайн, Make → Build), лаг від SVG, Hana
 - [[2026-11-28-module-build-night]] — ніч 28.11: 35 знахідок канвасу, баги зі скрінів, ADE SIGKILL і design_look, сайт у main `3117f754`
 - [[2026-11-26-module-build-protection-and-eight-points]] — захист зроблено й викочено; Storage Box був з 22.11; з 8 покращень 4½, решта — його рішення
 - [[2026-11-26-module-build-api-keys-security]] — ключі користувачів шифруються й не повертаються; ризик у копіях з `.env` на тому ж диску; план до KMS
@@ -268,6 +270,7 @@ _Порожньо._
 ## Themes
 
 - [[outside-product-as-yardstick]] — чужий продукт як мірило: розбір → «що треба module.build» → рішення частіше зависає у waiting
+- [[claims-without-checking-live-state]] — «нема» чи «не викочено» без погляду на прод, код чи його дані: 26.11 раз, 29.11 чотири рази
 - [[parallel-claude-sessions]] — кілька агентів (Claude, Codex) паралельно над module.build в одних каталогах: спільні checkout, правила, плутанина
 - [[as-penpot-in-comment-not-in-code]] — «як у Penpot» у коментарі бувало наближенням; звірка з кодом Penpot знаходить розбіжності
 - [[old-checks-find-bugs]] — перенос старих перевірок модулів щоразу знаходить справжні баги нового застосунку (Sitemap, Pen 3D, дошка)

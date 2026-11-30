@@ -2,8 +2,10 @@
 type: theme
 title: Чужий продукт як мірило для module.build
 created: 2026-10-16
-updated: 2026-10-29
+updated: 2026-11-30
 sources:
+  - raw/notes/2026-11-29-module-build-day.md
+  - raw/notes/2026-11-27-module-build-day.md
   - raw/projects/europa-1939/2026-10-29-model-economy-session.md
   - raw/projects/europa-1939/2026-10-25-project-overview.md
   - raw/articles/2026-10-16-shaders-com.md
@@ -29,6 +31,9 @@ Claude розбирає бандл або код і пише відповідь 
 | 2026-10-16 | shaders.com | [[2026-10-16-shaders-com-for-module-build]] | реалізацію попросив того ж дня; шейдерні шари зроблено в гілці (`56bbc4b`, `0a6829d`) |
 | 2026-10-24 | Pax Historia (гра) | `raw/projects/europa-1939/2026-10-25-project-overview.md` | поза module.build: «ми моежмо це зробити?» — окремий проект [[europa-1939]], за ніч до повної гри |
 | 2026-10-29 | AI Dungeon (тарифи $9.99–$49.99) | `raw/projects/europa-1939/2026-10-29-model-economy-session.md` | мірило ціни підписки для [[europa-1939]]: хід здешевлено до 0.2–1.8 ¢ — [[2026-10-29-europa-model-on-triggers]] |
+| 2026-11-27 | Hana від Spline (стани шару) | [[2026-11-27-module-build-day]] | «hana - роби на окремій гілці» → `feat/hana`, локально |
+| 2026-11-28 | плагін html.to.design | [[2026-11-29-module-build-day]] | «Правильний, як html.to.design» → Import читає сторінку; прод `70b9e3a2` |
+| 2026-11-29 | Figma-файл з nav-glow і шейдером | [[2026-11-29-module-build-day]] | «роби» → ключі розміру й `@keyframes`; прод `bf65191f` |
 
 ## Що повторюється
 
