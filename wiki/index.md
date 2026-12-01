@@ -19,6 +19,7 @@ tags: []
 
 ## Answers
 
+- [[2026-12-02-module-build-hosted-image-models]] — 16 моделей picker'а Weave: fal.ai має 15, AI Gateway 11, Higgsfield лише своє API; один адаптер, 1–2 дні
 - [[2026-12-02-module-build-image-generation]] — картинки лише через Nodes → ComfyUI (FLUX.2 Klein 4B) на машині сервера; на проді ComfyUI немає, RunPod стоїть
 - [[2026-12-01-module-build-pains-for-subscription]] — за що платитимуть щомісяця: «сайт не як макет», правки клієнта, пітч; 3D — вітамін
 - [[2026-11-28-wiki-contradictions]] — після злиття 29 гілок: ~80 суперечностей; безпека й прод першими, 46 вирішених у waiting
