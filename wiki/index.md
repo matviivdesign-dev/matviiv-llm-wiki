@@ -2,7 +2,7 @@
 type: hub
 title: "Index"
 created: 2026-07-26
-updated: 2026-11-26
+updated: 2026-12-02
 sources: []
 tags: []
 ---
@@ -19,6 +19,7 @@ tags: []
 
 ## Answers
 
+- [[2026-12-02-module-build-image-generation]] — картинки лише через Nodes → ComfyUI (FLUX.2 Klein 4B) на машині сервера; на проді ComfyUI немає, RunPod стоїть
 - [[2026-12-01-module-build-pains-for-subscription]] — за що платитимуть щомісяця: «сайт не як макет», правки клієнта, пітч; 3D — вітамін
 - [[2026-11-28-wiki-contradictions]] — після злиття 29 гілок: ~80 суперечностей; безпека й прод першими, 46 вирішених у waiting
 - [[2026-11-28-wiki-breaking-point]] — де wiki сиплеться: 306 файлів поза робочою гілкою, waiting ~240 пунктів, 2 млн знаків; vs claude.ai

@@ -2,7 +2,7 @@
 type: project
 title: "module.build — Nodes-файли (ноди, що роблять картинки; у коді — flow)"
 created: 2026-10-07
-updated: 2026-11-05
+updated: 2026-12-02
 status: active
 sources:
   - raw/projects/penpot-ai/2026-11-05-image-models-research.md
@@ -39,6 +39,17 @@ Pipeline / Nodes / Generator / Studio Богдан обрав **Nodes**. У ко
 Іконка: спершу два прямокутники з ламаною лінією; Богдан: «іконку node заміни вона не дуже». Три кільця з
 дротами читались як «Поділитися» (Claude відкинув до показу), тож тепер — два кільця-порти і S-дріт, як у
 самому редакторі (`279512f`).
+
+## Стан (2026-12-02)
+
+Генерацію робить лише Nodes через ComfyUI на машині сервера з FLUX.2 Klein 4B. На проді ComfyUI немає (`COMFY_URL`
+не задано, `flow_jobs` порожня, у лозі за 30 днів нуль робіт), тож для користувачів проду вузли картинок не дають —
+лише на Mac Богдана; бекенд для проду — план [[module-build-runpod-plan]] з 05.11, без руху (етап 0 чекає на акаунт
+RunPod, [[waiting]]). Вузли тепер: Prompt, File, Layer (шар чи борд цього файлу), Image, Edit, Remove background
+(BiRefNet), Upscale (4x-UltraSharp, некомерційна ліцензія — [[waiting]]). Докладно, з таблицею проду —
+[[2026-12-02-module-build-image-generation]]. «Як влаштовано» нижче описує старий module.build (Penpot + `ai-store`);
+у новому застосунку те саме живе у `packages/server/src/flow.ts` (`/api/flow/*`), `packages/model/src/flow.ts` і
+`FlowPage.tsx`.
 
 ## Статус (2026-10-07, вечір)
 

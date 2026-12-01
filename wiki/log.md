@@ -4179,3 +4179,8 @@ waiting ~240 відкритих, 2,05 млн знаків. [[waiting]] (+1), [[p
 ## [2026-12-01] lint | `feat/local-paths` уже в проді
 На «варто викочувати?»: точки контурів відносно шару в `main` як `64fe3120`, у проді з `b806c3f3` (29.11). Виправлено
 «локально» в [[waiting]], [[module-build]], [[module-build-log]], [[2026-11-27-module-build-day]], [[2026-11-29-module-build-day]]; приклад у [[claims-without-checking-live-state]].
+
+## [2026-12-02] query | Генерація зображень у module.build
+«як наразі працює генерація зображень?» → [[2026-12-02-module-build-image-generation]]: лише Nodes → ComfyUI (FLUX.2 Klein
+4B) на машині сервера; на проді ComfyUI немає, робіт нуль. [[module-build-flow]] + «Стан (2026-12-02)», [[module-build]]
+«Огляди», index. Бекенд для проду вже вирішено 05.11 (RunPod, [[module-build-runpod-plan]]) і стоїть на його акаунті.

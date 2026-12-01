@@ -2,7 +2,7 @@
 type: project
 title: "module.build"
 created: 2026-10-03
-updated: 2026-12-01
+updated: 2026-12-02
 status: active
 sources:
   - raw/notes/2026-11-29-module-build-day.md
@@ -343,6 +343,9 @@ tags: []
   [[2026-11-20-module-build-mcp-marketplaces-model-day-posts]].
 
 ## Огляди
+
+Генерація зображень — [[2026-12-02-module-build-image-generation]] (2026-12-02: лише Nodes через ComfyUI на машині
+сервера, на проді ComfyUI немає; план RunPod з 05.11 без руху).
 
 Болі для підписки — [[2026-12-01-module-build-pains-for-subscription]] (2026-12-01: вести з правок клієнта й
 «сайт не як макет», не з 3D).
