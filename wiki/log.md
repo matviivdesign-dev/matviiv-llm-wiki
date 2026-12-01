@@ -4205,3 +4205,8 @@ AI Gateway 11/16, Higgsfield лише своє API; план на один ад�
 [[2026-12-02-module-build-image-credits-economics]] переписано під ці тарифи (300/600 кредитів, Free 50 раз, нуль з першої
 команди на $19, $2 000 з 29); [[module-build-decisions]] «Ціни», [[module-build-selling]], [[module-build]] «Зараз»,
 [[2026-11-03-module-build-subscription-economics]] позначено як сценарій 03.11; [[waiting]] +1 і дві примітки.
+
+## [2026-12-02] capture+query | Кредити Nodes окремою підпискою?
+«може окремо node кредітс рхувати? як окрема підиск?» → `raw/notes/2026-12-02-module-build-nodes-credits-separate-idea.md`;
+розділ «Варіант: кредити Nodes окремою підпискою» у [[2026-12-02-module-build-image-credits-economics]] (A/B/C, ціни
+додатка, прецедент Notion); [[waiting]] — вибір A/B/C.
