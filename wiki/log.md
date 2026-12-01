@@ -4171,3 +4171,7 @@ waiting ~240 відкритих, 2,05 млн знаків. [[waiting]] (+1), [[p
 На «зафіксуй будь ласка все у wiki»: `raw/notes/2026-11-27-module-build-day.md` і `raw/notes/2026-11-29-module-build-day.md` з розмови й `git log` →
 [[2026-11-27-module-build-day]], [[2026-11-29-module-build-day]]; хаб і журнал [[module-build]], Animate, рушій, рішення, пастки; тема
 [[claims-without-checking-live-state]] (нова), [[outside-product-as-yardstick]] (+3); [[me]]; [[waiting]] +6, закреслено 2.
+
+## [2026-12-01] query | module.build: які болі мають продавати підписку
+На «як думаєш які болі має закривати модуль щоб купляли підску?» → [[2026-12-01-module-build-pains-for-subscription]];
+лінки з хаба [[module-build]] і [[module-build-selling]]. Нових питань у [[waiting]] нема: ціна, AI і перша аудиторія там уже є.

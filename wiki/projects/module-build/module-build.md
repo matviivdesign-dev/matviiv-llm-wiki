@@ -2,7 +2,7 @@
 type: project
 title: "module.build"
 created: 2026-10-03
-updated: 2026-11-30
+updated: 2026-12-01
 status: active
 sources:
   - raw/notes/2026-11-29-module-build-day.md
@@ -344,6 +344,8 @@ tags: []
 
 ## Огляди
 
+Болі для підписки — [[2026-12-01-module-build-pains-for-subscription]] (2026-12-01: вести з правок клієнта й
+«сайт не як макет», не з 3D).
 Останній огляд — [[2026-11-29-module-build-day]] (28.11 вечір — 30.11: Community, імпорт сторінки, швидкість,
 Animate, чотири викочування); перед ним [[2026-11-28-module-build-night]] і [[2026-11-27-module-build-day]]; ще раніше
 [[2026-11-26-module-build-protection-and-eight-points]] (захист зроблено й викочено; Storage Box був

@@ -2,7 +2,7 @@
 type: project
 title: "module.build — чи можна продавати"
 created: 2026-10-06
-updated: 2026-11-21
+updated: 2026-12-01
 status: active
 sources:
   - raw/notes/2026-11-21-module-build-paddle-signup-site-check.md
@@ -17,6 +17,11 @@ sources:
 tags: []
 ---
 # module.build — чи можна продавати
+
+## Болі для підписки — 2026-12-01
+
+[[2026-12-01-module-build-pains-for-subscription]]: думка асистента — щомісяця платять за «сайт не такий, як
+макет» і правки клієнта; 3D, ноди й Animate продають демо, не підписку. На студіях не перевірено.
 
 ## Paddle: реєстрація й вимоги до сайту — 2026-11-21
 
