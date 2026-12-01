@@ -44,7 +44,8 @@ Pipeline / Nodes / Generator / Studio Богдан обрав **Nodes**. У ко
 
 Генерацію робить лише Nodes через ComfyUI на машині сервера з FLUX.2 Klein 4B. На проді ComfyUI немає (`COMFY_URL`
 не задано, `flow_jobs` порожня, у лозі за 30 днів нуль робіт), тож для користувачів проду вузли картинок не дають —
-лише на Mac Богдана; бекенд для проду — план [[module-build-runpod-plan]] з 05.11, без руху (етап 0 чекає на акаунт
+лише на Mac Богдана, а там 2026-12-02 файл `flux-2-klein-4b.safetensors` зник з `models/diffusion_models` (тека
+змінилась 01.12 о 20:31), тож Image і Edit не працюють і локально; бекенд для проду — план [[module-build-runpod-plan]] з 05.11, без руху (етап 0 чекає на акаунт
 RunPod, [[waiting]]). Вузли тепер: Prompt, File, Layer (шар чи борд цього файлу), Image, Edit, Remove background
 (BiRefNet), Upscale (4x-UltraSharp, некомерційна ліцензія — [[waiting]]). Докладно, з таблицею проду —
 [[2026-12-02-module-build-image-generation]]. «Як влаштовано» нижче описує старий module.build (Penpot + `ai-store`);

@@ -22,7 +22,7 @@ tags: [module-build, nodes, flux, comfyui, image-generation]
 машині, де працює сервер, модель одна — FLUX.2 Klein 4B. Інших шляхів немає: агент у чаті картинок не генерує (на
 Nodes-сторінці він лише каже, що редагувати флоу ще не вміє), у мості Codex `image_generation` вимкнено. На проді
 ComfyUI немає: `COMFY_URL` не задано, тож Run відповідає «ComfyUI isn't answering on this Mac (port 8188)»; таблиця
-`flow_jobs` порожня, у лозі сервера за 30 днів жодної роботи. Працює це тільки на Mac Богдана з його ComfyUI: лендинг
+`flow_jobs` порожня, у лозі сервера за 30 днів жодної роботи. Працює це тільки на Mac Богдана з його ComfyUI, де 2026-12-02 файлу моделі Klein уже немає (розділ «Mac Богдана»): лендинг
 показує вузли з FLUX.2 Klein 4B, а користувачам проду вони не дають картинок. Бекенд для проду вирішено 2026-11-05:
 RunPod serverless, план [[module-build-runpod-plan]] на шість етапів, без руху — етап 0 чекає на його акаунт і ключ
 RunPod ([[waiting]]).
@@ -74,7 +74,17 @@ RunPod ([[waiting]]).
 - У [[waiting]] з 2026-11-05: акаунт і ключ RunPod для етапу 0 (без них план стоїть, а Nodes на проді не працює);
   замінити 4x-UltraSharp перед продажем.
 
+## Mac Богдана (перевірено 2026-12-02)
+
+ComfyUI 0.34 працює з `~/projects/AI image` (`run.sh`, порт 8188). Енкодер `qwen_3_4b` (7,5 ГБ), VAE `flux2-vae`,
+BiRefNet і 4x-UltraSharp лежать у `models/text_encoders`, `models/vae`, `models/background_removal`,
+`models/upscale_models`. Самого файлу `flux-2-klein-4b.safetensors` (7,75 ГБ, був у `models/diffusion_models`,
+ComfyUI показував його 2026-11-25) на Mac немає: тека `diffusion_models` змінилась 2026-12-01 о 20:31 і порожня,
+`UNETLoader` віддає порожній список, у Кошику, на зовнішньому диску MATVIIV_4 і в кеші Hugging Face файлу немає; диск
+заповнений на 98 % (44 ГБ вільних). Хто й чому прибрав — невідомо. Тож зараз вузли Image і Edit не працюють і
+локально, лише Remove background і Upscale; щоб повернути — завантажити файл знову у `models/diffusion_models`
+(BF16 7,75 ГБ або fp8 4,1 ГБ з `black-forest-labs/FLUX.2-klein-4b-fp8`, як у [[module-build-runpod-plan]]).
+
 ## Не перевірено
 
-- Чи стоїть зараз на Mac Богдана ComfyUI з цими моделями: запитів до нього не робив.
 - Швидкість ~30 с на 1024² виміряна у жовтні, не перемірював.

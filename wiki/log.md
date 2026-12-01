@@ -4184,3 +4184,8 @@ waiting ~240 відкритих, 2,05 млн знаків. [[waiting]] (+1), [[p
 «як наразі працює генерація зображень?» → [[2026-12-02-module-build-image-generation]]: лише Nodes → ComfyUI (FLUX.2 Klein
 4B) на машині сервера; на проді ComfyUI немає, робіт нуль. [[module-build-flow]] + «Стан (2026-12-02)», [[module-build]]
 «Огляди», index. Бекенд для проду вже вирішено 05.11 (RunPod, [[module-build-runpod-plan]]) і стоїть на його акаунті.
+
+## [2026-12-02] query | Де лежить FLUX.2 локально
+«де лежить FLUX.2? локально?» → [[2026-12-02-module-build-image-generation]], розділ «Mac Богдана»: ComfyUI у
+`~/projects/AI image`, енкодер, VAE, BiRefNet і UltraSharp на місці, файл Klein зник з `models/diffusion_models` 01.12 о 20:31
+(хто — невідомо); [[module-build-flow]] «Стан», [[module-build]] «Огляди», [[waiting]] +1.
