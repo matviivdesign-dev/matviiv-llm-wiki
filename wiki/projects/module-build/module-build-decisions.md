@@ -6,6 +6,8 @@ updated: 2026-12-02
 status: active
 sources:
   - raw/notes/2026-12-02-module-build-pricing-0-12-19.md
+  - raw/notes/2026-12-02-module-build-nodes-credits-separate-idea.md
+  - raw/notes/2026-12-02-module-build-buy-credits-separately.md
   - raw/notes/2026-11-29-module-build-day.md
   - raw/notes/2026-11-27-module-build-day.md
   - raw/projects/penpot-ai/2026-11-26-module-build-drag-effects-session.md
@@ -1075,4 +1077,8 @@ Figma лишається лише там, де мова про саму Figma (�
   $7 користувач / $20 адмін (03.11) та ідею Full Edit $9 / Dev $7 / Collab $5 (09.11). Що входить у кожен тір і чи
   це ціна за місце на місяць — не сказано ([[waiting]]). Кредити на картинки всередині цих тарифів —
   [[2026-12-02-module-build-image-credits-economics]] (пропозиція асистента, не його рішення).
-- Джерело: `raw/notes/2026-12-02-module-build-pricing-0-12-19.md`.
+- **Кредити Nodes — окремо від місця** (2026-12-02, «може окремо node кредітс рхувати? як окрема підиск?», «і окремо
+  моєливість купляти кредіти»): окрема підписка на кредити плюс разова купівля пакетів. Напрям, не числа; чи лишати
+  трохи кредитів у місці — [[waiting]]. Порівняння й ціни — [[2026-12-02-module-build-image-credits-economics]].
+- Джерела: `raw/notes/2026-12-02-module-build-pricing-0-12-19.md`, `raw/notes/2026-12-02-module-build-nodes-credits-separate-idea.md`,
+  `raw/notes/2026-12-02-module-build-buy-credits-separately.md`.

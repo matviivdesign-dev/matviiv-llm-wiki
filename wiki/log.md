@@ -4210,3 +4210,8 @@ AI Gateway 11/16, Higgsfield лише своє API; план на один ад�
 «може окремо node кредітс рхувати? як окрема підиск?» → `raw/notes/2026-12-02-module-build-nodes-credits-separate-idea.md`;
 розділ «Варіант: кредити Nodes окремою підпискою» у [[2026-12-02-module-build-image-credits-economics]] (A/B/C, ціни
 додатка, прецедент Notion); [[waiting]] — вибір A/B/C.
+
+## [2026-12-02] capture+ingest | «і окремо можливість купляти кредити»
+→ `raw/notes/2026-12-02-module-build-buy-credits-separately.md`; у [[2026-12-02-module-build-image-credits-economics]]
+підрозділ «Разові пакети кредитів» (ціни $5–50, правила, код) і виправлено націнку Weave (кредит ≈ 0,5 ¢ собівартості,
+продають по 0,8–1,6 ¢, а не «≈ 1 ¢»); [[module-build-decisions]] «Кредити Nodes — окремо від місця»; [[waiting]].
