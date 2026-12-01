@@ -2,7 +2,7 @@
 type: answer
 title: "module.build: 28.11 (вечір) — 30.11 00:19 — Community, імпорт сторінки, швидкість, Animate, чотири викочування"
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-01
 sources:
   - raw/notes/2026-11-29-module-build-day.md
 tags: [module-build, community, import, performance, animate, release]
@@ -59,5 +59,5 @@ Community, імпорт сторінки «як html.to.design», швидкіс
   - Mac 1.2.57 з `96832b56`;
   - формат .module;
   - шейдер-шар з власним кодом;
-  - `feat/hana` і `feat/local-paths`;
+  - `feat/hana` (`feat/local-paths` уже в проді: у `main` як `64fe3120`, у проді з `b806c3f3` (2026-11-29), Mac 1.2.55. Виправлено 2026-12-01);
   - збірка рушія для швидшого тексту.

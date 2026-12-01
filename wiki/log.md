@@ -4175,3 +4175,7 @@ waiting ~240 відкритих, 2,05 млн знаків. [[waiting]] (+1), [[p
 ## [2026-12-01] query | module.build: які болі мають продавати підписку
 На «як думаєш які болі має закривати модуль щоб купляли підску?» → [[2026-12-01-module-build-pains-for-subscription]];
 лінки з хаба [[module-build]] і [[module-build-selling]]. Нових питань у [[waiting]] нема: ціна, AI і перша аудиторія там уже є.
+
+## [2026-12-01] lint | `feat/local-paths` уже в проді
+На «варто викочувати?»: точки контурів відносно шару в `main` як `64fe3120`, у проді з `b806c3f3` (29.11). Виправлено
+«локально» в [[waiting]], [[module-build]], [[module-build-log]], [[2026-11-27-module-build-day]], [[2026-11-29-module-build-day]]; приклад у [[claims-without-checking-live-state]].
