@@ -2,9 +2,10 @@
 type: project
 title: "module.build — рішення"
 created: 2026-10-03
-updated: 2026-11-30
+updated: 2026-12-02
 status: active
 sources:
+  - raw/notes/2026-12-02-module-build-pricing-0-12-19.md
   - raw/notes/2026-11-29-module-build-day.md
   - raw/notes/2026-11-27-module-build-day.md
   - raw/projects/penpot-ai/2026-11-26-module-build-drag-effects-session.md
@@ -1067,3 +1068,11 @@ Figma лишається лише там, де мова про саму Figma (�
   Penpot (CC BY 4.0, MIT, Apache), на картці «автор · ліцензія». Ніколи не беремо: Untitled UI, Tailwind Plus,
   Polaris, Atlassian, іконки Salesforce, Remix Icon, unDraw.
 - Джерела: `raw/notes/2026-11-27-module-build-day.md`, `raw/notes/2026-11-29-module-build-day.md`.
+
+## Ціни (2026-12-02)
+
+- **Підписка $0 / $12 / $19** (2026-12-02, «в мене буде 0$ дальше 12$ і 19$ підписка»). Замінює приклад
+  $7 користувач / $20 адмін (03.11) та ідею Full Edit $9 / Dev $7 / Collab $5 (09.11). Що входить у кожен тір і чи
+  це ціна за місце на місяць — не сказано ([[waiting]]). Кредити на картинки всередині цих тарифів —
+  [[2026-12-02-module-build-image-credits-economics]] (пропозиція асистента, не його рішення).
+- Джерело: `raw/notes/2026-12-02-module-build-pricing-0-12-19.md`.

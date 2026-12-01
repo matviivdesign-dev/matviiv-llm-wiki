@@ -2,8 +2,10 @@
 type: hub
 title: "Me"
 created: 2026-07-26
-updated: 2026-11-30
+updated: 2026-12-02
 sources:
+  - raw/notes/2026-12-02-module-build-pricing-0-12-19.md
+  - raw/notes/2026-12-02-module-build-wants-weave-models.md
   - raw/notes/2026-11-29-module-build-day.md
   - raw/notes/2026-11-27-module-build-day.md
   - raw/notes/2026-11-28-module-build-night.md
@@ -206,10 +208,15 @@ tags: []
 питання до wiki — [[questions]]; збережені відповіді — `answers/`. Особистих джерел (щоденник, нотатки, статті) у
 `raw/` немає, тому сфер життя й людей тут нема (2026-11-22).
 
-## Зараз (2026-11-30)
+## Зараз (2026-12-02)
 
 Останні сім днів. Раніше: [[2026-11]] (1–14.11), [[2026-10]].
 
+- **2.12** — [[module-build]], картинки й ціни. Генерація в Nodes працює лише з ComfyUI на його Mac, прод її не має,
+  а файл FLUX.2 Klein зник з Mac 1.12 ([[2026-12-02-module-build-image-generation]]). На «підключити ці всі моделі»
+  як у Weave — план через fal.ai ([[2026-12-02-module-build-hosted-image-models]]). Назвав тарифи: «в мене буде 0$
+  дальше 12$ і 19$ підписка»; кредити на картинки під них — [[2026-12-02-module-build-image-credits-economics]].
+  Що в кожному тарифі, ключ fal, доля RunPod-плану — [[waiting]].
 - **29.11 → 30.11 00:19** — найбільший день [[module-build]]: чотири викочування на прод і Mac 1.2.55, 1.2.56
   ([[2026-11-29-module-build-day]]).
   - Його ідеї:

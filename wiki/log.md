@@ -4199,3 +4199,9 @@ AI Gateway 11/16, Higgsfield лише своє API; план на один ад�
 «розрахуй економіку як вписати кредити в підписку» → [[2026-12-02-module-build-image-credits-economics]] на базі
 [[2026-11-03-module-build-subscription-economics]] і цін провайдерів: кредит = 1 цент собівартості, 100/500 включених,
 пакет $10/600, беззбитковість 3 команди; [[waiting]] +1, [[module-build]] «Огляди», index.
+
+## [2026-12-02] capture+ingest | Тарифи $0 / $12 / $19
+«в мене буде 0$ дальше 12$ і 19$ підписка» → `raw/notes/2026-12-02-module-build-pricing-0-12-19.md`;
+[[2026-12-02-module-build-image-credits-economics]] переписано під ці тарифи (300/600 кредитів, Free 50 раз, нуль з першої
+команди на $19, $2 000 з 29); [[module-build-decisions]] «Ціни», [[module-build-selling]], [[module-build]] «Зараз»,
+[[2026-11-03-module-build-subscription-economics]] позначено як сценарій 03.11; [[waiting]] +1 і дві примітки.

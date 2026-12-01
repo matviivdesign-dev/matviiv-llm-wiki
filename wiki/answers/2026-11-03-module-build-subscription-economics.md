@@ -2,7 +2,7 @@
 type: answer
 title: "module.build: економіка підписок"
 created: 2026-11-03
-updated: 2026-11-03
+updated: 2026-12-02
 sources:
   - raw/projects/penpot-ai/2026-11-03-module-build-role-pricing-correction.md
   - raw/projects/penpot-ai/2026-11-03-module-build-role-pricing.md
@@ -15,7 +15,10 @@ tags: [module-build, subscriptions, economics, pricing]
 Богдан: «розрахуй економіку підписок». Для [[module-build]], після [[2026-11-03-module-build-server-economics]]
 і [[2026-11-02-module-build-commercial-assessment]]. [Джерело, припущення та обчислення](../../raw/projects/penpot-ai/2026-11-03-module-build-subscription-economics.md).
 
-## Актуальний сценарій: $7 користувач / $20 адміністратор
+## Сценарій 03.11: $7 користувач / $20 адміністратор
+
+> 2026-12-02: Богдан назвав тарифи «0$, дальше 12$ і 19$» — розрахунок під них, разом із кредитами на картинки,
+> у [[2026-12-02-module-build-image-credits-economics]]. Нижче — сценарій 03.11 як він був.
 
 Пізніше 03.11 Богдан: «але ми не можемо брати стілкьи як фігма», «розразуй наприклад 7$ за корисутвача і 20$ за адміна».
 [Новий розрахунок і джерело](../../raw/projects/penpot-ai/2026-11-03-module-build-role-pricing.md).

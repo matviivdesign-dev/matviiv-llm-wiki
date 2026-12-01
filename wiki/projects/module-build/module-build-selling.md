@@ -2,9 +2,10 @@
 type: project
 title: "module.build — чи можна продавати"
 created: 2026-10-06
-updated: 2026-12-01
+updated: 2026-12-02
 status: active
 sources:
+  - raw/notes/2026-12-02-module-build-pricing-0-12-19.md
   - raw/notes/2026-11-21-module-build-paddle-signup-site-check.md
   - raw/projects/penpot-ai/2026-11-09-module-build-delivery-11-06-to-11-09.md
   - raw/projects/penpot-ai/2026-11-09-module-build-1000-paid-users.md
@@ -17,6 +18,14 @@ sources:
 tags: []
 ---
 # module.build — чи можна продавати
+
+## Тарифи $0 / $12 / $19 — 2026-12-02
+
+Богдан: «в мене буде 0$ дальше 12$ і 19$ підписка» (`raw/notes/2026-12-02-module-build-pricing-0-12-19.md`).
+Перші числа, названі як «буде», а не приклад ($7/$20, 03.11) чи ідея ($9/$7/$5, 09.11). Чи за місце на місяць,
+назви й зміст тірів, річна ціна, ліміти Free — не сказано ([[waiting]]). На сайті цін досі немає, коду оплат немає.
+Економіка з кредитами на картинки — [[2026-12-02-module-build-image-credits-economics]]: 300 кредитів на $12,
+600 на $19, Free 50 раз; команда з 6 на $19 покриває $60 фіксованих, $2 000 залишку — з 29 команд.
 
 ## Болі для підписки — 2026-12-01
 
