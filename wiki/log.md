@@ -4194,3 +4194,8 @@ waiting ~240 відкритих, 2,05 млн знаків. [[waiting]] (+1), [[p
 «підключити ці всі моделі. як це зробити?» зі скриншотом → `raw/notes/2026-12-02-module-build-wants-weave-models.md`
 (+ `raw/assets/…weave-generate-from-text.png`), відповідь [[2026-12-02-module-build-hosted-image-models]]: fal.ai 15/16,
 AI Gateway 11/16, Higgsfield лише своє API; план на один адаптер і каталог; [[waiting]] +1, [[module-build]] «Огляди», index.
+
+## [2026-12-02] query | Кредити на картинки в підписці
+«розрахуй економіку як вписати кредити в підписку» → [[2026-12-02-module-build-image-credits-economics]] на базі
+[[2026-11-03-module-build-subscription-economics]] і цін провайдерів: кредит = 1 цент собівартості, 100/500 включених,
+пакет $10/600, беззбитковість 3 команди; [[waiting]] +1, [[module-build]] «Огляди», index.

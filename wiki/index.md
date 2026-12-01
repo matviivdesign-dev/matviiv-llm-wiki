@@ -19,6 +19,7 @@ tags: []
 
 ## Answers
 
+- [[2026-12-02-module-build-image-credits-economics]] — кредит = 1 цент собівартості; 100 на місце $7, 500 на адміна $20, $10 за 600; беззбитковість 3 команди
 - [[2026-12-02-module-build-hosted-image-models]] — 16 моделей picker'а Weave: fal.ai має 15, AI Gateway 11, Higgsfield лише своє API; один адаптер, 1–2 дні
 - [[2026-12-02-module-build-image-generation]] — картинки лише через Nodes → ComfyUI (FLUX.2 Klein 4B) на машині сервера; на проді ComfyUI немає, RunPod стоїть
 - [[2026-12-01-module-build-pains-for-subscription]] — за що платитимуть щомісяця: «сайт не як макет», правки клієнта, пітч; 3D — вітамін
