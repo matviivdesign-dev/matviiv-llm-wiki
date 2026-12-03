@@ -6,6 +6,7 @@ updated: 2026-12-03
 sources:
   - raw/notes/2026-12-03-module-build-ready-for-dev-ade.md
   - raw/notes/2026-12-03-module-build-ready-for-dev-built.md
+  - raw/notes/2026-12-03-module-build-ready-for-dev-checked.md
 tags: [module-build, ade, design, dev-handoff]
 ---
 # Макети «Ready for dev» → worktree в ADE: чи це окей (2026-12-03)
@@ -21,6 +22,9 @@ Figma про статуси Dev Mode. Нічого не будували.
 компонента окремою плашкою. test.module.build — коміт `e00222e9` (гілка `test/ready-for-dev` = попередній тест
 `40db70ea` + `feat/ready-for-dev`); тестова Mac-апка зібрана, ставиться після його «так». Що працює, що перевірено
 і чого нема (попередження «проєкт без репозиторію», гілки файлів) — `raw/notes/2026-12-03-module-build-ready-for-dev-built.md`.
+
+На його «перевіряй» (того ж дня): ADE прогнано в справжній апці (14/14), попередження про проєкт без репозиторію
+зроблено, значок не зникає з вимкненими назвами; тест — `25fd4f70`. Деталі — `raw/notes/2026-12-03-module-build-ready-for-dev-checked.md`.
 
 ## Висновок
 

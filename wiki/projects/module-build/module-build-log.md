@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-12-03
 sources:
+  - raw/notes/2026-12-03-module-build-ready-for-dev-checked.md
   - raw/notes/2026-12-03-module-build-ready-for-dev-built.md
   - raw/notes/2026-11-29-module-build-day.md
   - raw/notes/2026-11-27-module-build-day.md
@@ -530,6 +531,10 @@ tags: []
 «Розроблено» за злитим PR, прив'язка проєкту лише з кодом до дизайн-проєкту. Гілка `feat/ready-for-dev` (локально);
 test.module.build `e00222e9` з міграцією 0043. Перевірки й прогалини — `raw/notes/2026-12-03-module-build-ready-for-dev-built.md`,
 огляд — [[2026-12-03-module-build-ready-for-dev-ade]].
+
+Далі того ж дня («перевіряй», «тут немає бути горизонтального скролу … іконка тут херова забери її»): ADE у справжній
+апці 14/14, Design 15/15, значок репозиторію з бічної панелі прибрано разом зі скролом; тест `25fd4f70`, тестова
+апка 1.2.56 поставлена — `raw/notes/2026-12-03-module-build-ready-for-dev-checked.md`.
 
 ## 2026-11-29 — Community, імпорт сторінки, швидкість великих файлів, Animate; чотири викочування до 00:19 30.11
 

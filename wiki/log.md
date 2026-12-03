@@ -4229,3 +4229,8 @@ Capture `raw/notes/2026-12-03-module-build-ready-for-dev-ade.md`, збереже
 Capture `raw/notes/2026-12-03-module-build-ready-for-dev-built.md`; оновлено [[2026-12-03-module-build-ready-for-dev-ade]],
 [[module-build-log]], [[me]] («Зараз»), [[waiting]] (старе питання закреслено, нове — поставити тестову апку й спробувати).
 Нове рішення про спосіб роботи не виникло — `decisions/` і `themes/` без змін.
+
+## [2026-12-03] capture | «Ready for dev» доперевірено, бічна панель
+
+Capture `raw/notes/2026-12-03-module-build-ready-for-dev-checked.md`; оновлено [[2026-12-03-module-build-ready-for-dev-ade]],
+[[module-build-log]], [[me]], [[waiting]]. Нового рішення про спосіб роботи нема — `decisions/`, `themes/` без змін.

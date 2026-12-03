@@ -4,6 +4,7 @@ title: "Me"
 created: 2026-07-26
 updated: 2026-12-03
 sources:
+  - raw/notes/2026-12-03-module-build-ready-for-dev-checked.md
   - raw/notes/2026-12-03-module-build-ready-for-dev-built.md
   - raw/notes/2026-12-02-module-build-pricing-0-12-19.md
   - raw/notes/2026-12-02-module-build-wants-weave-models.md
@@ -214,8 +215,8 @@ tags: []
 Останні сім днів. Раніше: [[2026-11]] (1–14.11), [[2026-10]].
 
 - **3.12** — [[module-build]]: «Ready for dev» → worktree в ADE. Спершу «досілди таку логігу чи це окей», потім «давай все
-  інше реалізовуй і викочуй на тестовий». Зроблено й на test.module.build (`e00222e9`); тестова Mac-апка чекає на його
-  «став» ([[2026-12-03-module-build-ready-for-dev-ade]]).
+  інше реалізовуй і викочуй на тестовий». Зроблено, перевірено в апці на «перевіряй» і на test.module.build (`25fd4f70`), тестова апка
+  поставлена; з бічної панелі прибрано «херову» іконку й скрол ([[2026-12-03-module-build-ready-for-dev-ade]]).
 - **2.12** — [[module-build]], картинки й ціни. Генерація в Nodes працює лише з ComfyUI на його Mac, прод її не має,
   а файл FLUX.2 Klein зник з Mac 1.12 ([[2026-12-02-module-build-image-generation]]). На «підключити ці всі моделі»
   як у Weave — план через fal.ai ([[2026-12-02-module-build-hosted-image-models]]). Назвав тарифи: «в мене буде 0$
