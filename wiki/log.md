@@ -4223,3 +4223,9 @@ AI Gateway 11/16, Higgsfield лише своє API; план на один ад�
 ## [2026-12-03] query | «Ready for dev» → worktree в ADE
 Його питання «досліди таку логіку чи це окей» (три скріни). Код `origin/main` `bf65191f` + довідка Figma Dev Mode.
 Capture `raw/notes/2026-12-03-module-build-ready-for-dev-ade.md`, збережено [[2026-12-03-module-build-ready-for-dev-ade]]; [[waiting]].
+
+## [2026-12-03] capture | «Ready for dev» зроблено і на тесті
+
+Capture `raw/notes/2026-12-03-module-build-ready-for-dev-built.md`; оновлено [[2026-12-03-module-build-ready-for-dev-ade]],
+[[module-build-log]], [[me]] («Зараз»), [[waiting]] (старе питання закреслено, нове — поставити тестову апку й спробувати).
+Нове рішення про спосіб роботи не виникло — `decisions/` і `themes/` без змін.

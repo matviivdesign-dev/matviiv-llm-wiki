@@ -5,6 +5,7 @@ created: 2026-12-03
 updated: 2026-12-03
 sources:
   - raw/notes/2026-12-03-module-build-ready-for-dev-ade.md
+  - raw/notes/2026-12-03-module-build-ready-for-dev-built.md
 tags: [module-build, ade, design, dev-handoff]
 ---
 # Макети «Ready for dev» → worktree в ADE: чи це окей (2026-12-03)
@@ -13,6 +14,13 @@ tags: [module-build, ade, design, dev-handoff]
 «Ready for dev», ADE показує плашку з пропозицією worktree. Коли макет змінюють, розробник отримує сповіщення
 «задевелопити знову». Батьківська сторінка — [[module-build]]. Зібрано з коду (`origin/main` `bf65191f`) і довідки
 Figma про статуси Dev Mode. Нічого не будували.
+
+## Зроблено і на тесті (2026-12-03)
+
+На його «давай все інше реалізовуй і викочуй на тестовий» зроблено все з розділів нижче, разом із пропозицією
+компонента окремою плашкою. test.module.build — коміт `e00222e9` (гілка `test/ready-for-dev` = попередній тест
+`40db70ea` + `feat/ready-for-dev`); тестова Mac-апка зібрана, ставиться після його «так». Що працює, що перевірено
+і чого нема (попередження «проєкт без репозиторію», гілки файлів) — `raw/notes/2026-12-03-module-build-ready-for-dev-built.md`.
 
 ## Висновок
 
