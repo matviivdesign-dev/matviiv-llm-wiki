@@ -4238,3 +4238,7 @@ Capture `raw/notes/2026-12-03-module-build-ready-for-dev-checked.md`; оновл
 ## [2026-12-03] capture | «Ready for dev»: пункт з шару всередині фрейму, синій значок
 
 Capture `raw/notes/2026-12-03-module-build-ready-for-dev-blue.md`; оновлено [[module-build-log]], [[waiting]].
+
+## [2026-12-03] capture | «Ready for dev»: кнопка на фреймі
+
+Дописано `raw/notes/2026-12-03-module-build-ready-for-dev-blue.md`; оновлено [[module-build-log]], [[waiting]].
