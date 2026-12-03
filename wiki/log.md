@@ -4276,3 +4276,7 @@ Capture `raw/notes/2026-12-04-module-build-ready-for-dev-same-project.md`; он�
 `raw/notes/2026-12-04-module-build-ade-app-open.md` і `raw/notes/2026-12-04-module-build-ai-providers-research.md`:
 журнал проєкту, [[2026-12-04-module-build-ai-providers]] переписано з дослідження, два питання в [[waiting]].
 
+## [2026-12-04] ingest | module.build: кнопки worktree в ADE; провайдери — «роби»
+
+`raw/notes/2026-12-04-module-build-ade-worktree-buttons.md`: журнал проєкту; у [[waiting]] провайдерів закреслено, питання про тестову апку оновлено.
+
