@@ -2,9 +2,11 @@
 type: project
 title: "module.build — рішення"
 created: 2026-10-03
-updated: 2026-12-02
+updated: 2026-12-04
 status: active
 sources:
+  - raw/notes/2026-12-04-module-build-ai-providers-built.md
+  - raw/notes/2026-12-04-module-build-ade-worktree-buttons.md
   - raw/notes/2026-12-02-module-build-pricing-0-12-19.md
   - raw/notes/2026-12-02-module-build-nodes-credits-separate-idea.md
   - raw/notes/2026-12-02-module-build-buy-credits-separately.md
@@ -1082,3 +1084,12 @@ Figma лишається лише там, де мова про саму Figma (�
   трохи кредитів у місці — [[waiting]]. Порівняння й ціни — [[2026-12-02-module-build-image-credits-economics]].
 - Джерела: `raw/notes/2026-12-02-module-build-pricing-0-12-19.md`, `raw/notes/2026-12-02-module-build-nodes-credits-separate-idea.md`,
   `raw/notes/2026-12-02-module-build-buy-credits-separately.md`.
+
+## Провайдери моделей, «Push», кнопки worktree (2026-12-04)
+
+- Інші провайдери — через той самий Claude Code / Codex, ключі на Маку, підключення в ADE:
+  [[2026-12-04-module-build-model-providers]].
+- Одна дія — одна назва: «Publish» в ADE стала «Push», бо в Design «Publish» — це Community і бібліотеки.
+- «Merge into main» — кнопка без PR, з підтвердженням; main, що розійшовся з GitHub, не зливає
+  (`raw/notes/2026-12-04-module-build-ade-worktree-buttons.md`).
+- Видалити можна будь-який worktree: з ним ідуть його чати, плани й незакомічене, гілка лишається.

@@ -2,7 +2,7 @@
 type: decision
 title: ADE — підписка Claude лише через Claude Code, логіка ThinkRail лишається
 created: 2026-11-01
-updated: 2026-11-01
+updated: 2026-12-04
 status: active
 sources:
   - raw/notes/2026-11-01-ade-claude-only-via-claude-code.md
@@ -34,3 +34,6 @@ Claude Code… як у дизайн, але залишаємо всю логік
 ## Як пішло
 
 TBD — після збірки 1.2.1. Відкрито: вхід ChatGPT (`openai — oauth`) того ж типу, правил OpenAI не знайдено.
+
+2026-12-04: правило не змінилось, але Claude Code в ADE і Design тепер ходить і до інших провайдерів — з їхнім
+ключем на їхній шлюз; без ключа запуск відмовляє — [[2026-12-04-module-build-model-providers]].

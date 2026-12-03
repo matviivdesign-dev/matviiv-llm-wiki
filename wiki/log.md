@@ -4283,3 +4283,8 @@ Capture `raw/notes/2026-12-04-module-build-ready-for-dev-same-project.md`; он�
 ## [2026-12-04] ingest | module.build: провайдери моделей зроблено
 
 `raw/notes/2026-12-04-module-build-ai-providers-built.md`: огляд провайдерів доповнено, журнал проєкту; у [[waiting]] — рішення агента на згоду, тестова апка.
+
+## [2026-12-04] ingest | module.build: усе за день — на тестовому; рішення про провайдерів
+
+`raw/notes/2026-12-04-module-build-test-app-a3a47eb1.md`: журнал дня переписано одним розділом; нове рішення [[2026-12-04-module-build-model-providers]], доповнено рішення 2026-11-01 і module-build-decisions; хаб «Зараз (2026-12-04)», me.md.
+Нової теми нема: перейменування «Publish» → «Push» — поки одне джерело про назви.
