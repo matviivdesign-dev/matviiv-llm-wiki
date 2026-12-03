@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-12-03
 sources:
+  - raw/notes/2026-12-03-module-build-ready-for-dev-blue.md
   - raw/notes/2026-12-03-module-build-ready-for-dev-checked.md
   - raw/notes/2026-12-03-module-build-ready-for-dev-built.md
   - raw/notes/2026-11-29-module-build-day.md
@@ -535,6 +536,9 @@ test.module.build `e00222e9` з міграцією 0043. Перевірки й �
 Далі того ж дня («перевіряй», «тут немає бути горизонтального скролу … іконка тут херова забери її»): ADE у справжній
 апці 14/14, Design 15/15, значок репозиторію з бічної панелі прибрано разом зі скролом; тест `25fd4f70`, тестова
 апка 1.2.56 поставлена — `raw/notes/2026-12-03-module-build-ready-for-dev-checked.md`.
+
+Ввечері: «я не бачу в тестовій апці такого і зелений колір заміни на синій» — пункт тепер і в меню шару всередині
+фрейму, значок синій (`--brand`); тест `c4c3b3e8` поверх гілки іншої сесії — `raw/notes/2026-12-03-module-build-ready-for-dev-blue.md`.
 
 ## 2026-11-29 — Community, імпорт сторінки, швидкість великих файлів, Animate; чотири викочування до 00:19 30.11
 
