@@ -4254,3 +4254,7 @@ Capture `raw/notes/2026-12-03-module-build-ready-for-dev-local-link.md`; оно�
 ## [2026-12-03] capture | «Ready for dev» без кроку прив'язки
 
 Capture `raw/notes/2026-12-03-module-build-ready-for-dev-no-link.md`; оновлено [[module-build-log]], [[waiting]].
+
+## [2026-12-04] capture | «Ready for dev»: Build запускає одразу, задача, видалені фрейми, затримка ADE
+
+Capture `raw/notes/2026-12-04-module-build-ready-for-dev-build-starts.md`; оновлено [[module-build-log]], [[waiting]].

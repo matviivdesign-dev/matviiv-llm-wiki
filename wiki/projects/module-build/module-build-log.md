@@ -2,8 +2,9 @@
 type: journal
 title: "module.build — журнал"
 created: 2026-10-03
-updated: 2026-12-03
+updated: 2026-12-04
 sources:
+  - raw/notes/2026-12-04-module-build-ready-for-dev-build-starts.md
   - raw/notes/2026-12-03-module-build-ready-for-dev-no-link.md
   - raw/notes/2026-12-03-module-build-ready-for-dev-local-link.md
   - raw/notes/2026-12-03-module-build-ready-for-dev-panel.md
@@ -547,6 +548,7 @@ test.module.build `e00222e9` з міграцією 0043. Перевірки й �
 Далі: значок перед назвою, статус у правій панелі, перетягування кількох з порожнього місця, смуга табів при ADE; тест `92ea5154`. Плашки в ADE нема: репозиторій test без GitHub — `raw/notes/2026-12-03-module-build-ready-for-dev-panel.md`.
 Потім «зроби привязку до проекту»: проєкт ADE без GitHub прив'язується до дизайн-проєкту, git у відкритій папці — сам, іконки рейки не мигають; тест `b6e51b24` — `raw/notes/2026-12-03-module-build-ready-for-dev-local-link.md`.
 Далі «як можемо спростити флоу конекту?» → «роби»: дизайн-проєкт без прив'язки видно в ADE одразу, Build сам бере чи створює папку; тест `8ff4f265` — `raw/notes/2026-12-03-module-build-ready-for-dev-no-link.md`.
+2026-12-04: Build запускає прогон одразу, задача переписана, видалені фрейми не дають пропозицій, ADE вантажиться у фоні; тест `f9d274a8` + тестова апка — `raw/notes/2026-12-04-module-build-ready-for-dev-build-starts.md`.
 
 ## 2026-11-29 — Community, імпорт сторінки, швидкість великих файлів, Animate; чотири викочування до 00:19 30.11
 
