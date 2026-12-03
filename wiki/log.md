@@ -4241,4 +4241,4 @@ Capture `raw/notes/2026-12-03-module-build-ready-for-dev-blue.md`; оновле�
 
 ## [2026-12-03] capture | «Ready for dev»: кнопка на фреймі
 
-Дописано `raw/notes/2026-12-03-module-build-ready-for-dev-blue.md`; оновлено [[module-build-log]], [[waiting]].
+Capture `raw/notes/2026-12-03-module-build-ready-for-dev-button.md`; оновлено [[module-build-log]], [[waiting]].

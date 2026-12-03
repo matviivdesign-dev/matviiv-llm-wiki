@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-12-03
 sources:
+  - raw/notes/2026-12-03-module-build-ready-for-dev-button.md
   - raw/notes/2026-12-03-module-build-ready-for-dev-blue.md
   - raw/notes/2026-12-03-module-build-ready-for-dev-checked.md
   - raw/notes/2026-12-03-module-build-ready-for-dev-built.md
@@ -539,7 +540,7 @@ test.module.build `e00222e9` з міграцією 0043. Перевірки й �
 
 Ввечері: «я не бачу в тестовій апці такого і зелений колір заміни на синій» — пункт тепер і в меню шару всередині
 фрейму, значок синій (`--brand`); тест `c4c3b3e8` поверх гілки іншої сесії — `raw/notes/2026-12-03-module-build-ready-for-dev-blue.md`.
-Потім «не бачу dev кнопки» — «на фреймі»: кнопка `</>` біля назви виділеного фрейму, натиснув — позначено (`5793fcdd`, тест `bf459c94`).
+Потім «не бачу dev кнопки» — «на фреймі»: кнопка `</>` біля назви виділеного фрейму, натиснув — позначено (`5793fcdd`, тест `bf459c94`) — `raw/notes/2026-12-03-module-build-ready-for-dev-button.md`.
 
 ## 2026-11-29 — Community, імпорт сторінки, швидкість великих файлів, Animate; чотири викочування до 00:19 30.11
 
