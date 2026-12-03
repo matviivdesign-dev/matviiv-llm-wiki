@@ -4246,3 +4246,7 @@ Capture `raw/notes/2026-12-03-module-build-ready-for-dev-button.md`; оновл�
 ## [2026-12-03] capture | «Ready for dev» у правій панелі; перетягування кількох; смуга табів
 
 Capture `raw/notes/2026-12-03-module-build-ready-for-dev-panel.md`; оновлено [[module-build-log]], [[waiting]].
+
+## [2026-12-03] capture | «Ready for dev»: прив'язка локального проєкту, git сам, іконки рейки
+
+Capture `raw/notes/2026-12-03-module-build-ready-for-dev-local-link.md`; оновлено [[module-build-log]], [[waiting]].
