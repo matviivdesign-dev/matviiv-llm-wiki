@@ -4,6 +4,8 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-12-04
 sources:
+  - raw/notes/2026-12-04-module-build-ade-app-open.md
+  - raw/notes/2026-12-04-module-build-ai-providers-research.md
   - raw/notes/2026-12-04-module-build-ready-for-dev-same-project.md
   - raw/notes/2026-12-04-module-build-ready-for-dev-build-chat.md
   - raw/notes/2026-12-04-module-build-ready-for-dev-build-starts.md
@@ -531,6 +533,13 @@ tags: []
 2026-11-19) перенесено сюди — факти, яких журнал не мав, дописано під їхніми датами з позначкою «з хаба», старі
 наступні кроки — у розділ «Попередні записи «Наступний крок»», список ранніх джерел — у розділ наприкінці.
 Нові сесії дописуються зверху тим самим форматом: `## [YYYY-MM-DD] назва`.
+
+## 2026-12-04 — агент чату ADE показує зверстане; провайдери моделей досліджено
+
+«зроби так щоб міг відкрити браузер вкладку модуль і показати що зверстано»: інструмент `app_open` — застосунок через
+картку «Run» копії і вкладка браузера module.build; команду й адресу агент задає сам. Коміт `f9c22ebf`, тестова гілка
+`25073e9a`; тестову апку ще не зібрано — `raw/notes/2026-12-04-module-build-ade-app-open.md`. Там же: «Publish» = перший push.
+Провайдери моделей — дослідження в [[2026-12-04-module-build-ai-providers]].
 
 ## 2026-12-03 — «Ready for dev» → worktree в ADE: зроблено, на тесті
 

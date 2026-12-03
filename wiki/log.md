@@ -4270,3 +4270,9 @@ Capture `raw/notes/2026-12-04-module-build-ready-for-dev-same-project.md`; он�
 ## [2026-12-04] query | module.build: інші провайдери моделей
 
 Відповідь [[2026-12-04-module-build-ai-providers]] з `raw/notes/2026-12-04-module-build-ai-providers-ask.md`; питання — у [[waiting]].
+
+## [2026-12-04] ingest | module.build: агент ADE відкриває зверстане; провайдери — дослідження
+
+`raw/notes/2026-12-04-module-build-ade-app-open.md` і `raw/notes/2026-12-04-module-build-ai-providers-research.md`:
+журнал проєкту, [[2026-12-04-module-build-ai-providers]] переписано з дослідження, два питання в [[waiting]].
+

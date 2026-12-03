@@ -5,23 +5,29 @@ created: 2026-12-04
 updated: 2026-12-04
 sources:
   - raw/notes/2026-12-04-module-build-ai-providers-ask.md
+  - raw/notes/2026-12-04-module-build-ai-providers-research.md
 tags: [module-build, ade, ai, providers]
 ---
 # Інші провайдери моделей у module.build (2026-12-04)
 
-Питання: «ми можемо доабавити ось цих всіх провайдерів? … як для дизайну так і для коду» (`raw/notes/2026-12-04-module-build-ai-providers-ask.md`).
+Питання: «ми можемо доабавити ось цих всіх провайдерів? … як для дизайну так і для коду», потім «досліджуй тоді»
+(`raw/notes/2026-12-04-module-build-ai-providers-ask.md`, дослідження — `raw/notes/2026-12-04-module-build-ai-providers-research.md`).
 Батьківська сторінка: [[module-build]].
 
-Зараз: лише Claude (проксі module.build або власний вхід) і Codex в ADE.
+Зараз (2026-12-04): лише Claude (проксі module.build або власний вхід) і Codex в ADE. Design і ADE запускають ті самі
+CLI на Маку, тож провайдер, підключений раз, працює в обох.
 
-Групи за ціною роботи (сумісність API — з моїх знань, **неперевірено** на 2026-12):
-- **Легко — API, сумісний з Anthropic, той самий Claude Code, лише адреса + ключ + модель:** DeepSeek, Moonshot / Kimi
-  (і Kimi For Coding), Z.AI (GLM), OpenRouter. Працює і для дизайну, і для коду тим самим механізмом, що проксі.
-- **Середньо — API, сумісний з OpenAI:** xAI, Google Gemini, Together, Fireworks, OpenCode Zen/Go. Через Codex з
-  власним провайдером або перекладач запитів на сервері для Claude Code.
-- **Важко — підписки з власними агентами, не ключі API:** Cursor, GitHub Copilot — окремі види агентів, перевірити їхні
-  умови. Meta (Muse), SubQ — не знаю, яке в них API.
-- **«Свій провайдер»** (адреса + ключ + модель) покриває все сумісне.
+За дослідженням офіційних документацій (живими ключами не перевірено):
+- **Ключ + Claude Code, офіційно:** DeepSeek, Kimi (платформа), Z.AI (звичайний API), OpenRouter, Fireworks, Meta Muse.
+  Усі ще й через Codex. Найдешевший шлях — механізм проксі, що вже є.
+- **Лише Codex:** xAI, SubQ, Together. **Через перекладач:** Google Gemini (нема ні Responses, ні Anthropic-формату).
+- **Вхід кнопкою, дозволений стороннім:** OpenRouter (OAuth) і GitHub Copilot (Copilot SDK). xAI — сіра зона,
+  Google — заборонено.
+- **Окремі агенти, не моделі:** Cursor (тепер «Grok Build») і GitHub Copilot.
+- **Не можна:** кодингові підписки (Z.AI Coding Plan, Kimi For Coding, OpenCode Go, Muse Code) — лише в їхніх
+  інструментах; в Design ніяк.
+- Ризики: Anthropic не гарантує Claude Code з чужими моделями; частина моделей не бачить картинок (DeepSeek v4-pro).
 
-Ризик: інструменти дизайну писались під Claude; слабші моделі можуть гірше редагувати макети.
-Рішення — за Богданом ([[waiting]]).
+Рекомендація: перший крок — список провайдерів у налаштуваннях зі збереженням ключа на Маку: шість «ключ + Claude
+Code», OpenRouter ще й кнопкою входу, і «свій провайдер» (адреса, ключ, модель, тип API — як у pen.dev). Далі Codex-група,
+потім Gemini, наприкінці Cursor і Copilot. Рішення — за Богданом ([[waiting]]).
