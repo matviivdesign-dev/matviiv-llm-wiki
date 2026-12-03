@@ -4250,3 +4250,7 @@ Capture `raw/notes/2026-12-03-module-build-ready-for-dev-panel.md`; оновле
 ## [2026-12-03] capture | «Ready for dev»: прив'язка локального проєкту, git сам, іконки рейки
 
 Capture `raw/notes/2026-12-03-module-build-ready-for-dev-local-link.md`; оновлено [[module-build-log]], [[waiting]].
+
+## [2026-12-03] capture | «Ready for dev» без кроку прив'язки
+
+Capture `raw/notes/2026-12-03-module-build-ready-for-dev-no-link.md`; оновлено [[module-build-log]], [[waiting]].
