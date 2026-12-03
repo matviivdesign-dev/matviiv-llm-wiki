@@ -4,6 +4,7 @@ title: "module.build — журнал"
 created: 2026-10-03
 updated: 2026-12-04
 sources:
+  - raw/notes/2026-12-04-module-build-ai-providers-built.md
   - raw/notes/2026-12-04-module-build-ade-worktree-buttons.md
   - raw/notes/2026-12-04-module-build-ade-app-open.md
   - raw/notes/2026-12-04-module-build-ai-providers-research.md
@@ -543,6 +544,9 @@ tags: []
 Провайдери моделей — дослідження в [[2026-12-04-module-build-ai-providers]]; на пропозицію — «давай роби це», робиться.
 Далі кнопки worktree: «Publish» → «Push», Update / Merge into main, Open in Cursor / VS Code / Finder, Preview, Delete
 будь-якого worktree; тестова гілка `d4dd2023`, апка зібрана, не поставлена — `raw/notes/2026-12-04-module-build-ade-worktree-buttons.md`.
+Провайдери зроблено (окремий агент, `feat/model-providers`): ADE → Settings → Models — шість за ключем, OpenRouter ще й входом,
+свій провайдер; ключі в Keychain; моделі й у чаті Design. Злито в тестову гілку `a3a47eb1`; живими ключами не перевірено —
+`raw/notes/2026-12-04-module-build-ai-providers-built.md`.
 
 ## 2026-12-03 — «Ready for dev» → worktree в ADE: зроблено, на тесті
 

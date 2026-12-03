@@ -6,6 +6,7 @@ updated: 2026-12-04
 sources:
   - raw/notes/2026-12-04-module-build-ai-providers-ask.md
   - raw/notes/2026-12-04-module-build-ai-providers-research.md
+  - raw/notes/2026-12-04-module-build-ai-providers-built.md
 tags: [module-build, ade, ai, providers]
 ---
 # Інші провайдери моделей у module.build (2026-12-04)
@@ -28,6 +29,10 @@ CLI на Маку, тож провайдер, підключений раз, п�
   інструментах; в Design ніяк.
 - Ризики: Anthropic не гарантує Claude Code з чужими моделями; частина моделей не бачить картинок (DeepSeek v4-pro).
 
-Рекомендація: перший крок — список провайдерів у налаштуваннях зі збереженням ключа на Маку: шість «ключ + Claude
+Зроблено того ж дня (на «давай роби це»): шість за ключем, OpenRouter ще й входом, свій провайдер; ключі в Keychain;
+підключення в ADE → Settings → Models, моделі — і в чаті Design. Живими ключами не перевірено —
+`raw/notes/2026-12-04-module-build-ai-providers-built.md`.
+
+Рекомендація була: перший крок — список провайдерів у налаштуваннях зі збереженням ключа на Маку: шість «ключ + Claude
 Code», OpenRouter ще й кнопкою входу, і «свій провайдер» (адреса, ключ, модель, тип API — як у pen.dev). Далі Codex-група,
 потім Gemini, наприкінці Cursor і Copilot. Рішення — за Богданом ([[waiting]]).
