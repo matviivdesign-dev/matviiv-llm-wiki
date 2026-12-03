@@ -4266,3 +4266,7 @@ Capture `raw/notes/2026-12-04-module-build-ready-for-dev-build-chat.md`; оно�
 ## [2026-12-04] capture | «Ready for dev»: прив'язані папки у воркспейсі без GitHub
 
 Capture `raw/notes/2026-12-04-module-build-ready-for-dev-same-project.md`; оновлено [[module-build-log]].
+
+## [2026-12-04] query | module.build: інші провайдери моделей
+
+Відповідь [[2026-12-04-module-build-ai-providers]] з `raw/notes/2026-12-04-module-build-ai-providers-ask.md`; питання — у [[waiting]].

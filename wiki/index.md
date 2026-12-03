@@ -31,6 +31,7 @@ tags: []
 - [[2026-11-26-module-build-protection-and-eight-points]] — захист зроблено й викочено; Storage Box був з 22.11; з 8 покращень 4½, решта — його рішення
 - [[2026-11-26-module-build-api-keys-security]] — ключі користувачів шифруються й не повертаються; ризик у копіях з `.env` на тому ж диску; план до KMS
 - [[2026-12-03-module-build-ready-for-dev-ade]] — «Ready for dev» → worktree в ADE: як у Figma, сповіщення після «Готово з правками»; зроблено, на тесті 03.12
+- [[2026-12-04-module-build-ai-providers]] — інші провайдери для дизайну й коду: Anthropic-сумісні легко, OpenAI — середньо, Cursor/Copilot важко
 - [[2026-12-03-pen-dev-2-spacetime]] — pen.dev 2.0 «Spacetime»: живий React на полотні, правка назад у код, багато браузерів з агентами
 - [[2026-11-25-pen-dev-paper-collaboration-engine]] — pen.dev: люди лише бачать знімок, разом редагують агенти; Paper: схоже, разом; малює браузер
 - [[2026-11-25-module-build-system-audit]] — аудит системи й архітектури `e251b45f`: 20 знахідок; усі виправлено того ж вечора в гілці `fix/audit-2026-11-25`
