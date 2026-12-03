@@ -4219,3 +4219,7 @@ AI Gateway 11/16, Higgsfield лише своє API; план на один ад�
 ## [2026-12-03] query | pen.dev 2.0 «Spacetime»
 Його питання «досліди що це таке» (скрін допису). Веб: переказ допису, головна pen.dev; X не відкрився.
 Збережено [[2026-12-03-pen-dev-2-spacetime]].
+
+## [2026-12-03] query | «Ready for dev» → worktree в ADE
+Його питання «досліди таку логіку чи це окей» (три скріни). Код `origin/main` `bf65191f` + довідка Figma Dev Mode.
+Capture `raw/notes/2026-12-03-module-build-ready-for-dev-ade.md`, збережено [[2026-12-03-module-build-ready-for-dev-ade]]; [[waiting]].
