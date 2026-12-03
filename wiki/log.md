@@ -4262,3 +4262,7 @@ Capture `raw/notes/2026-12-04-module-build-ready-for-dev-build-starts.md`; он�
 ## [2026-12-04] capture | «Ready for dev»: Build відкриває чат, а не план
 
 Capture `raw/notes/2026-12-04-module-build-ready-for-dev-build-chat.md`; оновлено [[module-build-log]], [[waiting]].
+
+## [2026-12-04] capture | «Ready for dev»: прив'язані папки у воркспейсі без GitHub
+
+Capture `raw/notes/2026-12-04-module-build-ready-for-dev-same-project.md`; оновлено [[module-build-log]].
