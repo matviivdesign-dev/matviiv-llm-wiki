@@ -4215,3 +4215,7 @@ AI Gateway 11/16, Higgsfield лише своє API; план на один ад�
 → `raw/notes/2026-12-02-module-build-buy-credits-separately.md`; у [[2026-12-02-module-build-image-credits-economics]]
 підрозділ «Разові пакети кредитів» (ціни $5–50, правила, код) і виправлено націнку Weave (кредит ≈ 0,5 ¢ собівартості,
 продають по 0,8–1,6 ¢, а не «≈ 1 ¢»); [[module-build-decisions]] «Кредити Nodes — окремо від місця»; [[waiting]].
+
+## [2026-12-03] query | pen.dev 2.0 «Spacetime»
+Його питання «досліди що це таке» (скрін допису). Веб: переказ допису, головна pen.dev; X не відкрився.
+Збережено [[2026-12-03-pen-dev-2-spacetime]].
