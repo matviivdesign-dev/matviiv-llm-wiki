@@ -248,6 +248,7 @@ _Порожньо._
 - [[module-build-selling]] — продаж: умови MPL, ідея тарифів і оплат; 21.11 реєстрація в Paddle, сайту бракує цін і Refund Policy
 - [[module-build-animate]] — режим Animate: анімації з меню, ключові кадри як в After Effects, таймлайн, експорт відео
 - [[module-build-sitemap]] — Sitemap-сторінки з логікою Relume: дерево сторінок, секції, глобальні блоки, генерація Claude
+- [[module-build-flow-map]] — карта всіх флоу у файлі «Flow»: 7 бордів, 371 крок зі справжніми екранами, 73 стікери (2026-12-06)
 - [[module-build-flow]] — Nodes-файли: ноди для картинок як у Weavy, React Flow + ComfyUI (FLUX.2), дослідження open source
 - [[module-build-pen3d]] — Pen 3D: 3D-редактор окремим типом файлу, 3D-шари, Blender-режим, Live-інструменти на проді (15.11), стани й події локально
 - [[module-build-runpod-plan]] — план картинок через RunPod serverless: етапи 0–5, пастки в коді, стеля витрат; ще не почато

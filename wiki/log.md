@@ -4288,3 +4288,8 @@ Capture `raw/notes/2026-12-04-module-build-ready-for-dev-same-project.md`; он�
 
 `raw/notes/2026-12-04-module-build-test-app-a3a47eb1.md`: журнал дня переписано одним розділом; нове рішення [[2026-12-04-module-build-model-providers]], доповнено рішення 2026-11-01 і module-build-decisions; хаб «Зараз (2026-12-04)», me.md.
 Нової теми нема: перейменування «Publish» → «Push» — поки одне джерело про назви.
+
+## [2026-12-06] ingest | module.build: карта флоу у файлі «Flow»
+
+`raw/projects/penpot-ai/2026-12-05-module-build-flow-map-session.md` → нова [[module-build-flow-map]]; оновлено хаб і [[module-build-log]], [[waiting]] (+5 питань; Mac 1.2.57 з виправленням ADE закреслено — `038250ca` у `5054eb20`), [[me]], тема [[claims-without-checking-live-state]].
+Рішення-сторінки нема: стенд і «≈» — мій спосіб роботи, не його рішення. Хаб module.build уже 440+ рядків — винести історію при наступному lint.
