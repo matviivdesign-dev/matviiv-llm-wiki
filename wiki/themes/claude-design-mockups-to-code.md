@@ -2,8 +2,9 @@
 type: theme
 title: "Макет у Claude Design → код"
 created: 2026-10-18
-updated: 2026-10-18
+updated: 2026-12-07
 sources:
+  - raw/projects/costter/2026-12-07-costkeeper-bug-hunts-session.md
   - raw/projects/penpot-ai/2026-10-09-dashboard-design-session.md
   - raw/projects/penpot-ai/2026-10-11-design-port.md
   - raw/projects/otie/2026-10-18-settings-notifications-session.md
@@ -36,6 +37,9 @@ tags: [design, workflow]
   Sparkle — обрав Богдан окремим питанням) і плашка сесії за `Canvas-31.dc.html`. Розбіжності названо одразу: список
   пар у макеті лягає поверх, а системний попап обрізає накладки — тому він розгортається під кнопкою; стрілку й картку
   малює сам попап.
+- 2026-12-06 — [[costter]]: «імплементуй новий дизайн» з посиланням на артборд у Claude; того ж дня окремі артборди для
+  дня й вікна «Нова операція», а місце іконок («в лівому нижньому куті») Богдан уточнив словами
+  (`raw/projects/costter/2026-12-07-costkeeper-bug-hunts-session.md`).
 
 ## Що з цього випливає
 

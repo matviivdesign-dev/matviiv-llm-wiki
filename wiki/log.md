@@ -4293,3 +4293,8 @@ Capture `raw/notes/2026-12-04-module-build-ready-for-dev-same-project.md`; он�
 
 `raw/projects/penpot-ai/2026-12-05-module-build-flow-map-session.md` → нова [[module-build-flow-map]]; оновлено хаб і [[module-build-log]], [[waiting]] (+5 питань; Mac 1.2.57 з виправленням ADE закреслено — `038250ca` у `5054eb20`), [[me]], тема [[claims-without-checking-live-state]].
 Рішення-сторінки нема: стенд і «≈» — мій спосіб роботи, не його рішення. Хаб module.build уже 440+ рядків — винести історію при наступному lint.
+
+## [2026-12-07] ingest | costter: повернення до проєкту, дев'ять виправлень
+
+`raw/projects/costter/2026-12-07-costkeeper-bug-hunts-session.md` (перше джерело проєкту) → хаб [[costter]] переписано, історія в новому [[costter-log]], [[costter-features]] з позначкою «змінилось»; [[me]], [[waiting]] (+3, питання про редизайн закрито), теми [[green-tests-miss-what-a-hunt-finds]], [[claude-design-mockups-to-code]].
+Рішення-сторінки нема: усі рішення лише про costter, вони в хабі. Чи це продукт «для себе», чи SaaS — досі відкрито.

@@ -2,7 +2,7 @@
 type: theme
 title: Зелені тести пропускають те, що знаходить окреме полювання на баги
 created: 2026-10-16
-updated: 2026-10-23
+updated: 2026-12-07
 sources:
   - raw/projects/otie/2026-10-16-production-audit.md
   - raw/projects/otie/2026-10-16-evening-bughunt-sandbox-appstore.md
@@ -10,7 +10,8 @@ sources:
   - raw/projects/otie/2026-10-18-hunts-update-chip-plaque-session.md
   - raw/projects/otie/2026-10-18-evening-chat-switch-hunt-round3.md
   - raw/projects/otie/2026-10-19-old-copy-jump-to-live-crash.md
-tags: [otie, testing, agents]
+  - raw/projects/costter/2026-12-07-costkeeper-bug-hunts-session.md
+tags: [otie, costter, testing, agents]
 ---
 
 У [[otie]] за чотири дні (2026-10-16…19) дев'ять разів набір тестів був повністю зелений, а окреме читання коду агентами (чи
@@ -48,6 +49,9 @@ tags: [otie, testing, agents]
 - 2026-10-19 — справжня зустріч: Otie впав на 64-й хвилині. Жоден тест не тримав у живому рядку тисячі слів і не
   переписував закомічене іншою кількістю слів; тест, що відтворює падіння, написано лише після звіту про нього
   (`raw/projects/otie/2026-10-19-old-copy-jump-to-live-crash.md`).
+- 2026-12-07 — [[costter]]: одразу після «Покрий все тестами» (415 тестів, 97 % рядків) наступне полювання знайшло ще
+  дев'ять багів. Покриття каже, що рядок виконався, а не що правило вірне: зміна суми операції банку зсувала залишок
+  картки (`raw/projects/costter/2026-12-07-costkeeper-bug-hunts-session.md`).
 
 ## Що з цього випливає
 
