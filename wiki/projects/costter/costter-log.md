@@ -16,11 +16,16 @@ sources:
   - raw/notes/2026-12-07-costter-health-removed.md
   - raw/notes/2026-12-07-costter-domain-day-budget.md
   - raw/notes/2026-12-07-costter-dns-live.md
+  - raw/notes/2026-12-07-costter-filter-logos-balance.md
 tags: []
 ---
 # costter — журнал
 
 Що зроблено по сесіях у проєкті [[costter]], найновіше зверху. Хаб тримає лише поточний стан.
+
+## [2026-12-07] Фільтр, логотипи, картка «Балансу» — `1408be5`, локально
+
+Сторінки costkeeper.app ведуть на app.costter.com (`2c90438`, на сайті). Деталі — `raw/notes/2026-12-07-costter-filter-logos-balance.md`.
 
 ## [2026-12-07] costter.com і app.costter.com — `c9ee4f8`
 
