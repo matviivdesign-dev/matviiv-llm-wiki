@@ -205,6 +205,7 @@ tags: []
 - [x] 2026-12-07: [[costter]] — ~~колонка в Supabase, перевірка на справжніх даних~~ — зроблено 2026-12-07,
   `raw/notes/2026-12-07-costter-real-data-check.md`.
 - [x] ~~2026-12-07: [[costter]] — записи DNS для costter.com у GoDaddy~~ — внесено 2026-12-07, `raw/notes/2026-12-07-costter-dns-live.md`.
+- [ ] 2026-12-07: [[costter]] — карта витрат: чи ввімкнена хронологія Google Maps, iPhone чи Android, починати? `raw/notes/2026-12-07-costter-spending-map-idea.md`.
 - [ ] 2026-12-07: [[costter]] — ~~викочувати `5747f14`?~~ — викочено 2026-12-07. Лишилось: для листів про пароль змінити в
   Supabase Site URL на `https://app.costter.com`. `raw/notes/2026-12-07-costter-sign-in-live.md`.
 - [ ] 2026-12-07: [[costter]] — ~~відкривати реєстрацію новим людям?~~ — ні, «для своїх поки» (2026-12-07). Переносити на сервер, як

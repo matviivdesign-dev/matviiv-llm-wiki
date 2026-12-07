@@ -4366,3 +4366,7 @@ Capture `raw/notes/2026-12-04-module-build-ready-for-dev-same-project.md`; он�
 ## [2026-12-07] capture | costter: `5747f14` на сайті
 
 `raw/notes/2026-12-07-costter-sign-in-live.md` → [[costter]], [[costter-log]], [[me]], [[waiting]], [[index]].
+
+## [2026-12-07] capture | costter: ідея карти витрат
+
+`raw/notes/2026-12-07-costter-spending-map-idea.md` → [[waiting]]. `me.md` без змін: рішення ще нема.
