@@ -4326,3 +4326,7 @@ Capture `raw/notes/2026-12-04-module-build-ready-for-dev-same-project.md`; он�
 ## [2026-12-07] capture | costter: плитку «Ліміти» прибрано, логіку записано
 
 `raw/notes/2026-12-07-costter-limits-removed.md` → [[costter-features]], [[costter-log]], [[costter]]. [[me]] і [[waiting]] без змін: прод той самий, нових питань нема.
+
+## [2026-12-07] capture | costter: логіку кредитів прибрано й записано
+
+`raw/notes/2026-12-07-costter-loans-removed.md` → [[costter-features]], [[costter-log]], [[costter]]. [[me]] і [[waiting]] без змін: прод той самий, нових питань нема.

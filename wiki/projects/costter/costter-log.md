@@ -10,11 +10,16 @@ sources:
   - raw/notes/2026-12-07-costter-off-stats-week-categories.md
   - raw/notes/2026-12-07-costter-picker-week-income.md
   - raw/notes/2026-12-07-costter-limits-removed.md
+  - raw/notes/2026-12-07-costter-loans-removed.md
 tags: []
 ---
 # costter — журнал
 
 Що зроблено по сесіях у проєкті [[costter]], найновіше зверху. Хаб тримає лише поточний стан.
+
+## [2026-12-07] Логіку кредитів прибрано — локально, не викочено
+
+Форма «+ Кредит», графік платежів, «Зобов'язання», плитка «Кредити». Як працювало — `raw/notes/2026-12-07-costter-loans-removed.md`.
 
 ## [2026-12-07] Плитку «Ліміти» прибрано, «Пульс» без стелі — локально, не викочено
 
