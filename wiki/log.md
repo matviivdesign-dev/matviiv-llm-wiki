@@ -4334,3 +4334,7 @@ Capture `raw/notes/2026-12-04-module-build-ready-for-dev-same-project.md`; он�
 ## [2026-12-07] capture | costter: ліміт картки прибрано, екран «Рахунки», доступність
 
 `raw/notes/2026-12-07-costter-card-limit-accounts-screen.md` → [[costter-features]], [[costter-log]]. [[me]] і [[waiting]] без змін: прод той самий, нових питань нема.
+
+## [2026-12-07] capture | costter: «Рахунки» й прибрані ліміти викочено
+
+«викочуй все» → [[costter]], [[costter-log]], [[costter-features]], [[me]]: прод `9bbd215`. Доступність ще не виправлена.
