@@ -4386,3 +4386,7 @@ Capture `raw/notes/2026-12-04-module-build-ready-for-dev-same-project.md`; он�
 ## [2026-12-07] capture | costter: мапа на сайті, апка на iPhone
 
 `raw/notes/2026-12-07-costter-map-live.md` → [[costter]], [[costter-log]], [[waiting]].
+
+## [2026-12-07] capture | costter: компактна панель мапи
+
+`raw/notes/2026-12-07-costter-map-panel.md` → [[costter]], [[costter-log]], `me.md`.
