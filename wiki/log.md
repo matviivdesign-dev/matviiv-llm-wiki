@@ -4362,3 +4362,7 @@ Capture `raw/notes/2026-12-04-module-build-ready-for-dev-same-project.md`; он�
 ## [2026-12-07] capture | costter: новий вхід і відновлення пароля
 
 `raw/notes/2026-12-07-costter-sign-in.md` → [[costter]], [[costter-log]], [[waiting]]. `me.md` без змін: прод той самий (`2c90438`).
+
+## [2026-12-07] capture | costter: `5747f14` на сайті
+
+`raw/notes/2026-12-07-costter-sign-in-live.md` → [[costter]], [[costter-log]], [[me]], [[waiting]], [[index]].
