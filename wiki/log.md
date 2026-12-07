@@ -4402,3 +4402,7 @@ Capture `raw/notes/2026-12-04-module-build-ready-for-dev-same-project.md`; он�
 ## [2026-12-07] capture | costter: графік тижня в одному масштабі
 
 `raw/notes/2026-12-07-costter-week-chart-scale.md` → [[costter]], [[costter-log]]. `me.md` без змін: прод той самий.
+
+## [2026-12-07] capture | costter: пошук багів після нового вигляду телефону
+
+`raw/notes/2026-12-07-costter-bug-hunt-phone.md` → [[costter]], [[costter-log]], [[waiting]]. `me.md` без змін: прод той самий.
