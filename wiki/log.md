@@ -4358,3 +4358,7 @@ Capture `raw/notes/2026-12-04-module-build-ready-for-dev-same-project.md`; он�
 ## [2026-12-07] capture | costter: фільтр, логотипи, картка «Балансу»
 
 `raw/notes/2026-12-07-costter-filter-logos-balance.md` → [[costter]], [[costter-log]], [[me]], [[waiting]], [[index]]: прод `2c90438`, `1408be5` чекає команди.
+
+## [2026-12-07] capture | costter: новий вхід і відновлення пароля
+
+`raw/notes/2026-12-07-costter-sign-in.md` → [[costter]], [[costter-log]], [[waiting]]. `me.md` без змін: прод той самий (`2c90438`).

@@ -17,11 +17,16 @@ sources:
   - raw/notes/2026-12-07-costter-domain-day-budget.md
   - raw/notes/2026-12-07-costter-dns-live.md
   - raw/notes/2026-12-07-costter-filter-logos-balance.md
+  - raw/notes/2026-12-07-costter-sign-in.md
 tags: []
 ---
 # costter — журнал
 
 Що зроблено по сесіях у проєкті [[costter]], найновіше зверху. Хаб тримає лише поточний стан.
+
+## [2026-12-07] Новий вхід, відновлення пароля — `5747f14`, локально
+
+Конвертор просторіший. Деталі й що змінити в Supabase — `raw/notes/2026-12-07-costter-sign-in.md`.
 
 ## [2026-12-07] Фільтр, логотипи, картка «Балансу» — `1408be5`, локально
 
