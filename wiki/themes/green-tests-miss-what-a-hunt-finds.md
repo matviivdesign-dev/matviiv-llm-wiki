@@ -2,7 +2,7 @@
 type: theme
 title: Зелені тести пропускають те, що знаходить окреме полювання на баги
 created: 2026-10-16
-updated: 2026-12-07
+updated: 2026-12-08
 sources:
   - raw/projects/otie/2026-10-16-production-audit.md
   - raw/projects/otie/2026-10-16-evening-bughunt-sandbox-appstore.md
@@ -11,6 +11,8 @@ sources:
   - raw/projects/otie/2026-10-18-evening-chat-switch-hunt-round3.md
   - raw/projects/otie/2026-10-19-old-copy-jump-to-live-crash.md
   - raw/projects/costter/2026-12-07-costkeeper-bug-hunts-session.md
+  - raw/notes/2026-12-08-costter-blink-bug-hunt-2.md
+  - raw/notes/2026-12-08-costter-hunt-2-checks.md
 tags: [otie, costter, testing, agents]
 ---
 
@@ -52,6 +54,9 @@ tags: [otie, costter, testing, agents]
 - 2026-12-07 — [[costter]]: одразу після «Покрий все тестами» (415 тестів, 97 % рядків) наступне полювання знайшло ще
   дев'ять багів. Покриття каже, що рядок виконався, а не що правило вірне: зміна суми операції банку зсувала залишок
   картки (`raw/projects/costter/2026-12-07-costkeeper-bug-hunts-session.md`).
+- 2026-12-08 — [[costter]]: при 438 зелених тестах агент знайшов ще 11 помилок, найгірша — після «Вийти» друга вкладка далі
+  показувала операції. Чорне блимання між екранами телефону помітив сам Богдан: тести не дивляться на кадри
+  (`raw/notes/2026-12-08-costter-hunt-2-checks.md`, `raw/notes/2026-12-08-costter-blink-bug-hunt-2.md`).
 
 ## Що з цього випливає
 

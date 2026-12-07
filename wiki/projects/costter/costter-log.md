@@ -5,6 +5,7 @@ created: 2026-12-07
 updated: 2026-12-08
 sources:
   - raw/notes/2026-12-08-costter-blink-bug-hunt-2.md
+  - raw/notes/2026-12-08-costter-hunt-2-checks.md
   - raw/projects/costter/2026-12-07-costkeeper-bug-hunts-session.md
   - raw/notes/2026-12-07-costter-panels-not-in-corner.md
   - raw/notes/2026-12-07-costter-day-view-menu.md
@@ -36,7 +37,7 @@ tags: []
 
 ## [2026-12-08] Чорне блимання на телефоні, другий пошук багів — `0c78fd5`, `c34c423`, локально
 
-`raw/notes/2026-12-08-costter-blink-bug-hunt-2.md`.
+`raw/notes/2026-12-08-costter-blink-bug-hunt-2.md`; що перевірено й не чіпали — `raw/notes/2026-12-08-costter-hunt-2-checks.md`.
 
 ## [2026-12-07] Пошук багів після нового вигляду телефону — `41bd597`, на сайті
 
