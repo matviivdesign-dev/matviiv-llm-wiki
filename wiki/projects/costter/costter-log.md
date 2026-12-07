@@ -14,13 +14,19 @@ sources:
   - raw/notes/2026-12-07-costter-card-limit-accounts-screen.md
   - raw/notes/2026-12-07-costter-analytics-converter.md
   - raw/notes/2026-12-07-costter-health-removed.md
+  - raw/notes/2026-12-07-costter-domain-day-budget.md
 tags: []
 ---
 # costter — журнал
 
 Що зроблено по сесіях у проєкті [[costter]], найновіше зверху. Хаб тримає лише поточний стан.
 
-## [2026-12-07] «Фінансове здоров'я» прибрано, нова шапка — локально
+## [2026-12-07] costter.com і app.costter.com — `c9ee4f8`
+
+Форма входу на costter.com, спільний вхід з app.costter.com; DNS ще не змінено. Бюджет дня, невраховані операції в
+підказці, вищі картки аналітики — `7e0a13c`. Деталі — `raw/notes/2026-12-07-costter-domain-day-budget.md`.
+
+## [2026-12-07] «Фінансове здоров'я» прибрано, нова шапка — `7e0a13c`
 
 Аватарка без обводки й зі стрілкою, вона й «Меню» кольору «Балансу». Як рахувався бал — `raw/notes/2026-12-07-costter-health-removed.md`.
 
