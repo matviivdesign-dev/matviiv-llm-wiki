@@ -2,8 +2,9 @@
 type: journal
 title: "costter — журнал"
 created: 2026-12-07
-updated: 2026-12-07
+updated: 2026-12-08
 sources:
+  - raw/notes/2026-12-08-costter-blink-bug-hunt-2.md
   - raw/projects/costter/2026-12-07-costkeeper-bug-hunts-session.md
   - raw/notes/2026-12-07-costter-panels-not-in-corner.md
   - raw/notes/2026-12-07-costter-day-view-menu.md
@@ -33,11 +34,15 @@ tags: []
 
 Що зроблено по сесіях у проєкті [[costter]], найновіше зверху. Хаб тримає лише поточний стан.
 
-## [2026-12-07] Пошук багів після нового вигляду телефону — `41bd597`, локально
+## [2026-12-08] Чорне блимання на телефоні, другий пошук багів — `0c78fd5`, `c34c423`, локально
+
+`raw/notes/2026-12-08-costter-blink-bug-hunt-2.md`.
+
+## [2026-12-07] Пошук багів після нового вигляду телефону — `41bd597`, на сайті
 
 `raw/notes/2026-12-07-costter-bug-hunt-phone.md`.
 
-## [2026-12-07] Графік тижня в одному масштабі — `b6b9797`, локально
+## [2026-12-07] Графік тижня в одному масштабі — `b6b9797`, на сайті з `41bd597`
 
 `raw/notes/2026-12-07-costter-week-chart-scale.md`.
 

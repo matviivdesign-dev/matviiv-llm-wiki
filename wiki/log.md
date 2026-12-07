@@ -4406,3 +4406,7 @@ Capture `raw/notes/2026-12-04-module-build-ready-for-dev-same-project.md`; он�
 ## [2026-12-07] capture | costter: пошук багів після нового вигляду телефону
 
 `raw/notes/2026-12-07-costter-bug-hunt-phone.md` → [[costter]], [[costter-log]], [[waiting]]. `me.md` без змін: прод той самий.
+
+## [2026-12-08] capture | costter: чорне блимання на телефоні, другий пошук багів
+
+`raw/notes/2026-12-08-costter-blink-bug-hunt-2.md` → [[costter]], [[costter-log]], [[waiting]], `me.md`, `index.md`.
