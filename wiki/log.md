@@ -4374,3 +4374,7 @@ Capture `raw/notes/2026-12-04-module-build-ready-for-dev-same-project.md`; он�
 ## [2026-12-07] capture | costter: вигляд «Мапа»
 
 `raw/notes/2026-12-07-costter-map-view.md` → [[costter]], [[costter-log]], [[waiting]]. `me.md` без змін: на сайті ще `5747f14`.
+
+## [2026-12-07] capture | costter: колекція логотипів
+
+`raw/notes/2026-12-07-costter-logos-collection.md` → [[costter]], [[costter-log]]. `me.md` без змін: на сайті ще `5747f14`.

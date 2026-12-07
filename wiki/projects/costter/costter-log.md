@@ -20,11 +20,16 @@ sources:
   - raw/notes/2026-12-07-costter-sign-in.md
   - raw/notes/2026-12-07-costter-sign-in-live.md
   - raw/notes/2026-12-07-costter-map-view.md
+  - raw/notes/2026-12-07-costter-logos-collection.md
 tags: []
 ---
 # costter — журнал
 
 Що зроблено по сесіях у проєкті [[costter]], найновіше зверху. Хаб тримає лише поточний стан.
+
+## [2026-12-07] 138 логотипів, локально
+
+Деталі — `raw/notes/2026-12-07-costter-logos-collection.md`.
 
 ## [2026-12-07] Вигляд «Мапа», 3D-місто — `6bf6b4f`, локально
 
