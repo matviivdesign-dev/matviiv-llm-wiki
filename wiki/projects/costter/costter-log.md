@@ -19,11 +19,16 @@ sources:
   - raw/notes/2026-12-07-costter-filter-logos-balance.md
   - raw/notes/2026-12-07-costter-sign-in.md
   - raw/notes/2026-12-07-costter-sign-in-live.md
+  - raw/notes/2026-12-07-costter-map-view.md
 tags: []
 ---
 # costter — журнал
 
 Що зроблено по сесіях у проєкті [[costter]], найновіше зверху. Хаб тримає лише поточний стан.
+
+## [2026-12-07] Вигляд «Мапа», 3D-місто — `6bf6b4f`, локально
+
+Деталі й що треба перед викочуванням — `raw/notes/2026-12-07-costter-map-view.md`.
 
 ## [2026-12-07] Новий вхід, відновлення пароля — `5747f14`, на сайті
 
