@@ -4310,3 +4310,7 @@ Capture `raw/notes/2026-12-04-module-build-ready-for-dev-same-project.md`; он�
 ## [2026-12-07] capture | costter: перегляд дня, меню, викочено
 
 `raw/notes/2026-12-07-costter-day-view-menu.md` → [[costter]], [[costter-log]], [[waiting]] (план «Обслуговування ліміту» закрито, +1 про новий «Тиждень»), [[me]]: прод `c2c8e8c`.
+
+## [2026-12-07] capture | costter: чужі гроші поза статистикою, «Тиждень», «Категорії», викочено
+
+`raw/notes/2026-12-07-costter-off-stats-week-categories.md` → [[costter]], [[costter-log]], [[costter-features]], [[waiting]] («Тиждень» закрито), [[me]]: прод `8fae7f8`.

@@ -7,11 +7,17 @@ sources:
   - raw/projects/costter/2026-12-07-costkeeper-bug-hunts-session.md
   - raw/notes/2026-12-07-costter-panels-not-in-corner.md
   - raw/notes/2026-12-07-costter-day-view-menu.md
+  - raw/notes/2026-12-07-costter-off-stats-week-categories.md
 tags: []
 ---
 # costter — журнал
 
 Що зроблено по сесіях у проєкті [[costter]], найновіше зверху. Хаб тримає лише поточний стан.
+
+## [2026-12-07] «Не рахувати в статистиці», «Тиждень», «Категорії» — `8fae7f8`
+
+Перемикач для чужих грошей на своєму рахунку, новий «Тиждень» і нові «Категорії» за артбордами. Видалена категорія
+віддає операції в «Інше». Деталі — `raw/notes/2026-12-07-costter-off-stats-week-categories.md`.
 
 ## [2026-12-07] Перегляд дня, нове меню — `c2c8e8c`
 
