@@ -4338,3 +4338,7 @@ Capture `raw/notes/2026-12-04-module-build-ready-for-dev-same-project.md`; он�
 ## [2026-12-07] capture | costter: «Рахунки» й прибрані ліміти викочено
 
 «викочуй все» → [[costter]], [[costter-log]], [[costter-features]], [[me]]: прод `9bbd215`. Доступність ще не виправлена.
+
+## [2026-12-07] capture | costter: нові «Аналітика» й конвертор викочено
+
+`raw/notes/2026-12-07-costter-analytics-converter.md` → [[costter]], [[costter-log]], [[costter-features]], [[me]]: прод `ed352d7`. [[waiting]] без змін.

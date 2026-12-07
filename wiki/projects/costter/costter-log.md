@@ -12,11 +12,17 @@ sources:
   - raw/notes/2026-12-07-costter-limits-removed.md
   - raw/notes/2026-12-07-costter-loans-removed.md
   - raw/notes/2026-12-07-costter-card-limit-accounts-screen.md
+  - raw/notes/2026-12-07-costter-analytics-converter.md
 tags: []
 ---
 # costter — журнал
 
 Що зроблено по сесіях у проєкті [[costter]], найновіше зверху. Хаб тримає лише поточний стан.
+
+## [2026-12-07] «Аналітика» й конвертор за новими дошками — `ed352d7`
+
+Суми, «Висновки», графік з одною шкалою, категорії списком або кільцем; у конверторі вводиться будь-яка з двох сум.
+Порівняння з попереднім періодом прибрано. Деталі — `raw/notes/2026-12-07-costter-analytics-converter.md`.
 
 ## [2026-12-07] Екран «Рахунки», ліміт картки прибрано — `9bbd215`
 
