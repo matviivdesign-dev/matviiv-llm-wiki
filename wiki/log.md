@@ -4302,3 +4302,7 @@ Capture `raw/notes/2026-12-04-module-build-ready-for-dev-same-project.md`; он�
 ## [2026-12-07] capture | costter: панелі не в куті, викочено
 
 `raw/notes/2026-12-07-costter-panels-not-in-corner.md` → [[costter]], [[costter-log]], [[waiting]] (колонка в Supabase лишається), [[me]]: прод `8be075a`.
+
+## [2026-12-07] capture | costter: колонка додана, перевірка на справжніх даних
+
+`raw/notes/2026-12-07-costter-real-data-check.md` → [[costter]], [[waiting]] (колонку й перевірку закрито, +1 про план «Обслуговування ліміту»), [[me]].
