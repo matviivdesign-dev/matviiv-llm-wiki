@@ -4398,3 +4398,7 @@ Capture `raw/notes/2026-12-04-module-build-ready-for-dev-same-project.md`; он�
 ## [2026-12-07] capture | costter: телефон за дошками варіанта D, викочено
 
 `raw/notes/2026-12-07-costter-phone-variant-d.md` → [[costter]], [[costter-log]], `me.md`.
+
+## [2026-12-07] capture | costter: графік тижня в одному масштабі
+
+`raw/notes/2026-12-07-costter-week-chart-scale.md` → [[costter]], [[costter-log]]. `me.md` без змін: прод той самий.

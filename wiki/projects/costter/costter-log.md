@@ -25,12 +25,17 @@ sources:
   - raw/notes/2026-12-07-costter-map-panel.md
   - raw/notes/2026-12-07-costter-phone-design.md
   - raw/notes/2026-12-07-costter-phone-variant-d.md
+  - raw/notes/2026-12-07-costter-week-chart-scale.md
   - raw/notes/2026-12-07-costter-logos-collection.md
 tags: []
 ---
 # costter — журнал
 
 Що зроблено по сесіях у проєкті [[costter]], найновіше зверху. Хаб тримає лише поточний стан.
+
+## [2026-12-07] Графік тижня в одному масштабі — `b6b9797`, локально
+
+`raw/notes/2026-12-07-costter-week-chart-scale.md`.
 
 ## [2026-12-07] Телефон за п'ятьма дошками варіанта D — `06092c6`, на сайті
 
