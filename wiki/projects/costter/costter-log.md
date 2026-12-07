@@ -9,11 +9,17 @@ sources:
   - raw/notes/2026-12-07-costter-day-view-menu.md
   - raw/notes/2026-12-07-costter-off-stats-week-categories.md
   - raw/notes/2026-12-07-costter-picker-week-income.md
+  - raw/notes/2026-12-07-costter-limits-removed.md
 tags: []
 ---
 # costter — журнал
 
 Що зроблено по сесіях у проєкті [[costter]], найновіше зверху. Хаб тримає лише поточний стан.
+
+## [2026-12-07] Плитку «Ліміти» прибрано, «Пульс» без стелі — локально, не викочено
+
+Як працювали ліміти — [[costter-features]]. Кульки «Пульсу» ростуть із сумою, сіре підписане; у «Тижні» витрачене з
+мінусом; напис «Підсумок дня» забрано. Деталі — `raw/notes/2026-12-07-costter-limits-removed.md`.
 
 ## [2026-12-07] Нова категорія при виборі, надходження в «Тижні» — `76eeac8`
 

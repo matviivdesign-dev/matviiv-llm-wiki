@@ -4322,3 +4322,7 @@ Capture `raw/notes/2026-12-04-module-build-ready-for-dev-same-project.md`; он�
 ## [2026-12-07] capture | costter: відступи в «Дні», викочено
 
 «забери усього», «на дні також дай такі самі відступи», «викоти» → [[costter]], [[costter-log]]: прод `a579f49`.
+
+## [2026-12-07] capture | costter: плитку «Ліміти» прибрано, логіку записано
+
+`raw/notes/2026-12-07-costter-limits-removed.md` → [[costter-features]], [[costter-log]], [[costter]]. [[me]] і [[waiting]] без змін: прод той самий, нових питань нема.
