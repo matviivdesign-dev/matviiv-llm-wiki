@@ -4306,3 +4306,7 @@ Capture `raw/notes/2026-12-04-module-build-ready-for-dev-same-project.md`; он�
 ## [2026-12-07] capture | costter: колонка додана, перевірка на справжніх даних
 
 `raw/notes/2026-12-07-costter-real-data-check.md` → [[costter]], [[waiting]] (колонку й перевірку закрито, +1 про план «Обслуговування ліміту»), [[me]].
+
+## [2026-12-07] capture | costter: перегляд дня, меню, викочено
+
+`raw/notes/2026-12-07-costter-day-view-menu.md` → [[costter]], [[costter-log]], [[waiting]] (план «Обслуговування ліміту» закрито, +1 про новий «Тиждень»), [[me]]: прод `c2c8e8c`.
