@@ -4342,3 +4342,7 @@ Capture `raw/notes/2026-12-04-module-build-ready-for-dev-same-project.md`; он�
 ## [2026-12-07] capture | costter: нові «Аналітика» й конвертор викочено
 
 `raw/notes/2026-12-07-costter-analytics-converter.md` → [[costter]], [[costter-log]], [[costter-features]], [[me]]: прод `ed352d7`. [[waiting]] без змін.
+
+## [2026-12-07] capture | costter: «Фінансове здоров'я» прибрано, як працювало
+
+`raw/notes/2026-12-07-costter-health-removed.md` → [[costter]], [[costter-features]], [[costter-log]], [[me]]: прод `feed6f5`, прибране ще локально. [[waiting]] без змін.

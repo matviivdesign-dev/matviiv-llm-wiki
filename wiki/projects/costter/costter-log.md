@@ -13,11 +13,20 @@ sources:
   - raw/notes/2026-12-07-costter-loans-removed.md
   - raw/notes/2026-12-07-costter-card-limit-accounts-screen.md
   - raw/notes/2026-12-07-costter-analytics-converter.md
+  - raw/notes/2026-12-07-costter-health-removed.md
 tags: []
 ---
 # costter — журнал
 
 Що зроблено по сесіях у проєкті [[costter]], найновіше зверху. Хаб тримає лише поточний стан.
+
+## [2026-12-07] «Фінансове здоров'я» прибрано, нова шапка — локально
+
+Аватарка без обводки й зі стрілкою, вона й «Меню» кольору «Балансу». Як рахувався бал — `raw/notes/2026-12-07-costter-health-removed.md`.
+
+## [2026-12-07] Моє й не моє, меню праворуч — `feed6f5`
+
+«Рахунки» на три чверті екрана. Гілки `redesign/day-grid` і `redesign/figma-v2` видалено. Деталі — та сама нотатка.
 
 ## [2026-12-07] «Аналітика» й конвертор за новими дошками — `ed352d7`
 
