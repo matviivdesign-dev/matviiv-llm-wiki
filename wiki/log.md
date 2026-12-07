@@ -4350,3 +4350,7 @@ Capture `raw/notes/2026-12-04-module-build-ready-for-dev-same-project.md`; он�
 ## [2026-12-07] capture | costter: costter.com, бюджет дня
 
 `raw/notes/2026-12-07-costter-domain-day-budget.md` → [[costter]], [[costter-features]], [[costter-log]], [[me]], [[waiting]]: прод `c9ee4f8`, чекає DNS.
+
+## [2026-12-07] capture | costter: DNS працює, питання про реєстрацію
+
+`raw/notes/2026-12-07-costter-dns-live.md` → [[costter]], [[costter-log]], [[waiting]]. `me.md` без змін: прод той самий.

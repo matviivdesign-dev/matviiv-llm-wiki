@@ -204,9 +204,9 @@ tags: []
   викочено 2026-12-07 (`c2c8e8c`), `raw/notes/2026-12-07-costter-day-view-menu.md`.
 - [x] 2026-12-07: [[costter]] — ~~колонка в Supabase, перевірка на справжніх даних~~ — зроблено 2026-12-07,
   `raw/notes/2026-12-07-costter-real-data-check.md`.
-- [ ] 2026-12-07: [[costter]] — у GoDaddy для costter.com: запис A `@` → `216.150.1.1`, CNAME `app` →
-  `7afdd26075d74b26.vercel-dns-016.com`. Переносити на сервер, як module.build (порада: ні, поки що)? Чи є резервні
-  копії в Supabase? `raw/notes/2026-12-07-costter-domain-day-budget.md`.
+- [x] ~~2026-12-07: [[costter]] — записи DNS для costter.com у GoDaddy~~ — внесено 2026-12-07, `raw/notes/2026-12-07-costter-dns-live.md`.
+- [ ] 2026-12-07: [[costter]] — відкривати реєстрацію новим людям чи вимкнути її в Supabase? Переносити на сервер, як
+  module.build (порада: ні, поки що)? Чи є резервні копії в Supabase? `raw/notes/2026-12-07-costter-domain-day-budget.md`.
 - [ ] 2026-12-06: [[costter]] — вимкнути реєстрацію в Supabase; після голосування 9 грудня звірити цифри ФОП на 2027 із
   законом (це зробить Claude, коли нагадати).
 - [x] ~~2026-11-28: чи зливати `main` і 28 інших незлитих гілок у робочу лінію ([[2026-11-28-wiki-breaking-point]])?~~ — злито 2026-11-28 (`cbbdc55`), шкоду від злиття виправлено (`a237aa0`); суперечності — [[2026-11-28-wiki-contradictions]].

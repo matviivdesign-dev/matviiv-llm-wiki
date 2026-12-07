@@ -15,6 +15,7 @@ sources:
   - raw/notes/2026-12-07-costter-analytics-converter.md
   - raw/notes/2026-12-07-costter-health-removed.md
   - raw/notes/2026-12-07-costter-domain-day-budget.md
+  - raw/notes/2026-12-07-costter-dns-live.md
 tags: []
 ---
 # costter — журнал
@@ -23,7 +24,7 @@ tags: []
 
 ## [2026-12-07] costter.com і app.costter.com — `c9ee4f8`
 
-Форма входу на costter.com, спільний вхід з app.costter.com; DNS ще не змінено. Бюджет дня, невраховані операції в
+Форма входу на costter.com, спільний вхід з app.costter.com; DNS змінено того ж дня (`raw/notes/2026-12-07-costter-dns-live.md`). Бюджет дня, невраховані операції в
 підказці, вищі картки аналітики — `7e0a13c`. Деталі — `raw/notes/2026-12-07-costter-domain-day-budget.md`.
 
 ## [2026-12-07] «Фінансове здоров'я» прибрано, нова шапка — `7e0a13c`
