@@ -4314,3 +4314,7 @@ Capture `raw/notes/2026-12-04-module-build-ready-for-dev-same-project.md`; он�
 ## [2026-12-07] capture | costter: чужі гроші поза статистикою, «Тиждень», «Категорії», викочено
 
 `raw/notes/2026-12-07-costter-off-stats-week-categories.md` → [[costter]], [[costter-log]], [[costter-features]], [[waiting]] («Тиждень» закрито), [[me]]: прод `8fae7f8`.
+
+## [2026-12-07] capture | costter: нова категорія при виборі, надходження в «Тижні», викочено
+
+`raw/notes/2026-12-07-costter-picker-week-income.md` → [[costter]], [[costter-log]], [[me]]: прод `76eeac8`. Нових питань для [[waiting]] нема.

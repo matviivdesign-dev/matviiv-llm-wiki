@@ -8,11 +8,17 @@ sources:
   - raw/notes/2026-12-07-costter-panels-not-in-corner.md
   - raw/notes/2026-12-07-costter-day-view-menu.md
   - raw/notes/2026-12-07-costter-off-stats-week-categories.md
+  - raw/notes/2026-12-07-costter-picker-week-income.md
 tags: []
 ---
 # costter — журнал
 
 Що зроблено по сесіях у проєкті [[costter]], найновіше зверху. Хаб тримає лише поточний стан.
+
+## [2026-12-07] Нова категорія при виборі, надходження в «Тижні» — `76eeac8`
+
+«Усі категорії» в операції як основна панель, з кнопкою створення; надходження під днями «Тижня»; вищі рядки операцій;
+«усього» замість «із». Деталі — `raw/notes/2026-12-07-costter-picker-week-income.md`.
 
 ## [2026-12-07] «Не рахувати в статистиці», «Тиждень», «Категорії» — `8fae7f8`
 
