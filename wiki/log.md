@@ -4318,3 +4318,7 @@ Capture `raw/notes/2026-12-04-module-build-ready-for-dev-same-project.md`; он�
 ## [2026-12-07] capture | costter: нова категорія при виборі, надходження в «Тижні», викочено
 
 `raw/notes/2026-12-07-costter-picker-week-income.md` → [[costter]], [[costter-log]], [[me]]: прод `76eeac8`. Нових питань для [[waiting]] нема.
+
+## [2026-12-07] capture | costter: відступи в «Дні», викочено
+
+«забери усього», «на дні також дай такі самі відступи», «викоти» → [[costter]], [[costter-log]]: прод `a579f49`.
