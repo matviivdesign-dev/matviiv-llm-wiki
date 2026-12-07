@@ -4298,3 +4298,7 @@ Capture `raw/notes/2026-12-04-module-build-ready-for-dev-same-project.md`; он�
 
 `raw/projects/costter/2026-12-07-costkeeper-bug-hunts-session.md` (перше джерело проєкту) → хаб [[costter]] переписано, історія в новому [[costter-log]], [[costter-features]] з позначкою «змінилось»; [[me]], [[waiting]] (+3, питання про редизайн закрито), теми [[green-tests-miss-what-a-hunt-finds]], [[claude-design-mockups-to-code]].
 Рішення-сторінки нема: усі рішення лише про costter, вони в хабі. Чи це продукт «для себе», чи SaaS — досі відкрито.
+
+## [2026-12-07] capture | costter: панелі не в куті, викочено
+
+`raw/notes/2026-12-07-costter-panels-not-in-corner.md` → [[costter]], [[costter-log]], [[waiting]] (колонка в Supabase лишається), [[me]]: прод `8be075a`.

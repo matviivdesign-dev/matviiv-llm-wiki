@@ -198,7 +198,7 @@ tags: []
 ---
 # Чекає на Богдана
 
-- [ ] 2026-12-07: [[costter]] — додати колонку в Supabase (SQL Editor), потім сказати «Викочуй»:
+- [ ] 2026-12-07: [[costter]] — додати колонку в Supabase (SQL Editor) або дати мені доступ; сайт уже викочено (`8be075a`):
   `alter table public.transactions add column if not exists bank jsonb;`
 - [ ] 2026-12-06: [[costter]] — перевірка на справжніх даних: увійти на www.costkeeper.app в Arc, написати «готово» і
   натиснути Connect.
