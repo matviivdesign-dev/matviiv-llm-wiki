@@ -23,12 +23,17 @@ sources:
   - raw/notes/2026-12-07-costter-iphone-app.md
   - raw/notes/2026-12-07-costter-map-live.md
   - raw/notes/2026-12-07-costter-map-panel.md
+  - raw/notes/2026-12-07-costter-phone-design.md
   - raw/notes/2026-12-07-costter-logos-collection.md
 tags: []
 ---
 # costter — журнал
 
 Що зроблено по сесіях у проєкті [[costter]], найновіше зверху. Хаб тримає лише поточний стан.
+
+## [2026-12-07] Новий вигляд на телефоні — `134cfe3`, локально
+
+`raw/notes/2026-12-07-costter-phone-design.md`.
 
 ## [2026-12-07] Компактна панель мапи — `90fbfa2`, на сайті
 

@@ -4390,3 +4390,7 @@ Capture `raw/notes/2026-12-04-module-build-ready-for-dev-same-project.md`; он�
 ## [2026-12-07] capture | costter: компактна панель мапи
 
 `raw/notes/2026-12-07-costter-map-panel.md` → [[costter]], [[costter-log]], `me.md`.
+
+## [2026-12-07] capture | costter: новий вигляд на телефоні
+
+`raw/notes/2026-12-07-costter-phone-design.md` → [[costter]], [[costter-log]]. `me.md` без змін: прод той самий.
