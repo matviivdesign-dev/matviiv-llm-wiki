@@ -4450,3 +4450,7 @@ Capture `raw/notes/2026-12-04-module-build-ready-for-dev-same-project.md`; он�
 ## [2026-12-08] capture | costter: перетягування вікон, зарплата дівчини
 
 `raw/notes/2026-12-08-costter-window-drag-ksenia-salary.md` → [[costter-log]], [[waiting]]. `me.md` без змін.
+
+## [2026-12-08] query | Mentorex: аналіз проєкту
+
+`raw/notes/2026-12-08-mentorex-analysis.md` → [[2026-12-08-mentorex-analysis]], [[index]], [[waiting]], [[matviiv-video-open-issues]] (вікно паузи Supabase — рік, не 90 днів). `me.md` без змін: проєкт не активний.

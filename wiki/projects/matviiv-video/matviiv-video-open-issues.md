@@ -2,7 +2,7 @@
 type: project
 title: "matviiv-video — відкрите й наступні кроки"
 created: 2026-09-30
-updated: 2026-10-02
+updated: 2026-12-08
 status: active
 sources:
   - raw/projects/matviiv-video/2026-09-29-ui-session.md
@@ -48,7 +48,8 @@ tags: []
 - [ ] Вхід через Google (з екранів іншої сесії) — потрібні Client ID/Secret Google Cloud і
   провайдер Google у Supabase; до того кнопка не працює.
 - [ ] `mentorex` на паузі — на Free пауза довше 90 днів може зробити відновлення недоступним
-  (за словами Claude, неперевірено).
+  (за словами Claude, неперевірено). **Уточнено 2026-12-08:** за документацією Supabase вікно — 1 рік, тобто до
+  2027-10-01 ([[2026-12-08-mentorex-analysis]]).
 - [ ] Гілка за замовчуванням на GitHub — досі `design-v5`; чи видаляти `design-v5`/`platform`.
 
 Технічне (Claude):
