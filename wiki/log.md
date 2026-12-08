@@ -4414,3 +4414,7 @@ Capture `raw/notes/2026-12-04-module-build-ready-for-dev-same-project.md`; он�
 ## [2026-12-08] capture | costter: що перевірено у другому пошуку багів
 
 `raw/notes/2026-12-08-costter-hunt-2-checks.md` → [[costter]], [[costter-log]], [[costter-features]], [[green-tests-miss-what-a-hunt-finds]], [[waiting]]. `me.md` без змін: прод той самий.
+
+## [2026-12-08] capture | costter: автосинхронізація Monobank була вимкнена
+
+`raw/notes/2026-12-08-costter-auto-sync-off.md` → [[costter]], [[costter-log]], [[waiting]]. `me.md` без змін: прод той самий.
