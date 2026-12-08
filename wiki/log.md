@@ -4430,3 +4430,7 @@ Capture `raw/notes/2026-12-04-module-build-ready-for-dev-same-project.md`; он�
 ## [2026-12-08] capture | costter: видалення нотатки питає підтвердження
 
 `raw/notes/2026-12-08-costter-note-delete-confirm.md` → [[costter]], [[costter-log]], [[me]], [[index]], [[waiting]].
+
+## [2026-12-08] capture | costter: резервних копій бази нема
+
+`raw/notes/2026-12-08-costter-no-backups.md` → [[costter]], [[waiting]]. `me.md` без змін.
