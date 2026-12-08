@@ -4,6 +4,8 @@ title: "Чекає на Богдана"
 created: 2026-10-12
 updated: 2026-12-09
 sources:
+  - raw/notes/2026-12-09-mentorex-244-cards.md
+  - raw/notes/2026-12-09-mentorex-bug-hunt.md
   - raw/notes/2026-12-08-module-build-day.md
   - raw/projects/costter/2026-12-07-costkeeper-bug-hunts-session.md
   - raw/projects/penpot-ai/2026-12-05-module-build-flow-map-session.md
@@ -209,7 +211,9 @@ tags: []
 - [x] ~~2026-12-07: [[costter]] — карта витрат: починати?~~ Так, 2026-12-07: вигляд «Мапа», `raw/notes/2026-12-07-costter-map-view.md`.
 - [x] ~~2026-12-07: [[costter]] — робити апку на iPhone, що записує місця покупок?~~ Так, 2026-12-07: `raw/notes/2026-12-07-costter-iphone-app.md`.
 - [x] ~~2026-12-07: [[costter]] — мапу викочувати? Апку на iPhone?~~ Так, 2026-12-07: `4f839f8` на сайті, апка на телефоні, `raw/notes/2026-12-07-costter-map-live.md`.
-- [ ] 2026-12-08: Mentorex — закомітити й запушити `macos/` (код лише на цьому Mac)? Що далі продукт: macOS-апка чи веб? [[2026-12-08-mentorex-analysis]].
+- [ ] 2026-12-09: [[mentorex]] — курси й уроки: навчити апку зберігати їх чи прибрати? `raw/notes/2026-12-09-mentorex-bug-hunt.md`.
+- [ ] 2026-12-09: [[mentorex]] — 9 шкільних наборів на паузу, борг із 4000 слів по 20 на день (244 → 72 картки)? `raw/notes/2026-12-09-mentorex-244-cards.md`.
+- [ ] 2026-12-08: [[mentorex]] — закомітити й запушити `macos/` (код лише на цьому Mac)? Що далі продукт: macOS-апка чи веб? [[2026-12-08-mentorex-analysis]].
 - [ ] 2026-12-08: [[costter]] — перекази Ксені за вересень–листопад = зарплата дівчини, «Не моє»; з яких надходжень? ~~Викочувати перетягування вікон і дев’ять правок вигляду?~~ (викочено `94c0e47` 2026-12-08, `raw/notes/2026-12-08-costter-several-notes.md`). `raw/notes/2026-12-08-costter-window-drag-ksenia-salary.md`.
 - [ ] 2026-12-08: [[costter]] — після кошика запустити міграції `20261208220000_profiles.sql` (фото) і `20261208230000_several_day_notes.sql` (кілька нотаток на день), тоді викочувати `75f8a41`. `raw/notes/2026-12-08-costter-several-notes.md`.
 - [ ] 2026-12-08: [[costter]] — запустити міграцію кошика в SQL Editor; поставити на iPhone нову збірку для місць оплат? Екран «Видалене»? `raw/notes/2026-12-08-costter-trash-map-back.md`.

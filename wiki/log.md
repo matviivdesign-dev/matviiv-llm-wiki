@@ -4481,3 +4481,8 @@ Capture `raw/notes/2026-12-04-module-build-ready-for-dev-same-project.md`; он�
 ## [2026-12-09] capture | Mentorex: пошук багів
 
 `raw/notes/2026-12-09-mentorex-bug-hunt.md` → [[2026-12-09-mentorex-english-practice]]. `me.md` і `waiting.md` без змін.
+
+## [2026-12-09] ingest | Mentorex: сторінка проєкту
+
+П'ять нотаток 8–9.12 зведено в [[mentorex]], нова `raw/notes/2026-12-09-mentorex-244-cards.md`. Оновлено [[me]], [[waiting]] (два
+нові питання), index. `decisions/` і `themes/` без змін: рішення стосуються лише Mentorex.
