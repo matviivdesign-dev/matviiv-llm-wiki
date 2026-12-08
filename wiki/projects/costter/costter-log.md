@@ -4,6 +4,7 @@ title: "costter — журнал"
 created: 2026-12-07
 updated: 2026-12-08
 sources:
+  - raw/notes/2026-12-08-costter-trash-map-back.md
   - raw/notes/2026-12-08-costter-video-own-servers.md
   - raw/notes/2026-12-08-costter-note-delete-confirm.md
   - raw/notes/2026-12-08-costter-released-04dd9d9.md
@@ -39,6 +40,10 @@ tags: []
 # costter — журнал
 
 Що зроблено по сесіях у проєкті [[costter]], найновіше зверху. Хаб тримає лише поточний стан.
+
+## 2026-12-08, пізно: кошик на 30 днів і мапа назад
+
+`6539fc2` (кошик у базі, чекає запуску в SQL Editor), `7b485ea` (мапа на сайті). `raw/notes/2026-12-08-costter-trash-map-back.md`.
 
 ## 2026-12-08, вечір: підготовка переїзду на Hetzner
 

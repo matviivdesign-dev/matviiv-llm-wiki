@@ -4442,3 +4442,7 @@ Capture `raw/notes/2026-12-04-module-build-ready-for-dev-same-project.md`; он�
 ## [2026-12-08] capture | matviiv-video: база прокинулась, щоденний запит
 
 `raw/notes/2026-12-08-matviiv-video-base-awake.md` → [[matviiv-video]], [[2026-12-08-own-servers-for-costter-and-video]], [[waiting]]. `me.md` без змін.
+
+## [2026-12-08] capture | costter: видалене 30 днів, мапа назад
+
+`raw/notes/2026-12-08-costter-trash-map-back.md` → [[costter]], [[costter-log]], [[me]], [[index]], [[waiting]].
