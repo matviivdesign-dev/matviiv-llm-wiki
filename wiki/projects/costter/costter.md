@@ -5,6 +5,7 @@ created: 2026-07-27
 updated: 2026-12-08
 status: active
 sources:
+  - raw/notes/2026-12-08-costter-video-own-servers.md
   - raw/notes/2026-12-08-costter-no-backups.md
   - raw/notes/2026-12-08-costter-note-delete-confirm.md
   - raw/notes/2026-12-08-costter-released-04dd9d9.md
@@ -61,6 +62,8 @@ tags: []
 
 ## Зараз (2026-12-08)
 
+- **Переїзд на Hetzner (2026-12-08):** [[2026-12-08-own-servers-for-costter-and-video]]. Проба на Mac працює (`~/projects/home-server`, `6d3134d`), живе ще на Vercel і Supabase.
+- **Намір (2026-12-08):** робити з Костера повноцінний продукт.
 - **Прод — `9559af6`** (2026-12-08): видалення нотатки питає підтвердження (`raw/notes/2026-12-08-costter-note-delete-confirm.md`). З `04dd9d9`: усе локальне викочено (`raw/notes/2026-12-08-costter-released-04dd9d9.md`), мапу вимкнено (`raw/notes/2026-12-08-costter-map-off.md`). З `41bd597`: графік тижня в одному масштабі, виправлені баги (`raw/notes/2026-12-07-costter-bug-hunt-phone.md`). З `06092c6`: новий вигляд на телефоні (екрани «Календар», «Рахунки», «Аналітика», «Інше»), «Мапа» окремо, круглі логотипи, прихід і розхід на графіку тижня. Фільтр за категоріями прибрано на час.
 - **Локально, не викочено** (2026-12-08): `0c78fd5` — без чорного блимання між екранами телефону, графіки до краю екрана; `c34c423` — вихід з
   акаунта, синхронізація Monobank, правки з двох пристроїв. Що лишилось — `raw/notes/2026-12-08-costter-blink-bug-hunt-2.md`, `raw/notes/2026-12-08-costter-hunt-2-checks.md`.

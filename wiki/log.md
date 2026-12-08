@@ -4434,3 +4434,7 @@ Capture `raw/notes/2026-12-04-module-build-ready-for-dev-same-project.md`; он�
 ## [2026-12-08] capture | costter: резервних копій бази нема
 
 `raw/notes/2026-12-08-costter-no-backups.md` → [[costter]], [[waiting]]. `me.md` без змін.
+
+## [2026-12-08] capture | costter і matviiv-video: власні сервери Hetzner
+
+`raw/notes/2026-12-08-costter-video-own-servers.md` → [[2026-12-08-own-servers-for-costter-and-video]], [[costter]], [[costter-log]], [[matviiv-video]], [[me]], [[index]], [[waiting]].

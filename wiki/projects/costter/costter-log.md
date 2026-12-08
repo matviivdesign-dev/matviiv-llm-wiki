@@ -4,6 +4,7 @@ title: "costter — журнал"
 created: 2026-12-07
 updated: 2026-12-08
 sources:
+  - raw/notes/2026-12-08-costter-video-own-servers.md
   - raw/notes/2026-12-08-costter-note-delete-confirm.md
   - raw/notes/2026-12-08-costter-released-04dd9d9.md
   - raw/notes/2026-12-08-costter-map-off.md
@@ -38,6 +39,10 @@ tags: []
 # costter — журнал
 
 Що зроблено по сесіях у проєкті [[costter]], найновіше зверху. Хаб тримає лише поточний стан.
+
+## 2026-12-08, вечір: підготовка переїзду на Hetzner
+
+Конфігурація двох серверів зібрана й перевірена на Mac (вхід, запис, живе оновлення). [[2026-12-08-own-servers-for-costter-and-video]], `raw/notes/2026-12-08-costter-video-own-servers.md`.
 
 ## [2026-12-08] Підтвердження видалення нотатки — `9559af6` на сайті
 

@@ -216,6 +216,7 @@ _Порожньо._
 - [[2026-11-01-ade-claude-only-via-claude-code]] — ADE: підписка Claude лише через Claude Code, Anthropic — ключем; скіли й специфікації ThinkRail лишаються
 - [[2026-10-15-recapture-fixture-on-intended-change]] — еталон характеризаційного тесту знімається наново лише при свідомій зміні поведінки, з позначкою
 - [[2026-12-04-module-build-model-providers]] — інші провайдери через той самий Claude Code / Codex, ключі на Маку, підключення в ADE
+- [[2026-12-08-own-servers-for-costter-and-video]] — Костер і matviiv-video з Vercel і Supabase на Hetzner; проба на Mac працює
 - [[2026-11-28-mcp-calls-answer-under-60s]] — інструмент MCP module.build відповідає агентові до 60 с: Claude Code обриває виклик рівно на 60
 - [[2026-11-20-module-build-mcp-marketplaces-model-day-posts]] — просування: MCP у маркетплейсах Claude Code і Cursor, пост у день нової моделі
 - [[2026-10-17-ponytail-in-claude-code-not-make]] — Ponytail стоїть у Claude Code для коду module.build; з агента Make прибрано: правила суперечать Make

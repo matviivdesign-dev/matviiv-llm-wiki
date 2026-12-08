@@ -2,9 +2,10 @@
 type: project
 title: "matviiv-video"
 created: 2026-09-30
-updated: 2026-11-22
+updated: 2026-12-08
 status: active
 sources:
+  - raw/notes/2026-12-08-costter-video-own-servers.md
   - raw/projects/matviiv-video/2026-09-29-build-session.md
   - raw/projects/matviiv-video/2026-09-30-editor-and-redesign-session.md
   - raw/projects/matviiv-video/2026-10-01-auth-timeline-session.md
@@ -31,6 +32,7 @@ tags: []
 
 ## Зараз (2026-10-02)
 
+- **Переїзд на Hetzner (2026-12-08):** [[2026-12-08-own-servers-for-costter-and-video]]. Проба на Mac працює, прод ще на Vercel; гілка `hetzner` (`8fce9f4`, локально).
 - **Проведено аудит безпеки й виправлено все, що можна в коді**: 2 критичні діри (захоплення
   чужого відео, прямий запис у базу), ліміт місця, rate limits, бюджет AI, вхід рекордера через
   підтвердження, CSP й інші заголовки. Прод — збірка `fffkp9jxb`. Деталі — [[matviiv-video-security]].
