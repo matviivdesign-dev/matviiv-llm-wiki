@@ -4418,3 +4418,7 @@ Capture `raw/notes/2026-12-04-module-build-ready-for-dev-same-project.md`; он�
 ## [2026-12-08] capture | costter: автосинхронізація Monobank була вимкнена
 
 `raw/notes/2026-12-08-costter-auto-sync-off.md` → [[costter]], [[costter-log]], [[waiting]]. `me.md` без змін: прод той самий.
+
+## [2026-12-08] capture | costter: мапу вимкнено
+
+`raw/notes/2026-12-08-costter-map-off.md` → [[costter]], [[costter-log]], [[me]], [[index]]. `waiting.md` без змін.
