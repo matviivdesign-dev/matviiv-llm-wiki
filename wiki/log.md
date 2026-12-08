@@ -4426,3 +4426,7 @@ Capture `raw/notes/2026-12-04-module-build-ready-for-dev-same-project.md`; он�
 ## [2026-12-08] capture | costter: усе на сайті, `04dd9d9`
 
 `raw/notes/2026-12-08-costter-released-04dd9d9.md` → [[costter]], [[costter-log]], [[me]], [[index]], [[waiting]].
+
+## [2026-12-08] capture | costter: видалення нотатки питає підтвердження
+
+`raw/notes/2026-12-08-costter-note-delete-confirm.md` → [[costter]], [[costter-log]], [[me]], [[index]], [[waiting]].
