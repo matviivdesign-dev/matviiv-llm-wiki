@@ -4,6 +4,7 @@ title: "costter — журнал"
 created: 2026-12-07
 updated: 2026-12-08
 sources:
+  - raw/notes/2026-12-08-costter-bell-photo-steady-heights.md
   - raw/notes/2026-12-08-costter-window-drag-ksenia-salary.md
   - raw/notes/2026-12-08-costter-trash-map-back.md
   - raw/notes/2026-12-08-costter-video-own-servers.md
@@ -41,6 +42,10 @@ tags: []
 # costter — журнал
 
 Що зроблено по сесіях у проєкті [[costter]], найновіше зверху. Хаб тримає лише поточний стан.
+
+## 2026-12-08, ніч: дзвіночок, фото, картки без стрибків
+
+Дев’ять правок вигляду за його знімками, локально, на сайті ще нема. Фото чекає на таблицю `profiles`. `raw/notes/2026-12-08-costter-bell-photo-steady-heights.md`.
 
 ## 2026-12-08, ніч: перетягування вікон
 
