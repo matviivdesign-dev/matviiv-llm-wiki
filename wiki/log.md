@@ -4438,3 +4438,7 @@ Capture `raw/notes/2026-12-04-module-build-ready-for-dev-same-project.md`; он�
 ## [2026-12-08] capture | costter і matviiv-video: власні сервери Hetzner
 
 `raw/notes/2026-12-08-costter-video-own-servers.md` → [[2026-12-08-own-servers-for-costter-and-video]], [[costter]], [[costter-log]], [[matviiv-video]], [[me]], [[index]], [[waiting]].
+
+## [2026-12-08] capture | matviiv-video: база прокинулась, щоденний запит
+
+`raw/notes/2026-12-08-matviiv-video-base-awake.md` → [[matviiv-video]], [[2026-12-08-own-servers-for-costter-and-video]], [[waiting]]. `me.md` без змін.

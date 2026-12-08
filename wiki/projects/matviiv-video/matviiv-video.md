@@ -5,6 +5,7 @@ created: 2026-09-30
 updated: 2026-12-08
 status: active
 sources:
+  - raw/notes/2026-12-08-matviiv-video-base-awake.md
   - raw/notes/2026-12-08-costter-video-own-servers.md
   - raw/projects/matviiv-video/2026-09-29-build-session.md
   - raw/projects/matviiv-video/2026-09-30-editor-and-redesign-session.md
@@ -32,6 +33,7 @@ tags: []
 
 ## Зараз (2026-10-02)
 
+- **База в Supabase (2026-12-08):** була на паузі, розбуджена; щоденний запит не дає їй заснути (`970c113` на проді).
 - **Переїзд на Hetzner (2026-12-08):** [[2026-12-08-own-servers-for-costter-and-video]]. Проба на Mac працює, прод ще на Vercel; гілка `hetzner` (`8fce9f4`, локально).
 - **Проведено аудит безпеки й виправлено все, що можна в коді**: 2 критичні діри (захоплення
   чужого відео, прямий запис у базу), ліміт місця, rate limits, бюджет AI, вхід рекордера через
