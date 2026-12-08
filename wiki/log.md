@@ -4468,3 +4468,8 @@ Capture `raw/notes/2026-12-04-module-build-ready-for-dev-same-project.md`; он�
 `raw/notes/2026-12-08-module-build-day.md` → [[2026-12-08-module-build-day]], нова тема [[cyrillic-breaks-what-latin-passes]],
 [[claims-without-checking-live-state]], хаб і сторінки module.build, [[me]], [[waiting]]. Окремої сторінки в `decisions/`
 нема: рішення стосуються лише module.build, вони в [[module-build-decisions]].
+
+## [2026-12-09] query | Mentorex: практика з уроків англійської
+
+`raw/notes/2026-12-09-mentorex-english-practice.md` → [[2026-12-09-mentorex-english-practice]]. `me.md` і `waiting.md` без змін:
+питання про git для `macos/` уже там.

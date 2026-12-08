@@ -32,6 +32,7 @@ tags: []
 - [[2026-11-26-module-build-protection-and-eight-points]] — захист зроблено й викочено; Storage Box був з 22.11; з 8 покращень 4½, решта — його рішення
 - [[2026-11-26-module-build-api-keys-security]] — ключі користувачів шифруються й не повертаються; ризик у копіях з `.env` на тому ж диску; план до KMS
 - [[2026-12-03-module-build-ready-for-dev-ade]] — «Ready for dev» → worktree в ADE: як у Figma, сповіщення після «Готово з правками»; зроблено, на тесті 03.12
+- [[2026-12-09-mentorex-english-practice]] — 23 уроки англійської розібрано; в апці 228 слів, неправильні дієслова, do/does/did, will
 - [[2026-12-08-mentorex-analysis]] — Mentorex: веб стоїть (база на паузі), macOS-апка збирається, але не в git; вчився 5 днів
 - [[2026-12-04-module-build-ai-providers]] — провайдери: 6 за ключем через Claude Code, OpenRouter входом, свій — зроблено 2026-12-04; Gemini, Cursor — ні
 - [[2026-12-03-pen-dev-2-spacetime]] — pen.dev 2.0 «Spacetime»: живий React на полотні, правка назад у код, багато браузерів з агентами
