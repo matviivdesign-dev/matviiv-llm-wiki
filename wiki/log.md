@@ -2,7 +2,7 @@
 type: hub
 title: "Log"
 created: 2026-07-26
-updated: 2026-11-06
+updated: 2026-12-09
 sources:
   - raw/projects/penpot-ai/2026-11-02-module-build-server-media-research.md
   - raw/projects/penpot-ai/2026-11-02-module-build-lifecycle-research.md
@@ -4462,3 +4462,9 @@ Capture `raw/notes/2026-12-04-module-build-ready-for-dev-same-project.md`; он�
 ## [2026-12-08] capture | costter: кілька нотаток на день
 
 `raw/notes/2026-12-08-costter-several-notes.md` → [[costter-log]], [[waiting]]. `me.md` без змін.
+
+## [2026-12-09] capture | module.build: 06–08.12, три викочування
+
+`raw/notes/2026-12-08-module-build-day.md` → [[2026-12-08-module-build-day]], нова тема [[cyrillic-breaks-what-latin-passes]],
+[[claims-without-checking-live-state]], хаб і сторінки module.build, [[me]], [[waiting]]. Окремої сторінки в `decisions/`
+нема: рішення стосуються лише module.build, вони в [[module-build-decisions]].

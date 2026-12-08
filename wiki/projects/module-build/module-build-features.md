@@ -2,9 +2,10 @@
 type: project
 title: "module.build — функції"
 created: 2026-10-03
-updated: 2026-11-06
+updated: 2026-12-09
 status: active
 sources:
+  - raw/notes/2026-12-08-module-build-day.md
   - raw/notes/2026-11-06-module-build-blender-and-1-2-20.md
   - raw/projects/penpot-ai/2026-10-03-build-session.md
   - raw/projects/penpot-ai/2026-10-04-audit-stickies-dashboard-session.md
@@ -461,3 +462,9 @@ tags: []
   посередині, без підпису — проста лінія (як рідна «---» Penpot 2.18); подвійний клік править лише підпис; клік нікуди
   не веде; у меню розділювача немає «Make board page»; у згорнутому списку ⇕ — лінії. Підпис і «Add divider below» —
   зміна нашої збірки Penpot (латка `5a94198d378a`, з 2026-10-09 — `penpot-2.18.3.patch`; на 2.18.3 перевірено: 12/12). Рядок розділювача не підсвічується під курсором.
+
+## Стилі, автолейаут, Flatten (стан на 2026-12-08, `b5299230`)
+
+Клік на плашку стилю відкриває список стилів. Shift + A обгортає щоразу, без стрибків, з Fill. Край дошки прилипає до
+свого вмісту. Command + E (Flatten) робить з виділеного один контур; Convert to Outlines — кожен шар окремо. Правила й
+винятки — [[2026-12-08-module-build-day]].

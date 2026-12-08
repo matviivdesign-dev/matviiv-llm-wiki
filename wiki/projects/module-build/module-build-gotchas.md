@@ -2,9 +2,10 @@
 type: project
 title: "module.build — пастки"
 created: 2026-10-03
-updated: 2026-11-30
+updated: 2026-12-09
 status: active
 sources:
+  - raw/notes/2026-12-08-module-build-day.md
   - raw/notes/2026-11-29-module-build-day.md
   - raw/notes/2026-11-27-module-build-day.md
   - raw/projects/penpot-ai/2026-11-17-module-build-sticker-dots-comments-swap.md
@@ -924,3 +925,18 @@ tags: []
   дивитись його справжні файли даних ([[claims-without-checking-live-state]]).
 
 Джерела: `raw/notes/2026-11-27-module-build-day.md`, `raw/notes/2026-11-29-module-build-day.md`.
+
+## 2026-12-08
+
+- **Контури українського тексту без рядків** → `TextPaths` у Penpot шукав байтові зсуви в діапазоні, порахованому в
+  символах UTF-16 → `text_path` у `shape_to_path.rs` бере гліфи з `paragraph.visit`. `get_path_at` у Skia не брати: з
+  рядка, де є і кирилиця, і латиниця, він лишає останній шматок ([[cyrillic-breaks-what-latin-passes]]).
+- **Клавіша не працює на українській розкладці** → `event.key` → фізична клавіша, `event.code`.
+- **Тріск у записі** → mediabunny читає мікрофон у потоці сторінки з запасом ~30 мс → свій обробник з запасом 20 с
+  (`pumpSound`). Годинник звуку й картинки не зв'язувати за першим шматком: на зайнятій сторінці його прочитано із
+  запізненням (~300 мс зсуву). Притримати перші 1,5 с.
+- **Синхронність звуку** міряти за картинкою в самому файлі, а не за часом, що минув.
+- **`main` і тестова гілка мають різні латки рушія.** Спільний кеш `~/.cache/penpot-render-wasm` тримає ту, яку збирали
+  останньою (2026-12-08 — тестову).
+
+Джерело: `raw/notes/2026-12-08-module-build-day.md`.

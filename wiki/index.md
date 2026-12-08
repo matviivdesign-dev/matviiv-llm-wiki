@@ -2,7 +2,7 @@
 type: hub
 title: "Index"
 created: 2026-07-26
-updated: 2026-12-02
+updated: 2026-12-09
 sources: []
 tags: []
 ---
@@ -19,6 +19,7 @@ tags: []
 
 ## Answers
 
+- [[2026-12-08-module-build-day]] — 06–08.12: стилі, автолейаут, звук відео, контури кирилиці, Flatten; прод `b5299230`, дошка на тесті
 - [[2026-12-02-module-build-image-credits-economics]] — $0/$12/$19: кредит = 1 цент собівартості; 300/600 на місце, Free 50 раз; $2000 на 29 командах
 - [[2026-12-02-module-build-hosted-image-models]] — 16 моделей picker'а Weave: fal.ai має 15, AI Gateway 11, Higgsfield лише своє API; один адаптер, 1–2 дні
 - [[2026-12-02-module-build-image-generation]] — картинки лише через Nodes → ComfyUI (FLUX.2 Klein 4B) на машині сервера; на проді ComfyUI немає, RunPod стоїть
@@ -282,6 +283,7 @@ _Порожньо._
 ## Themes
 
 - [[outside-product-as-yardstick]] — чужий продукт як мірило: розбір → «що треба module.build» → рішення частіше зависає у waiting
+- [[cyrillic-breaks-what-latin-passes]] — клавіші на українській розкладці й текст кирилицею ламаються там, де латиниця працює
 - [[claims-without-checking-live-state]] — «нема» чи «не викочено» без погляду на прод, код чи його дані: 26.11 раз, 29.11 чотири рази
 - [[parallel-claude-sessions]] — кілька агентів (Claude, Codex) паралельно над module.build в одних каталогах: спільні checkout, правила, плутанина
 - [[as-penpot-in-comment-not-in-code]] — «як у Penpot» у коментарі бувало наближенням; звірка з кодом Penpot знаходить розбіжності

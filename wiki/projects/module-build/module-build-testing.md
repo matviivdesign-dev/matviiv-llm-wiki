@@ -2,9 +2,10 @@
 type: project
 title: "module.build — тести й перевірки"
 created: 2026-10-03
-updated: 2026-11-06
+updated: 2026-12-09
 status: active
 sources:
+  - raw/notes/2026-12-08-module-build-day.md
   - raw/projects/penpot-ai/2026-10-03-build-session.md
   - raw/projects/penpot-ai/2026-10-04-audit-stickies-dashboard-session.md
   - raw/projects/penpot-ai/2026-10-04-load-perf-fonts-wasm-session.md
@@ -415,3 +416,10 @@ Sentry й PostHog заблоковано. Так перевірено `1a532f0`:
 Сповільнення процесора вшестеро (CDP `Emulation.setCPUThrottlingRate`) зробило гонку стабільною: перша клавіша після кліку губилась у 9 із 12
 спроб, тепер це перевіряють `notes` і `board-stickies`. Тест, що впав двічі приблизно за 15 прогонів, теж показав справжню ваду: привида нема без
 руху миші.
+
+## Нові тести й старі падіння (2026-12-08)
+
+- `video-sound.mjs`: сторінка чорніє й тон змовкає разом, звіряється в записаному файлі. `flatten.mjs`: картинка до і після.
+- Падають і на коді проду: `export.mjs` («…the line as a stroked path»), `text-props.mjs` (панель Fonts 1126 проти 1130),
+  `layer-menu.mjs` (зупиняється на «Select layer», причину не встановлено).
+- Джерело: `raw/notes/2026-12-08-module-build-day.md`.
