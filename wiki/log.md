@@ -4458,3 +4458,7 @@ Capture `raw/notes/2026-12-04-module-build-ready-for-dev-same-project.md`; он�
 ## [2026-12-08] capture | costter: дзвіночок, фото, картки без стрибків
 
 `raw/notes/2026-12-08-costter-bell-photo-steady-heights.md` → [[costter-log]], [[waiting]]. `me.md` без змін.
+
+## [2026-12-08] capture | costter: кілька нотаток на день
+
+`raw/notes/2026-12-08-costter-several-notes.md` → [[costter-log]], [[waiting]]. `me.md` без змін.

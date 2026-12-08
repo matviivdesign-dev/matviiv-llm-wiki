@@ -4,6 +4,7 @@ title: "costter — журнал"
 created: 2026-12-07
 updated: 2026-12-08
 sources:
+  - raw/notes/2026-12-08-costter-several-notes.md
   - raw/notes/2026-12-08-costter-bell-photo-steady-heights.md
   - raw/notes/2026-12-08-costter-window-drag-ksenia-salary.md
   - raw/notes/2026-12-08-costter-trash-map-back.md
@@ -42,6 +43,10 @@ tags: []
 # costter — журнал
 
 Що зроблено по сесіях у проєкті [[costter]], найновіше зверху. Хаб тримає лише поточний стан.
+
+## 2026-12-08, ніч: кілька нотаток на день
+
+`94c0e47` на сайті (вікна, дзвіночок, фото, вигляд). Нотатки окремими вікнами з чернетками — `75f8a41`, локально, чекають на міграцію. `raw/notes/2026-12-08-costter-several-notes.md`.
 
 ## 2026-12-08, ніч: дзвіночок, фото, картки без стрибків
 
