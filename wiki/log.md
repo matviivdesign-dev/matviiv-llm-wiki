@@ -4446,3 +4446,7 @@ Capture `raw/notes/2026-12-04-module-build-ready-for-dev-same-project.md`; он�
 ## [2026-12-08] capture | costter: видалене 30 днів, мапа назад
 
 `raw/notes/2026-12-08-costter-trash-map-back.md` → [[costter]], [[costter-log]], [[me]], [[index]], [[waiting]].
+
+## [2026-12-08] capture | costter: перетягування вікон, зарплата дівчини
+
+`raw/notes/2026-12-08-costter-window-drag-ksenia-salary.md` → [[costter-log]], [[waiting]]. `me.md` без змін.

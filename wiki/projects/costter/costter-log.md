@@ -4,6 +4,7 @@ title: "costter — журнал"
 created: 2026-12-07
 updated: 2026-12-08
 sources:
+  - raw/notes/2026-12-08-costter-window-drag-ksenia-salary.md
   - raw/notes/2026-12-08-costter-trash-map-back.md
   - raw/notes/2026-12-08-costter-video-own-servers.md
   - raw/notes/2026-12-08-costter-note-delete-confirm.md
@@ -40,6 +41,10 @@ tags: []
 # costter — журнал
 
 Що зроблено по сесіях у проєкті [[costter]], найновіше зверху. Хаб тримає лише поточний стан.
+
+## 2026-12-08, ніч: перетягування вікон
+
+Вікно відставало від курсора через `duration-200`; виправлено локально, на сайті ще нема. `raw/notes/2026-12-08-costter-window-drag-ksenia-salary.md`.
 
 ## 2026-12-08, пізно: кошик на 30 днів і мапа назад
 
