@@ -4,6 +4,7 @@ title: "costter — журнал"
 created: 2026-12-07
 updated: 2026-12-08
 sources:
+  - raw/notes/2026-12-08-costter-released-04dd9d9.md
   - raw/notes/2026-12-08-costter-map-off.md
   - raw/notes/2026-12-08-costter-auto-sync-off.md
   - raw/notes/2026-12-08-costter-blink-bug-hunt-2.md
@@ -36,6 +37,10 @@ tags: []
 # costter — журнал
 
 Що зроблено по сесіях у проєкті [[costter]], найновіше зверху. Хаб тримає лише поточний стан.
+
+## [2026-12-08] Усе на сайті — `04dd9d9`
+
+`raw/notes/2026-12-08-costter-released-04dd9d9.md`.
 
 ## [2026-12-08] Мапу вимкнено — `6955167` на сайті
 
