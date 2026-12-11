@@ -4496,3 +4496,8 @@ Capture `raw/notes/2026-12-04-module-build-ready-for-dev-same-project.md`; он�
 
 `raw/projects/penpot-ai/2026-12-12-openpencil-research.md` → [[2026-12-12-openpencil]]; оновлено рядок у
 [[2026-11-17-design-tool-engines]], index. `me.md`, [[waiting]], `decisions/`, `themes/` без змін: рішень не було.
+
+## [2026-12-12] capture | module.build: кодовий фрейм на проді, порожній фрейм замість діалогу
+
+`raw/notes/2026-12-12-module-build-code-frame-live.md` → [[module-build-log]], [[module-build-features]], [[waiting]] (одне
+закрито, одне нове). `me.md` без змін: окрема функція, «Зараз» не зсунулось.

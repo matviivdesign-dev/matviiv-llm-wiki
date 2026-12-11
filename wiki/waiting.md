@@ -4,6 +4,7 @@ title: "Чекає на Богдана"
 created: 2026-10-12
 updated: 2026-12-12
 sources:
+  - raw/notes/2026-12-12-module-build-code-frame-live.md
   - raw/notes/2026-12-12-module-build-code-frame-ai.md
   - raw/notes/2026-12-09-mentorex-244-cards.md
   - raw/notes/2026-12-09-mentorex-bug-hunt.md
@@ -1433,5 +1434,7 @@ ingest: що вирішено — закреслюється з датою й л
 
 - 2026-11-02 — [[2026-11-02-module-build-commercial-assessment]]: для рішення про продаж треба обрати першу аудиторію/сценарій
   і погодити формат платного пілоту.5–10 users,$19–29/місяць — пропозиція асистента, не рішення Богдана; оплата не запущена.
-- [ ] 2026-12-12: [[module-build]] — кодовий фрейм для агента (`feat/code-frame-ai` `06f048cd`): викочувати на тест і
-  пробувати справжнім агентом? `raw/notes/2026-12-12-module-build-code-frame-ai.md`.
+- [x] ~~2026-12-12: [[module-build]] — кодовий фрейм для агента: викочувати?~~ Так, 2026-12-12 «викоти на прод»: прод
+  `975b32e5`, `raw/notes/2026-12-12-module-build-code-frame-live.md`.
+- [ ] 2026-12-12: [[module-build]] — спробувати кодовий фрейм справжнім агентом (шейдер чи сцена Three.js): як вийшло?
+  `raw/notes/2026-12-12-module-build-code-frame-live.md`.
