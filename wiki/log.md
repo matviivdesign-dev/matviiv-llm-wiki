@@ -4506,3 +4506,8 @@ Capture `raw/notes/2026-12-04-module-build-ready-for-dev-same-project.md`; он�
 
 `raw/projects/penpot-ai/2026-12-12-openpencil-traffic.md` → доповнено [[2026-12-12-openpencil]] (трафік, таблиця
 порівняння). `me.md`, [[waiting]], `decisions/`, `themes/`, index без змін: рішень не було, сторінка та сама.
+
+## [2026-12-12] capture | module.build: як відкривати .fig
+
+`raw/notes/2026-12-12-module-build-open-fig-how.md` → [[2026-12-12-openpencil]]. Решта без змін: це пропозиція,
+рішення Богдан не приймав.
