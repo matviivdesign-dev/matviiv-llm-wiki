@@ -4511,3 +4511,8 @@ Capture `raw/notes/2026-12-04-module-build-ready-for-dev-same-project.md`; он�
 
 `raw/notes/2026-12-12-module-build-open-fig-how.md` → [[2026-12-12-openpencil]]. Решта без змін: це пропозиція,
 рішення Богдан не приймав.
+
+## [2026-12-12] capture | module.build: агент сам обирає шари чи кодовий фрейм
+
+`raw/notes/2026-12-12-module-build-agent-layers-or-code.md` → [[module-build-features]]. `me.md`, [[waiting]],
+`decisions/`, `themes/` без змін: правка локальна, «Зараз» не зсунулось.
