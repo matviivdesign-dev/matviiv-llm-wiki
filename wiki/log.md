@@ -4491,3 +4491,8 @@ Capture `raw/notes/2026-12-04-module-build-ready-for-dev-same-project.md`; он�
 
 `raw/notes/2026-12-12-module-build-code-frame-ai.md` → [[module-build-log]], [[module-build-features]], [[waiting]] (одне
 нове питання). `me.md` без змін: робота локальна, «Зараз» не зсунулось. `decisions/` і `themes/` без змін.
+
+## [2026-12-12] query | OpenPencil: що це і що з нього взяти
+
+`raw/projects/penpot-ai/2026-12-12-openpencil-research.md` → [[2026-12-12-openpencil]]; оновлено рядок у
+[[2026-11-17-design-tool-engines]], index. `me.md`, [[waiting]], `decisions/`, `themes/` без змін: рішень не було.

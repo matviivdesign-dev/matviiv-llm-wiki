@@ -2,7 +2,7 @@
 type: answer
 title: "Двигуни полотна: Paper, Pen.dev, Figma і module.build"
 created: 2026-11-17
-updated: 2026-11-17
+updated: 2026-12-12
 sources:
   - raw/projects/penpot-ai/2026-11-05-module-build-canvas-audit.md
   - raw/notes/2026-10-14-module-build-photo-performance.md
@@ -37,7 +37,7 @@ tags: [module-build, canvas, competitors]
 | | Sketch | нативний, лише Mac; за блогом 2021 малював через Core Graphics і відходить від цього; деталі не підтверджено |
 | Skia | Lunacy (Icons8) | нативний Windows/Mac/Linux, SkiaSharp |
 | | Grida | open source, Rust + Skia у wasm на WebGL2, плюс DOM-рендер; рання стадія |
-| | OpenPencil | два різні проекти з цією назвою, обидва MIT, з лютого 2026, на Skia: `open-pencil/open-pencil` (TypeScript, Vue 3, CanvasKit, Taffy для flex/grid, Tauri; відкриває й пише `.fig` і `.pen`, AI-чат, MCP, Yjs; v0.16.0 від 2026-10-14, рання стадія) і `ZSeven-W/openpencil` (Rust-ядро з GPU-Skia, без браузерного рушія, `.op` у JSON, команди агентів, експорт коду в React/Vue/Flutter/SwiftUI) |
+| | OpenPencil | два різні проекти з цією назвою, обидва MIT, з лютого 2026, на Skia: `open-pencil/open-pencil` (TypeScript, Vue 3, CanvasKit, Taffy для flex/grid, Tauri; відкриває й пише `.fig` і `.pen`, AI-чат, MCP, Yjs; v0.16.0 від 2026-10-14, рання стадія; на 2026-12-12 — v0.18.0, 10,6 тис. зірок, див. [[2026-12-12-openpencil]]) і `ZSeven-W/openpencil` (Rust-ядро з GPU-Skia, без браузерного рушія, `.op` у JSON, команди агентів, експорт коду в React/Vue/Flutter/SwiftUI) |
 | | Penpot | новий рендер Rust + Skia на WebGL (бета з 2026-06), він же наш |
 | Браузер (HTML/CSS) | Framer | за їхнім блогом свій DOM-канвас, бо рушії для ігор погано поєднуються з React |
 | | Onlook | редагує живий React-застосунок у iframe, Apache 2.0 |
