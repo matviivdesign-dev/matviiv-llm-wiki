@@ -4520,3 +4520,8 @@ Capture `raw/notes/2026-12-04-module-build-ready-for-dev-same-project.md`; он�
 ## [2026-12-12] capture | module.build: хоткеї після кодового фрейма
 
 `raw/notes/2026-12-12-module-build-code-frame-keys.md` → [[module-build-features]]. Решта без змін: правка локальна.
+
+## [2026-12-12] capture | module.build: кодовий фрейм звичайний і синій
+
+`raw/notes/2026-12-12-module-build-code-frame-plain.md` → [[module-build-features]], [[waiting]] (два нові питання).
+`me.md`, `decisions/`, `themes/` без змін: робота локальна.
