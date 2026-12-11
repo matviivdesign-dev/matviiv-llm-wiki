@@ -4516,3 +4516,7 @@ Capture `raw/notes/2026-12-04-module-build-ready-for-dev-same-project.md`; он�
 
 `raw/notes/2026-12-12-module-build-agent-layers-or-code.md` → [[module-build-features]]. `me.md`, [[waiting]],
 `decisions/`, `themes/` без змін: правка локальна, «Зараз» не зсунулось.
+
+## [2026-12-12] capture | module.build: хоткеї після кодового фрейма
+
+`raw/notes/2026-12-12-module-build-code-frame-keys.md` → [[module-build-features]]. Решта без змін: правка локальна.
