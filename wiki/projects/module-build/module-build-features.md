@@ -2,9 +2,10 @@
 type: project
 title: "module.build — функції"
 created: 2026-10-03
-updated: 2026-12-09
+updated: 2026-12-12
 status: active
 sources:
+  - raw/notes/2026-12-12-module-build-code-frame-ai.md
   - raw/notes/2026-12-08-module-build-day.md
   - raw/notes/2026-11-06-module-build-blender-and-1-2-20.md
   - raw/projects/penpot-ai/2026-10-03-build-session.md
@@ -468,3 +469,9 @@ tags: []
 Клік на плашку стилю відкриває список стилів. Shift + A обгортає щоразу, без стрибків, з Fill. Край дошки прилипає до
 свого вмісту. Command + E (Flatten) робить з виділеного один контур; Convert to Outlines — кожен шар окремо. Правила й
 винятки — [[2026-12-08-module-build-day]].
+
+## Кодовий фрейм для агента і скіли (стан на 2026-12-12, `06f048cd`, локально, не на тесті)
+
+Фрейм «Code» на дизайн-сторінці показує сторінку Build цього файлу; агент пише в нього інструментом `make` з `frame`,
+створює новий через `op: "frame"`, людина — рядком «New code» у діалозі «Code». Інструмент `skills` шукає й читає 230
+скілів MengTo/Skills (шейдери, Three.js, ефекти). Межі й неперевірене — `raw/notes/2026-12-12-module-build-code-frame-ai.md`.

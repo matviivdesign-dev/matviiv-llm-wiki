@@ -4486,3 +4486,8 @@ Capture `raw/notes/2026-12-04-module-build-ready-for-dev-same-project.md`; он�
 
 П'ять нотаток 8–9.12 зведено в [[mentorex]], нова `raw/notes/2026-12-09-mentorex-244-cards.md`. Оновлено [[me]], [[waiting]] (два
 нові питання), index. `decisions/` і `themes/` без змін: рішення стосуються лише Mentorex.
+
+## [2026-12-12] capture | module.build: кодовий фрейм для агента і скіли MengTo
+
+`raw/notes/2026-12-12-module-build-code-frame-ai.md` → [[module-build-log]], [[module-build-features]], [[waiting]] (одне
+нове питання). `me.md` без змін: робота локальна, «Зараз» не зсунулось. `decisions/` і `themes/` без змін.
