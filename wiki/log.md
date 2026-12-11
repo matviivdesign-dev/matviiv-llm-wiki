@@ -4501,3 +4501,8 @@ Capture `raw/notes/2026-12-04-module-build-ready-for-dev-same-project.md`; он�
 
 `raw/notes/2026-12-12-module-build-code-frame-live.md` → [[module-build-log]], [[module-build-features]], [[waiting]] (одне
 закрито, одне нове). `me.md` без змін: окрема функція, «Зараз» не зсунулось.
+
+## [2026-12-12] query | OpenPencil: трафік і порівняння з module.build
+
+`raw/projects/penpot-ai/2026-12-12-openpencil-traffic.md` → доповнено [[2026-12-12-openpencil]] (трафік, таблиця
+порівняння). `me.md`, [[waiting]], `decisions/`, `themes/`, index без змін: рішень не було, сторінка та сама.
