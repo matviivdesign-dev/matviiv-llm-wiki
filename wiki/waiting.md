@@ -284,7 +284,7 @@ ingest: що вирішено — закреслюється з датою й л
 
 - [ ] 2026-12-12 — **Ліміт GitHub зрозумілими словами** ([[module-build-features]]): `fix/github-rate-limit` `c46ff3aa`
   локально, лише сервер. Викочувати?
-- [ ] 2026-12-12 — **Агент ADE не пише в /tmp** ([[module-build-features]]): `fix/ade-chat-work-folder` `7e3bdbff` локально,
+- [ ] 2026-12-12 — **Агент ADE не пише в /tmp** ([[module-build-features]]): `fix/ade-chat-work-folder` `55f48123` локально,
   потрібен реліз Mac-апки. Викочувати?
 - [ ] 2026-12-12 — **Протухлий вхід у Claude** ([[module-build-features]]): `fix/claude-sign-in-again` `b660f7e7`
   локально, потрібен реліз Mac-апки. Викочувати?

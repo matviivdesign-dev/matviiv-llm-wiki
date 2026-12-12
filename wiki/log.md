@@ -4555,3 +4555,7 @@ Capture `raw/notes/2026-12-04-module-build-ready-for-dev-same-project.md`; он�
 ## [2026-12-12] capture | module.build ADE: заборона запису поза робочою папкою
 
 `raw/notes/2026-12-12-module-build-ade-write-limit.md` → [[module-build-features]], [[waiting]] (оновлено коміт).
+
+## [2026-12-12] capture | module.build ADE: вибір теки при клонуванні
+
+`raw/notes/2026-12-12-module-build-ade-clone-folder.md` → [[module-build-features]], [[waiting]] (оновлено коміт).
