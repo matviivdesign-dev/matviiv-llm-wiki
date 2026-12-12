@@ -5,6 +5,7 @@ created: 2026-10-03
 updated: 2026-12-12
 status: active
 sources:
+  - raw/notes/2026-12-12-module-build-prod-release.md
   - raw/notes/2026-12-12-module-build-download-shown.md
   - raw/notes/2026-12-12-module-build-test-ship-all.md
   - raw/notes/2026-12-12-module-build-test-ship.md
@@ -555,3 +556,9 @@ few minutes.» Причина ліміту в тому випадку невід
 
 Кнопка Plugin у Mac-апці тихо клала zip у Downloads. Тепер після завантаження відкривається Finder з виділеним файлом.
 В апці не перевірено, потрібен реліз (`raw/notes/2026-12-12-module-build-download-shown.md`).
+
+## На проді з 2026-12-12 (`50caf9d8`)
+
+Уся тестова збірка: власний рушій дошки, домашні сторінки, Ready for dev, змінні, провайдери моделей і сім правок дня.
+Перший захід зупинив гейт (тест чекав 61 таблицю), після виправлення пройшло. Mac 1.2.58 — у процесі
+(`raw/notes/2026-12-12-module-build-prod-release.md`).
