@@ -5,6 +5,7 @@ created: 2026-10-03
 updated: 2026-12-13
 status: active
 sources:
+  - raw/notes/2026-12-13-module-build-test-ship-model-picker.md
   - raw/notes/2026-12-13-module-build-model-picker-artboard.md
   - raw/notes/2026-12-13-module-build-home-handoff-real-cause.md
   - raw/notes/2026-12-12-module-build-ade-providers-menu-first-chat.md
@@ -594,3 +595,4 @@ Models). Перший, ще порожній чат нового worktree не �
 оплата) і панель над нею — пошук, вкладки API / Subscription, улюблені, нещодавні, усі моделі. В ADE ще не підключені
 провайдери, повзунок зусилля, Set as default і Refresh; у Design зусилля лишилось кнопкою Mode
 (`raw/notes/2026-12-13-module-build-model-picker-artboard.md`).
+На тесті з 2026-12-13: сайт і тестова апка = `65803008` (`raw/notes/2026-12-13-module-build-test-ship-model-picker.md`).

@@ -4607,3 +4607,6 @@ Capture `raw/notes/2026-12-04-module-build-ready-for-dev-same-project.md`; он�
 ## [2026-12-13] capture | module.build: плашка вибору моделі за артбордом
 Кнопка і панель моделей з артборда Model picker — в ADE (повна) і в Design (без повзунка зусилля), `65803008` локально.
 Джерело: `raw/notes/2026-12-13-module-build-model-picker-artboard.md`.
+
+## [2026-12-13] capture | module.build: плашка моделей на тесті
+`65803008` на test.module.build і в тестовій апці 1.2.58. Джерело: `raw/notes/2026-12-13-module-build-test-ship-model-picker.md`.
