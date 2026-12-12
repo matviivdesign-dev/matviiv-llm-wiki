@@ -5,6 +5,7 @@ created: 2026-10-03
 updated: 2026-12-12
 status: active
 sources:
+  - raw/notes/2026-12-12-module-build-test-ship-all.md
   - raw/notes/2026-12-12-module-build-test-ship.md
   - raw/notes/2026-12-12-module-build-agent-connected-everywhere.md
   - raw/notes/2026-12-12-module-build-ade-clone-folder.md
@@ -546,3 +547,5 @@ few minutes.» Причина ліміту в тому випадку невід
 Синій кодовий фрейм, правило агента «шари чи код», файл Figma перетягуванням, репозиторій в особистому акаунті GitHub —
 поверх збірної `test/all-local`. Зупинку запиту через 90 с прибрано на прохання Богдана
 (`raw/notes/2026-12-12-module-build-test-ship.md`).
+Того ж дня тест оновлено до `cb89ffa5`: додано «агент підключений всюди», картку входу Claude і правки ADE; перелік
+того, що є на тесті й нема на проді, — у `raw/notes/2026-12-12-module-build-test-ship-all.md`.

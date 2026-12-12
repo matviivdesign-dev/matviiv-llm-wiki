@@ -4567,3 +4567,7 @@ Capture `raw/notes/2026-12-04-module-build-ready-for-dev-same-project.md`; он�
 ## [2026-12-12] capture | module.build: чотири правки на тесті
 
 `raw/notes/2026-12-12-module-build-test-ship.md` → [[module-build-features]], [[waiting]] (одне нове).
+
+## [2026-12-12] capture | module.build: усе зроблене на тесті, перелік різниці з продом
+
+`raw/notes/2026-12-12-module-build-test-ship-all.md` → [[module-build-features]], [[waiting]] (оновлено).
