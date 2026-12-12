@@ -4579,3 +4579,7 @@ Capture `raw/notes/2026-12-04-module-build-ready-for-dev-same-project.md`; он�
 ## [2026-12-12] capture | module.build: тестова збірка на проді, реліз Mac 1.2.58
 
 `raw/notes/2026-12-12-module-build-prod-release.md` → [[module-build-features]], [[waiting]] (оновлено).
+
+## [2026-12-12] capture | module.build: Mac 1.2.58 вийшла
+
+`raw/notes/2026-12-12-module-build-release-1-2-58-done.md` → [[module-build-features]], [[waiting]].
