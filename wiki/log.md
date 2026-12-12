@@ -4614,3 +4614,6 @@ Capture `raw/notes/2026-12-04-module-build-ready-for-dev-same-project.md`; он�
 ## [2026-12-13] capture | module.build: плашка моделей за артбордом «AI switcher»
 Перша спроба була за чужим артбордом і різалась у бічному чаті; перероблено, `751d6a1e` на тесті.
 Джерело: `raw/notes/2026-12-13-module-build-ai-switcher-right-artboard.md`.
+
+## [2026-12-13] capture | module.build: фрейм з кодом у панелі інструментів
+Code стоїть після Frame, `6a93cbfb` на тесті. Джерело: `raw/notes/2026-12-13-module-build-code-frame-on-bar.md`.

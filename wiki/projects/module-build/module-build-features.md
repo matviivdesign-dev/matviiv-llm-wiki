@@ -5,6 +5,7 @@ created: 2026-10-03
 updated: 2026-12-13
 status: active
 sources:
+  - raw/notes/2026-12-13-module-build-code-frame-on-bar.md
   - raw/notes/2026-12-13-module-build-ai-switcher-right-artboard.md
   - raw/notes/2026-12-13-module-build-test-ship-model-picker.md
   - raw/notes/2026-12-13-module-build-model-picker-artboard.md
@@ -602,3 +603,6 @@ Models). Перший, ще порожній чат нового worktree не �
 model, effort»: кнопка з плиткою провайдера, моделлю й рівнем зусилля; панель на дві колонки — провайдери зі станом
 ліворуч, моделі праворуч, ряд Effort унизу. У Design ряд Effort — це режим агента, окрему кнопку Mode прибрано. Панель
 малюється поверх вікна, бо в бічному чаті її різало краєм (`raw/notes/2026-12-13-module-build-ai-switcher-right-artboard.md`).
+
+**Фрейм з кодом у панелі інструментів (2026-12-13, `6a93cbfb`, на тесті):** інструмент Code стоїть одразу після Frame,
+у «+» лишився теж (`raw/notes/2026-12-13-module-build-code-frame-on-bar.md`).
