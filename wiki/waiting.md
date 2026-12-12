@@ -290,8 +290,8 @@ ingest: що вирішено — закреслюється з датою й л
   Спробуй на test.module.build і скажи, чи на прод.
 - [ ] 2026-12-12 — **Завантаження показується у Finder** ([[module-build-features]]): `fix/plugin-download-said` `2a9e7c01`
   локально, піде з релізом Mac-апки.
-- [ ] 2026-12-12 — **Home: промт стартує, режим, фон** ([[module-build-features]]): `fix/home-kind-starts` `3eb90c58` локально (ще меню акаунта,
-  смуга worktree, провайдери в меню моделей, перший чат worktree); викочувати? У Mac-апці не перевірено; фон ADE Home не розтягнуто; смуга worktree — з релізом Mac.
+- [ ] 2026-12-12 — **На тесті з 2026-12-13 — Home: промт стартує, режим, фон** ([[module-build-features]]): `fix/home-kind-starts` `3eb90c58` на тесті й у тестовій апці (ще меню акаунта,
+  смуга worktree, провайдери в меню моделей, перший чат worktree); на прод і реліз Mac — після його перегляду. У Mac-апці не перевірено; фон ADE Home не розтягнуто; смуга worktree — з релізом Mac.
 - [ ] 2026-12-12 — **Агент підключений всюди** ([[module-build-features]]): `fix/agent-connected-everywhere` `ea429bd9`
   локально, лише веб. Викочувати?
 - [ ] 2026-12-12 — **Протухлий вхід у Claude** ([[module-build-features]]): `fix/claude-sign-in-again` `b660f7e7`

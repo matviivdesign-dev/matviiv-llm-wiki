@@ -4595,3 +4595,7 @@ Capture `raw/notes/2026-12-04-module-build-ready-for-dev-same-project.md`; он�
 ## [2026-12-12] capture | module.build ADE: провайдери в меню моделей, перший чат worktree
 
 `raw/notes/2026-12-12-module-build-ade-providers-menu-first-chat.md` → [[module-build-features]], [[waiting]] (оновлено).
+
+## [2026-12-13] capture | module.build: fix/home-kind-starts на тесті
+
+`raw/notes/2026-12-13-module-build-test-ship.md` → [[waiting]] (оновлено).
