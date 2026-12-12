@@ -5,6 +5,7 @@ created: 2026-10-03
 updated: 2026-12-12
 status: active
 sources:
+  - raw/notes/2026-12-12-module-build-agent-connected-everywhere.md
   - raw/notes/2026-12-12-module-build-ade-clone-folder.md
   - raw/notes/2026-12-12-module-build-ade-write-limit.md
   - raw/notes/2026-12-12-module-build-ade-chat-work-folder.md
@@ -532,3 +533,9 @@ few minutes.» Причина ліміту в тому випадку невід
 правило словами, пісочницю не вмикали (`raw/notes/2026-12-12-module-build-ade-write-limit.md`).
 Там само (`55f48123`): Clone і Add repository питають, у яку теку клонувати; пісочницю термінала вирішено не вмикати
 (`raw/notes/2026-12-12-module-build-ade-clone-folder.md`).
+
+## Агент підключений всюди (стан на 2026-12-12, локально `fix/agent-connected-everywhere` `ea429bd9`)
+
+Файл, відкритий до підключення агента на дашборді, знову просив підключити: вкладка читала налаштування лише при
+відкритті. Тепер вкладки підхоплюють збереження одна одної. Перевірено на стенді у двох вкладках, у Mac-апці — ні
+(`raw/notes/2026-12-12-module-build-agent-connected-everywhere.md`).
