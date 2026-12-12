@@ -4547,3 +4547,7 @@ Capture `raw/notes/2026-12-04-module-build-ready-for-dev-same-project.md`; он�
 ## [2026-12-12] capture | module.build: репозиторій в особистому акаунті GitHub
 
 `raw/notes/2026-12-12-module-build-github-personal-repo.md` → [[module-build-features]], [[waiting]] (оновлено коміт).
+
+## [2026-12-12] capture | module.build ADE: агент чату не пише в /tmp
+
+`raw/notes/2026-12-12-module-build-ade-chat-work-folder.md` → [[module-build-features]], [[waiting]] (одне нове).

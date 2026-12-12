@@ -5,6 +5,7 @@ created: 2026-10-03
 updated: 2026-12-12
 status: active
 sources:
+  - raw/notes/2026-12-12-module-build-ade-chat-work-folder.md
   - raw/notes/2026-12-12-module-build-github-personal-repo.md
   - raw/notes/2026-12-12-module-build-github-rate-limit.md
   - raw/notes/2026-12-12-module-build-claude-silent-run.md
@@ -520,3 +521,8 @@ few minutes.» Причина ліміту в тому випадку невід
 Там само (`c46ff3aa`): New project в особистому акаунті GitHub створював репозиторій токеном застосунку, а GitHub дозволяє
 це лише людині — тепер береться її токен, як у публікації сайту. На справжньому GitHub не перевірено
 (`raw/notes/2026-12-12-module-build-github-personal-repo.md`).
+
+## Агент чату ADE не пише поза робочою папкою (стан на 2026-12-12, локально `fix/ade-chat-work-folder` `5b8c1ee9`)
+
+У правила чату додано: усе створене — в робочу папку, не в /tmp. Це вказівка, не технічна заборона; на справжньому
+агенті не перевірено (`raw/notes/2026-12-12-module-build-ade-chat-work-folder.md`).
