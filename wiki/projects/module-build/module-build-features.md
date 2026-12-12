@@ -5,6 +5,7 @@ created: 2026-10-03
 updated: 2026-12-12
 status: active
 sources:
+  - raw/notes/2026-12-12-module-build-home-prompt-starts.md
   - raw/notes/2026-12-12-module-build-release-1-2-58-done.md
   - raw/notes/2026-12-12-module-build-prod-release.md
   - raw/notes/2026-12-12-module-build-download-shown.md
@@ -563,3 +564,9 @@ few minutes.» Причина ліміту в тому випадку невід
 Уся тестова збірка: власний рушій дошки, домашні сторінки, Ready for dev, змінні, провайдери моделей і сім правок дня.
 Перший захід зупинив гейт (тест чекав 61 таблицю), після виправлення пройшло. Mac 1.2.58 вийшла того ж дня, прод тепер `9d14d79b`
 (`raw/notes/2026-12-12-module-build-prod-release.md`, `raw/notes/2026-12-12-module-build-release-1-2-58-done.md`).
+
+## Home: промт стартує у вкладці файлу, кнопка = режим агента (стан на 2026-12-12, локально `0498ee39`)
+
+У Mac-апці вкладка Home забирала промт, призначений вкладці файлу; тепер його бере лише сторінка, завантажена за
+адресою файлу. Кнопка задає режим агента, фон Design Home — на все вікно, кнопки під промтом залиті
+(`raw/notes/2026-12-12-module-build-home-prompt-starts.md`).

@@ -4583,3 +4583,7 @@ Capture `raw/notes/2026-12-04-module-build-ready-for-dev-same-project.md`; он�
 ## [2026-12-12] capture | module.build: Mac 1.2.58 вийшла
 
 `raw/notes/2026-12-12-module-build-release-1-2-58-done.md` → [[module-build-features]], [[waiting]].
+
+## [2026-12-12] capture | module.build: Home — промт стартує, режим агента, фон
+
+`raw/notes/2026-12-12-module-build-home-prompt-starts.md` → [[module-build-features]], [[waiting]] (одне нове).
