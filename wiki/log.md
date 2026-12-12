@@ -4603,3 +4603,7 @@ Capture `raw/notes/2026-12-04-module-build-ready-for-dev-same-project.md`; он�
 ## [2026-12-13] capture | module.build: Home — справжня причина (окремі сховища вкладок)
 
 `raw/notes/2026-12-13-module-build-home-handoff-real-cause.md` → [[module-build-features]], [[waiting]]. Попередню причину спростовано.
+
+## [2026-12-13] capture | module.build: плашка вибору моделі за артбордом
+Кнопка і панель моделей з артборда Model picker — в ADE (повна) і в Design (без повзунка зусилля), `65803008` локально.
+Джерело: `raw/notes/2026-12-13-module-build-model-picker-artboard.md`.

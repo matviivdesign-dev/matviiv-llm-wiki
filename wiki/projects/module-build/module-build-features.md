@@ -2,9 +2,10 @@
 type: project
 title: "module.build — функції"
 created: 2026-10-03
-updated: 2026-12-12
+updated: 2026-12-13
 status: active
 sources:
+  - raw/notes/2026-12-13-module-build-model-picker-artboard.md
   - raw/notes/2026-12-13-module-build-home-handoff-real-cause.md
   - raw/notes/2026-12-12-module-build-ade-providers-menu-first-chat.md
   - raw/notes/2026-12-12-module-build-account-menu-tree-bar.md
@@ -588,3 +589,8 @@ Models). Перший, ще порожній чат нового worktree не �
 **Уточнення 2026-12-13 (`42b1fb33`, на тесті):** причина була інша — у Mac-апці вкладка Home і вкладка файлу мають
 окремі сховища, тож передане через IndexedDB до файлу не доходило взагалі. Тепер його переносить сама апка (нова) або
 адреса файлу (стара, без картинок) (`raw/notes/2026-12-13-module-build-home-handoff-real-cause.md`).
+
+**Плашка вибору моделі за артбордом (2026-12-13, `65803008`, локально):** в ADE і в Design одна кнопка (літера, модель,
+оплата) і панель над нею — пошук, вкладки API / Subscription, улюблені, нещодавні, усі моделі. В ADE ще не підключені
+провайдери, повзунок зусилля, Set as default і Refresh; у Design зусилля лишилось кнопкою Mode
+(`raw/notes/2026-12-13-module-build-model-picker-artboard.md`).
