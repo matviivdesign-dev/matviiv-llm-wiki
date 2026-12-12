@@ -5,6 +5,7 @@ created: 2026-10-03
 updated: 2026-12-12
 status: active
 sources:
+  - raw/notes/2026-12-12-module-build-github-personal-repo.md
   - raw/notes/2026-12-12-module-build-github-rate-limit.md
   - raw/notes/2026-12-12-module-build-claude-silent-run.md
   - raw/notes/2026-12-12-module-build-claude-sign-in-again.md
@@ -516,3 +517,6 @@ MengTo/Skills. Справжній агент у фреймі не запуска
 
 Замість сирого «GitHub: Rate Limit Exceeded» сервер каже «GitHub isn't taking more requests right now. Try again in a
 few minutes.» Причина ліміту в тому випадку невідома (`raw/notes/2026-12-12-module-build-github-rate-limit.md`).
+Там само (`c46ff3aa`): New project в особистому акаунті GitHub створював репозиторій токеном застосунку, а GitHub дозволяє
+це лише людині — тепер береться її токен, як у публікації сайту. На справжньому GitHub не перевірено
+(`raw/notes/2026-12-12-module-build-github-personal-repo.md`).
