@@ -6,6 +6,7 @@ updated: 2026-12-13
 status: active
 sources:
   - raw/notes/2026-12-13-module-build-code-frame-on-bar.md
+  - raw/notes/2026-12-13-module-build-evening-batch.md
   - raw/notes/2026-12-13-module-build-ai-switcher-right-artboard.md
   - raw/notes/2026-12-13-module-build-test-ship-model-picker.md
   - raw/notes/2026-12-13-module-build-model-picker-artboard.md
@@ -606,3 +607,13 @@ model, effort»: кнопка з плиткою провайдера, модел
 
 **Фрейм з кодом у панелі інструментів (2026-12-13, `6a93cbfb`, на тесті):** інструмент Code стоїть одразу після Frame,
 у «+» лишився теж (`raw/notes/2026-12-13-module-build-code-frame-on-bar.md`).
+
+**Прод 2026-12-13:** `main` `fe307b66` (плашка моделей, Home, Code у панелі) на проді; реліз Mac 1.2.59 — TBD.
+
+**Вечірня пачка (2026-12-13, `43e6635e`, на тесті; `raw/notes/2026-12-13-module-build-evening-batch.md`):**
+- Перемикач AI: знаки провайдерів, шість провайдерів у API key, зверху My API key і Workspace key (модель під рядком
+  перемикає зв'язок чату), шість рівнів effort у Design, моделі Claude групами Fable / Opus / Sonnet / Haiku.
+- Діалог Shortcuts за артбордом; хоткеї, якими користуєшся, сині з лічильником.
+- Шапка виділення і значок dev біля назви фрейму за артбордами.
+- Чат: привітання як у чаті воркспейсу, не скролиться вбік, довгі назви переносяться; вікно Mac не вужче 1040.
+- Фон Home під смужкою вкладок Mac-апки (`715584a6`, лише з новою апкою; ADE Home не чіпано).

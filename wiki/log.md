@@ -4617,3 +4617,7 @@ Capture `raw/notes/2026-12-04-module-build-ready-for-dev-same-project.md`; он�
 
 ## [2026-12-13] capture | module.build: фрейм з кодом у панелі інструментів
 Code стоїть після Frame, `6a93cbfb` на тесті. Джерело: `raw/notes/2026-12-13-module-build-code-frame-on-bar.md`.
+
+## [2026-12-13] capture | module.build: вечірня пачка і прод
+`fe307b66` на проді; на тесті `43e6635e` (перемикач AI, Shortcuts, шапка виділення, чат, фон Home під вкладками).
+Джерело: `raw/notes/2026-12-13-module-build-evening-batch.md`.
