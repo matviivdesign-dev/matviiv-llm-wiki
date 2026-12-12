@@ -5,6 +5,7 @@ created: 2026-10-03
 updated: 2026-12-13
 status: active
 sources:
+  - raw/notes/2026-12-13-module-build-ai-switcher-right-artboard.md
   - raw/notes/2026-12-13-module-build-test-ship-model-picker.md
   - raw/notes/2026-12-13-module-build-model-picker-artboard.md
   - raw/notes/2026-12-13-module-build-home-handoff-real-cause.md
@@ -596,3 +597,8 @@ Models). Перший, ще порожній чат нового worktree не �
 провайдери, повзунок зусилля, Set as default і Refresh; у Design зусилля лишилось кнопкою Mode
 (`raw/notes/2026-12-13-module-build-model-picker-artboard.md`).
 На тесті з 2026-12-13: сайт і тестова апка = `65803008` (`raw/notes/2026-12-13-module-build-test-ship-model-picker.md`).
+
+**Виправлення того ж дня (`751d6a1e`, на тесті):** то був не той артборд. Плашку перероблено за «AI switcher · provider,
+model, effort»: кнопка з плиткою провайдера, моделлю й рівнем зусилля; панель на дві колонки — провайдери зі станом
+ліворуч, моделі праворуч, ряд Effort унизу. У Design ряд Effort — це режим агента, окрему кнопку Mode прибрано. Панель
+малюється поверх вікна, бо в бічному чаті її різало краєм (`raw/notes/2026-12-13-module-build-ai-switcher-right-artboard.md`).

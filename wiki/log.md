@@ -4610,3 +4610,7 @@ Capture `raw/notes/2026-12-04-module-build-ready-for-dev-same-project.md`; он�
 
 ## [2026-12-13] capture | module.build: плашка моделей на тесті
 `65803008` на test.module.build і в тестовій апці 1.2.58. Джерело: `raw/notes/2026-12-13-module-build-test-ship-model-picker.md`.
+
+## [2026-12-13] capture | module.build: плашка моделей за артбордом «AI switcher»
+Перша спроба була за чужим артбордом і різалась у бічному чаті; перероблено, `751d6a1e` на тесті.
+Джерело: `raw/notes/2026-12-13-module-build-ai-switcher-right-artboard.md`.
