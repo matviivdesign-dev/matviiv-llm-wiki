@@ -4539,3 +4539,7 @@ Capture `raw/notes/2026-12-04-module-build-ready-for-dev-same-project.md`; он�
 ## [2026-12-12] capture | module.build: запит до Claude, що висить
 
 `raw/notes/2026-12-12-module-build-claude-silent-run.md` → [[module-build-features]], [[waiting]] (оновлено коміт).
+
+## [2026-12-12] capture | module.build: ліміт GitHub зрозумілими словами
+
+`raw/notes/2026-12-12-module-build-github-rate-limit.md` → [[module-build-features]], [[waiting]] (одне нове).

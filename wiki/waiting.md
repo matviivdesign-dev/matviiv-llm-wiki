@@ -282,6 +282,8 @@ ingest: що вирішено — закреслюється з датою й л
 
 ## module.build — новий застосунок (`~/module.build-next`)
 
+- [ ] 2026-12-12 — **Ліміт GitHub зрозумілими словами** ([[module-build-features]]): `fix/github-rate-limit` `c61e7940`
+  локально, лише сервер. Викочувати?
 - [ ] 2026-12-12 — **Протухлий вхід у Claude** ([[module-build-features]]): `fix/claude-sign-in-again` `b660f7e7`
   локально, потрібен реліз Mac-апки. Викочувати?
 - [ ] 2026-12-12 — **Файл Figma перетягуванням** ([[module-build-features]]): `feat/open-fig` `edeb7fb4` локально.

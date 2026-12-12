@@ -5,6 +5,7 @@ created: 2026-10-03
 updated: 2026-12-12
 status: active
 sources:
+  - raw/notes/2026-12-12-module-build-github-rate-limit.md
   - raw/notes/2026-12-12-module-build-claude-silent-run.md
   - raw/notes/2026-12-12-module-build-claude-sign-in-again.md
   - raw/notes/2026-12-12-module-build-open-fig-built.md
@@ -510,3 +511,8 @@ MengTo/Skills. Справжній агент у фреймі не запуска
 (`raw/notes/2026-12-12-module-build-claude-sign-in-again.md`).
 Того ж дня (`b660f7e7`): запит, на який Claude мовчить, зупиняється через 90 с, а не 5 хв; двічі поспіль — картка входу
 (`raw/notes/2026-12-12-module-build-claude-silent-run.md`).
+
+## Ліміт GitHub зрозумілими словами (стан на 2026-12-12, локально `fix/github-rate-limit` `c61e7940`)
+
+Замість сирого «GitHub: Rate Limit Exceeded» сервер каже «GitHub isn't taking more requests right now. Try again in a
+few minutes.» Причина ліміту в тому випадку невідома (`raw/notes/2026-12-12-module-build-github-rate-limit.md`).
