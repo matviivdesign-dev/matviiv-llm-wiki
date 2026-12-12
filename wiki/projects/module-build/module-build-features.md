@@ -5,6 +5,7 @@ created: 2026-10-03
 updated: 2026-12-12
 status: active
 sources:
+  - raw/notes/2026-12-12-module-build-claude-silent-run.md
   - raw/notes/2026-12-12-module-build-claude-sign-in-again.md
   - raw/notes/2026-12-12-module-build-open-fig-built.md
   - raw/notes/2026-12-12-module-build-code-frame-live.md
@@ -507,3 +508,5 @@ MengTo/Skills. Справжній агент у фреймі не запуска
 Чат показував сире «401 OAuth access token is invalid», а налаштування — «Connected». Міст тепер вважає таку помилку
 виходом з акаунта, і картка підключення пропонує увійти. Потрібен реліз Mac-апки; сам випадок не відтворено
 (`raw/notes/2026-12-12-module-build-claude-sign-in-again.md`).
+Того ж дня (`3e5d6d6e`): запит, на який Claude мовчить, зупиняється через 90 с, а не 5 хв; двічі поспіль — картка входу
+(`raw/notes/2026-12-12-module-build-claude-silent-run.md`).

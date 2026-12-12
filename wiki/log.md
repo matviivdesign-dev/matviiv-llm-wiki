@@ -4535,3 +4535,7 @@ Capture `raw/notes/2026-12-04-module-build-ready-for-dev-same-project.md`; он�
 
 `raw/notes/2026-12-12-module-build-claude-sign-in-again.md` → [[module-build-features]], [[waiting]] (одне нове).
 `me.md`, `decisions/`, `themes/` без змін: локальна правка.
+
+## [2026-12-12] capture | module.build: запит до Claude, що висить
+
+`raw/notes/2026-12-12-module-build-claude-silent-run.md` → [[module-build-features]], [[waiting]] (оновлено коміт).
