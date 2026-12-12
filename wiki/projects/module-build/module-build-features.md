@@ -5,6 +5,7 @@ created: 2026-10-03
 updated: 2026-12-12
 status: active
 sources:
+  - raw/notes/2026-12-12-module-build-claude-sign-in-again.md
   - raw/notes/2026-12-12-module-build-open-fig-built.md
   - raw/notes/2026-12-12-module-build-code-frame-live.md
   - raw/notes/2026-12-12-module-build-code-frame-ai.md
@@ -500,3 +501,9 @@ MengTo/Skills. Справжній агент у фреймі не запуска
 сторінка файлу, картинки з архіву завантажуються. Читає той самий читач Grida, що й вставку з буфера. Компоненти
 приходять розгорнутими, змінні й стилі — ні. Перевірено на стенді на трьох справжніх файлах, не на тесті
 (`raw/notes/2026-12-12-module-build-open-fig-built.md`); порівняння з OpenPencil — [[2026-12-12-openpencil]].
+
+## Протухлий вхід у Claude (стан на 2026-12-12, локально `fix/claude-sign-in-again` `8c5ce892`)
+
+Чат показував сире «401 OAuth access token is invalid», а налаштування — «Connected». Міст тепер вважає таку помилку
+виходом з акаунта, і картка підключення пропонує увійти. Потрібен реліз Mac-апки; сам випадок не відтворено
+(`raw/notes/2026-12-12-module-build-claude-sign-in-again.md`).

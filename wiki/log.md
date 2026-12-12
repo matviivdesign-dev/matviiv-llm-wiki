@@ -4530,3 +4530,8 @@ Capture `raw/notes/2026-12-04-module-build-ready-for-dev-same-project.md`; он�
 
 `raw/notes/2026-12-12-module-build-open-fig-built.md` → [[module-build-features]], [[2026-12-12-openpencil]],
 [[waiting]] (одне нове). `me.md`, `decisions/`, `themes/` без змін: робота локальна.
+
+## [2026-12-12] capture | module.build: протухлий вхід у Claude
+
+`raw/notes/2026-12-12-module-build-claude-sign-in-again.md` → [[module-build-features]], [[waiting]] (одне нове).
+`me.md`, `decisions/`, `themes/` без змін: локальна правка.

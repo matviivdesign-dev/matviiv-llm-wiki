@@ -282,6 +282,8 @@ ingest: що вирішено — закреслюється з датою й л
 
 ## module.build — новий застосунок (`~/module.build-next`)
 
+- [ ] 2026-12-12 — **Протухлий вхід у Claude** ([[module-build-features]]): `fix/claude-sign-in-again` `8c5ce892`
+  локально, потрібен реліз Mac-апки. Викочувати?
 - [ ] 2026-12-12 — **Файл Figma перетягуванням** ([[module-build-features]]): `feat/open-fig` `edeb7fb4` локально.
   Спробуй на стенді або напиши «на тест».
 - [ ] 2026-12-12 — **Кодовий фрейм: три локальні правки** ([[module-build-features]]): `feat/code-frame-plain`
