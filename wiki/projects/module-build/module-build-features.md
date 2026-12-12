@@ -5,6 +5,7 @@ created: 2026-10-03
 updated: 2026-12-12
 status: active
 sources:
+  - raw/notes/2026-12-12-module-build-ade-write-limit.md
   - raw/notes/2026-12-12-module-build-ade-chat-work-folder.md
   - raw/notes/2026-12-12-module-build-github-personal-repo.md
   - raw/notes/2026-12-12-module-build-github-rate-limit.md
@@ -526,3 +527,5 @@ few minutes.» Причина ліміту в тому випадку невід
 
 У правила чату додано: усе створене — в робочу папку, не в /tmp. Це вказівка, не технічна заборона; на справжньому
 агенті не перевірено (`raw/notes/2026-12-12-module-build-ade-chat-work-folder.md`).
+Там само (`7e3bdbff`): файлові інструменти Claude технічно не пишуть поза робочою папкою; термінал обмежує лише
+правило словами, пісочницю не вмикали (`raw/notes/2026-12-12-module-build-ade-write-limit.md`).
