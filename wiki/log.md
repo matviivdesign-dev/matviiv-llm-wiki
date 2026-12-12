@@ -4563,3 +4563,7 @@ Capture `raw/notes/2026-12-04-module-build-ready-for-dev-same-project.md`; он�
 ## [2026-12-12] capture | module.build: агент підключений всюди
 
 `raw/notes/2026-12-12-module-build-agent-connected-everywhere.md` → [[module-build-features]], [[waiting]] (одне нове).
+
+## [2026-12-12] capture | module.build: чотири правки на тесті
+
+`raw/notes/2026-12-12-module-build-test-ship.md` → [[module-build-features]], [[waiting]] (одне нове).

@@ -286,6 +286,8 @@ ingest: що вирішено — закреслюється з датою й л
   локально, лише сервер. Викочувати?
 - [ ] 2026-12-12 — **Агент ADE не пише в /tmp** ([[module-build-features]]): `fix/ade-chat-work-folder` `55f48123` локально,
   потрібен реліз Mac-апки. Викочувати?
+- [ ] 2026-12-12 — **На тесті `d7aa2c16`** ([[module-build-features]]): кодовий фрейм, правило агента, файл Figma, GitHub.
+  Спробуй на test.module.build і скажи, чи на прод.
 - [ ] 2026-12-12 — **Агент підключений всюди** ([[module-build-features]]): `fix/agent-connected-everywhere` `ea429bd9`
   локально, лише веб. Викочувати?
 - [ ] 2026-12-12 — **Протухлий вхід у Claude** ([[module-build-features]]): `fix/claude-sign-in-again` `b660f7e7`

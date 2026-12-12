@@ -5,6 +5,7 @@ created: 2026-10-03
 updated: 2026-12-12
 status: active
 sources:
+  - raw/notes/2026-12-12-module-build-test-ship.md
   - raw/notes/2026-12-12-module-build-agent-connected-everywhere.md
   - raw/notes/2026-12-12-module-build-ade-clone-folder.md
   - raw/notes/2026-12-12-module-build-ade-write-limit.md
@@ -539,3 +540,9 @@ few minutes.» Причина ліміту в тому випадку невід
 Файл, відкритий до підключення агента на дашборді, знову просив підключити: вкладка читала налаштування лише при
 відкритті. Тепер вкладки підхоплюють збереження одна одної. Перевірено на стенді у двох вкладках, у Mac-апці — ні
 (`raw/notes/2026-12-12-module-build-agent-connected-everywhere.md`).
+
+## На тесті з 2026-12-12 (`d7aa2c16`, гілка `test/all-local-2026-12-12`)
+
+Синій кодовий фрейм, правило агента «шари чи код», файл Figma перетягуванням, репозиторій в особистому акаунті GitHub —
+поверх збірної `test/all-local`. Зупинку запиту через 90 с прибрано на прохання Богдана
+(`raw/notes/2026-12-12-module-build-test-ship.md`).
