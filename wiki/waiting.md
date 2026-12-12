@@ -288,6 +288,8 @@ ingest: що вирішено — закреслюється з датою й л
   потрібен реліз Mac-апки. Викочувати?
 - [ ] 2026-12-12 — **На тесті `cb89ffa5`** ([[module-build-features]]): усе зроблене 2026-12-12 (сім правок) поверх `test/all-local`.
   Спробуй на test.module.build і скажи, чи на прод.
+- [ ] 2026-12-12 — **Завантаження показується у Finder** ([[module-build-features]]): `fix/plugin-download-said` `2a9e7c01`
+  локально, піде з релізом Mac-апки.
 - [ ] 2026-12-12 — **Агент підключений всюди** ([[module-build-features]]): `fix/agent-connected-everywhere` `ea429bd9`
   локально, лише веб. Викочувати?
 - [ ] 2026-12-12 — **Протухлий вхід у Claude** ([[module-build-features]]): `fix/claude-sign-in-again` `b660f7e7`

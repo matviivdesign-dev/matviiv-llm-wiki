@@ -5,6 +5,7 @@ created: 2026-10-03
 updated: 2026-12-12
 status: active
 sources:
+  - raw/notes/2026-12-12-module-build-download-shown.md
   - raw/notes/2026-12-12-module-build-test-ship-all.md
   - raw/notes/2026-12-12-module-build-test-ship.md
   - raw/notes/2026-12-12-module-build-agent-connected-everywhere.md
@@ -549,3 +550,8 @@ few minutes.» Причина ліміту в тому випадку невід
 (`raw/notes/2026-12-12-module-build-test-ship.md`).
 Того ж дня тест оновлено до `cb89ffa5`: додано «агент підключений всюди», картку входу Claude і правки ADE; перелік
 того, що є на тесті й нема на проді, — у `raw/notes/2026-12-12-module-build-test-ship-all.md`.
+
+## Завантаження показується у Finder (стан на 2026-12-12, локально `fix/plugin-download-said` `2a9e7c01`)
+
+Кнопка Plugin у Mac-апці тихо клала zip у Downloads. Тепер після завантаження відкривається Finder з виділеним файлом.
+В апці не перевірено, потрібен реліз (`raw/notes/2026-12-12-module-build-download-shown.md`).
