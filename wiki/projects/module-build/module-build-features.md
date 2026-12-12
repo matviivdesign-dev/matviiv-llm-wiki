@@ -5,6 +5,7 @@ created: 2026-10-03
 updated: 2026-12-12
 status: active
 sources:
+  - raw/notes/2026-12-13-module-build-home-handoff-real-cause.md
   - raw/notes/2026-12-12-module-build-ade-providers-menu-first-chat.md
   - raw/notes/2026-12-12-module-build-account-menu-tree-bar.md
   - raw/notes/2026-12-12-module-build-home-prompt-starts.md
@@ -583,3 +584,7 @@ few minutes.» Причина ліміту в тому випадку невід
 Усі провайдери моделей перелічені в меню моделей чату (підключені — зі своїми моделями, решта ведуть у Settings →
 Models). Перший, ще порожній чат нового worktree не зникає, коли додаєш іншу вкладку
 (`raw/notes/2026-12-12-module-build-ade-providers-menu-first-chat.md`).
+
+**Уточнення 2026-12-13 (`42b1fb33`, на тесті):** причина була інша — у Mac-апці вкладка Home і вкладка файлу мають
+окремі сховища, тож передане через IndexedDB до файлу не доходило взагалі. Тепер його переносить сама апка (нова) або
+адреса файлу (стара, без картинок) (`raw/notes/2026-12-13-module-build-home-handoff-real-cause.md`).

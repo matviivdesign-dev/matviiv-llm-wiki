@@ -4599,3 +4599,7 @@ Capture `raw/notes/2026-12-04-module-build-ready-for-dev-same-project.md`; он�
 ## [2026-12-13] capture | module.build: fix/home-kind-starts на тесті
 
 `raw/notes/2026-12-13-module-build-test-ship.md` → [[waiting]] (оновлено).
+
+## [2026-12-13] capture | module.build: Home — справжня причина (окремі сховища вкладок)
+
+`raw/notes/2026-12-13-module-build-home-handoff-real-cause.md` → [[module-build-features]], [[waiting]]. Попередню причину спростовано.
