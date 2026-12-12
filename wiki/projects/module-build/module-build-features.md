@@ -5,6 +5,7 @@ created: 2026-10-03
 updated: 2026-12-12
 status: active
 sources:
+  - raw/notes/2026-12-12-module-build-account-menu-tree-bar.md
   - raw/notes/2026-12-12-module-build-home-prompt-starts.md
   - raw/notes/2026-12-12-module-build-release-1-2-58-done.md
   - raw/notes/2026-12-12-module-build-prod-release.md
@@ -570,3 +571,8 @@ few minutes.» Причина ліміту в тому випадку невід
 У Mac-апці вкладка Home забирала промт, призначений вкладці файлу; тепер його бере лише сторінка, завантажена за
 адресою файлу. Кнопка задає режим агента, фон Design Home — на все вікно, кнопки під промтом залиті
 (`raw/notes/2026-12-12-module-build-home-prompt-starts.md`).
+
+## Меню акаунта й смуга worktree (стан на 2026-12-12, локально `a631e7e3`)
+
+Меню акаунта малюється одразу повним; у смузі worktree редактори й Finder під трьома крапками, а сама смуга — дві групи,
+що на вузькому вікні стають одна під одною (`raw/notes/2026-12-12-module-build-account-menu-tree-bar.md`).
