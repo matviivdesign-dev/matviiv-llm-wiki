@@ -4525,3 +4525,8 @@ Capture `raw/notes/2026-12-04-module-build-ready-for-dev-same-project.md`; он�
 
 `raw/notes/2026-12-12-module-build-code-frame-plain.md` → [[module-build-features]], [[waiting]] (два нові питання).
 `me.md`, `decisions/`, `themes/` без змін: робота локальна.
+
+## [2026-12-12] capture | module.build: файл Figma відкривається перетягуванням
+
+`raw/notes/2026-12-12-module-build-open-fig-built.md` → [[module-build-features]], [[2026-12-12-openpencil]],
+[[waiting]] (одне нове). `me.md`, `decisions/`, `themes/` без змін: робота локальна.

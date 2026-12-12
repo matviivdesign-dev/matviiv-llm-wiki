@@ -4,6 +4,7 @@ title: "OpenPencil: що це і що з нього взяти"
 created: 2026-12-12
 updated: 2026-12-12
 sources:
+  - raw/notes/2026-12-12-module-build-open-fig-built.md
   - raw/projects/penpot-ai/2026-12-12-openpencil-research.md
   - raw/projects/penpot-ai/2026-12-12-openpencil-traffic.md
   - raw/notes/2026-12-12-module-build-open-fig-how.md
@@ -100,3 +101,7 @@ auto-layout — частково. Прототипування стоїть у �
   наявна `land()`. Нове — сторінки, картинки з архіву, великі файли.
 - Пакет `@open-pencil/fig` (npm, MIT) потрібен лише для запису назад у `.fig`. Порада вище «глянути їхній пакет для
   імпорту» цим знята.
+
+**Зроблено того ж дня:** `.fig`, кинутий на дашборд, відкривається новим файлом зі сторінками й картинками — локально
+`feat/open-fig` `edeb7fb4`, перевірено на стенді на трьох справжніх файлах
+(`raw/notes/2026-12-12-module-build-open-fig-built.md`). Межі: компоненти розгорнуті, змінні й стилі не переносяться.

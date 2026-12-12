@@ -5,6 +5,7 @@ created: 2026-10-03
 updated: 2026-12-12
 status: active
 sources:
+  - raw/notes/2026-12-12-module-build-open-fig-built.md
   - raw/notes/2026-12-12-module-build-code-frame-live.md
   - raw/notes/2026-12-12-module-build-code-frame-ai.md
   - raw/notes/2026-12-08-module-build-day.md
@@ -492,3 +493,10 @@ MengTo/Skills. Справжній агент у фреймі не запуска
 постав»): рамку-вікно прибрано, назва й виділення сині, Stop / Run — у меню кнопки AI; стрибок сторінки фрейма після
 перетягування виправлено. Локально `feat/code-frame-plain` `0dddb1fe` (містить і правку хоткеїв), перевірено на
 власному стенді, не на тесті (`raw/notes/2026-12-12-module-build-code-frame-plain.md`).
+
+## Файл Figma відкривається перетягуванням (стан на 2026-12-12, локально `feat/open-fig` `edeb7fb4`)
+
+`.fig`, кинутий на дашборд (або вибраний у «Import .penpot or .fig…»), стає новим файлом проєкту: кожна сторінка Figma —
+сторінка файлу, картинки з архіву завантажуються. Читає той самий читач Grida, що й вставку з буфера. Компоненти
+приходять розгорнутими, змінні й стилі — ні. Перевірено на стенді на трьох справжніх файлах, не на тесті
+(`raw/notes/2026-12-12-module-build-open-fig-built.md`); порівняння з OpenPencil — [[2026-12-12-openpencil]].
