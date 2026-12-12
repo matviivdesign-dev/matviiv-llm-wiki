@@ -4591,3 +4591,7 @@ Capture `raw/notes/2026-12-04-module-build-ready-for-dev-same-project.md`; он�
 ## [2026-12-12] capture | module.build: меню акаунта, смуга worktree
 
 `raw/notes/2026-12-12-module-build-account-menu-tree-bar.md` → [[module-build-features]], [[waiting]] (оновлено).
+
+## [2026-12-12] capture | module.build ADE: провайдери в меню моделей, перший чат worktree
+
+`raw/notes/2026-12-12-module-build-ade-providers-menu-first-chat.md` → [[module-build-features]], [[waiting]] (оновлено).

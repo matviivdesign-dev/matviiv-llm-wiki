@@ -5,6 +5,7 @@ created: 2026-10-03
 updated: 2026-12-12
 status: active
 sources:
+  - raw/notes/2026-12-12-module-build-ade-providers-menu-first-chat.md
   - raw/notes/2026-12-12-module-build-account-menu-tree-bar.md
   - raw/notes/2026-12-12-module-build-home-prompt-starts.md
   - raw/notes/2026-12-12-module-build-release-1-2-58-done.md
@@ -576,3 +577,9 @@ few minutes.» Причина ліміту в тому випадку невід
 
 Меню акаунта малюється одразу повним; у смузі worktree редактори й Finder під трьома крапками, а сама смуга — дві групи,
 що на вузькому вікні стають одна під одною (`raw/notes/2026-12-12-module-build-account-menu-tree-bar.md`).
+
+## ADE: провайдери в меню моделей, перший чат worktree (стан на 2026-12-12, локально `3eb90c58`)
+
+Усі провайдери моделей перелічені в меню моделей чату (підключені — зі своїми моделями, решта ведуть у Settings →
+Models). Перший, ще порожній чат нового worktree не зникає, коли додаєш іншу вкладку
+(`raw/notes/2026-12-12-module-build-ade-providers-menu-first-chat.md`).
