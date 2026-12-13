@@ -4729,3 +4729,7 @@ Home (`477c9245`, на тесті). `raw/notes/2026-12-13-module-build-film-seam
 ## [2026-12-13] capture | module.build — прод оновлено до 7e8a7edf
 Усе з тесту на проді (15:03 Київ); Mac 1.2.61 не випускали.
 `raw/notes/2026-12-13-module-build-prod-7e8a7edf.md`
+
+## [2026-12-13] capture | module.build — питання агента карткою
+Блок `ask` у відповіді агента малюється карткою з артбордів; на тесті `c7537e35`, на справжньому агенті не пробувано.
+`raw/notes/2026-12-13-module-build-agent-ask-card.md`
