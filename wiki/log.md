@@ -4717,3 +4717,7 @@ Home (`477c9245`, на тесті). `raw/notes/2026-12-13-module-build-film-seam
 ## [2026-12-13] capture | module.build — режим слайдів: панелі, вкладки, агент
 Типи агента для презентацій, права панель слайда й тексту, лише Slides/Design, чат по центру, слайди не рухаються й підганяються під вікно (5d6fed28, на тесті).
 `raw/notes/2026-12-13-module-build-slides-mode-cleanup.md`
+
+## [2026-12-13] capture | module.build — лічильник файлів біля заголовка прибрано
+«N files» біля заголовка сторінки файлів знято (на тесті).
+`raw/notes/2026-12-13-module-build-files-count-removed.md`
