@@ -4685,3 +4685,7 @@ Slides, слайди вниз, Add slide між слайдами, чат пла�
 ## [2026-12-13] capture | module.build — екран ADE у вебі, панель Download
 Екран ADE для браузера за артбордом (Мо, крапки, плитки Mac/Windows/Linux з логотипами ОС, Notify) і панель Download
 для кнопки в боковій смузі (`3bced41f`, на тесті). `raw/notes/2026-12-13-module-build-ade-web-download-panel.md`
+
+## [2026-12-13] capture | module.build — Notify me в адмінці, відео встановлення
+Таблиця `os_notify` і розділ Platforms в адмінці (`b2134bd6`, міграція 0046); 20-секундне відео встановлення з
+голосом у панелі Download (`ed2c9c88`). На тесті. `raw/notes/2026-12-13-module-build-notify-admin-install-film.md`

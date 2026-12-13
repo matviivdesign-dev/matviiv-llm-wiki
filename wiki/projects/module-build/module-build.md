@@ -315,6 +315,8 @@ tags: []
   доступність), Presentation → Slides зі слайдами вниз — `raw/notes/2026-12-13-module-build-browser-agent-slides.md`.
 - **2026-12-13, тест `3bced41f`:** екран ADE у вебі та панель Download —
   `raw/notes/2026-12-13-module-build-ade-web-download-panel.md`.
+- **2026-12-13, тест `ed2c9c88`:** «Notify me» з акаунтом і розділ Platforms в адмінці (міграція 0046), відео
+  встановлення в панелі Download — `raw/notes/2026-12-13-module-build-notify-admin-install-film.md`.
 
 - **Прод `b5299230` (2026-12-08 23:55), Mac 1.2.57** — [[2026-12-08-module-build-day]]. За вечір три викочування за
   коментарями Богдана й Саші: воркспейс кожного акаунта, плашки стилів, автолейаут без стрибків, край дошки, звук
