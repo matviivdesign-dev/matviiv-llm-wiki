@@ -2,7 +2,7 @@
 type: hub
 title: "Log"
 created: 2026-07-26
-updated: 2026-12-09
+updated: 2026-12-13
 sources:
   - raw/projects/penpot-ai/2026-11-02-module-build-server-media-research.md
   - raw/projects/penpot-ai/2026-11-02-module-build-lifecycle-research.md
@@ -4676,3 +4676,8 @@ Community на проді закрита заглушкою, будиночок 
 
 ## [2026-12-13] capture | module.build — реліз 1.2.60 на проді; Paint і Erase
 Прод і Mac 1.2.60 з `5cd69ae7` (2026-12-13). Paint і Erase в редакторі контуру `c097afb1` — на тесті, як і решта гілки після `5cd69ae7`.
+
+## [2026-12-13] capture | module.build — панель браузера, режими агента, слайди
+Панель браузера карткою, оберт стрілки оновлення, п'ять режимів аналізу в чаті браузера (`1cb30dd9`); Presentation →
+Slides, слайди вниз, Add slide між слайдами, чат плашкою, без Layers і мінікарти (`f03b3d59`). На тесті; `browser_audit`
+і меню Mac чекають релізу 1.2.61. `raw/notes/2026-12-13-module-build-browser-agent-slides.md`
