@@ -4765,3 +4765,7 @@ Home (`477c9245`, на тесті). `raw/notes/2026-12-13-module-build-film-seam
 ## [2026-12-13] capture | module.build — Design → ADE виміряно в оболонці; прод 9718de53
 Баг підтверджено виміром (плашка на Design 423–734 мс), правка `0fc9a737` на тесті; рейка під панеллю `93c6323d`; прод живий на `9718de53`.
 `raw/notes/2026-12-13-module-build-ade-switch-measured.md`
+
+## [2026-12-13] capture | module.build — один AI-чат, крок 2
+Список чатів, Send/Stop і картинки — одна частина для чату файлу й інших; картинки й видалення в чаті простору й браузера. `363ba538` на тесті.
+`raw/notes/2026-12-13-module-build-one-chat-step-2.md`
