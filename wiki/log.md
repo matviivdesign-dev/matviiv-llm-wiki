@@ -4757,3 +4757,7 @@ Home (`477c9245`, на тесті). `raw/notes/2026-12-13-module-build-film-seam
 ## [2026-12-13] capture | module.build — 11 багів AI-чату виправлено
 Усі 11 з огляду — `4f4194a8` на тесті; руками сценарії не відтворено, тести чату зелені.
 `raw/notes/2026-12-13-module-build-chat-bugs-fixed.md`
+
+## [2026-12-13] capture | module.build — Design → ADE «вертає на Design»
+Причина: плашка рейки верталась на Design, поки ADE вперше малюється; правка `c1c2b1cb` на тесті, у застосунку не відтворено.
+`raw/notes/2026-12-13-module-build-ade-switch-bounce.md`
