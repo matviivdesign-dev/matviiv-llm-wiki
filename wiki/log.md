@@ -4681,3 +4681,7 @@ Community на проді закрита заглушкою, будиночок 
 Панель браузера карткою, оберт стрілки оновлення, п'ять режимів аналізу в чаті браузера (`1cb30dd9`); Presentation →
 Slides, слайди вниз, Add slide між слайдами, чат плашкою, без Layers і мінікарти (`f03b3d59`). На тесті; `browser_audit`
 і меню Mac чекають релізу 1.2.61. `raw/notes/2026-12-13-module-build-browser-agent-slides.md`
+
+## [2026-12-13] capture | module.build — екран ADE у вебі, панель Download
+Екран ADE для браузера за артбордом (Мо, крапки, плитки Mac/Windows/Linux з логотипами ОС, Notify) і панель Download
+для кнопки в боковій смузі (`3bced41f`, на тесті). `raw/notes/2026-12-13-module-build-ade-web-download-panel.md`
