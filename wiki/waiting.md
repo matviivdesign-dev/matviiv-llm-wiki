@@ -302,6 +302,8 @@ ingest: що вирішено — закреслюється з датою й л
   (`raw/notes/2026-12-13-module-build-providers-in-account.md`).
 - [ ] 2026-12-13 — **closed-column.mjs:** на дошці плашка AI chat не знаходиться при закритій колонці (падає і без
   змін 2026-12-13) — розібратись? (`raw/notes/2026-12-13-module-build-centre-chat-favorites.md`).
+- [ ] 2026-12-13 — **Налаштування акаунта `430643c2` на тесті:** викочувати на прод? Розділ Settings (сітка, лінійки,
+  масштаб) з артборда — робити? (`raw/notes/2026-12-13-module-build-account-detail-sheets.md`)
 - [ ] 2026-12-13 — **Панель Plugin:** робити код пари, стан плагіна і список «Received» як на артборді? Треба міняти
   міст і випускати Mac-апку (`raw/notes/2026-12-13-module-build-kind-picker-plugin-panel.md`).
 - [ ] 2026-12-13 — **Ref Library:** деталі теж плашкою поверх, як у Fonts та Icons, чи лишити колонку?
