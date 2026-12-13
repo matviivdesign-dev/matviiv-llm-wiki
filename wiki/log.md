@@ -4813,3 +4813,7 @@ ADE малює шапку одразу (e92ffc82). Обидва на test, не 
 ## [2026-12-14] capture | module.build — усі помилки чату простими словами
 Словник errorWords у місці показу помилки: що сталось і що робити, оригінал у підказці (09029dcf, на test).
 `raw/notes/2026-12-14-module-build-plain-errors.md`
+
+## [2026-12-14] capture | module.build — перевірка текстів помилок
+Усі справжні тексти прогнано; 6 неточностей виправлено (ef5fa6db, на test).
+`raw/notes/2026-12-14-module-build-plain-errors-checked.md`
