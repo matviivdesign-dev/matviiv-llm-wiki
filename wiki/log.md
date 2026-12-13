@@ -4689,3 +4689,7 @@ Slides, слайди вниз, Add slide між слайдами, чат пла�
 ## [2026-12-13] capture | module.build — Notify me в адмінці, відео встановлення
 Таблиця `os_notify` і розділ Platforms в адмінці (`b2134bd6`, міграція 0046); 20-секундне відео встановлення з
 голосом у панелі Download (`ed2c9c88`). На тесті. `raw/notes/2026-12-13-module-build-notify-admin-install-film.md`
+
+## [2026-12-13] capture | module.build — Import питає куди, відео зі справжніх вікон
+Меню «Import to» у вкладці браузера (`83bb2713`, потребує релізу Mac); відео встановлення перезнято зі знімків
+справжнього Finder і сторінок застосунку (`78d09a85`). `raw/notes/2026-12-13-module-build-import-choice-real-film.md`
