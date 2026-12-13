@@ -4753,3 +4753,7 @@ Home (`477c9245`, на тесті). `raw/notes/2026-12-13-module-build-film-seam
 ## [2026-12-13] capture | module.build — пошук багів в AI-чатах
 12 виправлено (`6c5971fd` на тесті), серед них мої регресії від зведення чатів; 11 знайдено з коду й не виправлено.
 `raw/notes/2026-12-13-module-build-chat-bugs-survey.md`
+
+## [2026-12-13] capture | module.build — 11 багів AI-чату виправлено
+Усі 11 з огляду — `4f4194a8` на тесті; руками сценарії не відтворено, тести чату зелені.
+`raw/notes/2026-12-13-module-build-chat-bugs-fixed.md`
