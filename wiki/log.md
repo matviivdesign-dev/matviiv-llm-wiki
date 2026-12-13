@@ -4809,3 +4809,7 @@ ADE малює шапку одразу (e92ffc82). Обидва на test, не 
 ## [2026-12-14] capture | module.build — скрол чату браузера, зрозумілий ліміт
 Сторінка чату браузера більше не прокручується (05c19e19); ліміт Claude пояснюється просто (a368ee73). Обидва на test.
 `raw/notes/2026-12-14-module-build-bchat-scroll-limit-words.md`
+
+## [2026-12-14] capture | module.build — усі помилки чату простими словами
+Словник errorWords у місці показу помилки: що сталось і що робити, оригінал у підказці (09029dcf, на test).
+`raw/notes/2026-12-14-module-build-plain-errors.md`
