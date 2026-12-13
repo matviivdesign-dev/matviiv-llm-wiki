@@ -4709,3 +4709,7 @@ Home (`477c9245`, на тесті). `raw/notes/2026-12-13-module-build-film-seam
 ## [2026-12-13] capture | module.build — відео: шпалери macOS, Dock, кінець на Home
 Тло Sonoma, рядок меню й Dock; апка відкривається з Dock, фінал на Home (на тесті).
 `raw/notes/2026-12-13-module-build-film-dock-wallpaper.md`
+
+## [2026-12-13] capture | module.build — список слайдів іде за скролом
+Позначка в списку слайдів стоїть на слайді посередині канвасу (на тесті).
+`raw/notes/2026-12-13-module-build-slides-list-follows-scroll.md`
