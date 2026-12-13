@@ -4705,3 +4705,7 @@ Home (`477c9245`, на тесті). `raw/notes/2026-12-13-module-build-film-seam
 ## [2026-12-13] capture | module.build — відео встановлення, вісім покращень
 14 с, файл летить у Downloads, запуск з Applications, файли в кінці, звук, українські підписи (`0de90717`, на тесті).
 `raw/notes/2026-12-13-module-build-film-improved.md`
+
+## [2026-12-13] capture | module.build — відео: шпалери macOS, Dock, кінець на Home
+Тло Sonoma, рядок меню й Dock; апка відкривається з Dock, фінал на Home (на тесті).
+`raw/notes/2026-12-13-module-build-film-dock-wallpaper.md`
