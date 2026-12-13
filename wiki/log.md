@@ -4701,3 +4701,7 @@ Home (`477c9245`, на тесті). `raw/notes/2026-12-13-module-build-film-seam
 ## [2026-12-13] capture | module.build — голос відео через ElevenLabs
 Відео встановлення переозвучено голосом Eric з ElevenLabs замість локального Kokoro (`82adf3fe`, на тесті).
 `raw/notes/2026-12-13-module-build-film-elevenlabs-voice.md`
+
+## [2026-12-13] capture | module.build — відео встановлення, вісім покращень
+14 с, файл летить у Downloads, запуск з Applications, файли в кінці, звук, українські підписи (`0de90717`, на тесті).
+`raw/notes/2026-12-13-module-build-film-improved.md`
