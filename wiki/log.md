@@ -4713,3 +4713,7 @@ Home (`477c9245`, на тесті). `raw/notes/2026-12-13-module-build-film-seam
 ## [2026-12-13] capture | module.build — список слайдів іде за скролом
 Позначка в списку слайдів стоїть на слайді посередині канвасу (на тесті).
 `raw/notes/2026-12-13-module-build-slides-list-follows-scroll.md`
+
+## [2026-12-13] capture | module.build — режим слайдів: панелі, вкладки, агент
+Типи агента для презентацій, права панель слайда й тексту, лише Slides/Design, чат по центру, слайди не рухаються й підганяються під вікно (5d6fed28, на тесті).
+`raw/notes/2026-12-13-module-build-slides-mode-cleanup.md`
