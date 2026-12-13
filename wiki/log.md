@@ -4741,3 +4741,7 @@ Home (`477c9245`, на тесті). `raw/notes/2026-12-13-module-build-film-seam
 ## [2026-12-13] capture | module.build — плашка, висота слайдів, Stack від агента
 Стрілка плашки перемикає розмову й поле; слайди hug стають 1080 fixed; лейаути агента позначаються як Stack. Тест `96559c37`.
 `raw/notes/2026-12-13-module-build-slides-plaque-height-stack.md`
+
+## [2026-12-13] query | module.build — чим відрізняються AI-чати
+Три окремі чати зі своїм полем вводу; порівняння збережено. Того ж дня: розгорнута відповідь у картці, чат вкладки браузера. Тест `3f3d2797`.
+`raw/notes/2026-12-13-module-build-open-answer-browser-chat-chats-survey.md`

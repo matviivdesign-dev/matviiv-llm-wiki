@@ -46,6 +46,7 @@ tags: []
 - [[2026-11-17-figma-lawsuits]] — позови Figma: Motiff за код, Lovable за «Dev Mode», колективний позов про ШІ, два патентні
 - [[2026-11-17-design-tool-engines]] — чим малюють Paper (HTML/CSS), Pen.dev (Skia), Figma (свій C++) і module.build (Penpot Skia); де ми поступаємось
 - [[2026-12-12-openpencil]] — OpenPencil: відкритий редактор, що пише .fig, CLI, MCP; 10,6 тис. зірок, сольний автор; що взяти для module.build
+- [[2026-12-13-module-build-ai-chats-compared]] — три AI-чати module.build поруч: що є у файлі, воркспейсі й вкладці браузера
 - [[2026-11-17-module-build-computer-use]] — «руки» для агента як в Orca: файли з Mac, Peekaboo або свій помічник; готовий computer use Claude Code не підходить
 - [[2026-11-16-module-build-launch-readiness]] — готовність до запуску: альфа й пілот за рахунком — так; відкритий запуск — ні (CI, копії, оплати, MPL, попит)
 - [[2026-11-28-module-build-ddd-partnership]] — DDD: частка 80/20 за продажі; модулю бракує ціни, оплати, клієнтів, а не функцій
