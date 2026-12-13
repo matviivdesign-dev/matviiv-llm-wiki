@@ -4737,3 +4737,7 @@ Home (`477c9245`, на тесті). `raw/notes/2026-12-13-module-build-film-seam
 ## [2026-12-13] capture | module.build — картку питань перевірено
 Справжні Claude і Codex пишуть блок `ask` правильно; ширина картки як у плашки; світла тема й слайди — ок.
 `raw/notes/2026-12-13-module-build-agent-ask-card-checked.md`
+
+## [2026-12-13] capture | module.build — плашка, висота слайдів, Stack від агента
+Стрілка плашки перемикає розмову й поле; слайди hug стають 1080 fixed; лейаути агента позначаються як Stack. Тест `96559c37`.
+`raw/notes/2026-12-13-module-build-slides-plaque-height-stack.md`
