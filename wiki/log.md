@@ -4725,3 +4725,7 @@ Home (`477c9245`, на тесті). `raw/notes/2026-12-13-module-build-film-seam
 ## [2026-12-13] capture | module.build — слайди зафіксовані, обводки в правій панелі
 Масштаб слайдів зафіксовано, колонку зуму знято; рамка навколо рядків панелі — стиль налаштувань, що протік (на тесті).
 `raw/notes/2026-12-13-module-build-slides-fixed-view-rows-outline.md`
+
+## [2026-12-13] capture | module.build — прод оновлено до 7e8a7edf
+Усе з тесту на проді (15:03 Київ); Mac 1.2.61 не випускали.
+`raw/notes/2026-12-13-module-build-prod-7e8a7edf.md`
