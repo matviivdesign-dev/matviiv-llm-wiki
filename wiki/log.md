@@ -4621,3 +4621,8 @@ Code стоїть після Frame, `6a93cbfb` на тесті. Джерело: 
 ## [2026-12-13] capture | module.build: вечірня пачка і прод
 `fe307b66` на проді; на тесті `43e6635e` (перемикач AI, Shortcuts, шапка виділення, чат, фон Home під вкладками).
 Джерело: `raw/notes/2026-12-13-module-build-evening-batch.md`.
+
+## [2026-12-13] capture | module.build: налаштування «листом», Build-файл і Plan mode лише на тесті
+
+Mac 1.2.59 вийшов (`406d9a61`). На тесті `98953d90`: налаштування акаунта й воркспейсу як «лист» над дашбордом,
+Antigravity, Build-файл і Plan mode сховані з проду. Джерело: `raw/notes/2026-12-13-module-build-settings-sheets.md`.
