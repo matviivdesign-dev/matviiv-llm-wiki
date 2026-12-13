@@ -4721,3 +4721,7 @@ Home (`477c9245`, на тесті). `raw/notes/2026-12-13-module-build-film-seam
 ## [2026-12-13] capture | module.build — лічильник файлів біля заголовка прибрано
 «N files» біля заголовка сторінки файлів знято (на тесті).
 `raw/notes/2026-12-13-module-build-files-count-removed.md`
+
+## [2026-12-13] capture | module.build — слайди зафіксовані, обводки в правій панелі
+Масштаб слайдів зафіксовано, колонку зуму знято; рамка навколо рядків панелі — стиль налаштувань, що протік (на тесті).
+`raw/notes/2026-12-13-module-build-slides-fixed-view-rows-outline.md`

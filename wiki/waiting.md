@@ -1509,3 +1509,4 @@ ingest: що вирішено — закреслюється з датою й л
   (`raw/notes/2026-12-13-module-build-notify-admin-install-film.md`)
 - [ ] 2026-12-13 — **Import із вибором файлу** (`83bb2713`) чекає релізу Mac-апки; відео тепер зі справжніх вікон
   (`78d09a85`) — годиться? (`raw/notes/2026-12-13-module-build-import-choice-real-film.md`)
+- (2026-12-13) module.build: де показувати значок «готово для розробки», щоб не лягав на сусідній артборд — у рядку назви, всередині рамки, кольором назви чи лише на вибраному? `raw/notes/2026-12-13-module-build-slides-fixed-view-rows-outline.md`
