@@ -4761,3 +4761,7 @@ Home (`477c9245`, на тесті). `raw/notes/2026-12-13-module-build-film-seam
 ## [2026-12-13] capture | module.build — Design → ADE «вертає на Design»
 Причина: плашка рейки верталась на Design, поки ADE вперше малюється; правка `c1c2b1cb` на тесті, у застосунку не відтворено.
 `raw/notes/2026-12-13-module-build-ade-switch-bounce.md`
+
+## [2026-12-13] capture | module.build — Design → ADE виміряно в оболонці; прод 9718de53
+Баг підтверджено виміром (плашка на Design 423–734 мс), правка `0fc9a737` на тесті; рейка під панеллю `93c6323d`; прод живий на `9718de53`.
+`raw/notes/2026-12-13-module-build-ade-switch-measured.md`
