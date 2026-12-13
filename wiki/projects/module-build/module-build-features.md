@@ -643,3 +643,7 @@ ADE — за артбордом «Run panel · dev server» (`12c38784`, у те
 **Бібліотеки: 4px і деталі поверх (2026-12-13, `4a81a4e9`, тест; `raw/notes/2026-12-13-module-build-libraries-overlay.md`):**
 між картками Fonts/Icons/Refs 4px; у Fonts та Icons деталі — плашка поверх правої половини (хрестик, Escape), у Refs
 лишилась бокова колонка.
+
+**Двофакторка й активні сесії (2026-12-13, `8c9699bb`, тест; `raw/notes/2026-12-13-module-build-two-factor-sessions.md`):**
+TOTP-автентифікатор з кодами відновлення (лише вхід паролем, без QR), список пристроїв із виходом одразу. Community
+на проді — «Coming soon» (перемикач `COMMUNITY` в `api.ts`), на тесті працює. Home у Design — будиночок.
