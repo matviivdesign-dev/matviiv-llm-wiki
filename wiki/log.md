@@ -4817,3 +4817,7 @@ ADE малює шапку одразу (e92ffc82). Обидва на test, не 
 ## [2026-12-14] capture | module.build — перевірка текстів помилок
 Усі справжні тексти прогнано; 6 неточностей виправлено (ef5fa6db, на test).
 `raw/notes/2026-12-14-module-build-plain-errors-checked.md`
+
+## [2026-12-14] capture | module.build — агент відкриває сайти
+`site_import`: Mac-застосунок відкриває адресу приховано й кладе сторінку шарами; реліз 1.2.62 з main d52288b1.
+`raw/notes/2026-12-14-module-build-agent-opens-sites.md`
