@@ -4821,3 +4821,7 @@ ADE малює шапку одразу (e92ffc82). Обидва на test, не 
 ## [2026-12-14] capture | module.build — агент відкриває сайти
 `site_import`: Mac-застосунок відкриває адресу приховано й кладе сторінку шарами; реліз 1.2.62 з main d52288b1.
 `raw/notes/2026-12-14-module-build-agent-opens-sites.md`
+
+## [2026-12-14] capture | module.build — реліз 1.2.62
+Прод d52288b1 живий (smoke пройшов), Mac 1.2.62 опубліковано: site_import, Feedback, зрозумілі помилки.
+`raw/notes/2026-12-14-module-build-agent-opens-sites.md`
