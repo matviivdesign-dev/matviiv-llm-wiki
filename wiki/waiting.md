@@ -282,6 +282,9 @@ ingest: що вирішено — закреслюється з датою й л
 
 ## module.build — новий застосунок (`~/module.build-next`)
 
+- [ ] 2026-12-15 — **Прев'ю посилань на тесті** ([[answers/2026-12-13-module-build-test-plan]] 10.11): правило Caddy в
+  блок test у живому `/etc/caddy/Caddyfile` (один файл для проду й тесту) + reload. Робити?
+- [ ] 2026-12-15 — **«Build this with code» у меню зірочки** ще створює сторінку «— code». Прибрати, як у кодовому фреймі?
 - [ ] 2026-12-12 — **Ліміт GitHub зрозумілими словами** ([[module-build-features]]): `fix/github-rate-limit` `c46ff3aa`
   локально, лише сервер. Викочувати?
 - [ ] 2026-12-12 — **Агент ADE не пише в /tmp** ([[module-build-features]]): `fix/ade-chat-work-folder` `55f48123` локально,
