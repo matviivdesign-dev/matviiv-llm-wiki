@@ -13,6 +13,7 @@ sources:
   - raw/notes/2026-12-13-module-build-place-chats-saved.md
   - raw/notes/2026-12-13-module-build-real-agent-checked.md
   - raw/notes/2026-12-15-module-build-test-mix.md
+  - raw/notes/2026-12-15-module-build-text-lists.md
 tags: [module-build, testing]
 ---
 
