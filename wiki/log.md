@@ -4882,3 +4882,6 @@ Home у Design і ADE відкривається з активним полем 
 
 ## [2026-12-16] capture | module.build — картка акаунта на прод, набір тексту в плані тестування
 Джерело `raw/notes/2026-12-16-module-build-account-card-prod.md`. Оновлено журнал і «Зараз» [[module-build]], план 10.12.
+
+## [2026-12-16] capture | module.build — прод 4d27201f, CI сам піднімає Docker
+Джерело `raw/notes/2026-12-16-module-build-prod-4d27201f.md`; журнал і «Зараз» [[module-build]] оновлено.
