@@ -4891,3 +4891,6 @@ Home у Design і ADE відкривається з активним полем 
 
 ## [2026-12-16] capture | module.build — пароль тесту раз на браузер
 Джерело `raw/notes/2026-12-16-module-build-test-password-once.md`.
+
+## [2026-12-17] capture | module.build — «це все працює»: тест 74f0a7b2
+Джерело `raw/notes/2026-12-17-module-build-confirmed-working.md`; план 10.13, журнал і «Зараз» [[module-build]].
