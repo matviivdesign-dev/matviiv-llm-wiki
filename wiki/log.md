@@ -4897,3 +4897,5 @@ Home у Design і ADE відкривається з активним полем 
 
 ## [2026-12-17] capture | module.build — план тестування змінних (10.14)
 Джерело `raw/notes/2026-12-17-module-build-variables-test-steps.md`; [[answers/2026-12-13-module-build-test-plan]] 10.14.
+## [2026-12-17] capture | module.build — увесь ручний тест в одному плані (10.15, порядок)
+Меню чатів 10.15, порядок перевірки в розділі 10.
