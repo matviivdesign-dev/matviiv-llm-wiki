@@ -4894,3 +4894,6 @@ Home у Design і ADE відкривається з активним полем 
 
 ## [2026-12-17] capture | module.build — «це все працює»: тест 74f0a7b2
 Джерело `raw/notes/2026-12-17-module-build-confirmed-working.md`; план 10.13, журнал і «Зараз» [[module-build]].
+
+## [2026-12-17] capture | module.build — план тестування змінних (10.14)
+Джерело `raw/notes/2026-12-17-module-build-variables-test-steps.md`; [[answers/2026-12-13-module-build-test-plan]] 10.14.
