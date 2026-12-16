@@ -4888,3 +4888,6 @@ Home у Design і ADE відкривається з активним полем 
 
 ## [2026-12-16] capture | module.build — test.module.build під паролем
 Джерело `raw/notes/2026-12-16-module-build-test-site-password.md`.
+
+## [2026-12-16] capture | module.build — пароль тесту раз на браузер
+Джерело `raw/notes/2026-12-16-module-build-test-password-once.md`.
