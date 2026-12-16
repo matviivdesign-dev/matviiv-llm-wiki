@@ -4899,3 +4899,6 @@ Home у Design і ADE відкривається з активним полем 
 Джерело `raw/notes/2026-12-17-module-build-variables-test-steps.md`; [[answers/2026-12-13-module-build-test-plan]] 10.14.
 ## [2026-12-17] capture | module.build — увесь ручний тест в одному плані (10.15, порядок)
 Меню чатів 10.15, порядок перевірки в розділі 10.
+
+## [2026-12-17] query | module.build — повний ручний тест усього продукту
+[[answers/2026-12-17-module-build-full-manual-test]]: 170 пунктів у 11 розділах; свіже лише на тесті — посиланнями на план 10.x.
