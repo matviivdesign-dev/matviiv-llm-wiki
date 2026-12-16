@@ -4879,3 +4879,6 @@ Home у Design і ADE відкривається з активним полем 
 
 ## [2026-12-15] capture | module.build: план тестування доповнено за 2026-12-15
 Розділ 10 у [[answers/2026-12-13-module-build-test-plan]]: лендінг-сторітелінг, кодовий фрейм, імпорт сайту, змінні, клавіші, збереження, MCP (test fe8323c2). Джерело `raw/notes/2026-12-15-module-build-test-mix.md`.
+
+## [2026-12-16] capture | module.build — картка акаунта на прод, набір тексту в плані тестування
+Джерело `raw/notes/2026-12-16-module-build-account-card-prod.md`. Оновлено журнал і «Зараз» [[module-build]], план 10.12.
