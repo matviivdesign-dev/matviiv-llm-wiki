@@ -252,7 +252,7 @@ _Порожньо._
 - [[module-build-gotchas]] — пастки й виправлення: Colima, кирилиця, SES, WebGL, кеш, проксі плагін-API, Sitemap
 - [[module-build-renderer]] — WebGL-полотно і власна збірка render-wasm: хук, виміри, регресії, як перезібрати
 - [[module-build-editor-panels]] — макети панелей і дашборду з Claude Design (2026-10-09…10), злито в `main` 2026-10-10
-- [[module-build-figma-import]] — перенос з Figma: Penpot Exporter, ⌘C/⌘V з буфера, плагін «Copy to module.build», «module.build link»
+- [[module-build-figma-import]] — перенос з Figma: буфер, плагін, link; великі .fig — обробник, черга, посторінкові файли (тест 12-18)
 - [[module-build-ade-mcp-2026-11-14]] — 13–14.11: новий ADE в `main` без Mac-релізу, хоткеї на проді, MCP з термінала, як MCP у Figma
 - [[module-build-release-2026-11-09]] — викочено 06–09.11: Enterprise, SSO, аудити, вкладка браузера, Mac 1.2.24; що не перевірено
 - [[module-build-selling]] — продаж: умови MPL, ідея тарифів і оплат; 21.11 реєстрація в Paddle, сайту бракує цін і Refund Policy

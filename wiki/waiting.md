@@ -2,8 +2,9 @@
 type: hub
 title: "Чекає на Богдана"
 created: 2026-10-12
-updated: 2026-12-12
+updated: 2026-12-18
 sources:
+  - raw/notes/2026-12-18-module-build-big-fig-files.md
   - raw/notes/2026-12-12-module-build-code-frame-plain.md
   - raw/notes/2026-12-12-module-build-code-frame-live.md
   - raw/notes/2026-12-12-module-build-code-frame-ai.md
@@ -281,6 +282,12 @@ ingest: що вирішено — закреслюється з датою й л
 - 2026-10-23 — Вибір кадрів із досліду [[2026-10-23-pomalu-3d-ai-experiments]]: які зберігати як напрям після окремого QA проєкції тексту. Поточні AI-серії не записані як прийняті майстри; команда зберегти експерименти не є прийманням.
 
 ## module.build — новий застосунок (`~/module.build-next`)
+
+- [ ] 2026-12-18 — **Великі .fig на тесті `0e4eb92e`** ([[module-build-figma-import]]): перетягни великий .fig у проєкт
+  на test.module.build — черга, прогрес, посторінкове відкриття. На прод — з релізом за твоїм словом (токен обробника,
+  перенаправити mb-worker на app.module.build, міграції 0055–0058).
+- [ ] 2026-12-18 — **Нічні тести на mb-worker**: поставити ffmpeg і шрифти DejaVu на сервер? Запушити виправлення
+  нічного прогону (9afe634a + 9df65a13, лише тести) у main?
 
 - [ ] 2026-12-15 — **Прев'ю посилань на тесті** ([[answers/2026-12-13-module-build-test-plan]] 10.11): правило Caddy в
   блок test у живому `/etc/caddy/Caddyfile` (один файл для проду й тесту) + reload. Робити?

@@ -4902,3 +4902,7 @@ Home у Design і ADE відкривається з активним полем 
 
 ## [2026-12-17] query | module.build — повний ручний тест усього продукту
 [[answers/2026-12-17-module-build-full-manual-test]]: 170 пунктів у 11 розділах; свіже лише на тесті — посиланнями на план 10.x.
+
+## [2026-12-18] capture | module.build — великі .fig: обробник, черга, посторінкові файли
+`raw/notes/2026-12-18-module-build-big-fig-files.md` → журнал, хаб «Зараз», [[module-build-figma-import]], [[waiting]].
+Рішення чи теми нової не виникло; `me.md` — module.build там уже активний, нового нема.

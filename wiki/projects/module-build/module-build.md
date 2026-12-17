@@ -2,9 +2,10 @@
 type: project
 title: "module.build"
 created: 2026-10-03
-updated: 2026-12-09
+updated: 2026-12-18
 status: active
 sources:
+  - raw/notes/2026-12-18-module-build-big-fig-files.md
   - raw/notes/2026-12-08-module-build-day.md
   - raw/projects/penpot-ai/2026-12-05-module-build-flow-map-session.md
   - raw/notes/2026-11-29-module-build-day.md
@@ -306,8 +307,11 @@ tags: []
   [[module-build-decisions]]), прод на ньому з 2026-11-02 ([[2026-11-02-module-build-production-deploy]]).
   Продаж — [[module-build-selling]].
 
-## Зараз (2026-12-17)
+## Зараз (2026-12-18)
 
+- **2026-12-18, тест `0e4eb92e`:** великі .fig переносяться через сервер-обробник mb-worker з чергою і прогресом;
+  файли зберігаються посторінково, тож великі відкриваються ([[module-build-figma-import]]). Лише тест; що чекає
+  його слова — [[waiting]].
 - **2026-12-17, тест `74f0a7b2`:** скелетон у всіх AI-чатах, Design ↔ ADE без стрибків, файл з Home з першого
   разу, тест під паролем; Богдан: «це все працює». На прод і в Mac-реліз — лише за його словом.
 - **2026-12-16: прод LIVE `4d27201f` — картка акаунта і кнопка кукі поруч із Contact.** Усе з 2026-12-15 —
